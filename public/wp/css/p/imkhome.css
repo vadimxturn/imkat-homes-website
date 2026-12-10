@@ -1,0 +1,475 @@
+/* inline ih3c6wl2505 */
+
+/* ===== Scoped to avoid Elementor conflicts ===== */
+.elementor-slideshow-bg {
+  position: relative;
+  width: 100%;
+  height: 840px;
+  overflow: hidden;
+}
+
+/* ===== Slides ===== */
+.elementor-slideshow-bg .slides {
+  position: absolute;
+  inset: 0;
+}
+
+.elementor-slideshow-bg .slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+
+.elementor-slideshow-bg .slide.active {
+  opacity: 1;
+}
+/* ===== Bottom Gradient Overlay ===== */
+.elementor-slideshow-bg::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 45%; /* adjust fade height */
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 37.56%, #000 100%), url(<path-to-image>) lightgray 50% / cover no-repeat;
+  pointer-events: none;
+  z-index: 2;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+
+
+/* ===== Tab Controls (Desktop & Tablet) ===== */
+.elementor-slideshow-bg .controls {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  display: flex;
+  background: rgba(0, 0, 0, 0.24);
+  border-radius: 80px;
+  overflow: hidden;
+  z-index: 5;
+  padding: 4px 8px;
+  gap: 8px;
+}
+
+.elementor-slideshow-bg .controls button {
+  padding: 8px 12px;
+  background: transparent;
+  cursor: pointer;
+  font-family: Montserrat, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 160%;
+  letter-spacing: -0.12px;
+  color: rgba(255, 255, 255, 0.5);
+  border: none;
+  border-radius: 24px;
+  white-space: nowrap;
+  transition: all 0.35s ease;
+}
+
+.elementor-slideshow-bg .controls button.active {
+  color: #F0E9D8;
+  border: 1px solid #F0E9D8;
+}
+
+/* ===== MOBILE ONLY ===== */
+@media (max-width: 767px) {
+  .elementor-slideshow-bg {
+    height: 820px;
+    
+  }
+  .elementor-slideshow-bg::after {
+    height: 100%;
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.00) 37.56%,
+      #000 77.67%
+    );
+  }
+
+  .elementor-slideshow-bg .controls {
+    left: 50%;
+    right: auto;
+    bottom: 24px;
+    transform: translateX(-50%);
+    width: 90%;                 /* ✅ key change */
+    padding: 6px;
+    gap: 6px;
+  }
+
+  .elementor-slideshow-bg .controls button {
+    flex: 0 0 auto;             /* inactive = fixed */
+    padding: 8px 12px;
+    min-width: 44px;
+    text-align: center;
+  }
+
+  .elementor-slideshow-bg .controls button.active {
+    flex: 1;                    /* ✅ only active expands */
+    padding: 8px 16px;
+  }
+}
+
+/* inline i1diy9a51636 */
+
+/* ===== Layout ===== */
+.main-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  padding-left: 120px;
+  display: flex;
+  align-items: center;
+}
+
+.text-container {
+  z-index: 10;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+}
+
+.heading-text {
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-right: 10px;
+}
+
+/* ===== Highlight ===== */
+.highlight-wrapper {
+  height: 32px;
+  overflow: hidden;
+}
+
+.highlight-text {
+  display: block;
+  color: #E4CBAD;
+  font-family: Montserrat, sans-serif;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 600;
+  transform: translateY(0);
+}
+
+/* ===== Slideshow ===== */
+.bg-slideshow {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.bg-slideshow img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transform: translateY(100%);
+  transition: transform 1.2s cubic-bezier(0.4,0,0.2,1);
+
+  will-change: transform;
+}
+
+/* Visible slide */
+.bg-slideshow img.active {
+  transform: translateY(0);
+  z-index: 2;
+}
+
+/* Slide going out */
+.bg-slideshow img.exit {
+  transform: translateY(-100%);
+  z-index: 1;
+}
+
+/* Slide waiting below */
+.bg-slideshow img.wait {
+  transform: translateY(100%);
+  z-index: 0;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 767px) {
+  .main-container {
+    padding: 20px;
+    align-items: flex-end;
+    justify-content: center;
+    height: 520px;
+  }
+
+  .heading-text,
+  .highlight-text {
+    font-size: 16px;
+    line-height: 32px;
+  }
+}
+
+/* inline in9lf9b4644 */
+
+/* =============================
+   SECTION HEIGHT CONTROL
+============================= */
+.tl-tabs-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  border-radius: 20px;
+  padding-top: 80px;
+  padding-left: 48px;
+  
+}
+
+/* Mobile & tablet */
+@media (max-width: 1023px) {
+  .tl-tabs-section {
+    height: auto;
+  }
+}
+
+/* =============================
+   BACKGROUND
+============================= */
+.tl-bg-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.tl-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.tl-bg.active {
+  opacity: 1;
+}
+
+/* =============================
+   CONTENT WRAPPER
+============================= */
+.tl-wrapper {
+  position: relative;
+  z-index: 2;
+    width: 580px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100%;
+  gap: 11px;
+}
+
+/* =============================
+   TAB BAR
+============================= */
+.tl-capsule-bar {
+  display: flex;
+  justify-content: space-between;
+  width: 580px;
+  flex-wrap: wrap;
+  padding: 4px;
+  background: linear-gradient(0deg, rgba(15, 15, 15, 0.75) 0%, rgba(15, 15, 15, 0.75) 100%), rgba(15, 15, 15, 0.50);
+  border-radius: 8px;
+}
+
+.tl-tab {
+  padding: 0px 12px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  color:#FAF8F3;
+
+/* Body/ParaSmall: Regular */
+font-family: Montserrat;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 160%; /* 22.4px */
+letter-spacing: -0.14px;
+}
+
+.tl-tab.active,
+.tl-tab:hover {
+  background: #D7B285;
+  color: #5A4B38;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 160%; /* 22.4px */
+  letter-spacing: -0.14px;
+}
+
+
+/* =============================
+   CARD
+============================= */
+.tl-left-card {
+  max-width: 580px;
+  padding: 20px;
+  border-radius: 12px;
+background: rgba(15, 15, 15, 0.75);
+backdrop-filter: blur(10px);
+gap: 3px;
+justify-content: space-between;
+}
+.tl-left-card img {
+    width: 44px;
+    height: 44px;
+}
+
+.tl-left-card h2 {
+  color: #FAF8F3;
+font-family: Montserrat;
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: 160%;
+letter-spacing: -0.48px;
+margin-bottom: 3px;
+}
+.tl-left-card p {
+  color: #FFF;
+font-family: Montserrat;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 160%; }
+
+.tl-content {
+  display: none;
+}
+
+.tl-content.active {
+  display: block;
+}
+
+/* =====================================================
+   MOBILE LAYOUT (≤ 768px)
+   Image row + horizontal tabs + content card
+===================================================== */
+@media (max-width: 768px) {
+
+  /* Section reset */
+  .tl-tabs-section {
+    height: auto;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  /* -----------------------------
+     IMAGE ROW (BACKGROUND)
+  ----------------------------- */
+  .tl-bg-layer {
+    position: relative;
+    height: 400px; /* mobile image height */
+  }
+
+  .tl-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+  }
+
+  .tl-bg.active {
+    opacity: 1;
+  }
+
+  /* -----------------------------
+     CONTENT STACK
+  ----------------------------- */
+  .tl-wrapper {
+    width: 100%;
+    height: auto;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0px;
+  }
+
+  /* -----------------------------
+     HORIZONTAL TABS
+  ----------------------------- */
+  .tl-capsule-bar {
+    width: 100%;
+    flex-wrap: nowrap;              /* single row */
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    gap: 20px;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 0;
+    background: #5A4B38;
+  }
+
+  .tl-tab {
+    flex: 0 0 auto;                 /* prevent shrinking */
+  }
+
+  /* Hide scrollbar */
+  .tl-capsule-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .tl-capsule-bar {
+    scrollbar-width: none;
+  }
+
+  /* -----------------------------
+     CARD
+  ----------------------------- */
+  .tl-left-card {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0;
+    background: #FBF7F3;
+  }
+
+  .tl-left-card h2 {
+    color: black;
+
+font-family: Montserrat;
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: 160%;
+letter-spacing: -0.48px;
+  }
+
+  .tl-left-card p {
+    color: black;
+  }
+
+  .tl-left-card img {
+    width: 40px;
+    height: 40px;
+    filter: brightness(0) saturate(100%)
+          invert(74%) sepia(27%)
+          saturate(458%) hue-rotate(357deg)
+          brightness(93%) contrast(89%);
+    
+  }
+}
+
+

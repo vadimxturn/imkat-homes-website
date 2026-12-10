@@ -1,0 +1,50 @@
+/* inline isqyolv874 */
+
+.skin-marquee-wrapper {
+  width: 100%;
+  overflow: hidden;
+  background: #F3E7D9;
+  padding: 8px 0px;
+  height: 56.00021px;
+}
+
+.skin-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: skin-marquee-scroll 25s linear infinite;
+  align-items: center;
+}
+
+.skin-marquee-wrapper:hover .skin-marquee-track {
+  animation-play-state: paused;
+}
+
+.skin-marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-right: 24px;
+}
+
+.skin-marquee-text {
+  color: #5A4B38;
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 156%;
+  letter-spacing: -0.4px;
+  white-space: nowrap;
+}
+
+.skin-marquee-img {
+  width: 34.574px;
+  height: 40px;
+  aspect-ratio: 34.57/40.00;
+}
+
+@keyframes skin-marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

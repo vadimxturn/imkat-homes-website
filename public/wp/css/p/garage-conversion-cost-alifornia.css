@@ -1,0 +1,37 @@
+/* inline i11wfhwv49 */
+[data-wpr-lazyrender] {content-visibility: auto;}
+/* inline i1k5mlq8972 */
+
+.imkat-cost-table__scroll{
+  overflow-x:auto;                 /* страховка: если совсем узко — скролл, но обычно не нужен */
+  -webkit-overflow-scrolling:touch;
+}
+.imkat-cost-table table{
+  width:100%;
+  table-layout:fixed;              /* колонки делятся по ширине, текст переносится */
+  border-collapse:collapse;
+  font-family:'Montserrat',sans-serif;
+  font-size:15px;
+  color:#0f0f0f;
+}
+.imkat-cost-table th,
+.imkat-cost-table td{
+  padding:12px 10px;
+  text-align:left;
+  border:1px solid #ece3d6;
+  vertical-align:top;
+  word-break:break-word;           /* длинный текст переносится, не вылезает */
+}
+.imkat-cost-table thead th{
+  background:#f3ebdf;
+  font-weight:600;
+}
+.imkat-cost-table thead th:first-child{width:34%;}   /* первая колонка чуть шире */
+.imkat-cost-table tbody tr:nth-child(even) td{
+  background:#faf7f2;
+}
+@media (max-width:767px){
+  .imkat-cost-table table{font-size:14px;}
+  .imkat-cost-table th,
+  .imkat-cost-table td{padding:10px 8px;}
+}

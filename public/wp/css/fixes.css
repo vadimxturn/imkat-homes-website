@@ -1,0 +1,15 @@
+/* Small additions needed once Elementor's own JavaScript is gone */
+html.imkat-popup-open, html.imkat-popup-open body { overflow: hidden; }
+.elementor-popup-modal { background-color: rgba(0, 0, 0, .6); }
+.elementor-popup-modal .dialog-widget-content { animation: imkatZoomIn .3s ease; }
+@keyframes imkatZoomIn { from { opacity: 0; transform: scale3d(.3, .3, .3); } to { opacity: 1; transform: none; } }
+.e-form__indicators__indicator__icon img { width: 20px; height: 20px; }
+.step_first { cursor: pointer; }
+.elementor-message { margin-top: 12px; font-size: 14px; }
+.elementor-message-success { color: #027a48; }
+.elementor-message-danger { color: #b42318; }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 8px; top: 8px; z-index: 100000; background: #fff; padding: 8px 12px; }
+.not-found { padding: 160px 20px 120px; text-align: center; font-family: Montserrat, sans-serif; }
+.not-found a { display: inline-block; margin-top: 16px; background: #d7b285; color: #0f0f0f; padding: 12px 24px; border-radius: 999px; }
+@media (prefers-reduced-motion: reduce) { .elementor-popup-modal .dialog-widget-content { animation: none; } }

@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
-import PageSections from '@/components/Sections';
-import { getPage, allPaths } from '@/lib/content';
+import WpPage from '@/components/WpPage';
+import { getPage, allPaths, metadataFor } from '@/lib/content';
 
 export const dynamicParams = false;
 
@@ -18,27 +18,13 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const path = pathFrom(await params);
-  const page = getPage(path);
-  if (!page) return {};
-  return {
-    title: { absolute: page.title },
-    description: page.description,
-    alternates: { canonical: path },
-    openGraph: { title: page.title, description: page.description, images: page.ogImage ? [page.ogImage] : [] },
-  };
+  const p = pathFrom(await params);
+  const page = getPage(p);
+  return page ? metadataFor(p, page) : {};
 }
 
 export default async function Page({ params }) {
-  const path = pathFrom(await params);
-  const page = getPage(path);
+  const page = getPage(pathFrom(await params));
   if (!page) notFound();
-  return (
-    <>
-      <PageSections sections={page.sections} path={path} />
-      {page.schema.map((s, i) => (
-        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: s }} />
-      ))}
-    </>
-  );
+  return <WpPage page={page} />;
 }

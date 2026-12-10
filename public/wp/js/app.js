@@ -1,0 +1,634 @@
+/*
+ * IMKAT Homes – front-end behaviors for the rebuilt Elementor markup.
+ * Replaces Elementor/WordPress JavaScript: sticky header, popups, multi-step forms,
+ * tabs, accordions, counters, mobile menu, cost calculator, model grids and sliders.
+ */
+(function () {
+  'use strict';
+
+  var ready = function (fn) {
+    if (document.readyState !== 'loading') fn();
+    else document.addEventListener('DOMContentLoaded', fn);
+  };
+  var $all = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  /* ------------------------------------------------------------------ header */
+  function initHeader() {
+    var heads = $all('.she-header-yes');
+    if (!heads.length) return;
+    heads.forEach(function (h) { h.classList.add('she-header-transparent-yes'); });
+    var onScroll = function () {
+      var y = window.scrollY || window.pageYOffset;
+      heads.forEach(function (h) {
+        h.classList.toggle('she-header', y > 60);
+        h.classList.toggle('elementor-sticky--effects', y > 80);
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ------------------------------------------------------------------ popups */
+  var openPopupEl = null;
+  function popupEl(id) { return document.getElementById('elementor-popup-modal-' + id); }
+  function openPopup(id) {
+    var el = popupEl(id);
+    if (!el) return false;
+    if (openPopupEl && openPopupEl !== el) closePopup();
+    el.style.display = '';
+    el.classList.add('is-open');
+    var content = el.querySelector('.dialog-widget-content');
+    if (content) { content.classList.add('animated'); }
+    document.documentElement.classList.add('imkat-popup-open');
+    openPopupEl = el;
+    return true;
+  }
+  function closePopup() {
+    if (!openPopupEl) return;
+    openPopupEl.style.display = 'none';
+    openPopupEl.classList.remove('is-open');
+    document.documentElement.classList.remove('imkat-popup-open');
+    openPopupEl = null;
+  }
+  function parseAction(href) {
+    try {
+      var h = decodeURIComponent(href || '');
+      var m = h.match(/elementor-action:action=([^&]+)(?:&settings=([^&#]+))?/);
+      if (!m) return null;
+      var settings = {};
+      if (m[2]) { try { settings = JSON.parse(atob(m[2])); } catch (e) {} }
+      return { action: m[1], settings: settings };
+    } catch (e) { return null; }
+  }
+  function initPopups() {
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="elementor-action"]');
+      if (a) {
+        var act = parseAction(a.getAttribute('href'));
+        if (!act) return;
+        e.preventDefault();
+        if (act.action === 'popup:open') {
+          var id = String(act.settings.id || '');
+          if (act.settings.toggle && openPopupEl && openPopupEl.id === 'elementor-popup-modal-' + id) closePopup();
+          else if (!openPopupEl || openPopupEl.id !== 'elementor-popup-modal-' + id) openPopup(id);
+          else closePopup();
+        } else if (act.action === 'popup:close') {
+          closePopup();
+        }
+        return;
+      }
+      if (e.target.closest && e.target.closest('.dialog-close-button')) { e.preventDefault(); closePopup(); return; }
+      if (openPopupEl && e.target === openPopupEl) closePopup();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePopup(); });
+    // Close the mobile menu popup when a link inside it navigates
+    $all('.elementor-location-popup a[href^="/"], .elementor-location-popup a[href^="http"]').forEach(function (a) {
+      a.addEventListener('click', function () { setTimeout(closePopup, 50); });
+    });
+  }
+
+  /* ------------------------------------------------------------------ forms */
+  function widgetSettings(el) {
+    var w = el.closest('.elementor-widget-form');
+    if (!w) return {};
+    try { return JSON.parse(w.getAttribute('data-settings') || '{}'); } catch (e) { return {}; }
+  }
+
+  function buildSteps(form) {
+    var wrapper = form.querySelector('.elementor-form-fields-wrapper');
+    if (!wrapper) return null;
+    var markers = $all(':scope > .elementor-field-type-step', wrapper);
+    if (!markers.length) return null;
+    var settings = widgetSettings(form);
+    var prevLabel = settings.step_previous_label || 'Back';
+    var nextLabel = settings.step_next_label || 'Next';
+    var children = Array.prototype.slice.call(wrapper.children);
+    var steps = [];
+    var current = null;
+    children.forEach(function (child) {
+      if (child.classList.contains('elementor-field-type-step')) {
+        child.classList.remove('elementor-field-group');
+        child.classList.add('e-form__step');
+        current = child;
+        steps.push(child);
+      } else if (current) {
+        current.appendChild(child);
+      }
+    });
+    steps.forEach(function (step, i) {
+      var marker = step.querySelector('.e-field-step');
+      var pl = (marker && marker.getAttribute('data-previousbutton')) || prevLabel;
+      var nl = (marker && marker.getAttribute('data-nextbutton')) || nextLabel;
+      var submit = step.querySelector('.elementor-field-type-submit');
+      var box = document.createElement('div');
+      box.className = 'e-form__buttons elementor-column elementor-col-100';
+      if (i > 0) {
+        box.insertAdjacentHTML('beforeend', '<div class="elementor-field-group e-form__buttons__wrapper elementor-field-type-previous"><button type="button" class="elementor-button elementor-size-lg e-form__buttons__wrapper__button e-form__buttons__wrapper__button-previous" data-direction="previous">' + pl + '</button></div>');
+      }
+      if (submit) {
+        submit.classList.remove('elementor-column', 'elementor-col-100', 'e-form__buttons');
+        submit.classList.add('e-form__buttons__wrapper');
+        var btn = submit.querySelector('button');
+        if (btn) btn.classList.add('e-form__buttons__wrapper__button');
+        box.appendChild(submit);
+      } else {
+        box.insertAdjacentHTML('beforeend', '<div class="elementor-field-group e-form__buttons__wrapper elementor-field-type-next"><button type="button" class="elementor-button elementor-size-lg e-form__buttons__wrapper__button e-form__buttons__wrapper__button-next" data-direction="next">' + nl + '</button></div>');
+      }
+      step.appendChild(box);
+      if (i > 0) step.classList.add('elementor-hidden');
+    });
+
+    // indicators
+    var type = settings.step_type || 'icon_text';
+    var ind = document.createElement('div');
+    ind.className = 'e-form__indicators e-form__indicators--type-' + type;
+    steps.forEach(function (step, i) {
+      var m = step.querySelector('.e-field-step');
+      var label = m ? m.getAttribute('data-label') : '';
+      var icon = m ? m.getAttribute('data-iconurl') : '';
+      var item = document.createElement('div');
+      item.className = 'e-form__indicators__indicator e-form__indicators__indicator--state-' + (i === 0 ? 'active' : 'inactive');
+      var iconHtml = icon && type.indexOf('icon') === 0
+        ? '<div class="e-form__indicators__indicator__icon e-form__indicators__indicator--shape-circle"><img src="' + icon + '" alt="" width="20" height="20"></div>'
+        : (type.indexOf('number') === 0 ? '<div class="e-form__indicators__indicator__number e-form__indicators__indicator--shape-circle">' + (i + 1) + '</div>' : '');
+      item.innerHTML = iconHtml + (type.indexOf('text') > -1 ? '<label class="e-form__indicators__indicator__label">' + label + '</label>' : '');
+      if (i > 0) {
+        var sep = document.createElement('div');
+        sep.className = 'e-form__indicators__indicator__separator';
+        ind.appendChild(sep);
+      }
+      ind.appendChild(item);
+    });
+    form.insertBefore(ind, wrapper);
+
+    var idx = 0;
+    var isPopup = !!form.closest('.elementor-location-popup');
+    var render = function () {
+      steps.forEach(function (s, i) { s.classList.toggle('elementor-hidden', i !== idx); });
+      var items = $all('.e-form__indicators__indicator', ind);
+      var seps = $all('.e-form__indicators__indicator__separator', ind);
+      items.forEach(function (it, i) {
+        it.className = 'e-form__indicators__indicator e-form__indicators__indicator--state-' + (i < idx ? 'completed' : i === idx ? 'active' : 'inactive');
+        // On the popup, only current + next step are shown (matches live site)
+        if (isPopup) {
+          var show = i === idx || i === idx + 1;
+          it.style.display = show ? '' : 'none';
+          if (i === idx + 1) it.classList.add('mobile-next');
+        }
+      });
+      seps.forEach(function (sp, i) {
+        if (isPopup) sp.style.display = (i === idx) ? '' : 'none';
+        if (isPopup && i === idx) sp.classList.add('mobile-separator');
+      });
+    };
+    form.addEventListener('click', function (e) {
+      var b = e.target.closest('.e-form__buttons__wrapper__button-next, .e-form__buttons__wrapper__button-previous');
+      if (!b) return;
+      e.preventDefault();
+      if (b.getAttribute('data-direction') === 'next') {
+        var fields = $all('input, select, textarea', steps[idx]);
+        for (var i = 0; i < fields.length; i++) { if (!fields[i].checkValidity()) { fields[i].reportValidity(); return; } }
+        idx = Math.min(idx + 1, steps.length - 1);
+      } else {
+        idx = Math.max(idx - 1, 0);
+      }
+      render();
+    });
+    render();
+    return { reset: function () { idx = 0; render(); } };
+  }
+
+  function initForms() {
+    // Clickable option cards that drive hidden radio buttons
+    document.addEventListener('click', function (e) {
+      var card = e.target.closest && e.target.closest('.step_first');
+      if (!card) return;
+      var form = card.closest('form');
+      var value = (card.getAttribute('data-value') || '').trim();
+      var group = card.closest('.elementor-field-group');
+      var radioGroup = group && group.previousElementSibling;
+      var radios = radioGroup ? $all('input[type="radio"]', radioGroup) : [];
+      if (!radios.length && form) radios = $all('input[type="radio"]', form);
+      radios.forEach(function (r) { if (r.value.trim() === value) { r.checked = true; r.dispatchEvent(new Event('change', { bubbles: true })); } });
+      var holder = card.parentElement;
+      if (holder) $all('.step_first', holder).forEach(function (c) { c.classList.toggle('active', c === card); });
+    });
+
+    $all('form.elementor-form').forEach(function (form) {
+      var stepper = buildSteps(form);
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        var data = { form: form.getAttribute('name') || form.id || 'form', page: location.href };
+        new FormData(form).forEach(function (v, k) {
+          var m = k.match(/^form_fields\[(.+)\]/);
+          var key = m ? m[1] : k;
+          if (/^(post_id|form_id|referer_title|queried_id|referrer)$/.test(key)) return;
+          data[key] = data[key] ? data[key] + ', ' + v : v;
+        });
+        var btn = form.querySelector('[type="submit"]');
+        if (btn) btn.disabled = true;
+        $all('.elementor-message', form).forEach(function (m) { m.remove(); });
+        fetch('/api/lead/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+          .then(function (r) { if (!r.ok) throw new Error('fail'); return r.json(); })
+          .then(function () {
+            form.insertAdjacentHTML('beforeend', '<div class="elementor-message elementor-message-success" role="alert">Your submission was successful.</div>');
+            form.reset();
+            if (stepper) stepper.reset();
+            $all('.step_first.active', form).forEach(function (c) { c.classList.remove('active'); });
+            if (window.dataLayer) window.dataLayer.push({ event: 'imkat_lead', form: data.form });
+          })
+          .catch(function () {
+            form.insertAdjacentHTML('beforeend', '<div class="elementor-message elementor-message-danger" role="alert">An error occurred. Please call (916) 347-5679.</div>');
+          })
+          .then(function () { if (btn) btn.disabled = false; });
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------ tabs & accordions */
+  function initTabs() {
+    // Nested tabs widget
+    $all('.e-n-tabs').forEach(function (tabs) {
+      var titles = $all(':scope > .e-n-tabs-heading > .e-n-tab-title, :scope .e-n-tabs-heading .e-n-tab-title', tabs);
+      var panes = $all(':scope > .e-n-tabs-content > .e-con', tabs);
+      titles.forEach(function (t, i) {
+        t.addEventListener('click', function (e) {
+          e.preventDefault();
+          titles.forEach(function (x, j) { x.setAttribute('aria-selected', j === i ? 'true' : 'false'); x.setAttribute('tabindex', j === i ? '0' : '-1'); });
+          var id = t.getAttribute('aria-controls');
+          panes.forEach(function (p, j) {
+            var on = id ? p.id === id : j === i;
+            p.classList.toggle('e-active', on);
+            if (on) p.removeAttribute('hidden'); else p.setAttribute('hidden', '');
+          });
+        });
+      });
+    });
+    // Classic tabs / accordion / toggle widgets
+    $all('.elementor-tabs, .elementor-accordion, .elementor-toggle').forEach(function (w) {
+      var isTabs = w.classList.contains('elementor-tabs');
+      var isToggle = w.classList.contains('elementor-toggle');
+      $all('.elementor-tab-title', w).forEach(function (t) {
+        t.addEventListener('click', function (e) {
+          e.preventDefault();
+          var tab = t.getAttribute('data-tab');
+          var content = $all('.elementor-tab-content[data-tab="' + tab + '"]', w)[0];
+          var active = t.classList.contains('elementor-active');
+          if (isTabs) {
+            $all('.elementor-tab-title', w).forEach(function (x) { x.classList.toggle('elementor-active', x.getAttribute('data-tab') === tab); x.setAttribute('aria-selected', x.getAttribute('data-tab') === tab); });
+            $all('.elementor-tab-content', w).forEach(function (c) { var on = c.getAttribute('data-tab') === tab; c.classList.toggle('elementor-active', on); c.style.display = on ? 'block' : 'none'; });
+            return;
+          }
+          if (!isToggle) {
+            $all('.elementor-tab-title', w).forEach(function (x) { if (x !== t) { x.classList.remove('elementor-active'); x.setAttribute('aria-expanded', 'false'); } });
+            $all('.elementor-tab-content', w).forEach(function (c) { if (c !== content) { c.classList.remove('elementor-active'); c.style.display = 'none'; } });
+          }
+          t.classList.toggle('elementor-active', !active);
+          t.setAttribute('aria-expanded', String(!active));
+          if (content) { content.classList.toggle('elementor-active', !active); content.style.display = active ? 'none' : 'block'; }
+        });
+      });
+    });
+    // Nested accordion: one open at a time when configured
+    $all('.e-n-accordion').forEach(function (acc) {
+      var settings = {};
+      var w = acc.closest('.elementor-widget-n-accordion');
+      try { settings = JSON.parse((w && w.getAttribute('data-settings')) || '{}'); } catch (e) {}
+      if (settings.max_items_expended !== 'one') return;
+      var items = $all(':scope > details', acc);
+      items.forEach(function (d) {
+        d.addEventListener('toggle', function () {
+          if (d.open) items.forEach(function (o) { if (o !== d) o.open = false; });
+        });
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------ counters */
+  function initCounters() {
+    var els = $all('.elementor-counter-number[data-to-value]');
+    if (!els.length) return;
+    var run = function (el) {
+      var to = parseFloat(el.getAttribute('data-to-value')) || 0;
+      var from = parseFloat(el.getAttribute('data-from-value')) || 0;
+      var delim = el.getAttribute('data-delimiter') || '';
+      var dur = parseInt(el.getAttribute('data-duration') || '1500', 10);
+      var start = null;
+      var fmt = function (n) { var s = String(Math.round(n)); return delim ? s.replace(/\B(?=(\d{3})+(?!\d))/g, delim) : s; };
+      var step = function (ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        el.textContent = fmt(from + (to - from) * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.textContent = el.getAttribute('data-to-value'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { run(en.target); io.unobserve(en.target); } });
+    }, { threshold: 0.3 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ------------------------------------------------------------------ nav menu toggle */
+  function initNavToggle() {
+    $all('.elementor-menu-toggle').forEach(function (t) {
+      t.addEventListener('click', function () {
+        var on = !t.classList.contains('elementor-active');
+        t.classList.toggle('elementor-active', on);
+        t.setAttribute('aria-expanded', String(on));
+        var dd = t.parentElement && t.parentElement.querySelector('.elementor-nav-menu--dropdown');
+        if (dd) dd.setAttribute('aria-hidden', String(!on));
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------ "six ways" section animation */
+  function initSixWays() {
+    var sec = document.querySelector('.imkat-six-ways');
+    if (!sec) return;
+    sec.classList.add('imkat-sw-ready');
+    var go = function () {
+      sec.classList.add('imkat-sw-in');
+      var anim = function (sel, fmt) {
+        var el = sec.querySelector(sel);
+        if (!el) return;
+        var start = null;
+        var step = function (ts) {
+          if (!start) start = ts;
+          var p = Math.min((ts - start) / 1150, 1);
+          el.textContent = fmt(1 - Math.pow(1 - p, 4));
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      };
+      anim('.elementor-element-5c74908f .elementor-heading-title', function (e) { return '$' + Math.round(2500 * e).toLocaleString('en-US'); });
+      anim('.elementor-element-232fd224 .elementor-heading-title', function (e) { return '+' + Math.round(25 * e) + '–' + Math.round(35 * e) + '%'; });
+      anim('.elementor-element-5f1d27ca .elementor-heading-title', function (e) { return Math.round(1200 * e).toLocaleString('en-US'); });
+    };
+    if (!('IntersectionObserver' in window)) return go();
+    var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { go(); io.disconnect(); } }, { threshold: 0.12 });
+    io.observe(sec);
+  }
+
+  /* ------------------------------------------------------------------ cost calculator */
+  function initCalculator() {
+    var root = document.querySelector('.adu_custom_slider') || document.getElementById('adu_size_val');
+    if (!root) return;
+    var BASE = { 328: 101305, 462: 115055, 500: 119100, 588: 128115, 692: 135820, 704: 137642, 736: 140925, 738: 153390, 748: 159560, 1035: 193980, 1183: 203750 };
+    var KEYS = Object.keys(BASE).map(Number);
+    var minSize = 300, maxSize = 1200, stepSize = 50, size = 600;
+    var setText = function (sel, v) { $all(sel).forEach(function (el) { el.textContent = v; }); };
+    var county = function () { var s = document.querySelector('.adu_county_check'); return s ? parseFloat(s.value) || 0 : 0; };
+    var price = function (sz, markup) {
+      var best = KEYS[0];
+      KEYS.forEach(function (k) { if (Math.abs(sz - k) < Math.abs(sz - best)) best = k; });
+      return Math.round(BASE[best] * 1.4 * (1 + markup / 100));
+    };
+    var update = function () {
+      var total = price(size, county());
+      setText('.adu_total_price_text, #total-price', total.toLocaleString());
+      setText('.adu_range_low_text, #range-low', Math.round(total * 0.92).toLocaleString());
+      setText('.adu_range_high_text, #range-high', Math.round(total * 1.08).toLocaleString());
+      setText('.adu_monthly_price_text, #monthly-price', Math.round(total * 0.007).toLocaleString());
+    };
+    var setSize = function (raw) {
+      var v = parseFloat(raw); if (isNaN(v)) v = 600;
+      v = Math.round((v - minSize) / stepSize) * stepSize + minSize;
+      size = Math.max(minSize, Math.min(maxSize, v));
+      setText('.adu_size_val_text, #adu_size_val', size);
+      var first = document.querySelector('.calculate_input_show p'); if (first) first.textContent = size;
+      var pct = ((size - minSize) / (maxSize - minSize)) * 100;
+      $all('.adu_slider_fill, #adu_slider_fill').forEach(function (el) { el.style.width = pct + '%'; });
+      $all('.adu_slider_thumb, #adu_slider_thumb').forEach(function (el) { el.style.left = pct + '%'; });
+      $all('.adu_pill').forEach(function (p) {
+        var ps = parseInt(p.getAttribute('data-size'), 10);
+        if (!ps) { var m = p.textContent.replace(/,/g, '').match(/(\d+)\s*SF/i); if (m) ps = parseInt(m[1], 10); }
+        p.classList.toggle('active', ps === size);
+      });
+      update();
+    };
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('.adu_btn_more, #more')) { e.preventDefault(); if (size < maxSize) setSize(size + stepSize); }
+      else if (e.target.closest('.adu_btn_less, #less')) { e.preventDefault(); if (size > minSize) setSize(size - stepSize); }
+      else {
+        var pill = e.target.closest('.adu_pill');
+        if (pill) {
+          e.preventDefault();
+          var ps = parseInt(pill.getAttribute('data-size'), 10);
+          if (!ps) { var m = pill.textContent.replace(/,/g, '').match(/(\d+)\s*SF/i); if (m) ps = parseInt(m[1], 10); }
+          if (ps) setSize(ps);
+        }
+      }
+    });
+    var slider = document.querySelector('.adu_custom_slider');
+    if (slider) {
+      var dragging = false;
+      var fromX = function (x) { var r = slider.getBoundingClientRect(); if (r.width <= 0) return; var p = Math.max(0, Math.min(1, (x - r.left) / r.width)); setSize(minSize + p * (maxSize - minSize)); };
+      slider.addEventListener('pointerdown', function (e) { dragging = true; slider.setPointerCapture && slider.setPointerCapture(e.pointerId); fromX(e.clientX); });
+      slider.addEventListener('pointermove', function (e) { if (dragging) fromX(e.clientX); });
+      slider.addEventListener('pointerup', function () { dragging = false; });
+      slider.addEventListener('pointercancel', function () { dragging = false; });
+    }
+    $all('.adu_county_check').forEach(function (s) { s.addEventListener('change', update); });
+    setSize(600);
+  }
+
+  /* ------------------------------------------------------------------ jQuery parts (model grids + sliders) */
+  function whenJQ(fn, tries) {
+    tries = tries || 0;
+    if (window.jQuery && window.jQuery.fn && window.jQuery.fn.slick) return fn(window.jQuery);
+    if (tries > 100) return;
+    setTimeout(function () { whenJQ(fn, tries + 1); }, 100);
+  }
+
+  function unlazy(html) {
+    return String(html)
+      .replace(/<img\b([^>]*?)\ssrc="data:[^"]*"([^>]*?)data-lazy-src=/g, '<img$1$2src=')
+      .replace(/data-lazy-src=/g, 'src=').replace(/data-lazy-srcset=/g, 'srcset=').replace(/data-lazy-sizes=/g, 'sizes=')
+      .replace(/https:\/\/imkatconstruction\.com(\/(?:models|[a-z0-9-]+-adu[a-z0-9-]*|[a-z0-9-]+)\/)/g, function (m, p) {
+        return (window.IMKAT_PATHS || []).indexOf(decodeURIComponent(p)) > -1 ? p : m;
+      });
+  }
+
+  function jqParts($) {
+    var MOBILE = 880;
+    var AJAX = null;
+    var loadAjaxMap = function () {
+      if (!AJAX) AJAX = fetch('/wp/ajax.json').then(function (r) { return r.json(); }).catch(function () { return {}; });
+      return AJAX;
+    };
+    // Answer the theme's WordPress AJAX calls from pre-captured responses
+    window.modelsAjax = { ajax_url: '/wp-ajax/', nonce: '' };
+    $.ajaxTransport('+*', function (opts) {
+      if (!opts.url || opts.url.indexOf('/wp-ajax/') === -1) return;
+      return {
+        send: function (headers, done) {
+          var p = {};
+          String(opts.data || '').split('&').forEach(function (kv) { var a = kv.split('='); if (a[0]) p[decodeURIComponent(a[0])] = decodeURIComponent((a[1] || '').replace(/\+/g, ' ')); });
+          var key = [p.action, p.bedroom || '', p.bathroom || '', p.sqft || '', p.category || '', p.count || ''].join('|');
+          loadAjaxMap().then(function (map) {
+            var body = map[key];
+            if (body == null) {
+              // fall back: same action ignoring count
+              var pref = key.slice(0, key.lastIndexOf('|') + 1);
+              Object.keys(map).some(function (k) { if (k.indexOf(pref) === 0) { body = map[k]; return true; } return false; });
+            }
+            done(200, 'success', { text: unlazy(body || '<p>No models found</p>') });
+          });
+        },
+        abort: function () {}
+      };
+    });
+    var slickBase = { slidesToShow: 1, slidesToScroll: 1, dots: true, arrows: false, infinite: false, adaptiveHeight: true, autoplay: true, autoplaySpeed: 3000, pauseOnHover: true, pauseOnFocus: true };
+    var mobileSlick = function ($el, opts) {
+      if (!$el.length) return;
+      if ($(window).width() <= MOBILE) { if (!$el.hasClass('slick-initialized') && $el.children().length) $el.slick($.extend({}, slickBase, opts || {})); }
+      else if ($el.hasClass('slick-initialized')) $el.slick('unslick');
+    };
+    var post = function (data) { return $.ajax({ url: window.modelsAjax.ajax_url, type: 'POST', dataType: 'html', data: data }); };
+
+    // Home / landing "models-wrapper" grids with bedroom tabs
+    $('.models-wrapper').not('[data-city-id]').each(function () {
+      var $w = $(this), $grid = $w.find('.models-grid').first(), $tabs = $w.find('#models-tabs li');
+      if (!$grid.length) return;
+      var count = $w.attr('data-count') || '12';
+      var load = function (bed) {
+        if ($grid.hasClass('slick-initialized')) $grid.slick('unslick');
+        post({ action: 'load_models', bedroom: bed || '', count: count }).done(function (html) { $grid.html(html); setTimeout(function () { mobileSlick($grid); }, 0); });
+      };
+      if ($grid.children('.model-card').length) mobileSlick($grid); else load($tabs.filter('.active').data('bedroom') || '');
+      $tabs.on('click', function (e) { e.preventDefault(); $tabs.removeClass('active'); $(this).addClass('active'); load($(this).data('bedroom')); });
+      $(window).on('resize orientationchange', function () { mobileSlick($grid); });
+    });
+
+    // "Our models" page grid with bedroom tabs + bathroom select
+    if ($('#our-models-grid').length) {
+      var $og = $('#our-models-grid');
+      var loadOur = function (bed) {
+        if ($og.hasClass('slick-initialized')) $og.slick('unslick');
+        post({ action: 'load_our_models', bedroom: bed || '', bathroom: $('#bathroom-select').val() || '' }).done(function (html) { $og.html(html); setTimeout(function () { mobileSlick($og, { autoplaySpeed: 5000 }); }, 250); });
+      };
+      loadOur($('#our-models-tabs li.active').data('bedroom') || '');
+      $(document).on('click', '#our-models-tabs li', function () { $('#our-models-tabs li').removeClass('active'); $(this).addClass('active'); loadOur($(this).data('bedroom') || ''); });
+      $(document).on('change', '#bathroom-select', function () { loadOur($('#our-models-tabs li.active').data('bedroom') || ''); });
+      $(window).on('resize orientationchange', function () { mobileSlick($og, { autoplaySpeed: 5000 }); });
+    }
+
+    // Models filtered by area + bath
+    if ($('#models-area-bath-grid').length) {
+      var loadAB = function () { post({ action: 'load_models_by_area_bath', bathroom: $('#models-bathroom-select').val() || '', sqft: $('#models-sqft-select').val() || '' }).done(function (html) { $('#models-area-bath-grid').html(html); }); };
+      $('#models-bathroom-select, #models-sqft-select').on('change', loadAB);
+      loadAB();
+    }
+    // 1/2/3-bedroom category pages
+    if ($('#models-area-bath-grid-category').length) {
+      var $cg = $('#models-area-bath-grid-category');
+      var loadCat = function () {
+        post({ action: 'load_models_by_area_bath_category', bathroom: $('#models-bathroom-select-category').val() || '', sqft: $('#models-sqft-select-category').val() || '', category: $('#models-area-bath-wrapper-category').data('category') || '' })
+          .done(function (html) { if ($cg.hasClass('slick-initialized')) $cg.slick('unslick'); $cg.empty().html(html); setTimeout(function () { mobileSlick($cg); }, 60); });
+      };
+      $('#models-bathroom-select-category, #models-sqft-select-category').on('change', loadCat);
+      $(window).on('resize orientationchange', function () { mobileSlick($cg); });
+      loadCat();
+    }
+
+    // Mobile sliders for projects + latest posts
+    var arrows = function (dir) {
+      var d = dir === 'prev' ? 'M14.0391 4.52018L1.06283 4.52015M4.87235 8.68685L0.705715 4.52015L4.87238 0.353516' : 'M0 4.52018L12.9762 4.52015M9.16671 8.68685L13.3333 4.52015L9.16668 0.353516';
+      return '<button type="button" class="slick-' + dir + ' custom-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="10" viewBox="0 0 15 10" fill="none"><path d="' + d + '" stroke="#0F0F0F"/></svg></button>';
+    };
+    var mobileSliders = function () {
+      mobileSlick($('.projects-wrapper'));
+      mobileSlick($('.latest-posts-except-current, .blog_slider'), { arrows: true, infinite: true, autoplaySpeed: 5000, prevArrow: arrows('prev'), nextArrow: arrows('next') });
+    };
+    mobileSliders();
+    $(window).on('resize', mobileSliders);
+
+    // Style slider (Classic / Spanish / Modern / Farmhouse)
+    var $style = $('.slick-style-slider');
+    if ($style.length) {
+      var $tabs = $('.style-tab'), $label = $('.active-style-name');
+      $style.slick({ slidesToShow: 1, slidesToScroll: 1, arrows: false, dots: false, speed: 500, adaptiveHeight: true, autoplay: true, autoplaySpeed: 5000, centerMode: true, centerPadding: '170px',
+        responsive: [{ breakpoint: 1200, settings: { centerPadding: '100px' } }, { breakpoint: 992, settings: { centerPadding: '60px' } }, { breakpoint: 768, settings: { centerMode: true, centerPadding: '25px' } }, { breakpoint: 376, settings: { centerMode: true, centerPadding: '10px' } }] });
+      $tabs.on('click', function () { $style.slick('slickGoTo', $(this).data('slide')); $label.text($(this).text().trim()); $tabs.removeClass('active'); $(this).addClass('active'); });
+      $style.on('afterChange', function (e, s, cur) { var $t = $tabs.filter('[data-slide="' + cur + '"]'); $tabs.removeClass('active'); $t.addClass('active'); $label.text($t.text().trim()); });
+    }
+
+    // Floor plan slider
+    var $fp = $('.models-floorplan-slider');
+    if ($fp.length) {
+      var arrow20 = function (dir) {
+        var d = dir === 'prev' ? 'M16.6667 9.99967L3.69043 9.99964M7.49994 14.1663L3.33331 9.99964L7.49998 5.83301' : 'M3.33331 9.99967L16.3095 9.99964M12.5 14.1663L16.6667 9.99964L12.5 5.83301';
+        return '<button type="button" class="slick-' + dir + ' custom-slick-arrow" aria-label="' + (dir === 'prev' ? 'Previous' : 'Next') + '"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="' + d + '" stroke="#0F0F0F"/></svg></button>';
+      };
+      var align = function () {
+        $fp.find('.slick-slide').removeClass('align-left align-right');
+        if (window.innerWidth <= 767) return;
+        var $c = $fp.find('.slick-current');
+        $c.prev('.slick-slide').addClass('align-right');
+        $c.next('.slick-slide').addClass('align-left');
+      };
+      $fp.on('init afterChange', align);
+      $fp.slick({ slidesToShow: 1, slidesToScroll: 1, arrows: true, dots: false, centerMode: true, infinite: true, centerPadding: '250px', speed: 1000, prevArrow: arrow20('prev'), nextArrow: arrow20('next'),
+        responsive: [{ breakpoint: 1024, settings: { centerPadding: '150px' } }, { breakpoint: 991, settings: { centerPadding: '100px' } }, { breakpoint: 767, settings: { centerMode: false, centerPadding: '0px' } }] });
+      $(window).on('resize', align);
+    }
+
+    // Project galleries
+    $('.project-gallery').each(function () {
+      var $g = $(this), $main = $g.find('.project-slider-main'), $th = $g.find('.project-slider-thumbs');
+      if ($main.length && $th.length) {
+        $main.slick({ slidesToShow: 1, slidesToScroll: 1, arrows: true, fade: true, adaptiveHeight: true, asNavFor: $th });
+        $th.slick({ slidesToShow: 4, slidesToScroll: 1, asNavFor: $main, dots: true, focusOnSelect: true, arrows: false, infinite: true });
+      }
+    });
+    $('.project-gallery.slick-slider').not('.slick-initialized').slick({ slidesToShow: 1, slidesToScroll: 1, arrows: false, dots: false, infinite: true, autoplay: true, autoplaySpeed: 4000, adaptiveHeight: true, centerMode: true, centerPadding: '148px',
+      responsive: [{ breakpoint: 1025, settings: { centerPadding: '100px' } }, { breakpoint: 768, settings: { centerPadding: '12px' } }] });
+  }
+
+  /* ------------------------------------------------------------------ swiper carousels (Elementor carousel widgets) */
+  function initSwipers() {
+    var els = $all('.elementor-widget-n-carousel .swiper, .elementor-widget-image-carousel .swiper, .elementor-widget-testimonial-carousel .swiper, .elementor-widget-loop-carousel .swiper');
+    if (!els.length) return;
+    var go = function () {
+      els.forEach(function (el) {
+        if (el.swiper) return;
+        var w = el.closest('[data-settings]');
+        var s = {};
+        try { s = JSON.parse((w && w.getAttribute('data-settings')) || '{}'); } catch (e) {}
+        var n = function (v, d) { var x = parseFloat(v); return isNaN(x) ? d : x; };
+        var gap = s.image_spacing_custom && s.image_spacing_custom.size != null ? s.image_spacing_custom.size : 20;
+        new window.Swiper(el, {
+          slidesPerView: n(s.slides_to_show_mobile, 1), spaceBetween: n(gap, 20), loop: s.infinite === 'yes',
+          speed: n(s.speed, 500), autoplay: s.autoplay === 'yes' ? { delay: n(s.autoplay_speed, 5000), pauseOnMouseEnter: s.pause_on_hover === 'yes' } : false,
+          pagination: { el: w.querySelector('.swiper-pagination'), clickable: true },
+          navigation: { nextEl: w.querySelector('.elementor-swiper-button-next'), prevEl: w.querySelector('.elementor-swiper-button-prev') },
+          breakpoints: { 768: { slidesPerView: n(s.slides_to_show_tablet, n(s.slides_to_show, 2)) }, 1025: { slidesPerView: n(s.slides_to_show, 3) } }
+        });
+      });
+    };
+    if (window.Swiper) return go();
+    var sc = document.createElement('script');
+    sc.src = 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js';
+    sc.onload = go;
+    document.head.appendChild(sc);
+  }
+
+  /* ------------------------------------------------------------------ boot */
+  ready(function () {
+    var page = document.querySelector('[data-body-class]');
+    if (page) page.getAttribute('data-body-class').split(/\s+/).forEach(function (c) { if (c) document.body.classList.add(c); });
+    try { initHeader(); } catch (e) { console.error(e); }
+    try { initPopups(); } catch (e) { console.error(e); }
+    try { initForms(); } catch (e) { console.error(e); }
+    try { initTabs(); } catch (e) { console.error(e); }
+    try { initCounters(); } catch (e) { console.error(e); }
+    try { initNavToggle(); } catch (e) { console.error(e); }
+    try { initSixWays(); } catch (e) { console.error(e); }
+    try { initCalculator(); } catch (e) { console.error(e); }
+    try { initSwipers(); } catch (e) { console.error(e); }
+    whenJQ(function ($) { try { jqParts($); } catch (e) { console.error(e); } });
+  });
+})();
