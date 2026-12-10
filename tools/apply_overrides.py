@@ -24,4 +24,30 @@ for page_id in sorted(os.listdir(root)) if os.path.isdir(root) else []:
         target.replace_with(new)
         done.append(f"{page_id}/{data_id}")
     open(fpath, "w").write(str(soup))
+# Global: replace every "Homeowners Love Building With IMKAT" testimonials section with the reviews wall
+reviews_file = os.path.join(root, "_global", "reviews.html")
+if os.path.exists(reviews_file):
+    reviews_html = open(reviews_file).read()
+    html_dir = os.path.join(REPO, "content", "wp", "html")
+    for name in sorted(os.listdir(html_dir)):
+        fpath = os.path.join(html_dir, name)
+        raw = open(fpath).read()
+        if "Homeowners Love Building With IMKAT" not in raw:
+            continue
+        soup = BeautifulSoup(raw, "html.parser")
+        page_root = soup.find(attrs={"data-elementor-type": True})
+        changed = False
+        for h in soup.find_all(["h2", "h3"]):
+            if "Homeowners Love Building With IMKAT" not in h.get_text(" ", strip=True):
+                continue
+            # climb to the top-level section of the page
+            node = h
+            while node.parent is not None and node.parent is not page_root:
+                node = node.parent
+            if node.parent is page_root:
+                node.replace_with(BeautifulSoup(reviews_html, "html.parser"))
+                changed = True
+        if changed:
+            open(fpath, "w").write(str(soup))
+            done.append("reviews:" + name)
 print(json.dumps({"applied": done}))
