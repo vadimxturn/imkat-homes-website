@@ -1,0 +1,13 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // Keep WordPress-style URLs (/about-us/) so existing rankings and links carry over
+  trailingSlash: true,
+  images: { unoptimized: true },
+  async redirects() {
+    return [
+      { source: '/sitemap_index.xml/', destination: '/sitemap.xml', permanent: true },
+    ];
+  },
+};
+
+export default nextConfig;

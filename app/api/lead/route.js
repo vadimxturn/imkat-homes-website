@@ -1,0 +1,35 @@
+// Receives every form on the site and forwards it to GoHighLevel (or any webhook).
+// Set LEAD_WEBHOOK_URL in Vercel → Project → Settings → Environment Variables.
+export async function POST(req) {
+  let body;
+  try {
+    body = await req.json();
+  } catch {
+    return Response.json({ ok: false, error: 'Invalid JSON' }, { status: 400 });
+  }
+
+  const lead = {
+    ...body,
+    source: 'imkat-nextjs',
+    submitted_at: new Date().toISOString(),
+    ip: req.headers.get('x-forwarded-for') || '',
+    user_agent: req.headers.get('user-agent') || '',
+  };
+
+  const url = process.env.LEAD_WEBHOOK_URL;
+  if (!url) {
+    console.warn('LEAD_WEBHOOK_URL not set; lead not forwarded', lead);
+    return Response.json({ ok: true, forwarded: false });
+  }
+
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(lead),
+  });
+  if (!res.ok) {
+    console.error('Webhook failed', res.status);
+    return Response.json({ ok: false }, { status: 502 });
+  }
+  return Response.json({ ok: true, forwarded: true });
+}
