@@ -616,6 +616,57 @@
     document.head.appendChild(sc);
   }
 
+  /* ------------------------------------------------------------------ inline widget scripts */
+  // Scripts that lived inside Elementor HTML widgets are shipped inert and run here, in order,
+  // with DOMContentLoaded / load listeners fired immediately (the page is already loaded).
+  function runInlineScripts() {
+    var docAdd = document.addEventListener, winAdd = window.addEventListener;
+    document.addEventListener = function (type, fn, opts) {
+      if (type === 'DOMContentLoaded') { try { fn.call(document, new Event('DOMContentLoaded')); } catch (e) { console.error(e); } return; }
+      return docAdd.call(document, type, fn, opts);
+    };
+    window.addEventListener = function (type, fn, opts) {
+      if (type === 'load' && document.readyState === 'complete') { try { fn.call(window, new Event('load')); } catch (e) { console.error(e); } return; }
+      return winAdd.call(window, type, fn, opts);
+    };
+    try {
+      $all('script[type="text/imkat-inline"]').forEach(function (old) {
+        var s = document.createElement('script');
+        s.text = old.textContent;
+        old.parentNode.replaceChild(s, old);
+      });
+    } finally {
+      document.addEventListener = docAdd;
+      window.addEventListener = winAdd;
+    }
+  }
+
+  /* ------------------------------------------------------------------ blog filter */
+  function initBlogFilter() {
+    var buttons = $all('#post-filters button');
+    var results = document.getElementById('post-results');
+    if (!buttons.length || !results) return;
+    var overlay = document.getElementById('post-overlay-loader');
+    var data = null;
+    var load = function (term) {
+      if (overlay) overlay.style.display = 'flex';
+      (data || (data = fetch('/wp/blog.json').then(function (r) { return r.json(); })))
+        .then(function (map) { results.innerHTML = unlazy(map[term] || map.all || ''); })
+        .catch(function () {})
+        .then(function () { if (overlay) overlay.style.display = 'none'; });
+    };
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        buttons.forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        load(b.getAttribute('data-term'));
+      });
+    });
+    var first = document.querySelector('#post-filters button[data-term="all"]') || buttons[0];
+    first.classList.add('active');
+    load(first.getAttribute('data-term'));
+  }
+
   /* ------------------------------------------------------------------ boot */
   ready(function () {
     var page = document.querySelector('[data-body-class]');
@@ -629,6 +680,10 @@
     try { initSixWays(); } catch (e) { console.error(e); }
     try { initCalculator(); } catch (e) { console.error(e); }
     try { initSwipers(); } catch (e) { console.error(e); }
-    whenJQ(function ($) { try { jqParts($); } catch (e) { console.error(e); } });
+    try { initBlogFilter(); } catch (e) { console.error(e); }
+    whenJQ(function ($) {
+      try { jqParts($); } catch (e) { console.error(e); }
+      try { runInlineScripts(); } catch (e) { console.error(e); }
+    });
   });
 })();
