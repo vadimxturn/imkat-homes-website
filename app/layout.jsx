@@ -31,6 +31,7 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://imkat-media.s3.amazonaws.com" />
         <link rel="stylesheet" href="/wp/css/global.css" />
         <link rel="stylesheet" href="/wp/css/fixes.css" />
+        <link rel="stylesheet" href="/wp/css/custom.css" />
       </head>
       <body className={BASE_BODY_CLASS}>
         <a className="skip-link screen-reader-text" href="#content">Skip to content</a>
