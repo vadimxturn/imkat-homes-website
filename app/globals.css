@@ -154,12 +154,15 @@ p a, li a { color: var(--brown); text-decoration: underline; }
 /* ---------- FAQ ---------- */
 .faq { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start; }
 .faq-intro { position: sticky; top: 140px; }
+.faq-full { grid-template-columns: 1fr; max-width: 900px; }
 .faq-list details { border-bottom: 1px solid var(--line); padding: 4px 0; }
 .faq-list summary { cursor: pointer; list-style: none; font-weight: 600; font-size: 17px; color: var(--black); padding: 18px 40px 18px 0; position: relative; }
 .faq-list summary::-webkit-details-marker { display: none; }
 .faq-list summary::after { content: '+'; position: absolute; right: 4px; top: 12px; font-size: 26px; font-weight: 300; color: var(--gold-dark); }
 .faq-list details[open] summary::after { content: '−'; }
 .faq-a { padding: 0 0 18px; color: var(--brown); }
+.faq-group { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-dark); margin: 36px 0 4px; }
+.faq-group:first-child { margin-top: 0; }
 
 /* ---------- forms ---------- */
 .form-card { background: #fff; border-radius: var(--radius); padding: 32px; box-shadow: 0 20px 48px rgba(15, 15, 15, .08); }

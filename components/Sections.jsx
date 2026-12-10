@@ -105,18 +105,26 @@ function Card({ blocks }) {
 
 function Faq({ blocks }) {
   const qi = blocks.findIndex((b) => (b[0] === 't' || /^h[3-5]$/.test(b[0])) && /\?$/.test(b[1]));
-  const intro = blocks.slice(0, qi);
+  let intro = blocks.slice(0, qi);
   const items = [];
+  // A bare category heading before the first question is a group label, not an intro
+  if (intro.length && intro.every((b) => /^h[2-4]$/.test(b[0]))) {
+    intro.forEach((b) => items.push({ group: b[1] }));
+    intro = [];
+  }
   for (let i = qi; i < blocks.length; i++) {
     const b = blocks[i];
     if ((b[0] === 't' || /^h[3-5]$/.test(b[0])) && /\?$/.test(b[1])) items.push({ q: b[1], a: [] });
-    else items[items.length - 1].a.push(b[0] === 't' ? ['p', b[1]] : b);
+    else if (b[0] === 'h2') items.push({ group: b[1] });
+    else if (items.length && !items[items.length - 1].group) items[items.length - 1].a.push(b[0] === 't' ? ['p', b[1]] : b);
   }
   return (
-    <div className="container faq">
-      <div className="faq-intro"><Flow blocks={intro} /></div>
+    <div className={'container faq' + (intro.length ? '' : ' faq-full')}>
+      {intro.length > 0 && <div className="faq-intro"><Flow blocks={intro} /></div>}
       <div className="faq-list">
-        {items.map((it, k) => (
+        {items.map((it, k) => it.group ? (
+          <h3 key={k} className="faq-group">{it.group}</h3>
+        ) : (
           <details key={k} open={k === 0}>
             <summary>{it.q}</summary>
             <div className="faq-a"><Flow blocks={it.a} eyebrowFirst={false} /></div>
@@ -141,6 +149,20 @@ export function Section({ blocks, index, path }) {
   const hasFaq = blocks.some((b) => /^h2$/.test(b[0]) && /Frequently\s*Asked/i.test(b[1])) ||
     blocks.filter((b) => b[0] === 't' && /\?$/.test(b[1])).length >= 3;
   const tone = index % 2 === 0 ? 'tone-light' : 'tone-cream';
+
+  if (index === 0 && blocks.length > 14) {
+    // Long first section (e.g. FAQ page): hero = everything before the first h2 that follows the h1
+    const h1 = blocks.findIndex((b) => b[0] === 'h1');
+    const cut = blocks.findIndex((b, i) => i > h1 && b[0] === 'h2');
+    if (h1 >= 0 && cut > h1) {
+      return (
+        <>
+          <Section blocks={blocks.slice(0, cut)} index={0} path={path} />
+          <Section blocks={blocks.slice(cut)} index={1} path={path} />
+        </>
+      );
+    }
+  }
 
   if (index === 0) {
     const hero = blocks.find((b) => b[0] === 'img' && !/icon|logo|svg/i.test(b[1]));
