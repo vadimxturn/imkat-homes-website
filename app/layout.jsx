@@ -34,9 +34,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className={BASE_BODY_CLASS}>
         <a className="skip-link screen-reader-text" href="#content">Skip to content</a>
-        <div dangerouslySetInnerHTML={{ __html: shell.header }} />
-        <main id="content">{children}</main>
-        <div dangerouslySetInnerHTML={{ __html: shell.footer }} />
+        {children}
         <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: popupsHtml }} />
         <script dangerouslySetInnerHTML={{ __html: `window.IMKAT_PATHS=${JSON.stringify(allPaths())};` }} />
         <Script src="https://code.jquery.com/jquery-3.7.1.min.js" strategy="afterInteractive" />
