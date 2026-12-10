@@ -186,6 +186,20 @@ export function Section({ blocks, index, path }) {
   const imgs = blocks.filter((b) => b[0] === 'img');
   const textBlocks = blocks.filter((b) => b[0] !== 'img');
   if (imgs.length && !textBlocks.some((b) => /^h|p$/.test(b[0]))) {
+    // Labelled style gallery (e.g. Classic / Spanish / Modern / Farmhouse): show label under each image
+    const alts = new Set(imgs.map((b) => (b[2] || '').trim()).filter(Boolean));
+    const labelled = textBlocks.length > 0 && textBlocks.every((b) => b[0] === 't' && alts.has(b[1].trim()));
+    if (labelled) {
+      return (
+        <section className={'section ' + tone}>
+          <div className="container grid gallery">
+            {imgs.map((b, k) => (
+              <figure key={k}><img src={b[1]} alt={b[2] || ''} loading="lazy" /><figcaption>{b[2]}</figcaption></figure>
+            ))}
+          </div>
+        </section>
+      );
+    }
     return (
       <section className={'section ' + tone}>
         <div className="container">
