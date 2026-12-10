@@ -285,11 +285,13 @@ input[type='range'] { width: 100%; accent-color: var(--gold); margin-top: 16px; 
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(255, 255, 255, .1); padding-top: 20px; padding-bottom: 28px; font-size: 13px; }
 
 /* ---------- responsive ---------- */
-@media (max-width: 1360px) {
-  .nav-link { padding: 10px 7px; font-size: 13.5px; }
-  .mainbar-inner { gap: 16px; }
+@media (max-width: 1480px) {
+  .nav-link { padding: 10px 6px; font-size: 13.5px; }
+  .nav { gap: 0; min-width: 0; }
+  .mainbar-inner { gap: 14px; }
+  .header-cta { padding: 10px 16px; font-size: 13.5px; }
 }
-@media (max-width: 1180px) {
+@media (max-width: 1240px) {
   .nav, .header-cta { display: none; }
   .burger { display: block; }
   .topbar { display: none; }
