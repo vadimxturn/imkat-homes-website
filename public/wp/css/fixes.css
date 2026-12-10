@@ -1,6 +1,5 @@
 /* Small additions needed once Elementor's own JavaScript is gone */
 html.imkat-popup-open, html.imkat-popup-open body { overflow: hidden; }
-.elementor-popup-modal { background-color: rgba(0, 0, 0, .6); }
 .elementor-popup-modal .dialog-widget-content { animation: imkatZoomIn .3s ease; }
 @keyframes imkatZoomIn { from { opacity: 0; transform: scale3d(.3, .3, .3); } to { opacity: 1; transform: none; } }
 .e-form__indicators__indicator__icon img { width: 20px; height: 20px; }
@@ -13,3 +12,12 @@ html.imkat-popup-open, html.imkat-popup-open body { overflow: hidden; }
 .not-found { padding: 160px 20px 120px; text-align: center; font-family: Montserrat, sans-serif; }
 .not-found a { display: inline-block; margin-top: 16px; background: #d7b285; color: #0f0f0f; padding: 12px 24px; border-radius: 999px; }
 @media (prefers-reduced-motion: reduce) { .elementor-popup-modal .dialog-widget-content { animation: none; } }
+
+/* Elementor dialog base (normally loaded on demand by Elementor JS: conditionals/dialog.min.css) */
+.dialog-widget-content{background-color:var(--e-a-bg-default);border-radius:3px;box-shadow:2px 8px 23px 3px rgba(0,0,0,.2);overflow:hidden;position:absolute}
+.dialog-message{box-sizing:border-box;line-height:1.5}
+.dialog-close-button{color:var(--e-a-color-txt);cursor:pointer;font-size:15px;inset-inline-end:15px;line-height:1;margin-block-start:15px;position:absolute;transition:var(--e-a-transition-hover)}
+.dialog-close-button:hover{color:var(--e-a-color-txt-hover)}
+.dialog-type-lightbox{background-color:rgba(0,0,0,.8);bottom:0;height:100%;left:0;position:fixed;-webkit-user-select:none;-moz-user-select:none;user-select:none;width:100%;z-index:9999}
+/* Elementor reveals the popup document with JS; do it with CSS instead */
+.elementor-popup-modal [data-elementor-type=popup]:not(.elementor-edit-area){display:block}
