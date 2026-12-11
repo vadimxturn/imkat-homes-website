@@ -57,7 +57,8 @@ def rebuild(mega):
         out.append(f'<a class="imk-mega__item" href="{e(href_of(c))}">')
         out.append(f'<img class="imk-mega__thumb" src="{e(img.get("src"))}" alt="" loading="lazy" decoding="async">' if img else '<span class="imk-mega__thumb"></span>')
         out.append('<span class="imk-mega__item-body">')
-        out.append(f'<span class="imk-mega__item-title">{e(txt(c.find(re.compile("^h[1-6]$"))))}{" <em>New</em>" if badge else ""}{ARROW}</span>')
+        title = re.sub(r"\s*/\s*Open Houses?$", "", txt(c.find(re.compile("^h[1-6]$"))))  # "Events / Open Houses" -> "Events"
+        out.append(f'<span class="imk-mega__item-title">{e(title)}{" <em>New</em>" if badge else ""}{ARROW}</span>')
         if texts:
             out.append(f'<span class="imk-mega__item-text">{e(texts[0])}</span>')
         out.append("</span></a>")
