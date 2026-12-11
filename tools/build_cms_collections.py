@@ -92,12 +92,14 @@ for site, (fn, prefix) in SITES.items():
     by_id(s, EV["hero"]).clear(); by_id(s, EV["hero"]).append("{{HERO}}")
     set_text(by_id(s, EV["title"]), "{{TITLE}}")
     by_id(s, EV["intro"]).clear(); by_id(s, EV["intro"]).append("{{INTRO}}")
-    for key, mk in (("loc", "{{LOCATION}}"), ("start", "{{START}}"), ("end", "- {{END}}"), ("date", "{{DATE}}")):
+    for key, mk in (("loc", "{{LOCATION}}"), ("start", "{{START}}"), ("end", "{{END}}"), ("date", "{{DATE}}")):
         for i in EV[key]:
             if by_id(s, i):
                 set_text(by_id(s, i).find(class_="elementor-icon-box-title"), mk)
     if by_id(s, EV["map"]):
         by_id(s, EV["map"]).clear(); by_id(s, EV["map"]).append("{{MAP}}")
+    for inp in s.select('input[name="form_fields[posttitle]"], input[name="referer_title"]'):
+        inp["value"] = "{{TITLE}}"
     html = re.sub(r"\bpostid-\d+\b", "postid-0", str(s))
     tpl = meta_common(meta)
     tpl.update(bodyClass=re.sub(r"postid-\d+", "postid-0", meta["bodyClass"]), html=html, referencePath=ref)
