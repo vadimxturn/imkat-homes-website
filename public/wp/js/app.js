@@ -285,6 +285,19 @@
         var el = e.target;
         io.unobserve(el);
         el.classList.add('is-in');
+        // safety net: anything in the same section the observer can't see (clipped, hover layers) follows shortly
+        var sec = el;
+        while (sec.parentElement && sec.parentElement !== root) sec = sec.parentElement;
+        if (!sec.__imkSweep) {
+          sec.__imkSweep = true;
+          setTimeout(function () {
+            Array.prototype.forEach.call(sec.querySelectorAll('.imk-rv:not(.is-in)'), function (x) {
+              var r = x.getBoundingClientRect();
+              if (r.bottom > 0 && r.top < window.innerHeight * 1.2) { io.unobserve(x); x.classList.add('is-in'); setTimeout(function () { x.classList.remove('imk-rv', 'imk-rv--card', 'is-in'); }, 1200); }
+            });
+            sec.__imkSweep = false;
+          }, 1500);
+        }
         var d = parseInt(el.style.getPropertyValue('--d'), 10) || 0;
         // hand the element back to its normal hover/slider styles once it has arrived
         setTimeout(function () { el.classList.remove('imk-rv', 'imk-rv--card', 'is-in'); el.style.removeProperty('--d'); }, 1100 + d);
