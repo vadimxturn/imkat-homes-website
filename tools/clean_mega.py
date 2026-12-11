@@ -41,7 +41,7 @@ def rebuild(mega):
         if body:
             out.append(f'<span class="imk-mega__hero-text">{e(body)}</span>')
         out.append(f'<span class="imk-mega__btn">{e(txt(btn))}</span></span></a>')
-    out.append('<div class="imk-mega__list">')
+    out.append(f'<div class="imk-mega__list{" imk-mega__list--cards" if len(cards) <= 4 else ""}" style="--n:{max(1, min(len(cards), 4))}">')
     for c in cards:
         img = c.find("img")
         texts = [t for t in (txt(x) for x in c.select(".elementor-widget-text-editor")) if t and t.lower() != "new"]
