@@ -24,8 +24,10 @@ async function siteId(payload, slug) {
 
 export async function POST(req) {
   const payload = await getPayload({ config });
-  const { user } = await payload.auth({ headers: req.headers });
-  if (!user || user.role !== 'admin') return Response.json({ error: 'Log in to /admin as an admin first' }, { status: 401 });
+  // allowed for a logged-in admin, or with the server's own secret (one-time setup before any login exists)
+  const keyOk = Boolean(process.env.PAYLOAD_SECRET) && req.headers.get('x-import-key') === process.env.PAYLOAD_SECRET;
+  const { user } = keyOk ? { user: null } : await payload.auth({ headers: req.headers });
+  if (!keyOk && (!user || user.role !== 'admin')) return Response.json({ error: 'Log in to /admin as an admin first' }, { status: 401 });
 
   const url = new URL(req.url);
   const site = url.searchParams.get('site') || 'main';
