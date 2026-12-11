@@ -447,8 +447,11 @@
     return String(html)
       .replace(/<img\b([^>]*?)\ssrc="data:[^"]*"([^>]*?)data-lazy-src=/g, '<img$1$2src=')
       .replace(/data-lazy-src=/g, 'src=').replace(/data-lazy-srcset=/g, 'srcset=').replace(/data-lazy-sizes=/g, 'sizes=')
-      .replace(/https:\/\/imkatconstruction\.com(\/(?:models|[a-z0-9-]+-adu[a-z0-9-]*|[a-z0-9-]+)\/)/g, function (m, p) {
-        return (window.IMKAT_PATHS || []).indexOf(decodeURIComponent(p)) > -1 ? p : m;
+      .replace(/https:\/\/imkatconstruction\.com(\/[^"'\s?#]*)/g, function (m, p) {
+        var clean = p;
+        try { clean = decodeURIComponent(p); } catch (e) {}
+        if (clean.slice(-1) !== '/') clean += '/';
+        return (window.IMKAT_PATHS || []).indexOf(clean) > -1 ? p : m;
       });
   }
 
@@ -667,6 +670,18 @@
     load(first.getAttribute('data-term'));
   }
 
+  /* ------------------------------------------------------------------ review wall loop */
+  function initReviewLoops() {
+    $all('.imk-rev__track[data-loop]').forEach(function (track) {
+      Array.prototype.slice.call(track.children).forEach(function (card) {
+        var c = card.cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        $all('a', c).forEach(function (a) { a.setAttribute('tabindex', '-1'); });
+        track.appendChild(c);
+      });
+    });
+  }
+
   /* ------------------------------------------------------------------ boot */
   ready(function () {
     var page = document.querySelector('[data-body-class]');
@@ -681,6 +696,7 @@
     try { initCalculator(); } catch (e) { console.error(e); }
     try { initSwipers(); } catch (e) { console.error(e); }
     try { initBlogFilter(); } catch (e) { console.error(e); }
+    try { initReviewLoops(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }

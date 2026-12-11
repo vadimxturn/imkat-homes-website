@@ -28,8 +28,8 @@ def card(r, i, hidden=False):
     tab = ' tabindex="-1"' if hidden else ""
     return (
         f'<article class="imk-rev__card"{aria}>'
-        f'<header class="imk-rev__head">{avatar}<span class="imk-rev__who"><strong>{name}</strong><small>{html.escape(r["d"])}</small></span>{G_ICON}</header>'
-        f'<div class="imk-rev__stars" role="img" aria-label="Rated 5 out of 5">{STAR * 5}</div>'
+        f'<header class="imk-rev__head">{avatar}<span class="imk-rev__who"><strong>{name}</strong><small>{html.escape(r["d"])}</small></span><span class="imk-rev__gi" role="img" aria-label="Google review"></span></header>'
+        f'<div class="imk-rev__stars" role="img" aria-label="Rated 5 out of 5"></div>'
         f'<p class="imk-rev__text">{html.escape(r["t"])}</p>'
         f'<a class="imk-rev__more" href="{url}" target="_blank" rel="noopener"{tab}>Read more<span class="screen-reader-text"> of {name}’s review on Google</span></a>'
         f'</article>'
@@ -43,8 +43,8 @@ rows = [reviews[:half], reviews[half:]]
 
 def row(items, offset, direction):
     base = "".join(card(r, offset + i) for i, r in enumerate(items))
-    dup = "".join(card(r, offset + i, hidden=True) for i, r in enumerate(items))
-    return f'<div class="imk-rev__row imk-rev__row--{direction}"><div class="imk-rev__track">{base}{dup}</div></div>'
+    # the second copy needed for a seamless loop is cloned in the browser (app.js)
+    return f'<div class="imk-rev__row imk-rev__row--{direction}"><div class="imk-rev__track" data-loop>{base}</div></div>'
 
 
 out = f'''<section class="imk-rev" aria-labelledby="imk-rev-title">
