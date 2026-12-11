@@ -588,3 +588,10 @@
 .elementor-element-042de85 .elementor-button:hover, .elementor-element-4676a4c .elementor-button:hover, .elementor-element-929be67 .elementor-button:hover, .elementor-element-a6bfef5 .elementor-button:hover, .elementor-element-c661eba .elementor-button:hover { background: #2A2A2A !important; }
 .elementor-element-042de85 .elementor-button-icon, .elementor-element-4676a4c .elementor-button-icon, .elementor-element-929be67 .elementor-button-icon, .elementor-element-a6bfef5 .elementor-button-icon, .elementor-element-c661eba .elementor-button-icon { display: none !important; }
 .elementor-element-746ccd8, .elementor-element-1d207ac, .elementor-element-b650b77, .elementor-element-392a496, .elementor-element-5bb457f { display: none !important; }
+@media (min-width: 1025px) {
+  /* photos always fill their box, all corners rounded */
+  .imk-mega img.imk-mega__thumb, .imk-mega img.imk-mega__hero-img { object-fit: cover !important; max-width: none !important; }
+  .imk-mega img.imk-mega__thumb { border-radius: 12px !important; }
+  .imk-mega__list--cards .imk-mega__item > img.imk-mega__thumb { flex: 1 1 0 !important; height: 0 !important; min-height: 0 !important; width: 100% !important; }
+  .imk-mega__list:not(.imk-mega__list--cards) img.imk-mega__thumb { width: 64px !important; height: 64px !important; border-radius: 10px !important; }
+}
