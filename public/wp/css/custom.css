@@ -249,3 +249,13 @@
 /* "Get an Estimate" buttons (open the estimate form) show text only, no money-bag icon */
 .elementor-button[href*="eyJpZCI6IjY1MzEi"] .elementor-button-icon { display: none !important; }
 .elementor-button[href*="eyJpZCI6IjY1MzEi"] .elementor-button-content-wrapper { gap: 0 !important; }
+
+/* Sticky header: once the page scrolls, give the transparent header a dark glass backdrop
+   so the white logo and menu stay readable over light sections */
+.she-header-yes.elementor-sticky--effects {
+  background-color: rgba(15, 15, 15, 0.82) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  transition: background-color .25s ease;
+}
