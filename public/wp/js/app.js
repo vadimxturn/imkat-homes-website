@@ -235,6 +235,80 @@
     io.observe(slot);
   }
 
+
+  /* ------------------------------------------------------------------ home page motion (reveal on scroll, hero intro) */
+  function initHomeMotion() {
+    var main = document.querySelector('main.wp-page');
+    if (!main || !/(^|\s)home(\s|$)/.test(main.getAttribute('data-body-class') || '')) return;
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var root = main.querySelector('[data-elementor-type]') || main;
+    var hero = root.firstElementChild;
+    document.documentElement.classList.add('imk-motion');
+
+    // hero: background eases in, headline rises word by word
+    if (hero) hero.classList.add('imk-hero-in');
+    var h1 = hero && hero.querySelector('h1');
+    if (h1 && !h1.children.length) {
+      var words = h1.textContent.trim().split(/\s+/);
+      h1.setAttribute('aria-label', h1.textContent.trim());
+      h1.innerHTML = words.map(function (w, i) {
+        return '<span class="imk-w" aria-hidden="true"><span style="animation-delay:' + (150 + i * 60) + 'ms">' + w + '</span></span>';
+      }).join(' ');
+    }
+
+    var sel = [
+      '.elementor-widget-heading', '.elementor-widget-text-editor', '.elementor-widget-button', '.elementor-widget-icon-box',
+      '.elementor-widget-image', '.elementor-widget-icon-list', '.imk-intro__copy > *', '.imk-intro__photo',
+      '.model-card', '.project-item', '.imk-faq__head > *', '.imk-faq__item', '.imk-oh__inner > *', '.imk-int__inner > *',
+      '.imk-calc', '.imk-rev > *', '.imk-tile', '.e-n-tabs-heading', '.post-card', '.blog-card'
+    ].join(',');
+    var els = [];
+    Array.prototype.forEach.call(root.querySelectorAll(sel), function (el) {
+      if (el.querySelector('h1') || el.closest('.imk-w')) return;
+      var p = el.parentElement;
+      while (p && p !== root) { if (p.classList.contains('imk-rv')) return; p = p.parentElement; }
+      el.classList.add('imk-rv');
+      if (el.matches('.model-card, .project-item, .imk-intro__photo, .elementor-widget-image')) el.classList.add('imk-rv--card');
+      els.push(el);
+    });
+    // stagger siblings that enter together
+    var groups = new Map();
+    els.forEach(function (el) {
+      var key = el.parentElement;
+      var n = groups.get(key) || 0;
+      groups.set(key, n + 1);
+      el.style.setProperty('--d', Math.min(n, 6) * 90 + 'ms');
+    });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target;
+        io.unobserve(el);
+        el.classList.add('is-in');
+        var d = parseInt(el.style.getPropertyValue('--d'), 10) || 0;
+        // hand the element back to its normal hover/slider styles once it has arrived
+        setTimeout(function () { el.classList.remove('imk-rv', 'imk-rv--card', 'is-in'); el.style.removeProperty('--d'); }, 1100 + d);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function (el) { io.observe(el); });
+
+    // gentle parallax on the intro photo stack
+    var photos = root.querySelectorAll('.imk-intro__photo');
+    if (photos.length && window.innerWidth > 900) {
+      var tick = false;
+      var move = function () {
+        tick = false;
+        Array.prototype.forEach.call(photos, function (ph, i) {
+          var r = ph.getBoundingClientRect();
+          var c = (r.top + r.height / 2 - window.innerHeight / 2) / window.innerHeight;
+          ph.style.translate = '0 ' + (c * (i ? -36 : 18)).toFixed(1) + 'px';
+        });
+      };
+      window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(move); } }, { passive: true });
+      move();
+    }
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -911,6 +985,7 @@
     try { initForms(); } catch (e) { console.error(e); }
     try { initEventBar(); } catch (e) { console.error(e); }
     try { initInstagramFeed(); } catch (e) { console.error(e); }
+    try { initHomeMotion(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }
     try { initCounters(); } catch (e) { console.error(e); }
     try { initNavToggle(); } catch (e) { console.error(e); }
