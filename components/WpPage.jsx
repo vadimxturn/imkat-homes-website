@@ -1,4 +1,5 @@
 import { pageHtml, getShell } from '@/lib/content';
+import InstagramFeed from '@/components/InstagramFeed';
 
 const shell = getShell();
 
@@ -17,8 +18,8 @@ function popupMarkup(id, html) {
  * Renders one page exactly as designed in WordPress/Elementor:
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
-export default function WpPage({ page }) {
-  const html = pageHtml(page.id);
+export default function WpPage({ page, html: htmlOverride }) {
+  const html = htmlOverride ?? pageHtml(page.id);
   const header = shell.parts[page.header] || shell.parts.h959 || '';
   const footer = shell.parts[page.footer] || shell.parts.f759 || '';
   return (
@@ -30,6 +31,7 @@ export default function WpPage({ page }) {
       <link rel="stylesheet" href={page.globalCss || '/wp/css/global.css'} precedence="site" />
       <div className="wp-header" dangerouslySetInnerHTML={{ __html: header }} />
       <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />
+      <InstagramFeed />
       <div className="wp-footer" dangerouslySetInnerHTML={{ __html: footer }} />
       {/* only the popups this page can open, like the live WordPress page */}
       <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id.split(':').pop(), shell.popups[id])).join('') }} />
