@@ -39,7 +39,7 @@ export default function RootLayout({ children }) {
         <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: popupsHtml }} />
         <script dangerouslySetInnerHTML={{ __html: `window.IMKAT_PATHS=${JSON.stringify(allPaths())};` }} />
         <Script src="https://code.jquery.com/jquery-3.7.1.min.js" strategy="afterInteractive" />
-        <Script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" strategy="lazyOnload" />
+        <Script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" strategy="afterInteractive" />
         <Script src="/wp/js/app.js" strategy="afterInteractive" />
       </body>
     </html>
