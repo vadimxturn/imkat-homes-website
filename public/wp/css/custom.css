@@ -838,3 +838,7 @@ main[data-wp-base] { overflow-x: clip; }
   .model-card .model-card-link, .project-item .project-title-tab > svg { right: 18px; bottom: 18px; width: 40px !important; height: 40px !important; }
   .model-card .model-meta-wrapper p, .project-item .project-meta p { font-size: 13px !important; }
 }
+.model-card .model-details-wrapper, .project-item .project-details-tab, .model-card .model-details-wrapper *, .project-item .project-details-tab * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+.model-card .model-details-wrapper > a, .project-item .project-details-tab > a { background: transparent !important; }
+.model-card .model-meta-wrapper.mobile, .project-item .project-meta { justify-content: flex-start !important; width: auto !important; }
+.model-card .model-meta-wrapper.mobile p, .project-item .project-meta > div { flex: 0 0 auto !important; width: auto !important; justify-content: flex-start !important; }
