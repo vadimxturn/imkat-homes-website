@@ -751,3 +751,48 @@
 main[data-wp-base] { overflow-x: clip; }
 @media (max-width: 960px) { .imk-ev__mini { display: none; } .imk-ev__card-text { margin-bottom: 20px; } }
 @media (max-width: 520px) { .imk-ev { padding-top: 88px; } .imk-ev__facts { gap: 8px; } }
+
+/* ---------- FAQ (all pages) ---------- */
+.imk-faq { background: #fff; padding: clamp(64px, 8vw, 112px) clamp(20px, 4vw, 48px); font-family: Montserrat, sans-serif; color: #0F0F0F; }
+.imk-faq__inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.imk-faq__head { position: sticky; top: 112px; }
+.imk-faq__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #0F0F0F; }
+.imk-faq__eyebrow span { width: 8px; height: 8px; border-radius: 2px; background: #D7B285; }
+.imk-faq__title { margin: 0 0 16px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: clamp(30px, 3.6vw, 46px); font-weight: 500; line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+.imk-faq__text { margin: 0 0 28px; max-width: 440px; color: #555; font-size: 16px; line-height: 1.65; }
+.imk-faq__help { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; max-width: 400px; padding: 22px 24px; border-radius: 20px; background: #FAF8F3; border: 1px solid #EFE9DF; }
+.imk-faq__help strong { font-size: 17px; font-weight: 600; }
+.imk-faq__help > span { font-size: 14px; color: #6B6B6B; }
+.imk-faq__btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; margin-top: 14px; padding: 0 22px; border-radius: 999px; background: #0F0F0F; color: #fff !important; font-size: 15px; font-weight: 500; text-decoration: none !important; transition: background .2s; }
+.imk-faq__btn:hover { background: #2a2a2a; }
+.imk-faq__list { display: grid; gap: 10px; }
+.imk-faq__item { border-radius: 16px; background: #FAF8F3; border: 1px solid transparent; transition: background .2s, border-color .2s; }
+.imk-faq__item[open] { background: #fff; border-color: #E6DFD3; }
+.imk-faq__item summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 22px; cursor: pointer; list-style: none; font-size: 16px; font-weight: 600; line-height: 1.4; color: #0F0F0F; }
+.imk-faq__item summary::-webkit-details-marker { display: none; }
+.imk-faq__icon { position: relative; flex: 0 0 32px; width: 32px; height: 32px; border-radius: 50%; background: #fff; border: 1px solid #E6DFD3; transition: background .2s, border-color .2s; }
+.imk-faq__icon::before, .imk-faq__icon::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.6px; margin: -.8px 0 0 -6px; border-radius: 2px; background: #0F0F0F; transition: transform .25s, background .2s; }
+.imk-faq__icon::after { transform: rotate(90deg); }
+.imk-faq__item[open] .imk-faq__icon { background: #0F0F0F; border-color: #0F0F0F; }
+.imk-faq__item[open] .imk-faq__icon::before, .imk-faq__item[open] .imk-faq__icon::after { background: #fff; }
+.imk-faq__item[open] .imk-faq__icon::after { transform: rotate(0deg); }
+.imk-faq__item summary:hover .imk-faq__icon { border-color: #0F0F0F; }
+.imk-faq__a { padding: 0 22px 22px; color: #4F4F4F; font-size: 15px; line-height: 1.7; }
+.imk-faq__a p { margin: 0 0 10px; }
+.imk-faq__a ul, .imk-faq__a ol { margin: 8px 0 10px; padding-left: 20px; }
+.imk-faq__a li { margin: 0 0 6px; }
+.imk-faq__a strong, .imk-faq__a b { color: #0F0F0F; font-weight: 600; }
+.imk-faq__a a { color: #0F0F0F; text-decoration: underline; text-underline-offset: 3px; }
+.imk-faq__a > :last-child, .imk-faq__a p:last-child { margin-bottom: 0; }
+@media (max-width: 900px) {
+  .imk-faq__inner { grid-template-columns: 1fr; gap: 0; }
+  .imk-faq__head { display: contents; }
+  .imk-faq__eyebrow { justify-self: start; }
+  .imk-faq__text { margin-bottom: 24px; }
+  .imk-faq__list { order: 1; }
+  .imk-faq__help { order: 2; max-width: none; margin-top: 20px; }
+}
+@media (max-width: 520px) {
+  .imk-faq__item summary { padding: 18px; font-size: 15px; }
+  .imk-faq__a { padding: 0 18px 18px; }
+}
