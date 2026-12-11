@@ -1096,3 +1096,30 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 @media (max-width: 767px) { main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[data-body-class~="page-id-3710"],[data-body-class~="page-id-3394"],[data-body-class~="page-id-3496"],[data-body-class~="page-id-4451"],[data-body-class~="page-id-29692"]) .elementor-button { width: 100%; } }
 
 main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[data-body-class~="page-id-3710"],[data-body-class~="page-id-3394"],[data-body-class~="page-id-3496"],[data-body-class~="page-id-4451"],[data-body-class~="page-id-29692"]) .e-con.e-child { max-width: 100% !important; min-width: 0; }
+/* Project page: spacing rhythm + full-width left column */
+[data-id="73adc2c"] { max-width: none !important; flex: 1 1 0 !important; min-width: 0; gap: 0 !important; }
+[data-id="f04bc12"] { margin-bottom: 14px !important; align-self: flex-start; }
+[data-id="3b77106"] { margin-bottom: 28px !important; }
+[data-id="f4dd283"] { margin-bottom: 44px !important; }
+[data-id="6c941c7"], [data-id="07e87b0"] { margin-bottom: 16px !important; }
+[data-id="4b3e452"] { margin-bottom: 44px !important; }
+[data-id="86b0435"] p:last-child { margin-bottom: 0 !important; }
+/* model behind this build */
+.adu-project-model-card { border: 0 !important; border-radius: 16px !important; background: #FAF8F3 !important; overflow: hidden; box-shadow: none !important; transition: background .2s; }
+.adu-project-model-card:hover { background: #F3ECE1 !important; }
+.adu-project-model-card > a { display: block; padding: 16px 20px 16px 16px; color: #0F0F0F !important; text-decoration: none !important; }
+.adu-project-model-header { padding: 0 0 12px !important; background: transparent !important; border: 0 !important; text-align: left !important; color: #A88A62 !important; font-family: Montserrat, sans-serif !important; font-size: 11px !important; font-weight: 600 !important; letter-spacing: .1em !important; }
+.adu-mode-body { display: flex !important; align-items: center; gap: 16px !important; padding: 0 !important; }
+.adu-project-model-card .adu-image { flex: 0 0 84px; }
+.adu-project-model-card .adu-image img { width: 84px !important; height: 84px !important; object-fit: cover; border-radius: 12px !important; display: block; }
+.adu-model-content { flex: 1 1 auto; min-width: 0; }
+.adu-model-content h3 { margin: 0 0 6px !important; font-family: Montserrat, sans-serif !important; font-size: 20px !important; font-weight: 600 !important; color: #0F0F0F !important; }
+.adu-model-meta { display: flex !important; flex-wrap: wrap; justify-content: flex-start !important; gap: 0 !important; }
+.adu-model-meta span { display: inline-flex; align-items: center; color: #6B6B6B !important; font-size: 14px !important; white-space: nowrap; }
+.adu-model-meta svg { display: none !important; }
+.adu-model-meta span + span::before { content: "·"; margin: 0 8px; color: #B9A88F; }
+.adu-model-meta span:first-child::after { content: " ft"; margin-left: 3px; }
+.adu-project-model-card .adu-arrow { flex: 0 0 40px; width: 40px; height: 40px; display: grid !important; place-items: center; border-radius: 50%; background: #D7B285; position: static !important; }
+.adu-project-model-card .adu-arrow svg { width: 16px !important; height: 16px !important; transform: rotate(45deg); }
+.adu-project-model-card .adu-arrow svg path { stroke: #0F0F0F !important; }
+.adu-project-model-card .adu-arrow svg [fill]:not([fill="none"]) { fill: #0F0F0F !important; }
