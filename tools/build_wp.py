@@ -129,6 +129,41 @@ def fix_html(s):
     return s
 
 
+# ---------- popups referenced per page ----------
+# Live WordPress only prints the popups a page can open, so render the same set per page
+# (always the estimate form + mobile menu, plus any popup linked from the page, its header/footer,
+# or from another included popup).
+ACTION_RE = re.compile(r"elementor-action(?:%3A|:)action(?:%3D|=)popup(?:%3A|:)open(?:%26|&amp;|&)settings(?:%3D|=)([A-Za-z0-9%+/=]+)")
+
+
+def popup_refs(html):
+    ids = set()
+    for m in ACTION_RE.finditer(html):
+        try:
+            j = json.loads(base64.b64decode(unquote(m.group(1)) + "=="))
+            if j.get("id"):
+                ids.add(str(j["id"]))
+        except Exception:
+            pass
+    return ids
+
+
+all_popups = dict(d["shell"].get("popups", {}))
+all_popups.update(dyn.get("popups", {}))
+all_parts = dyn.get("parts") or {}
+
+
+def popups_for(html, header, footer):
+    want = {"6531", "128"} | popup_refs(html) | popup_refs(all_parts.get(header, "")) | popup_refs(all_parts.get(footer, ""))
+    todo = list(want)
+    while todo:
+        for i in popup_refs(all_popups.get(todo.pop(), "")):
+            if i not in want:
+                want.add(i)
+                todo.append(i)
+    return sorted(i for i in want if i in all_popups)
+
+
 # ---------- pages ----------
 meta = {}
 for i, (path, p) in enumerate(sorted(pages.items())):
@@ -162,6 +197,7 @@ for i, (path, p) in enumerate(sorted(pages.items())):
         "header": "h" + (dyn.get("map", {}).get(path, {}).get("header") or "88"),
         "footer": "f" + (dyn.get("map", {}).get(path, {}).get("footer") or "759"),
     }
+    meta[path]["popups"] = popups_for(p["html"], meta[path]["header"], meta[path]["footer"])
 json.dump(meta, open(os.path.join(REPO, "content", "wp", "pages.json"), "w"), ensure_ascii=False, indent=0)
 
 # ---------- shell ----------
