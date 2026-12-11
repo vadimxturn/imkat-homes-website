@@ -10,3 +10,4 @@ python3 tools/build_reviews.py .
 python3 tools/apply_overrides.py .
 python3 tools/clean_mega.py .
 python3 tools/clean_mobile_menu.py .
+python3 tools/clean_calc.py .
