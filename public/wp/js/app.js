@@ -198,6 +198,25 @@
     return { reset: function () { idx = 0; render(); } };
   }
 
+
+  /* ------------------------------------------------------------------ event page sticky RSVP bar (phones) */
+  function initEventBar() {
+    var bar = document.querySelector('.imk-ev__bar');
+    var card = document.getElementById('rsvp');
+    var top = document.querySelector('.imk-ev__top');
+    if (!bar || !card || !('IntersectionObserver' in window)) return;
+    var cardIn = true, topIn = true;
+    var set = function () { bar.classList.toggle('is-on', !cardIn && !topIn); };
+    new IntersectionObserver(function (es) { cardIn = es[0].isIntersecting; set(); }).observe(card);
+    if (top) new IntersectionObserver(function (es) { topIn = es[0].isIntersecting; set(); }).observe(top);
+    bar.addEventListener('click', function (e) {
+      e.preventDefault();
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var f = card.querySelector('input:not([type=hidden])');
+      if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, 500);
+    });
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -872,6 +891,7 @@
     try { initHeader(); } catch (e) { console.error(e); }
     try { initPopups(); } catch (e) { console.error(e); }
     try { initForms(); } catch (e) { console.error(e); }
+    try { initEventBar(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }
     try { initCounters(); } catch (e) { console.error(e); }
     try { initNavToggle(); } catch (e) { console.error(e); }
