@@ -11,6 +11,8 @@ import { Sites } from './cms/collections/Sites.js';
 import { Media } from './cms/collections/Media.js';
 import { Posts } from './cms/collections/Posts.js';
 import { Leads } from './cms/collections/Leads.js';
+import { Events } from './cms/collections/Events.js';
+import { Projects } from './cms/collections/Projects.js';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -24,7 +26,7 @@ export default buildConfig({
     meta: { titleSuffix: ' | IMKAT CMS' },
     importMap: { baseDir: path.resolve(dirname) },
   },
-  collections: [Posts, Leads, Media, Sites, Users],
+  collections: [Posts, Events, Projects, Leads, Media, Sites, Users],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   db: mongooseAdapter({ url: process.env.MONGODB_URI || '' }),
@@ -35,6 +37,8 @@ export default buildConfig({
       tenantsSlug: 'sites',
       collections: {
         posts: {},
+        events: {},
+        projects: {},
         leads: {},
       },
       // admins see and edit every office's content

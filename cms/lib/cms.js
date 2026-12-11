@@ -63,14 +63,61 @@ export const getLatestPosts = cache(async (site, limit = 200) => {
   return r.docs;
 });
 
+// URL folder of each collection inside an office site
+export const ROUTE = { events: '/events', projects: '/project' };
+
+// "/events/slug/", "/reno/project/slug/" -> { collection, doc }
+export const getEntryByPath = cache(async (p) => {
+  const site = siteOf(p);
+  const rest = p.slice(SITE_PREFIX[site].length);
+  for (const [collection, base] of Object.entries(ROUTE)) {
+    const m = rest.match(new RegExp(`^${base}/([^/]+)/$`));
+    if (!m) continue;
+    const payload = await getPayloadClient();
+    const siteId = payload && (await getSiteId(site));
+    if (!siteId) return null;
+    const r = await payload.find({
+      collection,
+      where: { and: [{ tenant: { equals: siteId } }, { slug: { equals: m[1] } }, { _status: { equals: 'published' } }] },
+      limit: 1,
+      depth: 1,
+    });
+    return r.docs[0] ? { collection, doc: { ...r.docs[0], site } } : null;
+  }
+  return null;
+});
+
+export const listEntries = cache(async (collection, site, { sort, where = [], limit = 500 } = {}) => {
+  const payload = await getPayloadClient();
+  const siteId = payload && (await getSiteId(site));
+  if (!siteId) return [];
+  const r = await payload.find({
+    collection,
+    where: { and: [{ tenant: { equals: siteId } }, { _status: { equals: 'published' } }, ...where] },
+    sort,
+    limit,
+    depth: 1,
+  });
+  return r.docs.map((d) => ({ ...d, site }));
+});
+
 export const getAllPostPaths = cache(async () => {
   const out = [];
   for (const site of Object.keys(SITE_PREFIX)) {
     for (const d of await getLatestPosts(site, 1000)) out.push(`${SITE_PREFIX[site]}/${d.slug}/`);
+    for (const [collection, base] of Object.entries(ROUTE)) {
+      for (const d of await listEntries(collection, site, { limit: 1000 })) out.push(`${SITE_PREFIX[site]}${base}/${d.slug}/`);
+    }
   }
   return out;
 });
 
+const tplCache = {};
+export function cmsTemplate(name) {
+  if (!tplCache[name]) tplCache[name] = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'cms', `${name}.json`), 'utf8'));
+  return tplCache[name];
+}
+
 export function postTemplate(site) {
-  return JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'cms', `post-template-${site}.json`), 'utf8'));
+  return cmsTemplate(`post-template-${site}`);
 }

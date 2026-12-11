@@ -471,11 +471,20 @@
     // Answer the theme's WordPress AJAX calls from pre-captured responses
     window.modelsAjax = { ajax_url: '/wp-ajax/', nonce: '' };
     $.ajaxTransport('+*', function (opts) {
-      if (!opts.url || opts.url.indexOf('/wp-ajax/') === -1) return;
+      if (!opts.url || (opts.url.indexOf('/wp-ajax/') === -1 && opts.url.indexOf('admin-ajax.php') === -1)) return;
       return {
         send: function (headers, done) {
           var p = {};
           String(opts.data || '').split('&').forEach(function (kv) { var a = kv.split('='); if (a[0]) p[decodeURIComponent(a[0])] = decodeURIComponent((a[1] || '').replace(/\+/g, ' ')); });
+          // projects page: infinite scroll + bedroom filter come from the CMS
+          if (p.action === 'load_more_projects') {
+            var site = wpBase().split('/')[2] || 'main';
+            fetch('/cms-feed/' + site + '/projects/?page=' + encodeURIComponent(p.page || 1) + '&bedroom=' + encodeURIComponent(p.bedroom || ''))
+              .then(function (r) { return r.text(); })
+              .then(function (t) { done(200, 'success', { text: t }, 'Content-Type: application/json'); })
+              .catch(function () { done(200, 'success', { text: '{"success":false}' }, 'Content-Type: application/json'); });
+            return;
+          }
           var key = [p.action, p.bedroom || '', p.bathroom || '', p.sqft || '', p.category || '', p.count || ''].join('|');
           loadAjaxMap().then(function (map) {
             var body = map[key];

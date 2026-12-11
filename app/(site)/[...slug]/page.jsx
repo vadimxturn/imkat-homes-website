@@ -1,7 +1,8 @@
 import { notFound } from 'next/navigation';
 import WpPage from '@/components/WpPage';
 import { getPage, allPaths, metadataFor, SITE_URL } from '@/lib/content';
-import { getPostByPath, getAllPostPaths } from '@/cms/lib/cms';
+import { getPostByPath, getAllPostPaths, getEntryByPath } from '@/cms/lib/cms';
+import { renderEvent, renderProject, entryMetadata, entrySchema } from '@/cms/lib/renderEntries';
 import { renderPost, postMetadata, postSchema } from '@/cms/lib/renderPost';
 
 // New blog posts published in the CMS get their page on first visit (then cached until edited).
@@ -24,6 +25,8 @@ export async function generateMetadata({ params }) {
   const p = pathFrom(await params);
   const post = await getPostByPath(p);
   if (post) return postMetadata(post);
+  const entry = await getEntryByPath(p);
+  if (entry) return entryMetadata(entry.collection, entry.doc);
   const page = getPage(p);
   return page ? metadataFor(p, page) : {};
 }
@@ -35,6 +38,13 @@ export default async function Page({ params }) {
   if (post) {
     const { tpl, html } = await renderPost(post);
     return <WpPage page={{ ...tpl, schema: postSchema(post, SITE_URL) }} html={html} />;
+  }
+  const entry = await getEntryByPath(p);
+  if (entry) {
+    const { tpl, html } = entry.collection === 'events' ? renderEvent(entry.doc) : await renderProject(entry.doc);
+    const fallback = getPage(p);
+    const schema = entrySchema(entry.collection, entry.doc, SITE_URL);
+    return <WpPage page={{ ...tpl, schema: schema.length ? schema : fallback?.schema || [] }} html={html} />;
   }
   const page = getPage(p);
   if (!page) notFound();

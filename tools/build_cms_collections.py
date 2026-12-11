@@ -50,6 +50,13 @@ def seo_of(meta):
 
 report = {}
 
+
+def write_list(page_id, html):
+    """copy of a listing page with markers where the CMS cards go"""
+    fp = os.path.join(OUT, "lists", page_id + ".html")
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    open(fp, "w").write(html)
+
 # ------------------------------------------------------------------ events
 EV = {"hero": "2b6ca6f", "title": "98dcb45", "intro": "62789c8", "loc": ["b537550", "0933c43"], "start": ["50cb236", "61d7e85"],
       "end": ["78f88ec", "697414f"], "date": ["fb2ed63", "903bd76"], "map": "249c4e3"}
@@ -102,7 +109,10 @@ for site, (fn, prefix) in SITES.items():
         card = ls.select_one(".events-grid .event-card")
         if card:
             w = card.find_parent(attrs={"data-widget_type": True})
-            lists[lp] = w["data-id"]
+            lists[lp] = pages[lp]["id"]
+            ls2 = soup_of(pages[lp])
+            g = ls2.select_one(".events-grid"); g.clear(); g.append("{{EVENT_CARDS}}")
+            write_list(pages[lp]["id"], str(ls2))
             if "card" not in tpl:
                 c = BeautifulSoup(str(card), "html.parser")
                 im = c.select_one(".event-image img")
@@ -165,6 +175,24 @@ for site, (fn, prefix) in SITES.items():
             "seo": seo_of(meta),
             "wpPath": path,
         })
+    # archive order: first page as captured, then the next page from the live AJAX feed, then the rest
+    seen = []
+    arch = pages.get(f"{prefix}/adu-projects/")
+    if arch:
+        for a in soup_of(arch).select("#projects-wrapper a[href]"):
+            seen.append(a["href"].replace("https://imkatconstruction.com", ""))
+    aj = os.path.join(REPO, "tools", "data-proj-ajax.json")
+    if os.path.exists(aj):
+        try:
+            data = json.loads(json.load(open(aj))[site])["data"]["html_desktop"]
+            seen += [h.replace("https://imkatconstruction.com", "") for h in re.findall(r'href="([^"]+/project/[^"]+)"', data)]
+        except Exception:
+            pass
+    order = {}
+    for h in seen:
+        order.setdefault(h, len(order))
+    for d in docs:
+        d["order"] = order.get(d["wpPath"], 100 + len(order))
     json.dump(docs, open(os.path.join(OUT, f"import-projects-{site}.json"), "w"), ensure_ascii=False)
 
     ref = next(p for p in sorted(prs) if all(by_id(soup_of(prs[p]), i) for i in (PR["video"], PR["highlights"], PR["bedrooms"], PR["area"])))
@@ -219,6 +247,36 @@ for site, (fn, prefix) in SITES.items():
             c.select_one(sel).string = mk
     tpl["projectItem"] = str(c)
     tpl["projectItemMeta"] = str(c.select_one(".project-meta")) if c.select_one(".project-meta") else ""
+    # archive (projects page) cards: desktop wrapper + mobile card
+    lists = {}
+    for lp in (f"{prefix}/adu-projects/", f"{prefix}/project/"):
+        if lp in pages:
+            ls = soup_of(pages[lp])
+            if ls.select_one("#projects-wrapper"):
+                lists[lp] = pages[lp]["id"]
+                ls2 = soup_of(pages[lp])
+                a = ls2.select_one("#projects-wrapper"); a.clear(); a.append("{{PROJECTS_DESKTOP}}")
+                b = ls2.select_one("#projects-wrapper-mobile"); b.clear(); b.append("{{PROJECTS_MOBILE}}")
+                h = re.sub(r"let totalPages\s*=\s*\d+;", "let totalPages = {{PROJECTS_PAGES}};", str(ls2))
+                h = re.sub(r"\|\|\s*\d+\s*<\s*5\)", "|| {{PROJECTS_TOTAL}} < 5)", h)
+                write_list(pages[lp]["id"], h)
+                if "mobileCard" not in tpl:
+                    mc = BeautifulSoup(str(ls.select_one("#projects-wrapper-mobile > .project-card-wrap-mg")), "html.parser")
+                    root_ = mc.find()
+                    root_["data-project-id"] = "{{ID}}"; root_["data-bedroom"] = "{{BEDROOMS}}"
+                    for a in mc.find_all("a", href=True):
+                        a["href"] = "{{URL}}"
+                    mc.select_one(".project-image-mg img").replace_with("{{IMG}}")
+                    mc.select_one(".project-title-mg a").string = "{{TITLE}}"
+                    mc.select_one(".project-location-mg p").string = "{{LOCATION}}"
+                    for span, mk in zip(mc.select(".meta-item-mg"), ("{{AREA}}", "{{BEDROOMS}}", "{{BATHROOMS}}")):
+                        for t in list(span.find_all(string=True, recursive=False)):
+                            t.replace_with("")
+                        span.append(" " + mk)
+                    tpl["mobileCard"] = str(mc)
+                    dw = ls.select_one("#projects-wrapper > .project-card-wrap")
+                    tpl["cardWrapOpen"] = '<div class="project-card-wrap" data-project-id="{{ID}}" data-bedroom="{{BEDROOMS}}">'
+    tpl["lists"] = lists
     html = re.sub(r"\bpostid-\d+\b", "postid-0", str(s))
     tpl.update(bodyClass=re.sub(r"postid-\d+", "postid-0", meta["bodyClass"]), html=html, referencePath=ref)
     json.dump(tpl, open(os.path.join(OUT, f"projects-template-{site}.json"), "w"), ensure_ascii=False)
