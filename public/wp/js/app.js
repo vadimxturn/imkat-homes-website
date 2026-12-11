@@ -583,7 +583,12 @@
     $('.project-gallery').each(function () {
       var $g = $(this), $main = $g.find('.project-slider-main'), $th = $g.find('.project-slider-thumbs');
       if ($main.length && $th.length) {
-        $main.slick({ slidesToShow: 1, slidesToScroll: 1, arrows: true, fade: true, adaptiveHeight: true, asNavFor: $th });
+        var pgArrow = function (dir) {
+          var d = dir === 'prev' ? 'M16.6641 9.99992L3.68783 9.99989M7.49735 14.1666L3.33072 9.99989L7.49738 5.83325' : 'M3.33594 9.99992L16.3122 9.99989M12.5027 14.1666L16.6693 9.99989L12.5026 5.83325';
+          return '<button type="button" class="slick-' + dir + ' custom-slick-arrow" aria-label="' + (dir === 'prev' ? 'Previous' : 'Next') + '"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="' + d + '" stroke="#0F0F0F"/></svg></button>';
+        };
+        $main.find('img').attr('loading', 'eager');
+        $main.slick({ slidesToShow: 1, slidesToScroll: 1, arrows: true, fade: true, adaptiveHeight: true, asNavFor: $th, prevArrow: pgArrow('prev'), nextArrow: pgArrow('next') });
         $th.slick({ slidesToShow: 4, slidesToScroll: 1, asNavFor: $main, dots: true, focusOnSelect: true, arrows: false, infinite: true });
       }
     });
