@@ -901,28 +901,5 @@ main[data-wp-base] { overflow-x: clip; }
   .overlay-banner[data-id="254ff5d"] { border-radius: 20px !important; }
 }
 
-/* ---------- Instagram strip above the footer ---------- */
-.imk-ig { background: #fff; padding: clamp(56px, 7vw, 96px) clamp(20px, 4vw, 48px); font-family: Montserrat, sans-serif; color: #0F0F0F; }
-.imk-ig__inner { max-width: 1200px; margin: 0 auto; }
-.imk-ig__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
-.imk-ig__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
-.imk-ig__eyebrow span { width: 8px; height: 8px; border-radius: 2px; background: #D7B285; }
-.imk-ig__title { margin: 0 0 8px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: clamp(28px, 3.4vw, 42px); font-weight: 500; line-height: 1.1; letter-spacing: -.02em; }
-.imk-ig__text { margin: 0; color: #555; font-size: 16px; line-height: 1.6; }
-.imk-ig__btn { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 10px; height: 50px; padding: 0 24px; border-radius: 999px; background: #0F0F0F; color: #fff !important; font-size: 15px; font-weight: 600; text-decoration: none !important; transition: background .2s; }
-.imk-ig__btn:hover { background: #2a2a2a; }
-.imk-ig__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
-.imk-ig__tile { position: relative; display: block; aspect-ratio: 1; border-radius: 16px; overflow: hidden; background: #F3ECE1; }
-.imk-ig__tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
-.imk-ig__tile:hover img { transform: scale(1.05); }
-.imk-ig__hover { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; background: rgba(15,15,15,.35); opacity: 0; transition: opacity .25s; }
-.imk-ig__hover svg { width: 28px; height: 28px; }
-.imk-ig__tile:hover .imk-ig__hover { opacity: 1; }
-.imk-ig__badge { position: absolute; top: 10px; right: 10px; padding: 4px 9px; border-radius: 999px; background: rgba(15,15,15,.6); color: #fff; font-size: 11px; font-weight: 600; letter-spacing: .04em; }
-.imk-ig--empty .imk-ig__head { margin-bottom: 0; padding: 28px 32px; border-radius: 24px; background: #FAF8F3; align-items: center; }
-@media (max-width: 900px) { .imk-ig__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .imk-ig__tile { border-radius: 12px; } }
-@media (max-width: 640px) {
-  .imk-ig__head { flex-direction: column; align-items: flex-start; }
-  .imk-ig--empty .imk-ig__head { padding: 24px 20px; align-items: flex-start; }
-  .imk-ig__btn { width: 100%; justify-content: center; }
-}
+/* Footer Instagram feed slot (Trustindex) */
+.wp-footer [data-id="33ff80a3"], .wp-footer [data-id="18b6b7b3"] { min-width: 0; }

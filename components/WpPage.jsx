@@ -1,5 +1,4 @@
 import { pageHtml, getShell } from '@/lib/content';
-import InstagramFeed from '@/components/InstagramFeed';
 
 const shell = getShell();
 
@@ -31,7 +30,6 @@ export default function WpPage({ page, html: htmlOverride }) {
       <link rel="stylesheet" href={page.globalCss || '/wp/css/global.css'} precedence="site" />
       <div className="wp-header" dangerouslySetInnerHTML={{ __html: header }} />
       <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />
-      <InstagramFeed />
       <div className="wp-footer" dangerouslySetInnerHTML={{ __html: footer }} />
       {/* only the popups this page can open, like the live WordPress page */}
       <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id.split(':').pop(), shell.popups[id])).join('') }} />
