@@ -259,3 +259,114 @@
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
   transition: background-color .25s ease;
 }
+
+/* ---- Desktop mega menu: cleaner panels + hero cards ---- */
+@media (min-width: 1025px) {
+  .mega-menu {
+    padding: 20px !important; gap: 20px !important; border-radius: 20px !important;
+    border: 1px solid #EFEAE2 !important; box-shadow: 0 24px 60px rgba(15, 15, 15, .14) !important;
+  }
+  /* hero card = image card with a button: full-bleed photo, text on a soft dark fade */
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) {
+    position: relative !important; overflow: hidden !important; border-radius: 16px !important;
+    border: 0 !important; background: #0F0F0F !important; justify-content: flex-end !important; min-height: 340px;
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) > .elementor-widget-image {
+    position: absolute !important; inset: 0 !important; height: 100% !important; width: 100% !important; margin: 0 !important; z-index: 0;
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) > .elementor-widget-image img {
+    width: 100% !important; height: 100% !important; max-height: none !important; object-fit: cover !important; border-radius: 0 !important; aspect-ratio: auto !important;
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) > .elementor-widget-image::after {
+    content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,15,15,0) 30%, rgba(15,15,15,.82) 100%);
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) > .e-con {
+    position: relative !important; z-index: 1; padding: 24px !important; gap: 6px !important; background: transparent !important;
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) .elementor-widget-text-editor:first-child p,
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) .elementor-widget-text-editor:first-child {
+    background: transparent !important; padding: 0 !important; border: 0 !important; color: rgba(255,255,255,.75) !important;
+    font-size: 11px !important; letter-spacing: .12em !important; text-transform: uppercase !important; margin: 0 !important;
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) .elementor-heading-title {
+    color: #fff !important; font-size: 24px !important; line-height: 1.2 !important; font-weight: 600 !important;
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) .elementor-widget-text-editor:not(:first-child),
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) .elementor-widget-text-editor:not(:first-child) p {
+    color: rgba(255,255,255,.85) !important; font-size: 14px !important; line-height: 1.5 !important; margin: 0 0 8px !important;
+  }
+  /* buttons inside the mega menu: simple white pill, no icon */
+  .mega-menu .elementor-button {
+    background: #fff !important; color: #0F0F0F !important; border: 0 !important; box-shadow: none !important;
+    padding: 10px 20px !important; font-size: 14px !important; font-weight: 500 !important; width: auto !important;
+  }
+  .mega-menu .elementor-widget-button { align-self: flex-start !important; width: auto !important; }
+  .mega-menu .elementor-button .elementor-button-icon { display: none !important; }
+  /* CTA card without a photo */
+  .mega-menu .menu-item:not(:has(.elementor-widget-image)):has(.elementor-widget-button) {
+    background: #F6F1EA !important; border: 0 !important; border-radius: 16px !important; padding: 24px !important;
+  }
+  .mega-menu .menu-item:not(:has(.elementor-widget-image)):has(.elementor-widget-button) .elementor-button { background: #0F0F0F !important; color: #fff !important; }
+  /* regular link cards: uniform photos, quieter text */
+  .mega-menu .menu-item:not(:has(.elementor-widget-button)) { background: transparent !important; border: 0 !important; border-radius: 14px !important; transition: background .15s; }
+  .mega-menu .menu-item:not(:has(.elementor-widget-button)):hover { background: #FAF6F0 !important; }
+  .mega-menu .menu-item:not(:has(.elementor-widget-button)) .elementor-widget-image img { aspect-ratio: 16 / 10 !important; height: auto !important; object-fit: cover !important; border-radius: 12px !important; }
+  .mega-menu .menu-item:not(:has(.elementor-widget-button)) .elementor-heading-title { font-size: 15px !important; font-weight: 600 !important; }
+  .mega-menu .menu-item:not(:has(.elementor-widget-button)) .elementor-widget-text-editor,
+  .mega-menu .menu-item:not(:has(.elementor-widget-button)) .elementor-widget-text-editor p { font-size: 13px !important; line-height: 1.45 !important; color: #6B6B6B !important; }
+}
+@media (min-width: 1025px) {
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) { align-self: stretch !important; height: auto !important; }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) > .elementor-widget-image::after {
+    background: linear-gradient(180deg, rgba(15,15,15,.05) 0%, rgba(15,15,15,.35) 40%, rgba(15,15,15,.92) 100%) !important;
+  }
+  .mega-menu .menu-item:has(.elementor-widget-image):has(.elementor-widget-button) .elementor-icon-list-text { color: #fff !important; }
+}
+
+/* ---- Menu (popup 128): clean drawer on tablet landscape + desktop ---- */
+@media (min-width: 1025px) {
+  #elementor-popup-modal-128 { justify-content: flex-end !important; align-items: stretch !important; background: rgba(15,15,15,.45) !important; }
+  #elementor-popup-modal-128 .dialog-widget-content {
+    width: 480px !important; max-width: 100vw !important; height: 100vh !important; max-height: 100vh !important;
+    margin: 0 !important; border-radius: 0 !important; overflow-y: auto !important; background: #fff !important;
+    box-shadow: -20px 0 60px rgba(0,0,0,.15) !important;
+  }
+  #elementor-popup-modal-128 .dialog-message { width: 100% !important; height: auto !important; }
+  #elementor-popup-modal-128 .elementor-128 .e-con,
+  #elementor-popup-modal-128 .elementor-128 .e-con-inner { --padding-top: 0px; --padding-bottom: 0px; --padding-left: 0px; --padding-right: 0px; padding: 0 !important; min-height: 0 !important; }
+  #elementor-popup-modal-128 .elementor-128 > .e-con { gap: 0 !important; padding: 0 0 32px !important; }
+  /* promo strip */
+  #elementor-popup-modal-128 [data-id="6810aa52"] { padding: 8px 24px !important; justify-content: center; }
+  /* logo + close row */
+  #elementor-popup-modal-128 [data-id="3011b3b1"] { padding: 18px 24px !important; border: 0 !important; border-bottom: 1px solid #EFEAE2 !important; flex-direction: row !important; align-items: center !important; justify-content: space-between !important; }
+  #elementor-popup-modal-128 [data-id="3011b3b1"] img { max-height: 36px; width: auto; }
+  /* every top-level menu row */
+  #elementor-popup-modal-128 .elementor-128 > .e-con > .e-con:not([data-id="6810aa52"]):not([data-id="3011b3b1"]):not([data-id="51722e47"]) {
+    padding: 0 24px !important; border: 0 !important; border-bottom: 1px solid #EFEAE2 !important; border-radius: 0 !important; background: transparent !important;
+  }
+  #elementor-popup-modal-128 .elementor-128 .elementor-widget-text-editor p,
+  #elementor-popup-modal-128 .elementor-128 .elementor-widget-text-editor { margin: 0; }
+  #elementor-popup-modal-128 .elementor-128 > .e-con > .e-con > .elementor-widget-text-editor { padding: 18px 0 !important; font-size: 17px; font-weight: 500; }
+  #elementor-popup-modal-128 .e-n-accordion-item-title { padding: 18px 0 !important; border: 0 !important; background: transparent !important; justify-content: space-between !important; }
+  #elementor-popup-modal-128 .e-n-accordion-item-title-text { font-size: 17px !important; font-weight: 500 !important; }
+  /* submenu items: compact rows with the icon on the left */
+  #elementor-popup-modal-128 details[open] > [role="region"] { display: flex !important; flex-direction: column !important; gap: 4px !important; padding: 0 0 16px !important; }
+  #elementor-popup-modal-128 [role="region"] > a.e-con,
+  #elementor-popup-modal-128 [role="region"] > a.e-con > .e-con-inner { padding: 0 !important; border: 0 !important; background: transparent !important; min-height: 0 !important; width: 100% !important; max-width: 100% !important; }
+  #elementor-popup-modal-128 [role="region"] > a.e-con { border-radius: 12px !important; transition: background .15s; }
+  #elementor-popup-modal-128 [role="region"] > a.e-con:hover { background: #F6F1EA !important; }
+  #elementor-popup-modal-128 [role="region"] .elementor-icon-box-wrapper { display: flex !important; flex-direction: row !important; align-items: center !important; gap: 14px !important; text-align: left !important; padding: 10px 12px !important; }
+  #elementor-popup-modal-128 [role="region"] .elementor-icon-box-icon { margin: 0 !important; flex: 0 0 auto; }
+  #elementor-popup-modal-128 [role="region"] .elementor-icon-box-icon .elementor-icon { font-size: 26px !important; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: #FAF6F0; border-radius: 10px; }
+  #elementor-popup-modal-128 [role="region"] .elementor-icon-box-icon svg { width: 24px !important; height: 24px !important; }
+  #elementor-popup-modal-128 [role="region"] .elementor-icon-box-title { font-size: 15px !important; line-height: 1.3 !important; margin: 0 0 2px !important; font-weight: 600 !important; }
+  #elementor-popup-modal-128 [role="region"] .elementor-icon-box-description { font-size: 13px !important; line-height: 1.4 !important; color: #6B6B6B !important; margin: 0 !important; }
+  #elementor-popup-modal-128 [role="region"] img { max-height: 120px; object-fit: cover; border-radius: 12px; }
+  /* call us card */
+  #elementor-popup-modal-128 [data-id="51722e47"] { padding: 24px !important; }
+  #elementor-popup-modal-128 [data-id="51722e47"] .e-con { min-height: 0 !important; }
+}
+@media (min-width: 1025px) {
+  #elementor-popup-modal-128 .e-n-accordion-item-title { flex-direction: row-reverse !important; justify-content: space-between !important; }
+  #elementor-popup-modal-128 .e-n-accordion-item-title-header { margin: 0 !important; }
+}
