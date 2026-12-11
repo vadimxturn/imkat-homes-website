@@ -818,6 +818,22 @@
     });
   }
 
+  // Home "Open houses" ticket: show the next upcoming event from the events page
+  function initNextEvent() {
+    $all('[data-imk-next-event]').forEach(function (t) {
+      fetch(t.getAttribute('data-imk-next-event')).then(function (r) { return r.text(); }).then(function (html) {
+        var d = new DOMParser().parseFromString(html, 'text/html');
+        var c = d.querySelector('.events-grid .event-card');
+        if (!c) return;
+        var q = function (s) { var e = c.querySelector(s); return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
+        var a = c.querySelector('.event-title a');
+        t.querySelector('.imk-oh__ticket-title').textContent = q('.event-title');
+        t.querySelector('.imk-oh__ticket-meta').textContent = [q('.event-date p'), q('.event-time p'), q('.event-location p')].filter(Boolean).join(' · ');
+        if (a) t.setAttribute('href', a.getAttribute('href'));
+      }).catch(function () {});
+    });
+  }
+
   /* ------------------------------------------------------------------ boot */
   ready(function () {
     var page = document.querySelector('[data-body-class]');
@@ -835,6 +851,7 @@
     try { initReviewLoops(); } catch (e) { console.error(e); }
     try { initGalleries(); } catch (e) { console.error(e); }
     try { initVideos(); } catch (e) { console.error(e); }
+    try { initNextEvent(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
