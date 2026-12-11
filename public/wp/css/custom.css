@@ -1123,3 +1123,4 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .adu-project-model-card .adu-arrow svg { width: 16px !important; height: 16px !important; transform: rotate(45deg); }
 .adu-project-model-card .adu-arrow svg path { stroke: #0F0F0F !important; }
 .adu-project-model-card .adu-arrow svg [fill]:not([fill="none"]) { fill: #0F0F0F !important; }
+.adu-model-meta span:first-child::after { margin-left: 0 !important; }
