@@ -113,6 +113,8 @@ def unlazy(s):
             tag = tag.replace("data-lazy-src=", "src=").replace("data-lazy-srcset=", "srcset=").replace("data-lazy-sizes=", "sizes=")
         return tag
     s = re.sub(r"<img\b[^>]*>", img, s)
+    # above-the-fold images marked high priority must not be lazy-loaded (LCP)
+    s = re.sub(r"<img\b[^>]*fetchpriority=\"high\"[^>]*>", lambda m: m.group(0).replace(' loading="lazy"', ' loading="eager"'), s)
     s = re.sub(r"<script\b[^>]*>.*?</script>", "", s, flags=re.S)
     s = re.sub(r"<noscript\b[^>]*>.*?</noscript>", "", s, flags=re.S)
     return s
