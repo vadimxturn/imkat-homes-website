@@ -13,3 +13,4 @@ python3 tools/clean_mobile_menu.py .
 python3 tools/clean_calc.py .
 python3 tools/clean_contact.py .
 python3 tools/clean_event.py .
+python3 tools/clean_faq.py .
