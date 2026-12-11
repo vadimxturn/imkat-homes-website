@@ -818,6 +818,37 @@
     });
   }
 
+  // Compact cost calculator (tools/clean_calc.py) — same pricing as the original WordPress calculator
+  function initImkCalc() {
+    var BASE = { 328: 101305, 462: 115055, 500: 119100, 588: 128115, 692: 135820, 704: 137642, 736: 140925, 738: 153390, 748: 159560, 1035: 193980, 1183: 203750 };
+    var KEYS = Object.keys(BASE).map(Number);
+    var k = function (n) { return n >= 1000000 ? '$' + (n / 1000000).toFixed(2) + 'M' : '$' + Math.round(n / 1000) + 'K'; };
+    $all('[data-imk-calc]').forEach(function (root) {
+      var size = 600;
+      var county = root.querySelector('[data-county]');
+      var render = function () {
+        var best = KEYS[0];
+        KEYS.forEach(function (x) { if (Math.abs(size - x) < Math.abs(size - best)) best = x; });
+        var markup = county ? parseFloat(county.value) || 0 : 0;
+        var total = Math.round(BASE[best] * 1.4 * (1 + markup / 100));
+        root.querySelector('[data-low]').textContent = k(total * 0.92);
+        root.querySelector('[data-high]').textContent = k(total * 1.08);
+        root.querySelector('[data-monthly]').textContent = '$' + Math.round(total * 0.007).toLocaleString();
+        root.querySelector('[data-size-out]').textContent = size.toLocaleString() + ' sq ft';
+        $all('.imk-calc__size', root).forEach(function (b) { b.setAttribute('aria-checked', String(+b.getAttribute('data-size') === size)); });
+      };
+      root.addEventListener('click', function (e) {
+        var b = e.target.closest('.imk-calc__size, [data-step]');
+        if (!b) return;
+        if (b.hasAttribute('data-step')) size = Math.max(300, Math.min(1200, size + parseInt(b.getAttribute('data-step'), 10)));
+        else size = parseInt(b.getAttribute('data-size'), 10);
+        render();
+      });
+      if (county) county.addEventListener('change', render);
+      render();
+    });
+  }
+
   // Home "Open houses" ticket: show the next upcoming event from the events page
   function initNextEvent() {
     $all('[data-imk-next-event]').forEach(function (t) {
@@ -852,6 +883,7 @@
     try { initGalleries(); } catch (e) { console.error(e); }
     try { initVideos(); } catch (e) { console.error(e); }
     try { initNextEvent(); } catch (e) { console.error(e); }
+    try { initImkCalc(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
