@@ -1062,3 +1062,7 @@ main[data-wp-base] { overflow-x: clip; }
   [data-id="d73829d"] > .elementor-widget:nth-last-child(-n+2) { border-bottom: 1px solid #EDE5D8; }
   [data-id="5edb8a9"] { padding: 24px !important; }
 }
+[data-id="d73829d"], [data-id="9036467"] { display: grid !important; grid-template-columns: auto minmax(0, 1fr); flex: 1 1 0 !important; }
+[data-id="d73829d"] > .elementor-widget, [data-id="9036467"] > .elementor-widget { width: auto !important; max-width: none !important; flex: none !important; }
+[data-id="98cd508"], [data-id="eb56a7e"], [data-id="8b58e6d"], [data-id="27e7683"], [data-id="94266c2"], [data-id="337637a"] { padding-left: 16px !important; white-space: nowrap; }
+@media (max-width: 767px) { [data-id="d73829d"], [data-id="9036467"] { flex: none !important; width: 100% !important; box-sizing: border-box; } }
