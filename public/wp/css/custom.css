@@ -748,3 +748,4 @@
   .imk-ev__card { padding: 22px 18px; border-radius: 20px; }
   .imk-ev__host { flex-direction: column; }
 }
+main[data-wp-base] { overflow-x: clip; }
