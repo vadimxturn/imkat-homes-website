@@ -264,7 +264,7 @@
     ].join(',');
     var els = [];
     Array.prototype.forEach.call(root.querySelectorAll(sel), function (el) {
-      if (el.querySelector('h1') || el.closest('.imk-w') || !el.getClientRects().length) return;
+      if (el.querySelector('h1') || el.closest('.imk-w') || !el.getClientRects().length || getComputedStyle(el.parentElement).position === 'absolute') return;
       var p = el.parentElement;
       while (p && p !== root) { if (p.classList.contains('imk-rv')) return; p = p.parentElement; }
       el.classList.add('imk-rv');
@@ -320,6 +320,33 @@
       window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(move); } }, { passive: true });
       move();
     }
+  }
+
+
+  /* ------------------------------------------------------------------ Areas We Serve: city search + show all */
+  function initAreas() {
+    Array.prototype.forEach.call(document.querySelectorAll('.imk-areas'), function (sec) {
+      var items = Array.prototype.slice.call(sec.querySelectorAll('.imk-areas__grid li'));
+      var input = sec.querySelector('.imk-areas__search input');
+      var more = sec.querySelector('.imk-areas__more');
+      var empty = sec.querySelector('.imk-areas__empty');
+      var LIMIT = 24, open = items.length <= LIMIT + 4;
+      var render = function () {
+        var q = (input && input.value || '').trim().toLowerCase();
+        var shown = 0;
+        items.forEach(function (li, i) {
+          var match = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
+          var vis = match && (q || open || i < LIMIT);
+          li.hidden = !vis;
+          if (vis) shown++;
+        });
+        if (more) more.hidden = !!q || open;
+        if (empty) empty.hidden = !(q && !shown);
+      };
+      if (input) input.addEventListener('input', render);
+      if (more) more.addEventListener('click', function () { open = true; render(); });
+      render();
+    });
   }
 
   function initForms() {
@@ -998,6 +1025,7 @@
     try { initForms(); } catch (e) { console.error(e); }
     try { initEventBar(); } catch (e) { console.error(e); }
     try { initInstagramFeed(); } catch (e) { console.error(e); }
+    try { initAreas(); } catch (e) { console.error(e); }
     try { initHomeMotion(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }
     try { initCounters(); } catch (e) { console.error(e); }

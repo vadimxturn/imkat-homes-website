@@ -54,7 +54,7 @@ if os.path.exists(reviews_file):
             done.append("reviews:" + name)
 
 # Global: redesigned sections that replace the top-level section holding a heading, on both sites
-GLOBAL = [("open-house.html", "Join Our Open House"), ("interior.html", "Explore Our Interior Design Packages")]
+GLOBAL = [("open-house.html", "Join Our Open House"), ("interior.html", "Explore Our Interior Design Packages"), ("finance.html", "Finance Your ADU with Flexible Options")]
 html_root = os.path.join(REPO, "content", "wp", "html")
 for fname, heading in GLOBAL:
     fp = os.path.join(root, "_global", fname)
