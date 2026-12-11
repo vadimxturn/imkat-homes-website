@@ -23,6 +23,7 @@ def rebuild(mega):
     hero = next((i for i in items if i.select_one(".elementor-button")), None)
     cards = [i for i in items if i is not hero]
     out = ['<div class="imk-mega">']
+    hero_out = []
     if hero:
         img = hero.find("img")
         texts = [txt(t) for t in hero.select(".elementor-widget-text-editor")]
@@ -31,18 +32,23 @@ def rebuild(mega):
         eyebrow = texts[0] if len(texts) > 1 else ""
         body = texts[-1] if texts else ""
         plain = " imk-mega__hero--plain" if not img else ""
-        out.append(f'<a class="imk-mega__hero{plain}" href="{e(btn.get("href") or href_of(hero))}">')
+        hero_out.append(f'<a class="imk-mega__hero{plain}" href="{e(btn.get("href") or href_of(hero))}">')
         if img:
-            out.append(f'<img class="imk-mega__hero-img" src="{e(img.get("src"))}" alt="{e(img.get("alt"))}" loading="lazy" decoding="async">')
-        out.append('<span class="imk-mega__hero-body">')
+            hero_out.append(f'<img class="imk-mega__hero-img" src="{e(img.get("src"))}" alt="{e(img.get("alt"))}" loading="lazy" decoding="async">')
+        hero_out.append('<span class="imk-mega__hero-body">')
         if eyebrow:
-            out.append(f'<span class="imk-mega__eyebrow">{e(eyebrow)}</span>')
-        out.append(f'<span class="imk-mega__hero-title">{e(title)}</span>')
+            hero_out.append(f'<span class="imk-mega__eyebrow">{e(eyebrow)}</span>')
+        hero_out.append(f'<span class="imk-mega__hero-title">{e(title)}</span>')
         if body:
-            out.append(f'<span class="imk-mega__hero-text">{e(body)}</span>')
-        out.append(f'<span class="imk-mega__btn">{e(txt(btn))}</span></span></a>')
-    n = len(cards)
+            hero_out.append(f'<span class="imk-mega__hero-text">{e(body)}</span>')
+        hero_out.append(f'<span class="imk-mega__btn">{e(txt(btn))}</span></span></a>')
+    cta_in_grid = bool(hero_out) and hero is not None and not hero.find("img") and len(cards) > 4
+    if hero_out and not cta_in_grid:
+        out += hero_out
+    n = len(cards) + (1 if cta_in_grid else 0)
     cols = n if n <= 4 else -(-n // 2)          # 1 row up to 4 links, otherwise 2 rows
+    if cta_in_grid:
+        out[0] = '<div class="imk-mega imk-mega--full">'
     out.append(f'<div class="imk-mega__list imk-mega__list--cards{" imk-mega__list--two-rows" if n > 4 else ""}" style="--n:{max(1, cols)}">')
     for c in cards:
         img = c.find("img")
@@ -55,6 +61,8 @@ def rebuild(mega):
         if texts:
             out.append(f'<span class="imk-mega__item-text">{e(texts[0])}</span>')
         out.append("</span></a>")
+    if cta_in_grid:
+        out += hero_out
     out.append("</div></div>")
     mega.clear()
     mega.append(BeautifulSoup("".join(out), "html.parser"))

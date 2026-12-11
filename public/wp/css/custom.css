@@ -606,3 +606,12 @@
   .imk-mega__list--two-rows .imk-mega__item-text { -webkit-line-clamp: 1 !important; font-size: 12px !important; }
   .imk-mega__hero { border-radius: 14px !important; }
 }
+@media (min-width: 1025px) {
+  /* Services: 7 photo cards + the "Build Your ADU" card as the 8th tile (4 x 2) */
+  .imk-mega--full { grid-template-columns: minmax(0, 1fr) !important; }
+  .imk-mega--full .imk-mega__hero--plain { border-radius: 14px !important; height: 100%; justify-content: center; }
+  .imk-mega--full .imk-mega__hero--plain .imk-mega__hero-body { padding: 16px 18px; gap: 4px; }
+  .imk-mega--full .imk-mega__hero--plain .imk-mega__hero-title { font-size: 17px; }
+  .imk-mega--full .imk-mega__hero--plain .imk-mega__hero-text { font-size: 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .imk-mega--full .imk-mega__hero--plain .imk-mega__btn { margin-top: 6px; padding: 7px 14px; font-size: 12.5px; }
+}
