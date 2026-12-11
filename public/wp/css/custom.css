@@ -370,3 +370,51 @@
   #elementor-popup-modal-128 .e-n-accordion-item-title { flex-direction: row-reverse !important; justify-content: space-between !important; }
   #elementor-popup-modal-128 .e-n-accordion-item-title-header { margin: 0 !important; }
 }
+
+/* ---- Mega menu: every panel the same size, every card the same size ---- */
+@media (min-width: 1025px) {
+  .mega-menu {
+    width: 1120px !important; max-width: calc(100vw - 48px) !important; height: 440px !important;
+    display: grid !important; grid-template-columns: 300px minmax(0, 1fr) !important; gap: 20px !important;
+    align-items: stretch !important; align-content: stretch !important;
+  }
+  .mega-menu:not(:has(> .menu-item)) { grid-template-columns: minmax(0, 1fr) !important; }
+  .mega-menu > .menu-item { height: 100% !important; min-height: 0 !important; width: auto !important; }
+  /* card grid */
+  .mega-menu > .e-con:not(.menu-item) {
+    display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; grid-auto-rows: minmax(0, 1fr) !important;
+    gap: 14px !important; height: 100% !important; min-height: 0 !important; width: auto !important; padding: 0 !important;
+  }
+  .mega-menu:not(:has(> .menu-item)) > .e-con:not(.menu-item) { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+  /* every card: photo on top (fills the space), title + one line below */
+  .mega-menu > .e-con:not(.menu-item) > .menu-item {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important; justify-content: flex-start !important;
+    height: 100% !important; min-height: 0 !important; width: auto !important; max-width: none !important; padding: 8px !important; gap: 10px !important;
+  }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item > .elementor-widget-image {
+    flex: 1 1 auto !important; min-height: 0 !important; width: 100% !important; max-width: 100% !important; margin: 0 !important;
+  }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item > .elementor-widget-image img {
+    width: 100% !important; height: 100% !important; max-height: none !important; aspect-ratio: auto !important; object-fit: cover !important; border-radius: 10px !important;
+  }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item > .e-con {
+    flex: 0 0 auto !important; width: 100% !important; max-width: 100% !important; padding: 0 4px 4px !important; gap: 4px !important;
+  }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item .elementor-widget-text-editor,
+  .mega-menu > .e-con:not(.menu-item) > .menu-item .elementor-widget-text-editor p {
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 0 !important;
+  }
+  /* the CTA card fills its cell */
+  .mega-menu > .e-con:not(.menu-item) > .menu-item:not(:has(.elementor-widget-image)) { justify-content: center !important; padding: 20px !important; }
+}
+@media (min-width: 1025px) {
+  /* all panels open in the same spot, centered under the menu */
+  .custom-nav { position: relative !important; }
+  .custom-nav .nav-item-has-mega { position: static !important; }
+  .mega-menu { left: 50% !important; right: auto !important; margin-left: -560px !important; }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item > .elementor-widget-image { flex: 1 1 0 !important; }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item > *:not(.elementor-widget-image) { flex: 0 0 auto !important; }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item .elementor-widget-text-editor { display: block !important; -webkit-line-clamp: unset; }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item .elementor-widget-text-editor p { display: -webkit-box !important; -webkit-line-clamp: 1 !important; -webkit-box-orient: vertical; overflow: hidden; }
+  .mega-menu > .e-con:not(.menu-item) > .menu-item:not(:has(.elementor-widget-image)) .elementor-widget-text-editor p { display: block !important; -webkit-line-clamp: unset !important; }
+}
