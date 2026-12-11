@@ -578,3 +578,13 @@
   .imk-mega__list:not(.imk-mega__list--cards) { grid-auto-rows: 80px; }
   .imk-mega__list:not(.imk-mega__list--cards) .imk-mega__thumb { flex-basis: 64px; width: 64px; height: 64px; }
 }
+
+/* Big tilted "Book Your Free Consultation" buttons: flat, normal-size pill; no handwritten arrow note */
+.elementor-element-042de85, .elementor-element-4676a4c, .elementor-element-929be67, .elementor-element-a6bfef5, .elementor-element-c661eba { transform: none !important; }
+.elementor-element-042de85 .elementor-button, .elementor-element-4676a4c .elementor-button, .elementor-element-929be67 .elementor-button, .elementor-element-a6bfef5 .elementor-button, .elementor-element-c661eba .elementor-button {
+  font-size: 16px !important; line-height: 1.2 !important; font-weight: 500 !important; padding: 16px 32px !important;
+  border-radius: 999px !important; background: #0F0F0F !important; color: #fff !important; border: 0 !important; box-shadow: none !important;
+}
+.elementor-element-042de85 .elementor-button:hover, .elementor-element-4676a4c .elementor-button:hover, .elementor-element-929be67 .elementor-button:hover, .elementor-element-a6bfef5 .elementor-button:hover, .elementor-element-c661eba .elementor-button:hover { background: #2A2A2A !important; }
+.elementor-element-042de85 .elementor-button-icon, .elementor-element-4676a4c .elementor-button-icon, .elementor-element-929be67 .elementor-button-icon, .elementor-element-a6bfef5 .elementor-button-icon, .elementor-element-c661eba .elementor-button-icon { display: none !important; }
+.elementor-element-746ccd8, .elementor-element-1d207ac, .elementor-element-b650b77, .elementor-element-392a496, .elementor-element-5bb457f { display: none !important; }
