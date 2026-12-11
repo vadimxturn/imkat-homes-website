@@ -15,3 +15,4 @@ python3 tools/clean_contact.py .
 python3 tools/clean_event.py .
 python3 tools/clean_faq.py .
 python3 tools/clean_areas.py .
+python3 tools/menu_links.py .
