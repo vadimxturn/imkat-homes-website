@@ -64,8 +64,6 @@ def build(popup_html, logo, links_fallback):
             out.append(f'<a class="imk-menu__link" href="{e(it["href"])}">{e(it["title"])}</a>')
     out.append("</nav>")
     out.append('<div class="imk-menu__foot">')
-    if promo and promo[0]:
-        out.append(f'<a class="imk-menu__promo" href="{e(promo[1] or "#")}">{e(promo[0])} <span>Learn more →</span></a>')
     out.append('<div class="imk-menu__ctas">')
     out.append(f'<a class="imk-menu__cta imk-menu__cta--dark" href="{ESTIMATE}">Get an Estimate</a>')
     if phone:
