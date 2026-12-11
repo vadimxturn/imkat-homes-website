@@ -264,7 +264,7 @@
     ].join(',');
     var els = [];
     Array.prototype.forEach.call(root.querySelectorAll(sel), function (el) {
-      if (el.querySelector('h1') || el.closest('.imk-w')) return;
+      if (el.querySelector('h1') || el.closest('.imk-w') || !el.getClientRects().length) return;
       var p = el.parentElement;
       while (p && p !== root) { if (p.classList.contains('imk-rv')) return; p = p.parentElement; }
       el.classList.add('imk-rv');
