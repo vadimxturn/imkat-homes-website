@@ -749,3 +749,5 @@
   .imk-ev__host { flex-direction: column; }
 }
 main[data-wp-base] { overflow-x: clip; }
+@media (max-width: 960px) { .imk-ev__mini { display: none; } .imk-ev__card-text { margin-bottom: 20px; } }
+@media (max-width: 520px) { .imk-ev { padding-top: 88px; } .imk-ev__facts { gap: 8px; } }
