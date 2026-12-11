@@ -21,3 +21,18 @@ html.imkat-popup-open, html.imkat-popup-open body { overflow: hidden; }
 .dialog-type-lightbox{background-color:rgba(0,0,0,.8);bottom:0;height:100%;left:0;position:fixed;-webkit-user-select:none;-moz-user-select:none;user-select:none;width:100%;z-index:9999}
 /* Elementor reveals the popup document with JS; do it with CSS instead */
 .elementor-popup-modal [data-elementor-type=popup]:not(.elementor-edit-area){display:block}
+
+/* Elementor gallery (normally built by Elementor's e-gallery JS: lib/e-gallery/css/e-gallery.min.css) */
+.e-gallery-container{position:relative;display:flex;flex-wrap:wrap}
+.e-gallery-item{position:relative;flex-grow:0;flex-shrink:0}
+.e-gallery-image{background-position:center center;background-size:cover;width:100%;transform-origin:center top;transition:var(--animation-duration)}
+.e-gallery-grid{display:grid;grid-gap:var(--vgap) var(--hgap);grid-template-columns:repeat(var(--columns),1fr)}
+.e-gallery-grid .e-gallery-image{padding-bottom:var(--aspect-ratio)}
+.imk-lightbox{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;background:rgba(10,10,10,.92)}
+.imk-lightbox img{max-width:92vw;max-height:86vh;object-fit:contain;border-radius:6px}
+.imk-lightbox button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:48px;height:48px;font-size:24px;line-height:1;cursor:pointer}
+.imk-lightbox button:hover{background:rgba(255,255,255,.24)}
+.imk-lightbox .imk-lb-close{top:20px;right:20px}
+.imk-lightbox .imk-lb-prev{left:20px;top:50%;transform:translateY(-50%)}
+.imk-lightbox .imk-lb-next{right:20px;top:50%;transform:translateY(-50%)}
+.imk-lightbox .imk-lb-count{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.8);font:500 14px Montserrat,sans-serif}
