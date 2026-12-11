@@ -674,3 +674,9 @@
 .project-item .project-details-tab { border-radius: 0 0 14px 14px !important; background: transparent !important; padding: 14px 10px 6px !important; }
 .imk-contact { padding-top: clamp(132px, 13vw, 176px); }
 .imk-contact { padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); }
+/* Contact: white page, soft cream cards (not all-white) */
+.imk-contact { background: #fff; }
+.imk-contact__item, .imk-contact__card { background: #FAF8F3; border-color: #EFE9DF; }
+.imk-contact__icon { background: #fff; }
+.imk-contact__field input, .imk-contact__field textarea { background: #fff !important; }
+.imk-contact__field input:focus, .imk-contact__field textarea:focus { background: #fff !important; }
