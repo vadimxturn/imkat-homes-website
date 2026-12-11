@@ -796,3 +796,8 @@ main[data-wp-base] { overflow-x: clip; }
   .imk-faq__item summary { padding: 18px; font-size: 15px; }
   .imk-faq__a { padding: 0 18px 18px; }
 }
+
+/* ---------- ADU model cards: info box corners match the photo ---------- */
+.model-card { border-radius: 20px; overflow: hidden; }
+.model-card .model-image-wrapper, .model-card .model-image-wrapper img { border-radius: 20px !important; }
+.model-card .model-details-wrapper { left: 10px !important; right: 10px !important; bottom: 10px !important; width: auto !important; border-radius: 12px !important; padding: 14px 18px !important; }
