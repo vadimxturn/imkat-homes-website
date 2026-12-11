@@ -664,7 +664,7 @@
     var data = null;
     var load = function (term) {
       if (overlay) overlay.style.display = 'flex';
-      (data || (data = fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); })))
+      (data || (data = fetch('/cms-feed/' + (wpBase().split('/')[2] || 'main') + '/').then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function () { return fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); }); })))
         .then(function (map) { results.innerHTML = unlazy(map[term] || map.all || ''); })
         .catch(function () {})
         .then(function () { if (overlay) overlay.style.display = 'none'; });

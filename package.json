@@ -2,17 +2,30 @@
   "name": "imkat-homes",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "cross-env NODE_OPTIONS=--no-deprecation PAYLOAD_CONFIG_PATH=./payload.config.js payload generate:importmap && cross-env NODE_OPTIONS=--no-deprecation next build",
+    "start": "next start",
+    "payload": "cross-env PAYLOAD_CONFIG_PATH=./payload.config.js payload"
   },
   "dependencies": {
-    "next": "15.5.7",
-    "react": "19.1.1",
-    "react-dom": "19.1.1"
+    "@payloadcms/db-mongodb": "3.95.0",
+    "@payloadcms/next": "3.95.0",
+    "@payloadcms/plugin-multi-tenant": "3.95.0",
+    "@payloadcms/richtext-lexical": "3.95.0",
+    "@payloadcms/storage-s3": "3.95.0",
+    "@payloadcms/ui": "3.95.0",
+    "cross-env": "^7.0.3",
+    "graphql": "^16.8.1",
+    "jsdom": "^26.1.0",
+    "next": "16.4.6",
+    "payload": "3.95.0",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "sharp": "0.34.3"
   },
   "engines": {
-    "node": ">=20"
+    "node": "22.x"
   }
 }

@@ -17,8 +17,8 @@ function popupMarkup(id, html) {
  * Renders one page exactly as designed in WordPress/Elementor:
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
-export default function WpPage({ page }) {
-  const html = pageHtml(page.id);
+export default function WpPage({ page, html: htmlOverride }) {
+  const html = htmlOverride ?? pageHtml(page.id);
   const header = shell.parts[page.header] || shell.parts.h959 || '';
   const footer = shell.parts[page.footer] || shell.parts.f759 || '';
   return (
