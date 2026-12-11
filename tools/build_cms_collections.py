@@ -72,7 +72,8 @@ for site, (fn, prefix) in SITES.items():
         mp = by_id(s, EV["map"])
         ifr = mp.find("iframe") if mp else None
         docs.append({
-            "title": txt(by_id(s, EV["title"])),
+            "title": re.split(r"\s+[-–|]\s+", meta["title"])[0].strip() or txt(by_id(s, EV["title"])),
+            "headline": txt(by_id(s, EV["title"])),
             "slug": path[len(prefix):].strip("/").split("/", 1)[1],
             "date": txt(by_id(s, EV["date"][0])),
             "startTime": txt(by_id(s, EV["start"][0])),

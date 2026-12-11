@@ -45,7 +45,7 @@ export function renderEvent(d) {
     : '';
   const html = fill(tpl.html, {
     HERO: img(h.url, h.alt, 'class="attachment-full size-full" fetchpriority="high" loading="eager"').replace('loading="lazy" ', ''),
-    TITLE: esc(d.title),
+    TITLE: esc(d.headline || d.title),
     INTRO: rich(d.intro),
     LOCATION: esc(d.locationName || ''),
     START: esc(d.startTime || ''),

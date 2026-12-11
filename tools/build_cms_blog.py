@@ -53,15 +53,16 @@ def blocks_from(section_text):
 
 
 def date_iso(meta, soup):
-    for s in meta.get("schema", []):
-        m = re.search(r'"datePublished":"([^"]+)"', s)
-        if m:
-            return m.group(1)
+    """the date shown on the post (WordPress site time), stored at noon UTC so it never shifts a day"""
     t = soup.find(attrs={"data-id": W["date"]})
     try:
-        return datetime.strptime(t.get_text(" ", strip=True), "%B %d, %Y").isoformat()
+        return datetime.strptime(t.get_text(" ", strip=True), "%B %d, %Y").replace(hour=12).isoformat() + "Z"
     except Exception:
-        return datetime(2026, 1, 1).isoformat()
+        for s in meta.get("schema", []):
+            m = re.search(r'"datePublished":"(\d{4}-\d\d-\d\d)', s)
+            if m:
+                return m.group(1) + "T12:00:00Z"
+        return "2026-01-01T12:00:00Z"
 
 
 report = {}

@@ -49,7 +49,15 @@ export async function POST(req) {
       where: { and: [{ tenant: { equals: tenant } }, { slug: { equals: d.slug } }] },
       limit: 1, depth: 0, draft: true,
     });
-    if (exists.docs.length) { skipped.push(d.slug); continue; }
+    if (exists.docs.length) {
+      if (url.searchParams.get('update') === '1') {
+        try {
+          await payload.update({ collection: kind, id: exists.docs[0].id, draft: false, data: { _status: 'published', ...toData(kind, d, toLexical) } });
+          created.push(d.slug + ' (updated)');
+        } catch (e) { failed.push({ slug: d.slug, error: String(e?.message || e).slice(0, 300) }); }
+      } else skipped.push(d.slug);
+      continue;
+    }
     try {
       await payload.create({ collection: kind, draft: false, data: { tenant, _status: 'published', ...toData(kind, d, toLexical) } });
       created.push(d.slug);
@@ -82,7 +90,7 @@ function toData(kind, d, toLexical) {
   }
   if (kind === 'events') {
     return {
-      title: d.title, slug: d.slug, eventDate: parseDay(d.date), startTime: d.startTime, endTime: d.endTime,
+      title: d.title, headline: d.headline, slug: d.slug, eventDate: parseDay(d.date), startTime: d.startTime, endTime: d.endTime,
       locationName: d.locationName, address: d.address, heroImage: d.heroImage, intro: lex(toLexical, d.introHtml),
       seo: d.seo, wpPath: d.wpPath,
     };

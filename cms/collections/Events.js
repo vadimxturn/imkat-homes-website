@@ -10,7 +10,8 @@ export const Events = {
   access: { read: ({ req }) => (req.user ? true : { _status: { equals: 'published' } }) },
   hooks: { afterChange: [revalidateEntry('events')], afterDelete: [revalidateEntry('events')] },
   fields: [
-    { name: 'title', type: 'text', required: true },
+    { name: 'title', type: 'text', required: true, admin: { description: 'Event name, shown on the events page cards' } },
+    { name: 'headline', type: 'text', admin: { description: 'Big heading on the event page (defaults to the name)' } },
     slugField('URL: /events/slug/ (Reno: /reno/events/slug/)'),
     {
       type: 'row',

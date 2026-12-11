@@ -6,7 +6,7 @@ const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const CAT_LABEL = { cost: 'Cost', design: 'Design', featured: 'Featured', guide: 'Guide', uncategorized: 'Uncategorized' };
 
 export const fmtDate = (iso) =>
-  new Date(iso).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/Los_Angeles' });
+  new Date(iso).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 export function imageOf(f) {
   if (!f) return { url: '', alt: '' };
