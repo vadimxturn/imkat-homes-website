@@ -536,7 +536,7 @@
 @media (max-width: 767px) {
   .elementor-element-e0ef05d,            /* "Trusted by homeowners" pill */
   .elementor-element-56b058a,            /* second button */
-  .elementor-element-bc0a82f,            /* 1/2/3 bedroom photo switcher */
+  .elementor-element-bc0a82f .controls,  /* 1/2/3 bedroom photo switcher buttons */
   .elementor-element-9f15d18 { display: none !important; }  /* avatar stack */
 }
 
