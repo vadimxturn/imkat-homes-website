@@ -915,3 +915,17 @@ main[data-wp-base] { overflow-x: clip; }
   [data-id="7012723"] .elementor-icon-list-item:nth-child(4) { box-shadow: inset 1px 0 0 #E9E1D4, inset 0 1px 0 #E9E1D4; }
   [data-id="7012723"] .elementor-icon-list-text { font-size: 16px !important; }
 }
+
+/* ---------- Home page motion ---------- */
+.imk-motion .imk-rv { opacity: 0; transform: translateY(32px); transition: opacity .9s cubic-bezier(.2,.7,.2,1) var(--d, 0ms), transform .9s cubic-bezier(.2,.7,.2,1) var(--d, 0ms) !important; }
+.imk-motion .imk-rv--card { transform: translateY(48px) scale(.96); }
+.imk-motion .imk-rv.is-in { opacity: 1; transform: none; }
+.imk-motion .imk-rv--card img { scale: 1.08; transition: scale 1.4s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
+.imk-motion .imk-rv--card.is-in img { scale: 1; }
+.imk-hero-in .slide { animation: imkHeroZoom 2.8s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes imkHeroZoom { from { scale: 1.14; } to { scale: 1; } }
+.imk-hero-in h1 .imk-w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.imk-hero-in h1 .imk-w > span { display: inline-block; animation: imkWordUp .9s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes imkWordUp { from { transform: translateY(105%); opacity: 0; } to { transform: none; opacity: 1; } }
+.imk-motion .imk-intro__photo { transition: translate .2s linear; }
+@media (prefers-reduced-motion: reduce) { .imk-motion .imk-rv { opacity: 1 !important; transform: none !important; } .imk-hero-in .slide, .imk-hero-in h1 .imk-w > span { animation: none !important; } }
