@@ -471,11 +471,20 @@
     // Answer the theme's WordPress AJAX calls from pre-captured responses
     window.modelsAjax = { ajax_url: '/wp-ajax/', nonce: '' };
     $.ajaxTransport('+*', function (opts) {
-      if (!opts.url || opts.url.indexOf('/wp-ajax/') === -1) return;
+      if (!opts.url || (opts.url.indexOf('/wp-ajax/') === -1 && opts.url.indexOf('admin-ajax.php') === -1)) return;
       return {
         send: function (headers, done) {
           var p = {};
           String(opts.data || '').split('&').forEach(function (kv) { var a = kv.split('='); if (a[0]) p[decodeURIComponent(a[0])] = decodeURIComponent((a[1] || '').replace(/\+/g, ' ')); });
+          // projects page: infinite scroll + bedroom filter come from the CMS
+          if (p.action === 'load_more_projects') {
+            var site = wpBase().split('/')[2] || 'main';
+            fetch('/cms-feed/' + site + '/projects/?page=' + encodeURIComponent(p.page || 1) + '&bedroom=' + encodeURIComponent(p.bedroom || ''))
+              .then(function (r) { return r.text(); })
+              .then(function (t) { done(200, 'success', { text: t }, 'Content-Type: application/json'); })
+              .catch(function () { done(200, 'success', { text: '{"success":false}' }, 'Content-Type: application/json'); });
+            return;
+          }
           var key = [p.action, p.bedroom || '', p.bathroom || '', p.sqft || '', p.category || '', p.count || ''].join('|');
           loadAjaxMap().then(function (map) {
             var body = map[key];
@@ -664,7 +673,7 @@
     var data = null;
     var load = function (term) {
       if (overlay) overlay.style.display = 'flex';
-      (data || (data = fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); })))
+      (data || (data = fetch('/cms-feed/' + (wpBase().split('/')[2] || 'main') + '/').then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function () { return fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); }); })))
         .then(function (map) { results.innerHTML = unlazy(map[term] || map.all || ''); })
         .catch(function () {})
         .then(function () { if (overlay) overlay.style.display = 'none'; });
@@ -809,6 +818,22 @@
     });
   }
 
+  // Home "Open houses" ticket: show the next upcoming event from the events page
+  function initNextEvent() {
+    $all('[data-imk-next-event]').forEach(function (t) {
+      fetch(t.getAttribute('data-imk-next-event')).then(function (r) { return r.text(); }).then(function (html) {
+        var d = new DOMParser().parseFromString(html, 'text/html');
+        var c = d.querySelector('.events-grid .event-card');
+        if (!c) return;
+        var q = function (s) { var e = c.querySelector(s); return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
+        var a = c.querySelector('.event-title a');
+        t.querySelector('.imk-oh__ticket-title').textContent = q('.event-title');
+        t.querySelector('.imk-oh__ticket-meta').textContent = [q('.event-date p'), q('.event-time p'), q('.event-location p')].filter(Boolean).join(' · ');
+        if (a) t.setAttribute('href', a.getAttribute('href'));
+      }).catch(function () {});
+    });
+  }
+
   /* ------------------------------------------------------------------ boot */
   ready(function () {
     var page = document.querySelector('[data-body-class]');
@@ -826,6 +851,7 @@
     try { initReviewLoops(); } catch (e) { console.error(e); }
     try { initGalleries(); } catch (e) { console.error(e); }
     try { initVideos(); } catch (e) { console.error(e); }
+    try { initNextEvent(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
