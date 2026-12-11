@@ -15,7 +15,6 @@ export default function RootLayout({ children }) {
     <html lang="en-US">
       <head>
         <link rel="preconnect" href="https://imkat-media.s3.amazonaws.com" />
-        <link rel="stylesheet" href="/wp/css/global.css" />
         <link rel="stylesheet" href="/wp/css/fixes.css" />
         <link rel="stylesheet" href="/wp/css/custom.css" />
       </head>

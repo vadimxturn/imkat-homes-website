@@ -1,0 +1,4117 @@
+/* ===== Shared components =====
+   Reused across every .adu-* section below instead of duplicating the same
+   rules per section. Combine with a modifier class (or, rarely, a small
+   section-specific override) when a section needs a real visual delta. */
+.adu-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 18px;
+  border-radius: 9999px;
+  background: #d7b285;
+  color: #5a4b38;
+  width: fit-content;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.adu-badge--self-start {
+  align-self: flex-start;
+}
+.adu-badge--auto-width {
+  width: fit-content;
+}
+.adu-badge--icon {
+  gap: 8px;
+}
+.adu-badge--icon svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.adu-heading-36 {
+  margin: 20px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 45px;
+  color: #000;
+}
+.adu-paragraph {
+  margin: 20px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #333;
+}
+.adu-paragraph--tight {
+  margin-top: 16px;
+}
+.adu-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 28px;
+}
+.adu-heading-36--center {
+  text-align: center;
+}
+.adu-title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 51.92px;
+  letter-spacing: -1.2px;
+  color: #0f0f0f;
+}
+/* Smaller variant used by the two sections whose H2 is 42px in Figma
+   (Consultation, ROI) instead of the usual 44px. */
+.adu-title--sm {
+  font-size: 42px;
+  line-height: 49.56px;
+  color: #000;
+}
+@media (max-width: 900px) {
+  .adu-title {
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: -0.8px;
+  }
+}
+.adu-section-wrapper {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.adu-section-wrapper--mb90 {
+  margin-bottom: 90px;
+}
+
+@media screen and (max-width: 1024px){
+  .adu-section-wrapper--mb90 {
+    margin-bottom: 40px;
+  }
+}
+
+/* ===== 2-Bedroom ADU Intro Section ===== */
+.adu-intro-section__heading {
+  max-width: 820px;
+  margin: 0 auto 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.adu-intro-section__title {
+  text-align: center;
+}
+.adu-intro-section__body {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.adu-intro-section__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.adu-intro-section__paragraph {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  text-wrap: balance;
+  color: #0f0f0f;
+}
+.adu-intro-section__callout {
+  background: #fbf7f3;
+  border-left: 4px solid #d0b982;
+  border-radius: 20px;
+  padding: 24px 24px 24px 28px;
+}
+.adu-intro-section__callout-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.adu-intro-section__callout-icon {
+  display: flex;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+.adu-intro-section__callout-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-intro-section__callout-label span {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-intro-section__callout-text {
+  margin: 10px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 28.5px;
+  color: #0f0f0f;
+}
+.adu-intro-section__gallery {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.adu-intro-section__gallery-main {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 570 / 260;
+}
+.adu-intro-section__gallery-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-intro-section__gallery-row {
+  display: flex;
+  gap: 16px;
+}
+.adu-intro-section__gallery-row > div {
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 277 / 200;
+}
+.adu-intro-section__gallery-row img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 900px) {
+  .adu-intro-section__body {
+    flex-direction: column;
+  }
+}
+@media (max-width: 480px) {
+  .adu-intro-section__gallery-row {
+    flex-direction: column;
+  }
+  .adu-intro-section__gallery-row > div {
+    aspect-ratio: 570 / 260;
+  }
+}
+
+/* ===== Square Footage Section ===== */
+/* Background, border-radius, and spacing are set natively on the Elementor
+   container (elementor-element-23cb089) via its own settings, not here. */
+.adu-sqft-section {
+  width: 100%;
+}
+.adu-sqft-section__inner {
+  max-width: 1069px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-sqft-section__heading {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-sqft-section__subtitle {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  color: #0f0f0f;
+}
+.adu-sqft-section__cards {
+  display: flex;
+  gap: 20px;
+}
+.adu-sqft-card {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fff;
+  border-radius: 20px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.adu-sqft-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #e9dfc6;
+}
+.adu-sqft-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+.adu-sqft-card__value {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 37.4px;
+  color: #0f0f0f;
+}
+.adu-sqft-card__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-sqft-card__desc {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21.7px;
+  color: #0f0f0f;
+}
+.adu-sqft-section__body p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-sqft-section__body p + p {
+  margin-top: 24px;
+}
+@media (max-width: 900px) {
+    .adu-sqft-section__cards {
+    flex-direction: column;
+  }
+}
+
+/* ===== Two-Bath Section ===== */
+.adu-twobath-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.adu-twobath-section__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-twobath-section__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.adu-twobath-section__title {
+  max-width: 568px;
+}
+.adu-twobath-section__text p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-twobath-section__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.adu-twobath-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.adu-twobath-check__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  border-radius: 9999px;
+  background: #e9dfc6;
+}
+.adu-twobath-check__icon svg {
+  width: 14px;
+  height: 14px;
+}
+.adu-twobath-check span {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 23.25px;
+  color: #0f0f0f;
+}
+.adu-twobath-section__media {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.adu-twobath-section__image {
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 568 / 280;
+}
+.adu-twobath-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-twobath-quote {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #fbf7f3;
+  border-radius: 20px;
+  padding: 22px;
+}
+.adu-twobath-quote__icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  margin-top: 2px;
+}
+.adu-twobath-quote__icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-twobath-quote p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 23.25px;
+  color: #0f0f0f;
+}
+@media (max-width: 900px) {
+  .adu-twobath-section {
+    flex-direction: column;
+  }
+}
+
+/* ===== One-Bath Plan Showcase Section ===== */
+.adu-planshowcase {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.adu-planshowcase__media {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.adu-planshowcase__image {
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 568 / 420;
+}
+.adu-planshowcase__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-planshowcase__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-planshowcase__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.adu-planshowcase__title {
+  max-width: 569px;
+  text-wrap: pretty;
+}
+.adu-planshowcase__text p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-planshowcase__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22.5px;
+  color: #5a4b38;
+}
+.adu-planshowcase__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+@media (max-width: 900px) {
+  .adu-planshowcase {
+    flex-direction: column;
+  }
+}
+
+/* ===== Compare Section ===== */
+.adu-compare-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-compare-section__heading {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-compare-cards {
+  display: flex;
+  gap: 24px;
+}
+.adu-compare-card {
+   padding-top: 20px;
+
+}
+.adu-compare-card__inner{
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #fbf7f3;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px 0 rgba(90, 75, 56, 0.06);
+}
+.adu-compare-card--featured {
+  padding-top: 0;
+  border-radius: 24px;
+  background: #f0e9d8;
+  box-shadow: 0 24px 40px -20px rgba(90, 75, 56, 0.5);
+}
+.adu-compare-card__image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 378 / 180;
+}
+.adu-compare-card--featured .adu-compare-card__image {
+  aspect-ratio: 378 / 220;
+}
+.adu-compare-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-compare-card__pill {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  background: #fbf7f3;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16.5px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-compare-card--featured .adu-compare-card__pill {
+  background: #f0e9d8;
+}
+.adu-compare-card__body {
+  flex: 1 1 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+.adu-compare-card--featured .adu-compare-card__body {
+  padding: 28px;
+}
+.adu-compare-card__title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #0f0f0f;
+}
+.adu-compare-card--featured .adu-compare-card__title {
+  font-size: 22px;
+  line-height: 26.4px;
+}
+.adu-compare-card__text {
+  margin: 12px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 25.5px;
+  color: #404040;
+}
+.adu-compare-card--featured .adu-compare-card__text {
+  color: rgba(0, 0, 0, 0.85);
+}
+.adu-compare-card__stats {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+.adu-compare-stat {
+  flex: 1 1 0;
+  min-width: 0;
+  background: rgba(251, 247, 243, 0.95);
+  border-radius: 18px;
+  padding: 14px 8px;
+  text-align: center;
+}
+.adu-compare-stat__value {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 26.4px;
+  color: #5a4b38;
+}
+.adu-compare-stat__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18.2px;
+  color: #404040;
+}
+.adu-compare-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #fbf7f3;
+  border-radius: 20px;
+  padding: 26px;
+}
+.adu-compare-note__icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  margin-top: 2px;
+}
+.adu-compare-note__icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-compare-note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 25.6px;
+  color: #0f0f0f;
+}
+@media (max-width: 900px) {
+    .adu-compare-cards {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* ===== Included Features Section ===== */
+.adu-features-section {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.adu-features-section__heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+.adu-features-section__title {
+  line-height: 63.36px;
+  letter-spacing: -1.32px;
+}
+.adu-features-section__subtitle {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  color: #0f0f0f;
+}
+.adu-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 47px;
+}
+.adu-feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.adu-feature-item__icon {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+.adu-feature-item__icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.adu-feature-item__title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.48px;
+  color: #000;
+}
+.adu-feature-item__text {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22.4px;
+  letter-spacing: -0.14px;
+  color: #000;
+}
+@media (max-width: 900px) {
+  .adu-features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  .adu-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Pricing Section ===== */
+.adu-pricing-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-pricing-section__heading {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-pricing-summary {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.adu-pricing-summary__box {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 34px;
+  background: #fbf7f3;
+  border-radius: 24px;
+  width: 360px;
+}
+.adu-pricing-summary__price {
+  margin: 0;
+  max-width: 250px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 39.9px;
+  color: #0f0f0f;
+  text-align: center;
+}
+.adu-pricing-summary__caption {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #5a4b38;
+  text-align: center;
+  white-space: nowrap;
+}
+.adu-pricing-summary__text {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-pricing-lenders {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.adu-pricing-lenders__title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 27px;
+  color: #0f0f0f;
+  text-align: center;
+}
+.adu-pricing-lenders__grid {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+}
+.adu-pricing-lender-card {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 27px;
+  background: #fff;
+  border: 1px solid #c4a279;
+  border-radius: 20px;
+}
+.adu-pricing-lender-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #e9dfc6;
+}
+.adu-pricing-lender-card__icon svg {
+  width: 24px;
+  height: 24px;
+}
+.adu-pricing-lender-card__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 21px;
+  color: #0f0f0f;
+  text-align: center;
+}
+.adu-pricing-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: #fbf7f3;
+  border-left: 4px solid #d0b982;
+  border-radius: 22px;
+  padding: 28px 28px 28px 32px;
+}
+.adu-pricing-note__icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  margin-top: 2px;
+}
+.adu-pricing-note__icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-pricing-note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+@media (max-width: 900px) {
+  .adu-pricing-summary__box{
+    max-width: none;
+    width: auto;
+  }
+  .adu-pricing-summary__price {
+    max-width: none;
+  }
+    .adu-pricing-summary {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .adu-pricing-lenders__grid {
+    flex-direction: column;
+  }
+}
+
+/* ===== Layout safety net for custom ADU sections =====
+   Any Elementor container tagged with the "adu-custom-section" CSS class
+   (via its own Advanced > CSS Classes setting) always stretches its child
+   widget to full width, regardless of its auto-generated element ID or the
+   container's own Align Items setting in the Elementor editor UI. */
+.adu-custom-section {
+  align-items: stretch !important;
+}
+.adu-custom-section > .elementor-widget {
+  width: 100% !important;
+}
+/* adu-roi-section is the one custom section that still relies on its
+   *shared* wrapper container for its narrow-viewport side gutter (it has
+   no intrinsic side padding of its own - see the section's own CSS/comments
+   for why). Every other custom section now bakes its own guaranteed side
+   padding into its root element (max-width + padding + box-sizing), so
+   giving the shared wrapper padding too would double it up. Scope the
+   wrapper padding to only apply when a .adu-roi-section is actually inside
+   it (:has), and cancel it back out for any sibling sections sharing that
+   same wrapper so they keep exactly their own intrinsic padding. */
+/*@media (max-width: 1180px) {*/
+/*  .adu-custom-section:has(.adu-roi-section) {*/
+/*    padding-left: 20px !important;*/
+/*    padding-right: 20px !important;*/
+/*  }*/
+/*  .adu-custom-section:has(.adu-roi-section) .adu-milpitas-intro,*/
+/*  .adu-custom-section:has(.adu-roi-section) .adu-rentalmath-section,*/
+/*  .adu-custom-section:has(.adu-roi-section) .adu-premium-section,*/
+/*  .adu-custom-section:has(.adu-roi-section) .adu-type-section,*/
+/*  .adu-custom-section:has(.adu-roi-section) .adu-timeline-section {*/
+/*    margin-left: -20px !important;*/
+/*    margin-right: -20px !important;*/
+/*  }*/
+/*}*/
+
+/* ===== Consultation Section ===== */
+.adu-consultation-section {
+  display: flex;
+  align-items: center;
+  gap: 88px;
+  padding: 40px 20px;
+}
+.adu-consultation-section__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+.adu-consultation-section__text > p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #000;
+}
+.adu-consultation-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 500px;
+}
+.adu-consultation-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.5);
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 19.5px;
+  color: #000;
+  white-space: nowrap;
+}
+.adu-consultation-badge svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.adu-consultation-section__note {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24.75px;
+  color: #000;
+}
+.adu-consultation-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  padding: 15px 29px;
+  background: #d7b285;
+  border: 1px solid #c4a279;
+  border-radius: 9999px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #0f0f0f;
+  text-decoration: none;
+  cursor: pointer;
+}
+.adu-consultation-button svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.adu-consultation-section__media {
+  flex: 1 1 0;
+  min-width: 0;
+  align-self: stretch;
+}
+.adu-consultation-section__media .adu-consultation-section__image {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.adu-consultation-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 900px) {
+  .adu-consultation-badges {
+    max-width: none;
+  }
+  .adu-consultation-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+    .adu-consultation-section__media .adu-consultation-section__image {
+    min-height: 280px;
+  }
+}
+
+/* ===== Milpitas Intro Section ===== */
+.adu-milpitas-intro {
+  padding: 100px 20px 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+@media (max-width: 767px) {
+  .adu-milpitas-intro {
+    padding: 24px 20px 40px;
+  }
+}
+.adu-milpitas-intro__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-milpitas-intro__title {
+  max-width: 790px;
+}
+.adu-milpitas-intro__body {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.adu-milpitas-intro__media {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.adu-milpitas-intro__media-main {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 570 / 260;
+}
+.adu-milpitas-intro__media-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-milpitas-intro__media-row {
+  display: flex;
+  gap: 16px;
+}
+.adu-milpitas-intro__media-row > div {
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 277 / 190;
+}
+.adu-milpitas-intro__media-row img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-milpitas-intro__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.adu-milpitas-intro__text > p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-milpitas-intro__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fcfaf6;
+  border-radius: 16px;
+  padding: 18px;
+}
+.adu-milpitas-intro__note-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+}
+.adu-milpitas-intro__note-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-milpitas-intro__note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 23.25px;
+  color: #0f0f0f;
+}
+.adu-milpitas-intro__stats {
+  display: flex;
+  gap: 16px;
+}
+.adu-milpitas-stat {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px;
+  background: #fdfcf9;
+  border-radius: 20px;
+}
+.adu-milpitas-stat__icon {
+  width: 24px;
+  height: 24px;
+}
+.adu-milpitas-stat__icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-milpitas-stat__value {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 28.6px;
+  color: #0f0f0f;
+  text-align: center;
+  white-space: nowrap;
+}
+.adu-milpitas-stat__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18.2px;
+  color: #5a4b38;
+  text-align: center;
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .adu-milpitas-intro__body {
+    flex-direction: column;
+  }
+  .adu-milpitas-intro__stats {
+    flex-wrap: wrap;
+  }
+  .adu-milpitas-stat {
+    flex: 1 1 45%;
+  }
+}
+@media (max-width: 480px) {
+  .adu-milpitas-intro__media-row {
+    flex-direction: column;
+  }
+  .adu-milpitas-intro__media-row > div {
+    aspect-ratio: 570 / 260;
+  }
+}
+
+/* ===== Rental Math Section ===== */
+/* This section renders inside a shared per-post wrapper container
+   (see [adu_custom_page_sections]) alongside other custom sections, so its
+   cream background + rounded corners are drawn on the shortcode's own outer
+   element rather than the Elementor container (which is shared/unstyled). */
+.adu-rentalmath-section {
+  width: 100%;
+  background: #fcfbf7;
+  border-radius: 28px;
+  padding: 56px 64px;
+  box-sizing: border-box;
+}
+.adu-rentalmath {
+  width: 100%;
+  max-width: 1069px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-rentalmath__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-rentalmath__subtitle {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  color: #0f0f0f;
+}
+.adu-rentalmath__cards {
+  display: flex;
+  gap: 24px;
+}
+.adu-rentalmath-card {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 27px;
+  background: #fff;
+  border: 1px solid #c4a279;
+  border-radius: 20px;
+}
+.adu-rentalmath-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #e9dfc6;
+}
+.adu-rentalmath-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+.adu-rentalmath-card__value {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 28.6px;
+  color: #0f0f0f;
+}
+.adu-rentalmath-card__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 19.5px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-rentalmath-card__desc {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21.7px;
+  color: #0f0f0f;
+}
+.adu-rentalmath__columns {
+  display: flex;
+  gap: 20px;
+}
+.adu-rentalmath__columns p {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-rentalmath__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #fff;
+  border-left: 4px solid #d0b982;
+  border-radius: 20px;
+  padding: 24px 24px 24px 28px;
+}
+.adu-rentalmath__note-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+}
+.adu-rentalmath__note-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-rentalmath__note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #0f0f0f;
+}
+@media (max-width: 900px) {
+  .adu-rentalmath-section {
+    padding: 40px 32px;
+  }
+    .adu-rentalmath__cards {
+    flex-direction: column;
+  }
+  .adu-rentalmath__columns {
+    flex-direction: column;
+  }
+}
+
+/* ===== Premium (Location Advantage) Section ===== */
+.adu-premium-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.adu-premium-section__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-premium-section__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.adu-premium-section__text p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-premium-section__lead {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22.5px;
+  color: #5a4b38;
+}
+.adu-premium-section__media {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.adu-premium-section__image {
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 568 / 378;
+}
+.adu-premium-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-premium-section__points {
+  display: flex;
+  gap: 16px;
+}
+.adu-premium-point {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background: #fcfbf7;
+  border-radius: 16px;
+}
+.adu-premium-point svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+.adu-premium-point span {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22.5px;
+  color: #0f0f0f;
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .adu-premium-section {
+    flex-direction: column;
+  }
+    .adu-premium-point span {
+    white-space: normal;
+  }
+}
+
+/* ===== ADU Type (Detached vs Garage Conversion) Section ===== */
+.adu-type-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-type-section__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-type-section__subtitle {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  color: #0f0f0f;
+}
+.adu-type-cards {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+}
+.adu-type-card {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c4a279;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.adu-type-card__image {
+  width: 100%;
+  aspect-ratio: 577 / 230;
+}
+.adu-type-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-type-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+}
+.adu-type-card__heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.adu-type-card__icon {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+.adu-type-card__icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.adu-type-card__title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 33px;
+  color: #0f0f0f;
+}
+.adu-type-card__body p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #0f0f0f;
+}
+.adu-type-section__note {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fcfbf7;
+  border-radius: 20px;
+  padding: 26px;
+}
+.adu-type-section__note-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+}
+.adu-type-section__note-icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.adu-type-section__note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 25.6px;
+  color: #0f0f0f;
+}
+@media (max-width: 900px) {
+    .adu-type-cards {
+    flex-direction: column;
+  }
+  .adu-type-card {
+    /* flex: 1 1 0 (desktop, row layout) computes a 0 flex-basis on the now-
+       vertical main axis once the cards stack into a column, which can
+       collapse the card's height to 0 (content clipped by overflow:hidden,
+       only the border stays visible) since its height comes from the
+       aspect-ratio image inside. Switch to a plain block-like sizing so
+       height is driven by content again. */
+    flex: none;
+  }
+  .adu-type-section__note {
+    align-items: flex-start;
+  }
+}
+
+/* ===== Timeline & Costs Section ===== */
+.adu-timeline-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-timeline-section__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-timeline-section__badge {
+  /* Only delta from .adu-badge: this section's badge uses the cream fill
+     instead of the standard gold, per the Figma "Plan & Budget" design. */
+  background: #fcfbf7;
+}
+.adu-timeline-cost {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+.adu-timeline-cost__image {
+  flex-shrink: 0;
+  width: 300px;
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 300 / 220;
+}
+.adu-timeline-cost__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-timeline-cost__right {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.adu-timeline-cost__cards {
+  display: flex;
+  gap: 16px;
+}
+.adu-timeline-cost-card {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 24px;
+  background: #fcfbf7;
+  border-radius: 20px;
+}
+.adu-timeline-cost-card__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 19.5px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-timeline-cost-card__value {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 30.8px;
+  color: #0f0f0f;
+}
+.adu-timeline-cost__right p.adu-timeline-cost__desc {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-timeline-section__phases-label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 27px;
+  color: #0f0f0f;
+}
+.adu-timeline-steps {
+  display: flex;
+  gap: 20px;
+}
+.adu-timeline-step {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 29px;
+  background: #fff;
+  border: 1px solid #fcfbf7;
+  border-radius: 22px;
+}
+.adu-timeline-step__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.adu-timeline-step__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #fcfbf7;
+}
+.adu-timeline-step__icon img {
+  width: 22px;
+  height: 22px;
+}
+.adu-timeline-step__number {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 45px;
+  color: #fcfbf7;
+}
+.adu-timeline-step__title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 24.7px;
+  color: #0f0f0f;
+}
+.adu-timeline-step__duration {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  background: #fcfbf7;
+}
+.adu-timeline-step__duration svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+.adu-timeline-step__duration span {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #5a4b38;
+  white-space: nowrap;
+}
+.adu-timeline-step__desc {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21.7px;
+  color: #0f0f0f;
+}
+.adu-timeline-section__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #fcfbf7;
+  border-left: 4px solid #fcfbf7;
+  border-radius: 20px;
+  padding: 26px 26px 26px 30px;
+}
+.adu-timeline-section__note-icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  margin-top: 2px;
+}
+.adu-timeline-section__note-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-timeline-section__note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #0f0f0f;
+}
+
+@media (max-width: 900px) {
+  
+  .adu-timeline-cost__cards {
+    flex-direction: column;
+  }
+  .adu-timeline-steps {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .adu-timeline-cost {
+    flex-direction: column;
+  }
+  
+  .adu-timeline-cost__image {
+    width: 100%;
+  }
+  .adu-timeline-cost__cards {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 560px) {
+  .adu-timeline-cost__cards {
+    flex-direction: column;
+  }
+}
+
+/* ===== Milpitas ROI (Free Estimate) Section ===== */
+.adu-roi-section {
+  /* Pure background fill - no radius, no overflow clipping - so the cream
+     color always reaches every pixel of its box, right up to the true
+     viewport edge on the right (matches Figma: this outer panel has no
+     border-radius at all). */
+           width: 100%;
+  background: #fcfbf7;
+  position: relative;
+}
+.adu-roi-section__inner {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+  height: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+}
+.adu-roi-section__text {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  padding: 56px 0;
+}
+.adu-roi-section__text > p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #000;
+}
+.adu-roi-section__points {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.adu-roi-point {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 16px;
+}
+.adu-roi-point svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.adu-roi-point span {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 22.5px;
+  color: #000;
+}
+.adu-roi-section__lead {
+  font-size: 15px !important;
+  line-height: 24.75px !important;
+}
+.adu-roi-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 4px;
+  padding: 15px 29px;
+  background: #d7b285;
+  border: 1px solid #c4a279;
+  border-radius: 9999px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #0f0f0f;
+  text-decoration: none;
+  cursor: pointer;
+}
+.adu-roi-button:hover{
+  color: #0f0f0f;
+}
+.adu-roi-button svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.adu-roi-section__media {
+  flex: 1 1 0;
+  min-width: 0;
+  position: absolute;
+  right: 0;
+  max-width: 50vw;
+  height: 100%;
+}
+
+.adu-roi-section__media img {
+
+  height: 100%;
+
+  min-height: 100%;
+  width: auto;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 1024px) {
+  .adu-roi-section {
+    width: 100%;
+    margin-left: 0;
+  }
+  .adu-roi-section__inner {
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0;
+  }
+  .adu-roi-section__text {
+    max-width: none;
+    padding: 40px 0 0;
+  }
+    .adu-roi-section__media {
+    flex: 1 1 0;
+    min-width: 0;
+    position: relative;
+
+    max-width: none;
+  }
+  .adu-roi-section__media img {
+    min-height: 280px;
+  }
+}
+
+/* ===== San Mateo Intro Section ===== */
+.adu-sanmateo-intro{
+  margin-top: 80px;
+}
+
+@media (max-width: 1024px) {
+  .adu-sanmateo-intro {
+    margin-top: 40px !important;
+  }
+}
+
+.adu-sanmateo-intro__panel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 24px;
+}
+.adu-sanmateo-intro__bg {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-sanmateo-intro__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(57, 57, 57, 0.95) 0%, rgba(57, 57, 57, 0.8) 50%, rgba(0, 0, 0, 0) 100%);
+}
+.adu-sanmateo-intro__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 56px 64px;
+}
+.adu-sanmateo-intro__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.adu-sanmateo-intro__title {
+  margin: 24px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 54.6px;
+  letter-spacing: -1.3px;
+  color: #fbf7f3;
+}
+.adu-sanmateo-intro__paragraph {
+  margin: 24px 0 0;
+  max-width: 580px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #fbf7f3;
+  opacity: 0.9;
+}
+.adu-sanmateo-intro__paragraph--lede {
+  font-size: 17px;
+  line-height: 28px;
+  opacity: 0.95;
+}
+.adu-sanmateo-intro__paragraph--note {
+  margin-top: 16px;
+  font-style: italic;
+}
+.adu-sanmateo-intro__card {
+  flex-shrink: 0;
+  width: 320px;
+  max-width: 320px;
+  background: #fbf7f3;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+}
+.adu-sanmateo-intro__stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.adu-sanmateo-intro__stars svg {
+  width: 16px;
+  height: 16px;
+}
+.adu-sanmateo-intro__stars span {
+  margin-left: 4px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 19.5px;
+  color: #5a4b38;
+}
+.adu-sanmateo-intro__facts {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.adu-sanmateo-intro__facts li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #000;
+}
+.adu-sanmateo-intro__facts svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+@media (max-width: 900px) {
+  .adu-sanmateo-intro__content {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 40px 24px;
+    gap: 24px;
+  }
+  .adu-sanmateo-intro__text {
+    max-width: 100%;
+  }
+  .adu-sanmateo-intro__paragraph {
+    max-width: 100%;
+  }
+  .adu-sanmateo-intro__card {
+    width: 100%;
+    max-width: 100%;
+  }
+  .adu-sanmateo-intro__title {
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: -0.8px;
+  }
+}
+
+/* ===== San Mateo ROI Section ===== */
+.adu-sanmateo-roi {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.adu-sanmateo-roi__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.adu-sanmateo-roi__stats {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.adu-sanmateo-roi-stat {
+  background: #fbf7f3;
+  border: 1px solid #e9dfc6;
+  border-radius: 14px;
+  padding: 24px;
+}
+.adu-sanmateo-roi-stat__value {
+  margin: 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 32px;
+  color: #5a4b38;
+}
+.adu-sanmateo-roi-stat__label {
+  margin: 8px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #d7b285;
+}
+.adu-sanmateo-roi-stat__desc {
+  margin: 12px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #555;
+}
+@media (max-width: 900px) {
+  .adu-sanmateo-roi {
+    flex-direction: column;
+  }
+  .adu-sanmateo-roi__stats {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .adu-sanmateo-roi__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== San Mateo Financial Case Section ===== */
+.adu-sanmateo-financial__lede {
+  margin: 0;
+  max-width: 768px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 28px;
+  color: #333;
+}
+.adu-sanmateo-financial__cards {
+  margin-top: 32px;
+  display: flex;
+  gap: 20px;
+}
+.adu-sanmateo-financial-card {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.adu-sanmateo-financial-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.adu-sanmateo-financial-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: #e9dfc6;
+}
+.adu-sanmateo-financial-card__icon svg {
+  width: 20px;
+  height: 20px;
+}
+.adu-sanmateo-financial-card__number {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 18px;
+  color: #d7b285;
+}
+.adu-sanmateo-financial-card__title {
+  margin: 20px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 27px;
+  color: #000;
+}
+.adu-sanmateo-financial-card__desc {
+  margin: 8px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #444;
+}
+.adu-sanmateo-financial__callout {
+  margin-top: 32px;
+  background: rgba(233, 223, 198, 0.4);
+  border: 1px dashed #d7b285;
+  border-radius: 14px;
+  padding: 24px;
+}
+.adu-sanmateo-financial__callout p {
+  margin: 0;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif !important;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  color: #5a4b38;
+}
+@media (max-width: 900px) {
+  .adu-sanmateo-financial__cards {
+    flex-direction: column;
+  }
+}
+
+/* ===== San Mateo Financing Section ===== */
+.adu-sanmateo-financing__intro {
+  max-width: 768px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.adu-sanmateo-financing__lede {
+  margin: 16px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #5a4b38;
+}
+.adu-sanmateo-financing__options {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.adu-sanmateo-financing-option {
+  display: flex;
+  gap: 20px;
+}
+.adu-sanmateo-financing-option__icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: #d7b285;
+}
+.adu-sanmateo-financing-option__icon svg {
+  width: 20px;
+  height: 20px;
+}
+.adu-sanmateo-financing-option__title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 28.5px;
+  color: #000;
+}
+.adu-sanmateo-financing-option__desc {
+  margin: 8px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #444;
+}
+.adu-sanmateo-financing__closing {
+  margin: 32px auto 0;
+  max-width: 896px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #333;
+}
+@media (max-width: 700px) {
+  .adu-sanmateo-financing__options {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== San Mateo Tight Lots Section ===== */
+.adu-sanmateo-lots__intro {
+  max-width: 768px;
+}
+.adu-sanmateo-lots__paragraph {
+  margin: 20px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #333;
+}
+.adu-sanmateo-lots__rows {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.adu-sanmateo-lots-row {
+  display: flex;
+  align-items: stretch;
+  min-height: 300px;
+  background: #fbf7f3;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.adu-sanmateo-lots-row--reverse {
+  flex-direction: row-reverse;
+}
+.adu-sanmateo-lots-row__media {
+  flex: 0 0 40%;
+  min-width: 0;
+}
+.adu-sanmateo-lots-row__img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-sanmateo-lots-row__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 64px;
+}
+.adu-sanmateo-lots-row__title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 35.75px;
+  color: #000;
+}
+.adu-sanmateo-lots-row__desc {
+  margin: 16px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 25px;
+  color: #444;
+}
+@media (max-width: 900px) {
+  .adu-sanmateo-lots-row,
+  .adu-sanmateo-lots-row--reverse {
+    flex-direction: column;
+  }
+  .adu-sanmateo-lots-row__media {
+    flex: none;
+    width: 100%;
+    height: 220px;
+  }
+  .adu-sanmateo-lots-row__text {
+    padding: 24px;
+  }
+}
+
+/* ===== San Mateo Process Section ===== */
+.adu-sanmateo-process {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+}
+.adu-sanmateo-process__media {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.adu-sanmateo-process__media img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-sanmateo-process__badge-card {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.95);
+}
+.adu-sanmateo-process__badge-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: #d7b285;
+}
+.adu-sanmateo-process__badge-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.adu-sanmateo-process__badge-title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+  color: #5a4b38;
+}
+.adu-sanmateo-process__badge-desc {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19.5px;
+  color: #555;
+}
+.adu-sanmateo-process__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.adu-sanmateo-process__checklist {
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+}
+.adu-sanmateo-process__checklist li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #5a4b38;
+}
+.adu-sanmateo-process__checklist svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+@media (max-width: 900px) {
+  .adu-sanmateo-process {
+    flex-direction: column;
+  }
+  .adu-sanmateo-process__media {
+    min-height: 320px;
+  }
+  .adu-sanmateo-process__badge-card {
+    flex-wrap: wrap;
+  }
+  .adu-sanmateo-process__checklist {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== San Mateo Free Estimate Section ===== */
+.adu-sanmateo-estimate {
+  position: relative;
+  overflow: hidden;
+}
+.adu-sanmateo-estimate__blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(64px);
+  pointer-events: none;
+}
+.adu-sanmateo-estimate__blob--1 {
+  width: 384px;
+  height: 384px;
+  right: -100px;
+  bottom: -80px;
+  background: rgba(215, 178, 133, 0.2);
+}
+.adu-sanmateo-estimate__blob--2 {
+  width: 288px;
+  height: 288px;
+  left: -80px;
+  top: -80px;
+  background: rgba(215, 178, 133, 0.1);
+}
+.adu-sanmateo-estimate__content {
+  position: relative;
+  z-index: -1;
+  background: #fbf7f3;
+  border-radius: 24px;
+  padding: 64px;
+  overflow: hidden;
+}
+.adu-sanmateo-estimate__title {
+  margin: 20px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 55px;
+  color: #000;
+}
+.adu-sanmateo-estimate__paragraph {
+  margin: 20px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #000;
+  opacity: 0.9;
+}
+.adu-sanmateo-estimate__paragraph--tight {
+  margin-top: 16px;
+}
+@media (max-width: 900px) {
+  .adu-sanmateo-estimate__content {
+    padding: 40px 20px;
+  }
+  .adu-sanmateo-estimate__title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+/* ===== San Jose Rules At a Glance Section ===== */
+.adu-sanjose-rules__intro {
+  text-align: center;
+}
+.adu-sanjose-rules__lede {
+  margin-top: 20px;
+}
+.adu-sanjose-rules__cards {
+  margin-top: 40px;
+  display: flex;
+  gap: 16px;
+}
+.adu-sanjose-rules-card {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fbf7f3;
+  border: 1px solid #e9dfc6;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.adu-sanjose-rules-card__media {
+  aspect-ratio: 401 / 301;
+}
+.adu-sanjose-rules-card__media img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-sanjose-rules-card__body {
+  padding: 24px;
+}
+.adu-sanjose-rules-card__title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 28.5px;
+  color: #000;
+}
+.adu-sanjose-rules__desc {
+  margin: 8px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  color: #444;
+}
+.adu-sanjose-rules__facts {
+  margin-top: 48px;
+  display: flex;
+  gap: 16px;
+}
+.adu-sanjose-rules-fact {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.adu-sanjose-rules-fact__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.adu-sanjose-rules-fact__icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: #e9dfc6;
+}
+.adu-sanjose-rules-fact__icon svg {
+  width: 20px;
+  height: 20px;
+}
+.adu-sanjose-rules-fact__value {
+  margin: 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 28px;
+  color: #5a4b38;
+}
+.adu-sanjose-rules-fact__label {
+  margin: 16px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000;
+}
+.adu-sanjose-rules__closing {
+  margin: 24px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #333;
+}
+@media (max-width: 900px) {
+  .adu-sanjose-rules__cards,
+  .adu-sanjose-rules__facts {
+    flex-direction: column;
+  }
+  .adu-sanjose-rules-card {
+    flex: none;
+  }
+}
+
+/* ===== San Jose Build Path Section ===== */
+.adu-sanjose-path__steps {
+  margin-top: 40px;
+  position: relative;
+  display: flex;
+  gap: 16px;
+}
+.adu-sanjose-path__steps::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 48px;
+  border-top: 1px dashed #d7b285;
+  z-index: 0;
+}
+.adu-sanjose-path-step {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.adu-sanjose-path-step__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: #d7b285;
+}
+.adu-sanjose-path-step__icon svg {
+  width: 20px;
+  height: 20px;
+}
+.adu-sanjose-path-step__meta {
+  margin: 16px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-sanjose-path-step__title {
+  margin: 8px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000;
+}
+.adu-sanjose-path-step__desc {
+  margin: 8px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #555;
+}
+.adu-sanjose-path__stats {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+.adu-sanjose-path-stat {
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 16px;
+  padding: 28px;
+}
+.adu-sanjose-path-stat--cream {
+  background: #fbf7f3;
+  border: 1px solid #e9dfc6;
+}
+.adu-sanjose-path-stat--gold {
+  background: #d7b285;
+}
+.adu-sanjose-path-stat__label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-sanjose-path-stat__value {
+  margin: 12px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 42px;
+  color: #5a4b38;
+}
+.adu-sanjose-path-stat__desc {
+  margin: 12px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #444;
+}
+.adu-sanjose-path-stat--gold .adu-sanjose-path-stat__desc {
+  opacity: 0.9;
+}
+@media (max-width: 900px) {
+  .adu-sanjose-path__steps {
+    flex-direction: column;
+  }
+  .adu-sanjose-path__steps::before {
+    display: none;
+  }
+  .adu-sanjose-path__stats {
+    flex-direction: column;
+  }
+}
+
+/* ===== Spanish ADU project page =====
+   This page follows Figma's own container width (1248px) instead of the
+   .adu-section-wrapper convention used on the city pages, per explicit
+   request. */
+.adu-project-wrapper {
+  width: 100%;
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.adu-project-wrapper--mb90 {
+  margin-bottom: 90px;
+}
+@media screen and (max-width: 1024px) {
+  .adu-project-wrapper--mb90 {
+    margin-bottom: 40px;
+  }
+}
+
+/* ===== Spanish ADU Intro Section ===== */
+.adu-spanish-intro {
+  text-align: center;
+}
+.adu-spanish-intro__paragraph {
+  margin: 20px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #333;
+}
+
+/* ===== Spanish ADU Project Snapshot Section ===== */
+.adu-spanish-snapshot {
+  display: flex;
+  gap: 40px;
+}
+.adu-spanish-snapshot__intro {
+  flex: 0 0 40%;
+  min-width: 0;
+}
+.adu-spanish-snapshot__heading {
+  margin: 20px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 35px;
+  color: #000;
+}
+.adu-spanish-snapshot__paragraph {
+  margin: 20px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 25.6px;
+  color: #333;
+}
+.adu-spanish-snapshot__card {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fbf7f3;
+  border-radius: 16px;
+  padding: 32px;
+}
+.adu-spanish-snapshot__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.adu-spanish-snapshot__list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px dashed #e9dfc6;
+}
+.adu-spanish-snapshot__list li:last-child {
+  border-bottom: none;
+}
+.adu-spanish-snapshot__list-label {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 22.5px;
+  color: #5a4b38;
+}
+.adu-spanish-snapshot__list-value {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #000;
+  text-align: right;
+}
+.adu-spanish-snapshot__features {
+  margin-top: 24px;
+}
+.adu-spanish-snapshot__features-label {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-spanish-snapshot__features-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+  row-gap: 12px;
+}
+.adu-spanish-snapshot__features-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 22.5px;
+  color: #000;
+}
+.adu-spanish-snapshot__features-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  border-radius: 9999px;
+  background: #d7b285;
+}
+.adu-spanish-snapshot__features-icon svg {
+  width: 12px;
+  height: 12px;
+}
+@media (max-width: 900px) {
+  .adu-spanish-snapshot {
+    flex-direction: column;
+  }
+  .adu-spanish-snapshot__intro {
+    flex: none;
+  }
+  .adu-spanish-snapshot__features-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Spanish ADU Design Story Section ===== */
+.adu-spanish-story > .adu-heading-36 {
+  max-width: 50%;
+}
+.adu-spanish-story__body {
+  margin-top: 40px;
+  display: flex;
+  gap: 40px;
+}
+.adu-spanish-story__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.adu-spanish-story__text p {
+  margin: 20px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #333;
+}
+.adu-spanish-story__text p:first-child {
+  margin-top: 0;
+}
+.adu-spanish-story__gallery {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.adu-spanish-story__gallery-main {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.adu-spanish-story__gallery-main::before {
+  content: '';
+  display: block;
+  padding-top: 133.33%;
+}
+.adu-spanish-story__gallery-main img {
+  position: absolute;
+  inset: 0;
+}
+.adu-spanish-story__gallery-stack {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.adu-spanish-story__gallery-sq {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.adu-spanish-story__gallery-sq::before {
+  content: '';
+  display: block;
+  padding-top: 100%;
+}
+.adu-spanish-story__gallery-sq img {
+  position: absolute;
+  inset: 0;
+}
+.adu-spanish-story__gallery img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-spanish-story__card {
+  margin-top: 56px;
+  background: #fbf7f3;
+  border: 1px solid #e9dfc6;
+  border-radius: 16px;
+  padding: 48px;
+  display: flex;
+  gap: 32px;
+}
+.adu-spanish-story__card-text {
+  flex: 1 1 56%;
+  min-width: 0;
+}
+.adu-spanish-story__card-paragraph {
+  margin: 16px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #333;
+}
+.adu-spanish-story__features {
+  flex: 1 1 40%;
+  min-width: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.adu-spanish-story__features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 22px;
+  color: #000;
+}
+.adu-spanish-story__features-icon {
+  flex-shrink: 0;
+  width: 31px;
+  height: 31px;
+}
+@media (max-width: 900px) {
+  .adu-spanish-story > .adu-heading-36 {
+    max-width: none;
+  }
+  .adu-spanish-story__body {
+    flex-direction: column;
+  }
+  .adu-spanish-story__card {
+    flex-direction: column;
+    padding: 24px;
+  }
+}
+
+/* ===== Spanish ADU "How We Built It" Section ===== */
+.adu-spanish-build__intro {
+  max-width: 672px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.adu-spanish-build__intro .adu-paragraph {
+  margin-top: 16px;
+}
+.adu-spanish-build__grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.adu-spanish-build-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: #d7b285;
+}
+.adu-spanish-build-card__icon svg {
+  width: 20px;
+  height: 20px;
+}
+.adu-spanish-build-card__title {
+  margin: 20px 0 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  color: #000;
+}
+.adu-spanish-build-card__desc {
+  margin: 12px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #444;
+}
+.adu-spanish-build__quote {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #fbf7f3;
+  border-radius: 16px;
+  padding: 40px;
+}
+.adu-spanish-build__quote-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  background: #d7b285;
+}
+.adu-spanish-build__quote-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.adu-spanish-build__quote-text {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #000;
+}
+@media (max-width: 900px) {
+  .adu-spanish-build__grid {
+    grid-template-columns: 1fr;
+  }
+  .adu-spanish-build__quote {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+}
+
+/* ===== Spanish ADU "Want an ADU Like This?" CTA Section ===== */
+.adu-heading-36--brown {
+  color: #5a4b38;
+}
+.adu-spanish-cta {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background: #fbf7f3;
+  border-radius: 20px;
+  padding: 64px;
+}
+.adu-spanish-cta__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.adu-spanish-cta__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+.adu-spanish-cta__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 29px;
+  border-radius: 9999px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.adu-spanish-cta__button svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.adu-spanish-cta__button--filled {
+  background: #d7b285;
+  border: 1px solid #c4a279;
+  color: #0f0f0f;
+}
+.adu-spanish-cta__button--outline {
+  background: transparent;
+  border: 1px solid #5a4b38;
+  color: #5a4b38;
+}
+.adu-spanish-cta__stats {
+  flex: 0 0 443px;
+  width: 443px;
+  display: flex;
+  flex-direction: column;
+}
+.adu-spanish-cta__stat {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+}
+.adu-spanish-cta__stat + .adu-spanish-cta__stat {
+  margin-top: 16px;
+}
+.adu-spanish-cta__stat-number {
+  flex-shrink: 0;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 28px;
+  color: #d7b285;
+}
+.adu-spanish-cta__stat-title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 25.5px;
+  color: #5a4b38;
+}
+.adu-spanish-cta__stat-desc {
+  margin: 4px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  color: #555;
+}
+.adu-spanish-cta__rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 24px;
+  padding-left: 8px;
+}
+.adu-spanish-cta__rating svg {
+  width: 16px;
+  height: 16px;
+}
+.adu-spanish-cta__rating-text {
+  margin-left: 4px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 19.5px;
+  color: #5a4b38;
+}
+@media (max-width: 900px) {
+  .adu-spanish-cta {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 32px 24px;
+  }
+  .adu-spanish-cta__stats {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  .adu-spanish-cta__buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .adu-spanish-cta__button {
+    justify-content: center;
+  }
+}
+
+/* ===== Fair Oaks Intro Section ===== */
+.adu-fairoaks-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+.adu-fairoaks-intro__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-fairoaks-intro__body {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.adu-fairoaks-intro__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-fairoaks-intro__text > p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-intro__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.adu-fairoaks-intro__pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 9999px;
+  background: #e9dfc6;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 19.5px;
+  color: #5a4b38;
+  white-space: nowrap;
+}
+.adu-fairoaks-intro__media {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.adu-fairoaks-intro__media-main {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.adu-fairoaks-intro__media-main::before {
+  content: '';
+  display: block;
+  padding-top: 43.86%;
+}
+.adu-fairoaks-intro__media-main img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-fairoaks-intro__media-row {
+  display: flex;
+  gap: 16px;
+}
+.adu-fairoaks-intro__media-row > div {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.adu-fairoaks-intro__media-row > div::before {
+  content: '';
+  display: block;
+  padding-top: 65%;
+}
+.adu-fairoaks-intro__media-row img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-fairoaks-intro__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #fcfbf8;
+  border-left: 3px solid #d0b982;
+  border-radius: 16px;
+  padding: 24px;
+}
+.adu-fairoaks-intro__note-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+}
+.adu-fairoaks-intro__note-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-fairoaks-intro__note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #000;
+}
+@media (max-width: 900px) {
+  .adu-fairoaks-intro__body {
+    flex-direction: column;
+  }
+}
+@media (max-width: 480px) {
+  .adu-fairoaks-intro__media-row {
+    flex-direction: column;
+  }
+  .adu-fairoaks-intro__media-row > div {
+    flex: none;
+  }
+  .adu-fairoaks-intro__media-row > div::before {
+    padding-top: 45.6%;
+  }
+}
+
+/* ===== Fair Oaks "Big Lots, Bigger Possibilities" Section ===== */
+.adu-fairoaks-lots {
+  display: flex;
+  align-items: stretch;
+  gap: 44px;
+}
+.adu-fairoaks-lots__media {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.adu-fairoaks-lots__media img {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-fairoaks-lots__content {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-fairoaks-lots__body-text {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-lots__text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-fairoaks-lots__text .adu-title {
+  margin: 0;
+}
+.adu-fairoaks-lots__checklist-block {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-fairoaks-lots__checklist-group {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-fairoaks-lots__checklist-intro {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 22.5px;
+  color: #5a4b38;
+}
+.adu-fairoaks-lots__checklist {
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.adu-fairoaks-lots__check-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background: #fcfbf8;
+  border-radius: 12px;
+}
+.adu-fairoaks-lots__check-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+.adu-fairoaks-lots__check-icon svg {
+  width: auto;
+  height: 40px;
+  max-width: 40px;
+}
+.adu-fairoaks-lots__check-text {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 22.5px;
+  color: #0f0f0f;
+}
+@media (max-width: 900px) {
+  .adu-fairoaks-lots {
+    flex-direction: column;
+  }
+  .adu-fairoaks-lots__media {
+    flex: none;
+  }
+  .adu-fairoaks-lots__media::before {
+    content: '';
+    display: block;
+    padding-top: 130%;
+  }
+  .adu-fairoaks-lots__media img {
+    position: absolute;
+    inset: 0;
+  }
+}
+
+/* ===== Fair Oaks "Aging Parents" Section ===== */
+.adu-fairoaks-parents {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-fairoaks-parents__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-fairoaks-parents__body {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.adu-fairoaks-parents__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.adu-fairoaks-parents__text p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-parents__media {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.adu-fairoaks-parents__media::before {
+  content: '';
+  display: block;
+  padding-top: 53.2%;
+}
+.adu-fairoaks-parents__media img {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-fairoaks-parents__cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.adu-fairoaks-parents-card {
+  background: #fff;
+  border: 1px solid #c4a279;
+  border-radius: 20px;
+  padding: 24px;
+}
+.adu-fairoaks-parents-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #e9dfc6;
+}
+.adu-fairoaks-parents-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+.adu-fairoaks-parents-card__title {
+  margin: 16px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21.6px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-parents-card__desc {
+  margin: 4px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-parents__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #fcfbf8;
+  border-radius: 20px;
+  padding: 26px;
+}
+.adu-fairoaks-parents__note-icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  margin-top: 2px;
+}
+.adu-fairoaks-parents__note-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.adu-fairoaks-parents__note p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: #000;
+}
+@media (max-width: 900px) {
+  .adu-fairoaks-parents__body {
+    flex-direction: column;
+  }
+  .adu-fairoaks-parents__media {
+    flex: none;
+    width: 100%;
+  }
+  .adu-fairoaks-parents__media::before {
+    padding-top: 70%;
+  }
+  .adu-fairoaks-parents__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .adu-fairoaks-parents__cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Fair Oaks "Designing an ADU That Matches Your Main Home" Section ===== */
+.adu-fairoaks-match-band {
+  width: 100%;
+  background: #fcfbf8;
+  padding: 56px 0 64px;
+}
+.adu-fairoaks-match {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+.adu-fairoaks-match__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-fairoaks-match__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+.adu-fairoaks-match__text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.adu-fairoaks-match__text p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-match__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.adu-fairoaks-match__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 15px;
+  background: #fff;
+  border: 1px solid #c4a279;
+  border-radius: 9999px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 19.5px;
+  color: #5a4b38;
+  white-space: nowrap;
+}
+.adu-fairoaks-match__pill svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.adu-fairoaks-match__media {
+  position: relative;
+  flex: 0 0 340px;
+  width: 340px;
+  border-radius: 22px;
+  overflow: hidden;
+}
+.adu-fairoaks-match__media::before {
+  content: '';
+  display: block;
+  padding-top: 74%;
+}
+.adu-fairoaks-match__media img {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+.adu-fairoaks-match__card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #fff;
+  border: 1px solid #c4a279;
+  border-radius: 22px;
+  padding: 32px 28px;
+}
+.adu-fairoaks-match__card-text {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.adu-fairoaks-match__card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.adu-fairoaks-match__card-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #e9dfc6;
+}
+.adu-fairoaks-match__card-icon svg {
+  width: 22px;
+  height: 22px;
+}
+.adu-fairoaks-match__card-title {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-match__card-desc {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-match__card-media {
+  position: relative;
+  flex: 0 0 300px;
+  width: 300px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.adu-fairoaks-match__card-media::before {
+  content: '';
+  display: block;
+  padding-top: 60%;
+}
+.adu-fairoaks-match__card-media img {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 900px) {
+  .adu-fairoaks-match__row {
+    flex-direction: column;
+  }
+  .adu-fairoaks-match__media {
+    flex: none;
+    width: 100%;
+  }
+  .adu-fairoaks-match__card {
+    flex-direction: column;
+  }
+  .adu-fairoaks-match__card-media {
+    flex: none;
+    width: 100%;
+  }
+  .adu-fairoaks-match__card-media::before {
+    padding-top: 55%;
+  }
+}
+
+/* ===== Fair Oaks "County Approvals" Section ===== */
+.adu-fairoaks-approvals {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.adu-fairoaks-approvals__heading {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+.adu-fairoaks-approvals__lede {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-approvals__prices {
+  display: flex;
+  gap: 24px;
+}
+.adu-fairoaks-approvals-price {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fcfbf8;
+  border-radius: 22px;
+  padding: 28px;
+}
+.adu-fairoaks-approvals-price__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #d7b285;
+}
+.adu-fairoaks-approvals-price__icon svg {
+  width: 22px;
+  height: 22px;
+}
+.adu-fairoaks-approvals-price__label {
+  margin: 8px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #5a4b38;
+}
+.adu-fairoaks-approvals-price__value {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 35.2px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-approvals__body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26.4px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-approvals__steps {
+  display: flex;
+  gap: 20px;
+}
+.adu-fairoaks-approvals-step {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #c4a279;
+  border-radius: 22px;
+  padding: 28px;
+}
+.adu-fairoaks-approvals-step__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.adu-fairoaks-approvals-step__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #e9dfc6;
+}
+.adu-fairoaks-approvals-step__icon svg {
+  width: 22px;
+  height: 22px;
+}
+.adu-fairoaks-approvals-step__number {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 45px;
+  color: #d0b982;
+}
+.adu-fairoaks-approvals-step__title {
+  margin: 12px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 23.4px;
+  color: #0f0f0f;
+}
+.adu-fairoaks-approvals-step__duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 4px 12px;
+  background: #e9dfc6;
+  border-radius: 9999px;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  color: #5a4b38;
+  white-space: nowrap;
+}
+.adu-fairoaks-approvals-step__duration svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+.adu-fairoaks-approvals-step__desc {
+  margin: 12px 0 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21.7px;
+  color: #0f0f0f;
+}
+@media (max-width: 900px) {
+  .adu-fairoaks-approvals__prices {
+    flex-direction: column;
+  }
+  .adu-fairoaks-approvals__steps {
+    flex-direction: column;
+  }
+}
+@media (max-width: 600px) {
+  .adu-fairoaks-approvals {
+    gap: 24px;
+  }
+  .adu-fairoaks-approvals__heading {
+    gap: 8px;
+  }
+  .adu-fairoaks-approvals__lede {
+    font-size: 15px;
+    line-height: 23px;
+  }
+  .adu-fairoaks-approvals .adu-fairoaks-parents__note {
+    gap: 10px;
+    padding: 18px;
+  }
+  .adu-fairoaks-approvals .adu-fairoaks-parents__note p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+  .adu-fairoaks-approvals__prices {
+    gap: 14px;
+  }
+  .adu-fairoaks-approvals-price {
+    padding: 18px;
+  }
+  .adu-fairoaks-approvals-price__icon {
+    width: 38px;
+    height: 38px;
+  }
+  .adu-fairoaks-approvals-price__icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  .adu-fairoaks-approvals-price__value {
+    font-size: 26px;
+    line-height: 29px;
+  }
+  .adu-fairoaks-approvals__body {
+    font-size: 15px;
+    line-height: 23px;
+  }
+  .adu-fairoaks-approvals__steps {
+    gap: 12px;
+  }
+  .adu-fairoaks-approvals-step {
+    padding: 18px;
+  }
+  .adu-fairoaks-approvals-step__icon {
+    width: 38px;
+    height: 38px;
+  }
+  .adu-fairoaks-approvals-step__icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  .adu-fairoaks-approvals-step__number {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .adu-fairoaks-approvals-step__title {
+    margin-top: 8px;
+    font-size: 16px;
+  }
+  .adu-fairoaks-approvals-step__duration {
+    margin-top: 8px;
+  }
+  .adu-fairoaks-approvals-step__desc {
+    margin-top: 8px;
+    font-size: 13px;
+    line-height: 19px;
+  }
+}
+

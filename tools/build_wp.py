@@ -14,7 +14,13 @@ from urllib.parse import urlparse, unquote
 
 SRC, REPO = sys.argv[1], sys.argv[2]
 DYN = sys.argv[3] if len(sys.argv) > 3 else None
+# SITE: "main" (imkatconstruction.com) or a WordPress multisite sub-site such as "reno" (/reno/)
+SITE = sys.argv[4] if len(sys.argv) > 4 else "main"
 ORIGIN = "https://imkatconstruction.com"
+SUF = "" if SITE == "main" else "-" + SITE          # pages-reno.json, shell-reno.json, paths-reno.json
+WEB = "/wp" if SITE == "main" else "/wp/" + SITE      # public URL base for this site's assets
+KEY = "" if SITE == "main" else SITE + ":"           # namespace for header/footer/popup keys
+HTML_SUB = "" if SITE == "main" else SITE + "/"      # content/wp/html/<site>/...
 
 d = json.load(open(SRC))
 dyn = json.load(open(DYN)) if DYN and os.path.exists(DYN) else {"popups": {}, "ajax": {}, "parts": {}, "map": {}, "css": {}, "inline": {}}
@@ -23,10 +29,10 @@ d["css"].update(dyn.get("css", {}))
 extra_inline = dict(dyn.get("inline", {}))
 d["inline"].update(extra_inline)
 
-pub = os.path.join(REPO, "public", "wp")
+pub = os.path.join(REPO, "public", WEB.strip("/"))
 for sub in ("fonts", "css/p", "css/f"):
     os.makedirs(os.path.join(pub, sub), exist_ok=True)
-os.makedirs(os.path.join(REPO, "content", "wp", "html"), exist_ok=True)
+os.makedirs(os.path.join(REPO, "content", "wp", "html", HTML_SUB), exist_ok=True)
 
 # ---------- fonts ----------
 font_map = {}
@@ -34,7 +40,7 @@ for url, b64 in d["fonts"].items():
     base = os.path.basename(urlparse(url).path)
     name = hashlib.sha1(url.encode()).hexdigest()[:8] + "-" + re.sub(r"[^A-Za-z0-9._-]", "_", base)
     open(os.path.join(pub, "fonts", name), "wb").write(base64.b64decode(b64))
-    font_map[url] = "/wp/fonts/" + name
+    font_map[url] = WEB + "/fonts/" + name
 
 FONT_RE = re.compile(r"url\((['\"]?)(https?:[^'\")]+?\.(?:woff2?|ttf|otf|eot))((?:[?#][^'\")]*)?)\1\)")
 
@@ -57,12 +63,12 @@ pages = d["pages"]
 n = len(pages)
 use = Counter(u for p in pages.values() for u in p["css"])
 iuse = Counter(k for p in pages.values() for k in p["inline"])
-home = pages["/"]
+home = pages["/" if SITE == "main" else f"/{SITE}/"]
 global_css = [u for u in home["css"] if use[u] == n]
 global_inline = [k for k in home["inline"] if iuse[k] == n]
 
 # popups used site-wide (estimate, mobile menu, brochure) need their CSS globally
-always_popup_css = [f"{ORIGIN}/wp-content/uploads/elementor/css/post-{i}.css" for i in ("6531", "128", "5650")]
+always_popup_css = [u for u in d["css"] for i in ("6531", "128", "5650") if u.endswith(f"/elementor/css/post-{i}.css")]
 for u in always_popup_css:
     if u not in global_css and u in d["css"]:
         global_css.append(u)
@@ -85,6 +91,10 @@ open(os.path.join(pub, "css", "global.css"), "w").write(bundle(global_css, globa
 
 # ---------- link rewriting ----------
 built = set(pages.keys())
+# pages built for the other sites (so cross-site links stay on the new site)
+for fn in os.listdir(os.path.join(REPO, "content")):
+    if fn.startswith("paths") and fn.endswith(".json") and fn != f"paths{SUF}.json":
+        built |= set(json.load(open(os.path.join(REPO, "content", fn))))
 
 
 def map_href(h):
@@ -167,7 +177,7 @@ def popups_for(html, header, footer):
 # ---------- pages ----------
 meta = {}
 for i, (path, p) in enumerate(sorted(pages.items())):
-    pid = "home" if path == "/" else re.sub(r"[^a-z0-9]+", "-", path.strip("/").lower()).strip("-") or f"p{i}"
+    pid = "home" if path in ("/", f"/{SITE}/") else re.sub(r"[^a-z0-9]+", "-", path.strip("/").lower()).strip("-") or f"p{i}"
     page_css = [u for u in p["css"] if u not in global_css]
     page_inline = [k for k in p["inline"] if k not in global_inline]
     css_files = []
@@ -178,15 +188,18 @@ for i, (path, p) in enumerate(sorted(pages.items())):
         fpath = os.path.join(pub, "css", "f", name)
         if not os.path.exists(fpath):
             open(fpath, "w").write(fix_css(d["css"][u]))
-        css_files.append("/wp/css/f/" + name)
+        css_files.append(WEB + "/css/f/" + name)
     inline_text = bundle([], page_inline)
     if inline_text.strip():
-        css_files.append(f"/wp/css/p/{pid}.css")
+        css_files.append(f"{WEB}/css/p/{pid}.css")
         open(os.path.join(pub, "css", "p", pid + ".css"), "w").write(inline_text)
-    open(os.path.join(REPO, "content", "wp", "html", pid + ".html"), "w").write(fix_html(p["html"]))
+    open(os.path.join(REPO, "content", "wp", "html", HTML_SUB + pid + ".html"), "w").write(fix_html(p["html"]))
     m = re.search(r"\b(page-id-\d+|postid-\d+)\b", p["bodyClass"])
     meta[path] = {
-        "id": pid,
+        "id": HTML_SUB + pid,
+        "site": SITE,
+        "wpBase": WEB,
+        "globalCss": WEB + "/css/global.css",
         "title": htmlmod.unescape(p["title"]),
         "description": htmlmod.unescape(p["desc"]),
         "ogImage": p.get("ogImage", ""),
@@ -197,23 +210,25 @@ for i, (path, p) in enumerate(sorted(pages.items())):
         "header": "h" + (dyn.get("map", {}).get(path, {}).get("header") or "88"),
         "footer": "f" + (dyn.get("map", {}).get(path, {}).get("footer") or "759"),
     }
-    meta[path]["popups"] = popups_for(p["html"], meta[path]["header"], meta[path]["footer"])
-json.dump(meta, open(os.path.join(REPO, "content", "wp", "pages.json"), "w"), ensure_ascii=False, indent=0)
+    meta[path]["popups"] = [KEY + i for i in popups_for(p["html"], meta[path]["header"], meta[path]["footer"])]
+    meta[path]["header"] = KEY + meta[path]["header"]
+    meta[path]["footer"] = KEY + meta[path]["footer"]
+json.dump(meta, open(os.path.join(REPO, "content", "wp", f"pages{SUF}.json"), "w"), ensure_ascii=False, indent=0)
 
 # ---------- shell ----------
 popups = dict(d["shell"].get("popups", {}))
 popups.update(dyn.get("popups", {}))
 parts = dyn.get("parts") or {"h88": d["shell"]["header"], "f759": d["shell"]["footer"]}
 shell = {
-    "parts": {k: fix_html(v) for k, v in parts.items()},
-    "popups": {k: fix_html(v) for k, v in popups.items()},
+    "parts": {KEY + k: fix_html(v) for k, v in parts.items()},
+    "popups": {KEY + k: fix_html(v) for k, v in popups.items()},
     "bodyClass": d["shell"]["bodyClass"],
 }
-json.dump(shell, open(os.path.join(REPO, "content", "wp", "shell.json"), "w"), ensure_ascii=False)
+json.dump(shell, open(os.path.join(REPO, "content", "wp", f"shell{SUF}.json"), "w"), ensure_ascii=False)
 
 # popup css for popups beyond the always-on ones is already in the page css of pages that use them.
 json.dump(dyn.get("ajax", {}), open(os.path.join(pub, "ajax.json"), "w"), ensure_ascii=False)
-json.dump(sorted(built), open(os.path.join(REPO, "content", "paths.json"), "w"), ensure_ascii=False)
+json.dump(sorted(pages.keys()), open(os.path.join(REPO, "content", f"paths{SUF}.json"), "w"), ensure_ascii=False)
 
 sizes = {
     "global.css": os.path.getsize(os.path.join(pub, "css", "global.css")),

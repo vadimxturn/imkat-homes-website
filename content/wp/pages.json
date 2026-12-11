@@ -1,6 +1,9 @@
 {
 "/": {
 "id": "home",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sacramento & Bay Area ADU Builder | Imkat Homes",
 "description": "IMKAT Homes is a trusted Sacramento ADU builder, now serving the Bay Area too. Custom design, engineering, permitting & construction, start to finish.",
 "ogImage": "",
@@ -33,6 +36,9 @@
 },
 "/1-bedroom-adu-floor-plans/": {
 "id": "1-bedroom-adu-floor-plans",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "1-Bedroom ADU Floor Plans, Sizes and Costs",
 "description": "The best 1-bedroom ADU layouts in 400-750 sq ft. IMKAT compares floor plans, square footage and what each size costs to build in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28211429/1-1-Bedroom-ADU-Floor-Plans-Layouts-Square-Footage-and-Costs.webp",
@@ -59,6 +65,9 @@
 },
 "/1-bedroom-adu-model/": {
 "id": "1-bedroom-adu-model",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "1 Bedroom ADU Floor Plans, 462–780 Sq Ft | Imkat Homes",
 "description": "1 bedroom ADU floor plans from 462 to 780 sq ft. Compact, permit-ready designs perfect for rental income, guest quarters, or a home office. View layouts.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062113/image-5-1-1.png",
@@ -86,6 +95,9 @@
 },
 "/2-bedroom-adu-floor-plans-layouts-that-maximize-space/": {
 "id": "2-bedroom-adu-floor-plans-layouts-that-maximize-space",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "2-Bedroom ADU Floor Plans & Layout Ideas",
 "description": "Need a 2-bedroom ADU floor plan? IMKAT Homes shares smart layouts that maximize space, comfort, and rental value for your California backyard home.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21214151/1-2-Bedroom-ADU-Floor-Plans_-Layouts-That-Maximize-Space.jpg",
@@ -112,6 +124,9 @@
 },
 "/2-bedroom-adu-models/": {
 "id": "2-bedroom-adu-models",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "2 Bedroom ADU Models in Sacramento | Floor Plans and Layouts",
 "description": "Explore two bedroom ADU models with spacious layouts, modern designs, and flexible floor plans built for Sacramento homeowners.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062103/image-5-5.png",
@@ -140,6 +155,9 @@
 },
 "/3-bedroom-adu-models/": {
 "id": "3-bedroom-adu-models",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "3 Bedroom ADU Models in Sacramento | Spacious Floor Plans",
 "description": "Explore three bedroom ADU models with spacious layouts, modern finishes, and flexible floor plans built for Sacramento homeowners.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062106/image-5-3.png",
@@ -168,6 +186,9 @@
 },
 "/9-essential-steps-to-building-an-adu-in-california-2/": {
 "id": "9-essential-steps-to-building-an-adu-in-california-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "9 Steps to Building an ADU in California | IMKAT Homes",
 "description": "9 essential steps to building an ADU in California. IMKAT's guide walks you from planning and permits to construction and move-in day with ease.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074823/DJI_0196-scaled-2.webp",
@@ -194,6 +215,9 @@
 },
 "/a-practical-adu-cost-guide-by-type-and-city/": {
 "id": "a-practical-adu-cost-guide-by-type-and-city",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Cost Guide by Type and City in California",
 "description": "Compare ADU costs by type and California city, from prefab to garage conversions. IMKAT Homes breaks down real prices to help you budget.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/20140947/1-A-Practical-ADU-Cost-Guide-by-Type-and-City.jpg",
@@ -220,6 +244,9 @@
 },
 "/about-us/": {
 "id": "about-us",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "About IMKAT Homes | Sacramento ADU Builder and Contractor",
 "description": "IMKAT Homes specializes in custom ADU design and construction in Sacramento, delivering high quality solutions from planning through final build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151711/founder-ivan-1.webp",
@@ -252,6 +279,9 @@
 },
 "/adu-above-garage/": {
 "id": "adu-above-garage",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Above a Garage: Rules and Costs",
 "description": "Can you build an ADU above your garage? IMKAT explains height limits, structural upgrades, stair access and what an above-garage unit really costs.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19223303/1-Building-an-ADU-Above-a-Garage-Rules-Structure-and-Costs.webp",
@@ -278,6 +308,9 @@
 },
 "/adu-appraisal/": {
 "id": "adu-appraisal",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Appraisal: How Appraisers Value an ADU",
 "description": "Why did your ADU appraisal come in low? IMKAT explains how appraisers value ADUs, which comps they use and how to support a higher number.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28211253/1-ADU-Appraisal-How-Appraisers-Value-an-ADU.webp",
@@ -304,6 +337,9 @@
 },
 "/adu-builder-bay-area/": {
 "id": "adu-builder-bay-area",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builder in the Bay Area | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs across the Bay Area, with an office in Pleasanton. Turn your backyard into rental income — get a free ROI estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061322/a57e4d4fdcc7543a419276714d804ea134675eb9.png",
@@ -331,6 +367,9 @@
 },
 "/adu-construction-contract-checklist/": {
 "id": "adu-construction-contract-checklist",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What to Check in an ADU Construction Contract",
 "description": "Payment schedules, allowances and change orders decide whether a build goes smoothly. IMKAT explains what belongs in your ADU contract before signing.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212507/1-What-to-Check-in-an-ADU-Construction-Contract.webp",
@@ -357,6 +396,9 @@
 },
 "/adu-construction-costs-in-the-bay-area-in-2026/": {
 "id": "adu-construction-costs-in-the-bay-area-in-2026",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Construction Costs in the Bay Area 2026",
 "description": "What does an ADU cost in the Bay Area in 2026? See real price ranges by type and size. IMKAT Homes designs and builds ADUs across the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/01233234/1-ADU-Construction-Costs-in-the-Bay-Area-2026.jpg",
@@ -383,6 +425,9 @@
 },
 "/adu-design-build-vs-architect-and-contractor/": {
 "id": "adu-design-build-vs-architect-and-contractor",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Design-Build vs Architect + Contractor",
 "description": "Design-build or hire an architect and contractor separately? IMKAT compares cost, timeline, risk and who is accountable when something goes wrong.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19223250/1-ADU-Design-Build-vs-Hiring-an-Architect-and-Contractor-Separately.webp",
@@ -409,6 +454,9 @@
 },
 "/adu-design-trends-in-sacramento/": {
 "id": "adu-design-trends-in-sacramento",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Design Trends in Sacramento | IMKAT Homes",
 "description": "Discover the top ADU design trends in Sacramento, from modern finishes to smart layouts. IMKAT shares ideas to inspire your backyard ADU build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074749/image-9-1.webp",
@@ -435,6 +483,9 @@
 },
 "/adu-design/": {
 "id": "adu-design",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Custom ADU Design California | Floor Plans & Layouts",
 "description": "IMKAT's ADU design team creates efficient, permit-ready floor plans built for comfort, rental income and California approval. Start your design today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062144/image-80.png",
@@ -462,6 +513,9 @@
 },
 "/adu-finance/": {
 "id": "adu-finance",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Financing Sacramento | Loans and Payment Options",
 "description": "Explore flexible ADU financing in Sacramento, from construction loans to home equity and payment plans, so you can build your ADU with confidence.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062319/Group-39884-1.png",
@@ -490,6 +544,9 @@
 },
 "/adu-financing-options-in-california-2026/": {
 "id": "adu-financing-options-in-california-2026",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Financing Options in California 2026",
 "description": "Explore ADU financing options in California for 2026: loans, grants and HELOCs. IMKAT Homes helps you fund and build your ADU with confidence.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/01234528/1-ADU-Financing-Options-in-California-2026.webp",
@@ -516,6 +573,9 @@
 },
 "/adu-finish-selections-splurge-vs-save/": {
 "id": "adu-finish-selections-splurge-vs-save",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Finishes: Where to Splurge, Where to Save",
 "description": "Finish choices can swing an ADU budget by thousands. IMKAT explains where the money is worth spending and where cheaper holds up just as well.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003336/1-ADU-Finishes-Where-to-Splurge-Where-to-Save.webp",
@@ -542,6 +602,9 @@
 },
 "/adu-fire-hazard-severity-zone-wui-requirements/": {
 "id": "adu-fire-hazard-severity-zone-wui-requirements",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Building an ADU in a Fire Hazard Zone (WUI)",
 "description": "Fire zone ADUs need Chapter 7A materials and defensible space. IMKAT explains WUI requirements, ignition-resistant construction and added costs.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214344/1-Building-an-ADU-in-a-Fire-Hazard-Severity-Zone-WUI-Requirements.webp",
@@ -568,6 +631,9 @@
 },
 "/adu-fire-sprinkler-requirements-in-california/": {
 "id": "adu-fire-sprinkler-requirements-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Fire Sprinkler Requirements in California",
 "description": "State law says an ADU needs sprinklers only if the main house has them. IMKAT explains the exemption, the exceptions and what systems cost.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28205153/1-ADU-Fire-Sprinkler-Requirements-in-California.webp",
@@ -594,6 +660,9 @@
 },
 "/adu-for-aging-parents-build-a-comfortable-retirement-unit/": {
 "id": "adu-for-aging-parents-build-a-comfortable-retirement-unit",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU for Aging Parents: A Smart Solution",
 "description": "Caring for aging parents? IMKAT Homes shows how a retirement ADU offers privacy, accessibility, and comfort while keeping family close in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21215039/1-ADU-for-Aging-Parents_-Build-a-Comfortable-Retirement-Unit.jpg",
@@ -620,6 +689,9 @@
 },
 "/adu-for-investors-how-to-maximize-rental-income-in-california/": {
 "id": "adu-for-investors-how-to-maximize-rental-income-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Rental Income: How Much Can You Earn?",
 "description": "Curious about ADU rental income? IMKAT Homes shows how much you can earn, key costs, and tips to maximize returns on a California rental ADU.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21212908/1-ADU-for-Investors_-How-to-Maximize-Rental-Income-in-California.jpg",
@@ -646,6 +718,9 @@
 },
 "/adu-impact-fees-in-california/": {
 "id": "adu-impact-fees-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Impact Fees in California Explained",
 "description": "ADUs under 750 sq ft are exempt from impact fees statewide. IMKAT explains which fees apply above that, what they cost and how to reduce them.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28211354/1-ADU-Impact-Fees-in-California-What-You-Pay-and-What-s-Waived.webp",
@@ -672,6 +747,9 @@
 },
 "/adu-in-flood-zone/": {
 "id": "adu-in-flood-zone",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Building an ADU in a Flood Zone: The Rules",
 "description": "Flood zone ADUs need elevation, flood vents and an elevation certificate. IMKAT explains Sacramento and Natomas requirements and the added cost.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19235431/1-Building-an-ADU-in-a-Flood-Zone-The-Rules.webp",
@@ -698,6 +776,9 @@
 },
 "/adu-insurance-in-california-what-homeowners-need-to-know/": {
 "id": "adu-insurance-in-california-what-homeowners-need-to-know",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Insurance in California: What to Know",
 "description": "Need ADU insurance in California? Learn coverage, cost, and landlord policy tips. IMKAT Homes explains what homeowners need to protect their ADU.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02033503/1-ADU-Insurance-in-California-1.webp",
@@ -724,6 +805,9 @@
 },
 "/adu-interior-design-ideas-for-small-spaces-that-live-large/": {
 "id": "adu-interior-design-ideas-for-small-spaces-that-live-large",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Interior Design Ideas for Small Spaces",
 "description": "Discover smart ADU interior design ideas for small spaces from IMKAT Homes, experts building stylish, functional ADUs across Sacramento and the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02014809/1-Designing-a-Small-ADU-That-Feels-Spacious-.jpeg",
@@ -750,6 +834,9 @@
 },
 "/adu-interior-design-ideas-to-make-a-small-space-feel-bigger/": {
 "id": "adu-interior-design-ideas-to-make-a-small-space-feel-bigger",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Interior Design Ideas for Small Spaces",
 "description": "Want your ADU to feel bigger? IMKAT Homes shares interior design ideas-layouts, colors, storage, and lighting-to make a small ADU feel spacious.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21215631/1-ADU-Interior-Design-Ideas-to-Make-a-Small-Space-Feel-Bigger.jpg",
@@ -776,6 +863,9 @@
 },
 "/adu-kitchen-ideas/": {
 "id": "adu-kitchen-ideas",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Kitchen Ideas: Layouts and Appliances",
 "description": "An ADU kitchen has to be legal and liveable. IMKAT covers layouts, apartment-size appliances and the storage that makes a small kitchen work.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19220339/1-ADU-Kitchen-Ideas-Layouts-and-Appliances-That-Fit-Small-Spaces.webp",
@@ -802,6 +892,9 @@
 },
 "/adu-laws-in-california-2026-what-actually-changed/": {
 "id": "adu-laws-in-california-2026-what-actually-changed",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Laws in California 2026: What Changed",
 "description": "New ADU laws in California for 2026 explained: setbacks, sizes, permits and JADU rules. IMKAT Homes helps you build a compliant ADU with ease.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/20141430/1-ADU-Laws-in-California-2026_-What-Has-Changed.jpg",
@@ -828,6 +921,9 @@
 },
 "/adu-models/": {
 "id": "adu-models",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Floor Plans & Models | IMKAT Homes",
 "description": "Explore ADU floor plans from 462 to 1,200 sq ft. 1, 2 and 3-bedroom layouts plus duplex ADUs, permit-ready for California homeowners. View pricing.",
 "ogImage": "",
@@ -855,6 +951,9 @@
 },
 "/adu-near-protected-trees/": {
 "id": "adu-near-protected-trees",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Building an ADU Near Protected Trees",
 "description": "Protected trees can reshape an ADU site plan. IMKAT explains arborist reports, root zones, permits and the fines for getting tree rules wrong.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003354/1-Building-an-ADU-Near-Protected-Trees.webp",
@@ -881,6 +980,9 @@
 },
 "/adu-on-sloped-hillside-lot/": {
 "id": "adu-on-sloped-hillside-lot",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Building an ADU on a Sloped or Hillside Lot",
 "description": "Hillside ADUs need engineered foundations, grading and drainage. IMKAT explains the design options, soils reports and what slope really costs.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212518/1-Building-an-ADU-on-a-Sloped-or-Hillside-Lot.webp",
@@ -907,6 +1009,9 @@
 },
 "/adu-parking-requirements-in-california-what-you-need-to-know/": {
 "id": "adu-parking-requirements-in-california-what-you-need-to-know",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Parking Requirements in California (2026)",
 "description": "Do you need parking for an ADU in California? IMKAT Homes breaks down ADU parking rules, exemptions and setbacks for Sacramento & Bay Area homeowners.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02030355/1-ADU-Parking-Requirements-in-California.jpg",
@@ -933,6 +1038,9 @@
 },
 "/adu-process/": {
 "id": "adu-process",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Our ADU Building Process | IMKAT Homes",
 "description": "Learn how IMKAT Homes guides you through every step of the ADU process including planning, design, permits, engineering, and construction.",
 "ogImage": "",
@@ -961,6 +1069,9 @@
 },
 "/adu-projects/": {
 "id": "adu-projects",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "IMKAT Homes ADU Projects | Sacramento Backyard ADU Builds",
 "description": "Explore IMKAT Homes completed ADU projects in Sacramento showcasing custom designs, quality construction, and real backyard transformations.",
 "ogImage": "",
@@ -988,6 +1099,9 @@
 },
 "/adu-rental-income-guide-for-california-homeowners/": {
 "id": "adu-rental-income-guide-for-california-homeowners",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Rental Income Guide for CA Homeowners",
 "description": "IMKAT Homes' ADU rental income guide helps California homeowners rent an ADU, set rates and maximize returns across Sacramento and the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02015645/1-Turning-Your-ADU-into-Rental-Income.jpeg",
@@ -1014,6 +1128,9 @@
 },
 "/adu-retirement/": {
 "id": "adu-retirement",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Retirement Living in Sacramento | IMKAT Homes",
 "description": "Retirement ADUs offer an affordable way to stay close to family, with aging-friendly designs, flexible financing and long-term independence. By IMKAT.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062243/Group-39892-1.png",
@@ -1042,6 +1159,9 @@
 },
 "/adu-roi-and-cost-rental-calculator-estimate-your-returns/": {
 "id": "adu-roi-and-cost-rental-calculator-estimate-your-returns",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU ROI, Cost & Rental Calculator Guide",
 "description": "Use IMKAT Homes' ADU ROI and cost calculator guide to estimate build cost, rental income and payback for your Sacramento or Bay Area ADU.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02020447/1-Understanding-ADU-ROI-Cost-and-Rental-Returns.jpeg",
@@ -1068,6 +1188,9 @@
 },
 "/adu-setback-and-lot-requirements-in-california/": {
 "id": "adu-setback-and-lot-requirements-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Setback & Lot Requirements in California",
 "description": "Wondering about ADU setbacks and lot rules? IMKAT Homes covers California setback and lot requirements so your ADU fits your property with room to spare.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02022704/1-ADU-Setback-and-Lot-Requirements-in-California.jpeg",
@@ -1094,6 +1217,9 @@
 },
 "/adu-soils-report-survey-site-prep-costs/": {
 "id": "adu-soils-report-survey-site-prep-costs",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Soils Report, Survey and Site Prep Costs",
 "description": "Before a single wall goes up you pay for surveys, soils and site prep. IMKAT breaks down these pre-construction costs and when each one is required.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19220329/1-Soils-Report-Survey-and-Site-Prep-Costs-Before-Your-ADU-Starts.webp",
@@ -1120,6 +1246,9 @@
 },
 "/adu-solar-panel-requirements-in-california/": {
 "id": "adu-solar-panel-requirements-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Solar Panel Requirements in California",
 "description": "Does your California ADU need solar panels? IMKAT Homes explains Title 24 solar requirements and exemptions for ADUs in Sacramento & the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02031131/1-ADU-Solar-Panel-Requirements-in-California.jpg",
@@ -1146,6 +1275,9 @@
 },
 "/adu-soundproofing-fire-separation/": {
 "id": "adu-soundproofing-fire-separation",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Soundproofing & Fire Separation for ADUs",
 "description": "An attached ADU shares a wall with your home. IMKAT explains the fire rating and sound assemblies required, and what actually keeps noise out.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004500/1-Soundproofing-Fire-Separation-for-ADUs.webp",
@@ -1172,6 +1304,9 @@
 },
 "/adu-tax-benefits-california/": {
 "id": "adu-tax-benefits-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Tax Benefits & Deductions in California",
 "description": "Can you write off an ADU? IMKAT explains California property tax rules, rental deductions and depreciation before you build in Sacramento.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28213324/1-ADU-Tax-Benefits-and-Deductions-in-California.webp",
@@ -1198,6 +1333,9 @@
 },
 "/adu-utility-connections-separate-meters/": {
 "id": "adu-utility-connections-separate-meters",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Utility Connections & Separate Meters",
 "description": "Does your ADU need its own meter? IMKAT explains water, sewer and electrical connections, panel upgrades and submetering costs in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28213247/1-ADU-Utility-Connections-and-Separate-Meters.webp",
@@ -1224,6 +1362,9 @@
 },
 "/adu-vs-adu-retirement/": {
 "id": "adu-vs-adu-retirement",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADUs vs. Retirement Homes: A Better Option | IMKAT Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055307/2.png",
@@ -1250,6 +1391,9 @@
 },
 "/adu-vs-home-addition-which-one-adds-more-value/": {
 "id": "adu-vs-home-addition-which-one-adds-more-value",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU vs Home Addition: Which Adds More Value?",
 "description": "ADU vs home addition: which adds more value? IMKAT Homes compares cost, ROI, resale and rental income to help California homeowners pick the smart build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02023949/1-ADU-vs-Home-Addition_-Which-Adds-More-Value-to-Your-Home_.jpeg",
@@ -1276,6 +1420,9 @@
 },
 "/adu-warranty-and-maintenance/": {
 "id": "adu-warranty-and-maintenance",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Warranty and Maintenance After Move-In",
 "description": "What is covered after your ADU is finished? IMKAT explains builder warranties, California statutory coverage and the maintenance schedule that protects it.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003345/1-ADU-Warranty-and-Maintenance-After-Move-In.webp",
@@ -1302,6 +1449,9 @@
 },
 "/adus-for-investors/": {
 "id": "adus-for-investors",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Investment in Sacramento | IMKAT Homes",
 "description": "Turn your property into a profitable investment with a custom ADU in Sacramento designed to generate rental income and long term property value.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062231/Image.png",
@@ -1332,6 +1482,9 @@
 },
 "/all-electric-adu-requirements-in-california/": {
 "id": "all-electric-adu-requirements-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "All-Electric ADU Requirements in California",
 "description": "Title 24 pushes new ADUs all-electric. IMKAT explains heat pumps, induction, EV-ready wiring, panel capacity and the rebates that offset cost.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28204830/1-All-Electric-ADU-Requirements-in-California.webp",
@@ -1358,6 +1511,9 @@
 },
 "/are-tiny-homes-legal-in-california/": {
 "id": "are-tiny-homes-legal-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Are Tiny Homes Legal in California?",
 "description": "Tiny home legality depends on wheels, foundations and zoning. IMKAT explains California tiny house laws and when an ADU is the safer route.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28213236/1-Are-Tiny-Homes-Legal-in-California.webp",
@@ -1384,6 +1540,9 @@
 },
 "/attached-adu/": {
 "id": "attached-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Attached ADU Builder in Sacramento | IMKAT Homes",
 "description": "IMKAT builds attached ADUs in Sacramento, connected backyard units that expand your home. Full design, permits and construction by one expert team.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062039/Image-5-7.png",
@@ -1411,6 +1570,9 @@
 },
 "/backyard-office-studio-shed-vs-adu/": {
 "id": "backyard-office-studio-shed-vs-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Backyard Office vs ADU: When You Need a Permit",
 "description": "A backyard office is not an ADU until it has a bathroom and kitchen. IMKAT explains the permit thresholds and when a shed becomes a dwelling.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19235339/1-Backyard-Office-vs-ADU-When-You-Need-a-Permit.webp",
@@ -1437,6 +1599,9 @@
 },
 "/best-sacramento-neighborhoods-for-building-an-adu/": {
 "id": "best-sacramento-neighborhoods-for-building-an-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Best Sacramento Neighborhoods for an ADU | IMKAT Homes",
 "description": "Thinking about building an ADU in Sacramento? Discover the best neighborhoods for ADU construction and how IMKAT Homes can help you get started.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw.png",
@@ -1463,6 +1628,9 @@
 },
 "/blog/": {
 "id": "blog",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Blog | Guides, Costs, Laws and Building Tips",
 "description": "Explore expert articles about ADU costs, design, permits, financing, and building tips to help Sacramento homeowners plan with confidence.",
 "ogImage": "",
@@ -1490,6 +1658,9 @@
 },
 "/brochure-thank-you/": {
 "id": "brochure-thank-you",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Brochure Thank You - ADU Builder in Sacramento | Imkat Homes",
 "description": "Download the Imkat Models & Interior Design Packages with the links below.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045047/IMKAT-Construction-Logo.png",
@@ -1515,6 +1686,9 @@
 },
 "/building-adu-rainy-season/": {
 "id": "building-adu-rainy-season",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Building an ADU Through the Rainy Season",
 "description": "Does rain stop an ADU build? IMKAT explains which stages are weather-sensitive, how winter affects the schedule and why starting in autumn can pay off.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003325/1-Building-an-ADU-Through-the-Rainy-Season.webp",
@@ -1541,6 +1715,9 @@
 },
 "/building-an-adu-for-aging-parents-a-complete-guide/": {
 "id": "building-an-adu-for-aging-parents-a-complete-guide",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Building an ADU for Aging Parents: A Guide",
 "description": "Thinking of an ADU for aging parents? See how to design a safe, accessible backyard home for multigenerational living—plus costs and care tips.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15064333/1-Building-an-ADU-for-Aging-Parents_-A-Complete-Guide.jpg",
@@ -1567,6 +1744,9 @@
 },
 "/building-an-adu-on-a-septic-system-in-california/": {
 "id": "building-an-adu-on-a-septic-system-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can You Build an ADU on a Septic System?",
 "description": "Adding an ADU on septic means capacity checks and a perc test. IMKAT explains county rules, tank sizing and real costs across California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28205224/1-Building-an-ADU-on-a-Septic-System-in-California.webp",
@@ -1593,6 +1773,9 @@
 },
 "/california-adu-laws-in-2026-what-every-homeowner-should-know/": {
 "id": "california-adu-laws-in-2026-what-every-homeowner-should-know",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "California ADU Laws: What to Know in 2026",
 "description": "Stay current on California ADU laws. IMKAT Homes explains the latest rules on size, setbacks, parking, and approvals so your build stays compliant.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14021806/1-California-ADU-Laws-in-2026_-What-Every-Homeowner-Should-Know.jpg",
@@ -1619,6 +1802,9 @@
 },
 "/california-adu-laws-in-2026-what-you-need-to-know/": {
 "id": "california-adu-laws-in-2026-what-you-need-to-know",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "California ADU Laws in 2026: What Changed",
 "description": "A plain-English guide to California ADU laws in 2026—size limits, setbacks, parking, owner-occupancy, and the rules that affect your build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15063843/1-California-ADU-Laws-in-2026_-What-You-Need-to-Know.jpg",
@@ -1645,6 +1831,9 @@
 },
 "/can-an-adu-be-your-primary-residence-the-rules-explained/": {
 "id": "can-an-adu-be-your-primary-residence-the-rules-explained",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can an ADU Be Your Primary Residence?",
 "description": "Can an ADU be your primary residence? IMKAT Homes explains the rules, owner-occupancy requirements, and options for living in your California ADU.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21214500/1-Can-an-ADU-Be-Your-Primary-Residence_-The-Rules-Explained.jpg",
@@ -1671,6 +1860,9 @@
 },
 "/can-an-hoa-stop-you-from-building-an-adu-in-california/": {
 "id": "can-an-hoa-stop-you-from-building-an-adu-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can an HOA Stop Your ADU in California?",
 "description": "Can an HOA block your ADU in California? IMKAT Homes explains state law, HOA rules and your rights to build an ADU in Sacramento & the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02031850/1-Can-an-HOA-Stop-You-From-Building-an-ADU-in-California-1.webp",
@@ -1697,6 +1889,9 @@
 },
 "/can-i-build-an-adu-on-my-property/": {
 "id": "can-i-build-an-adu-on-my-property",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can I build an ADU on my property? - Imkat Homes",
 "description": "Wondering if you can build an ADU in California? IMKAT Homes breaks down the requirements, zoning rules, and next steps. Get a free consultation.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074801/DJI_0247-scaled-r2o28h3fvzyj5uz1jde3sakhsp11bk0tcfliaqnudk.webp",
@@ -1723,6 +1918,9 @@
 },
 "/can-neighbors-stop-your-adu/": {
 "id": "can-neighbors-stop-your-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can Neighbors Stop Your ADU in California?",
 "description": "Neighbors have no veto over a conforming ADU. IMKAT explains ministerial approval, what objections can and cannot do, and how to keep the peace.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19235443/1-Can-Neighbors-Stop-Your-ADU-in-California.webp",
@@ -1749,6 +1947,9 @@
 },
 "/can-you-airbnb-an-adu-in-california/": {
 "id": "can-you-airbnb-an-adu-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can You Airbnb an ADU in California?",
 "description": "State law protects long-term ADU rentals, not short-term ones. IMKAT explains local Airbnb rules, permits and the safer ways to earn ADU income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28213302/1-Can-You-Airbnb-Short-Term-Rent-an-ADU-in-California.webp",
@@ -1775,6 +1976,9 @@
 },
 "/can-you-build-a-two-story-adu-in-california/": {
 "id": "can-you-build-a-two-story-adu-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can You Build a Two-Story ADU in California?",
 "description": "Can you build a two-story ADU in California? IMKAT Homes explains height limits, rules and plans for two-story ADUs in Sacramento & the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02023328/1-Can-You-Build-a-Two-Story-ADU-in-California_.jpeg",
@@ -1801,6 +2005,9 @@
 },
 "/can-you-build-an-adu-on-your-property-eligibility-checklist/": {
 "id": "can-you-build-an-adu-on-your-property-eligibility-checklist",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Can You Build an ADU on Your Property?",
 "description": "Can you build an ADU on your property? IMKAT Homes walks you through lot size, zoning, and eligibility rules in California so you know before you start.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14023311/1-Can-You-Build-an-ADU-on-Your-Property_-Eligibility-Checklist.jpg",
@@ -1827,6 +2034,9 @@
 },
 "/career/": {
 "id": "career",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "IMKAT Homes Careers | Join Our ADU Construction Team",
 "description": "Explore career opportunities at IMKAT Homes and join our growing team building custom ADUs across Sacramento.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062308/image-20.png",
@@ -1855,6 +2065,9 @@
 },
 "/cities/": {
 "id": "cities",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Cities We Serve – IMKAT Homes ADU Builder",
 "description": "See all California cities IMKAT serves. We design, permit and build custom ADUs across Sacramento and the Bay Area. Find your city and get started.",
 "ogImage": "",
@@ -1881,6 +2094,9 @@
 },
 "/cities/alameda-adu-builder/": {
 "id": "cities-alameda-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Alameda, CA | IMKAT Homes",
 "description": "Looking for an ADU builder in Alameda? IMKAT designs, permits and builds custom, fully permitted ADUs to add rental income or space for family.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061332/City-Card-31.png",
@@ -1906,6 +2122,9 @@
 },
 "/cities/american-canyon-adu-builder/": {
 "id": "cities-american-canyon-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in American Canyon, CA | IMKAT",
 "description": "Need an ADU builder in American Canyon? IMKAT designs, permits and builds custom ADUs from start to finish. Add space, value or rental income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061351/City-Card-29.png",
@@ -1931,6 +2150,9 @@
 },
 "/cities/antelope-adu-builder/": {
 "id": "cities-antelope-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Antelope, CA | IMKAT Homes",
 "description": "IMKAT Homes designs, engineers and builds custom ADUs in Antelope, CA. Turn your backyard into rental income - get a free ROI estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074642/DSC5798-scaled-1.webp",
@@ -1956,6 +2178,9 @@
 },
 "/cities/antioch-adu-builder/": {
 "id": "cities-antioch-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Antioch, CA | IMKAT Homes",
 "description": "Need an ADU builder in Antioch? IMKAT provides full-service design, permits and construction for custom ADUs built to maximize your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061342/City-Card-30-1024x486.png",
@@ -1981,6 +2206,9 @@
 },
 "/cities/arden-arcade-adu-builder/": {
 "id": "cities-arden-arcade-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Arden-Arcade, CA | IMKAT",
 "description": "IMKAT Homes designs, engineers and builds custom ADUs in Arden-Arcade, CA. Turn your backyard into rental income - get a free ROI estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044213/Arden-Arcade.jpg",
@@ -2006,6 +2234,9 @@
 },
 "/cities/auburn-adu-builder/": {
 "id": "cities-auburn-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builder & Contractor in Auburn, CA | Imkat Homes",
 "description": "Build a custom ADU in Auburn CA with a trusted builder and contractor. Full-service design, permits, and construction to maximize your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074629/Dec-05-2024-6611-Benham-Way-28-scaled-1.webp",
@@ -2038,6 +2269,9 @@
 },
 "/cities/benicia-adu-builder/": {
 "id": "cities-benicia-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Benicia ADU Builder and Contractor | Imkat Homes",
 "description": "Build a custom ADU in Benicia with a trusted builder and contractor. Full-service design, permits, and construction to maximize your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061358/City-Card-28.png",
@@ -2070,6 +2304,9 @@
 },
 "/cities/berkeley-adu-builder/": {
 "id": "cities-berkeley-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Berkeley ADU Builder and Contractor | Imkat Homes",
 "description": "Looking for an ADU builder and contractor in Berkeley? IMKAT Homes offers full-service ADU design, permits, and construction to maximize your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061405/City-Card-27.png",
@@ -2102,6 +2339,9 @@
 },
 "/cities/brentwood-adu-builder/": {
 "id": "cities-brentwood-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Brentwood ADU Builder | IMKAT Homes",
 "description": "Build a custom ADU in Brentwood with IMKAT. Full-service design, engineering, permits and construction handled by one trusted local team.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061410/City-Card-26.png",
@@ -2134,6 +2374,9 @@
 },
 "/cities/campbell-adu-builder/": {
 "id": "cities-campbell-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Campbell ADU Builder | Imkat Homes",
 "description": "IMKAT Homes is a licensed ADU builder serving Campbell and the South Bay. Custom accessory dwelling units built to maximize your property's potential.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074557/Campbell-CA.avif",
@@ -2166,6 +2409,9 @@
 },
 "/cities/carmichael-adu-builder/": {
 "id": "cities-carmichael-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Carmichael ADU Builder and Contractor | Imkat Homes",
 "description": "Looking for an ADU builder and contractor in Carmichael? IMKAT Homes offers full-service ADU design, permits, and construction to maximize your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1.webp",
@@ -2198,6 +2444,9 @@
 },
 "/cities/castro-valley-adu-builder/": {
 "id": "cities-castro-valley-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Castro Valley ADU Builder | Imkat Homes",
 "description": "IMKAT Homes builds custom ADUs in Castro Valley. Licensed ADU builder serving the East Bay — from design to permits to final construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/20211518/beautiful-scenery-canyon-landscape-kodachrome-basin-state-park-utah-usa.webp",
@@ -2230,6 +2479,9 @@
 },
 "/cities/citrus-heights-adu-builder/": {
 "id": "cities-citrus-heights-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Citrus Heights, CA | IMKAT",
 "description": "IMKAT Homes builds custom ADUs and garage conversions in Citrus Heights. Permits handled in-house - get a free rental-ROI estimate today.",
 "ogImage": "",
@@ -2255,6 +2507,9 @@
 },
 "/cities/concord-adu-builder/": {
 "id": "cities-concord-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Concord ADU Builder and Contractor | Imkat Homes",
 "description": "Looking for an ADU builder and contractor in Concord? IMKAT Homes offers full-service ADU design, permits, and construction to maximize your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061416/City-Card-25.png",
@@ -2280,6 +2535,9 @@
 },
 "/cities/cupertino-adu-builder/": {
 "id": "cities-cupertino-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Cupertino ADU Builder | Imkat Homes",
 "description": "IMKAT Homes specializes in custom ADU construction in Cupertino — handling permits, engineering, and the full build. Get a free quote.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044254/Curpertino-CA.jpg",
@@ -2312,6 +2570,9 @@
 },
 "/cities/daly-city-adu-builder/": {
 "id": "cities-daly-city-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Daly City, CA | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs and garage conversions in Daly City, CA. Licensed since 1981, 4,500+ projects. Free rental-ROI estimate.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061420/City-Card-24.png",
@@ -2337,6 +2598,9 @@
 },
 "/cities/danville-adu-builder/": {
 "id": "cities-danville-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Danville, CA | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs up to 2,000 sq ft in Danville, CA. Licensed since 1981, 4,500+ projects. Get a free rental-ROI estimate.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061431/City-Card-23.png",
@@ -2362,6 +2626,9 @@
 },
 "/cities/davis-adu-builder/": {
 "id": "cities-davis-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Davis, CA | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs and garage conversions in Davis, CA. Licensed since 1981, 4,500+ projects. Free rental-ROI estimate for your lot.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229.webp",
@@ -2387,6 +2654,9 @@
 },
 "/cities/dixon-adu-builder/": {
 "id": "cities-dixon-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Dixon, CA | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs up to 1,200 sq ft in Dixon, CA. Licensed since 1981, 4,500+ projects completed. Free rental-ROI estimate.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044203/Dixon-CA.jpg",
@@ -2412,6 +2682,9 @@
 },
 "/cities/dublin-adu-builder/": {
 "id": "cities-dublin-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Dublin, CA | IMKAT Homes",
 "description": "Create a custom ADU in Dublin with IMKAT. Experienced builder delivering full-service design, permits and construction tailored to your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061441/City-Card-22.png",
@@ -2437,6 +2710,9 @@
 },
 "/cities/el-dorado-hills-adu-builder/": {
 "id": "cities-el-dorado-hills-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in El Dorado Hills | IMKAT Homes",
 "description": "IMKAT is a trusted ADU builder in El Dorado Hills. We design, permit and build custom ADUs start to finish to add value and usable space.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229.webp",
@@ -2462,6 +2738,9 @@
 },
 "/cities/elk-grove-adu-builder/": {
 "id": "cities-elk-grove-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Elk Grove ADU Builder and ADU Contrator",
 "description": "Elk Grove ADU Builder offering full-service design, permits, and construction. Build your ADU with IMKAT Homes. Get a free quote today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074823/DJI_0196-scaled-2.webp",
@@ -2487,6 +2766,9 @@
 },
 "/cities/fair-oaks-adu-builder/": {
 "id": "cities-fair-oaks-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Fair Oaks ADU Builder and Contractor | IMKAT Homes",
 "description": "Looking for an ADU builder and contractor in Fair Oaks? IMKAT Homes offers full-service ADU design, permits, and construction to maximize your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074630/DJI_0910-min-scaled-1.webp",
@@ -2512,6 +2794,9 @@
 },
 "/cities/fairfield-adu-builder/": {
 "id": "cities-fairfield-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Fairfield ADU Builder - Imkat Homes",
 "description": "Plan and build your ADU in Fairfield with IMKAT. Experienced builder handling everything from initial design to permits and full construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061448/City-Card-21.png",
@@ -2544,6 +2829,9 @@
 },
 "/cities/folsom-adu-builder/": {
 "id": "cities-folsom-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Folsom, CA | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs in Folsom, permits handled end to end. Add rental income or space for family - get a free ROI estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044344/Folsom-CA-Image.jpeg",
@@ -2569,6 +2857,9 @@
 },
 "/cities/fremont/": {
 "id": "cities-fremont",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Fremont, CA | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs in Fremont on large suburban lots. Design, permits and construction in-house - get a free rental-ROI estimate.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074559/Fremont-California-1.webp",
@@ -2594,6 +2885,9 @@
 },
 "/cities/gilroy-adu-builder/": {
 "id": "cities-gilroy-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Gilory ADU Builder - Imkat Homes",
 "description": "Build your ADU in Gilroy with IMKAT Homes. Experienced ADU builder providing full-service design, permits, and construction for a seamless project.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061453/City-Card-20.png",
@@ -2626,6 +2920,9 @@
 },
 "/cities/gold-river-adu-builder/": {
 "id": "cities-gold-river-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Gold River ADU Builder | Imkat Homes",
 "description": "Gold River's trusted ADU builder. Imkat Homes designs & builds custom ADUs for rental income, multi-gen living & retirement.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/30042914/Gold-River-Sacramento.jpeg",
@@ -2658,6 +2955,9 @@
 },
 "/cities/granite-bay-adu-builder/": {
 "id": "cities-granite-bay-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Granite Bay ADU Builder | Imkat Homes",
 "description": "IMKAT Homes builds custom ADUs in Granite Bay — fully permitted, high-quality construction managed start to finish. Add rental income or extra living.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074558/Granite-Bay.avif",
@@ -2690,6 +2990,9 @@
 },
 "/cities/grass-valley-adu-builder/": {
 "id": "cities-grass-valley-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builder in Grass Valley, CA | Custom ADUs",
 "description": "Need an ADU builder in Grass Valley? IMKAT designs, permits and builds custom ADUs from start to finish. Add space, value or rental income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0507-1.webp",
@@ -2722,6 +3025,9 @@
 },
 "/cities/hayward-adu-builder/": {
 "id": "cities-hayward-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Hayward ADU Builder | Imkat Homes",
 "description": "Need an ADU builder in Hayward? IMKAT builds fully permitted, high-quality ADUs to add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074559/Hayward-CA.avif",
@@ -2754,6 +3060,9 @@
 },
 "/cities/lafayette-adu-builder/": {
 "id": "cities-lafayette-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Lafayette ADU Builder | Imkat Homes",
 "description": "Need an ADU builder in Lafayette? IMKAT builds fully permitted, high-quality ADUs to add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044336/Lafayette-CA-Image.jpeg",
@@ -2786,6 +3095,9 @@
 },
 "/cities/land-park-adu-builder/": {
 "id": "cities-land-park-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Land Park - ADU Builder in Sacramento | Imkat Homes",
 "description": "Custom ADU builder in Land Park, Sacramento. We design, permit, and build backyard homes, garage conversions, and in-law units from start to finish.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045107/Land-Park-Sacramento.jpg",
@@ -2818,6 +3130,9 @@
 },
 "/cities/lincoln-adu-builder/": {
 "id": "cities-lincoln-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Lincoln ADU Builder | Imkat Homes",
 "description": "IMKAT Homes is Lincoln's trusted ADU builder. We handle everything from design to permits to construction. Licensed ADU builder serving Placer County.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044137/Lincoln-CA-Apr-11-2023.jpeg",
@@ -2850,6 +3165,9 @@
 },
 "/cities/livermore-adu-builder/": {
 "id": "cities-livermore-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Livermore ADU Builder | Imkat Homes",
 "description": "IMKAT builds custom ADUs in Livermore, fully permitted with expert craftsmanship from design to final build. Add rental income or space for family.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044230/Concannon-Estate-Aerials.jpg",
@@ -2882,6 +3200,9 @@
 },
 "/cities/loomis-adu-builder/": {
 "id": "cities-loomis-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Loomis ADU Builder | Imkat Homes",
 "description": "Looking for an ADU builder in Loomis? IMKAT Homes handles design, permits, and construction start to finish. Add income or house family.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074558/Loomis-CA.avif",
@@ -2914,6 +3235,9 @@
 },
 "/cities/los-altos-adu-builder/": {
 "id": "cities-los-altos-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Los Altos ADU Builder - Imkat Homes",
 "description": "Design and build your ADU in Los Altos with IMKAT. Trusted builder managing permits, planning and construction for a smooth, high-quality build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061458/City-Card-19.png",
@@ -2946,6 +3270,9 @@
 },
 "/cities/los-gatos-adu-builder/": {
 "id": "cities-los-gatos-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Los Gatos ADU Builder | Imkat Homes",
 "description": "IMKAT Homes builds custom ADUs in Los Gatos, CA — from permits to move-in ready. Add rental income or housing for family with a trusted local ADU builder.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074628/DJI_0829-scaled-2.webp",
@@ -2978,6 +3305,9 @@
 },
 "/cities/martinez-adu-builder/": {
 "id": "cities-martinez-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Martinez ADU Builder - Imkat Homes",
 "description": "Looking for a trusted ADU builder in Martinez? IMKAT Homes handles design, permits, and construction to build a high-quality ADU tailored to your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061514/City-Card-18.png",
@@ -3010,6 +3340,9 @@
 },
 "/cities/mill-valley-adu-builder/": {
 "id": "cities-mill-valley-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Mill Valley ADU Builder | Imkat Homes",
 "description": "Looking for an ADU builder in Mill Valley? IMKAT Homes builds fully permitted, high-quality ADUs. Add rental income or house family.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044332/Mill-Valley-CA.jpg",
@@ -3042,6 +3375,9 @@
 },
 "/cities/milpitas-adu-builder/": {
 "id": "cities-milpitas-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Milpitas ADU Builder - Imkat Homes",
 "description": "Need a reliable ADU builder in Milpitas? IMKAT handles design, permits and construction to deliver a high-quality ADU built for your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061521/City-Card-17.png",
@@ -3067,6 +3403,9 @@
 },
 "/cities/morgan-hill-adu-builder/": {
 "id": "cities-morgan-hill-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builder in Morgan Hill | Imkat Homes",
 "description": "Looking for an ADU builder in Morgan Hill? IMKAT Homes builds permitted, high-quality ADUs in Morgan Hill — on time and on budget.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074603/Morgan-Hill-Influencer-Tour-92.webp",
@@ -3099,6 +3438,9 @@
 },
 "/cities/mountain-view-adu-builder/": {
 "id": "cities-mountain-view-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Mountain View ADU Builder - Imakt Homes",
 "description": "Need a trusted ADU builder in Mountain View? IMKAT handles design, permits and construction to deliver a high-quality ADU tailored to your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061529/City-Card-16.png",
@@ -3131,6 +3473,9 @@
 },
 "/cities/napa-adu-builder/": {
 "id": "cities-napa-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Napa ADU Builder - Imkat Homes",
 "description": "Work with a trusted ADU builder in Napa. IMKAT handles design, permits and construction to deliver high-quality ADUs built for your property and goals.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/21062132/Napa-Image.jpeg",
@@ -3163,6 +3508,9 @@
 },
 "/cities/natomas-adu-builder/": {
 "id": "cities-natomas-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builder in Natomas, Sacramento | Custom ADU Contractor",
 "description": "Looking for an ADU builder in Natomas? We design and build custom ADUs, garage conversions, and backyard homes. Full-service from plans to construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074610/Natomas-Creek-Sacramento.avif",
@@ -3195,6 +3543,9 @@
 },
 "/cities/north-highlands-adu-builder/": {
 "id": "cities-north-highlands-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "North Highlands ADU Builder | Imkat Homes",
 "description": "Looking for an ADU builder in North Highlands? IMKAT Homes builds fully permitted, quality ADUs — design to final build. Add rental income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074558/North-Highlands-CA.avif",
@@ -3227,6 +3578,9 @@
 },
 "/cities/novato-adu-builder/": {
 "id": "cities-novato-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Novato ADU Builder | Imkat Homes",
 "description": "Need an ADU builder in Novato? IMKAT builds fully permitted, high-quality ADUs to add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074601/Novato-CA-0069-1024x683.webp",
@@ -3259,6 +3613,9 @@
 },
 "/cities/oakland-adu-builder/": {
 "id": "cities-oakland-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Oakland, CA | IMKAT Homes",
 "description": "IMKAT Homes designs and builds custom ADUs in Oakland, permits included. Turn your backyard into rental income - get a free ROI estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061542/City-Card-14.png",
@@ -3284,6 +3641,9 @@
 },
 "/cities/orangevale-adu-builder/": {
 "id": "cities-orangevale-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Orangevale ADU Builder | Imkat Homes",
 "description": "IMKAT Homes builds custom ADUs in Orangevale — fully permitted, high-quality construction. Add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074602/Orangevale-CA.avif",
@@ -3316,6 +3676,9 @@
 },
 "/cities/pacifica-adu-builder/": {
 "id": "cities-pacifica-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Pacifica ADU Builder | Imkat Homes",
 "description": "Need an ADU builder in Pacifica? IMKAT builds fully permitted, high-quality ADUs to add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044317/Pacifica-CA.jpeg",
@@ -3348,6 +3711,9 @@
 },
 "/cities/palo-alto-adu-builder/": {
 "id": "cities-palo-alto-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Palo Alto ADU Builder - Imkat Homes",
 "description": "Need a trusted ADU builder in Palo Alto? IMKAT handles design, permits and construction to build a high-quality ADU tailored to your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061548/City-Card-13.png",
@@ -3380,6 +3746,9 @@
 },
 "/cities/penryn-adu-builder/": {
 "id": "cities-penryn-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Penryn ADU Builder | Imkat Homes",
 "description": "IMKAT Homes builds custom ADUs in Penryn — fully permitted, high-quality construction. Add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044409/Inez-exterior-edit.png",
@@ -3412,6 +3781,9 @@
 },
 "/cities/placerville-adu-builder/": {
 "id": "cities-placerville-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Placerville ADU Builder | Imkat Homes",
 "description": "Looking for an ADU builder in Placerville? IMKAT Homes builds custom ADUs across El Dorado County. Licensed, local, and ready to break ground.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044131/Placerville-CA.png",
@@ -3444,6 +3816,9 @@
 },
 "/cities/pleasant-hill-adu-builder/": {
 "id": "cities-pleasant-hill-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Pleasant Hill ADU Builder | IMKAT Homes",
 "description": "IMKAT is a full-service Pleasant Hill ADU builder - design, permitting and construction in one team. 150+ ADUs built. Get a free estimate.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main.webp",
@@ -3469,6 +3844,9 @@
 },
 "/cities/pleasanton-adu-builder/": {
 "id": "cities-pleasanton-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Pleasanton | IMKAT Homes",
 "description": "IMKAT Homes builds custom ADUs in Pleasanton from our local Tri-Valley office. Design, permits and construction in-house - free ROI estimate.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044155/Pleasanton-1.jpg",
@@ -3494,6 +3872,9 @@
 },
 "/cities/rancho-cordova-adu-builder/": {
 "id": "cities-rancho-cordova-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Rancho Cordova ADU Builder and Contractor | Imkat Homes",
 "description": "Looking for an ADU builder in Rancho Cordova? IMKAT Homes provides full-service design, permits, and construction for custom ADUs.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DJI_0204-scaled-1.webp",
@@ -3526,6 +3907,9 @@
 },
 "/cities/redwood-city-adu-builder/": {
 "id": "cities-redwood-city-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Redwood City ADU Builder - Imkat Homes",
 "description": "Build a custom ADU in Redwood City with IMKAT Homes. Trusted ADU builder handling design, permits, and construction for a smooth, high-quality project.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061555/City-Card-12.png",
@@ -3558,6 +3942,9 @@
 },
 "/cities/richmond-adu-builder/": {
 "id": "cities-richmond-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Richmond ADU Builder - Imkat Homes",
 "description": "Build a high-quality ADU in Richmond with IMKAT Homes. Experienced ADU builder managing design, permits, and construction from concept to completion.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061600/City-Card-11.png",
@@ -3590,6 +3977,9 @@
 },
 "/cities/rio-linda-adu-builder/": {
 "id": "cities-rio-linda-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builder in Rio Linda, Sacramento | Custom ADU Contractor",
 "description": "Looking for an ADU builder in Rio Linda? We design and build custom ADUs, garage conversions, and backyard homes. Full-service from plans to construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045101/Rio-Linda-CA.jpeg",
@@ -3622,6 +4012,9 @@
 },
 "/cities/rocklin/": {
 "id": "cities-rocklin",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builders in Rocklin, CA | IMKAT Homes",
 "description": "IMKAT is a trusted ADU builder in Rocklin. We design, permit and build custom ADUs from start to finish to add value and usable space to your home.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075108/DJI_0242-scaled-1.webp",
@@ -3647,6 +4040,9 @@
 },
 "/cities/roseville-adu-builder/": {
 "id": "cities-roseville-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Roseville ADU Builder and Contractor | Imkat Homes",
 "description": "Looking for an ADU builder and contractor in Roseville? We design, permit, and build custom ADUs from start to finish. Add space, value, or rental income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1.webp",
@@ -3672,6 +4068,9 @@
 },
 "/cities/sacramento-adu-builder/": {
 "id": "cities-sacramento-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sacramento - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075559/Frame-1171276110-1024x427.webp",
@@ -3697,6 +4096,9 @@
 },
 "/cities/san-francisco-adu-builder/": {
 "id": "cities-san-francisco-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "San Francisco ADU Builder - Imkat Homes",
 "description": "Need a trusted ADU builder in San Francisco? IMKAT handles design, permits and construction to deliver high-quality ADUs tailored to your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061606/City-Card-10.png",
@@ -3729,6 +4131,9 @@
 },
 "/cities/san-jose-adu-builder/": {
 "id": "cities-san-jose-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "San Jose ADU Builder and Contractor",
 "description": "San Jose ADU builder specializing in custom backyard homes. Full service design, permits, engineering, and construction handled by one experienced team.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061612/City-Card-9.png",
@@ -3754,6 +4159,9 @@
 },
 "/cities/san-leandro-adu-builder/": {
 "id": "cities-san-leandro-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "San Leandro ADU Builder | Imkat Homes",
 "description": "Looking for an ADU builder in San Leandro? IMKAT Homes specializes in custom accessory dwelling units — built on time, on budget, and built to last.",
 "ogImage": "",
@@ -3786,6 +4194,9 @@
 },
 "/cities/san-mateo-adu-builder/": {
 "id": "cities-san-mateo-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "San Mateo ADU Builder - Imkat Homes",
 "description": "Start your ADU in San Mateo with IMKAT. Trusted builder offering full-service design, permitting and construction for a seamless build experience.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061625/City-Card-8-1024x682.png",
@@ -3811,6 +4222,9 @@
 },
 "/cities/san-rafael-adu-builder/": {
 "id": "cities-san-rafael-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "San Rafael ADU Builder - Imkat Homes",
 "description": "Transform your property in San Rafael with a custom ADU by IMKAT. Experienced builder handling design, permits and construction start to finish.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061628/City-Card-7.png",
@@ -3843,6 +4257,9 @@
 },
 "/cities/san-ramon-adu-builder/": {
 "id": "cities-san-ramon-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "San Ramon ADU Builder | Imkat Homes",
 "description": "IMKAT Homes is a licensed ADU builder in San Ramon, CA. We design and build custom accessory dwelling units for homeowners across Tri-Valley.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044149/Getting-Around-San-Ramon.jpg",
@@ -3875,6 +4292,9 @@
 },
 "/cities/santa-clara-adu-builder/": {
 "id": "cities-santa-clara-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Builder in Santa Clara | IMKAT Homes",
 "description": "Plan your ADU in Santa Clara with IMKAT. Reliable builder offering end-to-end design, permitting and construction for a smooth, high-quality build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061634/City-Card-6.png",
@@ -3900,6 +4320,9 @@
 },
 "/cities/santa-rosa-adu-builder/": {
 "id": "cities-santa-rosa-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Santa Rosa ADU Builder - Imkat Homes",
 "description": "Bring your ADU project to life in Santa Rosa with IMKAT. Dedicated builder handling design, permits and construction with a focus on quality.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061638/City-Card-5.png",
@@ -3932,6 +4355,9 @@
 },
 "/cities/saratoga/": {
 "id": "cities-saratoga",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Saratoga - ADU Builder in Sacramento | Imkat Homes",
 "description": "Plan your ADU in Saratoga with IMKAT. Trusted ADU builder managing design, permits and construction for a smooth, high-quality backyard build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044240/Saratoga-CA-Intro-2.jpg",
@@ -3964,6 +4390,9 @@
 },
 "/cities/sebastopol-adu-builder/": {
 "id": "cities-sebastopol-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sebastopol ADU Builder | Imkat Homes",
 "description": "Need an ADU builder in Sebastopol? IMKAT builds fully permitted, high-quality ADUs to add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074601/Sebastopol-CA.avif",
@@ -3996,6 +4425,9 @@
 },
 "/cities/sonoma-adu-builder/": {
 "id": "cities-sonoma-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sonoma ADU Builder | Imkat Homes",
 "description": "IMKAT Homes designs and builds custom ADUs in Sonoma — fully permitted, end-to-end from plans to construction. Boost property value and earn rental income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044224/Hot-Air-Balloon-Ride-Sonoma.jpg",
@@ -4028,6 +4460,9 @@
 },
 "/cities/sunnyvale-adu-builder/": {
 "id": "cities-sunnyvale-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sunnyvale ADU Builder - Imkat Homes",
 "description": "IMKAT is your trusted ADU builder in Sunnyvale, offering full-service design, permitting and construction for custom ADUs built for your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061651/City-Card-4-1024x523.png",
@@ -4060,6 +4495,9 @@
 },
 "/cities/vacaville-adu-builder/": {
 "id": "cities-vacaville-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Vacaville ADU Builder - Imkat Homes",
 "description": "Build a custom ADU in Vacaville with IMKAT. Trusted builder providing full-service design, permitting and construction for a seamless experience.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061700/City-Card-3.png",
@@ -4092,6 +4530,9 @@
 },
 "/cities/vallejo-adu-builder/": {
 "id": "cities-vallejo-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Vallejo ADU Builder - Imkat Homes",
 "description": "Start your ADU project in Vallejo with IMKAT Homes. Reliable ADU builder offering complete design, permitting, and construction tailored to your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061715/City-Card-2-1024x654.png",
@@ -4124,6 +4565,9 @@
 },
 "/cities/vineyard-adu-builder/": {
 "id": "cities-vineyard-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Vineyard ADU Builder | Imkat Homes",
 "description": "IMKAT Homes builds custom ADUs in Vineyard — fully permitted, high-quality construction. Add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074625/01-1-1-scaled-1-1024x555.jpg",
@@ -4156,6 +4600,9 @@
 },
 "/cities/walnut-creek-adu-builder/": {
 "id": "cities-walnut-creek-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Walnut Creek ADU Builder - Imkat Homes",
 "description": "Custom ADUs in Walnut Creek by IMKAT. From design and permits to full construction, we handle it all. Build your ADU with a trusted local team.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061722/City-Card.png",
@@ -4181,6 +4628,9 @@
 },
 "/cities/west-sacramento-adu-builder/": {
 "id": "cities-west-sacramento-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "West Sacramento ADU Builder | Imkat Homes",
 "description": "Looking for an ADU builder in West Sacramento? IMKAT Homes manages design, permits, and construction end-to-end. Free estimate.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044206/West-Sacramento.jpg",
@@ -4213,6 +4663,9 @@
 },
 "/cities/woodland-adu-builder/": {
 "id": "cities-woodland-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Woodland ADU Builder | Imkat Homes",
 "description": "Need an ADU builder in Woodland? IMKAT builds fully permitted, high-quality ADUs to add rental income or house family. Get your free estimate today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044325/Woodland-Historic-Mansion.jpg",
@@ -4245,6 +4698,9 @@
 },
 "/city-of-sacramento-vs-sacramento-county-adu-rules/": {
 "id": "city-of-sacramento-vs-sacramento-county-adu-rules",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "City vs County ADU Rules in Sacramento",
 "description": "A Sacramento mailing address does not mean city jurisdiction. IMKAT explains how to tell which ADU rules apply and how the two sets differ.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004520/1-City-of-Sacramento-vs-Sacramento-County-ADU-Rules-Which-One-Applies-to-You.webp",
@@ -4271,6 +4727,9 @@
 },
 "/contact-us/": {
 "id": "contact-us",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Contact IMKAT Homes | Sacramento ADU Builder",
 "description": "Contact IMKAT Homes today to discuss your ADU project, request a consultation, and get expert guidance on design, permits, and construction.",
 "ogImage": "",
@@ -4299,6 +4758,9 @@
 },
 "/convert-shed-barn-workshop-into-adu/": {
 "id": "convert-shed-barn-workshop-into-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Convert a Shed or Barn Into a Legal ADU",
 "description": "Can you convert a shed or barn into an ADU? IMKAT explains what structures qualify, the upgrades required and when rebuilding costs less.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19235454/1-Converting-an-Existing-Shed-Barn-or-Workshop-Into-a-Legal-ADU.webp",
@@ -4325,6 +4787,9 @@
 },
 "/cost-to-build-an-adu-in-san-jose-2026-pricing-guide/": {
 "id": "cost-to-build-an-adu-in-san-jose-2026-pricing-guide",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Cost to Build an ADU in San Jose | 2026 Guide",
 "description": "Cost to build an ADU in San Jose in 2025. Explore average ADU prices, cost per square foot, permits, and factors that affect your total building cost.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074758/DSC09539-min-scaled-r4w0boeacjvus5x4vvu8kd88c2ljbxbd89u7rlarns.webp",
@@ -4351,6 +4816,9 @@
 },
 "/cost-to-build-an-adu-in-the-bay-area/": {
 "id": "cost-to-build-an-adu-in-the-bay-area",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Cost to Build an ADU in the Bay Area 2026",
 "description": "What does a Bay Area ADU really cost? IMKAT breaks down price per square foot, soft costs and the site factors that move your budget the most.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28213314/1-Cost-to-Build-an-ADU-in-the-Bay-Area.webp",
@@ -4377,6 +4845,9 @@
 },
 "/customize-adu/": {
 "id": "customize-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU 3D Design Tool | Customize Your ADU Model Online",
 "description": "Design and customize your ADU model using our interactive 3D tool. Explore layouts, features, and finishes to visualize your backyard home before building.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062638/Image-1.jpg",
@@ -4404,6 +4875,9 @@
 },
 "/detached-adu/": {
 "id": "detached-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sacramento Detached ADU Contractor | Custom ADU Construction",
 "description": "Build a custom detached ADU in Sacramento with a trusted contractor handling design, permits, engineering, and construction from start to finish.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062426/Image-6.png",
@@ -4431,6 +4905,9 @@
 },
 "/detached-vs-attached-adu-cost-comparison/": {
 "id": "detached-vs-attached-adu-cost-comparison",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Detached vs. Attached ADU: Pros, Cons & Cost Comparison",
 "description": "Detached vs. attached ADU — compare costs, timelines, and ROI for California homeowners. See which ADU type fits your property, budget, and goals.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044124/ADU-Visual-Comparison-Image-1024x577.png",
@@ -4457,6 +4934,9 @@
 },
 "/detached-vs-attached-adu-which-is-right-for-your-backyard/": {
 "id": "detached-vs-attached-adu-which-is-right-for-your-backyard",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Detached vs. Attached ADU: Which to Build?",
 "description": "Detached or attached ADU? IMKAT Homes compares cost, privacy, and resale value of each type so you can choose the right fit for your backyard.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14023723/1-Detached-vs.-Attached-ADU_-Which-Is-Right-for-Your-Backyard_.jpg",
@@ -4483,6 +4963,9 @@
 },
 "/detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you/": {
 "id": "detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Detached vs. Attached vs. Garage Conversion ADU",
 "description": "Detached, attached, or garage conversion ADU? Compare cost, privacy, rental value, and lot fit to choose the right type for your home.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/10145339/1-Detached-vs.-Attached-vs.-Garage-Conversion_-Which-ADU-Is-Right-for-You_.jpg",
@@ -4509,6 +4992,9 @@
 },
 "/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/": {
 "id": "does-an-adu-need-a-kitchen-and-bathroom-california-requirements",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Does an ADU Need a Kitchen and Bathroom?",
 "description": "Does an ADU need a kitchen and bathroom? IMKAT Homes explains California ADU requirements, kitchen and bath rules, and what your unit legally must include.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02024821/1-Does-an-ADU-Need-a-Kitchen-and-Bathroom_-Heres-the-Answer.jpeg",
@@ -4535,6 +5021,9 @@
 },
 "/duplex-adu-models/": {
 "id": "duplex-adu-models",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Duplex ADU Models | Two Unit ADU Floor Plans in Sacramento",
 "description": "Explore duplex ADU models designed for rental income, multigenerational living, and maximum property value with smart two unit layouts.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062112/image-5-2.png",
@@ -4563,6 +5052,9 @@
 },
 "/engineering/": {
 "id": "engineering",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Engineering Services | Structural & Civil Plans for ADUs",
 "description": "IMKAT provides ADU engineering, including structural calculations, foundation plans and civil engineering required for permits and construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062137/Group-39883.png",
@@ -4590,6 +5082,9 @@
 },
 "/every-adu-inspection-from-foundation-to-final/": {
 "id": "every-adu-inspection-from-foundation-to-final",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Inspections: Foundation to Final Guide",
 "description": "Every ADU build passes a fixed sequence of inspections. IMKAT walks through each one, what inspectors check and the failures that cost weeks.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28203658/1-Every-ADU-Inspection-From-Foundation-to-Final.webp",
@@ -4616,6 +5111,9 @@
 },
 "/faq/": {
 "id": "faq",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Frequently Asked Questions",
 "description": "Get answers to the most common questions about ADUs — costs, permits, timelines, and more. Learn everything you need to know before building.",
 "ogImage": "",
@@ -4647,6 +5145,9 @@
 },
 "/garage-conversion-adu-turn-your-garage-into-a-livable-home/": {
 "id": "garage-conversion-adu-turn-your-garage-into-a-livable-home",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Garage Conversion ADU: Turn Your Garage Into a Livable Home - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14021410/1-Garage-Conversion-ADU_-Turn-Your-Garage-Into-a-Livable-Home.jpg",
@@ -4673,6 +5174,9 @@
 },
 "/garage-conversion-cost-сalifornia/": {
 "id": "garage-conversion-cost-alifornia",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Garage Conversion Cost Сalifornia - ADU Builder in Sacramento | Imkat Homes",
 "description": "CALIFORNIA COST GUIDE",
 "ogImage": "",
@@ -4698,6 +5202,9 @@
 },
 "/garage-conversion-to-adu-in-sacramento/": {
 "id": "garage-conversion-to-adu-in-sacramento",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Garage Conversion to ADU in Sacramento",
 "description": "Turn your Sacramento garage into a legal ADU. IMKAT Homes covers permits, costs and timelines for a smooth garage conversion in Sacramento.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/01233918/1-Garage-Conversion-to-ADU-in-Sacramento.webp",
@@ -4724,6 +5231,9 @@
 },
 "/granny-pods-california/": {
 "id": "granny-pods-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Granny Pods in California: Rules & Costs",
 "description": "Are granny pods legal in California? IMKAT explains the rules, real costs and why a permitted ADU usually beats a prefab pod for aging parents.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19223313/1-Granny-Pods-in-California-Legality-Costs-and-When-an-ADU-Makes-More-Sense.webp",
@@ -4750,6 +5260,9 @@
 },
 "/how-an-adu-affects-your-property-taxes-in-california/": {
 "id": "how-an-adu-affects-your-property-taxes-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How an ADU Affects Property Taxes in California",
 "description": "Will an ADU raise your property taxes? Learn how California assesses ADUs, what to expect on your bill, and why your main home stays protected.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15065054/1-How-an-ADU-Affects-Your-Property-Taxes-in-California.jpg",
@@ -4776,6 +5289,9 @@
 },
 "/how-big-can-an-adu-be-in-california-size-limits-explained/": {
 "id": "how-big-can-an-adu-be-in-california-size-limits-explained",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How Big Can an ADU Be in California?",
 "description": "How big can an ADU be in California? IMKAT Homes explains size limits for detached, attached, and junior ADUs so you can plan the right footprint.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21213224/1-How-Big-Can-an-ADU-Be-in-California_-Size-Limits-Explained.jpg",
@@ -4802,6 +5318,9 @@
 },
 "/how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline/": {
 "id": "how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How Long Does It Take to Build an ADU?",
 "description": "How long does it take to build an ADU? IMKAT Homes maps out each phase-design, permits, and construction-so you know exactly what timeline to expect.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21213544/1-How-Long-Does-It-Take-to-Build-an-ADU_-A-Step-by-Step-Timeline.jpg",
@@ -4828,6 +5347,9 @@
 },
 "/how-many-adus-can-you-build-on-one-property-in-california/": {
 "id": "how-many-adus-can-you-build-on-one-property-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How Many ADUs Can You Build in California?",
 "description": "Wondering how many ADUs you can build on one California property? IMKAT Homes explains SB9, JADU and multi-ADU rules in Sacramento & the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02025700/1-How-Many-ADUs-Can-You-Build-on-a-Single-Property-in-California.jpg",
@@ -4854,6 +5376,9 @@
 },
 "/how-much-does-an-adu-cost-in-california-in-2026/": {
 "id": "how-much-does-an-adu-cost-in-california-in-2026",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How Much Does an ADU Cost in California?",
 "description": "See what an ADU really costs to build in California in 2026—price ranges by size and type, plus the factors that move your final number.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/10143333/1-How-Much-Does-an-ADU-Cost-in-California-in-2026_.jpg",
@@ -4880,6 +5405,9 @@
 },
 "/how-much-does-it-cost-to-build-an-adu-in-california/": {
 "id": "how-much-does-it-cost-to-build-an-adu-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How Much Does an ADU Cost in California?",
 "description": "Wondering how much an ADU costs to build in California? IMKAT Homes breaks down price ranges, cost factors, and smart ways to save on your project.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14015454/1-How-Much-Does-It-Cost-to-Build-an-ADU-in-California_.jpg",
@@ -4906,6 +5434,9 @@
 },
 "/how-much-does-it-cost-to-build-an-adu-in-sacramento/": {
 "id": "how-much-does-it-cost-to-build-an-adu-in-sacramento",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How Much Does an ADU Cost in Sacramento? | IMKAT Homes",
 "description": "How much does an ADU cost in Sacramento? IMKAT breaks down pricing, key factors and financing so you can budget your backyard ADU with confidence.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074757/Untitled-design-2025-06-25T145936.889-r7uilkh3bpviu3zpwsk2izumrz4a10amglng2l2miw.webp",
@@ -4932,6 +5463,9 @@
 },
 "/how-much-value-does-an-adu-add-to-your-home/": {
 "id": "how-much-value-does-an-adu-add-to-your-home",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How Much Value Does an ADU Add to a Home?",
 "description": "Will an ADU boost your home's value? IMKAT Homes breaks down ADU ROI, resale impact, and rental income so you can see the real return on your build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14022919/1-How-Much-Value-Does-an-ADU-Add-to-Your-Home_.jpg",
@@ -4958,6 +5492,9 @@
 },
 "/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/": {
 "id": "how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How to Choose a Trustworthy ADU Builder",
 "description": "Worried about ADU fraud? IMKAT Homes explains how to choose a trustworthy, licensed ADU builder in Sacramento and the Bay Area with confidence.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02021305/1-The-Rise-of-ADU-Fraud-and-Why-It-Matters.jpeg",
@@ -4984,6 +5521,9 @@
 },
 "/how-to-choose-the-right-adu-builder/": {
 "id": "how-to-choose-the-right-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How to Choose the Right ADU Builder in Sacramento",
 "description": "Not all ADU builders are equal. Learn what to look for when hiring an ADU contractor in Sacramento and why homeowners trust IMKAT to do it right.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1.png",
@@ -5010,6 +5550,9 @@
 },
 "/how-to-finance-an-adu-in-california-your-options-explained/": {
 "id": "how-to-finance-an-adu-in-california-your-options-explained",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How to Finance an ADU in California",
 "description": "Not sure how to pay for your build? IMKAT Homes compares ADU financing options in California—loans, HELOCs, and grants—to help you fund it smartly.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14022535/1-How-to-Finance-an-ADU-in-California_-Your-Options-Explained.jpg",
@@ -5036,6 +5579,9 @@
 },
 "/how-to-finance-an-adu-in-california/": {
 "id": "how-to-finance-an-adu-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How to Finance an ADU in California",
 "description": "Compare the best ways to pay for an ADU in California-home equity loans, HELOCs, cash-out refinance, and renovation loans-and how to qualify.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/10144149/1-How-to-Finance-an-ADU-in-California.jpg",
@@ -5062,6 +5608,9 @@
 },
 "/how-to-get-an-adu-permit-in-california-without-the-headache/": {
 "id": "how-to-get-an-adu-permit-in-california-without-the-headache",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How to Get an ADU Permit in California",
 "description": "Confused by ADU permits? IMKAT Homes explains the California permit process step by step-submittals, plan checks, and approvals-so you avoid delays.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21213852/1-How-to-Get-an-ADU-Permit-in-California-Without-the-Headache.jpg",
@@ -5088,6 +5637,9 @@
 },
 "/how-to-legalize-an-unpermitted-adu-in-california/": {
 "id": "how-to-legalize-an-unpermitted-adu-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How to Legalize an Unpermitted ADU in California",
 "description": "Got an unpermitted unit? IMKAT explains California's amnesty rules, retroactive permits, what inspectors check and what legalization really costs.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28211333/1-How-to-Legalize-an-Unpermitted-ADU-in-California.webp",
@@ -5114,6 +5666,9 @@
 },
 "/how-to-rent-out-an-adu-in-sacramento/": {
 "id": "how-to-rent-out-an-adu-in-sacramento",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "How to Rent Out an ADU in Sacramento | IMKAT Homes",
 "description": "Learn how to rent out an ADU in Sacramento. IMKAT covers rules, permits, pricing and tips to turn your backyard unit into steady rental income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074755/Untitled-design-2025-06-09T130921.942-r72jftc6azqsceehq6gwiihsssz00zixhdrab8t0g8.webp",
@@ -5140,6 +5695,9 @@
 },
 "/imkat-meta-landing-page/": {
 "id": "imkat-meta-landing-page",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "IMKAT Meta Landing Page - ADU Builder in Sacramento | Imkat Homes",
 "description": "We'll help you understand costs, financing options, timelines, and what it takes to build an ADU on your property.",
 "ogImage": "",
@@ -5165,6 +5723,9 @@
 },
 "/imkhome/": {
 "id": "imkhome",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sacramento ADU Builder | IMKAT Homes",
 "description": "IMKAT Homes is a trusted Sacramento and Bay Area ADU builder handling design, permits and construction start to finish. Build smarter with one team.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075850/0e98d10593cad185080ce338c574d9c09386de46-1.gif",
@@ -5194,6 +5755,9 @@
 },
 "/interior/": {
 "id": "interior",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Interior Design in Sacramento | IMKAT Homes",
 "description": "Explore interior design packages for your ADU including modern finishes, material selections, and curated styles tailored to Sacramento homeowners.",
 "ogImage": "",
@@ -5221,6 +5785,9 @@
 },
 "/is-an-adu-subject-to-rent-control/": {
 "id": "is-an-adu-subject-to-rent-control",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Is an ADU Subject to Rent Control? AB 1482",
 "description": "Most new ADUs are exempt from AB 1482 for 15 years, but just cause rules still apply. IMKAT explains rent caps and notices for California owners.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28205212/1-Is-an-ADU-Subject-to-Rent-Control-AB-1482-and-Local-Ordinances.webp",
@@ -5247,6 +5814,9 @@
 },
 "/is-building-an-adu-worth-it-the-real-roi/": {
 "id": "is-building-an-adu-worth-it-the-real-roi",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Is Building an ADU Worth It? ROI in California",
 "description": "Wondering if an ADU pays off? See real ROI, rental income potential, and resale value gains for California homeowners—and when it doesn't.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/10144827/1-Is-Building-an-ADU-Worth-It_-The-Real-ROI.jpg",
@@ -5273,6 +5843,9 @@
 },
 "/landscaping-around-backyard-adu/": {
 "id": "landscaping-around-backyard-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Landscaping Around a Backyard ADU: Privacy",
 "description": "A backyard ADU needs its own outdoor space. IMKAT covers privacy screening, pathways, lighting and how to split one yard between two households.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19235351/1-Landscaping-Around-a-Backyard-ADU-Privacy-Paths-and-Separate-Yards.webp",
@@ -5299,6 +5872,9 @@
 },
 "/legal-bedroom-in-an-adu/": {
 "id": "legal-bedroom-in-an-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Legal Bedroom in an ADU: Egress & Size Rules",
 "description": "A room is not a bedroom without egress. IMKAT explains the egress window, ceiling height and size rules that make an ADU bedroom legal in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19220400/1-Legal-Bedroom-in-an-ADU-Egress-Size-Rules.webp",
@@ -5325,6 +5901,9 @@
 },
 "/models/": {
 "id": "models",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Floor Plans & Models | IMKAT Homes",
 "description": "Explore ADU floor plans from 462 to 1,200 sq ft. 1, 2 and 3-bedroom layouts plus duplex ADUs, permit-ready for California homeowners. View pricing.",
 "ogImage": "",
@@ -5352,6 +5931,9 @@
 },
 "/models/b-3-model/": {
 "id": "models-b-3-model",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model B3 - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074615/MODEL-B3-1.webp",
@@ -5379,6 +5961,9 @@
 },
 "/models/l-1-model/": {
 "id": "models-l-1-model",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "L-1 ADU Model Floor Plan | IMKAT Homes",
 "description": "Explore the L-Shaped ADU Floor Plan by Imkat Homes featuring 738 sq ft, 2 bedrooms, and 2 bathrooms. A modern, space-efficient ADU design built for comfort!",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074613/MODEL-L1-1.webp",
@@ -5406,6 +5991,9 @@
 },
 "/models/model-a1/": {
 "id": "models-model-a1",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "461 Sqft ADU - The A1 | Imkat Homes",
 "description": "1 bed, 1 bath ADU at 461 sq ft. Open floor plan with full kitchen and private entry. ADU builder for Sacramento. View floor plans.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp",
@@ -5433,6 +6021,9 @@
 },
 "/models/model-a2-494-sqft-adu-1br-1ba/": {
 "id": "models-model-a2-494-sqft-adu-1br-1ba",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "494 SQ FT ADU Floor Plan - 1 Bedroom ADU - Model A-2",
 "description": "Explore a 494 sq ft ADU plan featuring 1BR/1BA, open-concept living, full kitchen, and ensuite bath. Perfect 494 sq ft ADU plans for any use.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp",
@@ -5460,6 +6051,9 @@
 },
 "/models/model-a3/": {
 "id": "models-model-a3",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "600 SQFT ADU Floor Plan - Model A3",
 "description": "Explore IMKAT Homes' 600 sq ft ADU floor plan — a smart 1 bed, 1 bath layout designed for California properties. Request pricing and availability today.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3.webp",
@@ -5487,6 +6081,9 @@
 },
 "/models/model-a4/": {
 "id": "models-model-a4",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "730 SQFT 1 Bedroom ADU Floor Plan - Model A4",
 "description": "The 730 sq ft Model A4 is a 1 bed, 1 bath ADU floor plan designed for California properties. Efficient layout, quality finishes. Built by IMKAT Homes.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13072852/MODEL-A4.webp",
@@ -5514,6 +6111,9 @@
 },
 "/models/model-b1/": {
 "id": "models-model-b1",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "2 Bedroom 748 SQFT ADU Floor Plan",
 "description": "Explore a modern 2 Bedroom 748 SQFT ADU floor plan with open living, full kitchen, smart storage, and efficient design for comfortable living.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05074616/MODEL-B1-1.webp",
@@ -5541,6 +6141,9 @@
 },
 "/models/model-b2/": {
 "id": "models-model-b2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model B2 - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore the Model B2 ADU floor plan by IMKAT. A spacious backyard home built for comfort, efficiency and full California code compliance.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/13074527/MODEL-B2.webp",
@@ -5568,6 +6171,9 @@
 },
 "/models/model-c1/": {
 "id": "models-model-c1",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model C1 - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore the Model C1 ADU floor plan by IMKAT. A spacious backyard home built for comfort, efficiency and full California code compliance.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05074615/MODEL-C1-1.webp",
@@ -5595,6 +6201,9 @@
 },
 "/models/model-c2/": {
 "id": "models-model-c2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model C2 - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore the Model C2 ADU floor plan by IMKAT. A roomy, light-filled backyard home built for comfort, efficiency and California code compliance.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05074614/MODEL-C2-1.webp",
@@ -5622,6 +6231,9 @@
 },
 "/models/model-r1/": {
 "id": "models-model-r1",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "780 SQFT ADU Floor Plan - Model R-1",
 "description": "The 780 sq ft Model R-1 ADU is a spacious 1 bed, 1 bath floor plan built for retirees who want comfort, independence, and privacy. Built by IMKAT Homes.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074613/MODEL-R1-1.webp",
@@ -5649,6 +6261,9 @@
 },
 "/models/model-r2/": {
 "id": "models-model-r2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model R2 - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore the Model R2 ADU floor plan by IMKAT. A thoughtful backyard home built for comfort, efficiency and full California code compliance.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074612/MODEL-R2-1.webp",
@@ -5676,6 +6291,9 @@
 },
 "/models/model-r3/": {
 "id": "models-model-r3",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model R3 - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore the Model R3 ADU floor plan by IMKAT. A flexible backyard home built for comfort, efficiency and full California code compliance.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074612/MODEL-R3-1.webp",
@@ -5703,6 +6321,9 @@
 },
 "/models/model-s1/": {
 "id": "models-model-s1",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model S1 - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore the Model S1 ADU floor plan by IMKAT. A compact studio-style backyard home built for comfort and full California code compliance.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074611/MODEL-S1-1.webp",
@@ -5730,6 +6351,9 @@
 },
 "/models/y-1-model/": {
 "id": "models-y-1-model",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "2 Story Duplex ADU Floor Plan | Imkat Homes",
 "description": "Explore 2 story duplex ADU floor plans by Imkat Homes featuring 2 units and 1,200 sq ft total. Smart layouts designed for modern living.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05074610/MODEL-Y1-1.webp",
@@ -5757,6 +6381,9 @@
 },
 "/multifamily-adus-california/": {
 "id": "multifamily-adus-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Multifamily ADUs in California: The Rules",
 "description": "California law lets multifamily owners add ADUs in converted space and detached units. IMKAT explains the counts, rules and returns for owners.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214332/1-Multifamily-ADUs-Adding-Units-to-Duplexes-and-Apartment-Buildings.webp",
@@ -5783,6 +6410,9 @@
 },
 "/open-event/": {
 "id": "open-event",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "IMKAT ADU Events | Open Houses and Seminars",
 "description": "Join IMKAT Homes at upcoming ADU open houses, seminars, and expos in Sacramento to learn about building, financing, and investing in ADUs.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075836/image-7.webp",
@@ -5813,6 +6443,9 @@
 },
 "/our-offices/": {
 "id": "our-offices",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "IMKAT Homes Offices | Sacramento ADU Builder Locations",
 "description": "Find IMKAT Homes office locations and connect with our team to discuss your ADU project, schedule a consultation, or visit us in person.",
 "ogImage": "",
@@ -5841,6 +6474,9 @@
 },
 "/owner-builder-adu-california/": {
 "id": "owner-builder-adu-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Owner-Builder ADU: Risks and Real Savings",
 "description": "Acting as your own contractor can save money or cost far more. IMKAT explains California owner-builder rules, liability and where the savings vanish.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings.webp",
@@ -5867,6 +6503,9 @@
 },
 "/permits/": {
 "id": "permits",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Permitting Services | Fast Permit Approval",
 "description": "IMKAT manages the entire ADU permitting process, from plan submission and city coordination to corrections and approvals, so you build without delays.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062119/Group-39883-1.png",
@@ -5894,6 +6533,9 @@
 },
 "/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/": {
 "id": "pool-house-adu-add-a-stylish-guest-suite-to-your-backyard",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Pool House ADU: Add a Stylish Guest Suite",
 "description": "Dreaming of a pool house ADU? IMKAT Homes explains costs, uses, and design ideas to add a stylish guest suite beside your pool in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21215327/1-Pool-House-ADU_-Add-a-Stylish-Guest-Suite-to-Your-Backyard.jpg",
@@ -5920,6 +6562,9 @@
 },
 "/pool-house-adu-builder-sacramento/": {
 "id": "pool-house-adu-builder-sacramento",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Pool House ADU Builder in Sacramento | IMKAT Homes",
 "description": "Build a custom pool house ADU in Sacramento with expert design, engineering, and construction tailored to your property and California building standards.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01051010/DJI_0083-scaled.jpg",
@@ -5950,6 +6595,9 @@
 },
 "/pre-approved-adu-plans-california/": {
 "id": "pre-approved-adu-plans-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Pre-Approved ADU Plans in California",
 "description": "Pre-approved ADU plans can cut months off permitting. IMKAT compares state standard plans and city programs, and explains the real trade-offs.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28205203/1-Pre-Approved-ADU-Plans-in-California-State-vs-City-Programs.webp",
@@ -5976,6 +6624,9 @@
 },
 "/pre-approved-plans/": {
 "id": "pre-approved-plans",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Pre-Approved ADU Plans | IMKAT Homes",
 "description": "Explore pre-approved ADU plans from IMKAT, permit-ready designs that speed up approvals and construction for California homeowners. View available plans.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045056/Image.png",
@@ -6002,6 +6653,9 @@
 },
 "/pre-construction/": {
 "id": "pre-construction",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "ADU Pre-Construction Services | IMKAT Homes",
 "description": "IMKAT handles every step before construction, from custom ADU design and engineering plans to permit approvals, preparing your project for a smooth build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062439/Mask-group-1.png",
@@ -6033,6 +6687,9 @@
 },
 "/pre-planned/": {
 "id": "pre-planned",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Pre-Planned ADUs – City of Sacramento Approved",
 "description": "Build faster with City of Sacramento pre-approved ADU plans from IMKAT. Permit-ready designs that cut delays, with full construction handled for you.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045056/Image.png",
@@ -6059,6 +6716,9 @@
 },
 "/prefab-vs-custom-adu-which-should-you-build-in-california/": {
 "id": "prefab-vs-custom-adu-which-should-you-build-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Prefab vs. Custom ADU in California",
 "description": "Prefab or custom ADU? IMKAT Homes compares cost, speed, quality, and flexibility so California homeowners can pick the right way to build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/14024111/1-Prefab-vs.-Custom-ADU_-Which-Should-You-Build-in-California_.jpg",
@@ -6085,6 +6745,9 @@
 },
 "/privacy-policy/": {
 "id": "privacy-policy",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Privacy Policy - ADU Builder in Sacramento | Imkat Homes",
 "description": "Read the IMKAT Homes privacy policy to learn how we collect, use and protect your personal information when you use our website and ADU services.",
 "ogImage": "",
@@ -6112,6 +6775,9 @@
 },
 "/project/": {
 "id": "project",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "IMKAT Homes ADU Projects | Sacramento Backyard ADU Builds",
 "description": "Explore IMKAT Homes completed ADU projects in Sacramento showcasing custom designs, quality construction, and real backyard transformations.",
 "ogImage": "",
@@ -6139,6 +6805,9 @@
 },
 "/project/3-story-duplex/": {
 "id": "project-3-story-duplex",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "3 Story ADU Duplex Project in Sacramento",
 "description": "See how IMKAT Homes built a 3-story ADU duplex in Sacramento — a custom multi-unit project designed to maximize space, rental income, and property value.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01051624/DJI_0073-scaled.jpg",
@@ -6171,6 +6840,9 @@
 },
 "/project/393-sqft-adu/": {
 "id": "project-393-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "393 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See this 393 sq ft ADU built by IMKAT, a compact backyard home making smart use of space. View the layout, finishes and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560.webp",
@@ -6203,6 +6875,9 @@
 },
 "/project/462-sqft-adu-project/": {
 "id": "project-462-sqft-adu-project",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "SEO Title: 462 Sq Ft ADU Project in Sacramento | IMKAT Homes",
 "description": "See IMKAT Homes' 462 sq ft Model A1 ADU project in Sacramento — a compact, efficient build designed to maximize your property and generate rental income.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-1024x576.webp",
@@ -6235,6 +6910,9 @@
 },
 "/project/490-sqft-adu/": {
 "id": "project-490-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "490 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See this 490 sq ft ADU built by IMKAT, a compact backyard home with smart use of space. View the layout, finishes and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
@@ -6267,6 +6945,9 @@
 },
 "/project/600-sqft-adu/": {
 "id": "project-600-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "600 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075217/DSC3321.webp",
@@ -6299,6 +6980,9 @@
 },
 "/project/610-sqft-adu-project/": {
 "id": "project-610-sqft-adu-project",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "610 Sq Ft ADU Built in Roseville CA | IMKAT Homes",
 "description": "View this 610 sq ft 1 bed/1 bath ADU built by IMKAT Homes in Roseville, CA — designed as a rental unit to generate passive income for the property owner.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075157/DSC3419.webp",
@@ -6331,6 +7015,9 @@
 },
 "/project/624-sqft-adu/": {
 "id": "project-624-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "624 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1.webp",
@@ -6363,6 +7050,9 @@
 },
 "/project/676-sqft-adu/": {
 "id": "project-676-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "676 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See this 676 sq ft ADU built by IMKAT, a comfortable backyard home with smart use of space. View the layout, finishes and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075212/DSC8189.webp",
@@ -6395,6 +7085,9 @@
 },
 "/project/736-sqft-adu/": {
 "id": "project-736-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "736 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
@@ -6427,6 +7120,9 @@
 },
 "/project/747-sqft-adu/": {
 "id": "project-747-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "747 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075039/DJI_0105-min-scaled-1.webp",
@@ -6459,6 +7155,9 @@
 },
 "/project/749-sqft-adu/": {
 "id": "project-749-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "749 Sq Ft ADU Built in Pleasant Hill CA | IMKAT Homes",
 "description": "749 sq ft 2 bed/2 bath ADU in Pleasant Hill with open concept layout, high ceilings, and modern finishes. Built by IMKAT Homes for rental or family use.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
@@ -6491,6 +7190,9 @@
 },
 "/project/750-sqft-adu-el-dorado-hills/": {
 "id": "project-750-sqft-adu-el-dorado-hills",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "750 Sq Ft ADU in El Dorado Hills | IMKAT Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075240/DSC0072-min-scaled-1.webp",
@@ -6523,6 +7225,9 @@
 },
 "/project/750-sqft-country-home/": {
 "id": "project-750-sqft-country-home",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "750 Sq Ft Country-Style ADU | IMKAT Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075249/DSC6891-scaled-1.webp",
@@ -6555,6 +7260,9 @@
 },
 "/project/943-sqft-spanish-adu/": {
 "id": "project-943-sqft-spanish-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "943 SQFT Spanish ADU Project in Sacramento",
 "description": "Explore this 943 sq. ft. Spanish-style ADU in Elk Grove, CA, featuring 2 bedrooms, 2 bathrooms, and a spacious, functional design.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg",
@@ -6587,6 +7295,9 @@
 },
 "/project/997-sqft-adu/": {
 "id": "project-997-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "997 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1.webp",
@@ -6619,6 +7330,9 @@
 },
 "/project/ascolano-adu/": {
 "id": "project-ascolano-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "962 SQFT ADU Project in Sacramento",
 "description": "Explore this 962 sq ft ADU project in Sacramento featuring a modern design, efficient layout, and high quality craftsmanship by IMKAT Homes.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
@@ -6651,6 +7365,9 @@
 },
 "/project/attached-adu-2/": {
 "id": "project-attached-adu-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Attached ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
@@ -6683,6 +7400,9 @@
 },
 "/project/attached-adu/": {
 "id": "project-attached-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Attached ADU Project | IMKAT Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
@@ -6715,6 +7435,9 @@
 },
 "/project/auburn-adu-2/": {
 "id": "project-auburn-adu-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "700 SQFT ADU Project in Auburn",
 "description": "Explore this modern 700 sq. ft. ADU featuring a functional layout, stylish kitchen, contemporary bathroom, and high-quality finishes throughout.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png",
@@ -6747,6 +7470,9 @@
 },
 "/project/auburn-adu/": {
 "id": "project-auburn-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Auburn ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074843/DJI_0147-scaled-1.webp",
@@ -6779,6 +7505,9 @@
 },
 "/project/benham-adu/": {
 "id": "project-benham-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "500 SQFT Pool House ADU Project in Sacramento",
 "description": "See the Benham ADU by IMKAT, a custom backyard home built for comfort and lasting value. View the design, finishes and quality craftsmanship.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060313/Dec-05-2024-6611-Benham-Way-8-scaled-1.jpg",
@@ -6811,6 +7540,9 @@
 },
 "/project/burnett-duplex-adu/": {
 "id": "project-burnett-duplex-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Burnett Duplex ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
@@ -6843,6 +7575,9 @@
 },
 "/project/c1-model-adu/": {
 "id": "project-c1-model-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "C1 Model ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
@@ -6875,6 +7610,9 @@
 },
 "/project/c2-model-ad/": {
 "id": "project-c2-model-ad",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "C2 Model ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See the Model C2 ADU built by IMKAT, a spacious backyard home crafted for comfort and value. View the floor plan, finishes and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060620/DJI_0854.jpg",
@@ -6907,6 +7645,9 @@
 },
 "/project/carr-hall-ad/": {
 "id": "project-carr-hall-ad",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "884 SQFT ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See the Carr Hall ADU by IMKAT, a custom backyard home built for comfort and lasting value. View the design, finishes and quality craftsmanship.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075029/DJI_0025-min-scaled-1.webp",
@@ -6939,6 +7680,9 @@
 },
 "/project/crested-adu/": {
 "id": "project-crested-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Crested ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore the Crested ADU by IMKAT, a custom backyard home built for comfort and lasting value. See the design, finishes and quality craftsmanship.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074843/DSC8321.webp",
@@ -6971,6 +7715,9 @@
 },
 "/project/custom-750-sqft-adu/": {
 "id": "project-custom-750-sqft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Custom 750 Sq Ft ADU Project | IMKAT Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075303/DJI_0823-scaled-1.webp",
@@ -7003,6 +7750,9 @@
 },
 "/project/davis-adu-project/": {
 "id": "project-davis-adu-project",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "750 Sq Ft ADU Built in Davis CA | IMKAT Homes",
 "description": "See this 750 sq ft ADU built by IMKAT in Davis, CA, a custom unit in a golf course HOA community. Modern design and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
@@ -7035,6 +7785,9 @@
 },
 "/project/duplex-adu-2/": {
 "id": "project-duplex-adu-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "1199 SQFT Downtown Sacramento Duplex ADU | IMKAT Homes",
 "description": "1,199 sq ft 3 bed/2 bath duplex ADU in Downtown Sacramento. Built by IMKAT Homes to maximize rental income and property value.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075348/DJI_0606-min-scaled-1.webp",
@@ -7067,6 +7820,9 @@
 },
 "/project/duplex-adu-3/": {
 "id": "project-duplex-adu-3",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Duplex ADU Project – Sacramento | IMKAT Homes",
 "description": "Explore this duplex ADU built by IMKAT, two private units under one roof, perfect for investors. See the design, finishes and quality build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1.webp",
@@ -7099,6 +7855,9 @@
 },
 "/project/duplex-adu-4/": {
 "id": "project-duplex-adu-4",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Duplex ADU Project | IMKAT Homes",
 "description": "Explore this duplex ADU built by IMKAT, two independent units under one roof, ideal for investors. See the design, finishes and quality build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055347/DJI_20260122100444_0059_D-1024x576.jpg",
@@ -7131,6 +7890,9 @@
 },
 "/project/duplex-adu-5/": {
 "id": "project-duplex-adu-5",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Duplex ADU Project in Sacramento | IMKAT Homes",
 "description": "View this 1200 SQFT Duplex ADU Project in sacramento CA built by IMKAT Homes ADU Builder",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01050555/DJI_0978-1-1024x575.jpg",
@@ -7163,6 +7925,9 @@
 },
 "/project/duplex-adu-6/": {
 "id": "project-duplex-adu-6",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Duplex ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060717/F02A8530-1024x683.jpg",
@@ -7195,6 +7960,9 @@
 },
 "/project/duplex-adu/": {
 "id": "project-duplex-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Duplex ADU Build – Case Study | IMKAT Homes",
 "description": "Explore this duplex ADU build by IMKAT, two independent units under one roof, ideal for investors. See the design, finishes and quality build.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0507-1.webp",
@@ -7227,6 +7995,9 @@
 },
 "/project/falcon-adu/": {
 "id": "project-falcon-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Falcon ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See the Falcon ADU by IMKAT, a custom backyard home built for comfort and lasting value. View the design, finishes and quality craftsmanship.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1.webp",
@@ -7259,6 +8030,9 @@
 },
 "/project/farmhouse-adu-2/": {
 "id": "project-farmhouse-adu-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Farmhouse ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See this farmhouse-style ADU built by IMKAT. A custom backyard home blending modern comfort with classic design, built start to finish in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075416/image-72.webp",
@@ -7291,6 +8065,9 @@
 },
 "/project/farmhouse-adu/": {
 "id": "project-farmhouse-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Farmhouse ADU Project | IMKAT Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075416/DJI_0227.webp",
@@ -7323,6 +8100,9 @@
 },
 "/project/l-shaped-adu/": {
 "id": "project-l-shaped-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "L Shaped ADU - 740 SQFT 2 Bed | 2 Bath",
 "description": "Build a custom L-shaped ADU with 740 sqft, 2 bedrooms, and 2 bathrooms. Smart layout design with modern finishes, ideal for guests, rental income, or family living.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1-1024x683.jpg",
@@ -7355,6 +8135,9 @@
 },
 "/project/larch-adu-2/": {
 "id": "project-larch-adu-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "795 Sq. Ft. Modern Farmhouse ADU Build in Sacramento",
 "description": "A 795 sq. ft. Modern Farmhouse ADU project by IMKAT Homes — see how we build stunning, high-quality ADUs in Sacramento.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
@@ -7387,6 +8170,9 @@
 },
 "/project/larch-adu/": {
 "id": "project-larch-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "798 Sq Ft 2 Bed 2 Bath ADU in Sacramento | IMKAT Homes",
 "description": "See how IMKAT Homes built this stunning 2 bed 2 bath ADU — 798 sq. ft. of modern, efficient living with a private backyard.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/09123042/Inez-exterior-edit.webp",
@@ -7419,6 +8205,9 @@
 },
 "/project/loft-adu/": {
 "id": "project-loft-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Loft ADU Project | IMKAT Homes",
 "description": "See this loft ADU by IMKAT, a stylish backyard home with smart vertical space. View the layout, finishes and quality construction in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075223/Untitled-8.webp",
@@ -7451,6 +8240,9 @@
 },
 "/project/model-a1-adu/": {
 "id": "project-model-a1-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model A1 ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore this Model A1 ADU build by IMKAT, a compact, efficient backyard home delivered with full design, permits and construction in California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp",
@@ -7483,6 +8275,9 @@
 },
 "/project/model-a3-adu/": {
 "id": "project-model-a3-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model A3 ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore this Model A3 ADU build by IMKAT, a comfortable backyard home delivered with full design, permits and construction across California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
@@ -7515,6 +8310,9 @@
 },
 "/project/model-b1-adu-2/": {
 "id": "project-model-b1-adu-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model B1 ADU Project | IMKAT Homes",
 "description": "Explore this Model B1 ADU build by IMKAT. A custom backyard home delivered with full design, permits and construction across Sacramento and the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075323/DJI_0026.webp",
@@ -7547,6 +8345,9 @@
 },
 "/project/model-b1-adu/": {
 "id": "project-model-b1-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model B1 ADU Build – Gallery | IMKAT Homes",
 "description": "Explore this Model B1 ADU build by IMKAT, a roomy backyard home delivered with full design, permits and construction across Sacramento and the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
@@ -7579,6 +8380,9 @@
 },
 "/project/model-b2-adu/": {
 "id": "project-model-b2-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Model B2 ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "Explore this Model B2 ADU build by IMKAT, a spacious backyard home delivered with full design, permits and construction across California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
@@ -7611,6 +8415,9 @@
 },
 "/project/montril-adu/": {
 "id": "project-montril-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Montril ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See the Montril ADU by IMKAT, a custom backyard home designed for modern living. View the layout, finishes and quality build across California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074835/DJI_0187-scaled-1.webp",
@@ -7643,6 +8450,9 @@
 },
 "/project/office-adu/": {
 "id": "project-office-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Office ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See this office ADU by IMKAT, a backyard home built as a quiet, productive workspace. View the layout, finishes and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
@@ -7675,6 +8485,9 @@
 },
 "/project/orchard-adu/": {
 "id": "project-orchard-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Orchard ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg",
@@ -7707,6 +8520,9 @@
 },
 "/project/ottoman-adu/": {
 "id": "project-ottoman-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Ottoman ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
@@ -7739,6 +8555,9 @@
 },
 "/project/pool-house-adu/": {
 "id": "project-pool-house-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "289 Sq Ft Pool House in Vacaville CA | IMKAT Homes",
 "description": "289 sq ft pool house in Vacaville, CA with 1 bath and covered porch. Built by IMKAT Homes as a stylish backyard retreat for guests and entertaining.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01051010/DJI_0083-scaled.jpg",
@@ -7771,6 +8590,9 @@
 },
 "/project/spanish-adu-2/": {
 "id": "project-spanish-adu-2",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Spanish ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See this Spanish-style ADU by IMKAT, a custom backyard home with warm, timeless design. View the layout, finishes and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01052506/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-2.png",
@@ -7803,6 +8625,9 @@
 },
 "/project/spanish-adu-project/": {
 "id": "project-spanish-adu-project",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "1,198 Sq Ft Luxury Spanish ADU - 2 Bed 2 Bath | IMKAT Homes",
 "description": "This 1,198 sq ft custom ADU by IMKAT Homes blends Spanish charm with modern luxury — metal tile roof, smooth stucco, arched entry doors, 2 bed/2 bath.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061102/63cf80a1fa7ce757cbdc27af0216169bd076184f-1024x575.jpg",
@@ -7835,6 +8660,9 @@
 },
 "/project/spanish-adu/": {
 "id": "project-spanish-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "684 Sq Ft Spanish Style ADU in Sacramento | IMKAT Homes",
 "description": "This 684 sq ft 1 bed/1 bath Spanish style ADU in Sacramento features mosaic tile, a front fountain, and a design that perfectly complements the main home.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
@@ -7867,6 +8695,9 @@
 },
 "/project/studio-adu/": {
 "id": "project-studio-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Studio ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See this studio ADU by IMKAT, a compact backyard home perfect for guests or rentals. View the layout, finishes and quality construction.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1.webp",
@@ -7899,6 +8730,9 @@
 },
 "/project/u-st-adu/": {
 "id": "project-u-st-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "U St ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01052456/ChatGPT-Image-Aug-11-2025-01_55_05-PM.png",
@@ -7931,6 +8765,9 @@
 },
 "/project/urban-adu/": {
 "id": "project-urban-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Urban ADU - ADU Builder in Sacramento | Imkat Homes",
 "description": "See the Urban ADU by IMKAT, a sleek backyard home designed for modern city living. View the layout, finishes and quality build across California.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075408/DJI_0490.webp",
@@ -7963,6 +8800,9 @@
 },
 "/refer-a-client/": {
 "id": "refer-a-client",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Referral - ADU Builder in Sacramento | Imkat Homes",
 "description": "Refer friends or family to IMKAT Homes and earn rewards when they build an ADU. Help others start their project while benefiting from our referral program.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01061907/Commiison.png",
@@ -7991,6 +8831,9 @@
 },
 "/sb-9-lot-split-vs-adu/": {
 "id": "sb-9-lot-split-vs-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "SB 9 Lot Split vs ADU: Which Is Better?",
 "description": "Split the lot or build an ADU? IMKAT compares SB 9 lot splits and ADUs on cost, control, financing and what each really does to your property.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19235404/1-SB-9-Lot-Split-vs-ADU-Which-Gets-More-Out-of-Your-Lot.webp",
@@ -8017,6 +8860,9 @@
 },
 "/sebastopol-adu-sale-announcement-sonoma-county/": {
 "id": "sebastopol-adu-sale-announcement-sonoma-county",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sebastopol Approves ADU Sales in Sonoma County | IMKAT Homes",
 "description": "Sebastopol is the first Sonoma County city to allow ADU sales as separate homes under AB 1033. See what this means for homeowners and buyers in the area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01061859/ChatGPT-Image-Jan-22-2026-from-Selling-ADUs-in-Sebastopol.png",
@@ -8043,6 +8889,9 @@
 },
 "/sell-adu-separately-ab-1033/": {
 "id": "sell-adu-separately-ab-1033",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "AB 1033: Can You Sell an ADU Separately?",
 "description": "AB 1033 lets cities allow ADUs to be sold as condos. IMKAT explains how the law works, which cities opted in and what conversion involves.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28211317/1-Can-You-Sell-an-ADU-Separately-AB-1033-Condo-Conversion-Explained.webp",
@@ -8069,6 +8918,9 @@
 },
 "/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/": {
 "id": "selling-a-house-with-an-adu-in-california-what-sellers-need-to-know",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Selling a House With an ADU in California",
 "description": "Selling a house with an ADU in California? Learn how it affects appraisal, buyers, and value. IMKAT Homes explains what sellers need to know.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02032441/1-Selling-a-House-With-an-ADU-in-California.webp",
@@ -8095,6 +8947,9 @@
 },
 "/small-adu-floor-plan-ideas-to-maximize-space/": {
 "id": "small-adu-floor-plan-ideas-to-maximize-space",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Small ADU Floor Plan Ideas to Maximize Space",
 "description": "Smart small ADU floor plan ideas to make a compact space feel open-layout tips, storage tricks, and design moves for studios to 2-bed units.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15064734/1-Small-ADU-Floor-Plan-Ideas.jpg",
@@ -8121,6 +8976,9 @@
 },
 "/solar-offer-terms-and-conditions/": {
 "id": "solar-offer-terms-and-conditions",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Solar Offer Terms & Conditions | IMKAT Homes",
 "description": "The “New Solar with your ADU on Us” promotion includes a photovoltaic system material and installation provided at no additional cost with qualifying ADU",
 "ogImage": "",
@@ -8146,6 +9004,9 @@
 },
 "/spanish-style-adu/": {
 "id": "spanish-style-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Spanish-Style ADU: Design, Materials, Costs",
 "description": "Stucco, clay tile and arches done right. IMKAT breaks down Spanish-style ADU design features, materials and what the look adds to the build cost.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19220348/1-Spanish-Style-ADU-Design-Materials-Costs.webp",
@@ -8172,6 +9033,9 @@
 },
 "/terms-and-conditions/": {
 "id": "terms-and-conditions",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Terms and Conditions | IMKAT Homes",
 "description": "Read the IMKAT Homes terms and conditions covering the use of our website, ADU services, estimates and offers across Sacramento and the Bay Area.",
 "ogImage": "",
@@ -8199,6 +9063,9 @@
 },
 "/the-california-adu-permit-process-step-by-step/": {
 "id": "the-california-adu-permit-process-step-by-step",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "The California ADU Permit Process, Step by Step",
 "description": "A clear, step-by-step look at the California ADU permit process - from plans and submittal to approvals - plus realistic timelines and tips.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15063352/1-The-California-ADU-Permit-Process-Step-by-Step.jpg",
@@ -8225,6 +9092,9 @@
 },
 "/tiny-home-builder/": {
 "id": "tiny-home-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Sacramento Tiny Home Builder | Custom Tiny Home Construction",
 "description": "Build your custom tiny home in Sacramento with expert design and construction tailored to your lifestyle, budget, and Sacramento building requirements.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120034/DSC02697-scaled-1-opt.webp",
@@ -8256,6 +9126,9 @@
 },
 "/tiny-home-vs-adu-whats-the-difference-in-california/": {
 "id": "tiny-home-vs-adu-whats-the-difference-in-california",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Tiny Home vs. ADU: What's the Difference?",
 "description": "Tiny home or ADU? IMKAT Homes compares cost, legality, and permits in California so you can decide which backyard home option fits your goals.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21214814/1-Tiny-Home-vs.-ADU_-Whats-the-Difference-in-California_.jpg",
@@ -8282,6 +9155,9 @@
 },
 "/tiny-homes-vs-adus-vs-prefab-adus/": {
 "id": "tiny-homes-vs-adus-vs-prefab-adus",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Tiny Homes vs. ADUs vs. Prefab ADUs | IMKAT Homes",
 "description": "Tiny homes vs ADUs vs prefab ADUs: IMKAT compares costs, build quality and rules to help California homeowners pick the right backyard home.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074740/image-26.webp",
@@ -8308,6 +9184,9 @@
 },
 "/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/": {
 "id": "tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Tiny Homes vs. ADUs vs. Prefab Homes: What’s the Difference?",
 "description": "Thinking of adding a small living space? Learn how ADUs, prefab homes, and tiny houses differ in design, permits, and resale potential.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1024x576.jpg",
@@ -8334,6 +9213,9 @@
 },
 "/tiny-homes-vs-adus/": {
 "id": "tiny-homes-vs-adus",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Tiny Homes vs. ADUs: Costs & Benefits | IMKAT Homes",
 "description": "Tiny homes vs ADUs: IMKAT compares costs, benefits and rules so California homeowners can choose the right backyard living solution with confidence.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074743/image-22-1.webp",
@@ -8360,6 +9242,9 @@
 },
 "/top-adu-builders-in-sacramento-a-market-overview/": {
 "id": "top-adu-builders-in-sacramento-a-market-overview",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "Top ADU Builders in Sacramento: Overview",
 "description": "Compare the top ADU builders in Sacramento and see why IMKAT Homes is a licensed, trusted choice for ADUs across Sacramento and the Bay Area.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/02021953/1-The-Sacramento-ADU-Market-at-a-Glance.jpeg",
@@ -8386,6 +9271,9 @@
 },
 "/what-happened-to-anchor-tiny-homes/": {
 "id": "what-happened-to-anchor-tiny-homes",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What Happened to Anchored Tiny Homes? | IMKAT Homes",
 "description": "What happened to Anchored Tiny Homes? IMKAT explains the story and what California homeowners should know when choosing a trusted ADU builder.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074735/3.webp",
@@ -8412,6 +9300,9 @@
 },
 "/what-is-a-adu/": {
 "id": "what-is-a-adu",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What is a ADU? - A Guide for California Homeowners",
 "description": "Not sure what an ADU is? IMKAT breaks down everything California homeowners need to know, from types and costs to permits and rental income potential.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742.webp",
@@ -8438,6 +9329,9 @@
 },
 "/what-is-a-casita/": {
 "id": "what-is-a-casita",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What Is a Casita? Backyard Home Guide | IMKAT Homes",
 "description": "What is a casita? IMKAT explains this backyard home style, its uses, costs and benefits, and how California homeowners can build one start to finish.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074742/image-24-1.webp",
@@ -8464,6 +9358,9 @@
 },
 "/what-is-a-jadu-junior-adus-explained/": {
 "id": "what-is-a-jadu-junior-adus-explained",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What Is a JADU? Junior ADU Rules & Costs",
 "description": "What is a JADU? Learn how junior ADUs differ from standard ADUs-size limits, kitchen and bath rules, costs, and when a JADU makes sense.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15065624/1-What-Is-a-JADU_-Junior-ADUs-Explained.jpg",
@@ -8490,6 +9387,9 @@
 },
 "/what-is-an-adu-a-complete-guide-for-california-homeowners/": {
 "id": "what-is-an-adu-a-complete-guide-for-california-homeowners",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What Is an ADU? Guide for CA Homeowners",
 "description": "Curious what an ADU is? IMKAT Homes breaks down ADU types, costs, benefits, and rules so you can plan your California backyard build with confidence.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/15005016/1-What-Is-an-ADU_-A-Complete-Guide-for-California-Homeowners.jpg",
@@ -8516,6 +9416,9 @@
 },
 "/what-is-an-adu-in-real-estate/": {
 "id": "what-is-an-adu-in-real-estate",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What Is an ADU in Real Estate? | IMKAT Homes",
 "description": "What is an ADU in real estate? IMKAT explains accessory dwelling units, how they add value and income, and what California homeowners should know.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074744/image-19-1.webp",
@@ -8542,6 +9445,9 @@
 },
 "/what-makes-imkat-homes-different-adu-builder/": {
 "id": "what-makes-imkat-homes-different-adu-builder",
+"site": "main",
+"wpBase": "/wp",
+"globalCss": "/wp/css/global.css",
 "title": "What Makes IMKAT Homes Different From Other ADU Builders",
 "description": "IMKAT Homes only builds ADUs, nothing else. 200+ completed projects, in-house permits and engineering, and a quality-first approach. See the difference.",
 "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01061928/Katrenyaks-4-1024x683.jpg",

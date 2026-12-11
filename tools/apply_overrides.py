@@ -31,6 +31,8 @@ if os.path.exists(reviews_file):
     html_dir = os.path.join(REPO, "content", "wp", "html")
     for name in sorted(os.listdir(html_dir)):
         fpath = os.path.join(html_dir, name)
+        if not os.path.isfile(fpath):
+            continue  # sub-site folders (e.g. reno/) keep their own live testimonials
         raw = open(fpath).read()
         if "Homeowners Love Building With IMKAT" not in raw:
             continue

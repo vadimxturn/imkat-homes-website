@@ -1,0 +1,657 @@
+/* ============================================================================
+   adu-elementor-templates.css
+   ----------------------------------------------------------------------------
+   Helpers for every ADU page rebuilt as native Elementor blocks (2-Bedroom,
+   City CPT template, and any template added later). Companion to the theme's
+   adu-custom-sections.css: these are ONLY our additions and load ON TOP OF it
+   (base component styles) without replacing it. All rules are additive — the
+   theme's own file is left untouched. Load AFTER adu-custom-sections.css.
+
+   Each template gets its own block below. Selectors must stay scoped to the
+   template's unique .adu-* classes so a template's styles never leak into
+   another page.
+   ============================================================================ */
+
+
+/* ============================================================================
+   CITY TEMPLATE (singular/city)
+   ----------------------------------------------------------------------------
+   Elementor image widgets render at the file's natural size, so any image that
+   must fill a design-sized box needs an aspect-ratio box + object-fit:cover,
+   with height carried through the whole Elementor wrapper chain
+   (widget > .elementor-widget-container > figure > img). Same approach as the
+   2-Bedroom intro gallery.
+   ============================================================================ */
+
+/* --- shared: make an image widget fill its box --- */
+.adu-city-type-card__image,
+.adu-city-why__img-main,
+.adu-city-why__img-left,
+.adu-city-why__img-right {
+  border-radius: 20px;
+  overflow: hidden;
+}
+.adu-city-type-card__image .elementor-widget-container,
+.adu-city-type-card__image figure,
+.adu-city-type-card__image .elementor-image,
+.adu-city-why__img-main .elementor-widget-container,
+.adu-city-why__img-main figure,
+.adu-city-why__img-main .elementor-image,
+.adu-city-why__img-left .elementor-widget-container,
+.adu-city-why__img-left figure,
+.adu-city-why__img-left .elementor-image,
+.adu-city-why__img-right .elementor-widget-container,
+.adu-city-why__img-right figure,
+.adu-city-why__img-right .elementor-image {
+  height: 100%;
+  margin: 0;
+}
+.adu-city-type-card__image img,
+.adu-city-why__img-main img,
+.adu-city-why__img-left img,
+.adu-city-why__img-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Types of ADUs (Figma 425:3516): the photo is the CARD BACKGROUND, not a
+       block under the copy — the beige is baked into the image. Card 392x453,
+       radius 20, copy inset 22/17 and overlaid on the image. --- */
+.adu-city-types__cards > .elementor-element {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+}
+.adu-city-type-card {
+  height: 453px !important;   /* !important: Elementor's own container rules win otherwise */
+  overflow: hidden !important;
+  justify-content: flex-start !important;
+}
+.adu-city-type-card__copy {
+  width: 100%;
+}
+@media (max-width: 900px) {
+  /* the cards container goes column on mobile; the desktop `flex:1 1 0` row
+     rule then acts on the VERTICAL axis and basis:0 collapses each card to its
+     copy height (height loses to flex-basis on the main axis) */
+  .adu-city-types__cards > .elementor-element { flex: 0 0 auto !important; }
+  .adu-city-type-card { height: 453px !important; }
+}
+/* Fix (2026-08-28): контейнер карточек должен становиться колонкой на брейкпоинте темы 900px.
+   Elementor переключал направление на своём брейкпоинте (767) → зазор 768–900 давал горизонтальное
+   переполнение; ручной Tablet-column до 1023 → зазор 901–1023 схлопывал карточки (flex:1 1 0 в колонке).
+   Здесь жёстко синхронизируем направление ряда с 900px, где живёт вся адаптивная логика темы. */
+@media (max-width: 900px) { .adu-city-types__cards { flex-direction: column !important; } }
+@media (min-width: 901px) { .adu-city-types__cards { flex-direction: row !important; } }
+/* Fix (2026-08-28): why-choose (коллаж|текст) тоже стекается на брейкпоинте темы 900px.
+   У секции не было правила стекинга — она стекалась только на Elementor-767, из-за чего
+   в зазоре 768–900 оставалась в 2 колонки (сжатый вид). */
+@media (max-width: 900px) { .adu-city-why__body { flex-direction: column !important; } }
+
+/* --- Why Choose: collage (main 570x260 + two 277x190), like the 2-bedroom gallery --- */
+.adu-city-why__collage,
+.adu-city-why__text {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+}
+.adu-city-why__img-main { aspect-ratio: 570 / 260; }
+.adu-city-why__row > .elementor-element { flex: 1 1 0 !important; min-width: 0 !important; }
+.adu-city-why__img-left,
+.adu-city-why__img-right { aspect-ratio: 277 / 190; }
+
+/* --- Background safety net: on template IMPORT Elementor drops static image
+       controls whose URL it cannot fetch (staging offloads uploads to S3), and
+       with an empty control it emits NO background CSS at all — the ACF tag
+       then injects only the URL inline and the browser defaults to
+       repeat/auto. Pin the design values here so they survive any import. --- */
+.adu-city-overlay__bg,
+.adu-city-type-card {
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* --- Why Choose: 4 stats in a 2x2 grid (design), not a single column --- */
+.adu-city-why__stats {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 24px !important;   /* design 425:3626/3628: 24 between the stat cards */
+}
+@media (max-width: 480px) {
+  .adu-city-why__stats { grid-template-columns: 1fr !important; }
+}
+
+
+/* ============================================================================
+   2-BEDROOM TEMPLATE (page 5462)
+   ============================================================================ */
+
+/* Mobile heading size (Elementor keeps the size inline on
+   .elementor-heading-title, so we override that node specifically) + mobile
+   padding for the beige sqft box to match the original (32/20). */
+@media (max-width: 900px) {
+  /* Elementor sets heading size inline on .elementor-heading-title, which beats
+     the theme rule above; force the 32px mobile size on the Elementor node too */
+  .adu-title .elementor-heading-title {
+    font-size: 32px !important;
+    line-height: 40px !important;
+    letter-spacing: -0.8px !important;
+  }
+  /* sqft beige box uses 56/64 on desktop; match the original's mobile 32/20
+     (keep the beige #FBF7F3 background and the 28px radius as the original does) */
+  .adu-sqft-section {
+    padding: 32px 20px !important;
+  }
+}
+
+/* Compare card pill on a single line. */
+.adu-compare-card__pill { white-space: nowrap; }
+
+/* Elementor-native Image widgets inside the intro gallery: make the widget
+   wrappers fill the aspect-ratio boxes so a media-library image behaves like
+   the raw <img> the shortcode used to output. The height:100% must be carried
+   through the ENTIRE Elementor image wrapper chain, or the img collapses to
+   its natural size. */
+/* Elementor forces max-width:100% on its containers, overriding the theme's
+   per-section widths. Re-assert the shortcode widths so the Elementor rebuild
+   matches the original 1:1. !important is required to beat Elementor's
+   per-element rule. */
+.adu-section-wrapper            { max-width: 1220px !important; margin-left: auto !important; margin-right: auto !important; }
+.adu-compare-section__heading    { max-width: 760px !important; margin-left: auto !important; margin-right: auto !important; }
+.adu-pricing-section__heading    { max-width: 820px !important; margin-left: auto !important; margin-right: auto !important; }
+/* Responsive parity with the original shortcodes: let the theme's flex sizing
+   and media queries drive layout (Elementor's per-element flex/width is
+   overridden), so columns are equal in a row and full-width when stacked, at
+   the theme's own breakpoints (900 / 480). */
+.adu-consultation-section__text, .adu-consultation-section__media,
+.adu-planshowcase__media, .adu-planshowcase__text,
+.adu-twobath-section__text, .adu-twobath-section__media,
+.adu-sqft-card, .adu-compare-card, .adu-compare-stat,
+.adu-pricing-lender-card, .adu-pricing-summary__text,
+.adu-intro-section__body > .elementor-element {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+.adu-pricing-summary__box { flex: 0 0 auto !important; width: 360px !important; }
+/* Elementor text-editor wraps content in <p> with a default bottom margin;
+   our vertical rhythm comes from container flex-gap, so zero those margins. */
+[class*="adu-"] .elementor-widget-text-editor p { margin: 0 !important; }
+/* compare card internal spacing comes from margins, not gap */
+.adu-compare-card__text  { margin-top: 12px !important; }
+/* Uniform compare cards: equal height, price SPACE reserved (fixed height — the
+   card never grows), price fades in on hover, card turns beige + lifts. Same
+   behaviour for every card, including the central one. */
+.adu-compare-cards { align-items: stretch !important; }
+.adu-compare-card--featured { background: transparent !important; box-shadow: none !important; }
+.adu-compare-card__inner { height: 100%; }
+.adu-compare-card__text  { margin-top: 12px !important; }
+.adu-compare-card__stats {
+  margin-top: 20px !important;   /* space always reserved -> fixed height */
+  opacity: 0;
+  transition: opacity .25s ease;
+}
+/* central/recommended card: price always visible (desktop + tablet + mobile) */
+.adu-compare-card--featured .adu-compare-card__stats { opacity: 1 !important; }
+.adu-compare-card__inner {
+  transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+.adu-compare-card__inner:hover {
+  transform: translateY(-6px);
+  background-color: #f0e9d8 !important;
+  box-shadow: 0 22px 44px -18px rgba(90, 75, 56, 0.4) !important;
+}
+.adu-compare-card__inner:hover .adu-compare-card__stats { opacity: 1; }
+/* no hover on touch: show the price always on tablet/mobile */
+@media (max-width: 900px) {
+  .adu-compare-card__stats { opacity: 1 !important; }
+}
+/* compare card body: no flex gap; spacing via margins (12px after the H3) */
+.adu-compare-card__body { gap: 0 !important; }
+.adu-compare-card__title { margin-bottom: 12px !important; }
+.adu-compare-card__text  { margin-top: 0 !important; }
+/* note/quote icon spans have width but no display in the theme (they relied on
+   being flex items); inside an HTML widget they're inline, so the SVG blows up.
+   Give them a display so their fixed size applies. */
+.adu-compare-note__icon, .adu-pricing-note__icon, .adu-twobath-quote__icon {
+  display: inline-flex !important;
+}
+@media (max-width: 900px) {
+  .adu-intro-section__body, .adu-planshowcase, .adu-twobath-section,
+  .adu-consultation-section, .adu-sqft-section__cards, .adu-compare-cards,
+  .adu-pricing-summary, .adu-pricing-lenders__grid {
+    flex-direction: column !important;
+  }
+  .adu-compare-cards { align-items: stretch !important; }
+  .adu-pricing-summary__box { width: 100% !important; }
+}
+@media (max-width: 480px) {
+  /* keep the gallery the same as desktop on phones: main image on top, the two
+     detail images SIDE-BY-SIDE in a row (the theme's base CSS stacks them into a
+     column at <=480px; we re-assert the desktop row layout here). */
+  .adu-intro-section__gallery-row { flex-direction: row !important; }
+  .adu-intro-section__gallery-row > div {
+    flex: 1 1 0 !important;
+    width: auto !important;
+    aspect-ratio: 277 / 200 !important;
+  }
+}
+/* Elementor zeroes border-radius on its containers; re-assert the theme radii
+   (and overflow:hidden so images clip to the rounded corners). */
+.adu-planshowcase__image, .adu-twobath-section__image,
+.adu-consultation-section__image { border-radius: 24px !important; overflow: hidden !important; }
+.adu-consultation-section__image { border-radius: 20px !important; }
+.adu-compare-card__inner        { border-radius: 24px !important; overflow: hidden !important; }
+.adu-sqft-card, .adu-pricing-lender-card { border-radius: 20px !important; }
+.adu-compare-stat               { border-radius: 18px !important; }
+.adu-compare-note               { border-radius: 20px !important; }
+.adu-pricing-summary__box       { border-radius: 24px !important; }
+.adu-pricing-note               { border-radius: 22px !important; }
+/* features uses CSS grid; Elementor forces flex on its containers, so re-assert grid */
+.adu-features-grid              { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 40px 47px !important; }
+@media (max-width: 900px)  { .adu-features-grid { grid-template-columns: 1fr !important; } }
+@media (min-width: 901px) and (max-width: 1100px) { .adu-features-grid { grid-template-columns: repeat(2, 1fr) !important; } }
+.adu-sqft-section__inner        { max-width: 1069px !important; margin-left: auto !important; margin-right: auto !important; }
+.adu-intro-section__heading,
+.adu-sqft-section__heading       { max-width: 820px !important; margin-left: auto !important; margin-right: auto !important; }
+/* sqft card icon: theme sizes `svg` to 22x22 inside a 46x46 beige box; an
+   Image widget delivers <img>, so mirror the rule for it. */
+.adu-sqft-card__icon img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+.adu-sqft-card__icon .elementor-widget-container,
+.adu-sqft-card__icon figure,
+.adu-sqft-card__icon .elementor-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* Callout icon is an Image widget now, so the SVG arrives as <img>; the theme
+   rule only sizes `svg`. Keep the 20x20 box from the theme and fill it. */
+.adu-intro-section__callout-icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.adu-intro-section__callout-icon .elementor-widget-container,
+.adu-intro-section__callout-icon figure,
+.adu-intro-section__callout-icon .elementor-image {
+  height: 100%;
+  margin: 0;
+}
+/* label text is a text widget (<p>), not the theme's <span> */
+.adu-intro-section__callout-labeltext p,
+.adu-intro-section__callout-text p {
+  margin: 0 !important;
+}
+
+.adu-intro-section__gallery-main {
+  display: flex;
+  /* the gallery is now real containers + Image widgets; Elementor zeroes the
+     container radius, so re-assert the theme's rounding + clipping */
+  border-radius: 20px !important;
+  overflow: hidden !important;
+}
+.adu-intro-section__gallery-main > .elementor-element {
+  width: 100%;
+}
+/* Native Elementor Image widgets fill our section image boxes — carry
+   height:100% through the full Elementor image wrapper chain.
+   NB: the container `display:flex` rule is listed by EXPLICIT class (not the
+   broad [class*="__image"]) so loading this file site-wide / reusing the blocks
+   on other pages can NEVER touch unrelated __image blocks that exist elsewhere
+   (adu-premium-section__image, adu-type-card__image, adu-timeline-cost__image).
+   The descendant rules below stay generic but are inherently safe: they require
+   an Elementor image widget, which the shortcode pages don't have. */
+.adu-planshowcase__image, .adu-twobath-section__image,
+.adu-compare-card__image, .adu-consultation-section__image {
+  display: flex;
+}
+[class*="adu-"][class*="__image"] > .elementor-element {
+  width: 100%;
+}
+[class*="adu-"][class*="__image"] .elementor-widget-image,
+[class*="adu-"][class*="__image"] .elementor-widget-image > .elementor-widget-container,
+[class*="adu-"][class*="__image"] .elementor-widget-image figure,
+[class*="adu-"][class*="__image"] .elementor-widget-image .elementor-image {
+  height: 100%;
+  margin: 0;
+}
+[class*="adu-"][class*="__image"] .elementor-widget-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.adu-intro-section__gallery .elementor-widget-image,
+.adu-intro-section__gallery .elementor-widget-image > .elementor-widget-container,
+.adu-intro-section__gallery .elementor-widget-image figure,
+.adu-intro-section__gallery .elementor-widget-image .elementor-image {
+  height: 100%;
+  margin: 0;
+}
+.adu-intro-section__gallery .elementor-widget-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* the pill lives inside an Elementor html widget; pin that widget wrapper to the
+   image's top-left (works in both the editor and the frontend, unlike
+   display:contents which the editor's widget handles override) */
+.adu-compare-card__image { position: relative; }
+.adu-compare-card__image > .elementor-widget-html {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: auto !important;
+  z-index: 2;
+}
+
+/* icon widget wrapper must reserve the full 26px so the 26px icon does not
+   overflow into the flex gap (Elementor shrinks the widget to ~18px).
+   Covers both the old html widgets and the Image widgets they became. */
+.adu-compare-note > .elementor-widget-html,
+.adu-pricing-note > .elementor-widget-html,
+.adu-compare-note__icon,
+.adu-pricing-note__icon {
+  flex: 0 0 26px !important;
+  width: 26px !important;
+}
+.adu-compare-note__icon img,
+.adu-pricing-note__icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Elementor's per-element sizing beats the theme's own flex/max-width on these,
+   so the cards stop filling their equal-height row and the price loses its cap.
+   Re-assert the theme's values (measured against the shortcode original:
+   card inner 532 not 391, body 353 not 212, price 250 not 292). */
+/* NOT `flex:1 1 0` like the theme uses: the theme's card is display:block, so
+   that basis is inert there and height:100% does the work. Our card is an
+   Elementor flex COLUMN, where basis:0 collapses the inner to zero height.
+   `flex-basis:auto` grows it into the row's equal height instead. */
+.adu-compare-card__inner {
+  flex: 1 1 auto !important;
+  height: 100% !important;
+}
+.adu-compare-card__body {
+  flex: 1 1 auto !important;
+}
+.adu-pricing-summary__price {
+  max-width: 250px !important;
+}
+
+/* ICONS: keep every icon centred in its beige background.
+   Two Elementor rules quietly beat both the theme and this file:
+     .elementor img { height:auto }
+        -> kills the icon's fixed height, so a flex wrapper stretches it full-height
+     .elementor-element:where(.e-con-full,.elementor-widget) { align-items:var(--align-items) }
+        -> overrides the theme's `align-items:center` down to `normal`, i.e.
+           stretch + flex-start, which is what pushed icons up-left off centre.
+   Re-assert centring on the wrapper and the icon's own size, with !important —
+   nothing weaker survives the two rules above. Sizes are the theme's originals
+   (`.adu-*__icon svg`), so the look is unchanged from the shortcode version. */
+.adu-twobath-check__icon,
+.adu-sqft-card__icon,
+.adu-pricing-lender-card__icon,
+.adu-compare-note__icon,
+.adu-pricing-note__icon,
+.adu-intro-section__callout-icon,
+.adu-feature-item__icon,
+.adu-twobath-quote__icon,
+.adu-consultation-badge__icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.adu-twobath-check__icon img       { width: 14px !important; height: 14px !important; }
+.adu-sqft-card__icon img           { width: 22px !important; height: 22px !important; }
+.adu-pricing-lender-card__icon img { width: 24px !important; height: 24px !important; }
+/* Icon wrappers get squeezed by Elementor's flex sizing, so the theme's fixed
+   width loses and the beige background comes out narrower than the design
+   (measured against the shortcode original: quote 6px instead of 26,
+   check 18px instead of 22). Pin each wrapper to its designed width. */
+.adu-twobath-quote__icon {
+  flex: 0 0 26px !important;
+  width: 26px !important;
+}
+.adu-twobath-check__icon {
+  flex: 0 0 22px !important;
+  width: 22px !important;
+}
+
+/* Trust badges + CTA: last two html widgets moved to native blocks (2026-07-16).
+   The theme styles the shortcode markup (a <span> pill wrapping an inline <svg>,
+   and a bare <a>); these rules port the same look onto Elementor's container /
+   image / button markup. Target: pill 34px tall, icon 14x14, CTA 292x56. */
+.adu-consultation-badge {
+  /* an Elementor child container stretches across the row; the pill must hug
+     its own label, the way the original inline-flex <span> did */
+  width: auto !important;
+  flex: 0 0 auto !important;
+}
+.adu-consultation-badge__icon {
+  flex: 0 0 14px !important;
+  width: 14px !important;
+  line-height: 0;
+}
+.adu-consultation-badge__icon img {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+/* the theme sized the label as a <span>; a text widget renders <p> */
+.adu-consultation-badge__label p {
+  margin: 0;
+  white-space: nowrap;
+}
+/* The CTA is Elementor's button widget: its look (beige fill, 1px #C4A279 border,
+   pill radius, 15/29 padding, Montserrat 16/24 500) comes from the widget's own
+   settings, so the team can restyle it in the editor. It carries the class
+   `adu-consultation-cta`, NOT `adu-consultation-button` — a widget class lands on
+   the wrapper div, and the theme's pill rules would then paint a second pill
+   around the button. Only the bits Elementor has no control for live here. */
+.adu-consultation-cta { margin-top: 4px; }
+.adu-consultation-cta .elementor-button-content-wrapper {
+  display: inline-flex;
+  align-items: center;
+}
+.adu-consultation-cta .elementor-button-icon svg,
+.adu-consultation-cta .elementor-button-icon img {
+  width: 18px;
+  height: 18px;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* ============================================================================
+   CITIES LISTING PAGE (Figma 393:129)
+   ============================================================================ */
+
+/* --- directory: search --- */
+.adu-cities-dir__searchwrap {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;   /* design 411:483: 40 above the input, 24 to the region title */
+}
+.adu-cities-dir__search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 474px;
+  max-width: 100%;
+  height: 47px;
+  padding: 12px 17px;
+  background: #fff;
+  border: 1px solid #C4A279;
+  border-radius: 99px;
+}
+.adu-cities-dir__search svg { width: 20px; height: 20px; flex: 0 0 20px; }
+.adu-cities-dir__search input {
+  /* !important: global form-field styles repaint an inner border/box */
+  border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  width: 100%;
+  font: 400 15px/1.5 Montserrat, sans-serif !important;
+  color: #2B2419 !important;
+}
+.adu-cities-dir__search input::placeholder { color: rgba(43, 36, 25, 0.3); }
+
+/* --- directory: region --- */
+.adu-cities-dir__region { padding-top: 24px; }
+.adu-cities-dir__region-title {
+  margin: 0 0 16px;
+  font: 500 18px/27px Poppins, sans-serif;
+  letter-spacing: 2.52px;
+  color: #5A4B38;
+}
+.adu-cities-dir__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px 12px;
+}
+@media (max-width: 1100px) { .adu-cities-dir__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px)  { .adu-cities-dir__grid { grid-template-columns: 1fr; } }
+
+/* --- directory: chip --- */
+.adu-cities-dir__chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #FBF7F3;
+  border-radius: 99px;
+  font: 500 15px/22.5px Montserrat, sans-serif;
+  color: #2B2419;
+  text-decoration: none;
+  transition: background-color .2s ease;
+}
+.adu-cities-dir__chip:hover { background: #F0E9D8; color: #2B2419; }
+.adu-cities-dir__chip svg { width: 16px; height: 16px; flex: 0 0 16px; }
+.adu-cities-dir__chip.is-extra { display: none; }
+.adu-cities-dir__region.is-open .adu-cities-dir__chip.is-extra { display: flex; }
+
+/* --- directory: search state (overrides show-more visibility) --- */
+.adu-cities-dir.is-searching .adu-cities-dir__chip { display: none; }
+.adu-cities-dir.is-searching .adu-cities-dir__chip.is-match { display: flex; }
+.adu-cities-dir.is-searching .adu-cities-dir__morewrap { display: none; }
+.adu-cities-dir__region.is-empty { display: none; }
+
+/* --- directory: show more --- */
+.adu-cities-dir__morewrap {
+  display: flex;
+  justify-content: center;
+  padding-top: 24px;
+}
+.adu-cities-dir__more {
+  /* The site's SECONDARY button (hero CTA / header "Get an Estimate"),
+     measured live: #FAF8F3 pill, 1px #F0E9D8 border, Montserrat 400 16/25.6
+     #0F0F0F, padding 12/40, radius 60, inset 0 -2px 2px #F0E7DE.
+     Everything !important: the kit's global <button> styles load after this
+     file and repaint bare buttons (pink #CC3366, radius 3, padding 8/16). */
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 40px !important;
+  background: #FAF8F3 !important;
+  border: 1px solid #F0E9D8 !important;
+  border-radius: 60px !important;
+  box-shadow: inset 0 -2px 2px 0 #F0E7DE !important;
+  font: 400 16px/25.6px Montserrat, sans-serif !important;
+  color: #0F0F0F !important;
+  cursor: pointer;
+  transition: transform .25s ease, background-color .2s ease;
+}
+.adu-cities-dir__more:hover {
+  background: #F5EFE4 !important;
+  color: #0F0F0F !important;
+  transform: scale(0.97);   /* the site's global button hover (prod wp-custom-css) */
+}
+.adu-cities-dir__more svg { width: 16px; height: 16px; transition: transform .2s ease; }
+.adu-cities-dir__more.is-open svg { transform: rotate(180deg); }
+
+/* --- region cards / dual cards: images fill their boxes --- */
+.adu-cities-dual__photo,
+.adu-cities-dual__photo .elementor-widget-container,
+.adu-cities-dual__photo figure,
+.adu-cities-dual__photo picture,
+.adu-cities-dual__photo .elementor-image {
+  /* `picture` is in the chain too: the image optimizer wraps every img in
+     <picture>, and a wrapper without height breaks the 100% cascade */
+  height: 100%;
+  display: block;
+  margin: 0;
+}
+.adu-cities-dual__photo img {
+  /* !important: `.elementor img { height:auto }` loads later and ties on
+     specificity (journal gotcha #9) */
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+
+/* dual-card photo strip is a fixed 230px window (design 414:639); without a
+   hard height the Image widget renders the file's natural size and the card
+   grows to 610px */
+.adu-cities-dual__photo-box {
+  height: 230px !important;
+  overflow: hidden !important;
+}
+
+/* --- directory, cards mode ([adu_cities_directory style="cards"]): the card
+       itself is the site's .model-city-item (styled by the theme's style.css);
+       here only the grid and the search/show-more states --- */
+.adu-cities-dir--cards .adu-cities-dir__grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 1100px) { .adu-cities-dir--cards .adu-cities-dir__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px)  { .adu-cities-dir--cards .adu-cities-dir__grid { grid-template-columns: 1fr; } }
+.adu-cities-dir__card.is-extra { display: none; }
+.adu-cities-dir__region.is-open .adu-cities-dir__card.is-extra { display: block; }
+.adu-cities-dir.is-searching .adu-cities-dir__card { display: none; }
+.adu-cities-dir.is-searching .adu-cities-dir__card.is-match { display: block; }
+
+/* dual-card icon: it shares a flex row with the growing title, so pin its
+   40px (design 414:642); the SVG file has no intrinsic size (natural 300x150),
+   so the img needs explicit dimensions too */
+.adu-cities-dual__icon {
+  flex: 0 0 40px !important;
+  width: 40px !important;
+}
+.adu-cities-dual__icon img {
+  width: 40px !important;
+  height: 40px !important;
+  display: block;
+}
+
+/* search empty state */
+.adu-cities-dir__empty {
+  margin: 32px 0 0;
+  text-align: center;
+  font: 400 16px/26px Montserrat, sans-serif;
+  color: #4A3F2F;
+}
+.adu-cities-dir__empty a { color: #5A4B38; text-decoration: underline; }
+
+/* FS rating logos: the lazy-load pipeline flashes filter:grayscale(1) on
+   these imgs (and the old 7699 styling greyed them permanently) — the client
+   wants them in colour, always */
+.adu-city-fs__logo img {
+  filter: none !important;
+  -webkit-filter: none !important;
+}

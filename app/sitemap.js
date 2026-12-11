@@ -1,7 +1,9 @@
-import { allPaths, SITE_URL } from '@/lib/content';
+import { allPaths, getPage, SITE_URL } from '@/lib/content';
 
+// Every indexable page on both sites (Sacramento/Bay Area at "/", Reno at "/reno/")
 export default function sitemap() {
   return allPaths()
     .filter((p) => !/thank-you|meta-landing|imkhome/.test(p))
-    .map((p) => ({ url: SITE_URL + encodeURI(p), changeFrequency: 'weekly', priority: p === '/' ? 1 : 0.7 }));
+    .filter((p) => !/noindex/.test(getPage(p).robots || ''))
+    .map((p) => ({ url: SITE_URL + encodeURI(p), changeFrequency: 'weekly', priority: p === '/' || p === '/reno/' ? 1 : 0.7 }));
 }

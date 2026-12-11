@@ -7,8 +7,11 @@ import json, os, sys
 from bs4 import BeautifulSoup
 
 SRC, REPO = sys.argv[1], sys.argv[2]
+SITE = sys.argv[3] if len(sys.argv) > 3 else "main"
+SUF = "" if SITE == "main" else "-" + SITE
+WEB = "wp" if SITE == "main" else "wp/" + SITE
 cap = json.load(open(SRC))
-pages = json.load(open(os.path.join(REPO, "content", "wp", "pages.json")))
+pages = json.load(open(os.path.join(REPO, "content", "wp", f"pages{SUF}.json")))
 SKIP = {"script", "noscript", "style", "link", "meta", "i-style"}
 
 
@@ -51,5 +54,5 @@ for path, scripts in cap["scripts"].items():
         done += 1
     open(fpath, "w").write(str(soup))
 
-json.dump(cap.get("blog", {}), open(os.path.join(REPO, "public", "wp", "blog.json"), "w"), ensure_ascii=False)
+json.dump(cap.get("blog", {}), open(os.path.join(REPO, "public", WEB, "blog.json"), "w"), ensure_ascii=False)
 print(json.dumps({"inserted": done, "missed": missed, "blogTerms": list(cap.get("blog", {}).keys())}))

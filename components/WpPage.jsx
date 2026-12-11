@@ -26,11 +26,13 @@ export default function WpPage({ page }) {
       {page.css.map((href) => (
         <link key={href} rel="stylesheet" href={href} precedence="page" />
       ))}
+      {/* each site (main, /reno/) has its own shared Elementor/theme CSS */}
+      <link rel="stylesheet" href={page.globalCss || '/wp/css/global.css'} precedence="site" />
       <div className="wp-header" dangerouslySetInnerHTML={{ __html: header }} />
-      <main id="content" className="wp-page" data-body-class={page.bodyClass} dangerouslySetInnerHTML={{ __html: html }} />
+      <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />
       <div className="wp-footer" dangerouslySetInnerHTML={{ __html: footer }} />
       {/* only the popups this page can open, like the live WordPress page */}
-      <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id, shell.popups[id])).join('') }} />
+      <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id.split(':').pop(), shell.popups[id])).join('') }} />
       {page.schema.map((s, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: s }} />
       ))}

@@ -443,6 +443,12 @@
     setTimeout(function () { whenJQ(fn, tries + 1); }, 100);
   }
 
+  // asset base of the site this page belongs to ("/wp" or "/wp/reno")
+  function wpBase() {
+    var m = document.getElementById('content');
+    return (m && m.getAttribute('data-wp-base')) || '/wp';
+  }
+
   function unlazy(html) {
     return String(html)
       .replace(/<img\b([^>]*?)\ssrc="data:[^"]*"([^>]*?)data-lazy-src=/g, '<img$1$2src=')
@@ -459,7 +465,7 @@
     var MOBILE = 880;
     var AJAX = null;
     var loadAjaxMap = function () {
-      if (!AJAX) AJAX = fetch('/wp/ajax.json').then(function (r) { return r.json(); }).catch(function () { return {}; });
+      if (!AJAX) AJAX = fetch(wpBase() + '/ajax.json').then(function (r) { return r.json(); }).catch(function () { return {}; });
       return AJAX;
     };
     // Answer the theme's WordPress AJAX calls from pre-captured responses
@@ -658,7 +664,7 @@
     var data = null;
     var load = function (term) {
       if (overlay) overlay.style.display = 'flex';
-      (data || (data = fetch('/wp/blog.json').then(function (r) { return r.json(); })))
+      (data || (data = fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); })))
         .then(function (map) { results.innerHTML = unlazy(map[term] || map.all || ''); })
         .catch(function () {})
         .then(function () { if (overlay) overlay.style.display = 'none'; });
