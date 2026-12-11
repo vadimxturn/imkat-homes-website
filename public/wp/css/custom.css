@@ -672,3 +672,4 @@
 .project-item .project-image, .project-item .project-image img { border-radius: 14px !important; }
 .project-item .project-image { overflow: hidden; }
 .project-item .project-details-tab { border-radius: 0 0 14px 14px !important; background: transparent !important; padding: 14px 10px 6px !important; }
+.imk-contact { padding-top: clamp(132px, 13vw, 176px); }
