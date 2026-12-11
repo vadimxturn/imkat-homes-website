@@ -615,3 +615,60 @@
   .imk-mega--full .imk-mega__hero--plain .imk-mega__hero-text { font-size: 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .imk-mega--full .imk-mega__hero--plain .imk-mega__btn { margin-top: 6px; padding: 7px 14px; font-size: 12.5px; }
 }
+
+/* ---------- Contact page ---------- */
+.imk-contact { background: #FAF8F3; padding: clamp(48px, 7vw, 96px) 20px clamp(64px, 8vw, 112px); font-family: Montserrat, sans-serif; color: #0F0F0F; }
+.imk-contact__inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); grid-template-areas: "intro card" "map card"; column-gap: clamp(32px, 5vw, 72px); row-gap: 24px; align-items: start; }
+.imk-contact__intro { grid-area: intro; }
+.imk-contact__map { grid-area: map; }
+.imk-contact__card { grid-area: card; }
+.imk-contact__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #0F0F0F; }
+.imk-contact__eyebrow span { width: 8px; height: 8px; border-radius: 2px; background: #D7B285; }
+.imk-contact__title { margin: 0 0 16px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: clamp(34px, 4.4vw, 56px); font-weight: 500; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+.imk-contact__text { margin: 0 0 32px; max-width: 480px; color: #555; font-size: 16px; line-height: 1.65; }
+.imk-contact__list { display: grid; gap: 10px; }
+.imk-contact__item { display: flex; align-items: center; gap: 16px; padding: 16px 18px; border-radius: 16px; background: #fff; border: 1px solid #ECE6DC; color: #0F0F0F !important; text-decoration: none !important; transition: border-color .2s, transform .2s; }
+.imk-contact__item:hover { border-color: #0F0F0F; transform: translateY(-2px); }
+.imk-contact__icon { flex: 0 0 44px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: #F3ECE1; color: #0F0F0F; }
+.imk-contact__body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.imk-contact__body small { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #A88A62; }
+.imk-contact__body strong { font-size: 16px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.imk-contact__body em { font-style: normal; font-size: 13px; color: #6B6B6B; }
+.imk-contact__map { border-radius: 16px; overflow: hidden; border: 1px solid #ECE6DC; background: #eee; }
+.imk-contact__map iframe { display: block; width: 100%; height: 240px; border: 0; }
+.imk-contact__card { padding: clamp(24px, 3.4vw, 40px); border-radius: 24px; background: #fff; border: 1px solid #ECE6DC; }
+.imk-contact__card-title { margin: 0 0 8px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: clamp(24px, 2.4vw, 30px); font-weight: 600; line-height: 1.2; letter-spacing: -.01em; }
+.imk-contact__card-text { margin: 0 0 24px; color: #6B6B6B; font-size: 15px; line-height: 1.6; }
+.imk-contact__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.imk-contact__field { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; }
+.imk-contact__field--half { grid-column: auto; }
+.imk-contact__field label { font-size: 13px; font-weight: 600; color: #0F0F0F; }
+.imk-contact__field label i { font-style: normal; color: #A88A62; }
+.imk-contact__field input, .imk-contact__field textarea { width: 100%; box-sizing: border-box; padding: 14px 16px; border: 1px solid #E6DFD3 !important; border-radius: 12px !important; background: #FAF8F3 !important; color: #0F0F0F; font: 400 15px/1.4 Montserrat, sans-serif; box-shadow: none !important; outline: none; transition: border-color .2s, background .2s; }
+.imk-contact__field input { height: 50px; }
+.imk-contact__field textarea { min-height: 128px; resize: vertical; }
+.imk-contact__field input::placeholder, .imk-contact__field textarea::placeholder { color: #A9A39A; }
+.imk-contact__field input:focus, .imk-contact__field textarea:focus { border-color: #0F0F0F !important; background: #fff !important; }
+.imk-contact__submit { display: flex; align-items: center; justify-content: center; width: 100%; height: 56px; margin-top: 24px; border: 0; border-radius: 999px; background: #0F0F0F; color: #fff; font: 600 16px Montserrat, sans-serif; cursor: pointer; box-shadow: none; transition: background .2s; }
+.imk-contact__submit:hover { background: #2a2a2a; }
+.imk-contact__submit:disabled { opacity: .6; cursor: wait; }
+.imk-contact .elementor-message { margin-top: 16px; padding: 12px 16px; border-radius: 12px; font-size: 14px; }
+.imk-contact .elementor-message-success { background: #EEF6EE; color: #1F6B2F; }
+.imk-contact .elementor-message-danger { background: #FBEDEC; color: #9B2C22; }
+.imk-contact .elementor-message::before { display: none; }
+@media (max-width: 900px) {
+  .imk-contact__inner { grid-template-columns: 1fr; grid-template-areas: "intro" "card" "map"; row-gap: 28px; }
+  .imk-contact__text { margin-bottom: 24px; }
+}
+@media (max-width: 520px) {
+  .imk-contact__fields { grid-template-columns: 1fr; gap: 14px; }
+  .imk-contact__item { padding: 14px; gap: 14px; }
+  .imk-contact__card { border-radius: 20px; }
+}
+
+/* ---------- Project cards: one tile, photo inset with matching corners ---------- */
+.project-item { background: #FAF8F3; border-radius: 20px; padding: 8px; box-sizing: border-box; transition: transform .25s, box-shadow .25s; }
+.project-item:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(15,15,15,.08); }
+.project-item .project-image, .project-item .project-image img { border-radius: 14px !important; }
+.project-item .project-image { overflow: hidden; }
+.project-item .project-details-tab { border-radius: 0 0 14px 14px !important; background: transparent !important; padding: 14px 10px 6px !important; }
