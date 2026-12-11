@@ -6,6 +6,8 @@ const nextConfig = {
   async redirects() {
     return [
       { source: '/sitemap_index.xml/', destination: '/sitemap.xml', permanent: true },
+      // live WordPress 301s /city/ to the cities archive
+      { source: '/city/', destination: '/cities/', permanent: true },
     ];
   },
 };
