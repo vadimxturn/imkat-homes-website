@@ -217,6 +217,24 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------ footer Instagram feed (Trustindex, as on the live site) */
+  function initInstagramFeed() {
+    var slot = document.querySelector('.wp-footer [data-id="18b6b7b3"], .wp-footer [data-id="4c67d40"]');
+    if (!slot || slot.querySelector('script, .ti-widget')) return;
+    var load = function () {
+      var sc = document.createElement('script');
+      sc.src = 'https://cdn.trustindex.io/loader-feed.js?92ce4ca6206d46470356b104766';
+      sc.async = true;
+      slot.appendChild(sc);
+    };
+    if (!('IntersectionObserver' in window)) return load();
+    var io = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { io.disconnect(); load(); }
+    }, { rootMargin: '600px 0px' });
+    io.observe(slot);
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -892,6 +910,7 @@
     try { initPopups(); } catch (e) { console.error(e); }
     try { initForms(); } catch (e) { console.error(e); }
     try { initEventBar(); } catch (e) { console.error(e); }
+    try { initInstagramFeed(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }
     try { initCounters(); } catch (e) { console.error(e); }
     try { initNavToggle(); } catch (e) { console.error(e); }
