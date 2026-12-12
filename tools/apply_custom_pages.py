@@ -47,10 +47,12 @@ for tpl_path in sorted(glob.glob(os.path.join(TPL_DIR, "**", "*.html"), recursiv
         return '<div class="projects-wrapper">' + "".join(c["html"] for c in (first + rest)[:6]) + "</div>"
 
     tpl = re.sub(r"\{\{PROJECTS:(\w+)\}\}", projects, tpl)
-    tpl = tpl.replace("{{REVIEWS}}", grab(".imk-rev")).replace("{{FAQ}}", grab(".imk-faq"))
+    if "{{REVIEWS}}" in tpl: tpl = tpl.replace("{{REVIEWS}}", grab(".imk-rev"))
+    if "{{FAQ}}" in tpl: tpl = tpl.replace("{{FAQ}}", grab(".imk-faq") if soup.select_one(".imk-faq") else "")
     if "{{FINANCE}}" in tpl:
         fin = open(os.path.join(REPO, "content", "overrides", "_global", "finance.html")).read()
         tpl = tpl.replace("{{FINANCE}}", fin.replace("{{PREFIX}}", prefix))
+    tpl = tpl.replace('data-count="12"', 'data-count="6"')  # long model grids start at 6; "Load more" shows the rest
     tpl = tpl.replace("{{QUOTE}}", QUOTE).replace("{{PREFIX}}", prefix)
 
     root.clear()
