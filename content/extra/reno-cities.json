@@ -1,0 +1,990 @@
+{
+ "/reno/cities/carson-city-adu-builder/": {
+  "name": "Carson City",
+  "county": "Carson City",
+  "lat": 39.1638,
+  "lng": -119.7674,
+  "hero": "/wp/img/old/carson-city-street.webp",
+  "h_hero": "Carson City ADU Builder for Guest Buildings",
+  "intro": "IMKAT designs, permits, and builds guest buildings in Carson City. The city reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Carson City",
+  "rules": "Carson City reviews the unit under Title 18 and Development Standards Division 1.4. Planning is (775) 887-2310. SF12, SF6, MH12, and MH6 need a special use permit. SF5A, SF2A, SF1A, SF21, and MH1A use an administrative permit. Mobile home parks and the multifamily districts do not allow the unit. Setbacks match the house, and a second story stays at least 20 feet from every property line. The owner records a deed restriction before occupancy: family and non-paying guests only, and the unit may not be rented. IMKAT prepares the design and the plan set, then builds the unit after the city approves it.",
+  "h_areas": "West side, Kings Canyon, and the single-family districts",
+  "areas": "We build on house lots in Carson City: the west side, Kings Canyon, and the single-family districts north and south of downtown. Carson Street shops, the capitol grounds, and highway industrial land are not house lots. Indian Hills and Johnson Lane are in Douglas County. Washoe Valley is in Washoe County. We check the zoning district, the lot size, and whether the lot is on city water and sewer or on a well and septic before design.",
+  "h_options": "Guest building options for Carson City houses",
+  "options_lead": "Carson City allows one guest building on a lot of at least 8,000 sq. ft. The smaller districts need a special use permit. The larger single-family districts use an administrative permit. The unit may be occupied only by family of the main house and their non-paying guests. It may not be rented.",
+  "h_estimate": "What a guest building costs in Carson City",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. City permit fees, a water or sewer connection, or well and septic work are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Carson City guest building gets built",
+  "process": "We start with the parcel: the zoning district, whether the lot is at least 8,000 sq. ft., and city water and sewer or a well and septic. Then we design to that district’s size cap, complete the plan set, and submit the administrative permit or special use permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Carson City homeowners build with IMKAT",
+  "reasons": "One licensed team designs the guest building to Carson City’s lot size and cap, matches it to the house, files the city permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free guest-building estimate in Carson City",
+  "cta": "Tell us the zoning district, the lot size, and whether you want a detached building, an addition, or a garage conversion. We will check the city cap and whether the lot is large enough, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached guest buildings",
+    "text": "A detached guest building on a lot of at least 8,000 sq. ft. It uses the same setbacks as the house, and a second story stays 20 feet off every property line. The cap is 700 sq. ft. on lots under 21,000 sq. ft. and in SF6, MH6, SF12, and MH12, or 1,000 sq. ft. on a larger single-family lot. Either way it cannot exceed half the assessed floor area of the house. Garages and basements are left out of that house size."
+   },
+   {
+    "title": "Attached guest buildings",
+    "text": "An addition that shares a wall with the house and has its own kitchen and bath. It is still the one guest building, so the same size cap and family-only rule apply. Only one entrance may be visible from the street. The exterior follows the house in roof pitch, siding, and color. A shop or a garage with no primary house is not a site for this unit."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or guest building turned into a full unit with a kitchen and a bath. A detached garage still has to meet the house setbacks and the size cap. Adding a kitchen where there was none has to meet Division 1.4 in full. One off-street parking space is required, or one space per bedroom if the unit has more than one bedroom. In SF6, MH6, SF12, and MH12 that space is paved and sits outside the front-yard setback."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Carson City. The work below is from the same team. A plan is drawn to the city’s cap, usually 700 sq. ft., and only on a lot of at least 8,000 sq. ft."
+ },
+ "/reno/cities/cold-springs-adu-builder/": {
+  "name": "Cold Springs",
+  "county": "Washoe",
+  "lat": 39.6802,
+  "lng": -119.9766,
+  "hero": "/wp/img/old/cold-springs-street.webp",
+  "h_hero": "Cold Springs ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Cold Springs. Washoe County reviews the unincorporated lots. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Cold Springs",
+  "rules": "A county lot in Cold Springs is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less, including the older one-third-acre tracts, need an administrative review before a detached unit can be approved. Detached units in Medium Density Suburban need that review as well. A rural lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. A lot near White Lake is also checked against the mapped floodplain. The county’s planning desk is 775-328-6100. An address inside the City of Reno is filed with Reno instead, at 775-321-8309.",
+  "h_areas": "White Lake Parkway, Woodland Village, and the lots west of 395",
+  "areas": "We build in unincorporated Cold Springs: the older streets along White Lake Parkway, Village Parkway, and Crystal Canyon Boulevard, the one-acre lots west of U.S. 395, and the acreage on Little Valley Road. Houses there are a mix of stick-built homes, manufactured homes, and horse properties. Woodland Village, the newer circular tract, has smaller lots and its own recorded covenants, so we read those before drawing. The White Lake playa, and other land Reno annexed in the valley, is the City of Reno. Those addresses are permitted by the city. Lemmon Valley, to the southeast, is a separate Washoe County community. We check the parcel, including the floodplain, before design.",
+  "h_options": "ADU options for Cold Springs houses",
+  "options_lead": "On a Washoe County parcel, one ADU or one set of guest quarters is allowed, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. The right type depends on the lot size, on whether the address is still in the county, and on how close the yard sits to White Lake.",
+  "h_estimate": "What an ADU costs in Cold Springs",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County permit fees, a regional road impact fee, a park construction tax, a well or septic upgrade, and floodplain construction are separate. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Cold Springs ADU gets built",
+  "process": "We start with the parcel: Washoe County or the City of Reno, the regulatory zone, the lot size, the White Lake floodplain, and whether the house is on community water and sewer or on a well and septic. Woodland Village covenants are read at the same time. Then we design to the county’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit on half an acre or less, and a detached unit in Medium Density Suburban, goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Cold Springs homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and square-footage rules, checks the White Lake flood buffer, files the permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Cold Springs",
+  "cta": "Tell us the lot size, how close the house sits to White Lake, and whether you want a detached unit, an addition, or a conversion. We will check the county’s cap and whether the address is still in the county, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A recorded one-third-acre lot is about 14,520 sq. ft., so it can clear that minimum. The smaller lots in Woodland Village often do not. On a single-family parcel the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. In Medium Density Suburban that cap is 1,200 sq. ft. or half the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. A lot of half an acre or less needs an administrative review. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. The Cold Springs Area Plan also keeps structures and grading at least 30 feet from the mapped high-water line of White Lake."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban, High Density Suburban, and the urban zones, the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Other zones use 1,500 sq. ft. or half the house. The exterior door cannot be on the same wall as the main front door. This is the path for a Woodland Village lot under 12,000 sq. ft., and it still has to clear the floodplain and any recorded covenants."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Cold Springs. The work below is from the same team. A Cold Springs plan is drawn to Washoe County’s cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the White Lake buffer allows it."
+ },
+ "/reno/cities/crystal-bay-adu-builder/": {
+  "name": "Crystal Bay",
+  "county": "Washoe",
+  "lat": 39.2263,
+  "lng": -120.0043,
+  "hero": "/wp/img/old/crystal-bay-street.webp",
+  "h_hero": "Crystal Bay ADU Builder for Tahoe Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Crystal Bay. TRPA and Washoe County review the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Crystal Bay",
+  "rules": "A Crystal Bay house lot is permitted under Tahoe Area Plan Section 110.220.85. IMKAT prepares the design, structural engineering, and the energy report, then files with TRPA and with Washoe County. Every residential ADU needs an administrative review. In the Crystal Bay residential zone, the owner records a hold-harmless for avalanche and geologic hazards before development, and a new driveway onto Highway 28 is avoided when a side street can serve the lot. A market-rate unit needs a residential unit of use. A deed-restricted unit near transit, a town center, or multifamily zoning can qualify for a bonus unit. The lot also needs a land-capability verification, because a new detached unit can be built only when coverage is left. Water and sewer inside the service boundary are provided by the Incline Village General Improvement District. TRPA permitting is 775-589-5333. County planning is 775-328-6100. An address across the state line in Kings Beach is filed in Placer County. An address in Incline Village uses the same size table without this zone’s hold-harmless.",
+  "h_areas": "Gonowabie Road, Tuscarora Road, and the streets off Highway 28",
+  "areas": "We build on county house lots in Crystal Bay: Gonowabie Road along the lake, Tuscarora Road, and the other residential streets off State Route 28. Many of these lots are under an acre, on a pine-covered slope. The casino core on Highway 28, including the properties around Wassou Road, is the Crystal Bay Tourist zone. A casino parcel is not a house lot. The state line is the west edge of the community. Kings Beach begins on the California side. Incline Village begins to the east and is covered on its own page. A lakefront lot is in shorezone tolerance district 3 and is reviewed under TRPA scenic rules. We check the regulatory zone, the coverage, the development right, any recorded covenants, the avalanche hold-harmless, and whether the driveway would touch Highway 28 before design.",
+  "h_options": "ADU options for Crystal Bay houses",
+  "options_lead": "Washoe County allows one ADU on a parcel in the Tahoe planning area, including the Crystal Bay and Crystal Bay Condominiums residential zones, where Section 110.220.85 allows it. The unit has a kitchen. A garage or studio without a kitchen is accessory living space, and it does not need a residential unit of use. TRPA prohibits short-term or vacation rental of an ADU in the basin. A long-term rental is the path the rules allow. A recreational vehicle cannot be used as the ADU. The right size depends on whether the lot is under an acre, on the size of the house, and on how much legal coverage is left.",
+  "h_estimate": "What an ADU costs in Crystal Bay",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside existing coverage is usually the lower end. A new detached home costs more. TRPA application and mitigation fees, a residential unit of use, county building fees, and any coverage transfer are separate. TRPA’s published fee sheet is updated on a calendar year, so the figures are confirmed when the application is filed. A deed-restricted unit that qualifies for a bonus unit can avoid the cost of buying a development right. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Crystal Bay ADU gets built",
+  "process": "We start with the parcel: Nevada or California, the regulatory zone, the lot size, the land capability and remaining coverage, IVGID water and sewer, any shorezone review, the avalanche hold-harmless, and whether the driveway would encroach on Highway 28. Then we design to the acre-line cap, complete engineering and the energy report, and file with TRPA. A simple project can use the minor-project path. After TRPA, Washoe County reviews the administrative permit and the building permit. A market-rate unit needs a residential unit of use. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Crystal Bay homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the Tahoe size table and the lot’s coverage, files the hold-harmless and the permits, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Crystal Bay",
+  "cta": "Tell us the lot size, the street, whether you already have a land-capability verification, and whether you want a detached unit, an addition, or a garage conversion. We will check the Tahoe cap, the coverage, and which side of the state line the address is on, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. Ordinance 1743 removed the old one-acre minimum. A lot under one acre is capped at 1,200 sq. ft. A lot of one acre or more is capped at 1,500 sq. ft. or half the house, whichever is less. The footprint still has to fit the verified land coverage. Base coverage is 1, 5, 20, 25, or 30 percent of the lot, depending on the Bailey class. A sensitive parcel, land capability 1 through 3, has to deed-restrict the unit. A unit under 500 sq. ft. and 12 feet tall or less can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the house, and its height is calculated under TRPA Chapter 37. Best management practices are required on the house and the ADU, and stormwater is infiltrated on the lot. Before development in the Crystal Bay residential zone, the owner records a hold-harmless for avalanche and geologic hazards. A lot on Gonowabie Road is also reviewed under the shorezone standards. The plan does not publish one bay-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space built onto the house or over an attached garage. The same size table applies: 1,200 sq. ft. under one acre, and 1,500 sq. ft. or half the house on a larger lot. Space built over a garage, or inside area that already has legal coverage, does not need new coverage. The unit still needs the administrative review, the parking space, and a residential unit of use unless a bonus unit applies. It is not placed within 20 feet of the State Route 28 right-of-way unless TRPA approves that location, and a new driveway encroachment onto Highway 28 is avoided when the lot can be served from a side street."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage turned into the ADU. If the garage already has legal coverage, the conversion does not add footprint. The finished space still has to fit the acre-line cap, and it still needs a kitchen to count as the ADU. One off-street parking space is required, and tandem parking is allowed. A structure without a kitchen stays accessory living space. Recorded covenants are read before the garage is drawn as a dwelling. That reading matters in the Crystal Bay Condominiums zone. An RV cannot be used as the unit."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Crystal Bay. The work below is from the same team. A Crystal Bay plan is drawn to Section 110.220.85 and to the coverage left on that lot."
+ },
+ "/reno/cities/dayton-adu-builder/": {
+  "name": "Dayton",
+  "county": "Lyon",
+  "lat": 39.2371,
+  "lng": -119.5929,
+  "hero": "/wp/img/old/dayton-street.webp",
+  "h_hero": "Dayton ADU Builder for Lyon County Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Dayton. Lyon County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Dayton",
+  "rules": "Lyon County reviews the unit under Section 15.335.03. Planning is at 27 S. Main Street in Yerington, (775) 463-6592. The cap is 1,100 sq. ft. or half the house, whichever is less. The rural and suburban zones that were checked also require 50 feet between dwellings. RR-1 and SR-1 setbacks are 30 feet in front, 30 feet on a side street, 20 feet in the rear, and 10 feet on the side. SR-1/2 uses 25 feet in front and 25 feet on a side street. Inside mapped Old Town, the Comstock Historic District Commission at (775) 847-0281 issues a certificate of appropriateness before exterior work. A Dayton Valley lot is not that review. SR-12000 and SR-1/2 require municipal water and sewer. Lyon County Utilities, at 34 Lakes Boulevard, (775) 246-6220, serves Dayton where the lot is inside the service area. A mapped floodplain is checked parcel by parcel. The 1.5-foot floor line applies only where a base flood elevation is published.",
+  "h_areas": "Old Town, Pike Street, and the lots along US 50",
+  "areas": "We build on house lots in Dayton that can meet the county cap and, in the zones that were checked, 50 feet between dwellings. Old Town is the historic center near Pike Street, Main Street, and the Carson River. Only that mapped portion is in the Comstock Historic District. Newer lots farther out on US 50 are not that review. Mound House is the next community west, and Silver Springs is east. Dayton State Park and the river are not house lots. We check the zone, the historic map, Lyon County Utilities or a well and septic, and the flood map before design.",
+  "h_options": "Accessory dwelling options for Dayton houses",
+  "options_lead": "Lyon County allows one accessory dwelling on a parcel that already has a house. The cap is 1,100 sq. ft. or half the livable area, whichever is less. In the rural and suburban zones that were checked, the dwellings have to be at least 50 feet apart. A small Old Town lot often cannot hold that separation.",
+  "h_estimate": "What an accessory dwelling costs in Dayton",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. County permit fees, a historic-district review, a utility connection, or well and septic work are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Dayton accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, room for 50 feet between the house and the unit, the Comstock map, and county water or a well and septic. Then we design to the size cap and the setbacks, file the county permit, and, where the lot is inside mapped Old Town, the certificate of appropriateness. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Dayton homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Lyon County’s size cap and 50-foot separation, checks the Old Town historic map, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Dayton",
+  "cta": "Tell us the zoning district, the lot size, and whether the house is in mapped Old Town or on a newer lot. Tell us if you want a detached unit or a conversion of a building that already sits apart from the house. We will check the county cap and the 50-foot line, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A standalone unit behind the house, or to the side if the rear yard cannot take it. It uses the principal setbacks, not the 5-foot shed yard. RR-1 and SR-1 are 30 feet in front, 20 feet in the rear, and 10 feet on the side. The dwellings still have to be 50 feet apart. Inside a historic district, a legal nonconforming lot keeps new construction at least 5 feet from the property lines. That does not replace the 50-foot separation."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "An addition that shares a wall with the house does not meet the 50-foot separation required in the rural and suburban zones that were checked. The county has to say whether that shared wall can still be approved. The size cap and the exterior match still apply. Inside mapped Old Town, changing the exterior needs a certificate of appropriateness before the work starts."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing detached garage can be studied only when it already sits at least 50 feet from the house and already meets the principal setbacks. The finished space still has to fit the 1,100 sq. ft. or half-the-house cap, and it still needs a kitchen and a bath. A structure that is only storage stays an accessory building. An RV is not this unit."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Dayton. The work below is from the same team. A plan is drawn to the county cap of 1,100 sq. ft. or half the house, and only when the lot can hold the separation the zone requires."
+ },
+ "/reno/cities/fernley-adu-builder/": {
+  "name": "Fernley",
+  "county": "Lyon",
+  "lat": 39.608,
+  "lng": -119.2518,
+  "hero": "/wp/img/old/fernley-street.webp",
+  "h_hero": "Fernley ADU Builder for City Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Fernley. The city reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Fernley",
+  "rules": "The City of Fernley reviews the unit under Section 32.07.020. Planning is at 595 Silver Lace Boulevard, (775) 784-9810. The use table allows it in GR20, RR5, RR1, RR½, SF20, SF12, and SF9. SF6 is not on that list, and a nonconforming lot cannot take one. The cap is 1,000 sq. ft. or half the house, whichever is less. A lot under one acre, including SF9, SF12, and SF20, has to stay single-story. SF9 setbacks are 15 feet in front for living space, 7.5 feet on the side, 10 feet on the street side, and 20 feet in the rear. SF12 and SF20 use 20 feet in front, 10 feet on the side, and 20 feet in the rear. The owner records a deed restriction before the building permit. The unit cannot be sold separately from the house. The exterior matches the house. A mobile home, RV, or travel trailer cannot be the unit.",
+  "h_areas": "SF9, SF12, and the larger rural lots",
+  "areas": "We build on house lots in Fernley that are in an allowed zone and that meet the current lot size. SF6 neighborhoods are not on the use table. US 95A and Main Street run through town. Silver Springs, south of the city, is Lyon County and uses a different code. Industrial land and the highway frontage are not house lots. We check the zone, whether the lot is conforming, and whether it is under one acre before design. City water and sewer are checked where the lot is served. A well or septic is not assumed.",
+  "h_options": "Accessory dwelling options for Fernley houses",
+  "options_lead": "Fernley allows one accessory dwelling on a conforming lot in an allowed zone. It can be a new building, a conversion of an existing accessory building, or part of the house. The owner lives in one of the units under a recorded deed restriction. The cap is 1,000 sq. ft. or half the house, whichever is less.",
+  "h_estimate": "What an accessory dwelling costs in Fernley",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. City permit fees and a water or sewer connection, where one is required, are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Fernley accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, whether the lot is conforming, and whether it is under one acre. Then we design to the size cap and the house setbacks, prepare the deed restriction for the city attorney’s form, and file the city permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Fernley homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Fernley’s zone list and 1,000 sq. ft. cap, matches it to the house, files the city permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Fernley",
+  "cta": "Tell us the zoning district and the lot size, including whether it is SF6 or one of the allowed zones. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the city table and the story limit, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A new building on a conforming lot in GR20, RR5, RR1, RR½, SF20, SF12, or SF9. It uses the setbacks of the house, not a shed setback. In SF9 those are 15 feet in front for living space, 7.5 feet on the side, and 20 feet in the rear. SF12 and SF20 use 20 feet in front and 10 feet on the side. A lot under one acre stays single-story. SF6 is not an allowed zone."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "Living space adapted from part of the house. Its own entrance is allowed, but only one entrance may be visible from the front property line. It is still the one accessory dwelling, so the same zone, size cap, and deed restriction apply. The exterior has to match the architectural style and materials of the house."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing accessory building on the same lot can be adapted into the unit. Storage alone does not make it a dwelling. The finished space still has to fit the 1,000 sq. ft. or half-the-house cap, and the building has to meet the house setbacks. A tiny home on a permanent foundation is capped at 400 sq. ft. A mobile home, RV, or travel trailer cannot be used."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Fernley. The work below is from the same team. A plan is drawn only when the lot is in an allowed zone and meets the city’s size cap."
+ },
+ "/reno/cities/gardnerville-adu-builder/": {
+  "name": "Gardnerville",
+  "county": "Douglas",
+  "lat": 38.9413,
+  "lng": -119.7496,
+  "hero": "/wp/img/old/gardnerville-street.webp",
+  "h_hero": "Gardnerville ADU Builder for Valley Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Gardnerville. Douglas County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Gardnerville",
+  "rules": "Douglas County reviews the unit under Section 20.664.010. Planning is at 1594 Esmeralda Avenue in Minden, (775) 782-6200. The use table allows it in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10. A smaller town lot in SFR-8,000, SFR-12,000, or a traditional town zone is marked prohibited. SFR-1/2 setbacks are 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. The other allowed zones use 20 feet on the side and 30 feet on the street side. District height is 35 feet. The 5-foot yard is for a shed under 15 feet, not for a dwelling. The owner lives in one of the units. One off-street space is added to the two covered spaces required for the house, and it cannot sit in the front or side setback. Town of Gardnerville water and the Minden-Gardnerville Sanitation District cover much of the town. The Ranchos are a separate community and are not this page.",
+  "h_areas": "Downtown Gardnerville and the larger lots",
+  "areas": "We build on house lots in Gardnerville that are in an allowed zone and at least half a net acre. US 395 runs through the town, and Waterloo Lane is the east-west road at the north edge. Minden is the next town north. The Gardnerville Ranchos are a separate community, and a Ranchos address is not designed from this page. Shops along US 395 are not house lots. We check the zone, the net acreage, and whether the lot is on Town of Gardnerville water and district sewer or on a well. A mapped floodplain is checked parcel by parcel. It is not a town-wide floor height.",
+  "h_options": "Accessory dwelling options for Gardnerville houses",
+  "options_lead": "Douglas County allows one accessory dwelling, through design review, on a parcel with an owner-occupied single-family house. The zone has to be SFR-1/2, SFR-1, SFR-2, RA-5, or RA-10, and the lot needs at least half a net acre. The owner lives in one of the units. The county definition allows paying guests. Gardnerville does not use a historic-district certificate for a house lot.",
+  "h_estimate": "What an accessory dwelling costs in Gardnerville",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. County permit fees, a water or sewer connection, or well work are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Gardnerville accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, whether it is at least half a net acre, the flood map, and Town of Gardnerville water or a well. Then we design to the district setbacks and the size cap, complete the plan set, and file the county design review and building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Gardnerville homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Douglas County’s zone list and half-acre line, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Gardnerville",
+  "cta": "Tell us the zoning district, the lot size, and whether the address is Gardnerville or the Ranchos. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county zone list and the setbacks, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A detached unit in the rear or side yard of a lot that meets the zone and the half-acre line. It uses the district setbacks, not the 5-foot shed yard. SFR-1/2 is 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. The cap on that half-acre parcel is 800 sq. ft. A front-yard placement needs at least one net acre in a district whose minimum is one acre or larger, and it cannot block the front of the house."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "Living space added to the house, with its own entrance allowed. Only one entrance may be visible from the front property line. It is still the one accessory dwelling, so the same zone, half-acre line, and size cap apply. The exterior has to match the architecture and materials of the house. District height is 35 feet."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "A detached building becomes an accessory dwelling when it has a kitchen. Storage or a wet bar alone does not. The building then has to meet the allowed zone, the half-acre line, the size cap, and the district setbacks. The closer 5-foot yard for a shed under 15 feet does not apply once the building is a dwelling."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Gardnerville. The work below is from the same team. A plan is drawn only when the lot is in an allowed zone and at least half a net acre."
+ },
+ "/reno/cities/genoa-adu-builder/": {
+  "name": "Genoa",
+  "county": "Douglas",
+  "lat": 39.0044,
+  "lng": -119.8471,
+  "hero": "/wp/img/old/genoa-street.webp",
+  "h_hero": "Genoa ADU Builder for West Valley Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Genoa. Douglas County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Genoa",
+  "rules": "Douglas County reviews the unit under Section 20.664.010. Planning is at 1594 Esmeralda Avenue in Minden, (775) 782-6200. The use table allows it in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10, on at least half a net acre. The usual cap is 800 sq. ft. SFR-1/2 setbacks are 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. The other allowed zones use 20 feet on the side and 30 feet on the street side. District height is 35 feet. The Genoa Historic overlay covers non-residential parcels. A house lot does not need a certificate of appropriateness. Main Street shops, south of Nixon Street and north of Carson Street, do. The owner lives in one of the units. One off-street space is added to the two covered spaces required for the house. Douglas County Public Works serves water and sewer in Genoa. A lot on a well needs a State Engineer letter for a separate service.",
+  "h_areas": "House lots off Main Street and the west-valley parcels",
+  "areas": "We build on house lots in Genoa that are in an allowed zone and at least half a net acre. Main Street between Nixon Street and Carson Street is the non-residential front, and those parcels go through the Genoa Historic District Commission before exterior work. Mormon Station is a state park, not a house lot. Jacks Valley Road leaves town toward the north. The town office is at 2289 Main Street, (775) 782-8696. The building permit is still Douglas County. We check the zone, the net acreage, and whether the lot is on county water and sewer or on a well. A mapped floodplain is checked parcel by parcel. It is not a town-wide floor height.",
+  "h_options": "Accessory dwelling options for Genoa houses",
+  "options_lead": "Douglas County allows one accessory dwelling, through design review, on a parcel with an owner-occupied single-family house. The zone has to be SFR-1/2, SFR-1, SFR-2, RA-5, or RA-10, and the lot needs at least half a net acre. The owner lives in one of the units. A house lot does not go through the historic commission. A non-residential parcel on Main Street does.",
+  "h_estimate": "What an accessory dwelling costs in Genoa",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. County permit fees, a historic review on a non-residential parcel, or a water or sewer connection are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Genoa accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, whether it is at least half a net acre, whether it is a house lot or a non-residential Main Street parcel, and county water or a well. Then we design to the district setbacks and the size cap, complete the plan set, and file the county design review and building permit. A non-residential parcel also needs the historic certificate before exterior work. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Genoa homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Douglas County’s zone list, keeps the historic review on the Main Street shops, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Genoa",
+  "cta": "Tell us the zoning district, the lot size, and whether the parcel is a house lot or a non-residential lot on Main Street. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county zone list and the setbacks, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A detached unit in the rear or side yard of a house lot that meets the zone and the half-acre line. It uses the district setbacks, not the 5-foot shed yard. SFR-1/2 is 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. The cap on that half-acre parcel is 800 sq. ft. The 40-foot and 20-foot Main Street numbers are for non-residential parcels, not for these house lots."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "Living space added to the house, with its own entrance allowed. Only one entrance may be visible from the front property line. It is still the one accessory dwelling, so the same zone, half-acre line, and size cap apply. On a house lot the exterior matches the house. It does not have to meet the Comstock pre-1942 materials rule."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "A detached building becomes an accessory dwelling when it has a kitchen. Storage or a wet bar alone does not. The building then has to meet the allowed zone, the half-acre line, the size cap, and the district setbacks. If the parcel is non-residential on Main Street, the historic commission reviews the exterior before the work starts."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Genoa. The work below is from the same team. A plan is drawn only when the lot is in an allowed zone and at least half a net acre."
+ },
+ "/reno/cities/gerlach-adu-builder/": {
+  "name": "Gerlach",
+  "county": "Washoe",
+  "lat": 40.6516,
+  "lng": -119.3563,
+  "hero": "/wp/img/old/gerlach-street.webp",
+  "h_hero": "Gerlach ADU Builder for High Desert Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Gerlach. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Gerlach",
+  "rules": "A house in Gerlach is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. Article 206 is the High Desert modifier. It does not add a separate ADU size cap. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. A detached unit in Medium Density Suburban needs an administrative review, and so does any detached unit on a lot of half an acre or less. A lot under 12,000 sq. ft. cannot take a detached unit. The Gerlach General Improvement District provides water and sewer where a connection is available. The district office is at 410 Cottonwood Street, 775-557-2601. A lot the district cannot serve is checked for a well and a septic system. Northern Nevada Public Health reviews septic capacity. The county says parcels of about an acre or larger generally meet that threshold, and the master plan describes most Gerlach house lots as under half an acre. The master plan also says water in the Honey Lake Basin is fully appropriated, so a new well is not assumed. A mapped flood hazard is checked under Article 416. The county’s planning desk is 775-328-6100. Empire, south on Highway 447, is a separate town. Nixon, farther south, is on the Pyramid Lake Indian Reservation.",
+  "h_areas": "Main Street, Diablo Drive, and Cottonwood Street",
+  "areas": "We build on house lots in Gerlach: Main Street, which is Highway 447 through town, Diablo Drive, and Cottonwood Street. The county master plan describes most of these residential lots as under half an acre, with some larger lots and commercial parcels mixed in. A vacant commercial lot, the school, and the transfer station are not house lots. State Route 34 runs north toward the Black Rock Desert. The playa, and the temporary city built for Burning Man, are not parcels for an ADU. Black Rock Station, on Jackson Lane, has its own specific plan. Empire is the next town south. We check the zone, the lot size, whether the Gerlach General Improvement District can serve the lot, and any mapped flood hazard before design.",
+  "h_options": "ADU options for Gerlach houses",
+  "options_lead": "Washoe County allows one ADU or one set of guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. The right size depends on the zone, the house, and whether the lot is on the district system or on a well and septic. A lot under 12,000 sq. ft. uses an attached unit.",
+  "h_estimate": "What an ADU costs in Gerlach",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County building fees, a regional road impact fee, and a park construction tax are separate, and a district connection, a well meter, a septic upgrade, or power work can add to the site work. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Gerlach ADU gets built",
+  "process": "We start with the parcel: the zoning district, the lot size, whether the Gerlach General Improvement District can serve it, and whether a mapped flood hazard crosses the yard. Then we design to that zone’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit in Medium Density Suburban, and any detached unit on half an acre or less, goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Gerlach homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and zone cap, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Gerlach",
+  "cta": "Tell us the lot size, the street, and whether the lot is on the Gerlach General Improvement District system. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county cap and whether the lot is large enough for a detached unit, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A lot under half an acre can still clear that line. On Medium Density Suburban and High Density Suburban the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. On the other residential zones, and on General Rural, the cap is 1,500 sq. ft. or half the house. Medium Density Suburban needs an administrative review for a detached unit, and so does any detached unit on half an acre or less. Garages, attics, and basements that are not legal living space are left out of the house size. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. A manufactured or modular home can be the ADU only when it was built within six years of placement, is permanently affixed, and is converted to real property. Article 206 lets a manufactured home be the primary house in this planning area. That rule does not turn an older mobile home, or an RV, into the ADU. The area plan does not publish one town-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban and High Density Suburban the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. The exterior door cannot be on the same wall as the main front door. This is the path for a town lot under 12,000 sq. ft. In the mapped Downtown Gerlach area, a General Commercial parcel may have a house without a special use permit. An attached unit is still accessory to that house. A shop with no house is not an ADU lot. The unit still has to clear the district water and sewer, or the well and septic, and any mapped flood hazard."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot. In the mapped downtown, new work should use materials that blend with the desert, with wood, stone, stucco, or a related material called out in Section 110.206.25. That is a character guideline. It is not a second size cap."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Gerlach. The work below is from the same team. A plan is drawn to the county cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft."
+ },
+ "/reno/cities/golden-valley-adu-builder/": {
+  "name": "Golden Valley",
+  "county": "Washoe",
+  "lat": 39.6149,
+  "lng": -119.8266,
+  "hero": "/wp/img/old/golden-valley-street.webp",
+  "h_hero": "Golden Valley ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Golden Valley. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Golden Valley",
+  "rules": "A Golden Valley project is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less need an administrative review before a detached unit can be approved. An acre lot is over that line. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. The county says parcels of about an acre or larger are the ones that generally meet that threshold. A lot in a mapped flood hazard area is also checked against the FEMA map. The county’s planning desk is 775-328-6100. An address inside the City of Reno, including Stead, is filed with Reno instead, at 775-321-8309.",
+  "h_areas": "Golden Valley Road, Spearhead Way, and the acreage",
+  "areas": "We build in unincorporated Golden Valley: the streets along Golden Valley Road, Spearhead Way, and Running Bear Drive. Houses here are a mix of single-story homes and horse properties. Curb, gutter, and sidewalk are minimal, and the roadside ditches send runoff back to the Golden Valley aquifer. Bureau of Land Management land sits to the north and east. Lemmon Valley, to the north, is a separate Washoe County community with smaller lots and Swan Lake. Silver Knolls is a separate county community near the Reno-Stead Airport. Stead itself is the City of Reno. We check the parcel, including the well, the septic system, and any mapped flood hazard, before design.",
+  "h_options": "ADU options for Golden Valley houses",
+  "options_lead": "Washoe County allows one ADU or one set of guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. On these lots the usual request is a detached home, because an acre clears the 12,000 sq. ft. minimum. The right size still depends on the house and on the well and septic.",
+  "h_estimate": "What an ADU costs in Golden Valley",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County permit fees, a regional road impact fee, a park construction tax, a well or septic upgrade, and any flood-zone construction are separate. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Golden Valley ADU gets built",
+  "process": "We start with the parcel: Washoe County or the City of Reno, the regulatory zone, the lot size, the well and septic, and any mapped flood hazard. Then we design to the county’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit on half an acre or less goes through administrative review. An acre lot does not hit that trigger. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Golden Valley homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and square-footage rules, checks the well and septic, files the permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Golden Valley",
+  "cta": "Tell us the lot size, whether the house is on a well and septic, and whether you want a detached unit, an addition, or a conversion. We will check the county’s cap and whether the address is still in the county, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A one-acre lot is 43,560 sq. ft., so it clears that minimum, and it is over the half-acre line that triggers administrative review. On a Low Density Suburban parcel, and on the rural zones allowed here, the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. Medium Density Suburban is not a permitted zone in this character area, so the 1,200 sq. ft. cap used in that zone does not apply. Garages, attics, and basements that are not legal living space are left out of the house size. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. A lot in a mapped flood hazard area has to meet the FEMA elevation for that parcel. The area plan does not publish one valley-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In the zones allowed in Golden Valley, the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. The exterior door cannot be on the same wall as the main front door. This is the path when an older lot is under 12,000 sq. ft., and it still has to clear the well, the septic system, and any mapped flood hazard."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Golden Valley. The work below is from the same team. A Golden Valley plan is drawn to the 1,500 sq. ft. or half-the-house cap for the zones allowed here, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the well and septic can take it."
+ },
+ "/reno/cities/incline-village-adu-builder/": {
+  "name": "Incline Village",
+  "county": "Washoe",
+  "lat": 39.2513,
+  "lng": -119.973,
+  "hero": "/wp/img/old/incline-village-street.webp",
+  "h_hero": "Incline Village ADU Builder for Tahoe Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Incline Village. TRPA and Washoe County review the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Incline Village",
+  "rules": "An Incline Village project is permitted under Tahoe Area Plan Section 110.220.85. IMKAT prepares the design, structural engineering, and the energy report, then files with TRPA and with Washoe County. Every residential ADU needs an administrative review. A market-rate unit needs a residential unit of use. A deed-restricted unit near transit, a town center, or multifamily zoning can qualify for a bonus unit. The lot also needs a land-capability verification, because a new detached unit can be built only when coverage is left. Water and sewer inside the service boundary are provided by the Incline Village General Improvement District. TRPA permitting is 775-589-5333. County planning is 775-328-6100. Crystal Bay uses these same Tahoe rules. An address in Kings Beach is filed in Placer County. An address in New Washoe City is filed under the county rules outside the basin.",
+  "h_areas": "Village Boulevard, Tahoe Boulevard, and Country Club Drive",
+  "areas": "We build on county parcels in Incline Village: the streets off Village Boulevard and Tahoe Boulevard, Country Club Drive, Northwood Boulevard, Southwood Boulevard, and the houses up Ski Way toward Diamond Peak. Many of these lots are under an acre. Larger parcels sit farther up the hill. Lakeshore Boulevard and the shorezone are reviewed under TRPA scenic rules. The Incline Village General Improvement District serves water and sewer inside its boundary, and it runs the beaches, the golf courses, and Diamond Peak. The commercial and tourist blocks, including the Hyatt and the Ponderosa Ranch service yard, are not house lots. Crystal Bay, to the west, is the same Tahoe planning area. Kings Beach is in California. We check the parcel, the coverage, the development right, any recorded covenants, and whether the lot is in the shorezone before design.",
+  "h_options": "ADU options for Incline Village houses",
+  "options_lead": "Washoe County allows one ADU on a parcel in the Tahoe planning area. The unit has a kitchen. A garage or studio without a kitchen is accessory living space, and it does not need a residential unit of use. TRPA prohibits short-term or vacation rental of an ADU in the basin. A long-term rental is the path the rules allow. A recreational vehicle cannot be used as the ADU. The right size depends on whether the lot is under an acre, on the size of the house, and on how much legal coverage is left.",
+  "h_estimate": "What an ADU costs in Incline Village",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside existing coverage is usually the lower end. A new detached home costs more. TRPA application and mitigation fees, a residential unit of use, county building fees, and any coverage transfer are separate. TRPA’s published fee sheet is updated on a calendar year, so the figures are confirmed when the application is filed. A deed-restricted unit that qualifies for a bonus unit can avoid the cost of buying a development right. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How an Incline Village ADU gets built",
+  "process": "We start with the parcel: Tahoe basin or outside it, the lot size, the land capability and remaining coverage, IVGID water and sewer, any shorezone or scenic review, and any recorded covenants. Then we design to the acre-line cap, complete engineering and the energy report, and file with TRPA. A simple project can use the minor-project path. After TRPA, Washoe County reviews the administrative permit and the building permit. A market-rate unit needs a residential unit of use. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Incline Village homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the Tahoe size table and the lot’s coverage, files it with TRPA and Washoe County, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Incline Village",
+  "cta": "Tell us the lot size, whether you already have a land-capability verification, and whether you want a detached unit, an addition, or a garage conversion. We will check the Tahoe cap and the coverage, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. Ordinance 1743 removed the old one-acre minimum. A lot under one acre is capped at 1,200 sq. ft. A lot of one acre or more is capped at 1,500 sq. ft. or half the house, whichever is less. The footprint still has to fit the verified land coverage. Base coverage is 1, 5, 20, 25, or 30 percent of the lot, depending on the Bailey class. A sensitive parcel, land capability 1 through 3, has to deed-restrict the unit. A unit under 500 sq. ft. and 12 feet tall or less can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the house, and its height is calculated under TRPA Chapter 37. Best management practices are required on the house and the ADU, and stormwater is infiltrated on the lot. A lot in the shorezone is reviewed under the scenic standards. The plan does not publish one village-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space built onto the house or over an attached garage. The same size table applies: 1,200 sq. ft. under one acre, and 1,500 sq. ft. or half the house on a larger lot. Space built over a garage, or inside area that already has legal coverage, does not need new coverage. The unit still needs the administrative review, the parking space, and a residential unit of use unless a bonus unit applies. It cannot be placed within 20 feet of the State Route 28 or State Route 431 right-of-way unless TRPA approves that location."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage turned into the ADU. If the garage already has legal coverage, the conversion does not add footprint. The finished space still has to fit the acre-line cap, and it still needs a kitchen to count as the ADU. One off-street parking space is required, and tandem parking is allowed. A structure without a kitchen stays accessory living space. Recorded covenants are read before the garage is drawn as a dwelling. An RV cannot be used as the unit."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Incline Village. The work below is from the same team. An Incline Village plan is drawn to Section 110.220.85 and to the coverage left on that lot."
+ },
+ "/reno/cities/indian-hills-adu-builders/": {
+  "name": "Indian Hills",
+  "county": "Douglas",
+  "lat": 39.0932,
+  "lng": -119.7849,
+  "hero": "/wp/img/old/indian-hills-street.webp",
+  "h_hero": "Indian Hills ADU Builder for Jacks Valley Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Indian Hills. Douglas County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Indian Hills",
+  "rules": "Douglas County reviews the unit under Section 20.664.010. Planning is at 1594 Esmeralda Avenue in Minden, (775) 782-6200. The use table allows it in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10. SFR-8,000 is marked prohibited, which is the zone on the Sunridge map that was checked. A checked Sunridge Heights lot is 0.19 acre. Half a net acre is 21,780 sq. ft., so that lot does not clear the line even before the zone test. Where the zone does allow a unit, SFR-1/2 setbacks are 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. District height is 35 feet. The owner lives in one of the units. One off-street space is added to the two covered spaces required for the house. Inside the district, Indian Hills GID water and sewer need a will-serve. The GID office is (775) 267-2805. A parcel outside the district is not assumed to have a connection.",
+  "h_areas": "Sunridge, North Sunridge, and larger Jacks Valley parcels",
+  "areas": "We build on house lots in Indian Hills that are in an allowed zone and at least half a net acre. Sunridge and the subdivision north of North Sunridge Drive, east of Highway 395, were checked as SFR-8,000, and those lots are under the half-acre line. Larger parcels in the Jacks Valley plan are reviewed one by one. Johnson Lane is the neighboring community and is not this page. Carson City is immediately north, and Carson City rules are not used. Indian Hills GID serves water and sewer inside the district. A mapped floodplain is checked parcel by parcel. It is not a district-wide floor height.",
+  "h_options": "Accessory dwelling options for Indian Hills houses",
+  "options_lead": "Douglas County allows one accessory dwelling, through design review, on a parcel with an owner-occupied single-family house. The zone has to be SFR-1/2, SFR-1, SFR-2, RA-5, or RA-10, and the lot needs at least half a net acre. A Sunridge lot in SFR-8,000 does not qualify. The owner lives in one of the units.",
+  "h_estimate": "What an accessory dwelling costs in Indian Hills",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. County permit fees and an Indian Hills GID connection, where the district will serve the lot, are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How an Indian Hills accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, whether it is at least half a net acre, the flood map, and whether Indian Hills GID will serve water and sewer. Then we design to the district setbacks and the size cap, complete the plan set, and file the county design review and building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Indian Hills homeowners build with IMKAT",
+  "reasons": "One licensed team checks the Douglas County zone list before drawing a plan, matches the unit to the house, files the county permit, and builds it. A Sunridge lot that fails the zone or the half-acre line is not forced into a design. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Indian Hills",
+  "cta": "Tell us the zoning district, the lot size, and whether the house is in Sunridge or on a larger Jacks Valley parcel. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county zone list, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A detached unit in the rear or side yard of a lot that meets the zone and the half-acre line. It uses the district setbacks, not the 5-foot shed yard. SFR-1/2 is 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. The cap on that half-acre parcel is 800 sq. ft. A 0.19-acre Sunridge lot does not clear the half-acre line, and SFR-8,000 is marked prohibited."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "Living space added to the house, with its own entrance allowed. Only one entrance may be visible from the front property line. It is still the one accessory dwelling, so the same zone, half-acre line, and size cap apply. An attached unit does not create an exception for an SFR-8,000 Sunridge lot."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "A detached building becomes an accessory dwelling when it has a kitchen. Storage or a wet bar alone does not. The building then has to meet the allowed zone, the half-acre line, the size cap, and the district setbacks. The closer 5-foot yard for a shed under 15 feet does not apply once the building is a dwelling."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Indian Hills. The work below is from the same team. A plan is drawn only when the lot is in an allowed zone and at least half a net acre."
+ },
+ "/reno/cities/lemmon-valley-adu-builder/": {
+  "name": "Lemmon Valley",
+  "county": "Washoe",
+  "lat": 39.6402,
+  "lng": -119.8427,
+  "hero": "/wp/img/old/lemmon-valley-city.webp",
+  "h_hero": "Lemmon Valley ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Lemmon Valley. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Lemmon Valley",
+  "rules": "A Lemmon Valley project is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less need an administrative review before a detached unit can be approved. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. A lot near Swan Lake is also checked against the flood zone. The county’s planning desk is 775-328-6100.",
+  "h_areas": "Lemmon Drive, Swan Lake, and the Golden Valley edge",
+  "areas": "We build in unincorporated Lemmon Valley: the streets along Lemmon Drive and Military Road, the lots east of Swan Lake, and the acreage toward Golden Valley. Houses here are a mix of single-story homes, manufactured homes, and larger rural parcels. Stead and the blocks around Reno-Stead Airport are the City of Reno, and those addresses are permitted by the city. Sun Valley, to the southeast, is a separate Washoe County community. We check the parcel, including the flood zone, before design.",
+  "h_options": "ADU options for Lemmon Valley houses",
+  "options_lead": "Washoe County allows one ADU or one set of guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. The right type depends on the lot size and on whether Swan Lake’s flood zone crosses the yard.",
+  "h_estimate": "What an ADU costs in Lemmon Valley",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County permit fees, a regional road impact fee, a park construction tax, a well or septic upgrade, and flood-zone construction are separate. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Lemmon Valley ADU gets built",
+  "process": "We start with the parcel: Washoe County or the City of Reno, the regulatory zone, the lot size, the flood zone, and whether the house is on community water and sewer or on a well and septic. Then we design to the county’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit on half an acre or less goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Lemmon Valley homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and square-footage rules, checks the flood zone near Swan Lake, files the permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Lemmon Valley",
+  "cta": "Tell us the lot size, how close the house sits to Swan Lake, and whether you want a detached unit, an addition, or a conversion. We will check the county’s cap and whether the address is still in the county, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. On a single-family parcel the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. In the Medium Density Suburban zone that cap is 1,200 sq. ft. or half the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. A lot of half an acre or less needs an administrative review. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. Near Swan Lake, the finished floor has to meet the flood elevation for that parcel."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban, High Density Suburban, and the urban zones, the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Other zones use 1,500 sq. ft. or half the house. The exterior door cannot be on the same wall as the main front door. This is the path for a lot under 12,000 sq. ft., and it still has to clear the flood zone."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Lemmon Valley. The work below is from the same team. A Lemmon Valley plan is drawn to Washoe County’s cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the flood zone allows it."
+ },
+ "/reno/cities/minden-adu-builder/": {
+  "name": "Minden",
+  "county": "Douglas",
+  "lat": 38.9541,
+  "lng": -119.7657,
+  "hero": "/wp/img/old/minden-street.webp",
+  "h_hero": "Minden ADU Builder for Carson Valley Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Minden. Douglas County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Minden",
+  "rules": "Douglas County reviews the unit under Section 20.664.010. Planning is at 1594 Esmeralda Avenue, (775) 782-6200. The use table allows it in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10. SFR-8,000, SFR-12,000, the traditional town zones, and multi-family are marked prohibited. SFR-1/2 setbacks are 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. The other allowed zones use 20 feet on the side and 30 feet on the street side. District height is 35 feet. The 5-foot yard is for a shed under 15 feet, not for a dwelling. The owner lives in one of the units. One off-street space is added to the two covered spaces required for the house, and it cannot sit in the front or side setback. Town of Minden water and the Minden-Gardnerville Sanitation District cover much of the town. A lot on a well needs a State Engineer letter for a separate service.",
+  "h_areas": "The county seat and the larger valley lots",
+  "areas": "We build on house lots in Minden that are in an allowed zone and at least half a net acre. County offices are at the Minden Inn on Esmeralda Avenue. Gardnerville is the next town south. The Minden-Tahoe Airport is not a house lot. A smaller town-grid lot in SFR-8,000, SFR-12,000, or a traditional town zone cannot take an accessory dwelling under the current use table. We check the zone, the net acreage, and whether the lot is on Town of Minden water and district sewer or on a well. A mapped floodplain is checked parcel by parcel. It is not a town-wide floor height.",
+  "h_options": "Accessory dwelling options for Minden houses",
+  "options_lead": "Douglas County allows one accessory dwelling, through design review, on a parcel with an owner-occupied single-family house. The zone has to be SFR-1/2, SFR-1, SFR-2, RA-5, or RA-10, and the lot needs at least half a net acre. The owner lives in one of the units. The county definition allows paying guests. It is not a family-only rule.",
+  "h_estimate": "What an accessory dwelling costs in Minden",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. County permit fees, a water or sewer connection, or well work are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Minden accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, whether it is at least half a net acre, the flood map, and Town of Minden water or a well. Then we design to the district setbacks and the size cap, complete the plan set, and file the county design review and building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Minden homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Douglas County’s zone list and half-acre line, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Minden",
+  "cta": "Tell us the zoning district, the lot size, and whether the house is on Town of Minden water. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county zone list and the setbacks, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A detached unit in the rear or side yard of a lot that meets the zone and the half-acre line. It uses the district setbacks, not the 5-foot shed yard. SFR-1/2 is 30 feet in front, 30 feet in the rear, 10 feet on the side, and 20 feet on the street side. The cap on that half-acre parcel is 800 sq. ft. A front-yard placement needs at least one net acre in a district whose minimum is one acre or larger, and it cannot block the front of the house."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "Living space added to the house, with its own entrance allowed. Only one entrance may be visible from the front property line. It is still the one accessory dwelling, so the same zone, half-acre line, and size cap apply. The exterior has to match the architecture and materials of the house. District height is 35 feet."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "A detached building becomes an accessory dwelling when it has a kitchen. Storage or a wet bar alone does not. The building then has to meet the allowed zone, the half-acre line, the size cap, and the district setbacks. The closer 5-foot yard for a shed under 15 feet does not apply once the building is a dwelling."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Minden. The work below is from the same team. A plan is drawn only when the lot is in an allowed zone and at least half a net acre."
+ },
+ "/reno/cities/mogul-adu-builder/": {
+  "name": "Mogul",
+  "county": "Washoe",
+  "lat": 39.5138,
+  "lng": -119.926,
+  "hero": "/wp/img/old/mogul-street.webp",
+  "h_hero": "Mogul ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Mogul. Washoe County reviews the unincorporated lots. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Mogul",
+  "rules": "A county lot in Mogul is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less need an administrative review before a detached unit can be approved. Detached units in Medium Density Suburban need that review as well. The Mogul Highlands examples on file are Low Density Suburban, and many of those lots are under half an acre, so the review still applies. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. Some houses are already on public water. A lot on the river side of Mogul Road is checked against the FEMA floodplain, and a hillside lot is checked for slope. The county’s planning desk is 775-328-6100. An address inside the City of Reno, including Somersett, is filed with Reno instead, at 775-321-8309.",
+  "h_areas": "Mogul Road, Mogul Mountain Drive, and the river side",
+  "areas": "We build in unincorporated Mogul: the streets off Mogul Road, including Mogul Mountain Drive, Cliff View Drive, and the courts in Mogul Highlands. Houses here are mostly single-story, on lots that are larger than a village block in old Verdi. The Verdi village, to the west along Bridge Street and U.S. 40, is a separate county neighborhood. Belli Ranch is the other larger-lot neighborhood named in the same area plan. Somersett sits north of the ridge and is the City of Reno. Those addresses are permitted by the city. The industrial parcels north of Mogul Road at Exit 7 are not house lots. We check the parcel, including floodplain and slope, before design.",
+  "h_options": "ADU options for Mogul houses",
+  "options_lead": "On a Washoe County parcel, one ADU or one set of guest quarters is allowed, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. The right type depends on the lot size, on whether the address is still in the county, and on whether the yard is on the river side or on the hill.",
+  "h_estimate": "What an ADU costs in Mogul",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County permit fees, a regional road impact fee, a park construction tax, a well or septic upgrade, hillside grading, and floodplain construction are separate. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Mogul ADU gets built",
+  "process": "We start with the parcel: Washoe County or the City of Reno, the regulatory zone, the lot size, the slope, the floodplain on the river side, and whether the house is on public water, a well, sewer, or septic. Recorded covenants are read at the same time. Mogul Highlands listings that were checked show no homeowners association, and that is confirmed on the parcel rather than assumed. Then we design to the county’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit on half an acre or less goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Mogul homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and square-footage rules, checks the river floodplain and the hillside, files the permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Mogul",
+  "cta": "Tell us the lot size, whether the house sits on the river side or up Mogul Mountain Drive, and whether you want a detached unit, an addition, or a conversion. We will check the county’s cap and whether the address is still in the county, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A recorded third-acre lot is about 14,520 sq. ft., so it can clear that minimum. Recorded Mogul Highlands lots that were checked run from about a third of an acre to about three-quarters of an acre. On a Low Density Suburban parcel the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. In Medium Density Suburban that cap is 1,200 sq. ft. or half the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. A lot of half an acre or less needs an administrative review. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. On the river side, the finished floor has to clear the FEMA flood elevation for that parcel. The area plan does not publish one neighborhood-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban, High Density Suburban, and the urban zones, the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Other zones, including Low Density Suburban, use 1,500 sq. ft. or half the house. The exterior door cannot be on the same wall as the main front door. This is the path when a lot is under 12,000 sq. ft., and it still has to clear the floodplain and the slope."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Mogul. The work below is from the same team. A Mogul plan is drawn to Washoe County’s cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the slope and floodplain allow it."
+ },
+ "/reno/cities/new-washoe-city-adu-builder/": {
+  "name": "New Washoe City",
+  "county": "Washoe",
+  "lat": 39.2946,
+  "lng": -119.7749,
+  "hero": "/wp/img/old/new-washoe-city-street.webp",
+  "h_hero": "New Washoe City ADU Builder for Acre Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in New Washoe City. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for New Washoe City",
+  "rules": "A New Washoe City project is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less need an administrative review before a detached unit can be approved. A conforming Low Density Suburban lot is at least 35,000 sq. ft., so it sits over that line. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. The county says parcels of about an acre or larger are the ones that generally meet that threshold. A lot on the lake side of Eastlake Boulevard is checked against the FEMA flood map. The county’s planning desk is 775-328-6100. An address in Old Washoe City is still a county permit. An address inside Carson City, or inside the City of Reno, is filed with that city instead.",
+  "h_areas": "Eastlake Boulevard, Buckskin Drive, and Eagle Street",
+  "areas": "We build on the county lots in New Washoe City, on the east side of Washoe Lake: Eastlake Boulevard, Buckskin Drive, Eagle Street, Brenda Way, Ormsby Lane, and Old County Road. The houses are mostly single-story, on lots of about an acre, many of them set up for horses. New Washoe City Park sits off Eastlake Boulevard. The small commercial strip on Eastlake, including the feed store, is not a house lot. Old Washoe City is the community on the northwest side of the lake, along U.S. 395. Franktown Road is the rural west side. Pleasant Valley is north, and Carson City begins at the south end of the valley. We check the parcel, the zone, any recorded covenants, the well and septic, and any Washoe Lake floodplain before design.",
+  "h_options": "ADU options for New Washoe City houses",
+  "options_lead": "Washoe County allows one ADU or one set of guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. On the acre lots that were checked, the usual request is a detached home, because an acre clears the 12,000 sq. ft. minimum. The right size still depends on the house and on the well and septic.",
+  "h_estimate": "What an ADU costs in New Washoe City",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County building fees, a regional road impact fee, and a park construction tax are separate, and a well meter or septic upgrade can add to the site work. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a New Washoe City ADU gets built",
+  "process": "We start with the parcel: Washoe County or a city across the line, the zoning district, the lot size, the well and septic, any recorded covenants, and whether the Washoe Lake floodplain crosses the yard. Then we design to that zone’s size cap, complete engineering and the energy report, and submit to Washoe County. A lot of half an acre or less goes through administrative review. A conforming Low Density Suburban lot does not. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why New Washoe City homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and zone cap, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in New Washoe City",
+  "cta": "Tell us the lot size, the zoning district if you have it, and whether you want a detached unit, an addition, or a garage conversion. We will check the county cap, the well and septic, and whether the address is in New Washoe City, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A one-acre lot is 43,560 sq. ft., so it clears that minimum, and it is over the half-acre line that triggers administrative review. On the Low Density Suburban lots checked here, and on the High Density Rural and Medium Density Rural parcels along the edge, the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. A lot on the lake side of Eastlake Boulevard has to meet the FEMA elevation for that parcel. The area plan does not publish one valley-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In the zones checked here, the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. The exterior door cannot be on the same wall as the main front door. This is the path when an older lot is under 12,000 sq. ft., and it still has to clear the well, the septic system, and any mapped flood hazard."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot. Recorded covenants are read before the garage is drawn as a dwelling. Some New Washoe City tracts have them, and some do not."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside New Washoe City. The work below is from the same team. A New Washoe City plan is drawn to the 1,500 sq. ft. or half-the-house cap for the zones checked here, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the well and septic can take it."
+ },
+ "/reno/cities/nixon-adu-builder/": {
+  "name": "Nixon",
+  "county": "Washoe",
+  "lat": 39.8327,
+  "lng": -119.3563,
+  "hero": "/wp/img/old/nixon-street-developed.webp",
+  "h_hero": "Nixon ADU Builder for Tribal Land",
+  "intro": "IMKAT designs and builds a second dwelling in Nixon when the Pyramid Lake Paiute Tribe approves it. The tribe sets the size and the land rules. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Nixon",
+  "rules": "A project on tribal land in Nixon is filed with the Pyramid Lake Paiute Tribe, not with Washoe County. The Tribal Land Office is at 208 Capitol Hill, (775) 574-1038. The Housing Authority is on Capitol Hill, (775) 574-1026. IMKAT prepares the design and the plan set the tribe requires, then builds after that approval. The tribe has not published an ADU size, setback, or parking table, so those county numbers are not used here. A homesite assignment is a use right for an enrolled member, and absent good cause it is not more than one acre. A tenant in a Housing Authority apartment or rental house does not control the lot. Water service is requested from the tribal Public Utilities Department, P.O. Box 474, Nixon. Wastewater for that lot is confirmed with the same department. A lot near the Truckee River is checked for flood risk with the tribe. The tribe has not published one town-wide floor height. Sutcliffe is a separate community on the west shore. Fee land in Wadsworth is a county permit. Gerlach is outside the reservation.",
+  "h_areas": "State Route 447, Capitol Hill, and Basin Street",
+  "areas": "We build on house sites in Nixon that the tribe allows us to build on: homes along State Route 447, Capitol Hill, and Basin Street, and the other housing areas the Land Office confirms. The tribal offices, the Housing Authority office, Pyramid Lake High School, the health clinic, the museum, and the store are not house lots. Marble Bluff, north of town, is a fishery, not a house lot. Pyramid Lake itself is not a building site. A Housing Authority rental, including the Nixon apartments, is not a lot a tenant can add a unit to. Sutcliffe is the community on the west shore of the lake. Wadsworth is south, and Gerlach is north of the reservation. We confirm the assignment, the member’s right to build, the utilities, and any river flood risk before design.",
+  "h_options": "ADU options for Nixon houses",
+  "options_lead": "The tribe decides whether a second dwelling is allowed on that assignment. An assignment is for a home site and other similar uses the Tribal Council approves. A person may not move onto someone else’s assignment without the tribe’s consent. A lease or rental of the assignment, or of a building on it, needs written Tribal Council approval. A subdivision lot is not a site for a business that disrupts the housing area. The structure type is the one the tribe accepts. There is no published junior-ADU rule on this reservation.",
+  "h_estimate": "What an ADU costs in Nixon",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. Tribal permit costs, a utility connection, and site work are separate. The tribe does not publish one flat fee for those items. You get a written estimate after the land status is known. A standard home-equity loan often does not fit a land assignment, because the member does not own the land. The tribe’s ordinance describes a HUD Section 184 residential lease, which needs Tribal Council and Bureau of Indian Affairs approval, when a lender requires a leasehold. RenoFi is the financing partner when the ownership type allows it.",
+  "h_process": "How a Nixon ADU gets built",
+  "process": "We start with the land: tribal trust, a member’s assignment, Housing Authority housing, or a recorded fee deed. The Land Office and, when it has an interest, the Housing Authority say whether a second dwelling is allowed and what size they will accept. Then we design to that decision and submit the plan set the tribe requires. A contractor working on the reservation needs the tribal business license. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Nixon homeowners build with IMKAT",
+  "reasons": "One team designs the unit to the tribe’s decision on that assignment, files what the tribe requires, and builds it. County size caps are not used on tribal land. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Nixon",
+  "cta": "Tell us the street, whether the land is an assignment or Housing Authority housing, and whether you want a detached unit, an addition, or a garage conversion. We will ask the tribe before we lock a size, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath, drawn only after the tribe says the assignment can take a second dwelling. The tribe has not published a maximum square footage, a minimum lot size, or a setback table for that unit. The one-acre line in the land ordinance is the maximum size of a new residential assignment, absent good cause. It is not a minimum lot, and it is not a promise that an existing housing lot is an acre. A lot in a Housing Authority subdivision still has to clear the authority and the Land Office. A lot near the Truckee River is checked for flood risk. The tribe has not published one town-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space added to the existing house, or built over an attached garage, when the tribe allows that addition. The size and the door location are whatever the tribe requires on that assignment. This can be the simpler path on a small housing-area lot. It still needs the Land Office, and the Housing Authority when that agency has an interest in the home. A shop, the school, and the clinic are not house lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into living space, when the tribe allows that change. Improvements affixed to the assignment stay with the land unless the Tribal Council authorizes removal. A manufactured home is used only if the tribe accepts that structure for the site. An RV is not assumed to qualify. A unit in the Nixon apartments is not converted into a second dwelling by the tenant."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Nixon. The work below is from the same team. A Nixon plan is drawn only to the size the Pyramid Lake Paiute Tribe approves for that assignment."
+ },
+ "/reno/cities/reno-adu-builder/": {
+  "name": "Reno",
+  "county": "Washoe",
+  "lat": 39.5296,
+  "lng": -119.8138,
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+  "h_hero": "Reno ADU Builder for City Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in the City of Reno. One team handles the plans, the city submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Reno",
+  "rules": "A Reno project is permitted by the City of Reno under Municipal Code Section 18.03.405(a). The lot has to be at least 5,000 sq. ft., and the lot may have one ADU. IMKAT prepares the design and structural engineering, including the snow load that applies to the parcel, submits the building permit, and builds the unit. The exterior has to match the house. A private covenant or HOA rule can still prohibit the unit even when the city allows it.",
+  "h_areas": "Old Southwest, Northwest Reno, and South Reno",
+  "areas": "We build inside the City of Reno: the older blocks in Old Southwest and along Wells Avenue, Northwest Reno, and the newer tracts in Somersett, Caughlin Ranch, Damonte Ranch, and South Reno. Somersett, Caughlin, and Damonte Ranch often have HOA rules that are stricter than the city code. Sparks is a separate city. Spanish Springs, Incline Village, Washoe Valley, and much of the North Valleys are Washoe County. An address on the city line gets checked before the application is filed.",
+  "h_options": "ADU options for Reno houses",
+  "options_lead": "A house in Reno can have one ADU, attached or detached. The lot has to be at least 5,000 sq. ft. Reno does not use a junior ADU. The unit has to stay subordinate to the house in size and appearance, and it cannot be taller than the house. The size cap depends on the zone. In SF-3 it is 1,600 sq. ft. or half the house, whichever is less. In SF-5, SF-8, and SF-11 it is 1,200 sq. ft. or half the rear yard, whichever is less.",
+  "h_estimate": "What an ADU costs in Reno",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A garage conversion is usually the lower end. A new detached home costs more. City fees are separate. The city’s ADU guide lists a regional road impact fee of about $3,700, a park fee of about $800 to $1,000, a police impact fee of about $100 to $140, and a sewer connection that commonly runs from about $8,744 to $13,235. Those figures change, and sewer depends on the size of the unit and whether it is attached or detached. Water service is through Truckee Meadows Water Authority, and power is through NV Energy. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Reno ADU gets built",
+  "process": "We start with the address: city or county, the zone, lot size, setbacks, snow load, and any HOA restriction. Then we design it, complete engineering, and submit a building permit to the City of Reno. Planning can be reached at (775) 321-8309, and Building at (775) 334-2063. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Reno homeowners build with IMKAT",
+  "reasons": "One team designs the unit to Reno’s size cap and the setbacks of the house, files the building permit with the city, and builds it. Snow load and any HOA rule are part of the design. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Reno",
+  "cta": "Tell us the neighborhood and whether you want a detached unit, an addition, or a garage conversion. We will check the lot size, the zone cap, and whether an HOA restricts a second unit, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home in the backyard with its own kitchen, full bathroom, and sleeping area. It uses the same setbacks as the main house, not the smaller setbacks allowed for a shed. In SF-3 that is commonly 30 ft in front, 5 ft on the side, and 30 ft in the rear. In SF-5, SF-8, and SF-11 the house setbacks are commonly 10 ft in front, 5 ft on the side, and 20 ft in the rear. The zone on the parcel controls. Height cannot exceed the existing house. Materials and roof pitch have to match the house. The unit is generally kept at least 3 ft from other structures on the lot where the accessory-structure table sets that separation."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition that is built into the main house. It follows the same size cap as a detached unit in that zone, and it has to meet the single-family design standards. The front door of the ADU cannot be visible from the same street as the front door of the house. Side, rear, and front setbacks match the house. Height cannot exceed the house."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage turned into a full dwelling, with a kitchen, a full bathroom, and living and sleeping space. The ADU still needs one designated parking space on the lot. Converting the garage is checked against the parking the house is already required to keep. The finished unit has to meet current residential code, and the exterior has to stay compatible with the house."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Reno. The work below is from the same team. A Reno plan is drawn to the city’s size cap, the setbacks of the house, and any HOA rules on that lot."
+ },
+ "/reno/cities/silver-springs-adu-builder/": {
+  "name": "Silver Springs",
+  "county": "Lyon",
+  "lat": 39.4155,
+  "lng": -119.2246,
+  "hero": "/wp/img/old/silver-springs-street.webp",
+  "h_hero": "Silver Springs ADU Builder for Lyon County Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Silver Springs. Lyon County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Silver Springs",
+  "rules": "Lyon County reviews the unit under Section 15.335.03. Planning is at 27 S. Main Street in Yerington, (775) 463-6592. The cap is 1,100 sq. ft. or half the house, whichever is less. The rural and suburban zones that were checked also require 50 feet between dwellings. RR-5 and SR-1 setbacks are 30 feet in front, 30 feet on a side street, 20 feet in the rear, and 10 feet on the side. SR-1/2 uses 25 feet in front and 25 feet on a side street. RR-5 uses a well and a septic system for each dwelling. SR-1/2 requires municipal water and sewer. A new well is not assumed. Water, where the lot is served, is Silver Springs Mutual Water Company, 1315 Lahontan Drive, (775) 577-2223. Sewer inside the district is the Silver Springs General Improvement District. A mapped floodplain is checked parcel by parcel. The 1.5-foot floor line applies only where a base flood elevation is published.",
+  "h_areas": "Lahontan Drive, Spruce Avenue, and the highway crossroads",
+  "areas": "We build on house lots in Silver Springs: Lahontan Drive, Spruce Avenue, and the residential lots around the US 50 and US 95A crossroads. The schools on Spruce Avenue, the Silver Springs Airport, Lahontan Reservoir, and highway industrial land are not house lots. Fernley is a separate city to the north. Stagecoach is the next community west. We check the district, the room for 50 feet between the house and the unit, mutual water, district sewer or a well and septic, and the flood map before design.",
+  "h_options": "Accessory dwelling options for Silver Springs houses",
+  "options_lead": "Lyon County allows one accessory dwelling on a parcel that already has a house. The cap is 1,100 sq. ft. or half the livable area, whichever is less. In the rural and suburban zones that were checked, the dwellings have to be at least 50 feet apart. A duplex parcel cannot take a unit.",
+  "h_estimate": "What an accessory dwelling costs in Silver Springs",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. County permit fees, a water or sewer connection, or well and septic work are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Silver Springs accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, room for 50 feet between the house and the unit, mutual water, district sewer or a well and septic, and any mapped flood hazard. Then we design to the size cap and the setbacks and file the county permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Silver Springs homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Lyon County’s size cap and 50-foot separation, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Silver Springs",
+  "cta": "Tell us the zoning district, the lot size, and whether the lot is on Silver Springs Mutual Water Company and the district sewer. Tell us if you want a detached unit or a conversion of a building that already sits apart from the house. We will check the county cap and the 50-foot line, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A standalone unit behind the house, or to the side if the rear yard cannot take it. It uses the principal setbacks, not the 5-foot shed yard. RR-5 and SR-1 are 30 feet in front, 20 feet in the rear, and 10 feet on the side. SR-1/2 is 25 feet in front and 10 feet on the side. The dwellings still have to be 50 feet apart. Height cannot exceed the house."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "An addition that shares a wall with the house does not meet the 50-foot separation required in the rural and suburban zones that were checked. The county has to say whether that shared wall can still be approved. The size cap and the exterior match still apply. The exterior has to match the house in color, siding, roof pitch, and roofing, as the Director determines."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing detached garage can be studied only when it already sits at least 50 feet from the house and already meets the principal setbacks. The finished space still has to fit the 1,100 sq. ft. or half-the-house cap, and it still needs a kitchen and a bath. A structure that is only storage stays an accessory building. An RV is not this unit."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Silver Springs. The work below is from the same team. A plan is drawn to the county cap of 1,100 sq. ft. or half the house, and only when the lot can hold the unit 50 feet from the house."
+ },
+ "/reno/cities/spanish-springs-adu-builder/": {
+  "name": "Spanish Springs",
+  "county": "Washoe",
+  "lat": 39.6491,
+  "lng": -119.7071,
+  "hero": "/wp/img/old/spanish-springs-city.webp",
+  "h_hero": "Spanish Springs ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Spanish Springs. Washoe County reviews the county parcels. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Spanish Springs",
+  "rules": "A county parcel in Spanish Springs is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25 and Area Plan Article 216. IMKAT prepares the design, structural engineering, and the energy report, then submits the application. A detached unit may still need the area plan’s special use permit. A lot of half an acre or less also needs administrative review under the countywide rule. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. The county’s planning desk is 775-328-6100.",
+  "h_areas": "Pyramid Highway, Eagle Canyon, and Sky Ranch",
+  "areas": "We build in unincorporated Spanish Springs: the tracts along Pyramid Highway and Eagle Canyon, Sky Ranch, The Pines, Desert Highlands, and the acreage toward Calle de la Plata and Lazy 5 Regional Park. These are larger suburban and horse-property lots, and many streets have an HOA. The western edge, toward Disc Drive and Los Altos, can fall inside the City of Sparks. Those addresses use Sparks rules. Sun Valley, to the west, is a separate Washoe County community. We check the parcel before design.",
+  "h_options": "ADU options for Spanish Springs houses",
+  "options_lead": "On a Washoe County parcel, one ADU or one set of guest quarters is allowed, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. On these lots the usual request is a detached home behind the house, if the lot is at least 12,000 sq. ft. and the area plan allows it.",
+  "h_estimate": "What an ADU costs in Spanish Springs",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County permit fees, a regional road impact fee, a park construction tax, and any well or septic upgrade are separate. A special use permit, when the area plan requires one, is separate too. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Spanish Springs ADU gets built",
+  "process": "We start with the parcel: Washoe County or the City of Sparks, the regulatory zone, the lot size, any HOA, and whether the house is on community water and sewer or on a well and septic. Then we design to the size cap, complete engineering and the energy report, and submit to the agency that permits that address. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Spanish Springs homeowners build with IMKAT",
+  "reasons": "One licensed team checks the area plan, the HOA, and the county size cap, then files the permit and builds the unit. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Spanish Springs",
+  "cta": "Tell us the lot size, whether the street has an HOA, and whether you want a detached unit or an addition. We will check whether the address is county or Sparks, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The county lot minimum is 12,000 sq. ft. On a single-family parcel the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. In Medium Density Suburban that cap is 1,200 sq. ft. or half the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. The Spanish Springs Area Plan has required a special use permit for a detached ADU. We confirm that before drawing. A lot of half an acre or less also needs administrative review. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban, High Density Suburban, and the urban zones, the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Other zones use 1,500 sq. ft. or half the house. The exterior door cannot be on the same wall as the main front door."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Spanish Springs. The work below is from the same team. A Spanish Springs plan is drawn to the county cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the area plan allows it."
+ },
+ "/reno/cities/sparks-adu-builder/": {
+  "name": "Sparks",
+  "county": "Washoe",
+  "lat": 39.5349,
+  "lng": -119.7527,
+  "hero": "/wp/img/old/sparks-city.webp",
+  "h_hero": "Sparks ADU Builder for City Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in the City of Sparks. One team handles the plans, the city submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Sparks",
+  "rules": "A Sparks project is permitted by the City of Sparks under Municipal Code Section 20.03.003. The unit has to match the architectural style and materials of the main house. IMKAT prepares the design, structural engineering, and the energy report, submits the building permit, and builds the unit. The ADU uses the same water, electric, and gas meters as the house, and the city does not issue it a separate address.",
+  "h_areas": "Victorian Square, Sparks Marina, and Vista Boulevard",
+  "areas": "We build inside the City of Sparks: Victorian Square and the blocks along Victorian Avenue and Prater Way, the older grid north of Interstate 80 around Oddie Boulevard and Greenbrae, the houses around Sparks Marina, and the east-side tracts along Vista Boulevard, including Los Altos, The Vistas, Wingfield Springs, and D’Andrea. Those east-side streets often have an HOA. Spanish Springs and Sun Valley addresses are often in unincorporated Washoe County, and Reno addresses are permitted by the City of Reno. We check the parcel before design.",
+  "h_options": "ADU options for Sparks houses",
+  "options_lead": "Sparks allows one ADU on a lot. It can be a new building, a conversion of an existing accessory structure, or space adapted from the main house. The cap is the same for each path: 1,000 sq. ft. or 50 percent of the main house, whichever is less, and no more than two bedrooms. An ADU is not allowed on a nonconforming lot under the published code. We confirm that, and any HOA rule, before drawing.",
+  "h_estimate": "What an ADU costs in Sparks",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. City permit fees and any utility work are separate. Sparks limits the unit to 1,000 sq. ft. or half the main house, whichever is less, so the price follows that cap. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Sparks ADU gets built",
+  "process": "We start with the address: city or county, whether the lot is conforming, the rear yard, and any HOA. Then we design the unit to match the house and to the city’s size cap, complete engineering and the energy report, and submit a building permit to the City of Sparks. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Sparks homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Sparks’ size cap and the style of the house, files it with the city, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Sparks",
+  "cta": "Tell us the neighborhood and whether you want a detached unit, space inside the house, or a garage conversion. We will check the city’s size cap, the rear yard, and whether the address is in Sparks or Washoe County, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home in the rear yard with its own kitchen and bath. The code places it in the established rear yard, at least 10 feet from the rear lot line, and it has to meet the side setback for that zoning district. It cannot be taller than the main house, and it cannot exceed two stories. Nevada law effective July 1, 2026 says the city cannot require a side or rear setback that is stricter than the setback for the house. We measure both before the footprint is set."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space adapted from part of the main house, with its own kitchen and bath. The same size cap applies: 1,000 sq. ft. or half the house, whichever is less, and no more than two bedrooms. The exterior has to stay consistent with the style and materials of the house. This is the usual fit when the backyard is tight or the owner wants the new unit on the same foundation."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or other accessory building turned into the ADU. It still has to sit within the size cap, match the house, and meet the rear-yard and side-setback rules that apply to that structure. The unit shares the house’s water, electric, and gas meters. The city’s ADU section does not publish a separate parking number. State law says the city cannot require more than one additional space when the parking at the house and on the street already covers the need."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Sparks. The work below is from the same team. A Sparks plan is drawn to the city’s size cap, the setbacks of the house, and any HOA rules on that lot."
+ },
+ "/reno/cities/stead-adu-builder/": {
+  "name": "Stead",
+  "county": "Washoe",
+  "lat": 39.623,
+  "lng": -119.88,
+  "hero": "/wp/img/old/stead-street.webp",
+  "h_hero": "Stead ADU Builder for City Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Stead. The City of Reno reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Stead",
+  "rules": "A Stead project inside the city limits is permitted by the City of Reno under Municipal Code Section 18.03.405. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. An ADU that meets the city’s standards does not need a separate planning hearing. The lot has to be at least 5,000 sq. ft. The unit cannot be taller than the house, and it uses the same setbacks as the house. A lot on Silver Lake is checked against the FEMA flood map. Sky Vista and other planned tracts are also checked for recorded covenants. City planning is 775-321-8309. The building desk is 775-334-2063. An address still in Washoe County, including Golden Valley, Lemmon Valley, and Silver Knolls, is filed with the county instead, at 775-328-6100.",
+  "h_areas": "Stead Boulevard, Military Road, and Lear Boulevard",
+  "areas": "We build in the City of Reno portion of Stead: the older houses along Stead Boulevard, including Sierra View and Peavine Estates, and the streets off Military Road, Lear Boulevard, Echo Avenue, and Moya Boulevard. The Reno-Stead Airport sits to the north. Sky Vista, to the south, is a city planned community, and its covenants are read before design. Industrial land along Stead Boulevard, Lear Boulevard, and Military Road is not a house lot. Golden Valley and Lemmon Valley are unincorporated Washoe County. Silver Knolls, west of the airport, is county as well. Those addresses are permitted by the county. We check the parcel, including any Silver Lake floodplain, before design.",
+  "h_options": "ADU options for Stead houses",
+  "options_lead": "Reno allows one ADU on a lot with a single-family house. The unit has a kitchen, a full bathroom, and living and sleeping space. It can be attached to the house or built as a separate structure. The city’s guide says the unit may be rented long-term or short-term. State law lets the city ban transient lodging, so a short-term listing is confirmed before it is advertised. A recreational vehicle is not the ADU. The right size depends on the zoning district and on how large the house already is.",
+  "h_estimate": "What an ADU costs in Stead",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. City building fees, a regional road impact fee, a park fee, a police impact fee, and a sewer connection fee are separate. The city’s October 13, 2025 guide lists approximate figures of about $3,700 for the road fee, about $800 to $1,000 for the park fee, about $100 to $140 for the police fee, and about $8,744 to $13,235 for sewer, depending on size and fixtures. The guide says those figures change and have to be verified when the permit is filed. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Stead ADU gets built",
+  "process": "We start with the parcel: City of Reno or Washoe County, the zoning district, the lot size, any Sky Vista or other covenants, and whether Silver Lake’s floodplain crosses the yard. Then we design to that district’s size table, complete engineering and the energy report, and submit a building permit to Reno. An ADU that meets Section 18.03.405 does not go through a separate planning hearing. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Stead homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Reno’s lot-size and district size table, matches it to the house, files the city permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Stead",
+  "cta": "Tell us the lot size, the zoning district if you have it, and whether you want a detached unit, an addition, or a garage conversion. We will check Reno’s cap and whether the address is still in the city, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 5,000 sq. ft. Reno does not use the county’s 12,000 sq. ft. minimum. The unit has to stay subordinate to the house in size, location, and appearance, and it cannot be taller than the house. It uses the same setbacks as the house. The exterior, the trim and windows, and the roof pitch have to match the house. The square-footage cap is the line for that zoning district in Tables 3-6 and 3-7. In SF-3, the ordinance’s example is 1,600 sq. ft. or 50 percent of the house, whichever is less. One on-site parking space is required. A lot on Silver Lake has to meet the FEMA elevation for that parcel. The city does not publish one Stead-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space built onto the house or over an attached garage. The lot needs at least 5,000 sq. ft. The addition follows the same size table as a detached unit, and it cannot be taller than the house. It uses the house’s setbacks and the single-family design standards. The front door of the addition cannot be visible from the same street as the front door of the house. In SF-3, the cap is 1,600 sq. ft. or 50 percent of the house, whichever is less. Other districts use their own line in the table."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage turned into the ADU. The lot still has to be at least 5,000 sq. ft., and the finished space still has to fit the district’s size cap. If the garage is detached, the exterior has to match the house. One on-site parking space is still required for the ADU. Recorded covenants, including a Sky Vista restriction, are read before the garage is drawn as a dwelling. An RV cannot be used as the unit."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Stead. The work below is from the same team. A Stead plan is drawn to the City of Reno’s size table for that zoning district, on a lot of at least 5,000 sq. ft."
+ },
+ "/reno/cities/sun-valley-adu-builder/": {
+  "name": "Sun Valley",
+  "county": "Washoe",
+  "lat": 39.5963,
+  "lng": -119.776,
+  "hero": "/wp/img/old/sun-valley-city.webp",
+  "h_hero": "Sun Valley ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Sun Valley. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Sun Valley",
+  "rules": "A Sun Valley project is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less need an administrative review before a detached unit can be approved. A lot on a well or septic also needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. The county’s planning desk is 775-328-6100.",
+  "h_areas": "Sun Valley Boulevard, the numbered avenues, and the Lemmon Valley edge",
+  "areas": "We build in unincorporated Sun Valley: the grid along Sun Valley Boulevard, the numbered avenues, Quartz Lane, and the streets around Sun Valley Community Park. Houses here are a mix of single-story homes and manufactured homes, and many lots are under half an acre. Lemmon Valley and Golden Valley, next door, are also Washoe County. Reno addresses to the south, and Sparks addresses to the southeast, are permitted by those cities. We check the parcel before design.",
+  "h_options": "ADU options for Sun Valley houses",
+  "options_lead": "Washoe County allows one ADU or one guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. The right type depends on the lot size.",
+  "h_estimate": "What an ADU costs in Sun Valley",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County permit fees, a regional road impact fee, a park construction tax, and any well or septic upgrade are separate. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Sun Valley ADU gets built",
+  "process": "We start with the parcel: Washoe County or a city, the regulatory zone, the lot size, and whether the house is on community water and sewer or on a well and septic. Then we design to the county’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit on half an acre or less goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Sun Valley homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and square-footage rules, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Sun Valley",
+  "cta": "Tell us the lot size and whether you want a detached unit, an addition, or a conversion. We will check the county’s cap and whether the address is in Sun Valley or inside Reno or Sparks, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. On a single-family parcel the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. In the Medium Density Suburban zone, which covers much of Sun Valley, that cap is 1,200 sq. ft. or half the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. A lot of half an acre or less needs an administrative review. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban, High Density Suburban, and the urban zones, the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Other zones use 1,500 sq. ft. or half the house. The exterior door cannot be on the same wall as the main front door. This is the path for a Sun Valley lot that is under 12,000 sq. ft."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Sun Valley. The work below is from the same team. A Sun Valley plan is drawn to Washoe County’s cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft."
+ },
+ "/reno/cities/verdi-adu-builder/": {
+  "name": "Verdi",
+  "county": "Washoe",
+  "lat": 39.5183,
+  "lng": -119.9888,
+  "hero": "/wp/img/old/verdi-street.webp",
+  "h_hero": "Verdi ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Verdi. Washoe County reviews the unincorporated lots. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Verdi",
+  "rules": "A county lot in Verdi is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less need an administrative review before a detached unit can be approved. Detached units in Medium Density Suburban need that review as well. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. A lot on the Truckee River, the canal, or Dog Valley Creek is also checked against the FEMA floodplain. The county’s planning desk is 775-328-6100. An address inside the City of Reno, including Boomtown and Somersett, is filed with Reno instead, at 775-321-8309.",
+  "h_areas": "Bridge Street, Mogul, and Belli Ranch",
+  "areas": "We build in unincorporated Verdi: the older blocks along U.S. 40, Bridge Street, Third Street, Front Street, and Second Street, and the larger lots in Mogul and Belli Ranch. The village sits on the Truckee River, with Crystal Peak Park and the canal at the edge of town. Boomtown and the Mortensen-Garson land along Interstate 80 are the City of Reno, as are Somersett and Sierra Canyon to the east. Those addresses are permitted by the city. We check the parcel, including the floodplain, before design.",
+  "h_options": "ADU options for Verdi houses",
+  "options_lead": "On a Washoe County parcel, one ADU or one set of guest quarters is allowed, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. The right type depends on the lot size, on whether the address is still in the county, and on whether the Truckee River floodplain crosses the yard.",
+  "h_estimate": "What an ADU costs in Verdi",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County permit fees, a regional road impact fee, a park construction tax, a well or septic upgrade, and floodplain construction are separate. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Verdi ADU gets built",
+  "process": "We start with the parcel: Washoe County or the City of Reno, the regulatory zone, the lot size, the Truckee River floodplain, and whether the house is on community water and sewer or on a well and septic. Then we design to the county’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit on half an acre or less, and a detached unit in Medium Density Suburban, goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Verdi homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and square-footage rules, checks the floodplain along the Truckee River, files the permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Verdi",
+  "cta": "Tell us the lot size, how close the house sits to the Truckee River, and whether you want a detached unit, an addition, or a conversion. We will check the county’s cap and whether the address is still in the county, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. The older blocks around Front Street and Second Street are the ones most likely to miss that minimum. The larger lots in Mogul and Belli Ranch are the ones that usually clear it. On a single-family parcel the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. In Medium Density Suburban that cap is 1,200 sq. ft. or half the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. A lot of half an acre or less needs an administrative review. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. The finished floor has to clear the FEMA flood elevation on that parcel. The area plan does not publish one town-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban, High Density Suburban, and the urban zones, the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Other zones use 1,500 sq. ft. or half the house. The exterior door cannot be on the same wall as the main front door. This is the path for a village lot under 12,000 sq. ft., and it still has to clear the floodplain."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Verdi. The work below is from the same team. A Verdi plan is drawn to Washoe County’s cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the floodplain allows it."
+ },
+ "/reno/cities/virginia-city-adu-builder/": {
+  "name": "Virginia City",
+  "county": "Storey",
+  "lat": 39.3096,
+  "lng": -119.6496,
+  "hero": "/wp/img/old/virginia-city-street.webp",
+  "h_hero": "Virginia City ADU Builder for Comstock Lots",
+  "intro": "IMKAT designs, permits, and builds accessory dwellings in Virginia City. Storey County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Virginia City",
+  "rules": "Storey County reviews the unit under Section 17.12.046. Planning is at 26 S. B Street, (775) 847-1144. A town lot of about 50 by 100 feet is under the 10,000 sq. ft. line. The E zone needs one acre, and the NR zone needs 40 acres. Inside the Comstock Historic District, exteriors use materials shown to have existed before 1942, and the commission at 20 N. E Street, (775) 847-0281, issues a certificate of appropriateness before work starts. The owner records a deed restriction before construction. The county is a party to it, and the building permit needs the recorded copy. One off-street parking space is added on top of the two spaces required for the house. IMKAT prepares the design and the plan set, then builds the unit after the county and, where it applies, the historic commission approve it.",
+  "h_areas": "Lettered streets and the Virginia City Highlands",
+  "areas": "We build on house lots in Virginia City: the lettered streets off C Street, including B Street and E Street, and the larger parcels in the Virginia City Highlands. C Street between Flowery Street and Sutton Street is the downtown commercial front, not a house lot. Gold Hill is the next town south. Silver City and Dayton are in Lyon County. The Tahoe-Reno Industrial Center is not a house lot. We check the zone, the lot size, the historic-district map, and whether the lot is on local water and sewer or on a well and septic before design.",
+  "h_options": "Accessory dwelling options for Virginia City houses",
+  "options_lead": "Storey County allows one accessory dwelling on a parcel that already has an occupied house. In the R and SPR zones the lot has to be at least 10,000 sq. ft. The owner lives in one unit. The other is for family related within four degrees, under a recorded deed restriction. It is not a rental.",
+  "h_estimate": "What an accessory dwelling costs in Virginia City",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside an existing building is usually the lower end. A new detached building costs more. County permit fees, a historic-district review, a water or sewer connection, or well and septic work are separate. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Virginia City accessory dwelling gets built",
+  "process": "We start with the parcel: the zone, whether it meets the lot-size minimum, the historic-district map, and local water and sewer or a well and septic. Then we design to the setbacks and the exterior rules, complete the plan set, and file the county permit and, where it applies, the certificate of appropriateness. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Virginia City homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Storey County’s lot size and historic exterior rules, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free accessory-dwelling estimate in Virginia City",
+  "cta": "Tell us the zoning district, the lot size, and whether the house is inside the Comstock Historic District. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county minimum and the setbacks, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached accessory dwellings",
+    "text": "A detached unit on a lot that meets the zone minimum, 10,000 sq. ft. in R and SPR. It uses the regular setbacks, not the closer setback for a shed. In town R-1 those are 20 feet in front, 5 feet on the side, and 10 feet in the rear. A corner lot uses 8 feet on the street side. Virginia City Highlands estates on the county sheet use 30 feet in front, 15 feet on the side, and 40 feet in the rear. The parcel still needs an occupied house."
+   },
+   {
+    "title": "Attached accessory dwellings",
+    "text": "Living space separated from the house by walls, or by non-habitable space such as a garage, with a lockable door or its own entrance. It is still the one accessory dwelling, so the same lot size, family rule, and deed restriction apply. Inside the historic district the exterior has to fit the pre-1942 materials and design. C Street shops between Flowery and Sutton are not house lots."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "A detached garage becomes an accessory dwelling when it has a kitchen and a bathroom with a tub or shower. Storage alone does not. The building then has to meet the lot-size minimum, the regular setbacks, and the added parking space. Inside the historic district, changing the exterior needs a certificate of appropriateness before the work starts."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Virginia City. The work below is from the same team. A plan is drawn only when the lot meets Storey County’s minimum, 10,000 sq. ft. in the R and SPR zones."
+ },
+ "/reno/cities/wadsworth-adu-builder/": {
+  "name": "Wadsworth",
+  "county": "Washoe",
+  "lat": 39.6335,
+  "lng": -119.2838,
+  "hero": "/wp/img/old/wadsworth-street.webp",
+  "h_hero": "Wadsworth ADU Builder for Fee-Land Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs on fee land in Wadsworth. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Wadsworth",
+  "rules": "A fee-land project in Wadsworth is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. A detached unit in Medium Density Suburban needs an administrative review, and so does any detached unit on a lot of half an acre or less. A lot under 12,000 sq. ft. cannot take a detached unit. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. The soil survey flags most Truckee Canyon soils as severe for septic absorption. The county says parcels of about an acre or larger are the ones that generally meet the septic threshold, and many town lots are smaller than that. A lot near the Truckee River is checked against the FEMA flood map and against Article 222’s river corridor. The county’s planning desk is 775-328-6100. Tribal trust land is filed with the Pyramid Lake Paiute Tribe. An address in Fernley is filed in Lyon County.",
+  "h_areas": "State Route 427, Main Street, and 4th Street",
+  "areas": "We build on fee parcels in Wadsworth: the houses along State Route 427, also called old Highway 40, and the town streets including Main Street, 4th Street, Washington Street, Ackley Avenue, and Liberty Road. The lots that were checked are Medium Density Suburban, and several are under half an acre. East of the river are the Conestoga mobile home park and the Wadsworth Trailer Park. A rented pad in a park is not a house lot for an ADU. The small commercial frontage on State Route 427 is not a house lot either. Highway 447 runs north toward Pyramid Lake. Interstate 80 passes the town. Most of the surrounding land is the Pyramid Lake Indian Reservation. Fernley, to the east, is in Lyon County. We check whether the parcel is fee land or tribal trust, the zone, the lot size, the well or public water, the septic system, and any Truckee River floodplain before design.",
+  "h_options": "ADU options for Wadsworth houses",
+  "options_lead": "On fee land, Washoe County allows one ADU or one set of guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. On the smaller town lots, the usual path is an attached unit, because a detached unit needs at least 12,000 sq. ft. The right size still depends on the zone, the house, and the well or septic.",
+  "h_estimate": "What an ADU costs in Wadsworth",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County building fees, a regional road impact fee, and a park construction tax are separate, and a well meter, a septic upgrade, or floodplain work can add to the site work. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Wadsworth ADU gets built",
+  "process": "We start with the parcel: fee land or tribal trust, the zoning district, the lot size, the well or public water, the septic system, and whether the Truckee River floodplain or the 300-foot river corridor crosses the yard. Then we design to that zone’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit in Medium Density Suburban, and any detached unit on half an acre or less, goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Wadsworth homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and zone cap, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Wadsworth",
+  "cta": "Tell us the lot size, the street, and whether the parcel is fee land or tribal trust. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county cap and whether the lot is large enough for a detached unit, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A lot of about a third of an acre can clear that line. A lot of about an eighth of an acre cannot. On a Medium Density Suburban parcel the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Medium Density Suburban also needs an administrative review for a detached unit. Garages, attics, and basements that are not legal living space are left out of the house size. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. A lot in the mapped floodplain, or within 300 feet of the center of the Truckee River, is checked against Article 222 before the unit is drawn. The area plan does not publish one town-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. The exterior door cannot be on the same wall as the main front door. This is the path for an old town lot under 12,000 sq. ft. It still has to clear the well or public water, the septic system, and any mapped flood hazard."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot. A space in a mobile home park is not converted into an ADU under the county house-lot rules."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Wadsworth. The work below is from the same team. A fee-land plan is drawn to the county cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft."
+ },
+ "/reno/cities/washoe-valley-adu-builder/": {
+  "name": "Washoe Valley",
+  "county": "Washoe",
+  "lat": 39.31,
+  "lng": -119.81,
+  "hero": "/wp/img/old/washoe-valley-street.webp",
+  "h_hero": "Washoe Valley ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in Washoe Valley. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_rules": "ADU design and construction for Washoe Valley",
+  "rules": "A Washoe Valley project is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. Lots of half an acre or less need an administrative review before a detached unit can be approved. A detached unit in Medium Density Suburban needs that review as well. The New Washoe City house lots that were checked are about an acre and zoned Low Density Suburban, so they sit over the half-acre line. A lot on a well or septic needs Northern Nevada Public Health to confirm the system can take the extra bedrooms. The county says parcels of about an acre or larger are the ones that generally meet that threshold. A lot beside Washoe Lake, or beside a creek on the Franktown side, is checked against the FEMA flood map. The county’s planning desk is 775-328-6100. An address inside Carson City, or inside the City of Reno, is filed with that city instead.",
+  "h_areas": "Eastlake Boulevard, Franktown Road, and New Washoe City",
+  "areas": "We build on county parcels in Washoe Valley: the houses along Eastlake Boulevard, the New Washoe City streets such as Buckskin Drive, Eagle Street, and Brenda Way, and the larger parcels along Franktown Road. Washoe Lake sits between the two sides of the valley. Old Washoe City is the historic stretch along U.S. 395. Commercial land there is not a house lot. Pleasant Valley, to the north, is a separate county community in the same planning area. Carson City begins at the south end of the valley. We check the parcel, the zone, any recorded covenants, the well and septic, and any Washoe Lake floodplain before design.",
+  "h_options": "ADU options for Washoe Valley houses",
+  "options_lead": "Washoe County allows one ADU or one set of guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. On the acre lots that were checked, the usual request is a detached home, because an acre clears the 12,000 sq. ft. minimum. The right size still depends on the zone, the house, and the well and septic.",
+  "h_estimate": "What an ADU costs in Washoe Valley",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County building fees, a regional road impact fee, and a park construction tax are separate, and a well meter or septic upgrade can add to the site work. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_process": "How a Washoe Valley ADU gets built",
+  "process": "Washoe County or a city across the line, the zoning district, the lot size, the well and septic, any recorded covenants, and whether Washoe Lake’s floodplain or a Franktown-side creek crosses the yard. Then we design to that zone’s size cap, complete engineering and the energy report, and submit to Washoe County. A lot of half an acre or less, and a detached unit in Medium Density Suburban, goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Washoe Valley homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to Washoe County’s lot-size and zone cap, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Washoe Valley",
+  "cta": "Tell us the lot size, the zoning district if you have it, and whether you want a detached unit, an addition, or a garage conversion. We will check the county cap, the well and septic, and whether the address is still in Washoe County, then send a price range. Call (916) 702-7802.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A one-acre lot is 43,560 sq. ft., so it clears that minimum, and it is over the half-acre line that triggers administrative review. On a Low Density Suburban parcel, and on the rural zones common along Eastlake Boulevard and Franktown Road, the cap is 1,500 sq. ft. or half the habitable area of the house, whichever is less. In Medium Density Suburban that cap is 1,200 sq. ft. or half the house, whichever is less. Garages, attics, and basements that are not legal living space are left out of the house size. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. A lot beside Washoe Lake has to meet the FEMA elevation for that parcel. The area plan does not publish one valley-wide floor height."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban, High Density Suburban, and the urban zones, the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. Other zones, including Low Density Suburban, use 1,500 sq. ft. or half the house. The exterior door cannot be on the same wall as the main front door. This is the path when an older lot is under 12,000 sq. ft., and it still has to clear the well, the septic system, and any mapped flood hazard."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot. Recorded covenants are read before the garage is drawn as a dwelling."
+   }
+  ],
+  "projects_text": "IMKAT has not published a finished project inside Washoe Valley. The work below is from the same team. A Washoe Valley plan is drawn to the county cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft. and the well and septic can take it."
+ }
+}
