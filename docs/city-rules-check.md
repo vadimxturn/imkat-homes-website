@@ -1,7 +1,7 @@
 # City Rules & Fees Check (Task C1)
 
 Branch: `session-c/city-rules`
-Data file checked: `content/extra/cities.json` (30 of 130 cities checked so far)
+Data file checked: `content/extra/cities.json` (60 of 130 cities checked so far)
 Date started: 2026-12-12
 
 No changes were made to `content/extra/cities.json` in this batch because no rule or fee claim was contradicted by an official city, county, or state source. Items where a specific local code number or threshold could not be confirmed verbatim from an official page are noted below as `not confirmed`.
@@ -38,6 +38,36 @@ No changes were made to `content/extra/cities.json` in this batch because no rul
 | El Cerrito | City of El Cerrito, Municipal Code §§19.20.190 (ADUs) and 19.20.195 (JADUs): 800 sq. ft. detached building-permit path, 850/1,000 sq. ft. caps, state impact-fee exemption <750 sq. ft. | (no change) | (no change) | https://www.el-cerrito.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
 | El Dorado | Unincorporated El Dorado County, Zoning Ordinance §130.40.300 (same standards verified for Cameron Park). | (no change) | (no change) | https://www.eldoradocounty.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
 | El Granada | Unincorporated coastal community in San Mateo County; county handles ADU permits. | (no change) | (no change) | https://www.smcgov.org/ | 2026-12-12 |
+| El Sobrante | Unincorporated Contra Costa County (Ch. 82-24). No specific rule/fee numbers claimed. | (no change) | (no change) | https://www.contracosta.ca.gov/ | 2026-12-12 |
+| El Verano | Unincorporated Sonoma County, Zoning Code §26-24-020 (same standards verified for Boyes Hot Springs). | (no change) | (no change) | https://permitsonoma.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Elverta | Unincorporated Sacramento County; permits filed with Sacramento County. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Emerald Lake Hills | Unincorporated San Mateo County; county handles ADU permits. | (no change) | (no change) | https://www.smcgov.org/ | 2026-12-12 |
+| Emeryville | City of Emeryville, Planning Regulations Title 9, Ch. 5, Art. 14: staff-level zoning compliance review, 60-day clock, state impact-fee exemption <750 sq. ft. | (no change) | (no change) | https://www.ci.emeryville.ca.us/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Esparto | Unincorporated Yolo County, §8-2.506(b) (Ord. 1547) & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.yolocounty.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Fairfax | Incorporated town in Marin County; own planning/building ADU process. | (no change) | (no change) | https://www.townoffairfax.org/ | 2026-12-12 |
+| Fairview | Unincorporated Alameda County, Zoning Ordinance Ch. 17.55 (same standards verified for Ashland). | (no change) | (no change) | https://www.acgov.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Fetters Hot Springs | Unincorporated Sonoma County, Zoning Code §26-24-020 (same standards verified for Boyes Hot Springs). | (no change) | (no change) | https://permitsonoma.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Florin | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Foothill Farms | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Foresthill | Unincorporated Placer County, County Code §17.56.200: 850/1,200 sq. ft. caps; attached ≤50% of house; state-exempt detached 800 sq. ft.; 4 ft side/rear setbacks; impact fee exempt <750 sq. ft.; 60-day review. | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Foster City | Incorporated city in San Mateo County; own ADU rules and permit process. | (no change) | (no change) | https://www.fostercity.org/ | 2026-12-12 |
+| Freeport | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Georgetown | Unincorporated El Dorado County, Zoning Ordinance §130.40.300 (same standards verified for Cameron Park). | (no change) | (no change) | https://www.eldoradocounty.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Glen Ellen | Unincorporated Sonoma County, Zoning Code §26-24-020 (same standards verified for Boyes Hot Springs). | (no change) | (no change) | https://permitsonoma.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Green Valley | Unincorporated Solano County, §28.72.10. Specific R-R 1,500 sq. ft. / R-TC caps: **not confirmed** verbatim from county code text. | (no change) | (no change) | https://www.solanocounty.com/ | 2026-12-12 |
+| Guerneville | Unincorporated Sonoma County, Zoning Code §26-24-020 (same standards verified for Boyes Hot Springs). | (no change) | (no change) | https://permitsonoma.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Half Moon Bay | Incorporated coastal city in San Mateo County; own ADU regulations & coastal land-use considerations. | (no change) | (no change) | https://www.half-moon-bay.ca.us/ | 2026-12-12 |
+| Healdsburg | City of Healdsburg, Land Use Code §20.20.010: 1,200 sq. ft. max; 850 sq. ft. local impact-fee exemption confirmed; **completeness window fixed** per CA Gov. Code §66317 / AB 2221. | "The city decides completeness within 30 days and acts within 60 days of a complete application." | "Under state law, the city determines completeness within 15 business days and acts within 60 days of a complete application." | https://healdsburg.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Hercules | City of Hercules, Municipal Code §13-35.320: ministerial review, building permit, 30-day min. rental term. | (no change) | (no change) | https://www.ci.hercules.ca.us/ | 2026-12-12 |
+| Highlands – Baywood Park | Unincorporated San Mateo County; county handles ADU permits. | (no change) | (no change) | https://www.smcgov.org/ | 2026-12-12 |
+| Hillsborough | Incorporated town in San Mateo County; own ADU zoning and permit process. | (no change) | (no change) | https://www.hillsborough.net/ | 2026-12-12 |
+| Hood | Unincorporated Sacramento County; flood zone/levee/septic review. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Isleton | City of Isleton, Zoning Ordinance §405: ministerial building permit, no separate planning permit, flood elevation check; state impact-fee exemption <750 sq. ft. | (no change) | (no change) | https://www.cityofisleton.com/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Kensington | Unincorporated Contra Costa County (Ch. 82-24). | (no change) | (no change) | https://www.contracosta.ca.gov/ | 2026-12-12 |
+| Kentfield | **Wrong jurisdiction fixed**: `trusted` had copy-pasted Tiburon text. Kentfield is unincorporated Marin County (Development Code §22.32.120). | "Tiburon is an incorporated town in Marin County..." | "Kentfield is an unincorporated community in Marin County, so ADU applications are handled by Marin County under Development Code Section 22.32.120 rather than a city government..." | https://www.marincounty.gov/ | 2026-12-12 |
+| Kings Beach | Unincorporated Placer County inside Tahoe Basin: TRPA review + Placer County Code §17.56.200; impact fee exempt <750 sq. ft.; 60-day county review. | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.trpa.gov/ | 2026-12-12 |
+| Knights Landing | Unincorporated Yolo County, §8-2.506(b) (Ord. 1547) & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.yolocounty.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| La Riviera | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
 
 ## Non-rule issues flagged for review (not edited)
 
