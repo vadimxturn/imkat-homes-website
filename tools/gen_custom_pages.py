@@ -1,0 +1,343 @@
+"""Write redesigned page templates (content/custom/pages/<id>.html) from the ORIGINAL captured pages.
+
+Every heading, paragraph and checklist is taken from the original page's widgets, so the wording stays
+exactly as published; only the layout changes. tools/apply_custom_pages.py then swaps them in.
+Usage: python3 tools/gen_custom_pages.py <repo> <dir with the original captured page HTML> [page-id ...]
+"""
+import html as H
+import json, os, re, sys
+from bs4 import BeautifulSoup
+
+REPO, SRC = sys.argv[1], sys.argv[2]
+ONLY = set(sys.argv[3:])
+UP = "https://imkat-media.s3.amazonaws.com/wp-content/uploads/"
+OUT = os.path.join(REPO, "content", "custom", "pages")
+e = H.escape
+
+
+def txt(n):
+    return re.sub(r"\s+", " ", n.get_text(" ", strip=True)).strip() if n else ""
+
+
+class Page:
+    def __init__(self, pid):
+        self.pid = pid
+        self.s = BeautifulSoup(open(os.path.join(SRC, pid + ".html")).read(), "html.parser")
+
+    def sec(self, sid):
+        return self.s.find(attrs={"data-id": sid})
+
+    def widgets(self, sid):
+        """Top-level widgets of a section, in order: [{type, text, items, imgs, id}]"""
+        out = []
+        sec = self.sec(sid)
+        if not sec:
+            return out
+        for w in sec.select(".elementor-widget"):
+            if w.find_parent(class_="elementor-widget"):
+                continue
+            wt = w.get("data-widget_type", "").split(".")[0]
+            items = [txt(li) for li in w.select(".elementor-icon-list-item")] if wt == "icon-list" else []
+            out.append({"type": wt, "text": txt(w), "items": items, "id": w.get("data-id"),
+                        "imgs": [i.get("src") for i in w.find_all("img") if i.get("src")], "el": w})
+        return out
+
+    def head(self, sid):
+        """eyebrow (first short text before the heading), heading, lead (first text after it)"""
+        ws = self.widgets(sid)
+        eyebrow = title = lead = ""
+        for w in ws:
+            if not title and w["type"] == "text-editor" and len(w["text"]) < 60:
+                eyebrow = eyebrow or w["text"]
+            elif not title and w["type"] in ("heading", "theme-post-title"):
+                title = w["text"]
+            elif title and w["type"] == "text-editor" and not lead:
+                lead = w["text"]
+                break
+        return eyebrow, title, lead
+
+    def pairs(self, sid, skip_first_heading=True):
+        """(heading, text) pairs after the section heading: cards, steps, benefits"""
+        ws = self.widgets(sid)
+        out, seen_title, cur = [], not skip_first_heading, None
+        for w in ws:
+            if w["type"] in ("heading",):
+                if not seen_title:
+                    seen_title = True
+                    continue
+                cur = {"title": w["text"], "text": ""}
+                out.append(cur)
+            elif w["type"] == "text-editor" and cur is not None and not cur["text"]:
+                cur["text"] = w["text"]
+        return out
+
+    def first(self, sid, wtype, pick=lambda w: True):
+        for w in self.widgets(sid):
+            if w["type"] == wtype and pick(w):
+                return w
+        return None
+
+
+def checks(items, cls="imk-svc-checks"):
+    return f'<ul class="{cls}">' + "".join(f"<li>{e(x)}</li>" for x in items) + "</ul>"
+
+
+def label_list(items):
+    """'Label: description' items -> bold label + text"""
+    out = []
+    for x in items:
+        if ":" in x:
+            a, b = x.split(":", 1)
+            out.append(f"<li><strong>{e(a.strip())}</strong><span>{e(b.strip())}</span></li>")
+        else:
+            out.append(f"<li><strong>{e(x)}</strong></li>")
+    return '<ul class="imk-svc-benefits">' + "".join(out) + "</ul>"
+
+
+def head_html(eyebrow, title, lead, hid, align="center", extra=""):
+    cls = "imk-svc__head imk-svc__head--center" if align == "center" else "imk-svc__head"
+    return (f'<div class="{cls}">' + (f'<p class="imk-eyebrow">{e(eyebrow)}</p>' if eyebrow else "")
+            + f'<h2 class="imk-svc__title" id="{hid}">{e(title)}</h2>' + (f'<p class="imk-svc__text">{e(lead)}</p>' if lead else "") + extra + "</div>")
+
+
+ICO = {
+    "save": '<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',
+    "home": '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>',
+    "fast": '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    "fit": '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+    "card": '<path d="M3 10h18M5 6h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>',
+    "loop": '<path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/>',
+    "check": '<path d="M20 6 9 17l-5-5"/>',
+    "eye": '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',
+}
+
+
+def ico(name):
+    return f'<span class="imk-fin__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICO[name]}</svg></span>'
+
+
+def fin_section(eyebrow, title, lead, items, btn, hid):
+    names = ["card", "loop", "fast", "eye", "check"]
+    lis = []
+    for i, x in enumerate(items):
+        a, b = (x.split(":", 1) + [""])[:2] if ":" in x else (x, "")
+        lis.append(f"<li>{ico(names[i % len(names)])}<span><strong>{e(a.strip())}</strong>{e(b.strip())}</span></li>")
+    return f'''<section class="imk-svc-sec imk-svc-sec--cream" aria-labelledby="{hid}">
+<div class="imk-svc__inner imk-svc-split">
+<div class="imk-svc-split__copy">
+<p class="imk-eyebrow">{e(eyebrow)}</p>
+<h2 class="imk-svc__title" id="{hid}">{e(title)}</h2>
+<p class="imk-svc__text">{e(lead)}</p>
+<ul class="imk-fin__list imk-fin__list--white">{"".join(lis)}</ul>
+<a class="imk-svc__btn" href="/adu-finance/">{e(btn)} <span aria-hidden="true">→</span></a>
+</div>
+<div class="imk-fin__media imk-fin__media--phone">
+<img class="imk-fin__phone" src="/wp/img/adu-financing-phone.webp" srcset="/wp/img/adu-financing-phone-sm.webp 444w, /wp/img/adu-financing-phone.webp 887w" sizes="(max-width: 900px) 60vw, 360px" width="887" height="1774" alt="Phone showing an IMKAT financing estimate" loading="lazy">
+</div>
+</div>
+</section>'''
+
+
+def cta_section(eyebrow, title, text, btn, hid, img=UP + "2026/01/01062224/DSC00868-Edit-2.png", items=()):
+    return f'''<section class="imk-svc-cta" aria-labelledby="{hid}">
+<div class="imk-svc__inner">
+<div class="imk-svc-cta__box imk-svc-cta__box--img">
+<div>
+{f'<p class="imk-eyebrow">{e(eyebrow)}</p>' if eyebrow else ""}
+<h2 class="imk-svc-cta__title" id="{hid}">{e(title)}</h2>
+<p>{e(text)}</p>
+{checks(items, "imk-svc-checks imk-svc-checks--light") if items else ""}
+</div>
+<div class="imk-svc__ctas">
+<a class="imk-svc__btn imk-svc__btn--light" href="{{{{QUOTE}}}}">{e(btn)} <span aria-hidden="true">→</span></a>
+<a class="imk-svc__btn imk-svc__btn--outline-light" href="tel:+19167027802">(916) 702-7802</a>
+</div>
+<img class="imk-svc-cta__img" src="{img}" alt="" loading="lazy">
+</div>
+</div>
+</section>'''
+
+
+def projects_section(eyebrow, title, lead, hid, word=""):
+    return f'''<section class="imk-svc-sec" aria-labelledby="{hid}">
+<div class="imk-svc__inner">
+<div class="imk-svc__head imk-svc__head--row"><div><p class="imk-eyebrow">{e(eyebrow)}</p><h2 class="imk-svc__title" id="{hid}">{e(title)}</h2><p class="imk-svc__text">{e(lead)}</p></div><a class="imk-svc__btn imk-svc__btn--ghost" href="/adu-projects/">See All Projects</a></div>
+{{{{PROJECTS{":" + word if word else ""}}}}}
+</div>
+</section>'''
+
+
+def team_section(eyebrow, title, text, items, btn, hid, img, caption):
+    return f'''<section class="imk-svc-sec imk-city-team" aria-labelledby="{hid}">
+<div class="imk-svc__inner imk-city-team__grid">
+<figure class="imk-city-team__photo">
+<img src="{img}" alt="{e(caption)}" loading="lazy">
+<figcaption><span class="imk-svc__dot" aria-hidden="true"></span>{e(caption)}</figcaption>
+</figure>
+<div class="imk-city-team__copy">
+<p class="imk-eyebrow">{e(eyebrow)}</p>
+<h2 class="imk-svc__title" id="{hid}">{e(title)}</h2>
+<p class="imk-svc__text">{e(text)}</p>
+{label_list(items)}
+<div class="imk-svc__ctas">
+<a class="imk-svc__btn" href="{{{{QUOTE}}}}">{e(btn)} <span aria-hidden="true">→</span></a>
+<a class="imk-svc__btn imk-svc__btn--ghost" href="/about-us/">Meet the Team</a>
+</div>
+</div>
+</div>
+</section>'''
+
+
+def steps_section(eyebrow, title, lead, steps, imgs, hid, cream=True):
+    lis = "".join(
+        f'<li><img src="{imgs[i % len(imgs)]}" alt="" loading="lazy"><div><span class="imk-steps7__n">{i + 1:02d}</span><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></div></li>'
+        for i, s in enumerate(steps))
+    return f'''<section class="imk-svc-sec{' imk-svc-sec--cream' if cream else ''}" aria-labelledby="{hid}">
+<div class="imk-svc__inner">
+{head_html(eyebrow, title, lead, hid)}
+<ol class="imk-steps7 imk-steps7--{len(steps)}">{lis}</ol>
+</div>
+</section>'''
+
+
+def photo_cards(cards, imgs, cream=False):
+    lis = "".join(
+        f'<li><img class="imk-svc-grid__img" src="{imgs[i % len(imgs)]}" alt="{e(c["title"])}" loading="lazy"><div class="imk-svc-grid__body"><h3>{e(c["title"])}</h3><p>{e(c["text"])}</p></div></li>'
+        for i, c in enumerate(cards))
+    return f'<ul class="imk-svc-grid{" imk-svc-grid--cream" if cream else ""} imk-svc-grid--photo">{lis}</ul>'
+
+
+def dedupe(items, key=lambda x: x["title"]):
+    seen, out = set(), []
+    for x in items:
+        if key(x) not in seen:
+            seen.add(key(x))
+            out.append(x)
+    return out
+
+
+def write(pid, body):
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, pid + ".html"), "w").write(body.strip() + "\n")
+    print("wrote", pid)
+
+
+# ---------------------------------------------------------------- Detached / Attached ADU (same layout)
+def service_addition(pid, kind, imgs):
+    p = Page(pid)
+    hero = p.widgets("3f2e774")
+    eyebrow = next(w["text"] for w in hero if w["type"] == "text-editor")
+    h1 = next((w["text"] for w in hero if w["type"] == "heading"), None) or next(
+        w["text"] for w in hero if w["type"] == "text-editor" and len(w["text"]) < 90 and w["text"] != w["text"].upper())
+    lead = next(w["text"] for w in hero if w["type"] == "text-editor" and len(w["text"]) > 60)
+    hero_checks = next(w["items"] for w in hero if w["type"] == "icon-list" and len(w["items"]) >= 4)
+    btn = next(w["text"] for w in hero if w["type"] == "button")
+
+    t_eb, t_h, t_lead = p.head("6a94445")
+    types = p.pairs("6a94445")
+    b_eb, b_h, b_lead = p.head("97a1a80")
+    ben = p.pairs("97a1a80")
+    statement = ben.pop()["title"] if ben and not ben[-1]["text"] else ""
+    s_eb, s_h, s_lead = p.head("19136b9")
+    steps = dedupe(p.pairs("19136b9"))
+    step_imgs = list(dict.fromkeys(i for w in p.widgets("19136b9") for i in w["imgs"]))
+    order = ["consult", "design", "construct", "final"]
+    steps.sort(key=lambda s: next((i for i, k in enumerate(order) if k in s["title"].lower()), 9))
+    tr_eb, tr_h, tr_text = p.head("4903f24")
+    tr_items = p.first("4903f24", "icon-list")["items"]
+    tr_btn = p.first("4903f24", "button")["text"]
+    f_eb, f_h, f_lead = p.head("4bbb71f")
+    f_items = p.first("4bbb71f", "icon-list")["items"]
+    f_btn = p.first("4bbb71f", "button")["text"]
+    m_eb, m_h, m_lead = p.head("5e97c90")
+    models_id = p.first("5e97c90", "shortcode")["id"]
+    c = p.widgets("473bf90")
+    ctas = [(c[i]["text"], c[i + 1]["text"], c[i + 2]["text"]) for i in range(0, len(c) - 2) if c[i]["type"] == "heading"]
+    cta = next((x for x in ctas if kind.lower() in x[0].lower()), ctas[0])
+    pr_eb, pr_h, pr_lead = p.head("996006b")
+
+    benefit_icons = ["save", "home", "fast", "fit"]
+    ben_lis = "".join(f'<li>{ico(benefit_icons[i % 4])}<span><strong>{e(b["title"])}</strong>{e(b["text"])}</span></li>' for i, b in enumerate(ben))
+    body = f'''<section class="imk-svc-hero" aria-labelledby="pg-title">
+<div class="imk-svc__inner imk-svc-hero__inner">
+<div class="imk-svc-hero__copy">
+<p class="imk-eyebrow">{e(eyebrow)}</p>
+<h1 class="imk-svc-hero__title" id="pg-title">{e(h1)}</h1>
+<p class="imk-svc-hero__text">{e(lead)}</p>
+<div class="imk-svc__ctas">
+<a class="imk-svc__btn" href="{{{{QUOTE}}}}">{e(btn)} <span aria-hidden="true">→</span></a>
+<a class="imk-svc__btn imk-svc__btn--ghost" href="/adu-projects/">View Our Projects</a>
+</div>
+{checks(hero_checks, "imk-svc-checks imk-svc-checks--hero")}
+<p class="imk-svc-hero__rating"><strong>4.9★</strong> Google · 100+ reviews · Trusted by 200+ homeowners</p>
+</div>
+<div class="imk-svc-hero__media">
+<img src="{imgs['hero']}" alt="{e(kind)} built by IMKAT Homes in Sacramento" fetchpriority="high">
+<div class="imk-svc-hero__chip"><span class="imk-svc__dot" aria-hidden="true"></span>Design, permits &amp; construction in-house</div>
+</div>
+</div>
+</section>
+
+<section class="imk-svc-sec" aria-labelledby="sec-types">
+<div class="imk-svc__inner">
+{head_html(t_eb, t_h, t_lead, "sec-types")}
+{photo_cards(types, imgs['types'])}
+</div>
+</section>
+
+<section class="imk-svc-sec imk-svc-sec--cream" aria-labelledby="sec-why">
+<div class="imk-svc__inner imk-svc-split imk-svc-split--top">
+<div class="imk-svc-split__copy">
+<p class="imk-eyebrow">{e(b_eb)}</p>
+<h2 class="imk-svc__title" id="sec-why">{e(b_h)}</h2>
+<p class="imk-svc__text">{e(b_lead)}</p>
+<ul class="imk-fin__list imk-fin__list--white">{ben_lis}</ul>
+{f'<p class="imk-svc-quote">{e(statement)}</p>' if statement else ""}
+</div>
+<div class="imk-svc-duo">
+<img src="{imgs['why'][0]}" alt="" loading="lazy">
+<img src="{imgs['why'][1]}" alt="" loading="lazy">
+</div>
+</div>
+</section>
+
+{steps_section(s_eb, s_h, s_lead, steps, step_imgs, "sec-steps", cream=False)}
+
+{team_section(tr_eb, tr_h, tr_text, tr_items, tr_btn, "sec-trust", imgs['trust'], "Our in-house team: design, permits & construction")}
+
+<section class="imk-svc-sec imk-svc-sec--cream" aria-labelledby="sec-models">
+<div class="imk-svc__inner">
+{head_html(m_eb, m_h, m_lead, "sec-models", extra='<a class="imk-svc__btn imk-svc__btn--ghost" href="/adu-models/">See All Models</a>')}
+{{{{HTML:[data-id="{models_id}"]}}}}
+</div>
+</section>
+
+{{{{REVIEWS}}}}
+
+{fin_section(f_eb, f_h, f_lead, f_items, f_btn, "sec-fin")}
+
+{projects_section(pr_eb, pr_h, pr_lead, "sec-proj")}
+
+{{{{FAQ}}}}
+
+{cta_section("", cta[0], cta[1], cta[2], "sec-cta")}
+'''
+    write(pid, body)
+
+
+PAGES = {
+    "detached-adu": lambda: service_addition("detached-adu", "Detached ADU", {
+        "hero": UP + "2026/06/09085607/Triff-Ct-optimized-1.webp",
+        "types": [UP + "2026/01/05075737/Types-of-ADU-01-1.webp", UP + "2026/01/05075737/Types-of-ADU-02-1.webp", UP + "2026/01/05075736/Types-of-ADU-03-1.webp"],
+        "why": [UP + "2026/01/05075742/bentogrid-01.webp", UP + "2026/01/05075742/bentogrid-03.webp"],
+        "trust": UP + "2026/06/09100551/105-Triff-Ct-IMKAT-Marketing-scaled-opt.webp"}),
+    "attached-adu": lambda: service_addition("attached-adu", "Attached ADU", {
+        "hero": UP + "2026/01/05075620/Hero-BG.webp",
+        "types": [UP + "2025/12/05075745/Types-of-ADU-01.webp", UP + "2026/01/05075744/Types-of-ADU-02.webp", UP + "2026/01/05075743/Types-of-ADU-03.webp"],
+        "why": [UP + "2026/01/05075742/bentogrid-01.webp", UP + "2026/01/05075741/bentogrid-04.webp"],
+        "trust": UP + "2026/01/05075740/3D-10.webp"}),
+}
+
+for pid, fn in PAGES.items():
+    if not ONLY or pid in ONLY:
+        fn()
