@@ -339,6 +339,104 @@ PAGES = {
         "trust": UP + "2026/01/05075740/3D-10.webp"}),
 }
 
+
+# ---------------------------------------------------------------- About Us
+def about():
+    p = Page("about-us")
+    stat_h = p.first("802b7da", "heading")["text"]
+    stat_t = p.first("802b7da", "text-editor")["text"]
+    ab_h = p.first("c74d096", "heading")["text"]
+    ab_t = [w["text"] for w in p.widgets("c74d096") if w["type"] == "text-editor"]
+    t_eb, t_h, t_lead = p.head("010c855")
+    ws = p.widgets("010c855")
+    people = []
+    for i, w in enumerate(ws):
+        if w["type"] == "image" and w["imgs"] and i + 2 < len(ws) and ws[i + 1]["type"] == "text-editor":
+            people.append({"img": w["imgs"][0], "name": ws[i + 1]["text"], "role": ws[i + 2]["text"]})
+    people = dedupe(people, key=lambda x: x["name"])
+    sec = p.sec("874c199")
+    j_imgs = [i.get("src") for i in sec.find_all("img") if i.get("src", "").endswith(".svg")] or [i.get("src") for i in sec.find_all("img")]
+    j_lead = txt(sec.find("p"))
+    c = p.widgets("97a4e2f")
+    c_eb = c[0]["text"]; c_tag = c[1]["text"]
+    c_h = next(w["text"] for w in c if w["type"] == "heading")
+    c_t = next(w["text"] for w in c if w["type"] == "text-editor" and len(w["text"]) > 60)
+    insta = "https://www.instagram.com/imkat.homes/"
+    team = "".join(f'<li><img src="{x["img"]}" alt="{e(x["name"])}" loading="lazy"><div><h3>{e(x["name"])}</h3><p>{e(x["role"].title() if x["role"].islower() else x["role"])}</p></div></li>' for x in people)
+    journey = "".join(f'<li><img src="{u}" alt="IMKAT milestone {i + 1}" loading="lazy"></li>' for i, u in enumerate(j_imgs))
+    body = f'''<section class="imk-about-hero" aria-labelledby="pg-title">
+<img class="imk-about-hero__img" src="{TEAM}" alt="The IMKAT Homes team in Sacramento" fetchpriority="high">
+<div class="imk-svc__inner imk-about-hero__inner">
+<p class="imk-eyebrow">Building in Sacramento since 2016</p>
+<h1 class="imk-about-hero__title" id="pg-title">{e(ab_h)}</h1>
+<p class="imk-about-hero__text">{e(stat_t)}</p>
+<div class="imk-svc__ctas">
+<a class="imk-svc__btn imk-svc__btn--light" href="{{{{QUOTE}}}}">Book a Free Consultation <span aria-hidden="true">→</span></a>
+<a class="imk-svc__btn imk-svc__btn--outline-light" href="/adu-projects/">See Our Projects</a>
+</div>
+</div>
+</section>
+
+<section class="imk-svc-sec" aria-labelledby="sec-story">
+<div class="imk-svc__inner imk-svc-split">
+<div class="imk-svc-split__copy">
+<p class="imk-eyebrow">Our Story</p>
+<h2 class="imk-svc__title" id="sec-story">{e(stat_h)}</h2>
+{"".join(f'<p class="imk-svc__text">{e(t)}</p>' for t in ab_t)}
+</div>
+<div class="imk-svc-split__media">
+<img src="{UP}2026/01/01061928/Katrenyaks-4-scaled.jpg" alt="The Katrenyak brothers, founders of IMKAT Homes" loading="lazy">
+</div>
+</div>
+</section>
+
+{{{{HTML:[data-id="66b6d865"]}}}}
+
+{{{{HTML:[data-id="1a7b5d14"]}}}}
+
+<section class="imk-svc-sec imk-svc-sec--cream" aria-labelledby="sec-team">
+<div class="imk-svc__inner">
+{head_html("Our Team", t_h, t_lead, "sec-team")}
+<ul class="imk-people">{team}</ul>
+</div>
+</section>
+
+<section class="imk-svc-sec" aria-labelledby="sec-journey">
+<div class="imk-svc__inner">
+{head_html("The IMKAT Story", "Our Journey So Far", j_lead, "sec-journey")}
+<ol class="imk-journey">{journey}</ol>
+</div>
+</section>
+
+{{{{REVIEWS}}}}
+
+{projects_section("Our Work", "Recently Completed ADUs Designed for Independent Living", "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.", "sec-proj")}
+
+{{{{FAQ}}}}
+
+<section class="imk-svc-cta" aria-labelledby="sec-cta">
+<div class="imk-svc__inner">
+<div class="imk-svc-cta__box imk-svc-cta__box--img">
+<div>
+<p class="imk-eyebrow">{e(c_eb)} · {e(c_tag)}</p>
+<h2 class="imk-svc-cta__title" id="sec-cta">{e(c_h)}</h2>
+<p>{e(c_t)}</p>
+<p class="imk-about-count"><strong>250+</strong> ADUs designed &amp; built</p>
+</div>
+<div class="imk-svc__ctas">
+<a class="imk-svc__btn imk-svc__btn--light" href="{insta}" target="_blank" rel="noopener">Follow Us on Instagram <span aria-hidden="true">→</span></a>
+<a class="imk-svc__btn imk-svc__btn--outline-light" href="{{{{QUOTE}}}}">Get a Free Estimate</a>
+</div>
+<img class="imk-svc-cta__img" src="{UP}2026/01/01062224/DSC00868-Edit-2.png" alt="" loading="lazy">
+</div>
+</div>
+</section>
+'''
+    write("about-us", body)
+
+
+PAGES["about-us"] = about
+
 for pid, fn in PAGES.items():
     if not ONLY or pid in ONLY:
         fn()
