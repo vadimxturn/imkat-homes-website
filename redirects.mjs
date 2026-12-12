@@ -40,25 +40,48 @@ const attachments = [
   ...both('/:photo(grass-instead-of-dirt-image-mar-10-2026-1-2|chatgpt-image-feb-28-2026-zoom-out-request-1-2|fairway-dji-0377-1-scaled)/', '/adu-projects/', true),
 ];
 
-// The live WordPress has separate office sites at /sacramento/ and /bay-area/ that mirror this one.
-// Pages with a match here redirect for good. Cities without a page go to the city list for now (307),
-// and start pointing at their own page as soon as one is added to content/wp/pages.json or content/extra/cities.json.
+// The live WordPress has separate office sites at /sacramento/, /walnut-creek/, /san-jose/ and /bay-area/.
+// Local pages listed in content/local/*.json are served directly; everything else redirects to the main site.
+// Cities without a page go to the city list for now (307), and start pointing at their own page as soon as
+// one is added to content/wp/pages.json or content/extra/cities.json.
 const pathsIn = (file) => Object.keys(JSON.parse(fs.readFileSync(new URL(file, import.meta.url), 'utf8')));
+const localBuilt = (site) => {
+  const file = new URL(`./content/local/${site}.json`, import.meta.url);
+  if (!fs.existsSync(file)) return [];
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  return Object.keys(data.pages || {})
+    .map((p) => p.replace(new RegExp(`^/${site}/`), '').replace(/\/$/, ''))
+    .filter(Boolean);
+};
+const localCatchAll = (site) => {
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const built = [...new Set(localBuilt(site).flatMap((s) => [s, encodeURI(s)]))].map(esc);
+  if (!built.length) return { source: `/${site}/:path+/`, destination: '/:path+/', permanent: false };
+  return { source: `/${site}/:path((?!(?:${built.join('|')})/?$).+)/`, destination: '/:path/', permanent: false };
+};
 const cityPages = [...pathsIn('./content/wp/pages.json'), ...pathsIn('./content/extra/cities.json')]
   .map((p) => p.match(/^\/cities\/([^/]+)\/$/)?.[1])
   .filter(Boolean);
 // Next.js allows 4096 characters per rule, so the cities are split into groups
 const cityGroups = Array.from({ length: Math.ceil(cityPages.length / 60) }, (_, i) => cityPages.slice(i * 60, (i + 1) * 60).join('|'));
 const office = '/:office(sacramento|bay-area)';
+const newOffice = '/:office(walnut-creek|san-jose)';
 const officeSites = [
-  { source: '/sacramento/', destination: '/', permanent: true },
   { source: '/bay-area/', destination: '/adu-builder-bay-area/', permanent: true },
   { source: `${office}/city/`, destination: '/cities/', permanent: true },
+  { source: `${newOffice}/city/`, destination: '/cities/', permanent: false },
   { source: `${office}/cities/:city(fremont|rocklin)-adu-builder/`, destination: '/cities/:city/', permanent: true },
+  { source: `${newOffice}/cities/:city(fremont|rocklin)-adu-builder/`, destination: '/cities/:city/', permanent: false },
   ...cityGroups.map((group) => ({ source: `${office}/cities/:city(${group})/`, destination: '/cities/:city/', permanent: true })),
+  ...cityGroups.map((group) => ({ source: `${newOffice}/cities/:city(${group})/`, destination: '/cities/:city/', permanent: false })),
   { source: `${office}/cities/:city/`, destination: '/cities/', permanent: false },
+  { source: `${newOffice}/cities/:city/`, destination: '/cities/', permanent: false },
   { source: `${office}/category/:slug/`, destination: '/blog/', permanent: false },
-  { source: `${office}/:path+/`, destination: '/:path+/', permanent: true },
+  { source: `${newOffice}/category/:slug/`, destination: '/blog/', permanent: false },
+  { source: '/bay-area/:path+/', destination: '/:path+/', permanent: true },
+  localCatchAll('sacramento'),
+  localCatchAll('walnut-creek'),
+  localCatchAll('san-jose'),
 ];
 
 export const legacyRedirects = [...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];

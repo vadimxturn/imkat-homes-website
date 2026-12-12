@@ -1,0 +1,588 @@
+{
+  "site": "sacramento",
+  "name": "Sacramento",
+  "phone": "(916) 702-7802",
+  "tel": "9167027802",
+  "county": "Sacramento",
+  "areaServed": [
+    "Sacramento, CA",
+    "Sacramento County, CA",
+    "Placer County, CA",
+    "Yolo County, CA",
+    "El Dorado County, CA"
+  ],
+  "address": {
+    "streetAddress": "1300 National Dr #120",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "postalCode": "95834",
+    "addressCountry": "US"
+  },
+  "pages": {
+    "/sacramento/": {
+      "mainPath": "/",
+      "title": "Custom ADU Builder in Sacramento | IMKAT Homes",
+      "description": "IMKAT builds custom ADUs in Sacramento, handling design, permits and construction start to finish. Add rental income or space for family. Free estimate.",
+      "canonical": "/sacramento/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Trusted by Homeowners": "Trusted by Homeowners in Greater Sacramento",
+        "Building custom ADUs across Sacramento and the Bay Area": "Custom ADU Builder in Sacramento",
+        "A Full Service ADU Builder in Sacramento and Bay Area Giving Homeowners a Clear, Simple Path to Building an ADU": "A full-service ADU builder in Sacramento giving homeowners a clear, simple path to designing, permitting, and building a backyard accessory dwelling unit.",
+        "100+ Reviews": "68 Reviews",
+        "Expand your home with a connected custom ADU addition that blends perfectly with your main house.": "Expand your existing home with a connected custom addition that blends seamlessly with your main house structure and roofline.",
+        "Standalone backyard ADUs offering privacy, flexibility, and full living comfort ideal for rentals or family.": "Standalone backyard homes offering maximum privacy, flexibility, and full living comfort, ideal for rental income or extended family.",
+        "Turn your existing garage into a turnkey livable ADU perfect for guests, tenants, or a home office.": "Transform your underutilized garage into a turnkey, code-compliant livable unit perfect for guests, tenants, or a home office.",
+        "IMKAT builds premium ADUs designed to match your lifestyle and property. Whether you’re adding a rental unit, creating a guest house, or planning a quiet workspace, we make it easy with modern design, clear communication, and a process built on trust. From your first call to the day you move in, we handle it all.": "IMKAT builds premium ADUs designed to match your lifestyle and property dimensions. Whether you are adding a rental income unit, creating a guest house, or planning a quiet workspace, we make it easy with modern architectural design, clear weekly communication, and a process built entirely on trust. From your first call to the day you move in, our in-house team handles it all.",
+        "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.": "With hundreds of successful ADU projects completed, we are proud to be one of the most trusted ADU builders across Sacramento and Northern California. See what real homeowners say about working with our team.",
+        "One backyard.": "The Benefits of",
+        "Six ways it pays off.": "Keeping It Local",
+        "An ADU can be an income source, a retirement plan or room for family, all without moving.": "Discover how an ADU can transform your Sacramento property into a reliable income source, retirement plan, or modern family space without relocating.",
+        "Rent your ADU long-term and let your backyard help pay the mortgage.": "Earn up to $2,500+/month in rental income from your Sacramento backyard.",
+        "IMKAT handles design, permits and construction, start to finish.": "IMKAT handles architectural design, city permits, and construction start to finish.",
+        "Downsize without leaving the property you love, and rent the main house.": "Downsize gracefully with an accessible, low-maintenance single-level ADU.",
+        "Walk through a finished ADU before you build yours.": "Join Our Open House in Sacramento",
+        "See IMKAT craftsmanship up close. Tour real, completed ADUs, meet our design team, and get straight answers on design, pricing, and permits.": "See the quality of IMKAT craftsmanship up close. Walk through real completed ADUs, meet our design experts, and get a firsthand look at how your dream unit can come to life.",
+        "From Sacramento to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Sacramento neighborhoods to surrounding communities, every IMKAT project reflects superior craftsmanship, absolute trust, and long-term equity.",
+        "We start with a free consultation to understand your goals, property layout, and budget. Whether you're planning a rental unit or space for family, we'll walk you through the possibilities and local ADU requirements.": "We start with a free consultation to understand your goals, property layout, and budget. Whether you are planning a rental unit or space for family, we walk you through the possibilities and Sacramento municipal requirements.",
+        "Discover strategies, inspiration, and practical guidance for ADUs, remodeling, and property investment.": "Discover strategies, inspiration, and practical guidance for ADUs, home remodeling, and property investment in Sacramento."
+      },
+      "offer": {
+        "eyebrow": "Limited-Time Offer",
+        "title": "Get $5,000 Off Your Custom ADU When You Build With IMKAT.",
+        "text": "We are offering Sacramento homeowners a limited-time $5,000 discount on all IMKAT ADU models. Pick your layout, finishes, and architectural details with our design experts, and we will handle the municipal permits, construction, and turnkey delivery.",
+        "cta": "Claim Your Discount"
+      },
+      "areasHead": {
+        "title": "Areas We Serve Across the Sacramento Region",
+        "text": "We build custom ADUs across Sacramento and surrounding counties. Click your city to learn more about local zoning rules:"
+      },
+      "cities": [
+        {
+          "name": "Antelope",
+          "href": "/cities/antelope-adu-builder/"
+        },
+        {
+          "name": "Arden Arcade",
+          "href": "/cities/arden-arcade-adu-builder/"
+        },
+        {
+          "name": "Auburn",
+          "href": "/cities/auburn-adu-builder/"
+        },
+        {
+          "name": "Cameron Park",
+          "href": "/cities/cameron-park-adu-builder/"
+        },
+        {
+          "name": "Carmichael",
+          "href": "/cities/carmichael-adu-builder/"
+        },
+        {
+          "name": "Citrus Heights",
+          "href": "/cities/citrus-heights-adu-builder/"
+        },
+        {
+          "name": "Clarksburg",
+          "href": "/cities/clarksburg-adu-builder/"
+        },
+        {
+          "name": "Colfax",
+          "href": "/cities/colfax/"
+        },
+        {
+          "name": "Courtland",
+          "href": "/cities/courtland-adu-builder/"
+        },
+        {
+          "name": "Davis",
+          "href": "/cities/davis-adu-builder/"
+        },
+        {
+          "name": "Diamond Springs",
+          "href": "/cities/diamond-springs-adu-builder/"
+        },
+        {
+          "name": "El Dorado",
+          "href": "/cities/el-dorado-adu-builder/"
+        },
+        {
+          "name": "El Dorado Hills",
+          "href": "/cities/el-dorado-hills-adu-builder/"
+        },
+        {
+          "name": "Elk Grove",
+          "href": "/cities/elk-grove-adu-builder/"
+        },
+        {
+          "name": "Elverta",
+          "href": "/cities/elverta-adu-builder/"
+        },
+        {
+          "name": "Esparto",
+          "href": "/cities/esparto-adu-builder/"
+        },
+        {
+          "name": "Fair Oaks",
+          "href": "/cities/fair-oaks-adu-builder/"
+        },
+        {
+          "name": "Florin",
+          "href": "/cities/florin-adu-builder/"
+        },
+        {
+          "name": "Folsom",
+          "href": "/cities/folsom-adu-builder/"
+        },
+        {
+          "name": "Foothill Farms",
+          "href": "/cities/foothill-farms-adu-builder/"
+        },
+        {
+          "name": "Foresthill",
+          "href": "/cities/foresthill-adu-builder/"
+        },
+        {
+          "name": "Freeport",
+          "href": "/cities/freeport-adu-builder/"
+        },
+        {
+          "name": "Galt",
+          "href": "/cities/galt-adu-builder/"
+        },
+        {
+          "name": "Georgetown",
+          "href": "/cities/georgetown-adu-builder/"
+        },
+        {
+          "name": "Gold River",
+          "href": "/cities/gold-river-adu-builder/"
+        },
+        {
+          "name": "Granite Bay",
+          "href": "/cities/granite-bay-adu-builder/"
+        },
+        {
+          "name": "Hood",
+          "href": "/cities/hood-adu-builder/"
+        },
+        {
+          "name": "Isleton",
+          "href": "/cities/isleton-adu-builder/"
+        },
+        {
+          "name": "Kings Beach",
+          "href": "/cities/kings-beach-adu-builder/"
+        },
+        {
+          "name": "Knights Landing",
+          "href": "/cities/knights-landing-adu-builder/"
+        },
+        {
+          "name": "La Riviera",
+          "href": "/cities/la-riviera-adu-builder/"
+        },
+        {
+          "name": "Lincoln",
+          "href": "/cities/lincoln-adu-builder/"
+        },
+        {
+          "name": "Linda",
+          "href": "/cities/linda-adu-builder/"
+        },
+        {
+          "name": "Live Oak",
+          "href": "/cities/live-oak-adu-builder/"
+        },
+        {
+          "name": "Loomis",
+          "href": "/cities/loomis-adu-builder/"
+        },
+        {
+          "name": "Marysville",
+          "href": "/cities/marysville-adu-builder/"
+        },
+        {
+          "name": "McClellan Park",
+          "href": "/cities/mcclellan-park-adu-builder/"
+        },
+        {
+          "name": "Meadow Vista",
+          "href": "/cities/meadow-vista-adu-builder/"
+        },
+        {
+          "name": "Newcastle",
+          "href": "/cities/newcastle-adu-builder/"
+        },
+        {
+          "name": "North Auburn",
+          "href": "/cities/north-auburn-adu-builder/"
+        },
+        {
+          "name": "North Highlands",
+          "href": "/cities/north-highlands-adu-builder/"
+        },
+        {
+          "name": "Olivehurst",
+          "href": "/cities/olivehurst-adu-builder/"
+        },
+        {
+          "name": "Olympic Valley",
+          "href": "/cities/olympic-valley-adu-builder/"
+        },
+        {
+          "name": "Orangevale",
+          "href": "/cities/orangevale-adu-builder/"
+        },
+        {
+          "name": "Parkway",
+          "href": null
+        },
+        {
+          "name": "Penryn",
+          "href": "/cities/penryn-adu-builder/"
+        },
+        {
+          "name": "Placerville",
+          "href": "/cities/placerville-adu-builder/"
+        },
+        {
+          "name": "Plumas Lake",
+          "href": "/cities/plumas-lake-adu-builder/"
+        },
+        {
+          "name": "Pollock Pines",
+          "href": "/cities/pollock-pines-adu-builder/"
+        },
+        {
+          "name": "Rancho Cordova",
+          "href": "/cities/rancho-cordova-adu-builder/"
+        },
+        {
+          "name": "Rescue",
+          "href": "/cities/rescue-adu-builder/"
+        },
+        {
+          "name": "Rio Linda",
+          "href": "/cities/rio-linda-adu-builder/"
+        },
+        {
+          "name": "Rio Oso",
+          "href": "/cities/rio-oso-adu-builder/"
+        },
+        {
+          "name": "Rocklin",
+          "href": "/cities/rocklin/"
+        },
+        {
+          "name": "Rosemont",
+          "href": "/cities/rosemont-adu-builder/"
+        },
+        {
+          "name": "Roseville",
+          "href": "/cities/roseville-adu-builder/"
+        },
+        {
+          "name": "Sacramento",
+          "href": "/cities/sacramento-adu-builder/"
+        },
+        {
+          "name": "Shingle Springs",
+          "href": "/cities/shingle-springs-adu-builder/"
+        },
+        {
+          "name": "South Lake Tahoe",
+          "href": "/cities/south-lake-tahoe-adu-builder/"
+        },
+        {
+          "name": "Sutter",
+          "href": "/cities/sutter-adu-builder/"
+        },
+        {
+          "name": "Tahoe City",
+          "href": "/cities/tahoe-city-adu-builder/"
+        },
+        {
+          "name": "Vineyard",
+          "href": "/cities/vineyard-adu-builder/"
+        },
+        {
+          "name": "Walnut Grove",
+          "href": "/cities/walnut-grove-adu-builder/"
+        },
+        {
+          "name": "West Plainfield",
+          "href": "/cities/west-plainfield-adu-builder/"
+        },
+        {
+          "name": "West Sacramento",
+          "href": "/cities/west-sacramento-adu-builder/"
+        },
+        {
+          "name": "Wheatland",
+          "href": "/cities/wheatland-adu-builder/"
+        },
+        {
+          "name": "Wilton",
+          "href": "/cities/wilton-adu-builder/"
+        },
+        {
+          "name": "Winters",
+          "href": "/cities/winters-adu-builder/"
+        },
+        {
+          "name": "Woodland",
+          "href": "/cities/woodland-adu-builder/"
+        },
+        {
+          "name": "Yuba City",
+          "href": "/cities/yuba-city-adu-builder/"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs in Sacramento",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you are just starting or ready to build, these answers cover it all."
+      },
+      "faq": [
+        {
+          "q": "What are the benefits of building an ADU in Sacramento?",
+          "a": "<p>ADUs offer several advantages tailored to Sacramento homeowners:</p><ul><li><p><b>Affordable Housing:</b> Provide independent, cost-effective housing options on your existing residential lot.</p></li><li><p><b>Additional Income:</b> Generate consistent monthly rental cash flow by leasing your ADU in high-demand Sacramento neighborhoods.</p></li><li><p><b>Family Flexibility:</b> Keep aging parents or adult children close by while maintaining complete privacy under one roof.</p></li><li><p><b>Efficient Use of Space:</b> Turn underutilized backyard space into permanent property value, utility, and long-term equity.</p></li></ul>"
+        },
+        {
+          "q": "Do ADUs require separate utility connections in Sacramento?",
+          "a": "<p>ADUs can share existing utility lines with your main home or use sub-meters. Depending on your parcel, water and sewer providers (such as the City of Sacramento Department of Utilities or local county districts) have specific connection guidelines. Our team coordinates directly with <b>SMUD</b> or <b>PG&amp;E</b> to assess your electrical panel and determine if an upgrade is needed to support your new ADU.</p>"
+        },
+        {
+          "q": "How much does it cost to build an ADU in Sacramento?",
+          "a": "<p>Turnkey ADU construction costs in the Sacramento region typically range from <b>$150,000 to $300,000+</b>, depending on floor plan size, site prep, and interior finish selections. Garage conversions are generally the most affordable option, while new detached backyard homes represent a larger investment.<i>Note: Project estimates cover architectural design, engineering, and structural construction. </i></p><p> </p><p><i>Utility hookups and municipal permits are quoted separately as fees vary by specific property jurisdiction.</i></p>"
+        },
+        {
+          "q": "What permits are required to build an ADU in Sacramento?",
+          "a": "<p><span class=\"citation-187\">Building an ADU requires structural building, zoning, and utility permits through either the </span><b class=\"\"><span class=\"citation-187\">City of Sacramento Community Development Department</span></b><span class=\"citation-187\"> or the </span><b class=\"\"><span class=\"citation-187\">Sacramento County Building Division</span></b><span class=\"citation-187 citation-end-187\"> (via the Accela Citizen Access portal).</span> <span class=\"citation-186\">While standard municipal plan-check timelines vary, state law mandates that complete, qualifying ADU applications are reviewed and acted upon within </span><b class=\"\"><span class=\"citation-186\">60 days</span></b><span class=\"citation-186 citation-end-186\">.</span><span class=\"\"> IMKAT manages this entire approval process on your behalf.</span></p>"
+        },
+        {
+          "q": "Can I rent out my Sacramento ADU?",
+          "a": "<p>Yes! Detached and attached ADUs can be leased out for long-term residential rentals (leases of 30 days or more). Please note that the City of Sacramento enforces separate permit and operating rules for short-term vacation rentals (such as Airbnb), making long-term leasing the most straightforward path for passive rental income.</p>"
+        },
+        {
+          "q": "What are the size limits for ADUs in Sacramento?",
+          "a": "<ul><li><p><b>Detached ADUs:</b> Up to <b>1,200 sq ft</b>.</p></li><li><p><b>Attached ADUs:</b> Up to <b>50% of the primary home’s size</b> (or 800 sq ft, whichever is larger).</p></li><li><p><b>Junior ADUs (JADUs):</b> Maximum <b>500 sq ft</b>.</p></li></ul><p><i class=\"\"><span class=\"citation-185\">Note: Specific height restrictions (typically 16 to 25 feet) and rear/side setbacks (often 4 feet) apply based on your specific Sacramento zoning district.</span></i></p>"
+        },
+        {
+          "q": "Can I sell my Sacramento ADU separately from my main home?",
+          "a": "<p>Generally, <b>no</b>. An ADU is legally bound to the primary residential parcel and cannot be sold as an independent real estate property. However, under California’s <b>SB 9 law</b>, certain single-family lots in urbanized Sacramento areas may qualify for lot splits that alter property configurations. Consult our team or local planning officials for parcel-specific guidance.</p>"
+        },
+        {
+          "q": "How do ADUs impact property taxes in Sacramento County?",
+          "a": "<p>Under California Proposition 13, building an ADU triggers a supplemental tax assessment <b>only on the newly constructed value of the ADU</b>, meaning your primary home&#8217;s existing tax base remains fully protected. The added tax hike is typically proportional to the new build&#8217;s assessed value. Consult the Sacramento County Assessor’s Office for exact parcel computations.</p>"
+        },
+        {
+          "q": "Do you provide ADU financing assistance?",
+          "a": "<p>Yes! We partner with specialized lenders like <a href=\"https://www.renofi.com/\" target=\"_blank\" rel=\"noopener\"><b>RenoFi</b></a> to offer flexible financing solutions tailored for Sacramento homeowners, allowing you to borrow against your home equity without stressing your monthly household budget.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p>"
+        }
+      ]
+    },
+    "/sacramento/about-us/": {
+      "mainPath": "/about-us/",
+      "title": "About IMKAT Homes | Sacramento ADU Builders",
+      "description": "Meet IMKAT Homes, Sacramento's trusted ADU builder. We deliver 250+ custom backyard homes with in-house design, permits, and construction.",
+      "canonical": "/sacramento/about-us/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Ruvim Yakimyuk": "Ruvim Yakimiyuk",
+        "Recently Completed ADUs Designed for Independent Living": "Recently Completed Sacramento ADUs",
+        "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.": "Recently Completed Sacramento ADUs",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "Office ADU",
+        "Davis CA": "Roseville CA"
+      },
+      "faq": [
+        {
+          "q": "When did Imkat homes start?",
+          "a": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento. By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p>"
+        },
+        {
+          "q": "How many ADUs had Imkat Built so far?",
+          "a": "<p>IMKAT Homes has built over 200 ADUs across California and continues to deliver new projects every month. With one of the largest ADU portfolios in the state, we are known for our proven process, fast build times, and consistent quality at scale. Our in house design, permitting, and construction teams allow us to build more ADUs, faster, and with fewer delays than traditional builders.</p>"
+        },
+        {
+          "q": "Why is IMKAT Homes considered one of Sacramento’s most trusted ADU builders?",
+          "a": "<p>Homeowners trust IMKAT because we manage the entire project under one roof. By eliminating subcontractors and streamlining architectural design, structural engineering, city permitting, and construction, we deliver transparent pricing, reliable timelines, and superior craftsmanship from start to finish.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/sacramento/adu-process/": {
+      "mainPath": "/adu-process/",
+      "title": "Our ADU Building Process in Sacramento | IMKAT Homes",
+      "description": "Discover IMKAT’s step-by-step ADU building process in Sacramento. From site assessment and custom design to permits and construction, we handle it all.",
+      "canonical": "/sacramento/adu-process/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Here’s How Your ADU Comes to Life": "Here’s How Your Sacramento ADU Comes to Life",
+        "Learn how IMKAT helps homeowners navigate every stage — from site assessment and permits to design and final hand-off.": "Learn how IMKAT helps homeowners navigate every stage, from initial site assessment and permits to architectural design and final hand-off.",
+        "Interior Design": "Site Preparation & Construction",
+        "Our designers collaborate with you to select colors, textures, and materials that reflect your vision and make your ADU feel like home.": "Our licensed construction team gets to work, managing grading, foundation pours, framing, and all utility tie-ins. You receive regular progress updates until final inspections are complete.",
+        "Site Preparation & Construction": "Hand-Off",
+        "Our construction team gets to work — managing grading, foundation, framing, and all utilities. You’ll receive updates at every stage until inspection is complete.": "Once your ADU is fully completed, we perform a detailed walkthrough, handle final finishing touches, and hand you the keys. Whether for family, guests, or rental income, your space is move-in ready.",
+        "One of the top reasons homeowners build ADUs is to keep family close , giving aging parents or adult children their own private space without moving away.": ", giving aging parents or adult children their own private, independent space without moving away.",
+        "Recently Completed ADUs Designed for Independent Living": "Recently Completed Sacramento ADUs",
+        "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.": "Recently Completed Sacramento ADUs",
+        "See All Projects": "Explore a few of our recently built ADUs across the Sacramento region, designed to offer comfort, accessibility, and independence.",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "Office ADU",
+        "Davis CA": "Roseville CA",
+        "City of Sacramento vs Sacramento County: Which ADU Rules Apply to You": "Building an ADU on a Sloped Lot: Engineering, Grading and Real Costs",
+        "Owner-Builder ADU in California: What You Save and What You Risk": "What to Check in an ADU Construction Contract Before You Sign",
+        "Soundproofing and Fire Separation for Attached ADUs and JADUs": "Building an ADU in a Fire Hazard Severity Zone: WUI Requirements",
+        "Start Your ADU Journey": "Talk to an ADU Expert",
+        "Ready to Start Phase 1?": "Frequently Asked"
+      },
+      "faq": [
+        {
+          "q": "How long does IMKAT take to build an ADU?",
+          "a": "<p>IMKAT Homes is one of the fastest builders in the region. Thanks to our fully in-house design, engineering, and permitting teams, most ADU projects are completed in approximately <b>6 to 9 months</b>, depending on local municipal approvals and project scope. Our streamlined turnkey process minimizes bureaucratic delays, allowing us to deliver high-quality ADUs faster than traditional builders.</p>"
+        },
+        {
+          "q": "Is there a deposit to get started?",
+          "a": "<p>Yes. We require a <b>$1,000 initial deposit</b> to begin your architectural design, property feasibility review, and official onboarding into our active production pipeline.</p>"
+        },
+        {
+          "q": "What happens after permits are approved?",
+          "a": "<p>Once your structural permits are officially issued by the city or county building department, physical construction begins immediately. Your project moves through a structured, milestone-based build schedule accompanied by regular progress updates from your project manager.</p>"
+        },
+        {
+          "q": "Will I have a dedicated point of contact?",
+          "a": "<p>While every effort is made to stick strictly to schedule, construction can occasionally encounter external variables. Timelines can be influenced by municipal inspection schedules, utility coordination, or unforeseen subterranean site conditions. If any adjustments are ever necessary, our team communicates proactively so you are always fully informed.</p>"
+        },
+        {
+          "q": "Can timelines change once the project starts?",
+          "a": "<p>While every effort is made to stay on schedule, there are occasional outliers. Timelines can be affected by city approvals, inspections, or unforeseen site conditions, and some projects may be more complex than others. If adjustments are needed, our team communicates proactively so you are always informed.</p>"
+        },
+        {
+          "q": "What happens if I want to make changes during the process?",
+          "a": "<p>If you decide to adjust material selections or design elements mid-stream, any modifications from your original contract will require a formal change order. Depending on the scope, changes may impact the overall project cost and timeline. All change orders are transparently reviewed and approved by you before any additional work begins, ensuring full clarity and control over your budget.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/sacramento/open-event/": {
+      "mainPath": "/open-event/",
+      "title": "ADU Open Events & Seminars in Sacramento | IMKAT Homes",
+      "description": "Join IMKAT’s free ADU open events and educational seminars in Sacramento. Tour real completed backyard homes, meet builders, and learn about permits.",
+      "canonical": "/sacramento/open-event/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "View the Latest IMKAT Events": "View the Latest IMKAT Events in Sacramento",
+        "IMKAT ADU Events, Open Houses, and Seminars": "IMKAT ADU EVENTS, OPEN HOUSES & SEMINARS",
+        "Expand your home with a connected custom ADU addition that blends perfectly with your main house.": "Expand your property potential by attending our live open houses, community workshops, and educational seminars. Tour real completed ADUs and learn how to build your backyard home with confidence.",
+        "Explore completed Accessory Dwelling Units and see professional design, finishes, and space planning in person.": "Explore completed accessory dwelling units in person and see professional design, custom finishes, and smart space planning first-hand.",
+        "Get free advice from licensed ADU builders and learn how to start your own project.": "Get free, no-pressure advice from licensed ADU builders and learn how to navigate your specific property layout.",
+        "Learn about ADU pricing, financing options, and city permit requirements in California.": "Learn about realistic turnkey ADU pricing, flexible financing options, and local city or county permit requirements in Greater Sacramento.",
+        "Discover modern ADU layouts, materials, and backyard design ideas for your property.": "Discover modern floor plan layouts, durable exterior materials, and backyard design ideas tailored for your property.",
+        "Get Notified About Future Events": "Get Notified About Future Sacramento Events",
+        "Be the first to hear about upcoming ADU open houses, home tours, and events near you.": "Be the first to hear about upcoming ADU open houses, neighborhood home tours, and educational seminars near you.",
+        "The Benefits of an ADU": "The Benefits of a Sacramento ADU",
+        "Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space — all without moving.": "Discover how an ADU can transform your property into a steady income source, retirement plan, or modern family space without moving.",
+        "Earn up to": "Generate up to",
+        "$2,500/month": "$2,500+/month",
+        "in rental income from your backyard.": "in long-term rental income from your backyard.",
+        "Add up to 1,200 sq. ft. of extra living area perfect for guests or work-from-home.": "Add up to 1,200 sq ft of extra living area perfect for guests or home offices.",
+        "Build a flexible space that adapts with your family’s changing needs.": "Build a flexible space that adapts as your family’s needs change over time.",
+        "IMKAT handles design, permits, and construction start to finish.": "IMKAT handles architectural design, city permits, and construction start to finish.",
+        "Thousands of retirees are downsizing with accessible, low-maintenance ADUs.": "Downsize gracefully with an accessible, low-maintenance retirement unit.",
+        "Boost your home’s value by": "Boost your home’s resale market value by",
+        "Explore a few of our recently built ADUs across California": "Explore a few of our recently built ADUs across the Sacramento region, designed to offer comfort, accessibility, and independence.",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "Office ADU",
+        "Davis CA": "Roseville CA",
+        "749 SQFT ADU": "Model A3 ADU",
+        "Pleasant Hill CA": "Sacramento, CA",
+        "736 SQFT ADU": "Office ADU"
+      },
+      "faq": [
+        {
+          "q": "Who should attend these events?",
+          "a": "<p>Our events are perfect for:</p><p>• Homeowners interested in building an ADU<br />• Families planning for multigenerational living<br />• Property owners looking to create rental income<br />• Anyone exploring adu-retirement housing options</p><p>No prior knowledge is needed.</p>"
+        },
+        {
+          "q": "Are the events free to attend?",
+          "a": "<p>Yes. All IMKAT educational events and open houses are completely free. Our goal is to provide clear, helpful information so you can make confident decisions.</p>"
+        },
+        {
+          "q": "Can I see a real ADU in person?",
+          "a": "<p>Yes. Many of our events include open house tours where you can walk through completed ADUs, see finishes, and experience the space firsthand.</p>"
+        },
+        {
+          "q": "What types of events does IMKAT host?",
+          "a": "<p>IMKAT hosts a variety of educational and in-person events designed to help homeowners learn about ADUs in different ways:</p><ul><li><p><b>Open House Tours:</b> Visit real completed ADUs, walk through the floor plans, see finishes, and experience what it feels like to live in one.</p></li><li><p><b>Educational Seminars:</b> Attend presentations where we break down ADU construction costs, build timelines, financing options, design choices, and the full permitting process step-by-step.</p></li><li><p><b>Homeowner Workshops:</b> Smaller, interactive sessions focused on specific topics like planning for retirement housing, creating rental income, or maximizing property value.</p></li><li><p><b>Community &amp; Trade Shows:</b> Meet our team at local home improvement expos, community events, and housing shows where we share educational resources.</p></li><li><p><b>Private Property Consultations:</b> By request, we can also host one-on-one meetings to evaluate your specific Sacramento parcel and discuss your ADU possibilities.</p></li></ul>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/sacramento/cities/": {
+      "mainPath": "/cities/",
+      "title": "Cities We Serve | IMKAT Homes ADU Builder",
+      "description": "Cities Archive: Sacramento ADU Builder | Imkat Homes",
+      "canonical": "/sacramento/cities/",
+      "robots": "follow, index",
+      "text": {
+        "ADU Builder Serving Northern California": "ADU Builder Serving Greater Sacramento",
+        "from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof — one team, one contract, one accountable timeline.": "from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof: one team, one contract, one accountable timeline.",
+        "100+ Reviews": "68 Reviews",
+        "ADU builders Sacramento": "adu builders sacramento",
+        "homeowners rely on, we serve Sacramento, Elk Grove, Roseville, Folsom, Rocklin, Citrus Heights and Carmichael up to Yuba City, with reliable": "homeowners rely on, we serve the whole region: Sacramento, Elk Grove, Roseville, Folsom, Rocklin, Citrus Heights, and Carmichael. Local sacramento adu builders who know each city&#8217;s setback rules, and reliable",
+        "ADU builders Roseville": "adu builders roseville",
+        "San Francisco Bay Area": "ADU Builders in the San Francisco Bay Area",
+        "ADU builders Bay Area": "adu builders bay area",
+        "team covers San Jose, Oakland, Fremont, Walnut Creek, Pleasanton, San Mateo and Santa Clara, plus the North Bay, Peninsula, South Bay, Santa Cruz and Gilroy.": "team covers San Jose, Oakland, Fremont, Walnut Creek, Pleasanton, San Mateo, and Santa Clara, plus dozens more cities across the East Bay, Peninsula, and South Bay. City-specific expertise for each jurisdiction we work in.",
+        "? Click your city to learn more — each page covers local permit timelines, lot rules, and recent projects. If you searched adu builder near me, adu contractors near me, or adu contractor near me, chances are we’re already building nearby.": "? Click your city to learn more, each page covers local permit timelines, lot rules, and recent projects. If you searched adu builder near me, adu contractors near me, or adu contractor near me, chances are we&#8217;re already building nearby.",
+        "Benicia, CA": "Cameron Park, CA",
+        "Seamless ADU design and construction tailored for waterfront properties.": "Full-service ADU design, permitting and construction in Pleasant Hill and across Contra Costa County.",
+        "Affordable, fast-permit ADU builds for growing families in Concord.": "Clarksburg, CA",
+        "Cupertino, CA": "Full-service ADU design, permitting and construction in Pleasant Hill and across Contra Costa County.",
+        "Daly City, CA": "Colfax, CA",
+        "Optimize your property value with an energy-efficient ADU or garage conversion.": "Full-service ADU design, permitting and construction in Pleasant Hill and across Contra Costa County.",
+        "Danville, CA": "Courtland, CA",
+        "High-end ADUs with finishes that match Danville’s premium lifestyle.": "Full-service ADU design, permitting and construction in Pleasant Hill and across Contra Costa County.",
+        "Dixon, CA": "Diamond Springs, CA",
+        "Dublin, CA": "El Dorado, CA",
+        "Modern backyard units built with precision, comfort, and style.": "Custom backyard ADUs and garage conversions built for island living.",
+        "Fairfield, CA": "Florin, CA",
+        "Functional and elegant ADUs for families, rentals, or guest living.": "Custom ADUs for unincorporated Florin lots, from Elk Grove-Florin Road to the ranchettes along Gerber Road. Design, county permits, and construction from one team.",
+        "Livermore, CA": "Live Oak, CA",
+        "Novato, CA": "Olivehurst, CA",
+        "Pacifica, CA": "Parkway, CA",
+        "Premium ADUs designed to meet Palo Alto zoning and design standards.": "Custom ADUs for Orangevale lots, from the Greenback Lane tracts to the larger parcels. Design, county permits, and construction from one team.",
+        "Pleasant Hill, CA": "Plumas Lake, CA",
+        "Full-service ADU design, permitting and construction in Pleasant Hill and across Contra Costa County.": "Full-service ADU design, permitting and construction in Plumas Lake and across Contra Costa County.",
+        "Pleasanton, CA": "Pollock Pines, CA",
+        "Redwood City, CA": "Rescue, CA",
+        "Walnut Creek, CA": "Walnut Grove, CA",
+        "Show 74 more": "Show 64 more",
+        "We’re": "We&#8217;re",
+        "— licensed (CSLB #1094866), rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We’re also": ", licensed (CSLB #1094866), rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We&#8217;re also",
+        "100+ verified reviews from California homeowners we’ve built with.": "Hundreds of verified reviews from California homeowners we&#8217;ve built with.",
+        "Sign this quarter and take $5,000 off your ADU — applied at contract.": "Sign this quarter and take $5,000 off your ADU, applied at contract.",
+        "Design, Permits & Construction — One Team": "Design, Permits & Construction: One Team",
+        "We’re a single": "We&#8217;re a single",
+        "handling every stage from concept to keys. No juggling separate designers, engineers, and general contractors — one coordinated team, one point of contact, one accountable timeline.": "handling every stage from concept to keys. No juggling separate designers, engineers, and general contractors. One coordinated team, one point of contact, one accountable timeline.",
+        "-wide, we know each jurisdiction’s quirks.": "-wide, we know each jurisdiction&#8217;s quirks.",
+        "Free, no-obligation quote — usually back to you within 24 hours. As the": "Free, no-obligation quote, usually back to you within 24 hours. As the",
+        "California homeowners trust, we’ll price your project honestly and clearly, before you ever sign a thing.": "California homeowners trust, we&#8217;ll price your project honestly and clearly, before you ever sign a thing."
+      }
+    }
+  }
+}

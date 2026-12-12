@@ -9,8 +9,9 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
-| 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | In progress |
-| 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | In progress |
+| 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | Done |
+| 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | Done |
+| 14 | Review and repair of the local sites `/walnut-creek/`, `/san-jose/`, `/sacramento/`, and building `/bay-area/` (taken over from session C on the owner's request) | `content/local/`, `lib/localSites.js`, `redirects.mjs` (office block), `docs/local-sites*.md` | In progress |
 
 ### Merging into `cms`
 
@@ -33,8 +34,10 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 |---|------|--------|---------------------------------|--------|
 | C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Done, reviewed and merged by session B |
 | C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Done, reviewed by session B |
-| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Assigned, next |
+| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Paused after the first 10 cities; C5 comes first |
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
+| **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Built; session B took over review and the rest (task 14). Session C: please stop here |
+| C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Built; session B took over review and the rest (task 14). Session C: please stop here |
 
 **Rules for session C**
 
@@ -77,7 +80,7 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | City page map → real Google Maps embed (new `{{MAP_Q}}` marker; value added in `lib/moreCities.js`) | `content/cities/template.html`, `tools/build_cities.py`, `lib/moreCities.js` (one line), `public/wp/css/custom.css`, `cms/lib/renderEntries.js` | Done, on `main` and `cms` |
 | City pages: redesign the "Why IMKAT" section (team photo + stats row); project cards show the city above the name | `content/cities/template.html`, `public/wp/css/custom.css`, `content/wp/html/cities-*.html` | Done, on `main` and `cms` |
 | Featured projects: 6 chosen projects first in every main-site project grid, Load more and CMS order (`tools/feature_projects.py`, runs after `build_cards.py`) | `tools/feature_projects.py`, `tools/build_all.sh`, `content/cms/import-projects-main.json`, `public/wp/cards.json`, `content/wp/html/*` (project grids only) | In progress |
-| Page redesigns (owner's list): Detached ADU, Attached ADU (keeps session B's real FAQ), About Us, ADU Process, ADU Design, Customize ADU, Interior, ADU Models + ADU Projects listings, Blog listing + post template, Events listing, Pre-Construction, Permits, Engineering, Pre-Planned, Pre-Approved Plans, Our Offices, Refer a Client, Career, the two landing pages, legal pages | `content/custom/pages/*`, `tools/apply_custom_pages.py`, `public/wp/css/custom.css`, `public/wp/js/app.js`, those pages' `content/wp/html/*.html` | In progress |
+| Page redesigns: owner preferred the ORIGINAL sections with their assets. Rebuilt templates removed for Detached, Attached, About Us, ADU Process, ADU Design, Customize, Interior, Pre-Construction, Engineering, Permits, Pre-Planned, Pre-Approved Plans, Refer, Career, landing pages, Models/Projects/Blog listings; only light CSS clean-up on top. Still redesigned: Our Offices, legal pages, blog post template + Events listing (styles). Rule: keep original assets; clean up, don't rebuild | `public/wp/css/custom.css` | Done 2026-12-12 |
 | From the phone check (`docs/phone-check.md`), design fixes at 375px, requested by session B: the Reno header turns dark grey behind a dark logo (the main site uses a white header); the contact page email wraps inside ".com"; the `/blog/` hero badge sits under the header; filter tabs are cut off with no scroll hint; the `/cities/` checklist centres wrapped lines | `public/wp/css/custom.css`, `public/wp/js/app.js` | Open |
 | Found by session B after the "Why IMKAT" redesign: at 1280px wide the licence number in the stats row breaks as "#109486 / 6" on every city page. Four columns are too narrow for it; a smaller number size, `white-space: nowrap`, or two columns up to about 1400px would fix it | `public/wp/css/custom.css` (`.imk-city-team__stats`) | Done in dc71b1d (stat values never wrap; columns drop to 3 or 2 when narrow) |
 

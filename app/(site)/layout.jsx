@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
         <link rel="stylesheet" href="/wp/css/fixes.css" />
         <link rel="stylesheet" href="/wp/css/custom.css" />
       </head>
-      <body className={BASE_BODY_CLASS}>
+      <body className={BASE_BODY_CLASS} suppressHydrationWarning>
         <a className="skip-link screen-reader-text" href="#content">Skip to content</a>
         {children}
         <script dangerouslySetInnerHTML={{ __html: `window.IMKAT_PATHS=${JSON.stringify(allPaths())};` }} />
