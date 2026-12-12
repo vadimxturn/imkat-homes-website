@@ -8,6 +8,7 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
+| 15 | Lighter pages: serve the large inline drawings (logos, icons) as cached files instead of repeating them in every page | `components/WpPage.jsx`, `lib/svg.js`, `app/wp-svg/` | In progress |
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 
 ### Merging into `cms`
@@ -23,14 +24,16 @@ The Dec 18 Duplex ADU Open House also has to be added as an event in the CMS, be
 
 It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ and drop the Dec 18 event card. Restore `attached-adu.html` and `events.html` from git afterwards.
 
-## LOCKED: session C (two separate copies, reviewed by session B)
+## LOCKED: session C (separate copies, reviewed by session B)
 
 > **WARNING: other sessions, do not start these tasks or edit these files.**
 
 | # | Task | Branch | Only these files may be changed | Status |
 |---|------|--------|---------------------------------|--------|
 | C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Done, reviewed and merged by session B |
-| C2 | Add real photos for the 41 cities below, then check pages at phone width | `session-c/photos-phone` | `public/wp/img/cities/`, `docs/phone-check.md` | Not started |
+| C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Assigned |
+| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Assigned, start after C2 |
+| C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
 
 **Rules for session C**
 
@@ -44,10 +47,21 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 - In `docs/city-rules-check.md`, add a row per city: city, what was checked, old text, new text, source link, date checked.
 
 **C2**
+- At 375px wide, look for sideways scrolling, cut-off or overlapping text, broken images, and menus, buttons, sliders and popups that do not work. Check at least these on the main site and, where it exists, the `/reno/` copy: `/`, `/adu-models/`, one model page, `/adu-projects/`, one project, `/cities/`, two city pages, `/blog/`, two posts, `/events/`, `/events/duplex-adu-open-house/`, `/interior/`, `/packages/package-1/`, `/adu-finance/`, `/garage-conversion/`, `/contact-us/`.
+- Do not submit any forms. Do not fix anything.
+- In `docs/phone-check.md`, list every page checked, including the ones with no problem. For each problem: page, what is wrong, how to see it, and how bad it is (high, medium, low).
+
+**C3**
+- All 130 rows in `docs/city-rules-check.md` point to home pages. For each city, find the official page or code section that states the rule and put that link in the row.
+- Compare every number on the page (size, height, setback, fee, deadline) with that source. Change `content/extra/cities.json` only when the source clearly says otherwise, and quote the source wording in the row.
+- If you cannot open a source, write "not confirmed". Never mark a rule as checked from memory or from a search summary.
+- Keep "750 sq. ft. of interior livable space or less" for the state impact-fee rule. It is the wording of Government Code 66311.5(c)(1) since SB 543.
+- Commit every 10 cities.
+
+**C4**
 - Use only photos the owner supplies or IMKAT already owns. No images from Google, stock sites or AI generators.
-- Save each as `public/wp/img/cities/<name>.webp`, at most 1200px wide and about 200 KB, using the names below. Session B connects them to the pages.
+- Save each as `public/wp/img/cities/<name>.webp`, at most 1200px wide and about 200 KB. Session B connects them to the pages.
 - Names: albany, cameron-park, clarksburg, clayton, colfax, courtland, diamond-springs, el-cerrito, el-dorado, emeryville, florin, foothill-farms, foresthill, freeport, hercules, hood, isleton, kings-beach, knights-landing, la-riviera, live-oak, mcclellan-park, meadow-vista, moraga, newark, newcastle, north-auburn, oakley, olympic-valley, orinda, piedmont, pinole, pittsburg, rescue, rio-oso, shingle-springs, south-lake-tahoe, sutter, tahoe-city, union-city, west-plainfield
-- Phone check: at 375px wide, look for sideways scrolling, cut-off text, broken images and buttons that do not work, on the main page types of both sites (`/` and `/reno/`). Do not submit any forms. Do not fix anything; list page, problem and how to see it in `docs/phone-check.md`.
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
