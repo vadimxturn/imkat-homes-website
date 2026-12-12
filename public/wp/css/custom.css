@@ -1355,3 +1355,9 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-more__btn:hover { background: #0F0F0F; color: #fff; }
 .imk-more__btn:disabled { opacity: .5; cursor: wait; }
 .model-card .model-meta-wrapper.mobile, .project-item .project-meta { flex-wrap: wrap !important; max-width: 100%; }
+/* Beat the WordPress theme's default pink-red (#c36) button hover/focus on our own buttons */
+.imk-more__btn, .imk-areas__more { background: transparent !important; color: #0F0F0F !important; border: 1px solid #0F0F0F !important; border-radius: 999px !important; }
+.imk-more__btn:hover, .imk-areas__more:hover, .imk-more__btn:focus-visible, .imk-areas__more:focus-visible { background: #0F0F0F !important; color: #fff !important; }
+.imk-more__btn:focus:not(:focus-visible), .imk-areas__more:focus:not(:focus-visible) { background: transparent !important; color: #0F0F0F !important; }
+.imk-contact__submit, .imk-ev__submit, .imk-contact__submit:focus, .imk-ev__submit:focus { background: #0F0F0F !important; color: #fff !important; border: 0 !important; border-radius: 999px !important; }
+.imk-contact__submit:hover, .imk-ev__submit:hover { background: #2a2a2a !important; color: #fff !important; }
