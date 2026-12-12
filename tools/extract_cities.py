@@ -123,11 +123,14 @@ for i, name in enumerate(NEW):
         "hero": pool[(i * 5 + 3) % len(pool)], "legacy": "new", "isNew": True, **defaults(name, county),
     })
 
-# nearby: same county first, then same region
+# nearby: same county first, then same region, then the closest cities across the region line
+NEAR_EXTRA = {"Central Valley": ["Galt", "Elk Grove", "Livermore", "Brentwood", "Antioch", "Pleasanton"],
+              "Santa Cruz County": ["Gilroy", "Morgan Hill", "Los Gatos", "Saratoga", "San Jose", "Campbell"]}
 for r in out:
     same = [x for x in out if x is not r and x["county"] == r["county"]]
     reg = [x for x in out if x is not r and x["region"] == r["region"] and x not in same]
-    r["nearby"] = [x["path"] for x in (same + reg)[:8]]
+    extra = [x for n in NEAR_EXTRA.get(r["region"], []) for x in out if x["name"] == n and x is not r and x not in same + reg]
+    r["nearby"] = [x["path"] for x in (same + reg + extra)[:8]]
 
 os.makedirs(os.path.join(REPO, "content", "cities"), exist_ok=True)
 json.dump(out, open(os.path.join(REPO, "content", "cities", "cities.json"), "w"), ensure_ascii=False, indent=1)
