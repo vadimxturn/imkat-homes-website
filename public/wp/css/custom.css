@@ -1297,3 +1297,22 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .model-card .models-location-wrapper p { display: flex; align-items: center; margin: 0 !important; color: #D7B285 !important; font-family: Montserrat, sans-serif !important; font-size: 13px !important; font-weight: 500 !important; }
 .model-card .models-location-wrapper svg { display: none !important; }
 .model-card .models-location-wrapper span { color: inherit !important; }
+/* service pages: photo cards, stats image, CTA image */
+.imk-svc-grid--photo li { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.imk-svc-grid--photo .imk-svc-grid__img { display: block; width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover; }
+.imk-svc-grid__body { padding: 22px 24px 26px; }
+.imk-svc-grid--care li { justify-content: flex-start; }
+.imk-svc-grid--care .imk-svc-grid__img { display: block; width: 100%; height: 120px; object-fit: contain; object-position: left center; margin-bottom: 16px; }
+.imk-svc-grid--care li:has(img[src*="BG-6"]) .imk-svc-grid__img, .imk-svc-grid--care li:has(img[src*="Gif.png"]) .imk-svc-grid__img { object-fit: cover; border-radius: 12px; }
+.imk-svc-statwrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.imk-svc-statwrap__img { display: block; width: 100%; max-width: 460px; justify-self: center; }
+.imk-svc-statwrap .imk-svc-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.imk-svc-cta__box--img { position: relative; overflow: hidden; padding-right: clamp(32px, 26%, 340px); }
+.imk-svc-cta__img { position: absolute; right: 0; bottom: 0; width: clamp(200px, 26%, 320px); height: auto; pointer-events: none; }
+.imk-svc-cta__box--img .imk-svc__ctas { position: relative; z-index: 1; }
+@media (max-width: 1024px) {
+  .imk-svc-statwrap { grid-template-columns: 1fr; }
+  .imk-svc-statwrap__img { max-width: 320px; }
+  .imk-svc-cta__box--img { padding-right: clamp(24px, 5vw, 56px); padding-bottom: 260px; }
+  .imk-svc-cta__img { width: 260px; }
+}
