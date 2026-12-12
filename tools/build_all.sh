@@ -17,3 +17,4 @@ python3 tools/clean_faq.py .
 python3 tools/clean_areas.py .
 python3 tools/menu_links.py .
 python3 tools/apply_custom_pages.py .
+python3 tools/build_cards.py .
