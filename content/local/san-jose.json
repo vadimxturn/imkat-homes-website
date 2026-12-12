@@ -1,0 +1,200 @@
+{
+  "site": "san-jose",
+  "name": "San Jose",
+  "phone": "(669) 348-3233",
+  "tel": "6693483233",
+  "county": "Santa Clara",
+  "areaServed": [
+    "San Jose, CA",
+    "Santa Clara County, CA",
+    "Campbell, CA",
+    "Cupertino, CA",
+    "Gilroy, CA",
+    "Los Altos, CA",
+    "Los Gatos, CA",
+    "Milpitas, CA",
+    "Morgan Hill, CA",
+    "Mountain View, CA",
+    "Palo Alto, CA",
+    "Santa Clara, CA",
+    "Saratoga, CA",
+    "Sunnyvale, CA"
+  ],
+  "address": null,
+  "pages": {
+    "/san-jose/": {
+      "mainPath": "/",
+      "title": "San Jose ADU Builder | Design, Permits & Build | IMKAT Homes",
+      "description": "Custom ADUs in San Jose and across Santa Clara County. Design, engineering, city permits and construction from one licensed team.",
+      "canonical": "/san-jose/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Trusted by Homeowners": "Trusted by South Bay Homeowners",
+        "Building custom ADUs across Sacramento and the Bay Area": "Custom ADUs Built for San Jose Backyards",
+        "A Full Service ADU Builder in Sacramento and Bay Area Giving Homeowners a Clear, Simple Path to Building an ADU": "A Full Service ADU Builder in San Jose Giving Homeowners a Clear, Simple Path to Building an ADU",
+        "100+ Reviews": "68 Reviews",
+        "Expand your home with a connected custom ADU addition that blends perfectly with your main house.": "A connected addition sharing one wall, matched to your rooflines. Best on narrow San Jose lots.",
+        "Standalone backyard ADUs offering privacy, flexibility, and full living comfort ideal for rentals or family.": "A standalone backyard home up to 1,200 sq ft with its own entrance. Best for rentals.",
+        "Turn your existing garage into a turnkey livable ADU perfect for guests, tenants, or a home office.": "Convert your garage into a finished unit. San Jose cannot require you to replace the lost parking.",
+        "IMKAT builds premium ADUs designed to match your lifestyle and property. Whether you’re adding a rental unit, creating a guest house, or planning a quiet workspace, we make it easy with modern design, clear communication, and a process built on trust. From your first call to the day you move in, we handle it all.": "IMKAT builds premium ADUs designed around your property and how you plan to use it: a rental unit, a place for parents, a guest house, a quiet workspace. You get modern design, clear pricing, and one point of contact. From your first call to the day you move in, we handle it.",
+        "Whether you’re expanding space, creating a rental unit, or planning for family, IMKAT makes the process simple and stress-free.": "Every model below has been built and permitted in California. We adjust any of them to fit your lot.",
+        "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical.",
+        "One backyard.": "The Benefits of an ADU",
+        "Six ways it pays off.": "in San Jose",
+        "An ADU can be an income source, a retirement plan or room for family, all without moving.": "An ADU turns unused backyard into rental income, a place for family, or a retirement plan, all without moving.",
+        "$2,500": "$2,770",
+        "Rent your ADU long-term and let your backyard help pay the mortgage.": "One-bedroom ADUs rent for about $2,770 a month in San Jose.",
+        "Up to $2,500/mo": "About $2,770/mo",
+        "Downsize without leaving the property you love, and rent the main house.": "Retirees downsize into accessible, low-maintenance ADUs and stay in the neighborhood.",
+        "See IMKAT craftsmanship up close. Tour real, completed ADUs, meet our design team, and get straight answers on design, pricing, and permits.": "Walk through a finished ADU, meet the design team, and ask what is hard to answer on the phone: how big it feels, how it sits on a lot.",
+        "Over 200 ADUs Built for Families Like Yours": "250+ ADUs Built for Families Like Yours",
+        "From Sacramento to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.": "Every IMKAT project is designed for its own lot: real square footage, real finished builds",
+        "Finance Your ADU with Flexible Options": "Finance Your San Jose ADU with Flexible Options",
+        "Build your dream ADU without the financial stress. IMKAT partners with trusted lenders to make your project affordable, fast, and worry-free.": "Most homeowners do not pay out of pocket. IMKAT works with lenders who underwrite against your home’s value after the ADU is built.",
+        "Discover strategies, inspiration, and practical guidance for ADUs, remodeling, and property investment.": "Practical guides on ADU costs, permits, financing, and design for California homeowners."
+      },
+      "offer": {
+        "eyebrow": "Limited-Time Offer",
+        "title": "Get $5,000 Off Your Custom ADU When You Build With IMKAT.",
+        "text": "San Jose homeowners who sign this quarter take $5,000 off any IMKAT model, applied at contract. Pick your layout and finishes; we handle permits, engineering, and construction.",
+        "cta": "Claim Your Discount"
+      },
+      "areasHead": {
+        "title": "Areas We Serve",
+        "text": "We build ADUs across San Jose and Santa Clara County. Click your city to learn more"
+      },
+      "cities": [
+        {
+          "name": "Alum Rock",
+          "href": null
+        },
+        {
+          "name": "Burbank",
+          "href": null
+        },
+        {
+          "name": "Campbell",
+          "href": "/cities/campbell-adu-builder/"
+        },
+        {
+          "name": "Cupertino",
+          "href": "/cities/cupertino-adu-builder/"
+        },
+        {
+          "name": "East Foothills",
+          "href": null
+        },
+        {
+          "name": "Fruitdale",
+          "href": null
+        },
+        {
+          "name": "Gilroy",
+          "href": "/cities/gilroy-adu-builder/"
+        },
+        {
+          "name": "Lexington Hills",
+          "href": null
+        },
+        {
+          "name": "Los Altos",
+          "href": "/cities/los-altos-adu-builder/"
+        },
+        {
+          "name": "Los Altos Hills",
+          "href": null
+        },
+        {
+          "name": "Los Gatos",
+          "href": "/cities/los-gatos-adu-builder/"
+        },
+        {
+          "name": "Milpitas",
+          "href": "/cities/milpitas-adu-builder/"
+        },
+        {
+          "name": "Monte Sereno",
+          "href": null
+        },
+        {
+          "name": "Morgan Hill",
+          "href": "/cities/morgan-hill-adu-builder/"
+        },
+        {
+          "name": "Mountain View",
+          "href": "/cities/mountain-view-adu-builder/"
+        },
+        {
+          "name": "Palo Alto",
+          "href": "/cities/palo-alto-adu-builder/"
+        },
+        {
+          "name": "San Jose",
+          "href": "/cities/san-jose-adu-builder/"
+        },
+        {
+          "name": "San Martin",
+          "href": null
+        },
+        {
+          "name": "Santa Clara",
+          "href": "/cities/santa-clara-adu-builder/"
+        },
+        {
+          "name": "Saratoga",
+          "href": "/cities/saratoga/"
+        },
+        {
+          "name": "Stanford",
+          "href": null
+        },
+        {
+          "name": "Sunnyvale",
+          "href": "/cities/sunnyvale-adu-builder/"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Straight answers on building, pricing, and permitting an ADU in San Jose, whether you are looking or ready to start."
+      },
+      "faq": [
+        {
+          "q": "What are the benefits of building an ADU?",
+          "a": "<p>ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> one-bedroom ADUs rent for about $2,770 a month in San Jose.</li><li><strong>Room for family:</strong> a parent or adult child lives on the property with their own kitchen, bath, and entrance.</li><li><strong>Flexibility:</strong> the same building works as an office now and a rental later.</li><li><strong>Property value:</strong> permitted, rentable square footage an appraiser can count.</li></ul>"
+        },
+        {
+          "q": "Do ADUs require separate utility connections?",
+          "a": "<p>An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.</p>"
+        },
+        {
+          "q": "How much does it cost to build an ADU in San Jose?",
+          "a": "<p>San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.</p>"
+        },
+        {
+          "q": "How long does permitting take?",
+          "a": "<p>State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.</p>"
+        },
+        {
+          "q": "What are California's size limits for ADUs?",
+          "a": "<ul><li><strong>Detached ADUs:</strong> up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> up to <strong>50% of the primary home&#8217;s floor area</strong>, or 800 sq. ft., whichever is greater.</li><li><strong>JADUs:</strong> max <strong>500 sq. ft.</strong></li></ul>"
+        },
+        {
+          "q": "Can I sell an ADU separately from my home?",
+          "a": "<p>Usually no. An ADU is part of your parcel. <strong>AB 1033</strong> lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. <strong>SB 9</strong> is lot splits, a different mechanism.</p>"
+        },
+        {
+          "q": "How do ADUs impact property taxes?",
+          "a": "<p>Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU&#8217;s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.</p>"
+        },
+        {
+          "q": "Do you provide financing?",
+          "a": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"nofollow noopener\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p>"
+        }
+      ]
+    }
+  }
+}
