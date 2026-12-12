@@ -566,12 +566,12 @@
     document.head.appendChild(css);
     var start = function () {
       var L = window.L;
-      var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true, tap: true, zoomSnap: 0.25 });
+      var map = L.map(el, { scrollWheelZoom: false, zoomControl: false, attributionControl: true, tap: true, zoomSnap: 0.25 });
+      L.control.zoom({ position: 'bottomright' }).addTo(map);
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
         maxZoom: 16, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
       }).addTo(map);
-      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, opacity: .55 }).addTo(map);
-      var area = L.polygon(AREA, { color: '#A88A62', weight: 2, fillColor: '#D7B285', fillOpacity: .28, smoothFactor: 2 }).addTo(map);
+      var area = L.polygon(AREA, { color: '#C9A577', weight: 1.5, opacity: .9, fillColor: '#D7B285', fillOpacity: .22, smoothFactor: 3, lineJoin: 'round' }).addTo(map);
       CITIES.forEach(function (c) {
         var major = MAJOR.indexOf(c[0]) !== -1;
         var icon = L.divIcon({ className: 'imk-cov__pin' + (major ? ' is-major' : ''), html: '<span></span>' + (major ? '<b class="' + (c[0] === 'Santa Cruz' ? 'is-left' : '') + '">' + c[0] + '</b>' : ''), iconSize: [12, 12], iconAnchor: [6, 6] });
@@ -579,7 +579,8 @@
         if (!major) m.bindTooltip(c[0], { direction: 'top', offset: [0, -6], className: 'imk-cov__tip' });
         if (c[3]) m.on('click', function () { location.href = '/cities/' + c[3] + '/'; });
       });
-      map.fitBounds(area.getBounds(), { padding: [6, 6] });
+      var wide = el.clientWidth > 900;
+      map.fitBounds(area.getBounds(), { paddingTopLeft: [wide ? Math.min(520, el.clientWidth * .42) : 10, 10], paddingBottomRight: [10, 10] });
     };
     var load = function () {
       if (window.L) return start();
