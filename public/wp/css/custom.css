@@ -1354,3 +1354,4 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-more__btn { display: inline-flex; align-items: center; height: 50px; padding: 0 28px; border: 1px solid #0F0F0F; border-radius: 999px; background: transparent; color: #0F0F0F; font: 600 15px Montserrat, sans-serif; cursor: pointer; transition: background .2s, color .2s; }
 .imk-more__btn:hover { background: #0F0F0F; color: #fff; }
 .imk-more__btn:disabled { opacity: .5; cursor: wait; }
+.model-card .model-meta-wrapper.mobile, .project-item .project-meta { flex-wrap: wrap !important; max-width: 100%; }
