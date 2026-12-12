@@ -21,6 +21,8 @@ KEEP_TYPES = ("shortcode", "html", "template", "posts", "form", "loop-grid", "lo
               "video", "google_maps", "wpforms", "jet-listing-grid", "media-carousel", "gallery", "image-carousel", "accordion", "toggle")
 SKIP_IMG = ("Frame-19", ".svg", "icon", "Icon", "logo", "Logo", "BG.svg", "star", "google")
 e = H.escape
+# original sections the owner asked to keep exactly as designed
+KEEP_ORIGINAL = {"adu-design": {"7ac90bb"}}
 pages = json.load(open(os.path.join(REPO, "content", "wp", "pages.json")))
 by_id = {m["id"]: (path, m) for path, m in pages.items()}
 
@@ -355,6 +357,11 @@ def build(pid):
 </div>
 </section>''')
             idx += 1
+            continue
+        if sec.get("data-id") in KEEP_ORIGINAL.get(pid, ()):
+            parts.append(f'{{{{HTML:[data-id="{sec.get("data-id")}"]}}}}')
+            idx += 1
+            cream = not cream
             continue
         d = section_data(sec, bgs)
         if not (d["title"] or d["items"] or d["lead"] or d["keep"] or d["checks"]):
