@@ -1910,3 +1910,10 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .event-card svg path { stroke: #A88A62 !important; }
 @media (max-width: 1024px) { .events-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
 @media (max-width: 640px) { .events-grid { grid-template-columns: 1fr !important; } }
+/* side padding for the new hero / fact sections */
+.imk-about-hero, .imk-legal-hero, .imk-list-hero, .imk-fact { padding-left: clamp(20px, 4vw, 48px) !important; padding-right: clamp(20px, 4vw, 48px) !important; }
+@media (max-width: 600px) { .imk-about-hero__title { font-size: 38px; } .imk-about-hero .imk-svc__ctas { flex-direction: column; align-items: stretch; } }
+/* filter tab rows that scroll sideways on phones: fade the edge so it reads as scrollable */
+@media (max-width: 767px) {
+  .projects-filters, .imk-svc .model-tabs, [class*="filter-wrapper"] > ul, .blog-filters, .events-filters { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+}
