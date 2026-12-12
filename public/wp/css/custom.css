@@ -1603,3 +1603,4 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-cov__pin:not(.is-major) span { width: 9px; height: 9px; left: 1px; top: 1px; background: #5A4B38; }
 .imk-cov__tip { padding: 3px 8px !important; border: 0 !important; border-radius: 999px !important; background: #0F0F0F !important; color: #fff !important; font: 600 11px Montserrat, sans-serif !important; box-shadow: none !important; }
 .imk-cov__tip::before { display: none !important; }
+.imk-cov__pin b.is-left { left: auto; right: 16px; }
