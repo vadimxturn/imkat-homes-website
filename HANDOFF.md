@@ -34,11 +34,12 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 |---|------|--------|---------------------------------|--------|
 | C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Done, reviewed and merged by session B |
 | C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Done, reviewed by session B |
-| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Paused after the first 10 cities; C5 comes first |
+| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Paused after the first 10 cities; C8 comes first |
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
 | **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Done by session B (task 14). Session C: nothing left to do here |
 | C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Done by session B (task 14). Session C: nothing left to do here |
-| **C7** | **Ad landing pages: 29 pages that exist on the live domain and are 404 here** (full brief in `docs/landing-pages.md`) | `session-c/landing-pages` | `content/landing/`, `lib/landingPages.js`, `public/wp/landing/`, `docs/landing-pages-progress.md`; in `lib/content.js` only the import and adding these pages | All 29 pages merged. Session B connected the redirects and repaired the two cut-off popups (`26482`, `30852`). Still to do: compare each page with the live one by eye |
+| C7 | Ad landing pages: 29 pages and their 31 redirects (`docs/landing-pages.md`) | `session-c/landing-pages` | None: files unlocked | Done, compared with the live pages, corrected and merged by session B. Session C: nothing left to do here |
+| **C8** | **A real blog for Reno: 20 articles for Nevada homeowners** (full brief in `docs/reno-blog.md`). Write the first 3, then stop for review | `session-c/reno-blog` | `content/extra/reno-posts.json`, `content/extra/reno-posts/`, `lib/renoPosts.js`, `docs/reno-blog-sources.md`, `docs/reno-blog-progress.md`; in `lib/content.js` only the import and adding these pages | **Start here** |
 
 **Rules for session C**
 
@@ -97,6 +98,9 @@ Merged into `main` by session B on 2026-12-12. These files are unlocked, but ple
 - `/api/lead` never reports success when a lead reaches nobody
 - Next.js 15.5.29 security update
 - Descriptions, alt text and same-site links added at render time: `lib/seo.js`, `lib/content.js`, `components/WpPage.jsx`
+- 29 ad landing pages (`noindex`, not in the sitemap): `content/landing/`, `lib/landingPages.js`, `public/wp/landing/`. Their reviews come from the review block in `content/wp/html/home.html`
+- Option ids inside popups start with `popup-<id>-`, so a label never ticks a field in another form: `components/WpPage.jsx`
+- jQuery, slick and `app.js` load in order (`async={false}` in `app/layout.jsx`); without it the sliders sometimes do not start
 - Real FAQ on `/attached-adu/`
 - Duplex ADU Open House (Dec 18 2026) and interior package pages 1-4, main and Reno: `content/extra/`, `lib/extra.js`, `lib/packages.js`, `public/wp/css/packages.css`
 - One `<h1>` per page: `lib/seo.js`
