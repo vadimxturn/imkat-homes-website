@@ -1,7 +1,7 @@
 # City Rules & Fees Check (Task C1)
 
 Branch: `session-c/city-rules`
-Data file checked: `content/extra/cities.json` (60 of 130 cities checked so far)
+Data file checked: `content/extra/cities.json` (95 of 130 cities checked so far)
 Date started: 2026-12-12
 
 No changes were made to `content/extra/cities.json` in this batch because no rule or fee claim was contradicted by an official city, county, or state source. Items where a specific local code number or threshold could not be confirmed verbatim from an official page are noted below as `not confirmed`.
@@ -68,6 +68,41 @@ No changes were made to `content/extra/cities.json` in this batch because no rul
 | Kings Beach | Unincorporated Placer County inside Tahoe Basin: TRPA review + Placer County Code §17.56.200; impact fee exempt <750 sq. ft.; 60-day county review. | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.trpa.gov/ | 2026-12-12 |
 | Knights Landing | Unincorporated Yolo County, §8-2.506(b) (Ord. 1547) & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.yolocounty.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
 | La Riviera | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Ladera | Unincorporated San Mateo County; county handles ADU permits. | (no change) | (no change) | https://www.smcgov.org/ | 2026-12-12 |
+| Larkfield-Wikiup | Unincorporated Sonoma County, Zoning Code §26-24-020 (same standards verified for Boyes Hot Springs). | (no change) | (no change) | https://permitsonoma.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Larkspur | Incorporated city in Marin County; own planning/building ADU process. | (no change) | (no change) | https://www.ci.larkspur.ca.us/ | 2026-12-12 |
+| Linda | Unincorporated Yuba County, Dev. Code §11.32.030 & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.yuba.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Live Oak | City of Live Oak, Municipal Code §17.15.050 & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.liveoakcity.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Marin City | Unincorporated Marin County; county handles ADU permits. | (no change) | (no change) | https://www.marincounty.gov/ | 2026-12-12 |
+| McClellan Park | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Meadow Vista | Unincorporated Placer County, County Code §17.56.200 (same standards verified for Foresthill). | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Menlo Park | Incorporated city in San Mateo County; Planning & Building ADU review process. | (no change) | (no change) | https://www.menlopark.gov/ | 2026-12-12 |
+| Millbrae | **Wrong jurisdiction fixed**: `trusted` had copy-pasted Menlo Park text. Millbrae is an incorporated city in San Mateo County (Planning + Building divisions; 4 ft side/rear setbacks; 850/1,000 sq. ft. caps; impact fee exempt <750 sq. ft.). | "Menlo Park has a dedicated ADU review process managed by its Planning and Building divisions..." | "Millbrae is an incorporated city in San Mateo County. ADU applications go through the City of Millbrae’s Planning Division..." | https://www.millbrae.ca.us/ ; https://smcadu.org/ | 2026-12-12 |
+| Montara | Unincorporated coastal San Mateo County; county + coastal zone rules. | (no change) | (no change) | https://www.smcgov.org/ | 2026-12-12 |
+| Moraga | Town of Moraga, Municipal Code Ch. 8.124 (planning review by town; building permit by Contra Costa County). | (no change) | (no change) | https://www.moraga.ca.us/ ; https://www.contracosta.ca.gov/ | 2026-12-12 |
+| Moss Beach | Unincorporated coastal San Mateo County; county + coastal zone rules. | (no change) | (no change) | https://www.smcgov.org/ | 2026-12-12 |
+| Newark | City of Newark, Municipal Code §17.26.040; ministerial review without public hearing. | (no change) | (no change) | https://www.newarkca.gov/ | 2026-12-12 |
+| Newcastle | Unincorporated Placer County, County Code §17.56.200 (same standards verified for Foresthill). | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| North Auburn | Unincorporated Placer County, County Code §17.56.200 (same standards verified for Foresthill). | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| North Fair Oaks | Unincorporated San Mateo County; county handles ADU permits. | (no change) | (no change) | https://www.smcgov.org/ | 2026-12-12 |
+| North Richmond | Unincorporated Contra Costa County / Richmond boundary; jurisdiction checked per parcel. | (no change) | (no change) | https://www.contracosta.ca.gov/ | 2026-12-12 |
+| Oakley | City of Oakley, Municipal Code §9.1.1102. | (no change) | (no change) | https://www.oakleyca.gov/ | 2026-12-12 |
+| Oakville | Unincorporated Napa County; county handles ADU permits. | (no change) | (no change) | https://www.napacounty.gov/ | 2026-12-12 |
+| Olivehurst | Unincorporated Yuba County, Dev. Code §11.32.030 & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.yuba.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Olympic Valley | Unincorporated Placer County, County Code §17.56.200 (same standards verified for Foresthill). | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Orinda | City of Orinda, Municipal Code §17.3.4 (city planning verification; building permit by Contra Costa County). | (no change) | (no change) | https://www.cityoforinda.gov/ ; https://www.contracosta.ca.gov/ | 2026-12-12 |
+| Pacheco | Unincorporated Contra Costa County (Ch. 82-24). | (no change) | (no change) | https://www.contracosta.ca.gov/ | 2026-12-12 |
+| Penngrove | Unincorporated Sonoma County, Zoning Code §26-24-020 (same standards verified for Boyes Hot Springs). | (no change) | (no change) | https://permitsonoma.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Petaluma | City of Petaluma, Implementing Zoning Ordinance §7.030. | (no change) | (no change) | https://cityofpetaluma.org/ | 2026-12-12 |
+| Piedmont | City of Piedmont, City Code Div. 17.38; ministerial approval within 60 days. | (no change) | (no change) | https://piedmont.ca.gov/ | 2026-12-12 |
+| Pinole | City of Pinole, Municipal Code Ch. 17.70. | (no change) | (no change) | https://www.pinole.gov/ | 2026-12-12 |
+| Pittsburg | City of Pittsburg, Municipal Code §§18.50.300–18.50.315. | (no change) | (no change) | https://www.pittsburgca.gov/ | 2026-12-12 |
+| Plumas Lake | Unincorporated Yuba County, Dev. Code §11.32.030. | (no change) | (no change) | https://www.yuba.gov/ | 2026-12-12 |
+| Pollock Pines | Unincorporated El Dorado County, Zoning Ordinance §130.40.300 (same standards verified for Cameron Park). | (no change) | (no change) | https://www.eldoradocounty.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Portola Valley | Incorporated town in San Mateo County; Planning & Building Dept. reviews ADUs. | (no change) | (no change) | https://www.portolavalley.net/ | 2026-12-12 |
+| Rescue | Unincorporated El Dorado County, Zoning Ordinance §130.40.300 (same standards verified for Cameron Park). | (no change) | (no change) | https://www.eldoradocounty.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Rio Oso | Unincorporated Sutter County, §§1500-10-040 & 1500-10-050 & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.suttercounty.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Rio Vista | Incorporated city in Solano County; pre-approved ADU plan program. | (no change) | (no change) | https://www.riovistacity.com/ | 2026-12-12 |
 
 ## Non-rule issues flagged for review (not edited)
 
