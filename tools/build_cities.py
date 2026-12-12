@@ -7,7 +7,7 @@
 Usage: python3 tools/build_cities.py <repo>   (runs after the other build steps)
 """
 import html as H
-import json, os, re, sys
+import json, os, re, sys, urllib.parse
 from bs4 import BeautifulSoup
 
 REPO = sys.argv[1]
@@ -90,7 +90,7 @@ def fill(t, c, shared=True):
         "{{HERO_CHECKS}}": "".join(f"<li>{H.escape(x)}</li>" for x in c["hero_checks"]),
         "{{STATS}}": "".join(f'<li><strong>{H.escape(x["value"])}</strong><span>{H.escape(x["label"])}</span></li>' for x in c["stats"]),
     }
-    rep["{{MAP_CITY}}"], rep["{{MAP_NEAR}}"] = map_data(c)
+    rep["{{MAP_Q}}"] = urllib.parse.quote_plus(f'{c["name"]}, CA')
     for k, v in rep.items():
         t = t.replace(k, v)
     return t
