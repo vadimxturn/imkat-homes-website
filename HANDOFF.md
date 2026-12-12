@@ -8,8 +8,6 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
-| 13 | Copy images still loaded from the old WordPress server into this repo, so they survive the domain move | `public/wp/img/old/`, `content/extra/old-media.json`, `lib/seo.js`, `lib/content.js`, `public/wp/reno/css/global.css` | In progress |
-| 14 | Direct links instead of dead `/reno/` copies; missing event descriptions and titles | `lib/seo.js`, `content/extra/pages.json` | In progress |
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 
 ### Merging into `cms`
@@ -31,7 +29,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 | # | Task | Branch | Only these files may be changed | Status |
 |---|------|--------|---------------------------------|--------|
-| C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Not started |
+| C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Done, reviewed and merged by session B |
 | C2 | Add real photos for the 41 cities below, then check pages at phone width | `session-c/photos-phone` | `public/wp/img/cities/`, `docs/phone-check.md` | Not started |
 
 **Rules for session C**
@@ -78,3 +76,5 @@ Merged into `main` by session B on 2026-12-12. These files are unlocked, but ple
 - One `<h1>` per page: `lib/seo.js`
 - `/sacramento/` and `/bay-area/` office sites redirect here: `redirects.mjs`
 - 130 more city pages that only existed on the `/sacramento/` and `/bay-area/` office sites: data in `content/extra/cities.json`, rendered by `lib/moreCities.js` with `content/cities/template.html` (template changes apply to them automatically; a new `{{MARKER}}` also needs a value in `lib/moreCities.js`). They are added to the `/cities/` list when it renders, so `cities.html` is unchanged. They are not in the CMS; a CMS city with the same slug wins.
+- Images from the old WordPress server now live in `public/wp/img/old/`, listed in `content/extra/old-media.json` and swapped in by `localMedia()` in `lib/seo.js`. Do not add new links to `imkatconstruction.com/.../uploads/`. `tools/build_all.sh` would undo the one edit in `public/wp/reno/css/global.css` (footer background).
+- Reno posts link straight to main-site city pages that have no Reno copy: `localLinks()` in `lib/seo.js`
