@@ -556,6 +556,7 @@
       ['Fremont', 37.548, -121.989, 'fremont'], ['Palo Alto', 37.442, -122.143, 'palo-alto-adu-builder'], ['San Jose', 37.338, -121.886, 'san-jose-adu-builder'],
       ['Santa Cruz', 36.974, -122.031, ''], ['Gilroy', 37.006, -121.568, 'gilroy-adu-builder']
     ];
+    var MAJOR = ['Yuba City', 'Sacramento', 'Stockton', 'Santa Rosa', 'San Francisco', 'San Jose', 'Santa Cruz', 'Gilroy', 'Walnut Creek'];
     var AREA = [[39.32, -121.78], [39.30, -121.00], [38.95, -120.72], [38.62, -120.62], [38.20, -121.02], [37.85, -121.08], [37.55, -121.38], [37.12, -121.42],
       [36.90, -121.55], [36.88, -121.90], [36.92, -122.12], [37.25, -122.42], [37.60, -122.52], [37.82, -122.56], [38.08, -122.78], [38.42, -122.98],
       [38.62, -122.80], [38.62, -122.25], [38.82, -122.00], [39.10, -121.92]];
@@ -566,17 +567,19 @@
     var start = function () {
       var L = window.L;
       var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true, tap: true });
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        maxZoom: 13, subdomains: 'abcd',
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>'
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 16, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
       }).addTo(map);
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, opacity: .55 }).addTo(map);
       var area = L.polygon(AREA, { color: '#A88A62', weight: 2, fillColor: '#D7B285', fillOpacity: .28, smoothFactor: 2 }).addTo(map);
       CITIES.forEach(function (c) {
-        var icon = L.divIcon({ className: 'imk-cov__pin', html: '<span></span><b>' + c[0] + '</b>', iconSize: [12, 12], iconAnchor: [6, 6] });
+        var major = MAJOR.indexOf(c[0]) !== -1;
+        var icon = L.divIcon({ className: 'imk-cov__pin' + (major ? ' is-major' : ''), html: '<span></span>' + (major ? '<b>' + c[0] + '</b>' : ''), iconSize: [12, 12], iconAnchor: [6, 6] });
         var m = L.marker([c[1], c[2]], { icon: icon, keyboard: !!c[3], title: c[0] }).addTo(map);
+        if (!major) m.bindTooltip(c[0], { direction: 'top', offset: [0, -6], className: 'imk-cov__tip' });
         if (c[3]) m.on('click', function () { location.href = '/cities/' + c[3] + '/'; });
       });
-      map.fitBounds(area.getBounds(), { padding: [16, 16] });
+      map.fitBounds(area.getBounds(), { padding: [6, 6] });
     };
     var load = function () {
       if (window.L) return start();
