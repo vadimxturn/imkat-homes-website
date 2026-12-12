@@ -8,7 +8,6 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
-| 12 | Pages for the 132 cities that only exist on the `/sacramento/` and `/bay-area/` office sites | new files under `content/extra/`, `lib/extra.js` | In progress |
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 
 ### Merging into `cms`
@@ -49,3 +48,4 @@ Merged into `main` by session B on 2026-12-12. These files are unlocked, but ple
 - Duplex ADU Open House (Dec 18 2026) and interior package pages 1-4, main and Reno: `content/extra/`, `lib/extra.js`, `lib/packages.js`, `public/wp/css/packages.css`
 - One `<h1>` per page: `lib/seo.js`
 - `/sacramento/` and `/bay-area/` office sites redirect here: `redirects.mjs`
+- 130 more city pages that only existed on the `/sacramento/` and `/bay-area/` office sites: data in `content/extra/cities.json`, rendered by `lib/moreCities.js` with `content/cities/template.html` (template changes apply to them automatically; a new `{{MARKER}}` also needs a value in `lib/moreCities.js`). They are added to the `/cities/` list when it renders, so `cities.html` is unchanged. They are not in the CMS; a CMS city with the same slug wins.
