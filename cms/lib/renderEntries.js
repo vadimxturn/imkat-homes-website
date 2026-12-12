@@ -172,16 +172,42 @@ export async function renderProject(d) {
 
 // ---------------------------------------------------------------- cities
 const nl = (s) => esc(s).replace(/\n+/g, ' ');
+const CITY_ICONS = [
+  '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>',
+  '<path d="M2 12 8 7l6 5"/><path d="M4 11v9h8v-9"/><path d="M14 12l4-3 4 3v8h-8"/>',
+  '<path d="M3 10 12 4l9 6v10H3z"/><path d="M7 20v-7h10v7M7 16h10"/>',
+  '<path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/><path d="M4 13h16"/>',
+];
+const optionLink = (t) => (/garage/i.test(t) ? ['/garage-conversion/', 'Learn more →'] : /detached|cottage/i.test(t) ? ['/detached-adu/', 'Learn more →'] : ['/adu-models/', 'See models →']);
 export function renderCity(d) {
   const tpl = cmsTemplate('city-template-main');
   const h = imageOf(d.heroImage);
+  const n = d.name;
   const near = (d.nearby || []).filter((c) => c && typeof c === 'object' && c.slug && c._status !== 'draft');
+  const options = (d.options || []).filter((o) => o && o.title);
+  const rules = d.h_rules || `${n} ADU Regulations Made Simple`;
+  const has = (v) => v != null && v !== '';
   const html = fill(tpl.html, {
-    CITY: esc(d.name), COUNTY: esc(d.county), REGION: esc(d.region || 'Northern California'), HERO: esc(h.url || ''),
-    INTRO: nl(d.intro), TRUSTED: nl(d.trusted), REGULATIONS: nl(d.regulations), OPT_DETACHED: nl(d.opt_detached),
-    OPT_ATTACHED: nl(d.opt_attached), OPT_GARAGE: nl(d.opt_garage), ESTIMATE: nl(d.estimate), PROCESS: nl(d.process),
-    REASONS: nl(d.reasons), CTA: nl(d.cta), PROJECTS: tpl.projects,
+    CITY: esc(n), COUNTY: esc(d.county), REGION: esc(d.region || 'Northern California'), HERO: esc(h.url || ''),
+    H_HERO: esc(d.h_hero || `ADU Builders in ${n}, CA`), INTRO: nl(d.intro),
+    HERO_CHECKS: (d.hero_checks || []).filter((x) => x && x.text).map((x) => `<li>${esc(x.text)}</li>`).join(''),
+    H_TRUSTED: esc(d.h_trusted || `Trusted ADU Builders for ${n} Homeowners`), TRUSTED: nl(d.trusted),
+    STATS: (d.stats || []).filter((x) => x && x.value).map((x) => `<li><strong>${esc(x.value)}</strong><span>${esc(x.label)}</span></li>`).join(''),
+    H_OPTIONS: esc(d.h_options || `ADU Options That Fit ${n} Homes`), OPTIONS_LEAD: nl(d.options_lead),
+    OPTIONS: options.map((o, i) => {
+      const [href, label] = optionLink(o.title);
+      return `<li><span class="imk-svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${CITY_ICONS[i % CITY_ICONS.length]}</svg></span><h3>${esc(o.title)}</h3><p>${nl(o.text)}</p><a class="imk-svc__link" href="${href}">${label}</a></li>`;
+    }).join(''),
+    H_ESTIMATE: esc(d.h_estimate || `Estimate Your ${n} ADU Cost`), ESTIMATE: nl(d.estimate),
+    H_RULES: esc(rules), REGULATIONS: nl(d.regulations),
+    RULES_EXTRA: /regulat|rule|requirement|permit|approval|zoning|code/i.test(rules) ? tpl.rulesList : '',
+    H_PROCESS: esc(d.h_process || 'A Simple, Predictable ADU Process'), PROCESS: nl(d.process),
+    PROJECTS_TEXT: nl(d.projects_text || 'From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.'),
+    H_REASONS: esc(d.h_reasons || `Smart Reasons to Build an ADU on Your ${n} Property`), REASONS: nl(d.reasons),
+    H_CTA: esc(d.h_cta || `Request a Free ${n} ADU Estimate`), CTA: nl(d.cta), PROJECTS: tpl.projects,
     NEARBY: near.map((c) => `<li><a href="/cities/${esc(c.slug)}/">${esc(c.name)}</a></li>`).join(''),
+    MAP_CITY: esc(has(d.lat) && has(d.lng) ? JSON.stringify({ name: n, lat: d.lat, lng: d.lng }) : ''),
+    MAP_NEAR: esc(JSON.stringify(near.filter((c) => has(c.lat) && has(c.lng)).map((c) => ({ name: c.name, lat: c.lat, lng: c.lng, url: `/cities/${c.slug}/` })))),
   });
   return { tpl, html };
 }

@@ -40,14 +40,57 @@ def nearby(city):
     return "".join(f'<li><a href="{p}">{H.escape(paths[p]["name"])}</a></li>' for p in city["nearby"] if p in paths)
 
 
+ICONS = [
+    '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>',
+    '<path d="M2 12 8 7l6 5"/><path d="M4 11v9h8v-9"/><path d="M14 12l4-3 4 3v8h-8"/>',
+    '<path d="M3 10 12 4l9 6v10H3z"/><path d="M7 20v-7h10v7M7 16h10"/>',
+    '<path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/><path d="M4 13h16"/>',
+]
+
+
+def option_link(title):
+    t = title.lower()
+    if "garage" in t:
+        return "/garage-conversion/", "Learn more →"
+    if "detached" in t or "cottage" in t:
+        return "/detached-adu/", "Learn more →"
+    return "/adu-models/", "See models →"
+
+
+def options_html(opts):
+    out = []
+    for i, o in enumerate(opts):
+        href, label = option_link(o["title"])
+        out.append(f'<li><span class="imk-svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICONS[i % len(ICONS)]}</svg></span><h3>{H.escape(o["title"])}</h3><p>{H.escape(o["text"])}</p><a class="imk-svc__link" href="{href}">{label}</a></li>')
+    return "".join(out)
+
+
+RULE_WORDS = ("regulat", "rule", "requirement", "permit", "approval", "zoning", "code")
+RULES_LIST = ('<ul class="imk-svc-benefits"><li><strong>Plans that meet local code</strong><span>Size, setbacks, height and parking checked before we draw.</span></li>'
+              '<li><strong>Permits handled for you</strong><span>We prepare the drawings and work with the city through approval.</span></li></ul>')
+
+
+def map_data(c):
+    paths = {x["path"]: x for x in cities}
+    near = [{"name": paths[p]["name"], "lat": paths[p]["lat"], "lng": paths[p]["lng"], "url": p} for p in c["nearby"] if p in paths]
+    return (H.escape(json.dumps({"name": c["name"], "lat": c["lat"], "lng": c["lng"]}), quote=True),
+            H.escape(json.dumps(near), quote=True))
+
+
 def fill(t, c, shared=True):
     rep = {
         "{{CITY}}": H.escape(c["name"]), "{{COUNTY}}": H.escape(c["county"]), "{{REGION}}": H.escape(c["region"]), "{{HERO}}": c["hero"],
         "{{INTRO}}": H.escape(c["intro"]), "{{TRUSTED}}": H.escape(c["trusted"]), "{{REGULATIONS}}": H.escape(c["regulations"]),
-        "{{OPT_DETACHED}}": H.escape(c["opt_detached"]), "{{OPT_ATTACHED}}": H.escape(c["opt_attached"]), "{{OPT_GARAGE}}": H.escape(c["opt_garage"]),
-        "{{ESTIMATE}}": H.escape(c["estimate"]), "{{PROCESS}}": H.escape(c["process"]), "{{REASONS}}": H.escape(c["reasons"]),
+                "{{ESTIMATE}}": H.escape(c["estimate"]), "{{PROCESS}}": H.escape(c["process"]), "{{REASONS}}": H.escape(c["reasons"]),
         "{{CTA}}": H.escape(c["cta"]), "{{NEARBY}}": nearby(c), "{{PROJECTS}}": projects_for(c),
+        "{{H_HERO}}": H.escape(c["h_hero"]), "{{PROJECTS_TEXT}}": H.escape(c["projects_text"]), "{{H_TRUSTED}}": H.escape(c["h_trusted"]), "{{H_OPTIONS}}": H.escape(c["h_options"]),
+        "{{OPTIONS_LEAD}}": H.escape(c["options_lead"]), "{{OPTIONS}}": options_html(c["options"]), "{{H_ESTIMATE}}": H.escape(c["h_estimate"]),
+        "{{H_RULES}}": H.escape(c["h_rules"]), "{{RULES_EXTRA}}": RULES_LIST if any(w in c["h_rules"].lower() for w in RULE_WORDS) else "",
+        "{{H_PROCESS}}": H.escape(c["h_process"]), "{{H_REASONS}}": H.escape(c["h_reasons"]), "{{H_CTA}}": H.escape(c["h_cta"]),
+        "{{HERO_CHECKS}}": "".join(f"<li>{H.escape(x)}</li>" for x in c["hero_checks"]),
+        "{{STATS}}": "".join(f'<li><strong>{H.escape(x["value"])}</strong><span>{H.escape(x["label"])}</span></li>' for x in c["stats"]),
     }
+    rep["{{MAP_CITY}}"], rep["{{MAP_NEAR}}"] = map_data(c)
     for k, v in rep.items():
         t = t.replace(k, v)
     return t
@@ -102,10 +145,11 @@ troot.append(BeautifulSoup("@@BODY@@", "html.parser"))
 tmeta = {k: src_meta[k] for k in ("css", "globalCss", "wpBase", "header", "footer", "popups", "site", "bodyClass") if k in src_meta}
 tmeta.update({"html": str(ts).replace("@@BODY@@", base), "referencePath": "/cities/auburn-adu-builder/",
               "projects": '<div class="projects-wrapper">' + "".join(p["html"] for p in cards["projects"][:6]) + "</div>",
-              "faqSchema": faq_schema})
+              "faqSchema": faq_schema, "rulesList": RULES_LIST})
 json.dump(tmeta, open(os.path.join(REPO, "content", "cms", "city-template-main.json"), "w"), ensure_ascii=False)
 # CMS import data (POST /cms-import/?kind=cities)
-FIELDS = ("intro", "trusted", "regulations", "opt_detached", "opt_attached", "opt_garage", "estimate", "process", "reasons", "cta")
+FIELDS = ("intro", "trusted", "regulations", "estimate", "process", "reasons", "cta", "options", "options_lead", "hero_checks", "stats", "lat", "lng",
+          "h_hero", "projects_text", "h_trusted", "h_options", "h_estimate", "h_rules", "h_process", "h_reasons", "h_cta")
 imp = []
 for i, c in enumerate(cities):
     m = pages.get(c["path"], {})

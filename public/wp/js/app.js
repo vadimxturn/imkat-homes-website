@@ -595,6 +595,53 @@
     } else load();
   }
 
+  /* ------------------------------------------------------------------ city page map: the city, its nearby city pages and a soft service radius */
+  function initCityMap() {
+    var el = document.getElementById('imk-city-map');
+    if (!el) return;
+    var city, near;
+    try { city = JSON.parse(el.getAttribute('data-city')); near = JSON.parse(el.getAttribute('data-near') || '[]'); } catch (e) { return; }
+    if (!city || city.lat == null || city.lng == null) return;
+    var start = function () {
+      var L = window.L;
+      var map = L.map(el, { scrollWheelZoom: false, zoomControl: false, attributionControl: true, zoomSnap: 0.25 });
+      L.control.zoom({ position: 'bottomright' }).addTo(map);
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 16, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
+      }).addTo(map);
+      L.circle([city.lat, city.lng], { radius: 6000, stroke: false, fillColor: '#D7B285', fillOpacity: .28 }).addTo(map);
+      var pts = [[city.lat, city.lng]];
+      near.forEach(function (c) {
+        pts.push([c.lat, c.lng]);
+        var m = L.marker([c.lat, c.lng], { icon: L.divIcon({ className: 'imk-cov__pin', html: '<span></span>', iconSize: [12, 12], iconAnchor: [6, 6] }), title: c.name }).addTo(map);
+        m.bindTooltip(c.name, { direction: 'top', offset: [0, -6], className: 'imk-cov__tip' });
+        m.on('click', function () { location.href = c.url; });
+      });
+      L.marker([city.lat, city.lng], {
+        icon: L.divIcon({ className: 'imk-cov__pin is-major imk-city-pin', html: '<span></span><b>' + city.name.replace(/</g, '') + '</b>', iconSize: [16, 16], iconAnchor: [8, 8] }),
+        keyboard: false, zIndexOffset: 1000
+      }).addTo(map);
+      map.fitBounds(L.latLngBounds(pts), { padding: [36, 36], maxZoom: 11 });
+    };
+    var load = function () {
+      if (window.L) return start();
+      if (!document.querySelector('link[href*="leaflet.min.css"]')) {
+        var css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';
+        document.head.appendChild(css);
+      }
+      var sc = document.createElement('script');
+      sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+      sc.onload = start;
+      document.head.appendChild(sc);
+    };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: '600px 0px' });
+      io.observe(el);
+    } else load();
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -1275,6 +1322,7 @@
     try { initSvcVideo(); } catch (e) { console.error(e); }
     try { initProjectsPage(); } catch (e) { console.error(e); }
     try { initCoverageMap(); } catch (e) { console.error(e); }
+    try { initCityMap(); } catch (e) { console.error(e); }
     setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 800);
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }

@@ -95,12 +95,13 @@ function toData(kind, d, toLexical) {
     };
   }
   if (kind === 'cities') {
-    return {
-      name: d.name, slug: d.slug, county: d.county, region: d.region, order: d.order, heroImage: d.heroImage,
-      intro: d.intro, trusted: d.trusted, regulations: d.regulations, opt_detached: d.opt_detached, opt_attached: d.opt_attached,
-      opt_garage: d.opt_garage, estimate: d.estimate, process: d.process, reasons: d.reasons, cta: d.cta,
-      ...(d.nearbyIds && d.nearbyIds.length ? { nearby: d.nearbyIds } : {}), seo: d.seo, wpPath: d.wpPath,
-    };
+    const keys = ['name', 'slug', 'county', 'region', 'order', 'heroImage', 'intro', 'trusted', 'regulations', 'estimate', 'process', 'reasons', 'cta',
+      'options', 'options_lead', 'stats', 'lat', 'lng', 'h_hero', 'projects_text', 'h_trusted', 'h_options', 'h_estimate', 'h_rules', 'h_process',
+      'h_reasons', 'h_cta', 'seo', 'wpPath'];
+    const out = Object.fromEntries(keys.filter((k) => d[k] != null).map((k) => [k, d[k]]));
+    out.hero_checks = (d.hero_checks || []).map((text) => ({ text }));
+    if (d.nearbyIds && d.nearbyIds.length) out.nearby = d.nearbyIds;
+    return out;
   }
   if (kind === 'events') {
     return {
