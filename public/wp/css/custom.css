@@ -1293,3 +1293,7 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   .imk-svc-sec .model-card, .imk-svc-sec .project-item, .imk-svc-sec .model-image-wrapper, .imk-svc-sec .project-image, .imk-svc-sec .model-image-wrapper > a, .imk-svc-sec .project-image > a { height: auto !important; min-height: 0 !important; }
   .imk-svc-sec .model-image-wrapper > a, .imk-svc-sec .project-image > a { display: block; }
 }
+.model-card .models-location-wrapper { margin: 0 0 2px !important; padding: 0 !important; }
+.model-card .models-location-wrapper p { display: flex; align-items: center; margin: 0 !important; color: #D7B285 !important; font-family: Montserrat, sans-serif !important; font-size: 13px !important; font-weight: 500 !important; }
+.model-card .models-location-wrapper svg { display: none !important; }
+.model-card .models-location-wrapper span { color: inherit !important; }
