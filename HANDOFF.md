@@ -28,6 +28,15 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app.js`, `tools/`, and the CMS (`cms/`, `payload.config.js`). Session B stays out of these. Session A: add your own tasks here.
 
+| Task | Files | Status |
+|------|-------|--------|
+| City pages redesign: 91 pages (80 existing + 11 new) from `content/cities/cities.json` + `content/cities/template.html`, map on each page | `content/cities/`, `tools/extract_cities.py`, `tools/build_cities.py`, `content/wp/html/cities-*.html` | Done, on `main` and `cms` |
+| Cities collection in the CMS (`/admin` → City pages), CMS-first rendering of `/cities/<slug>/` | `cms/collections/Cities.js`, `cms/lib/*`, `app/cms-import/route.js` (cms branch) | Done; data import waits for the first admin login |
+| Merged session B's `main` into `cms` (package.json: cms version; lead route: cms version + 503 when a lead is neither saved nor forwarded) | | Done 2026-12-12 |
+| Still to do: add the Dec 18 Duplex ADU Open House as a CMS event (needs the admin login) | | Open |
+
+Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
+
 ## Done
 
 Merged into `main` by session B on 2026-12-12. These files are unlocked, but please keep the behaviour:
