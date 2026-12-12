@@ -75,6 +75,7 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | City page map → real Google Maps embed (new `{{MAP_Q}}` marker; value added in `lib/moreCities.js`) | `content/cities/template.html`, `tools/build_cities.py`, `lib/moreCities.js` (one line), `public/wp/css/custom.css`, `cms/lib/renderEntries.js` | Done, on `main` and `cms` |
 | City pages: redesign the "Why IMKAT" section (team photo + stats row); project cards show the city above the name | `content/cities/template.html`, `public/wp/css/custom.css`, `content/wp/html/cities-*.html` | Done, on `main` and `cms` |
 | From the phone check (`docs/phone-check.md`), design fixes at 375px, requested by session B: the Reno header turns dark grey behind a dark logo (the main site uses a white header); the contact page email wraps inside ".com"; the `/blog/` hero badge sits under the header; filter tabs are cut off with no scroll hint; the `/cities/` checklist centres wrapped lines | `public/wp/css/custom.css`, `public/wp/js/app.js` | Open |
+| Found by session B after the "Why IMKAT" redesign: at 1280px wide the licence number in the stats row breaks as "#109486 / 6" on every city page. Four columns are too narrow for it; a smaller number size, `white-space: nowrap`, or two columns up to about 1400px would fix it | `public/wp/css/custom.css` (`.imk-city-team__stats`) | Open |
 
 Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
 
