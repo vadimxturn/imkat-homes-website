@@ -1459,3 +1459,27 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-fin__list--hero li { background: #fff; }
 .imk-svc-cta__box--person .imk-svc-cta__img { max-width: 300px; }
 @media (max-width: 520px) { .imk-fin__list--hero { grid-template-columns: 1fr; } }
+
+/* ---------- Pool house / tiny home blocks ---------- */
+.imk-svc-hero__rating { margin: 20px 0 0; color: #6B6B6B; font-size: 13px; }
+.imk-svc-hero__rating strong { color: #0F0F0F; font-weight: 600; }
+.imk-fin__list--white li { background: #fff; }
+.imk-steps7 { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.imk-steps7 li { display: flex; flex-direction: column; border-radius: 20px; background: #FAF8F3; overflow: hidden; }
+.imk-steps7 img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.imk-steps7 li > div { padding: 18px 20px 22px; }
+.imk-steps7__n { display: inline-block; margin-bottom: 8px; color: #A88A62; font-size: 13px; font-weight: 600; letter-spacing: .08em; }
+.imk-steps7 h3 { margin: 0 0 6px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: 18px; font-weight: 600; }
+.imk-steps7 p { margin: 0; color: #6B6B6B; font-size: 14px; line-height: 1.55; }
+.imk-steps7 li:last-child { grid-column: span 1; background: #0F0F0F; }
+.imk-steps7 li:last-child h3 { color: #fff; }
+.imk-steps7 li:last-child p { color: rgba(255,255,255,.7); }
+.imk-regions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.imk-region { padding: 24px; border-radius: 20px; background: #fff; }
+.imk-region h3 { margin: 0 0 14px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: 18px; font-weight: 600; }
+.imk-region ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.imk-region li a, .imk-region li span { display: inline-flex; align-items: center; height: 36px; padding: 0 14px; border-radius: 999px; background: #FAF8F3; border: 1px solid #EFE9DF; color: #0F0F0F !important; font-size: 14px; font-weight: 500; text-decoration: none !important; transition: background .2s, color .2s, border-color .2s; }
+.imk-region li a:hover { background: #0F0F0F; border-color: #0F0F0F; color: #fff !important; }
+.imk-regions__note { margin: 24px 0 0; text-align: center; color: #555; font-size: 15px; }
+@media (max-width: 1024px) { .imk-steps7, .imk-regions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .imk-steps7, .imk-regions { grid-template-columns: 1fr; } }
