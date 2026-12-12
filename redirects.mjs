@@ -84,4 +84,7 @@ const officeSites = [
   localCatchAll('san-jose'),
 ];
 
-export const legacyRedirects = [...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
+// Ad landing pages: old versions, and /reno/ copies of pages that only exist on the main site
+const landing = JSON.parse(fs.readFileSync(new URL('./content/landing/redirects.json', import.meta.url), 'utf8')).map((r) => ({ ...r, permanent: false }));
+
+export const legacyRedirects = [...landing, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
