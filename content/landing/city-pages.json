@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/stockton/",
+    "id": "stockton",
+    "postId": "31409",
+    "city": "Stockton",
+    "title": "ADU Builder in Stockton, CA | IMKAT Homes",
+    "description": "Stockton ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": ["Tracy", "Lodi", "Linden", "Manteca", "Lathrop"],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31411",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114801/Stockton-and-surrounding-service-map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114801/Stockton-and-surrounding-service-map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114801/Stockton-and-surrounding-service-map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114801/Stockton-and-surrounding-service-map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "Stockton and surrounding service area map"
+    }
+  },
+  {
+    "path": "/santa-cruz/",
+    "id": "santa-cruz",
+    "postId": "31390",
+    "city": "Santa Cruz",
+    "title": "ADU Builder in Santa Cruz, CA | IMKAT Homes",
+    "description": "ADU Builder in Santa Cruz · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": ["Scotts Valley", "Live Oak", "Capitola", "Aptos", "Rio Del Mar"],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31405",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114055/Santa-Cruz-service-area-map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114055/Santa-Cruz-service-area-map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114055/Santa-Cruz-service-area-map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114055/Santa-Cruz-service-area-map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "Santa Cruz and surrounding service area map"
+    }
+  }
+]

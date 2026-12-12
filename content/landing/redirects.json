@@ -1,0 +1,6 @@
+[
+  { "source": "/general-landing-old/", "destination": "/general-landing/" },
+  { "source": "/investment-landing-old/", "destination": "/investment-landing/" },
+  { "source": "/reno/stockton/", "destination": "/stockton/" },
+  { "source": "/reno/santa-cruz/", "destination": "/santa-cruz/" }
+]

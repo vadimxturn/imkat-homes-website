@@ -1,0 +1,17 @@
+.imk-tl{--imk-gold:#D7B285;--imk-track:#E8DFD2;--imk-tan:#EFE6D8;--imk-gray:#8A8A8A;--imk-dark:#1F1F1F;position:relative}
+.imk-tl .imk-tl-track,.imk-tl .imk-tl-fill{position:absolute;width:3px;margin-left:-1.5px;border-radius:2px;pointer-events:none;z-index:0}
+.imk-tl .imk-tl-track{background:var(--imk-track)}
+.imk-tl .imk-tl-fill{background:var(--imk-gold);height:0}
+.imk-tl .imk-tl-step{position:relative;z-index:1;opacity:.75;border:1px solid transparent;box-shadow:0 0 0 rgba(0,0,0,0);transform:translateY(0);transition:opacity .3s ease-out,border-color .3s ease-out,box-shadow .3s ease-out,transform .3s ease-out}
+.imk-tl .imk-tl-step:not(.is-active):not(.is-done) *:not(.imk-tl-num):not(.imk-tl-num *){color:var(--imk-gray)!important}
+.imk-tl .imk-tl-num{position:relative;z-index:2;background:var(--imk-tan)!important;transition:background-color .3s ease-out,color .3s ease-out}
+.imk-tl .imk-tl-num,.imk-tl .imk-tl-num *{color:var(--imk-gray)!important;transition:color .3s ease-out}
+.imk-tl .imk-tl-num *{background:transparent!important}
+.imk-tl .imk-tl-step.is-active,.imk-tl .imk-tl-step.is-done{opacity:1}
+.imk-tl .imk-tl-step.is-active{border-color:var(--imk-gold);box-shadow:0 10px 24px rgba(0,0,0,.08);transform:translateY(-4px)}
+.imk-tl .imk-tl-step.is-active .imk-tl-num,.imk-tl .imk-tl-step.is-done .imk-tl-num{background:var(--imk-gold)!important}
+.imk-tl .imk-tl-step.is-active .imk-tl-num,.imk-tl .imk-tl-step.is-active .imk-tl-num *,.imk-tl .imk-tl-step.is-done .imk-tl-num,.imk-tl .imk-tl-step.is-done .imk-tl-num *{color:var(--imk-dark)!important}
+.imk-tl .imk-tl-num.is-pulse{animation:imk-tl-pulse .4s ease-out 1}
+@keyframes imk-tl-pulse{0%{transform:scale(1)}50%{transform:scale(1.08)}100%{transform:scale(1)}}
+.imk-tl.imk-tl-static .imk-tl-step,.imk-tl.imk-tl-static .imk-tl-num,.imk-tl.imk-tl-static .imk-tl-num *{transition:none!important;animation:none!important}
+@media (prefers-reduced-motion:reduce){.imk-tl .imk-tl-step,.imk-tl .imk-tl-num,.imk-tl .imk-tl-num *{transition:none!important;animation:none!important}}
