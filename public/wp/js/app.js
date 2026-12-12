@@ -388,7 +388,7 @@
       var wrap = document.createElement('div');
       wrap.className = 'imk-more';
       wrap.hidden = true;
-      wrap.innerHTML = '<button type="button" class="imk-more__btn">Load more ' + (type === 'projects' ? 'projects' : 'models') + '</button>';
+      wrap.innerHTML = '<button type="button" class="imk-more__btn"><span class="imk-more__d">Load more ' + type + '</span><span class="imk-more__m">See all ' + type + '</span></button>';
       grid.parentNode.insertBefore(wrap, grid.nextSibling);
       var btn = wrap.firstChild;
       var shown = function () {
@@ -405,8 +405,12 @@
         var s = shown(), bed = type === 'models' ? bedroom() : '';
         return (cards[type] || []).filter(function (c) { return !s[c.href] && (!bed || (c.beds || []).indexOf(bed) !== -1); });
       };
-      var update = function () { getCards().then(function (cards) { wrap.hidden = !remaining(cards).length; }); };
+      var update = function () { getCards().then(function (cards) { wrap.hidden = !remaining(cards).length && window.innerWidth > 880; }); };
       btn.addEventListener('click', function () {
+        if (grid.classList.contains('slick-initialized') || window.innerWidth <= 880) {
+          location.href = wpBase() + (type === 'projects' ? '/adu-projects/' : '/adu-models/');
+          return;
+        }
         btn.disabled = true;
         getCards().then(function (cards) {
           var next = remaining(cards).slice(0, batch);
@@ -426,6 +430,40 @@
         var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); update(); } }, { rootMargin: '800px 0px' });
         io.observe(grid);
       } else update();
+    });
+  }
+
+
+  /* ------------------------------------------------------------------ reviews on phones: swipeable rows that auto-scroll (CSS marquee pauses for good on touch) */
+  function initRevMobile() {
+    if (window.innerWidth > 767) return;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    Array.prototype.forEach.call(document.querySelectorAll('.imk-rev__row'), function (row) {
+      var track = row.querySelector('.imk-rev__track');
+      if (!track || row.classList.contains('is-js')) return;
+      row.classList.add('is-js');
+      var dir = row.classList.contains('imk-rev__row--right') ? -1 : 1;
+      var half = function () { return track.scrollWidth / 2; };
+      var pos = dir < 0 ? half() : 0, paused = false, timer = null, last = null, speed = 0.03;
+      row.scrollLeft = pos;
+      var hold = function () { paused = true; clearTimeout(timer); };
+      var release = function () { clearTimeout(timer); timer = setTimeout(function () { pos = row.scrollLeft; paused = false; }, 3000); };
+      row.addEventListener('touchstart', hold, { passive: true });
+      row.addEventListener('touchend', release, { passive: true });
+      row.addEventListener('scroll', function () { if (paused) pos = row.scrollLeft; }, { passive: true });
+      if (reduce) return;
+      var step = function (ts) {
+        if (last != null && !paused) {
+          var h = half();
+          pos += dir * speed * Math.min(ts - last, 50);
+          if (pos >= h) pos -= h;
+          if (pos <= 0) pos += h;
+          row.scrollLeft = pos;
+        }
+        last = ts;
+        requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
     });
   }
 
@@ -1107,6 +1145,7 @@
     try { initInstagramFeed(); } catch (e) { console.error(e); }
     try { initAreas(); } catch (e) { console.error(e); }
     try { initSvcVideo(); } catch (e) { console.error(e); }
+    setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 800);
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }

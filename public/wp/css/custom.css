@@ -1483,3 +1483,55 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-regions__note { margin: 24px 0 0; text-align: center; color: #555; font-size: 15px; }
 @media (max-width: 1024px) { .imk-steps7, .imk-regions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .imk-steps7, .imk-regions { grid-template-columns: 1fr; } }
+
+/* ================= Phone pass ================= */
+/* menu button: light circle, dark icon (was dark on dark) */
+.wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"] { background: #fff !important; border: 1px solid #E6DFD3 !important; color: #0F0F0F !important; }
+.wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"] svg, .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"] svg * { fill: #0F0F0F !important; color: #0F0F0F !important; }
+.wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"] svg [stroke]:not([stroke="none"]) { stroke: #0F0F0F !important; }
+/* load more / see all labels */
+.imk-more__m { display: none; }
+@media (max-width: 880px) { .imk-more__d { display: none; } .imk-more__m { display: inline; } }
+/* sliders on phones: gap between cards */
+@media (max-width: 880px) {
+  .models-grid.slick-initialized .slick-slide, .projects-wrapper.slick-initialized .slick-slide { padding: 0 6px; box-sizing: border-box; }
+  .models-grid.slick-initialized .slick-list, .projects-wrapper.slick-initialized .slick-list { margin: 0 -6px; }
+  .models-grid.slick-initialized .slick-dots, .projects-wrapper.slick-initialized .slick-dots { margin-top: 14px; }
+}
+/* reviews on phones: swipeable rows driven by JS */
+@media (max-width: 767px) {
+  .imk-rev__row.is-js { overflow-x: auto !important; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .imk-rev__row.is-js::-webkit-scrollbar { display: none; }
+  .imk-rev__row.is-js .imk-rev__track { animation: none !important; transform: none !important; margin-left: 0 !important; }
+}
+/* service pages on phones: copy first, picture second and smaller */
+@media (max-width: 900px) {
+  .imk-svc-hero__media { order: 0 !important; margin-top: 8px; }
+  .imk-svc-hero__media img { aspect-ratio: 4 / 3 !important; }
+  .imk-fin__media--phone { order: 0 !important; }
+  .imk-fin__phone { max-height: 380px !important; }
+  .imk-svc-split__media { order: 0; }
+}
+@media (max-width: 600px) {
+  .imk-svc-hero__title { font-size: 34px !important; }
+  .imk-svc-hero__text { font-size: 16px; margin-bottom: 22px; }
+  .imk-svc__title { font-size: 28px !important; }
+  .imk-svc__head { margin-bottom: 28px; }
+  .imk-svc-sec { padding-top: 56px; padding-bottom: 56px; }
+  .imk-fin__phone { max-height: 320px !important; }
+}
+/* headline → text spacing in kept Elementor sections on phones */
+@media (max-width: 767px) {
+  main .elementor-widget-heading + .elementor-widget-text-editor, main .elementor-widget-heading + .elementor-widget-icon-list { margin-top: 12px !important; }
+  main .elementor-widget-text-editor + .elementor-widget-heading { margin-top: 6px !important; }
+  main .elementor-widget-text-editor:has(+ .elementor-widget-heading) { margin-bottom: 6px !important; }
+  main .elementor-widget-heading .elementor-heading-title { line-height: 1.15 !important; }
+  main .elementor-widget-text-editor, main .elementor-widget-text-editor p { line-height: 1.6 !important; }
+}
+/* comparison tables (finance breakdown, investors): scroll sideways on phones instead of squashing */
+@media (max-width: 900px) {
+  [data-id="75d5ce6"], [data-id="436b7a7"] { overflow-x: auto !important; -webkit-overflow-scrolling: touch; padding-bottom: 8px !important; }
+  [data-id="3dad032"] { min-width: 780px !important; width: 780px !important; flex-wrap: nowrap !important; }
+  [data-id="b83e296"] { min-width: 720px !important; width: 720px !important; flex-wrap: nowrap !important; }
+  [data-id="3dad032"] .elementor-heading-title, [data-id="3dad032"] .elementor-icon-list-text, [data-id="b83e296"] .elementor-heading-title, [data-id="b83e296"] .elementor-icon-list-text { font-size: 13px !important; line-height: 1.35 !important; word-break: normal !important; overflow-wrap: normal !important; }
+}
