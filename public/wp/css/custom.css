@@ -1807,3 +1807,38 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-card-tag { display: inline-block; margin: 0 0 10px; padding: 4px 10px; border-radius: 999px; background: #F3ECE1; color: #5A4B38; font-size: 12px; font-weight: 600; }
 .imk-card-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 16px; }
 .imk-card-links a { color: #0F0F0F !important; font-size: 14px; font-weight: 600; text-decoration: none !important; border-bottom: 1px solid #D7B285; }
+/* legal pages + offices + listing headers */
+.imk-legal-hero, .imk-list-hero { padding: clamp(130px, 14vw, 170px) 0 clamp(36px, 5vw, 56px); background: #FAF8F3; }
+.imk-legal-hero h1, .imk-list-hero h1 { margin: 14px 0 0; max-width: 900px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: clamp(34px, 4.6vw, 58px); font-weight: 600; line-height: 1.06; letter-spacing: -.03em; }
+.imk-legal-hero__text, .imk-list-hero__text { max-width: 720px; margin: 16px 0 0; color: #6B6B6B; font-size: clamp(16px, 1.3vw, 18px); line-height: 1.6; }
+.imk-list-hero { text-align: center; }
+.imk-list-hero h1, .imk-list-hero__text { margin-left: auto; margin-right: auto; }
+.imk-list-body { padding-top: clamp(28px, 4vw, 48px); }
+.imk-legal__grid { display: grid; grid-template-columns: 260px minmax(0, 760px); gap: clamp(32px, 5vw, 72px); justify-content: center; align-items: start; }
+.imk-legal__grid:not(:has(.imk-legal__toc)) { grid-template-columns: minmax(0, 760px); }
+.imk-legal__toc { position: sticky; top: 110px; padding: 22px; border-radius: 20px; background: #FAF8F3; }
+.imk-legal__toc p { margin: 0 0 10px; color: #A88A62; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.imk-legal__toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.imk-legal__toc a { color: #3D3D3D !important; font-size: 14px; line-height: 1.35; text-decoration: none !important; }
+.imk-legal__toc a:hover { color: #0F0F0F !important; }
+.imk-legal__body { color: #3D3D3D; font-size: 16.5px; line-height: 1.75; }
+.imk-legal__body h2 { margin: 40px 0 10px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: clamp(20px, 2vw, 24px); font-weight: 600; letter-spacing: -.01em; scroll-margin-top: 110px; }
+.imk-legal__body h2:first-child { margin-top: 0; }
+.imk-legal__body p, .imk-legal__body ul, .imk-legal__body ol { margin: 0 0 14px; }
+.imk-legal__body ul, .imk-legal__body ol { padding-left: 22px; }
+.imk-legal__body a { color: #0F0F0F !important; text-decoration: underline; text-decoration-color: #D7B285; text-underline-offset: 3px; }
+.imk-offices { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.imk-office { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-radius: 28px; overflow: hidden; background: #FAF8F3; }
+.imk-office:nth-child(even) .imk-office__map { order: 2; }
+.imk-office__map { min-height: 360px; }
+.imk-office__map iframe { display: block; width: 100%; height: 100%; min-height: 360px; border: 0; }
+.imk-office__body { padding: clamp(28px, 4vw, 48px); }
+.imk-office__body h2 { margin: 10px 0 10px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: clamp(24px, 2.6vw, 32px); font-weight: 600; }
+.imk-office__body > p { margin: 0 0 16px; color: #6B6B6B; font-size: 15.5px; line-height: 1.6; }
+.imk-office__addr { color: #3D3D3D !important; }
+.imk-office__addr strong { color: #0F0F0F; }
+.imk-office__hours { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 8px; }
+.imk-office__hours li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; border-radius: 14px; background: #fff; font-size: 14px; }
+.imk-office__hours span { color: #6B6B6B; }
+.imk-office__hours strong { color: #0F0F0F; font-weight: 600; text-align: right; }
+@media (max-width: 900px) { .imk-legal__grid { grid-template-columns: minmax(0, 1fr); } .imk-legal__toc { position: static; } .imk-office { grid-template-columns: 1fr; } .imk-office:nth-child(even) .imk-office__map { order: 0; } .imk-office__map, .imk-office__map iframe { min-height: 260px; } }

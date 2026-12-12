@@ -341,6 +341,10 @@ def build(pid):
         if "imk-faq" in cls:
             parts.append("{{FAQ}}")
             continue
+        own = [c for c in cls if c.startswith("imk-")]
+        if own:  # a section already redesigned earlier (open house, finance, interior packages ...): keep it
+            parts.append("{{HTML:." + own[0] + "}}")
+            continue
         if sec.select_one(".project-item"):
             d = section_data(sec, {})
             d["keep"] = []

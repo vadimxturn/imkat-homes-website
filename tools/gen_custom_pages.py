@@ -535,6 +535,162 @@ def process():
 
 PAGES["adu-process"] = process
 
+
+# ---------------------------------------------------------------- legal pages: clean reading layout
+def legal(pid):
+    p = Page(pid)
+    root = p.s.find(attrs={"data-elementor-type": True})
+    secs = [x for x in root.find_all(recursive=False) if x.name]
+    title = txt(secs[0].find(["h1", "h2"])) or txt(secs[0])
+    ws = [w for w in secs[1].select(".elementor-widget") if not w.find_parent(class_="elementor-widget")]
+    blocks, seen, toc = [], set(), []
+    for i, w in enumerate(ws):
+        wt = w.get("data-widget_type", "").split(".")[0]
+        t = txt(w)
+        if not t or t in seen:
+            continue
+        seen.add(t)
+        if wt == "heading":
+            nxt = ws[i + 1] if i + 1 < len(ws) else None
+            if nxt is not None and nxt.get("data-widget_type", "").startswith("heading"):
+                continue  # a leftover heading with no text under it
+            hid = "l" + str(len(toc))
+            toc.append((hid, t))
+            blocks.append(f'<h2 id="{hid}">{e(t)}</h2>')
+        else:
+            inner = w.select_one(".elementor-widget-container") or w
+            frag = BeautifulSoup(inner.decode_contents(), "html.parser")
+            for x in frag.find_all(True):
+                for k in list(x.attrs):
+                    if k not in ("href",):
+                        del x.attrs[k]
+            html_ = str(frag).strip()
+            if not frag.find(["p", "ul", "ol"]):
+                html_ = f"<p>{html_}</p>"
+            blocks.append(html_)
+    nav = "".join(f'<li><a href="#{h}">{e(t)}</a></li>' for h, t in toc)
+    body = f'''<section class="imk-legal-hero" aria-labelledby="pg-title">
+<div class="imk-svc__inner">
+<p class="imk-eyebrow">IMKAT Homes</p>
+<h1 id="pg-title">{e(title)}</h1>
+</div>
+</section>
+
+<section class="imk-svc-sec imk-legal">
+<div class="imk-svc__inner imk-legal__grid">
+{f'<nav class="imk-legal__toc" aria-label="On this page"><p>On this page</p><ol>{nav}</ol></nav>' if len(toc) > 2 else ""}
+<article class="imk-legal__body">
+{"".join(blocks)}
+</article>
+</div>
+</section>
+'''
+    write(pid, body)
+
+
+for _pid in ("privacy-policy", "terms-and-conditions", "solar-offer-terms-and-conditions"):
+    PAGES[_pid] = (lambda q: (lambda: legal(q)))(_pid)
+
+
+# ---------------------------------------------------------------- Our Offices
+def offices():
+    p = Page("our-offices")
+    eb, h, lead = p.head("73395e1")
+    cards = []
+    for sid in ("4f96ff1", "4d4fe04", "c2f10d4"):
+        ws = p.widgets(sid)
+        name = next(w["text"] for w in ws if w["type"] == "heading")
+        desc = next(w["text"] for w in ws if w["type"] == "text-editor" and len(w["text"]) > 40)
+        boxes = []
+        for w in ws:
+            if w["type"] == "icon-box":
+                ti = txt(w["el"].select_one(".elementor-icon-box-title"))
+                de = txt(w["el"].select_one(".elementor-icon-box-description"))
+                boxes.append((ti, de))
+        hours = [b for b in boxes if re.search(r"day", b[0])]
+        addr = next((b for b in boxes if not re.search(r"day", b[0])), ("", ""))
+        a = p.sec(sid).select_one('[data-widget_type^="button"] a[href]')
+        cards.append({"name": name, "desc": desc, "hours": hours, "addr": addr[0], "note": addr[1], "href": (a["href"].rstrip("/") + "/") if a else "/"})
+    lis = []
+    for c in cards:
+        q = c["addr"].replace(" ", "+") if re.search(r"\d", c["addr"]) else (c["name"].replace(" Office", "") + "+" + c["addr"]).replace(" ", "+")
+        hours = "".join(f"<li><span>{e(a)}</span><strong>{e(b)}</strong></li>" for a, b in c["hours"])
+        lis.append(f'''<li class="imk-office">
+<div class="imk-office__map"><iframe src="https://maps.google.com/maps?q={e(q)}&amp;t=m&amp;z=13&amp;output=embed" title="Map: {e(c["name"])}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<div class="imk-office__body">
+<p class="imk-eyebrow">Find Us</p>
+<h2>{e(c["name"])}</h2>
+<p>{e(c["desc"])}</p>
+<p class="imk-office__addr"><strong>{e(c["addr"])}</strong><br>{e(c["note"])}</p>
+<ul class="imk-office__hours">{hours}</ul>
+<div class="imk-svc__ctas"><a class="imk-svc__btn" href="{e(c["href"])}">Visit Website <span aria-hidden="true">→</span></a><a class="imk-svc__btn imk-svc__btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination={e(q)}" target="_blank" rel="noopener">Get Directions</a></div>
+</div>
+</li>''')
+    body = f'''<section class="imk-legal-hero imk-legal-hero--offices" aria-labelledby="pg-title">
+<div class="imk-svc__inner">
+<p class="imk-eyebrow">{e(eb)}</p>
+<h1 id="pg-title">{e(h)}</h1>
+<p class="imk-legal-hero__text">{e(lead)}</p>
+</div>
+</section>
+
+<section class="imk-svc-sec">
+<div class="imk-svc__inner">
+<ul class="imk-offices">{"".join(lis)}</ul>
+</div>
+</section>
+
+{{{{REVIEWS}}}}
+
+{{{{FAQ}}}}
+
+{cta_section(p.head("22badeb")[0], p.head("22badeb")[1], p.head("22badeb")[2], "Book a Free Consultation", "sec-cta", items=(p.first("22badeb", "icon-list") or {"items": []})["items"])}
+'''
+    write("our-offices", body)
+
+
+PAGES["our-offices"] = offices
+
+
+# ---------------------------------------------------------------- listing pages: new header, the working grid kept as is
+def listing(pid, hero_sid, keep_sid, cta_sid, extra_eyebrow):
+    p = Page(pid)
+    eb, h, lead = p.head(hero_sid)
+    ws = p.widgets(hero_sid)
+    btns = [(w["text"], w["el"].find("a", href=True)) for w in ws if w["type"] == "button"]
+    btn_html = "".join(
+        f'<a class="imk-svc__btn{"" if i == 0 else " imk-svc__btn--ghost"}" href="{("{{QUOTE}}" if (not a or "elementor-action" in a.get("href", "")) else a["href"])}">{e(t)}{" <span aria-hidden=\"true\">→</span>" if i == 0 else ""}</a>'
+        for i, (t, a) in enumerate(btns[:2]))
+    c_eb, c_h, c_lead = p.head(cta_sid) if cta_sid else ("", "", "")
+    c_items = (p.first(cta_sid, "icon-list") or {"items": []})["items"] if cta_sid else []
+    body = f'''<section class="imk-list-hero" aria-labelledby="pg-title">
+<div class="imk-svc__inner">
+<p class="imk-eyebrow">{e(eb or extra_eyebrow)}</p>
+<h1 id="pg-title">{e(h)}</h1>
+{f'<p class="imk-list-hero__text">{e(lead)}</p>' if lead else ""}
+{f'<div class="imk-svc__ctas imk-svc__ctas--center">{btn_html}</div>' if btn_html else ""}
+</div>
+</section>
+
+<section class="imk-svc-sec imk-list-body">
+<div class="imk-svc__inner">
+{"".join(f'{{{{HTML:[data-id="{k}"]}}}}' for k in keep_sid.split(","))}
+</div>
+</section>
+
+{{{{REVIEWS}}}}
+
+{{{{FAQ}}}}
+
+{cta_section(c_eb, c_h or "Let’s Build Your Dream ADU Together", c_lead or "Free consultation & on-site assessment.", "Book a Free Consultation", "sec-cta", items=c_items) if cta_sid else ""}
+'''
+    write(pid, body)
+
+
+PAGES["adu-models"] = lambda: listing("adu-models", "e8e50a0", "f489798", "e92327c", "ADU Models")
+PAGES["adu-projects"] = lambda: listing("adu-projects", "e7c42d4", "06bc64d", "e92327c", "Completed Projects")
+PAGES["blog"] = lambda: listing("blog", "ee936ca", "7814b1e,447ceb0", "cd82927", "ADU Resources")
+
 for pid, fn in PAGES.items():
     if not ONLY or pid in ONLY:
         fn()
