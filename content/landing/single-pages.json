@@ -8,7 +8,9 @@
     "robots": "follow, noindex",
     "header": "empty",
     "footer": "empty",
-    "popups": ["6531"],
+    "popups": [
+      "6531"
+    ],
     "css": [
       "/wp/css/f/gins-elementor-assets-lib-animations-styles-fadeinup-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
@@ -44,7 +46,9 @@
     "robots": "follow, noindex",
     "header": "empty",
     "footer": "empty",
-    "popups": ["26482"],
+    "popups": [
+      "26482"
+    ],
     "css": [
       "/wp/css/f/gins-elementor-assets-lib-animations-styles-fadeinup-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
@@ -63,7 +67,9 @@
     "robots": "follow, noindex",
     "header": "empty",
     "footer": "empty",
-    "popups": ["6531"],
+    "popups": [
+      "6531"
+    ],
     "css": [
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
@@ -82,7 +88,9 @@
     "robots": "follow, noindex",
     "header": "empty",
     "footer": "empty",
-    "popups": ["6531"],
+    "popups": [
+      "6531"
+    ],
     "css": [
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
@@ -101,7 +109,9 @@
     "robots": "follow, noindex",
     "header": "empty",
     "footer": "empty",
-    "popups": ["6531"],
+    "popups": [
+      "6531"
+    ],
     "css": [
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
@@ -122,7 +132,9 @@
     "robots": "follow, noindex",
     "header": "empty",
     "footer": "empty",
-    "popups": ["6531"],
+    "popups": [
+      "6531"
+    ],
     "css": [
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
@@ -145,7 +157,10 @@
     "robots": "follow, noindex",
     "header": "h88",
     "footer": "f759",
-    "popups": ["6531", "128"],
+    "popups": [
+      "6531",
+      "128"
+    ],
     "css": [
       "/wp/css/f/wp-content-uploads-elementor-css-post-88-css.css",
       "/wp/landing/css/widget-spacer.min.css",
@@ -153,6 +168,63 @@
       "/wp/landing/css/slideInUp.min.css",
       "/wp/landing/css/motion-fx.min.css",
       "/wp/landing/css/post-25974.css"
+    ]
+  },
+  {
+    "path": "/thank-you/",
+    "id": "thank-you",
+    "postId": "5386",
+    "title": "Thank You | IMKAT Homes",
+    "description": "Thank you for reaching out to IMKAT Homes. Our team will be in touch shortly.",
+    "robots": "follow, noindex",
+    "header": "h959",
+    "footer": "f759",
+    "popups": [
+      "6531",
+      "128"
+    ],
+    "css": [
+      "/wp/css/f/wp-content-uploads-elementor-css-post-959-css.css",
+      "/wp/css/f/wp-content-uploads-elementor-css-post-1442-css.css",
+      "/wp/landing/css/post-5386.css"
+    ]
+  },
+  {
+    "path": "/finance-thank-you/",
+    "id": "finance-thank-you",
+    "postId": "7318",
+    "title": "Thank You | IMKAT Homes",
+    "description": "Thank you for reaching out to IMKAT Homes about ADU financing. Our team will be in touch shortly.",
+    "robots": "follow, noindex",
+    "header": "h959",
+    "footer": "f759",
+    "popups": [
+      "6531",
+      "128"
+    ],
+    "css": [
+      "/wp/css/f/wp-content-uploads-elementor-css-post-959-css.css",
+      "/wp/css/f/wp-content-uploads-elementor-css-post-1442-css.css",
+      "/wp/landing/css/post-7318.css"
+    ]
+  },
+  {
+    "path": "/event-thank-you/",
+    "id": "event-thank-you",
+    "postId": "1008",
+    "title": "You’re All Set for the Event | IMKAT Homes",
+    "description": "Thank you for registering for an IMKAT Homes event. We look forward to seeing you there.",
+    "robots": "follow, noindex",
+    "header": "h959",
+    "footer": "f759",
+    "popups": [
+      "6531",
+      "128"
+    ],
+    "css": [
+      "/wp/css/f/wp-content-uploads-elementor-css-post-959-css.css",
+      "/wp/css/f/wp-content-uploads-elementor-css-post-1442-css.css",
+      "/wp/landing/css/post-1008.css"
     ]
   }
 ]
