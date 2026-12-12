@@ -1,5 +1,6 @@
-import { pageHtml, getShell, allPaths } from '@/lib/content';
-import { withAlt, localLinks, singleH1 } from '@/lib/seo';
+import { pageHtml, getShell, allPaths, SITE_URL } from '@/lib/content';
+import { withAlt, fixCopy, localLinks, localMedia, singleH1 } from '@/lib/seo';
+import { linkSvgs } from '@/lib/svg';
 
 const shell = getShell();
 const PATHS = new Set(allPaths());
@@ -20,9 +21,9 @@ function popupMarkup(id, html) {
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
 export default function WpPage({ page, html: htmlOverride }) {
-  const html = singleH1(localLinks(withAlt(htmlOverride ?? pageHtml(page.id)), PATHS));
+  const html = singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS));
   const header = shell.parts[page.header] || shell.parts.h959 || '';
-  const footer = shell.parts[page.footer] || shell.parts.f759 || '';
+  const footer = linkSvgs(shell.parts[page.footer] || shell.parts.f759 || '');
   return (
     <>
       {page.css.map((href) => (
@@ -34,9 +35,9 @@ export default function WpPage({ page, html: htmlOverride }) {
       <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />
       <div className="wp-footer" dangerouslySetInnerHTML={{ __html: footer }} />
       {/* only the popups this page can open, like the live WordPress page */}
-      <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id.split(':').pop(), shell.popups[id])).join('') }} />
+      <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id.split(':').pop(), linkSvgs(shell.popups[id]))).join('') }} />
       {page.schema.map((s, i) => (
-        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: s }} />
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: localMedia(s, SITE_URL) }} />
       ))}
     </>
   );
