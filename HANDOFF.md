@@ -8,7 +8,6 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
-| 15 | Lighter pages: serve the large inline drawings (logos, icons) as cached files instead of repeating them in every page | `components/WpPage.jsx`, `lib/svg.js`, `app/wp-svg/` | In progress |
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 
 ### Merging into `cms`
@@ -92,3 +91,4 @@ Merged into `main` by session B on 2026-12-12. These files are unlocked, but ple
 - 130 more city pages that only existed on the `/sacramento/` and `/bay-area/` office sites: data in `content/extra/cities.json`, rendered by `lib/moreCities.js` with `content/cities/template.html` (template changes apply to them automatically; a new `{{MARKER}}` also needs a value in `lib/moreCities.js`). They are added to the `/cities/` list when it renders, so `cities.html` is unchanged. They are not in the CMS; a CMS city with the same slug wins.
 - Images from the old WordPress server now live in `public/wp/img/old/`, listed in `content/extra/old-media.json` and swapped in by `localMedia()` in `lib/seo.js`. Do not add new links to `imkatconstruction.com/.../uploads/`. `tools/build_all.sh` would undo the one edit in `public/wp/reno/css/global.css` (footer background).
 - Reno posts link straight to main-site city pages that have no Reno copy: `localLinks()` in `lib/seo.js`
+- Large drawings in the footer and popups are served once from `/wp-svg/` instead of inside every page (pages are about 30% smaller): `lib/svg.js`, `app/wp-svg/`, `components/WpPage.jsx`
