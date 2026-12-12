@@ -110,5 +110,17 @@
   {
     "source": "/reno/solar-promo/",
     "destination": "/solar-promo/"
+  },
+  {
+    "source": "/reno/thank-you/",
+    "destination": "/thank-you/"
+  },
+  {
+    "source": "/reno/finance-thank-you/",
+    "destination": "/finance-thank-you/"
+  },
+  {
+    "source": "/reno/event-thank-you/",
+    "destination": "/event-thank-you/"
   }
 ]

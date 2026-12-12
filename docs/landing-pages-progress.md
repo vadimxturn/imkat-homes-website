@@ -1,14 +1,13 @@
 # Landing pages progress (Task C7)
 
 Branch: `session-c/landing-pages`
-Status: **Steps 1–3 complete (26/29 pages built).** Ready for Step 4 (`thank-you`, `finance-thank-you`, `event-thank-you`).
+Status: **All 4 steps complete (29/29 ad landing pages built + 31 redirects listed in `content/landing/redirects.json`).** Ready for final review and merge by Session B.
 
 ## Build & verification summary
 
-- `npm run build`: **PASSED** (Next.js 15.5.29, `833/833` static pages generated, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
-- Automated audit across all 14 Step 1 city pages: **14/14 PASSED**.
-- Automated audit across all 4 Step 2 general canvas pages: **4/4 PASSED**.
-- Automated audit across all 8 Step 3 single pages: **8/8 PASSED** (exact title, `noindex`, excluded from `/sitemap.xml`, header/footer matches live, single `<h1>`, zero `imkatconstruction.com` http URLs in `<main>`, popup `26482` present on `/landing-new/`).
+- `npm run build`: **PASSED** (Next.js 15.5.29, `836/836` static pages generated, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
+- Full automated audit across all **29/29** landing pages: **29/29 PASSED** (exact title, `noindex`, excluded from `/sitemap.xml`, single `<h1>`, zero `imkatconstruction.com` http URLs in `<main>`, header/footer matches live).
+- Earlier Step 1–3 checks also passed (`14/14` city pages, `4/4` general canvas pages, `8/8` single pages).
   - Exact title (`ADU Builder in <City>, CA | IMKAT Homes`)
   - `robots` includes `noindex` (`noindex, follow`)
   - Excluded from `/sitemap.xml`
@@ -67,12 +66,22 @@ Note: each general page is ~1.8–1.9 MB on disk because of inline `<svg>` illus
 | `/bay-area-fb/` | 25521 | Canvas | Popup `6531` | **`tel:415-592-6960`** (kept; **owner to confirm**) | First `<h2>` promoted to `<h1>` |
 | `/solar-promo/` | 25974 | Header `h88` + Footer `f759` | Popups `6531`, `128` | **`tel:916-249-2831`** (kept; **owner to confirm**) | Free Solar promo — confirm if offer is still active |
 
+## Step 4 thank-you pages (3/3 built)
+
+All 3 pages use header `h959`, footer `f759`, popups `6531` + `128`, existing `post-1442.css`, and their own `post-<id>.css`. First `<h2>` promoted to `<h1>` on each.
+
+| Address | Post ID | Title | `<h1>` | Notes |
+|---------|---------|-------|--------|-------|
+| `/thank-you/` | 5386 | Thank You \| IMKAT Homes | `Thank You for Reaching Out to IMKAT Homes` | `tel:916-702-7802` → `tel:9167027802` |
+| `/finance-thank-you/` | 7318 | Thank You \| IMKAT Homes | `Thank You for Reaching Out to IMKAT Homes` | `tel:916-702-7802` → `tel:9167027802` |
+| `/event-thank-you/` | 1008 | You’re All Set for the Event \| IMKAT Homes | `You’re All Set for the Event` | `tel:916-702-7802` → `tel:9167027802` |
+
 ## Redirects list (`content/landing/redirects.json`)
 
-28 entries ready for Session B to connect in `redirects.mjs`:
+31 entries ready for Session B to connect in `redirects.mjs`:
 - `/general-landing-old/` → `/general-landing/`
 - `/investment-landing-old/` → `/investment-landing/`
-- `/reno/<slug>/` → `/<slug>/` for all 14 Step 1 + 4 Step 2 + 8 Step 3 pages
+- `/reno/<slug>/` → `/<slug>/` for all **29** landing pages (Steps 1–4)
 
 ## Tracking IDs & scripts removed (not added)
 
@@ -89,6 +98,9 @@ Note: each general page is ~1.8–1.9 MB on disk because of inline `<svg>` illus
    - Error message shows `(916) 347-5679` instead of `(916) 702-7802`.
 2. **`redirects.mjs`:** not edited; redirect list maintained in `content/landing/redirects.json`.
 
-## Next (Step 4)
+## Open items for owner / Session B
 
-- Build the 3 thank-you pages: `thank-you`, `finance-thank-you`, `event-thank-you`.
+- Connect the 31 entries in `content/landing/redirects.json` inside `redirects.mjs`.
+- Decide on `public/wp/js/app.js` lead-form updates (UTM/`gclid`/`fbclid` capture, `/thank-you/` redirect after submit, error phone number `(916) 347-5679` → `(916) 702-7802`).
+- Confirm special phone numbers (`(415) 592-6960`, `(916) 249-2831`, and `(415) 233-4961` found on live `bay-general-landing`), offers (`Win $30K`, `Free Solar`), and S3 map filenames (`fairfield-meta`, `south-san-fransisco-lp-v1`).
+- Browser visual comparison at `375px` and `1280px` against the live site before cutover.
