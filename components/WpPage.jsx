@@ -1,6 +1,8 @@
-import { pageHtml, getShell } from '@/lib/content';
+import { pageHtml, getShell, allPaths } from '@/lib/content';
+import { withAlt, localLinks } from '@/lib/seo';
 
 const shell = getShell();
+const PATHS = new Set(allPaths());
 
 function popupMarkup(id, html) {
   return (
@@ -18,7 +20,7 @@ function popupMarkup(id, html) {
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
 export default function WpPage({ page, html: htmlOverride }) {
-  const html = htmlOverride ?? pageHtml(page.id);
+  const html = localLinks(withAlt(htmlOverride ?? pageHtml(page.id)), PATHS);
   const header = shell.parts[page.header] || shell.parts.h959 || '';
   const footer = shell.parts[page.footer] || shell.parts.f759 || '';
   return (

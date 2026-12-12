@@ -1,0 +1,45 @@
+// Old URLs that pages still link to (or Google still has) but that have no page on this site.
+// Kept apart from next.config.mjs so adding one never collides with config changes.
+
+const both = (from, to, permanent) => [
+  { source: from, destination: to, permanent },
+  { source: '/reno' + from, destination: '/reno' + to, permanent },
+];
+
+// Pages that still exist on the live WordPress site but have no page of their own here.
+// Temporary (307), so the original URLs can come back once their pages exist.
+const noPageHere = [
+  ...both('/packages/', '/interior/', false),
+  ...both('/category/:slug/', '/blog/', false),
+  // separate office sites on the live WordPress; "Visit Website" on /our-offices/ links to them
+  { source: '/sacramento/', destination: '/', permanent: false },
+  { source: '/bay-area/', destination: '/', permanent: false },
+];
+
+// WordPress model categories -> the matching model list page
+const modelCategories = [
+  ...both('/model_category/1-bedroom-adu-model/', '/1-bedroom-adu-model/', true),
+  ...both('/model_category/2-bedroom-adu-model/', '/2-bedroom-adu-models/', true),
+  ...both('/model_category/3-bedroom-adu-model/', '/3-bedroom-adu-models/', true),
+  ...both('/model_category/duplex-adu-model/', '/duplex-adu-models/', true),
+  ...both('/model_category/studio-model/', '/models/model-s1/', true), // the only studio model
+];
+
+// Reno copies of blog posts link to California cities, which only exist on the main site
+const californiaCities = ['san-jose', 'sacramento', 'elk-grove', 'san-francisco', 'oakland', 'berkeley', 'mountain-view', 'richmond', 'sebastopol'].map(
+  (city) => ({ source: `/reno/cities/${city}-adu-builder/`, destination: `/cities/${city}-adu-builder/`, permanent: true }),
+);
+
+const misc = [
+  ...both('/contact/', '/contact-us/', true),
+  // the main-site URL has a Cyrillic "с" in "сalifornia"; the Reno guide has its own address
+  { source: '/reno/garage-conversion-cost-%D1%81alifornia/', destination: '/reno/garage-conversion-cost-reno/', permanent: true },
+];
+
+// WordPress attachment pages linked from a photo gallery
+const attachments = [
+  ...both('/project/larch-adu/:photo(larch-ln-exterior-edit|inez-exterior-edit)/', '/project/larch-adu/', true),
+  ...both('/:photo(grass-instead-of-dirt-image-mar-10-2026-1-2|chatgpt-image-feb-28-2026-zoom-out-request-1-2|fairway-dji-0377-1-scaled)/', '/adu-projects/', true),
+];
+
+export const legacyRedirects = [...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
