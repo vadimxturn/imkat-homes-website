@@ -1240,3 +1240,4 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-fin__media--phone { display: flex; align-items: center; justify-content: center; padding: clamp(28px, 4vw, 48px) 0; border-radius: 28px; background: radial-gradient(120% 90% at 50% 100%, #EBDDC8 0%, #F6EFE4 45%, #FAF8F3 100%); }
 .imk-fin__phone { display: block; width: auto; height: auto; max-height: 560px; max-width: 78%; filter: drop-shadow(0 30px 40px rgba(15,15,15,.18)); }
 @media (max-width: 900px) { .imk-fin__phone { max-height: 440px; } }
+.imk-fin__media--phone { background: transparent !important; padding: 0 !important; border-radius: 0 !important; }
