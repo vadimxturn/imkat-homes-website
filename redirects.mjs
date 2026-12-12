@@ -54,9 +54,10 @@ const localBuilt = (site) => {
     .filter(Boolean);
 };
 const localCatchAll = (site) => {
-  const built = localBuilt(site).map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const built = [...new Set(localBuilt(site).flatMap((s) => [s, encodeURI(s)]))].map(esc);
   if (!built.length) return { source: `/${site}/:path+/`, destination: '/:path+/', permanent: false };
-  return { source: `/${site}/:path((?!(?:${built.join('|')})/$).+)/`, destination: '/:path/', permanent: false };
+  return { source: `/${site}/:path((?!(?:${built.join('|')})/?$).+)/`, destination: '/:path/', permanent: false };
 };
 const cityPages = [...pathsIn('./content/wp/pages.json'), ...pathsIn('./content/extra/cities.json')]
   .map((p) => p.match(/^\/cities\/([^/]+)\/$/)?.[1])
