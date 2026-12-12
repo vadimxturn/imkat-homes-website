@@ -467,6 +467,81 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------ projects page: "Load more" button + bedroom filter (CMS feed when present, card list otherwise) */
+  function initProjectsPage() {
+    var list = document.querySelector('.projects-listing-wrapper');
+    if (!list) return;
+    var box = list.closest('.projects-filter-wrapper') || list.parentElement;
+    var sentinel = box.querySelector('.projects-sentinel');
+    if (sentinel) sentinel.remove();
+    Array.prototype.forEach.call(box.querySelectorAll('.projects-loader, .projects-load-more-mobile-wrap, .projects-wrapper-mobile'), function (el) { el.style.display = 'none'; });
+    var site = wpBase().split('/')[2] || 'main';
+    var PER = 9, page = 1, bedroom = '', feed = null, total = null;
+    var wrap = document.createElement('div');
+    wrap.className = 'imk-more imk-more--projects';
+    wrap.innerHTML = '<button type="button" class="imk-more__btn">Load more projects</button>';
+    list.parentNode.insertBefore(wrap, list.nextSibling);
+    var btn = wrap.firstChild;
+    var shown = function () {
+      var s = {};
+      Array.prototype.forEach.call(list.querySelectorAll('.project-item a[href]'), function (a) { s[a.getAttribute('href').replace(/^https?:\/\/[^/]+/, '')] = 1; });
+      return s;
+    };
+    var beds = function (html) { var m = /(\d)\s*Bedroom/i.exec(html.replace(/<[^>]+>/g, ' ')); return m ? m[1] : ''; };
+    var cardsP = null;
+    var cards = function () {
+      return cardsP || (cardsP = fetch(wpBase() + '/cards.json').then(function (r) { return r.json(); }).then(function (d) { return d.projects || []; }).catch(function () { return []; }));
+    };
+    var feedOk = function () {
+      if (feed !== null) return Promise.resolve(feed);
+      return fetch('/cms-feed/' + site + '/projects/?page=1').then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { feed = !!(j && j.success); if (feed) total = j.data.total_pages; return feed; })
+        .catch(function () { feed = false; return false; });
+    };
+    var fromCards = function (reset) {
+      return cards().then(function (all) {
+        var have = reset ? {} : shown();
+        var rest = all.filter(function (c) { return !have[c.href] && (!bedroom || beds(c.html) === bedroom); });
+        var next = rest.slice(0, PER);
+        var html = next.map(function (c) { return '<div class="project-card-wrap" data-bedroom="' + beds(c.html) + '">' + c.html + '</div>'; }).join('');
+        if (reset) list.innerHTML = html; else list.insertAdjacentHTML('beforeend', html);
+        wrap.hidden = rest.length <= PER;
+        if (reset && !next.length) list.innerHTML = '<p class="imk-empty">No projects in this category yet.</p>';
+      });
+    };
+    var fromFeed = function (reset) {
+      var want = reset ? 1 : page + 1;
+      return fetch('/cms-feed/' + site + '/projects/?page=' + want + '&bedroom=' + encodeURIComponent(bedroom)).then(function (r) { return r.json(); }).then(function (j) {
+        var d = (j && j.data) || {};
+        if (reset) list.innerHTML = d.html_desktop || '<p class="imk-empty">No projects in this category yet.</p>';
+        else list.insertAdjacentHTML('beforeend', d.html_desktop || '');
+        page = want; total = d.total_pages || page;
+        wrap.hidden = page >= total;
+      });
+    };
+    var load = function (reset) {
+      btn.disabled = true;
+      return feedOk().then(function (ok) { return ok ? fromFeed(reset) : fromCards(reset); })
+        .catch(function () { return fromCards(reset); })
+        .then(function () { btn.disabled = false; });
+    };
+    btn.addEventListener('click', function () { load(false); });
+    // take over the bedroom filter so it works without WordPress
+    box.addEventListener('click', function (e) {
+      var f = e.target.closest('.filter-btn');
+      if (!f || !box.contains(f)) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      Array.prototype.forEach.call(box.querySelectorAll('.filter-btn'), function (b) { b.classList.toggle('active', b === f); });
+      bedroom = String(f.getAttribute('data-bedroom') || '');
+      page = 0;
+      load(true);
+    }, true);
+    // show or hide the button for the first page
+    feedOk().then(function (ok) { if (ok) wrap.hidden = page >= (total || 1); else cards().then(function (all) { var have = shown(); wrap.hidden = !all.some(function (c) { return !have[c.href]; }); }); });
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -827,7 +902,7 @@
       return '<button type="button" class="slick-' + dir + ' custom-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="10" viewBox="0 0 15 10" fill="none"><path d="' + d + '" stroke="#0F0F0F"/></svg></button>';
     };
     var mobileSliders = function () {
-      mobileSlick($('.projects-wrapper'));
+      mobileSlick($('.projects-wrapper').not('.projects-listing-wrapper'));
       mobileSlick($('.latest-posts-except-current, .blog_slider'), { arrows: true, infinite: true, autoplaySpeed: 5000, prevArrow: arrows('prev'), nextArrow: arrows('next') });
     };
     mobileSliders();
@@ -1145,6 +1220,7 @@
     try { initInstagramFeed(); } catch (e) { console.error(e); }
     try { initAreas(); } catch (e) { console.error(e); }
     try { initSvcVideo(); } catch (e) { console.error(e); }
+    try { initProjectsPage(); } catch (e) { console.error(e); }
     setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 800);
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }
