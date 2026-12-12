@@ -42,7 +42,7 @@ def build(popup_html, logo, links_fallback):
         acc = row.select_one(".e-n-accordion")
         if acc:
             title = T(row.select_one(".e-n-accordion-item-title-text"))
-            subs = [(a.get("href"), re.sub(r"\s*/\s*Open Houses?$", "", T(a.select_one(".elementor-icon-box-title")) or T(a))) for a in row.select("[role=region] a[href]")]
+            subs = [(a.get("href"), re.sub(r"\s+Units$", "", re.sub(r"\s*/\s*Open Houses?$", "", T(a.select_one(".elementor-icon-box-title")) or T(a)))) for a in row.select("[role=region] a[href]")]
             items.append({"title": title, "subs": subs})
         elif text:
             h = link_of(row) or links_fallback.get(text, "#")

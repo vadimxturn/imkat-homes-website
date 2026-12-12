@@ -1361,3 +1361,56 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-more__btn:focus:not(:focus-visible), .imk-areas__more:focus:not(:focus-visible) { background: transparent !important; color: #0F0F0F !important; }
 .imk-contact__submit, .imk-ev__submit, .imk-contact__submit:focus, .imk-ev__submit:focus { background: #0F0F0F !important; color: #fff !important; border: 0 !important; border-radius: 999px !important; }
 .imk-contact__submit:hover, .imk-ev__submit:hover { background: #2a2a2a !important; color: #fff !important; }
+
+/* ---------- Bento grid (Right at Home care) ---------- */
+.imk-bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(300px, auto)); grid-template-areas: "offer meals meals bath" "offer meds home fin"; gap: 16px; }
+.imk-bento__card { position: relative; display: flex; flex-direction: column; border-radius: 24px; background: #fff; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease; }
+.imk-bento__card:hover { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(15,15,15,.09); }
+.imk-bento__card h3 { margin: 0 0 6px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: 19px; font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
+.imk-bento__card p { margin: 0; color: #6B6B6B; font-size: 14px; line-height: 1.55; }
+.imk-bento__text { position: relative; z-index: 2; padding: 24px; }
+.imk-bento__tag { display: inline-block; margin-bottom: 12px; padding: 4px 10px; border-radius: 999px; background: #F3ECE1; color: #A88A62; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+/* offer: tall dark card */
+.imk-bento__card--offer { grid-area: offer; padding: 32px 28px 0; background: #0F0F0F; }
+.imk-bento__card--offer h3 { color: #fff; font-size: clamp(26px, 2.4vw, 32px); font-weight: 500; line-height: 1.12; letter-spacing: -.02em; margin-bottom: 12px; }
+.imk-bento__card--offer p:not(.imk-eyebrow) { color: rgba(255,255,255,.72); font-size: 15px; margin-bottom: 22px; }
+.imk-bento__card--offer .imk-svc__btn { align-self: flex-start; position: relative; z-index: 2; }
+.imk-bento__art { margin-top: auto; width: 112%; max-width: none; margin-left: -6%; filter: invert(1) brightness(1.6) sepia(.35); opacity: .9; }
+/* meals: wide card with cutout */
+.imk-bento__card--meals { grid-area: meals; flex-direction: row; align-items: center; background: #FFF; }
+.imk-bento__card--meals .imk-bento__text { flex: 1 1 50%; padding: 32px; }
+.imk-bento__card--meals h3 { font-size: 24px; }
+.imk-bento__cutout { display: block; object-fit: contain; pointer-events: none; transition: transform .6s ease; }
+.imk-bento__card--meals .imk-bento__cutout { flex: 0 0 48%; width: 48%; height: 100%; max-height: 300px; margin-right: -24px; }
+.imk-bento__card:hover .imk-bento__cutout { transform: scale(1.05) rotate(-2deg); }
+/* photo cards: image fills, text over a fade */
+.imk-bento__card--photo { justify-content: flex-end; min-height: 300px; background: #222; }
+.imk-bento__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.imk-bento__card--photo:hover .imk-bento__bg { transform: scale(1.05); }
+.imk-bento__card--photo::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(10,10,10,.8) 0%, rgba(10,10,10,.25) 50%, rgba(10,10,10,0) 70%); }
+.imk-bento__card--photo h3 { color: #fff; }
+.imk-bento__card--photo p { color: rgba(255,255,255,.8); }
+.imk-bento__card--bath { grid-area: bath; }
+.imk-bento__card--home { grid-area: home; }
+/* meds: cutout on top */
+.imk-bento__card--meds { grid-area: meds; justify-content: space-between; background: #fff; }
+.imk-bento__cutout--top { width: 86%; height: 140px; margin: 22px auto 0; }
+/* financing */
+.imk-bento__card--fin { grid-area: fin; background: #F3ECE1; }
+.imk-bento__card--fin .imk-svc__link { display: inline-block; margin-top: 12px; font-size: 14px; }
+.imk-bento__cutout--fin { width: 70%; height: 150px; margin: auto auto 0; object-fit: contain; object-position: bottom; }
+@media (max-width: 1100px) {
+  .imk-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; grid-template-areas: "offer meals" "offer bath" "meds home" "fin fin"; }
+  .imk-bento__card--fin { flex-direction: row; align-items: center; }
+  .imk-bento__card--fin .imk-bento__text { flex: 1; }
+  .imk-bento__cutout--fin { width: 40%; height: 180px; margin: 0; }
+}
+@media (max-width: 640px) {
+  .imk-bento { grid-template-columns: 1fr; grid-template-areas: "offer" "meals" "bath" "meds" "home" "fin"; }
+  .imk-bento__card--offer { min-height: 460px; }
+  .imk-bento__card--meals { flex-direction: column; align-items: stretch; }
+  .imk-bento__card--meals .imk-bento__cutout { width: 80%; margin: 0 auto -10px; max-height: 220px; }
+  .imk-bento__card--photo { min-height: 280px; }
+  .imk-bento__card--fin { flex-direction: column; align-items: stretch; }
+  .imk-bento__cutout--fin { width: 70%; margin: 0 auto; }
+}
