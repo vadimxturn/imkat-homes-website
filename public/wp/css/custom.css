@@ -1535,3 +1535,6 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   [data-id="b83e296"] { min-width: 720px !important; width: 720px !important; flex-wrap: nowrap !important; }
   [data-id="3dad032"] .elementor-heading-title, [data-id="3dad032"] .elementor-icon-list-text, [data-id="b83e296"] .elementor-heading-title, [data-id="b83e296"] .elementor-icon-list-text { font-size: 13px !important; line-height: 1.35 !important; word-break: normal !important; overflow-wrap: normal !important; }
 }
+.wp-header .elementor-959 .elementor-element.elementor-element-6fdef54 > .elementor-widget-button .elementor-button,
+.wp-header .elementor-element.elementor-element-6fdef54 > .elementor-widget-button a.elementor-button[href*="eyJpZCI6IjEyOCI"],
+.wp-header [class*="elementor-"] .elementor-element > .elementor-widget-button a.elementor-button[href*="eyJpZCI6IjEyOCI"] { background-color: #fff !important; border: 1px solid #E6DFD3 !important; color: #0F0F0F !important; }
