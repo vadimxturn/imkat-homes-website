@@ -78,5 +78,37 @@
   {
     "source": "/reno/san-jose-general-landing/",
     "destination": "/san-jose-general-landing/"
+  },
+  {
+    "source": "/reno/investment-landing/",
+    "destination": "/investment-landing/"
+  },
+  {
+    "source": "/reno/seminar-landing-page/",
+    "destination": "/seminar-landing-page/"
+  },
+  {
+    "source": "/reno/landing-new/",
+    "destination": "/landing-new/"
+  },
+  {
+    "source": "/reno/google-ads-lp-bay-area/",
+    "destination": "/google-ads-lp-bay-area/"
+  },
+  {
+    "source": "/reno/adu-sacramento-landing-page-2/",
+    "destination": "/adu-sacramento-landing-page-2/"
+  },
+  {
+    "source": "/reno/adu-builder-sacramento-google/",
+    "destination": "/adu-builder-sacramento-google/"
+  },
+  {
+    "source": "/reno/bay-area-fb/",
+    "destination": "/bay-area-fb/"
+  },
+  {
+    "source": "/reno/solar-promo/",
+    "destination": "/solar-promo/"
   }
 ]

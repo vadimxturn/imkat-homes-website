@@ -1,13 +1,14 @@
 # Landing pages progress (Task C7)
 
 Branch: `session-c/landing-pages`
-Status: **Steps 1 and 2 complete (18/29 pages built).** Ready for Step 3 (`investment-landing`, `seminar-landing-page`, `landing-new`, `google-ads-lp-bay-area`, `adu-sacramento-landing-page-2`, `adu-builder-sacramento-google`, `bay-area-fb`, `solar-promo`).
+Status: **Steps 1–3 complete (26/29 pages built).** Ready for Step 4 (`thank-you`, `finance-thank-you`, `event-thank-you`).
 
 ## Build & verification summary
 
-- `npm run build`: **PASSED** (Next.js 15.5.29, `825/825` static pages generated — +16 total landing pages + 2 more added from Step 1 = 18/29, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
+- `npm run build`: **PASSED** (Next.js 15.5.29, `833/833` static pages generated, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
 - Automated audit across all 14 Step 1 city pages: **14/14 PASSED**.
-- Automated audit across all 4 Step 2 general canvas pages: **4/4 PASSED** (exact title, `noindex`, excluded from `/sitemap.xml`, empty `.wp-header` & `.wp-footer`, single `<h1>`, `tel:9167027802` only, zero `imkatconstruction.com` http URLs in `<main>`).
+- Automated audit across all 4 Step 2 general canvas pages: **4/4 PASSED**.
+- Automated audit across all 8 Step 3 single pages: **8/8 PASSED** (exact title, `noindex`, excluded from `/sitemap.xml`, header/footer matches live, single `<h1>`, zero `imkatconstruction.com` http URLs in `<main>`, popup `26482` present on `/landing-new/`).
   - Exact title (`ADU Builder in <City>, CA | IMKAT Homes`)
   - `robots` includes `noindex` (`noindex, follow`)
   - Excluded from `/sitemap.xml`
@@ -53,12 +54,25 @@ All 4 pages use Elementor Canvas layout (**no site header or footer**), achieved
 
 Note: each general page is ~1.8–1.9 MB on disk because of inline `<svg>` illustrations carried over from the live capture (`122–278` inline SVGs per page).
 
+## Step 3 single landing pages (8/8 built)
+
+| Address | Post ID | Shell | Form / popup | Phone | Notes & special items |
+|---------|---------|-------|--------------|-------|-----------------------|
+| `/investment-landing/` | 8525 | Canvas | Popup `6531` | `tel:9167027802` | First `<h2>` promoted to `<h1>` |
+| `/seminar-landing-page/` | 1817 | Canvas | Inline form (`New Form`: `name`, `email`, `message`, `field_605f62e`, `field_85ac481`, `field_d2cf403`, `turnx_vid`) | Fixed `tel:(916)%20702-7802` → `tel:9167027802` | First `<h2>` promoted to `<h1>`; no popup on live page |
+| `/landing-new/` | 25988 | Canvas | Popup `26482` (`Organic` + `plans_drawn`) | None | Has `<video>` element preserved; popup `26482` extracted with `post-26482.css`; offer **"Win $30K"** flagged to confirm if still active |
+| `/google-ads-lp-bay-area/` | 25970 | Canvas | Inline `Organic` + Popup `6531` | Fixed `tel:%20(916)%20702-7802` → `tel:9167027802` | Replaced 3 dead 404 WordPress favicon/icon URLs (`IMKAT-Favicon.webp`, `IMKAT-Favicon-1.webp`, `ICON-IMKAT-scaled.png`) with S3 `imkat-logo.png` |
+| `/adu-sacramento-landing-page-2/` | 25887 | Canvas | Inline `Organic` + Popup `6531` | Fixed `tel:%20(916)%20702-7802` → `tel:9167027802` | Same 3 dead 404 favicon URLs replaced with S3 `imkat-logo.png` |
+| `/adu-builder-sacramento-google/` | 25937 | Canvas | Popup `6531` | **`tel:415-592-6960`** (kept; **owner to confirm**) | First `<h2>` promoted to `<h1>` |
+| `/bay-area-fb/` | 25521 | Canvas | Popup `6531` | **`tel:415-592-6960`** (kept; **owner to confirm**) | First `<h2>` promoted to `<h1>` |
+| `/solar-promo/` | 25974 | Header `h88` + Footer `f759` | Popups `6531`, `128` | **`tel:916-249-2831`** (kept; **owner to confirm**) | Free Solar promo — confirm if offer is still active |
+
 ## Redirects list (`content/landing/redirects.json`)
 
-20 entries ready for Session B to connect in `redirects.mjs`:
+28 entries ready for Session B to connect in `redirects.mjs`:
 - `/general-landing-old/` → `/general-landing/`
 - `/investment-landing-old/` → `/investment-landing/`
-- `/reno/<slug>/` → `/<slug>/` for all 14 Step 1 city pages + 4 Step 2 general pages
+- `/reno/<slug>/` → `/<slug>/` for all 14 Step 1 + 4 Step 2 + 8 Step 3 pages
 
 ## Tracking IDs & scripts removed (not added)
 
@@ -75,6 +89,6 @@ Note: each general page is ~1.8–1.9 MB on disk because of inline `<svg>` illus
    - Error message shows `(916) 347-5679` instead of `(916) 702-7802`.
 2. **`redirects.mjs`:** not edited; redirect list maintained in `content/landing/redirects.json`.
 
-## Next (Step 3)
+## Next (Step 4)
 
-- Build the 8 single pages: `investment-landing`, `seminar-landing-page`, `landing-new` (video), `google-ads-lp-bay-area`, `adu-sacramento-landing-page-2`, `adu-builder-sacramento-google`, `bay-area-fb`, `solar-promo`.
+- Build the 3 thank-you pages: `thank-you`, `finance-thank-you`, `event-thank-you`.

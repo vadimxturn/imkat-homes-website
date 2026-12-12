@@ -1,0 +1,158 @@
+[
+  {
+    "path": "/investment-landing/",
+    "id": "investment-landing",
+    "postId": "8525",
+    "title": "ADU Investment Guide | IMKAT Homes",
+    "description": "Turn unused space into predictable monthly rental income with a custom ADU. 200+ ADUs built. Design, permits and construction from one team.",
+    "robots": "follow, noindex",
+    "header": "empty",
+    "footer": "empty",
+    "popups": ["6531"],
+    "css": [
+      "/wp/css/f/gins-elementor-assets-lib-animations-styles-fadeinup-min-css.css",
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/custom-widget-accordion.min.css",
+      "/wp/landing/css/post-8525.css"
+    ]
+  },
+  {
+    "path": "/seminar-landing-page/",
+    "id": "seminar-landing-page",
+    "postId": "1817",
+    "title": "Free ADU Seminar | IMKAT Homes",
+    "description": "Learn how to build an ADU and boost your property value at our free seminar. Reserve your seat with IMKAT Homes.",
+    "robots": "follow, noindex",
+    "header": "empty",
+    "footer": "empty",
+    "popups": [],
+    "css": [
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/custom-widget-accordion.min.css",
+      "/wp/landing/css/widget-countdown.min.css",
+      "/wp/landing/css/post-1817.css"
+    ]
+  },
+  {
+    "path": "/landing-new/",
+    "id": "landing-new",
+    "postId": "25988",
+    "title": "Win $30K Towards Your ADU | IMKAT Homes",
+    "description": "Enter to win $30K toward your custom ADU project with IMKAT Homes. Design, engineering, permits and construction from one team.",
+    "robots": "follow, noindex",
+    "header": "empty",
+    "footer": "empty",
+    "popups": ["26482"],
+    "css": [
+      "/wp/css/f/gins-elementor-assets-lib-animations-styles-fadeinup-min-css.css",
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/widget-countdown.min.css",
+      "/wp/landing/css/post-25988.css",
+      "/wp/landing/css/post-26482.css"
+    ]
+  },
+  {
+    "path": "/google-ads-lp-bay-area/",
+    "id": "google-ads-lp-bay-area",
+    "postId": "25970",
+    "title": "ADU Builder in the Bay Area, CA | IMKAT Homes",
+    "description": "Bay Area ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "follow, noindex",
+    "header": "empty",
+    "footer": "empty",
+    "popups": ["6531"],
+    "css": [
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/widget-rating.min.css",
+      "/wp/landing/css/fadeInLeft.min.css",
+      "/wp/landing/css/fadeIn.min.css",
+      "/wp/landing/css/post-25970.css"
+    ]
+  },
+  {
+    "path": "/adu-sacramento-landing-page-2/",
+    "id": "adu-sacramento-landing-page-2",
+    "postId": "25887",
+    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "description": "Sacramento ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "follow, noindex",
+    "header": "empty",
+    "footer": "empty",
+    "popups": ["6531"],
+    "css": [
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/widget-rating.min.css",
+      "/wp/landing/css/fadeInLeft.min.css",
+      "/wp/landing/css/fadeIn.min.css",
+      "/wp/landing/css/post-25887.css"
+    ]
+  },
+  {
+    "path": "/adu-builder-sacramento-google/",
+    "id": "adu-builder-sacramento-google",
+    "postId": "25937",
+    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "description": "Build a second home in your Sacramento backyard. 200+ ADUs built. Design, engineering, permits and construction from one team.",
+    "robots": "follow, noindex",
+    "header": "empty",
+    "footer": "empty",
+    "popups": ["6531"],
+    "css": [
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/widget-rating.min.css",
+      "/wp/landing/css/slideInUp.min.css",
+      "/wp/landing/css/motion-fx.min.css",
+      "/wp/landing/css/custom-widget-nested-tabs.min.css",
+      "/wp/landing/css/brands.min.css",
+      "/wp/landing/css/post-25937.css"
+    ]
+  },
+  {
+    "path": "/bay-area-fb/",
+    "id": "bay-area-fb",
+    "postId": "25521",
+    "title": "ADU Builder in the Bay Area, CA | IMKAT Homes",
+    "description": "Build a second home in your Bay Area backyard. 200+ ADUs built. Design, engineering, permits and construction from one team.",
+    "robots": "follow, noindex",
+    "header": "empty",
+    "footer": "empty",
+    "popups": ["6531"],
+    "css": [
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/widget-rating.min.css",
+      "/wp/landing/css/slideInUp.min.css",
+      "/wp/landing/css/motion-fx.min.css",
+      "/wp/landing/css/fadeInLeft.min.css",
+      "/wp/landing/css/fadeIn.min.css",
+      "/wp/landing/css/custom-widget-nested-tabs.min.css",
+      "/wp/landing/css/brands.min.css",
+      "/wp/landing/css/post-25521.css"
+    ]
+  },
+  {
+    "path": "/solar-promo/",
+    "id": "solar-promo",
+    "postId": "25974",
+    "title": "Free Solar with Your ADU | IMKAT Homes",
+    "description": "Get free solar with your custom ADU from IMKAT Homes. Design, engineering, permits and construction from one team.",
+    "robots": "follow, noindex",
+    "header": "h88",
+    "footer": "f759",
+    "popups": ["6531", "128"],
+    "css": [
+      "/wp/css/f/wp-content-uploads-elementor-css-post-88-css.css",
+      "/wp/landing/css/widget-spacer.min.css",
+      "/wp/landing/css/widget-divider.min.css",
+      "/wp/landing/css/slideInUp.min.css",
+      "/wp/landing/css/motion-fx.min.css",
+      "/wp/landing/css/post-25974.css"
+    ]
+  }
+]
