@@ -1454,3 +1454,8 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 @media (max-width: 1024px) { .imk-who { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .imk-case { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .imk-who { grid-template-columns: 1fr; } .imk-who li { aspect-ratio: 4 / 3.4; } .imk-case__specs { grid-template-columns: 1fr; } .imk-case__specs > div:nth-last-child(2) { border-bottom: 1px solid #F1EBE1; } .imk-case__top { flex-direction: column; align-items: flex-start; } }
+/* finance page hero list + person CTA */
+.imk-fin__list--hero { margin: 32px 0 0; padding-top: 24px; border-top: 1px solid #E9E1D4; }
+.imk-fin__list--hero li { background: #fff; }
+.imk-svc-cta__box--person .imk-svc-cta__img { max-width: 300px; }
+@media (max-width: 520px) { .imk-fin__list--hero { grid-template-columns: 1fr; } }
