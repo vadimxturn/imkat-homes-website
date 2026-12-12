@@ -1,5 +1,6 @@
 // Old URLs that pages still link to (or Google still has) but that have no page on this site.
 // Kept apart from next.config.mjs so adding one never collides with config changes.
+import fs from 'node:fs';
 
 const both = (from, to, permanent) => [
   { source: from, destination: to, permanent },
@@ -11,9 +12,6 @@ const both = (from, to, permanent) => [
 const noPageHere = [
   ...both('/packages/', '/interior/', false),
   ...both('/category/:slug/', '/blog/', false),
-  // separate office sites on the live WordPress; "Visit Website" on /our-offices/ links to them
-  { source: '/sacramento/', destination: '/', permanent: false },
-  { source: '/bay-area/', destination: '/', permanent: false },
 ];
 
 // WordPress model categories -> the matching model list page
@@ -42,4 +40,22 @@ const attachments = [
   ...both('/:photo(grass-instead-of-dirt-image-mar-10-2026-1-2|chatgpt-image-feb-28-2026-zoom-out-request-1-2|fairway-dji-0377-1-scaled)/', '/adu-projects/', true),
 ];
 
-export const legacyRedirects = [...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
+// The live WordPress has separate office sites at /sacramento/ and /bay-area/ that mirror this one.
+// Pages with a match here redirect for good. Cities without a page go to the city list for now (307),
+// and start pointing at their own page as soon as one is added to content/wp/pages.json.
+const cityPages = Object.keys(JSON.parse(fs.readFileSync(new URL('./content/wp/pages.json', import.meta.url), 'utf8')))
+  .map((p) => p.match(/^\/cities\/([^/]+)\/$/)?.[1])
+  .filter(Boolean);
+const office = '/:office(sacramento|bay-area)';
+const officeSites = [
+  { source: '/sacramento/', destination: '/', permanent: true },
+  { source: '/bay-area/', destination: '/adu-builder-bay-area/', permanent: true },
+  { source: `${office}/city/`, destination: '/cities/', permanent: true },
+  { source: `${office}/cities/:city(fremont|rocklin)-adu-builder/`, destination: '/cities/:city/', permanent: true },
+  { source: `${office}/cities/:city(${cityPages.join('|')})/`, destination: '/cities/:city/', permanent: true },
+  { source: `${office}/cities/:city/`, destination: '/cities/', permanent: false },
+  { source: `${office}/category/:slug/`, destination: '/blog/', permanent: false },
+  { source: `${office}/:path+/`, destination: '/:path+/', permanent: true },
+];
+
+export const legacyRedirects = [...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
