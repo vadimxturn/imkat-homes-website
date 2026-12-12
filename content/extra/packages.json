@@ -1,0 +1,902 @@
+{
+ "/packages/package-1/": {
+  "n": 1,
+  "name": "Modern White",
+  "title": "ADU Design Package 1 - Imkat Homes",
+  "description": "IMKAT's ADU Design Package 1 features modern white shaker cabinets, quality finishes and a layout built for California living. Request a free quote.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-1024x683.png",
+  "summary": "White shaker cabinets, Verona light flooring, white/ivory backsplash, quartz look",
+  "overview": "Our Modern White package creates a bright, fresh interior with clean lines and soft neutral tones. This curated palette is designed to maximize natural light, making smaller ADUs feel open and spacious. Durable surfaces, easy-clean materials, and versatile finishes make this our most universally appealing look.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "Choice of White or Ivory tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055806/35b5ffcc5a5106895acfeeb21661241a4ef1286a.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055755/16bc4ea573c1085727d47157dbfe507df8ddb8a2.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055752/a20294a0ab16f972e942a23a1f88f9a2b41c204a.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "Quartz-style white with subtle veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055759/4c21850900e5e813eb2357297a77b04f7abfd182.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055803/9dea8310b0063ef101951cd465c8035a12d76ae5.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055800/b9cffb6674a6c7100f8e781560fabdd1af7842d7.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Black or White mosaic",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055739/ece33b3a381fea7257a759d34c95a37342f78e7b.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055749/2c3c683d66f9c72416d266db41c7ed5ea25110f4.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Clean white wall tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055735/87565ebbef23ac16d5e847b7c619749684044cf7.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055752/a20294a0ab16f972e942a23a1f88f9a2b41c204a.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching quartz-style surface",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055747/4c21850900e5e813eb2357297a77b04f7abfd182-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Deep charcoal tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055743/8d11f844254595b108165d178de7b9a907b134af.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055729/c0d632261d48c286c6ca3331b9cfd1a3c06522a2.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055731/73c46cc067bd6745d757bbdd1d8e9e3877af90ac.png"
+      ]
+     },
+     {
+      "label": "Main Flooring",
+      "value": "Verona Light LVP",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055727/e96ebd25d0cb2a58b7779caa83f9f5b78bdafab3.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/packages/package-2/": {
+  "n": 2,
+  "name": "Urban Gray",
+  "title": "ADU Interior Design Package 2 | IMKAT Homes",
+  "description": "IMKAT Homes' ADU Design Package 2 features dark gray shaker cabinets, white quartz countertops, subway tile backsplash, and your choice of hardware finish.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1-1024x683.png",
+  "summary": "Dark gray shaker, cool-toned floors, white subway backsplash",
+  "overview": "Urban Gray offers a sleek, modern palette designed for homeowners who prefer a bold yet balanced interior. The combination of gray shaker cabinetry, warm neutral tiles, and bright quartz countertops creates a contemporary look that works beautifully in both rental units and personal ADUs. Durable materials and clean lines make this package stylish, practical, and easy to maintain.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "Classic white subway tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055716/cd6c83e2450044dc6fec85eba0c3354ccc00bf59.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "Dark Gray Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055720/298425716ef54f82f2870deef6c4b8dbd6e5f72f.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "White quartz with soft gray veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055712/da748635878a50fe2c514493f294a74ebb9d586a.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055803/9dea8310b0063ef101951cd465c8035a12d76ae5.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055800/b9cffb6674a6c7100f8e781560fabdd1af7842d7.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Gray and White",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055703/b7c68294e7e8b4d1d71bb14da405ace9750c55fb.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055706/52f46721108d691bb9029c33e11a6ef029d7ef85.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Warm beige tile for a soft, neutral backdrop",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055655/cb8db50c410efada4a87c698725a52d2a3e3ae5d.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "Dove Gray Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055659/b572a1b2176da00c1ba04c430fc42979b2c636a2.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching white quartz",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055651/da748635878a50fe2c514493f294a74ebb9d586a-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Beige matte tile for a modern, cohesive finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055647/cb8db50c410efada4a87c698725a52d2a3e3ae5d-1.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055635/a20294a0ab16f972e942a23a1f88f9a2b41c204a-1.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055637/73c46cc067bd6745d757bbdd1d8e9e3877af90ac-1.png"
+      ]
+     },
+     {
+      "label": "Main Flooring",
+      "value": "Verona Light LVP",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055643/4aaf76a2271a80eb6b13a52be254466cb75d539e.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/packages/package-3/": {
+  "n": 3,
+  "name": "Soft Classic",
+  "title": "ADU Interior Design Package 3 | IMKAT Homes",
+  "description": "IMKAT Homes' Soft Classic ADU Design Package features antique white shaker cabinets, warm quartz countertops, and neutral tile — a timeless, cozy finish.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9-1024x683.png",
+  "summary": "Antique white cabinets, warm flooring, ivory/lead backsplash",
+  "overview": "Soft Classic offers a warm, inviting aesthetic with antique white cabinetry, gentle neutrals, and soft natural textures. This palette creates a timeless, comfortable environment—perfect for ADUs intended for family, guests, or anyone who prefers a cozy, traditional look with modern durability.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "Choice of White or Ivory tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055625/16bc4ea573c1085727d47157dbfe507df8ddb8a2-1.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055620/b60952226c52b0a6dce3827a5633d0a951f94401.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "Antique White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055616/d237c1a88f12517176655a0670cc5ec79d63d598.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "Warm white quartz with subtle veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055631/014bc2a9bc60f553f5cef119e4ec01370f868fdc.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055633/9dea8310b0063ef101951cd465c8035a12d76ae5-1.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055622/b9cffb6674a6c7100f8e781560fabdd1af7842d7-1.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Gray and White",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055558/b7c68294e7e8b4d1d71bb14da405ace9750c55fb-1.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055607/52f46721108d691bb9029c33e11a6ef029d7ef85-1.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Warm beige tile for a soft, neutral backdrop",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055605/96ebbe67160773917b87fafc36d29f56a72ce8a4.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "Antique White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055550/d237c1a88f12517176655a0670cc5ec79d63d598-1.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching warm white quartz",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055612/014bc2a9bc60f553f5cef119e4ec01370f868fdc-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Natural beige tile with warm stone-like texture",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055556/cdbc0fcf13e5ec2f854d8d4f8500a05faaf5bfcb.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055546/c0d632261d48c286c6ca3331b9cfd1a3c06522a2-1.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055548/73c46cc067bd6745d757bbdd1d8e9e3877af90ac-2.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/packages/package-4/": {
+  "n": 4,
+  "name": "Natural Oak",
+  "title": "ADU Interior Design Package 4 | IMKAT Homes",
+  "description": "IMKAT Homes' Package 4 features natural oak shaker cabinets, warm white quartz countertops, and neutral tile options — a modern, earthy ADU finish.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a-1024x683.png",
+  "summary": "Oak shaker, warm beige tile, Norwegian-tone floors",
+  "overview": "Natural Oak brings a warm, organic feel to your ADU with rich wood cabinetry, earthy tile selections, and soft neutral tones. This package is perfect for creating a cozy, modern-farmhouse or Scandinavian-inspired interior—balanced, welcoming, and timeless.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "5×5 White tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055538/6d049298ae71442f8e5144cbbc368b251c88d033.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "Oak Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055529/57bb0e8050b082aa79aef2fec913b72edc808c90.png"
+      ]
+     },
+     {
+      "label": "Backsplash",
+      "value": "Choice of White or Ivory tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055533/16bc4ea573c1085727d47157dbfe507df8ddb8a2-2.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055524/b60952226c52b0a6dce3827a5633d0a951f94401-1.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "Warm white quartz with subtle veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055518/e3212f2a06ca26b928633ce199696b4a3e93a9be.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055535/9dea8310b0063ef101951cd465c8035a12d76ae5-2.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055525/b9cffb6674a6c7100f8e781560fabdd1af7842d7-2.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Neutral square mosaic tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055511/6d049298ae71442f8e5144cbbc368b251c88d033-1.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Warm beige tile for a natural, soft finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055508/50fea58eeb569d972b5f7c42b88e2871efa6f07f.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "Oak Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055457/57bb0e8050b082aa79aef2fec913b72edc808c90-1.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching neutral quartz with subtle patterning",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055452/e3212f2a06ca26b928633ce199696b4a3e93a9be-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Natural beige tile with warm stone-like texture",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055448/ec7917ae7b276e50d6b6f1e5970eb732ffda256b.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055435/c0d632261d48c286c6ca3331b9cfd1a3c06522a2-2.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055438/73c46cc067bd6745d757bbdd1d8e9e3877af90ac-3.png"
+      ]
+     },
+     {
+      "label": "Main Flooring",
+      "value": "Norwegian Rose LVP",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055443/2a4995148ff1ba0c85c9aadfbd03325e6b5cc99d.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/reno/packages/package-1/": {
+  "n": 1,
+  "name": "Modern White",
+  "title": "Package 1: Modern White ADU Interior Finishes | IMKAT Reno",
+  "description": "Explore the Modern White ADU interior design package in Reno. Features white shaker cabinets and durable Verona Light LVP flooring.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-1024x683.png",
+  "summary": "White shaker cabinets, Verona light flooring, white/ivory backsplash, quartz look",
+  "overview": "Our Modern White package creates a bright, fresh interior with clean lines and soft neutral tones. This curated palette is designed to maximize natural light, making smaller ADUs feel open and spacious. Durable surfaces, easy-clean materials, and versatile finishes make this our most universally appealing look for Reno and Washoe County backyards.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "Choice of White or Ivory tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055806/35b5ffcc5a5106895acfeeb21661241a4ef1286a.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055755/16bc4ea573c1085727d47157dbfe507df8ddb8a2.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055752/a20294a0ab16f972e942a23a1f88f9a2b41c204a.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "Quartz-style white with subtle veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055759/4c21850900e5e813eb2357297a77b04f7abfd182.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055803/9dea8310b0063ef101951cd465c8035a12d76ae5.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055800/b9cffb6674a6c7100f8e781560fabdd1af7842d7.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Black or White mosaic",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055739/ece33b3a381fea7257a759d34c95a37342f78e7b.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055749/2c3c683d66f9c72416d266db41c7ed5ea25110f4.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Clean white wall tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055735/87565ebbef23ac16d5e847b7c619749684044cf7.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055752/a20294a0ab16f972e942a23a1f88f9a2b41c204a.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching quartz-style surface",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055747/4c21850900e5e813eb2357297a77b04f7abfd182-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Deep charcoal tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055743/8d11f844254595b108165d178de7b9a907b134af.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055729/c0d632261d48c286c6ca3331b9cfd1a3c06522a2.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055731/73c46cc067bd6745d757bbdd1d8e9e3877af90ac.png"
+      ]
+     },
+     {
+      "label": "Main Flooring",
+      "value": "Verona Light LVP",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055727/e96ebd25d0cb2a58b7779caa83f9f5b78bdafab3.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/reno/packages/package-2/": {
+  "n": 2,
+  "name": "Urban Gray",
+  "title": "Package 2: Urban Gray ADU Interior Finishes | IMKAT Reno",
+  "description": "Explore the Urban Gray ADU interior package in Reno. Featuring dark gray shaker cabinets, white quartz countertops, and modern finishes for Washoe County.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1-1024x683.png",
+  "summary": "Dark gray shaker, cool-toned floors, white subway backsplash",
+  "overview": "Urban Gray offers a sleek, modern palette designed for homeowners who prefer a bold yet balanced interior. The combination of gray shaker cabinetry, warm neutral tiles, and bright quartz countertops creates a contemporary look that works beautifully in both rental units and personal ADUs. Durable materials and clean lines make this package stylish, practical, and easy to maintain.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "Classic white subway tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055716/cd6c83e2450044dc6fec85eba0c3354ccc00bf59.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "Dark Gray Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055720/298425716ef54f82f2870deef6c4b8dbd6e5f72f.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "White quartz with soft gray veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055712/da748635878a50fe2c514493f294a74ebb9d586a.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055803/9dea8310b0063ef101951cd465c8035a12d76ae5.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055800/b9cffb6674a6c7100f8e781560fabdd1af7842d7.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Gray and White",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055703/b7c68294e7e8b4d1d71bb14da405ace9750c55fb.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055706/52f46721108d691bb9029c33e11a6ef029d7ef85.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Warm beige tile for a soft, neutral backdrop",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055655/cb8db50c410efada4a87c698725a52d2a3e3ae5d.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "Dove Gray Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055659/b572a1b2176da00c1ba04c430fc42979b2c636a2.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching white quartz",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055651/da748635878a50fe2c514493f294a74ebb9d586a-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Beige matte tile for a modern, cohesive finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055647/cb8db50c410efada4a87c698725a52d2a3e3ae5d-1.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055635/a20294a0ab16f972e942a23a1f88f9a2b41c204a-1.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055637/73c46cc067bd6745d757bbdd1d8e9e3877af90ac-1.png"
+      ]
+     },
+     {
+      "label": "Main Flooring",
+      "value": "Verona Light LVP",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055643/4aaf76a2271a80eb6b13a52be254466cb75d539e.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/reno/packages/package-3/": {
+  "n": 3,
+  "name": "Soft Classic",
+  "title": "Package 3: Soft Classic ADU Interior Finishes | IMKAT Reno",
+  "description": "Explore the Soft Classic ADU interior design package in Reno. Features antique white shaker cabinets, warm quartz countertops, and natural textures.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9-1024x683.png",
+  "summary": "Antique white cabinets, warm flooring, ivory/lead backsplash",
+  "overview": "Soft Classic offers a warm, inviting aesthetic with antique white cabinetry, gentle neutrals, and soft natural textures. This palette creates a timeless, comfortable environment, perfect for ADUs intended for family, guests, or anyone who prefers a cozy, traditional look with modern durability.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "Choice of White or Ivory tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055625/16bc4ea573c1085727d47157dbfe507df8ddb8a2-1.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055620/b60952226c52b0a6dce3827a5633d0a951f94401.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "Antique White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055616/d237c1a88f12517176655a0670cc5ec79d63d598.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "Warm white quartz with subtle veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055631/014bc2a9bc60f553f5cef119e4ec01370f868fdc.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055633/9dea8310b0063ef101951cd465c8035a12d76ae5-1.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055622/b9cffb6674a6c7100f8e781560fabdd1af7842d7-1.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Gray and White",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055558/b7c68294e7e8b4d1d71bb14da405ace9750c55fb-1.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055607/52f46721108d691bb9029c33e11a6ef029d7ef85-1.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Warm beige tile for a soft, neutral backdrop",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055605/96ebbe67160773917b87fafc36d29f56a72ce8a4.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "Antique White Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055550/d237c1a88f12517176655a0670cc5ec79d63d598-1.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching warm white quartz",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055612/014bc2a9bc60f553f5cef119e4ec01370f868fdc-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Natural beige tile with warm stone-like texture",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055556/cdbc0fcf13e5ec2f854d8d4f8500a05faaf5bfcb.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055546/c0d632261d48c286c6ca3331b9cfd1a3c06522a2-1.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055548/73c46cc067bd6745d757bbdd1d8e9e3877af90ac-2.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "/reno/packages/package-4/": {
+  "n": 4,
+  "name": "Natural Oak",
+  "title": "Package 4: Natural Oak ADU Interior Finishes | IMKAT Reno",
+  "description": "Explore the Natural Oak ADU interior package in Reno. Featuring rich wood shaker cabinets, warm quartz countertops, and modern finishes for Washoe County.",
+  "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a-1024x683.png",
+  "summary": "Oak shaker, warm beige tile, Norwegian-tone floors",
+  "overview": "Natural Oak brings a warm, organic feel to your ADU with rich wood cabinetry, earthy tile selections, and soft neutral tones. This package is perfect for creating a cozy, modern-farmhouse or Scandinavian-inspired interior, balanced, welcoming, and timeless.",
+  "sections": [
+   {
+    "title": "Kitchen Finishes",
+    "items": [
+     {
+      "label": "Backsplash",
+      "value": "5×5 White tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055538/6d049298ae71442f8e5144cbbc368b251c88d033.png"
+      ]
+     },
+     {
+      "label": "Cabinets",
+      "value": "Oak Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055529/57bb0e8050b082aa79aef2fec913b72edc808c90.png"
+      ]
+     },
+     {
+      "label": "Backsplash",
+      "value": "Choice of White or Ivory tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055533/16bc4ea573c1085727d47157dbfe507df8ddb8a2-2.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055524/b60952226c52b0a6dce3827a5633d0a951f94401-1.png"
+      ]
+     },
+     {
+      "label": "Countertop",
+      "value": "Warm white quartz with subtle veining",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055518/e3212f2a06ca26b928633ce199696b4a3e93a9be.png"
+      ]
+     },
+     {
+      "label": "Hardware",
+      "value": "Black, Satin Brass, Polished Chrome, or Brushed Nickel",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055535/9dea8310b0063ef101951cd465c8035a12d76ae5-2.png",
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055525/b9cffb6674a6c7100f8e781560fabdd1af7842d7-2.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bathroom Finishes",
+    "items": [
+     {
+      "label": "Shower Enclosure Tile",
+      "value": "Neutral square mosaic tile",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055511/6d049298ae71442f8e5144cbbc368b251c88d033-1.png"
+      ]
+     },
+     {
+      "label": "Shower Wall Tile",
+      "value": "Warm beige tile for a natural, soft finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055508/50fea58eeb569d972b5f7c42b88e2871efa6f07f.png"
+      ]
+     },
+     {
+      "label": "Vanity Cabinet",
+      "value": "Oak Shaker",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055457/57bb0e8050b082aa79aef2fec913b72edc808c90-1.png"
+      ]
+     },
+     {
+      "label": "Bathroom Countertop",
+      "value": "Matching neutral quartz with subtle patterning",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055452/e3212f2a06ca26b928633ce199696b4a3e93a9be-1.png"
+      ]
+     },
+     {
+      "label": "Bath Floor Tile",
+      "value": "Natural beige tile with warm stone-like texture",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055448/ec7917ae7b276e50d6b6f1e5970eb732ffda256b.png"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Interior Elements",
+    "items": [
+     {
+      "label": "Interior Doors",
+      "value": "Shaker-style doors in a matching white finish",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055435/c0d632261d48c286c6ca3331b9cfd1a3c06522a2-2.png"
+      ]
+     },
+     {
+      "label": "Baseboard",
+      "value": "Standard trim, painted white",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055438/73c46cc067bd6745d757bbdd1d8e9e3877af90ac-3.png"
+      ]
+     },
+     {
+      "label": "Main Flooring",
+      "value": "Norwegian Rose LVP",
+      "images": [
+       "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055443/2a4995148ff1ba0c85c9aadfbd03325e6b5cc99d.png"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

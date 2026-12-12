@@ -8,6 +8,7 @@ const nextConfig = {
       { source: '/sitemap_index.xml/', destination: '/sitemap.xml', permanent: true },
       // live WordPress 301s /city/ to the cities archive
       { source: '/city/', destination: '/cities/', permanent: true },
+      ...(await import('./redirects.mjs')).legacyRedirects,
     ];
   },
 };
