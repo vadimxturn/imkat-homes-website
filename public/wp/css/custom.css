@@ -1976,7 +1976,7 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 #elementor-popup-modal-6531 .dialog-message { width: 100% !important; height: 100% !important; max-height: none !important; padding: 0 !important; overflow-y: auto !important; }
 #elementor-popup-modal-6531 [data-id="49ded42e"] { position: relative !important; min-height: 100vh; min-height: 100dvh; padding: 0 0 0 40% !important; background: #fff !important; }
 #elementor-popup-modal-6531 [data-id="49ded42e"]::before { content: ""; position: fixed; top: 0; bottom: 0; left: 0; width: 40%; background: linear-gradient(180deg, rgba(15,15,15,.15) 0%, rgba(15,15,15,.1) 40%, rgba(15,15,15,.85) 100%), url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09085607/Triff-Ct-optimized-1.webp") center / cover no-repeat, #2A2A2A; z-index: 0; }
-#elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free ADU Estimate\A\A✓  No cost, no obligation\A✓  Six quick questions\A✓  An ADU specialist follows up with exact pricing\A\A4.9★ Google · 100+ reviews"; position: fixed; left: clamp(28px, 3.4vw, 56px); bottom: clamp(28px, 4vw, 56px); width: calc(40% - 2 * clamp(28px, 3.4vw, 56px)); white-space: pre-line; color: rgba(255,255,255,.88); font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 500; line-height: 1.65; z-index: 1; }
+#elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free ADU Estimate\A\A✓  No cost, no obligation\A✓  Six quick questions\A✓  An ADU specialist follows up with exact pricing\A\A4.9 stars on Google · 100+ reviews"; position: fixed; left: clamp(28px, 3.4vw, 56px); bottom: clamp(28px, 4vw, 56px); width: calc(40% - 2 * clamp(28px, 3.4vw, 56px)); white-space: pre-line; color: rgba(255,255,255,.88); font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 500; line-height: 1.65; z-index: 1; }
 #elementor-popup-modal-6531 [data-id="49ded42e"] > .elementor-container { max-width: 680px !important; margin: 0 auto !important; padding: 28px clamp(20px, 4vw, 48px) 48px !important; min-height: 100vh; min-height: 100dvh; align-items: flex-start !important; }
 #elementor-popup-modal-6531 [data-id="6d6ec3ed"] > .elementor-widget-wrap { position: relative; padding: 0 !important; align-content: flex-start !important; }
 /* top bar: logo + round close */
@@ -2035,3 +2035,9 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   #elementor-popup-modal-6531 .e-form__buttons { flex-direction: column !important; }
   #elementor-popup-modal-6531 .e-form__buttons__wrapper, #elementor-popup-modal-6531 .e-form__buttons__wrapper button { width: 100% !important; }
 }
+
+/* estimate popup: the logo bar sits in the form column instead of a fixed white strip across the photo */
+#elementor-popup-modal-6531 [data-id="a4bba51"] { position: relative !important; left: auto !important; right: auto !important; top: auto !important; width: 100% !important; height: auto !important; min-height: 0 !important; padding: 0 !important; margin: 0 0 28px !important; background: transparent !important; box-shadow: none !important; }
+#elementor-popup-modal-6531 [data-id="a4bba51"] > .e-con-inner { width: 100% !important; max-width: none !important; padding: 0 !important; justify-content: space-between !important; align-items: center !important; }
+#elementor-popup-modal-6531 [data-id="412e239"] { width: auto !important; padding: 0 !important; }
+#elementor-popup-modal-6531 [data-id="6bfa013"] { margin: 0 !important; }
