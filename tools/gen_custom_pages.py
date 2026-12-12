@@ -435,7 +435,7 @@ def about():
     write("about-us", body)
 
 
-PAGES["about-us"] = about
+# PAGES["about-us"] = about  # owner chose to keep the previous About Us design (2026-12-12)
 
 
 # ---------------------------------------------------------------- ADU Process
