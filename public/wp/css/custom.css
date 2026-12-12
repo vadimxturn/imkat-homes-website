@@ -1615,3 +1615,4 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 [data-id="55c1ae07"] { padding-bottom: clamp(56px, 7vw, 96px) !important; min-height: 0 !important; }
 /* both city templates: modern type */
 [data-id="2f679a42"] h1, [data-id="7e163fc"] h1 { font-weight: 500 !important; letter-spacing: -.02em !important; text-wrap: balance; }
+[data-id="55c1ae07"], [data-id="53d0d18a"], [data-id="55c1ae07"] > .e-con-inner { min-height: 0 !important; height: auto !important; --min-height: 0px !important; }
