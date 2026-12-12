@@ -9,13 +9,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Tracy",
-      "Lodi",
-      "Linden",
-      "Manteca",
-      "Lathrop"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31411",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114801/Stockton-and-surrounding-service-map.png",
@@ -24,7 +17,39 @@
       "width": 1000,
       "height": 667,
       "alt": "Stockton and surrounding service area map"
-    }
+    },
+    "text": {},
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Stockton"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Tracy"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Lodi"
+      },
+      {
+        "id": "49accb82",
+        "name": "Linden"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Manteca"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Lathrop",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "And More"
+      }
+    ]
   },
   {
     "path": "/santa-cruz/",
@@ -36,13 +61,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Scotts Valley",
-      "Live Oak",
-      "Capitola",
-      "Aptos",
-      "Rio Del Mar"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31405",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114055/Santa-Cruz-service-area-map.png",
@@ -51,7 +69,48 @@
       "width": 1000,
       "height": 667,
       "alt": "Santa Cruz and surrounding service area map"
-    }
+    },
+    "text": {},
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Santa Cruz"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Scotts Valley"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Live Oak"
+      },
+      {
+        "id": "49accb82",
+        "name": "Capitola"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Aptos"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Rio Del Mar",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "And More"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/adu-sacramento/",
@@ -63,13 +122,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Elk Grove",
-      "Roseville",
-      "Folsom",
-      "Rocklin",
-      "Lincoln"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31191",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28054347/Expanded-Greater-Sacramento-service-area-map.png",
@@ -79,7 +131,125 @@
       "height": 667,
       "alt": "Sacramento and surrounding service area map"
     },
-    "usePopup30852": true
+    "usePopup30852": true,
+    "text": {
+      "one CA team": "one Sacramento team",
+      "is a CA family business": "is a Sacramento family business",
+      "<p>Local team</p>": "<p>Local Sacramento team</p>",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Sacramento to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.",
+      "We build across the {{CITY}} region</p>": "We build across the Sacramento region, within a 30-mile radius.</p>"
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Sacramento"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Elk Grove"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Roseville"
+      },
+      {
+        "id": "49accb82",
+        "name": "Folsom"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Rocklin"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Lincoln",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "Citrus Heights"
+      },
+      {
+        "id": "52c59c7e",
+        "name": "Fair Oaks"
+      },
+      {
+        "id": "82cf784",
+        "name": "Orangevale",
+        "hideOnPhone": true
+      },
+      {
+        "id": "25f66902",
+        "name": "Carmichael"
+      },
+      {
+        "id": "17d46b55",
+        "name": "Rancho Cordova",
+        "hideOnPhone": true
+      },
+      {
+        "id": "39e51ea1",
+        "name": "El Dorado Hills",
+        "hideOnPhone": true
+      },
+      {
+        "id": "341e88e1",
+        "name": "Granite Bay",
+        "hideOnPhone": true
+      },
+      {
+        "id": "76b70cac",
+        "name": "Davis"
+      },
+      {
+        "id": "3c527455",
+        "name": "Woodland",
+        "hideOnPhone": true
+      },
+      {
+        "id": "7d1dcdc5",
+        "name": "Auburn"
+      }
+    ],
+    "visibility": {
+      "3928e712": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "1df11694": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      },
+      "6517606": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6a8f82c0": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "437896cf": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "2bf564b3": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/davis-meta/",
@@ -91,13 +261,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Mace Ranch",
-      "Wildhorse",
-      "Covell Park",
-      "Northstar",
-      "Stonegate"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31053",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24153958/Davis-City-Service-Area-Map-1.png",
@@ -106,7 +269,85 @@
       "width": 1519,
       "height": 1036,
       "alt": "Davis and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Davis team",
+      "<p>Local team</p>": "<p>Local Davis team</p>",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Davis to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Davis"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Mace Ranch"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Wildhorse"
+      },
+      {
+        "id": "49accb82",
+        "name": "Covell Park"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Northstar"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Stonegate",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "Willowcreek"
+      },
+      {
+        "id": "52c59c7e",
+        "name": "Arbors at Oakshade"
+      },
+      {
+        "id": "82cf784",
+        "name": "Slide Hill Park",
+        "hideOnPhone": true
+      },
+      {
+        "id": "25f66902",
+        "name": "Rose Creek"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      },
+      "6517606": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6a8f82c0": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "437896cf": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "2bf564b3": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/fairfield-meta/",
@@ -118,13 +359,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Downtown Fairfield",
-      "Cordelia",
-      "Rancho Solano",
-      "Paradise Valley",
-      "Paradise Valley North"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31021",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24142442/Napa-Valley-Service-Area-Map-2-1.png",
@@ -133,7 +367,63 @@
       "width": 700,
       "height": 477,
       "alt": "Fairfield and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Fairfield team",
+      "<p>Local team</p>": "<p>Local Fairfield team</p>",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Fairfield to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Downtown Fairfield"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Cordelia"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Rancho Solano"
+      },
+      {
+        "id": "49accb82",
+        "name": "Paradise Valley"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Paradise Valley North"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      },
+      "6517606": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6a8f82c0": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "437896cf": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "2bf564b3": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/freemont-lp-v1/",
@@ -145,13 +435,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Hayward",
-      "Union City",
-      "Newark",
-      "San Lorenzo",
-      "Castro Valley"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31305",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28231446/Expanded-East-Bay-Service-Area-Map.png",
@@ -160,7 +443,51 @@
       "width": 1000,
       "height": 667,
       "alt": "Fremont and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Fremont team",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Fremont to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Fremont"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Hayward"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Union City"
+      },
+      {
+        "id": "49accb82",
+        "name": "Newark"
+      },
+      {
+        "id": "58e4de65",
+        "name": "San Lorenzo"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Castro Valley",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "And More"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/hayward-meta/",
@@ -172,13 +499,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Castro Valley",
-      "San Leandro",
-      "Redwood City",
-      "San Lorenzo",
-      "Union City"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31046",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24150452/East-Bay-Service-Map.png",
@@ -187,7 +507,67 @@
       "width": 1000,
       "height": 667,
       "alt": "Hayward and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Hayward team",
+      "<p>Local team</p>": "<p>Local Hayward team</p>",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Hayward to Sacramento – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Hayward"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Castro Valley"
+      },
+      {
+        "id": "48b2f919",
+        "name": "San Leandro"
+      },
+      {
+        "id": "49accb82",
+        "name": "Redwood City"
+      },
+      {
+        "id": "58e4de65",
+        "name": "San Lorenzo"
+      },
+      {
+        "id": "c46b7df",
+        "name": "Union City"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      },
+      "6517606": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6a8f82c0": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "437896cf": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "2bf564b3": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/marin-county-lp-v1/",
@@ -199,13 +579,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Mill Valley",
-      "Novato",
-      "Sausalito",
-      "Fairfax",
-      "San Rafael"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31423",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01115514/Marin-County-golden-service-map.png",
@@ -214,7 +587,39 @@
       "width": 1000,
       "height": 667,
       "alt": "Marin County and surrounding service area map"
-    }
+    },
+    "text": {},
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Mill Valley"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Novato"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Sausalito"
+      },
+      {
+        "id": "49accb82",
+        "name": "Fairfax"
+      },
+      {
+        "id": "58e4de65",
+        "name": "San Rafael"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Corte Madera",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "And More"
+      }
+    ]
   },
   {
     "path": "/napa-meta/",
@@ -226,13 +631,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Napa Valley",
-      "St. Helena",
-      "Yountville",
-      "Imola",
-      "Union"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31013",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24140541/Napa-Valley-Service-Area-Map-2.png",
@@ -241,7 +639,68 @@
       "width": 600,
       "height": 409,
       "alt": "Napa and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Napa team",
+      "is a CA family business": "is a Napa family business",
+      "<p>Local team</p>": "<p>Local Napa team</p>",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Napa to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Napa Valley"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "St. Helena"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Yountville"
+      },
+      {
+        "id": "49accb82",
+        "name": "Imola"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Union"
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "Calistoga"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      },
+      "6517606": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6a8f82c0": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "437896cf": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "2bf564b3": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/pleasanton-meta/",
@@ -253,13 +712,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "San Ramon",
-      "Dublin",
-      "Livermore",
-      "Verona",
-      "Springtown"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31201",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28120717/Tri-Valley-Service-Area-Map.png",
@@ -268,7 +720,71 @@
       "width": 1000,
       "height": 667,
       "alt": "Pleasanton and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Pleasanton team",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Pleasanton to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "San Ramon"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Pleasanton"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Dublin"
+      },
+      {
+        "id": "49accb82",
+        "name": "Livermore"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Verona"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Springtown",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "Ulmar"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      },
+      "6517606": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6a8f82c0": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "437896cf": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "2bf564b3": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/san-jose-lpv12/",
@@ -280,13 +796,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Gilroy",
-      "Milpitas",
-      "Campbell",
-      "Los Gatos",
-      "Mountain View"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31209",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28124751/Expanded-South-Bay-service-area-map.png",
@@ -295,7 +804,64 @@
       "width": 1000,
       "height": 667,
       "alt": "San Jose and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one San Jose team",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From San Jose to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.",
+      "Serving {{CITY}} <span": "Serving {{CITY}} and more <span"
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "San Jose"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Gilroy"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Milpitas"
+      },
+      {
+        "id": "49accb82",
+        "name": "Campbell"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Los Gatos"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Mountain View",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "Sunnyvale"
+      },
+      {
+        "id": "f3fb527",
+        "name": "Palo Alto"
+      },
+      {
+        "id": "d5ac382",
+        "name": "Morgan Hill"
+      },
+      {
+        "id": "3b016df",
+        "name": "Santa Clara"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/south-san-fransisco-lp-v1/",
@@ -307,13 +873,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Daly City",
-      "Redwood City",
-      "Foster City",
-      "Pacifica",
-      "San Mateo"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31039",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24145439/Davis-Peninsula-Service-Area-Map.png",
@@ -322,7 +881,50 @@
       "width": 1000,
       "height": 667,
       "alt": "South San Francisco and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one South San Francisco team"
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "South San Francisco"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Daly City"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Redwood City"
+      },
+      {
+        "id": "49accb82",
+        "name": "Foster City"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Pacifica"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "San Mateo",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "Half Moon Bay"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/vacaville-lp-v1/",
@@ -334,13 +936,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Fairfield",
-      "Dixon",
-      "Elmira",
-      "Cordelia",
-      "Green Valley"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31250",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151357/Vacaville%E2%80%93Dixon%E2%80%93Fairfield-service-area-map.webp",
@@ -349,7 +944,51 @@
       "width": 1536,
       "height": 1024,
       "alt": "Vacaville and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Vacaville team",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Vacaville to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Vacaville"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Fairfield"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Dixon"
+      },
+      {
+        "id": "49accb82",
+        "name": "Elmira"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Cordelia"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Green Valley",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "And More"
+      }
+    ],
+    "visibility": {
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      }
+    },
+    "pillLabels": true
   },
   {
     "path": "/vallejo-meta/",
@@ -361,13 +1000,6 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": [
-      "Central Vallejo",
-      "Glen Cove",
-      "Hiddenbrooke",
-      "Northgate",
-      "Mare Island"
-    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31003",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24134802/Vallejo-Service-Area-Map-1.png",
@@ -376,6 +1008,71 @@
       "width": 1000,
       "height": 682,
       "alt": "Vallejo and surrounding service area map"
-    }
+    },
+    "text": {
+      "one CA team": "one Vallejo team",
+      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Vallejo to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+    },
+    "areas": [
+      {
+        "id": "5cccc655",
+        "name": "Central Vallejo"
+      },
+      {
+        "id": "1058ce3e",
+        "name": "Glen Cove"
+      },
+      {
+        "id": "48b2f919",
+        "name": "Hiddenbrooke"
+      },
+      {
+        "id": "49accb82",
+        "name": "Northgate"
+      },
+      {
+        "id": "58e4de65",
+        "name": "Mare Island"
+      },
+      {
+        "id": "763d4d9d",
+        "name": "Downtown Vallejo",
+        "hideOnPhone": true
+      },
+      {
+        "id": "5cfa7f15",
+        "name": "Heritage District"
+      },
+      {
+        "id": "52c59c7e",
+        "name": "St. Vincent’s Hill"
+      }
+    ],
+    "visibility": {
+      "3928e712": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet",
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6833e464": {
+        "add": [
+          "elementor-hidden-desktop",
+          "elementor-hidden-tablet"
+        ]
+      },
+      "6517606": {
+        "remove": [
+          "elementor-hidden-mobile"
+        ]
+      },
+      "6a8f82c0": {
+        "add": [
+          "elementor-hidden-mobile"
+        ]
+      }
+    },
+    "pillLabels": true
   }
 ]

@@ -12,6 +12,8 @@
       "6531"
     ],
     "css": [
+      "/wp/css/f/s-1-google-fonts-css-d-3-3-abfa35f1abd3d4b0ff3ebe4b11ac3-css.css",
+      "/wp/landing/css/widget-off-canvas.min.css",
       "/wp/css/f/gins-elementor-assets-lib-animations-styles-fadeinup-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
@@ -50,6 +52,7 @@
       "26482"
     ],
     "css": [
+      "/wp/landing/css/widget-off-canvas.min.css",
       "/wp/css/f/gins-elementor-assets-lib-animations-styles-fadeinup-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
@@ -71,6 +74,8 @@
       "6531"
     ],
     "css": [
+      "/wp/landing/css/font-dm-sans.css",
+      "/wp/css/f/lugins-elementor-assets-lib-font-awesome-css-regular-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
       "/wp/landing/css/widget-rating.min.css",
@@ -92,6 +97,8 @@
       "6531"
     ],
     "css": [
+      "/wp/landing/css/font-dm-sans.css",
+      "/wp/css/f/lugins-elementor-assets-lib-font-awesome-css-regular-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
       "/wp/landing/css/widget-rating.min.css",
@@ -113,6 +120,8 @@
       "6531"
     ],
     "css": [
+      "/wp/landing/css/font-manrope.css",
+      "/wp/css/f/-content-plugins-elementor-assets-css-widget-counter-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
       "/wp/landing/css/widget-rating.min.css",
@@ -136,6 +145,10 @@
       "6531"
     ],
     "css": [
+      "/wp/landing/css/font-dm-sans.css",
+      "/wp/landing/css/font-manrope.css",
+      "/wp/css/f/lugins-elementor-assets-lib-font-awesome-css-regular-min-css.css",
+      "/wp/css/f/-content-plugins-elementor-assets-css-widget-counter-min-css.css",
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
       "/wp/landing/css/widget-rating.min.css",
@@ -162,6 +175,7 @@
       "128"
     ],
     "css": [
+      "/wp/css/f/-content-plugins-elementor-assets-css-widget-counter-min-css.css",
       "/wp/css/f/wp-content-uploads-elementor-css-post-88-css.css",
       "/wp/landing/css/widget-spacer.min.css",
       "/wp/landing/css/widget-divider.min.css",
