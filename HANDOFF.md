@@ -8,6 +8,8 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
+| 13 | Copy images still loaded from the old WordPress server into this repo, so they survive the domain move | `public/wp/img/old/`, `content/extra/old-media.json`, `lib/seo.js`, `lib/content.js`, `public/wp/reno/css/global.css` | In progress |
+| 14 | Direct links instead of dead `/reno/` copies; missing event descriptions and titles | `lib/seo.js`, `content/extra/pages.json` | In progress |
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 
 ### Merging into `cms`
