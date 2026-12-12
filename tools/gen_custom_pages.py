@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 REPO, SRC = sys.argv[1], sys.argv[2]
 ONLY = set(sys.argv[3:])
 UP = "https://imkat-media.s3.amazonaws.com/wp-content/uploads/"
+TEAM = UP + "2026/11/28144008/IMKAT-Homes_Team_06-1-1.webp"
 OUT = os.path.join(REPO, "content", "custom", "pages")
 e = H.escape
 
@@ -303,12 +304,12 @@ def service_addition(pid, kind, imgs):
 
 {steps_section(s_eb, s_h, s_lead, steps, step_imgs, "sec-steps", cream=False)}
 
-{team_section(tr_eb, tr_h, tr_text, tr_items, tr_btn, "sec-trust", imgs['trust'], "Our in-house team: design, permits & construction")}
+{team_section(tr_eb, tr_h, tr_text, tr_items, tr_btn, "sec-trust", TEAM, "The IMKAT Homes team")}
 
 <section class="imk-svc-sec imk-svc-sec--cream" aria-labelledby="sec-models">
 <div class="imk-svc__inner">
 {head_html(m_eb, m_h, m_lead, "sec-models", extra='<a class="imk-svc__btn imk-svc__btn--ghost" href="/adu-models/">See All Models</a>')}
-{{{{HTML:[data-id="{models_id}"]}}}}
+{{{{MODELS}}}}
 </div>
 </section>
 

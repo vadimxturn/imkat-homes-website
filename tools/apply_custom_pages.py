@@ -48,6 +48,9 @@ for tpl_path in sorted(glob.glob(os.path.join(TPL_DIR, "**", "*.html"), recursiv
 
     tpl = re.sub(r"\{\{PROJECTS:(\w+)\}\}", projects, tpl)
     tpl = re.sub(r"\{\{PROJECTS()\}\}", projects, tpl)  # plain {{PROJECTS}}: site order (featured first)
+    if "{{MODELS}}" in tpl:  # six model cards (same grid as the city pages; Load more adds the rest)
+        mc = __import__("json").load(open(os.path.join(REPO, "public", "wp", "reno" if prefix else "", "cards.json")))["models"]
+        tpl = tpl.replace("{{MODELS}}", '<div class="models-wrapper models-grid city-models">' + "".join(m["html"] for m in mc[:6]) + "</div>")
     if "{{REVIEWS}}" in tpl: tpl = tpl.replace("{{REVIEWS}}", grab(".imk-rev"))
     if "{{FAQ}}" in tpl: tpl = tpl.replace("{{FAQ}}", grab(".imk-faq") if soup.select_one(".imk-faq") else "")
     if "{{FINANCE}}" in tpl:
