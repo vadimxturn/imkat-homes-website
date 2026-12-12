@@ -613,7 +613,8 @@ def offices():
         cards.append({"name": name, "desc": desc, "hours": hours, "addr": addr[0], "note": addr[1], "href": (a["href"].rstrip("/") + "/") if a else "/"})
     lis = []
     for c in cards:
-        q = c["addr"].replace(" ", "+") if re.search(r"\d", c["addr"]) else (c["name"].replace(" Office", "") + "+" + c["addr"]).replace(" ", "+")
+        import urllib.parse
+        q = urllib.parse.quote_plus(c["addr"] if re.search(r"\d", c["addr"]) else c["name"].replace(" Office", "") + " " + c["addr"])
         hours = "".join(f"<li><span>{e(a)}</span><strong>{e(b)}</strong></li>" for a, b in c["hours"])
         lis.append(f'''<li class="imk-office">
 <div class="imk-office__map"><iframe src="https://maps.google.com/maps?q={e(q)}&amp;t=m&amp;z=13&amp;output=embed" title="Map: {e(c["name"])}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
