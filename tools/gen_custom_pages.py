@@ -437,6 +437,104 @@ def about():
 
 PAGES["about-us"] = about
 
+
+# ---------------------------------------------------------------- ADU Process
+def process():
+    p = Page("adu-process")
+    hero = p.widgets("e8e50a0")
+    eb = hero[0]["text"]
+    h1 = hero[2]["text"]
+    lead = next(w["text"] for w in hero if w["type"] == "text-editor" and len(w["text"]) > 60)
+    journey = p.first("dccb6cd", "heading")["text"]
+    imgs = {"dccb6cd": ["2025/12/05075824/Frame-1022.webp", "2025/12/05075824/Frame-1023.webp", "2025/12/05075823/Frame-1024.webp", "2025/12/05075822/Frame-1025.webp"],
+            "61f2238": ["2025/12/05075820/2af3550d42a08f90515459c2d0b3cc4bca944178.webp", "2025/12/05075820/Frame-1171276055.webp", "2025/12/05075819/Frame-1171276057.webp", "2025/12/05075818/Frame-1171276056.webp"],
+            "6f3eb39": ["2025/12/05075816/Frame-1171276059.webp", "2025/12/05075815/Frame-1171276060.webp", "2025/12/05075814/Frame-1171276061.webp"]}
+    phases = []
+    for sid in ("dccb6cd", "61f2238", "6f3eb39"):
+        ws = p.widgets(sid)
+        ph = {"label": "", "title": "", "sub": "", "steps": []}
+        i = 0
+        while i < len(ws):
+            w = ws[i]
+            if w["type"] == "text-editor" and re.match(r"^Phase \d", w["text"]):
+                ph["label"] = w["text"]
+                ph["title"] = ws[i + 1]["text"]
+                ph["sub"] = ws[i + 2]["text"]
+                i += 3
+                continue
+            if w["type"] == "heading" and w["text"] != journey and i + 1 < len(ws) and ws[i + 1]["type"] == "text-editor":
+                num = ws[i + 2]["text"] if i + 2 < len(ws) and re.match(r"^\d+$", ws[i + 2]["text"]) else ""
+                ph["steps"].append({"title": w["text"], "text": ws[i + 1]["text"], "n": num})
+                i += 3 if num else 2
+                continue
+            i += 1
+        ph["imgs"] = [UP + u for u in imgs[sid]]
+        phases.append(ph)
+    facts = []
+    for sid, img in (("5a52a37", "2025/12/05075821/Frame-1171276053-scaled.webp"), ("73cbb0f", "2025/12/05075817/Frame-1171276058-scaled.webp"), ("511dae8", "2025/12/05075813/Frame-1171276062-scaled.webp")):
+        h, l = p.head(sid)[1], p.head(sid)[2]
+        facts.append({"title": h, "text": l, "img": UP + img})
+
+    def phase_html(ph, k):
+        lis = "".join(f'<li><img src="{ph["imgs"][j % len(ph["imgs"])]}" alt="" loading="lazy"><div><span class="imk-steps7__n">{e(st["n"] or f"{j + 1:02d}")}</span><h3>{e(st["title"])}</h3><p>{e(st["text"])}</p></div></li>'
+                      for j, st in enumerate(ph["steps"]))
+        return f'''<section class="imk-svc-sec{" imk-svc-sec--cream" if k % 2 else ""} imk-phase" aria-labelledby="ph-{k}">
+<div class="imk-svc__inner">
+<div class="imk-phase__head"><span class="imk-phase__num">{e(ph["label"])}</span><div><h2 class="imk-svc__title" id="ph-{k}">{e(ph["title"])}</h2><p class="imk-svc__text">{e(ph["sub"])}</p></div></div>
+<ol class="imk-steps7 imk-steps7--{len(ph["steps"])}">{lis}</ol>
+</div>
+</section>'''
+
+    def fact_html(f):
+        return f'''<section class="imk-fact"><div class="imk-svc__inner"><div class="imk-fact__box"><img src="{f["img"]}" alt="" loading="lazy"><div><p class="imk-eyebrow">ADU Fact</p><h2>{e(f["title"])}</h2><p>{e(f["text"])}</p></div></div></div></section>'''
+
+    steps_nav = "".join(f'<li><span>{e(ph["label"])}</span>{e(ph["title"])}</li>' for ph in phases)
+    body = f'''<section class="imk-svc-hero" aria-labelledby="pg-title">
+<div class="imk-svc__inner imk-svc-hero__inner">
+<div class="imk-svc-hero__copy">
+<p class="imk-eyebrow">{e(eb)}</p>
+<h1 class="imk-svc-hero__title" id="pg-title">{e(h1)}</h1>
+<p class="imk-svc-hero__text">{e(lead)}</p>
+<div class="imk-svc__ctas">
+<a class="imk-svc__btn" href="#ph-0">See How It Works <span aria-hidden="true">→</span></a>
+<a class="imk-svc__btn imk-svc__btn--ghost" href="{{{{QUOTE}}}}">Get a Free Estimate</a>
+</div>
+<ol class="imk-phase-nav">{steps_nav}</ol>
+</div>
+<div class="imk-svc-hero__media">
+<img src="{UP}2026/01/01062020/7810-Excelsior-Rd.jpg" alt="Completed IMKAT ADU" fetchpriority="high">
+<div class="imk-svc-hero__chip"><span class="imk-svc__dot" aria-hidden="true"></span>{e(journey)}: 11 steps, 3 phases</div>
+</div>
+</div>
+</section>
+
+{phase_html(phases[0], 0)}
+
+{fact_html(facts[0])}
+
+{phase_html(phases[1], 1)}
+
+{fact_html(facts[1])}
+
+{phase_html(phases[2], 2)}
+
+{fact_html(facts[2])}
+
+{projects_section("Our Work", "Recently Completed ADUs Designed for Independent Living", "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.", "sec-proj")}
+
+{{{{REVIEWS}}}}
+
+{{{{HTML:[data-id="aad7c7e"]}}}}
+
+{{{{FAQ}}}}
+
+{cta_section("Start Your ADU Journey", "Ready to Start Phase 1?", "Talk to our ADU specialists about your goals, property and timeline. We’ll explain what’s possible, from costs to design options.", "Book a Free Consultation", "sec-cta")}
+'''
+    write("adu-process", body)
+
+
+PAGES["adu-process"] = process
+
 for pid, fn in PAGES.items():
     if not ONLY or pid in ONLY:
         fn()
