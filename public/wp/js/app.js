@@ -548,13 +548,13 @@
     var el = document.getElementById('imk-cov-map');
     if (!el) return;
     var CITIES = [
-      ['Yuba City', 39.140, -121.617, ''], ['Grass Valley', 39.219, -121.061, 'grass-valley-adu-builder'], ['Roseville', 38.752, -121.288, 'roseville-adu-builder'],
+      ['Yuba City', 39.140, -121.617, 'yuba-city-adu-builder'], ['Marysville', 39.146, -121.591, 'marysville-adu-builder'], ['Grass Valley', 39.219, -121.061, 'grass-valley-adu-builder'], ['Roseville', 38.752, -121.288, 'roseville-adu-builder'],
       ['Placerville', 38.730, -120.799, 'placerville-adu-builder'], ['Davis', 38.545, -121.741, 'davis-adu-builder'], ['Sacramento', 38.582, -121.494, 'sacramento-adu-builder'],
-      ['Elk Grove', 38.409, -121.372, 'elk-grove-adu-builder'], ['Stockton', 37.958, -121.291, ''], ['Santa Rosa', 38.440, -122.714, 'santa-rosa-adu-builder'],
+      ['Elk Grove', 38.409, -121.372, 'elk-grove-adu-builder'], ['Stockton', 37.958, -121.291, 'stockton-adu-builder'], ['Lodi', 38.130, -121.272, 'lodi-adu-builder'], ['Tracy', 37.740, -121.425, 'tracy-adu-builder'], ['Manteca', 37.797, -121.216, 'manteca-adu-builder'], ['Santa Rosa', 38.440, -122.714, 'santa-rosa-adu-builder'],
       ['Napa', 38.297, -122.286, 'napa-adu-builder'], ['Walnut Creek', 37.910, -122.065, 'walnut-creek-adu-builder'], ['Oakland', 37.804, -122.271, 'oakland-adu-builder'],
       ['San Francisco', 37.775, -122.419, 'san-francisco-adu-builder'], ['Pleasanton', 37.662, -121.875, 'pleasanton-adu-builder'], ['San Mateo', 37.563, -122.325, 'san-mateo-adu-builder'],
       ['Fremont', 37.548, -121.989, 'fremont'], ['Palo Alto', 37.442, -122.143, 'palo-alto-adu-builder'], ['San Jose', 37.338, -121.886, 'san-jose-adu-builder'],
-      ['Santa Cruz', 36.974, -122.031, ''], ['Gilroy', 37.006, -121.568, 'gilroy-adu-builder']
+      ['Santa Cruz', 36.974, -122.031, 'santa-cruz-adu-builder'], ['Watsonville', 36.910, -121.757, 'watsonville-adu-builder'], ['Gilroy', 37.006, -121.568, 'gilroy-adu-builder']
     ];
     var MAJOR = ['Yuba City', 'Sacramento', 'Stockton', 'Santa Rosa', 'San Francisco', 'San Jose', 'Santa Cruz', 'Gilroy', 'Walnut Creek'];
     var AREA = [[39.32, -121.78], [39.30, -121.00], [38.95, -120.72], [38.62, -120.62], [38.20, -121.02], [37.85, -121.08], [37.55, -121.38], [37.12, -121.42],
