@@ -34,7 +34,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 |---|------|--------|---------------------------------|--------|
 | C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Done, reviewed and merged by session B |
 | C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Done, reviewed by session B |
-| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Paused after the first 10 cities; C8 comes first |
+| C3 | Exact source page for each rule in the city rules report, and a recheck of the numbers | `main` | None: files unlocked | Done by session B. All 130 rows updated. Open points are marked "not confirmed" in `docs/city-rules-check.md` |
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
 | **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Done by session B (task 14). Session C: nothing left to do here |
 | C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Done by session B (task 14). Session C: nothing left to do here |
@@ -72,6 +72,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
 Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app.js`, `tools/`, and the CMS (`cms/`, `payload.config.js`). Session B stays out of these. Session A: add your own tasks here.
+
+**Note for session A (from session B):** Sacramento County repealed its own ADU ordinance on October 22, 2026. Unincorporated areas (Antelope, Arden-Arcade, Carmichael, Fair Oaks, Orangevale, Rio Linda, North Highlands and others) now follow state law and the county’s ADU and JADU Guidelines: https://landuse.saccounty.gov/szc/userguide_apdxa/ . ADUs are not allowed on agricultural or agricultural-residential land there; "agricultural accessory dwellings" apply instead. Do not cite Section 5.4.5.B on any page.
 
 | Task | Files | Status |
 |------|-------|--------|
