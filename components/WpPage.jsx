@@ -1,8 +1,11 @@
 import { pageHtml, getShell, allPaths, SITE_URL } from '@/lib/content';
 import { withAlt, fixCopy, localLinks, localMedia, singleH1 } from '@/lib/seo';
 import { linkSvgs } from '@/lib/svg';
+import { responsive, MENU } from '@/lib/images';
 
 const shell = getShell();
+// left over from the old WordPress cache plugin: it gives whole sections no height until they are drawn, so the page jumps
+const LAZY_RENDER = / data-wpr-lazyrender(="[^"]*")?/g;
 const PATHS = new Set(allPaths());
 
 function popupMarkup(id, html) {
@@ -21,8 +24,9 @@ function popupMarkup(id, html) {
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
 export default function WpPage({ page, html: htmlOverride }) {
-  const html = singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS));
-  const header = shell.parts[page.header] || shell.parts.h959 || '';
+  const html = responsive(singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS))).replace(LAZY_RENDER, '');
+  // app.js adds this class to the header after load; having it from the start stops the page from jumping
+  const header = responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
   const footer = linkSvgs(shell.parts[page.footer] || shell.parts.f759 || '');
   return (
     <>
@@ -31,6 +35,8 @@ export default function WpPage({ page, html: htmlOverride }) {
       ))}
       {/* each site (main, /reno/) has its own shared Elementor/theme CSS */}
       <link rel="stylesheet" href={page.globalCss || '/wp/css/global.css'} precedence="site" />
+      {/* page styles depend on these body classes; set before anything is drawn so the page does not jump */}
+      <script dangerouslySetInnerHTML={{ __html: `document.body.classList.add(...${JSON.stringify((page.bodyClass || '').split(/\s+/).filter(Boolean))})` }} />
       <div className="wp-header" dangerouslySetInnerHTML={{ __html: header }} />
       <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />
       <div className="wp-footer" dangerouslySetInnerHTML={{ __html: footer }} />
