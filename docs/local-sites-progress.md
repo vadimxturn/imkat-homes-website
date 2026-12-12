@@ -1,100 +1,117 @@
-# Local sites progress (Task C5 — Steps 1, 2 & 3 complete)
+# Local sites: what is built
 
-Branch: `session-c/local-sites`
-Status: **All 3 steps complete (55 pages built: 24 Walnut Creek, 26 San Jose, 5 Sacramento). Stopped for review.**
+Four office sites, 84 pages: `/walnut-creek/` (24), `/san-jose/` (26), `/sacramento/` (5) and `/bay-area/` (29).
+Each page is the main site's current page with the local wording from the live office site. Data: `content/local/<site>.json`. Code: `lib/localSites.js`.
 
-## Build & verification
+## How the text is matched
 
-- `npm run build`: **Passed** (`801/801` static pages, **zero warnings** from `lib/localSites.js`).
-- Automated HTML audit across all `55` built local pages: **0 issues** — single `<h1>`, own title/description/canonical, right phone number & `tel:` link (including local shell parts `h88`/`h959`/`f759` and popups `128`/`4691`/`5650`/`6531`/`7764`/`29966`), no `imkatconstruction.com` body hrefs, no `"Subline"` / `"CTA:"` / `".A full-service"` notes, `HomeAndConstructionBusiness` schema (`address` only on Sacramento), and `FAQPage` JSON-LD matching visible FAQ questions where present.
-- Redirect rules (`redirects.mjs`): `51` rules total, max source length `1,437` characters (under the `4,096` limit). Exclusions generated from `content/local/*.json` with optional trailing slash (`/?$`) and both raw + URL-encoded forms for the Cyrillic `с` in `garage-conversion-cost-сalifornia`. Unbuilt paths redirect to the main site with `permanent: false` (`307`).
-- Removed one stale mapping key (`"See All Projects"`) from `/sacramento/about-us/` that no longer matched main `about-us.html` after merging newer commits.
-- Visual / live browser check at `375px` and `1280px`: not run in this environment; recommend checking on `npm run start` during review.
+- `text` maps a main-page line to its local line. `""` removes the line; a list gives one value per occurrence.
+- The local lines were matched section by section against the live office pages, so every line sits under the heading it has on the live site.
+- If a main-page line is reworded, the build prints a warning from `lib/localSites.js`. Update the same key in the local files.
+- `regions` is the county list on the tiny home page. `cityCards` limits the city directory to that site's cities; cards are matched by page address.
+- Addresses that only repeat a main page (`/bay-area/blog/`, `/privacy-policy/`, `/attached-adu/` and so on) are not built. They redirect to the main page.
 
-## Pages built (Step 1)
+## Changed from the live text on purpose
 
-| Address | Copy source | Checks done | Open questions / notes |
-|---------|-------------|-------------|------------------------|
-| `/walnut-creek/` | `.captures/walnut-creek/home.html` | Single `<h1>`, own title/description/canonical, phone `(925) 940-3904` (`tel:9259403904`) in shell & popups, no `address` in `HomeAndConstructionBusiness` schema, `9/9` FAQ items match `FAQPage` JSON-LD, cost calculator defaults to `Contra Costa`, `12` local cities, no `imkatconstruction.com` body links, no `Subline`/`CTA:`/`.A full-service` | **Offer:** `$5,000` off limited-time discount kept — confirm still active. **Facts:** Hero shows `68 Reviews` (main shows `100+`, reviews widget header shows `110 Google reviews`); Projects heading shows `250+ ADUs` (main shows `Over 200`). **City without main page:** `Diablo` rendered as a non-link chip. **Rules to verify against city page:** `1,000 sq. ft.` cap (2+ bed), `850 sq. ft.` (studio/1-bed on lots `< 15,000 sq. ft.`), `950 sq. ft.` (`20,000+ sq. ft.`), `16 ft.` / `18 ft.` detached height, `25 ft.` attached height, `4 ft.` setbacks, parking exemptions, `"750 sq. ft. or less"` impact-fee rule kept per Gov. Code `66311.5(c)(1)`. |
-| `/san-jose/` | `.captures/san-jose/home.html` | Single `<h1>`, own title/description/canonical, phone `(669) 348-3233` (`tel:6693483233`) in shell & popups, no `address` in `HomeAndConstructionBusiness` schema, `9/9` FAQ items match `FAQPage` JSON-LD, cost calculator defaults to `Santa Clara`, `22` local cities, no `imkatconstruction.com` body links | **Offer:** `"sign this quarter take $5,000 off"` kept — confirm still active. **Facts:** Hero shows `68 Reviews` vs `100+`/`110`; Projects heading shows `250+ ADUs`. **Cities without main page (9):** `Alum Rock`, `Burbank`, `East Foothills`, `Fruitdale`, `Lexington Hills`, `Los Altos Hills`, `Monte Sereno`, `San Martin`, `Stanford` rendered as non-link chips (`Saratoga` links to `/cities/saratoga/`). **Rules/pricing to verify:** `$350–$650/sq ft` (`$450–$550` typical), `$2,770/mo` 1-bed rent, 4–5 month permitting median, AB 1033 status. |
-| `/sacramento/` | `.captures/sacramento/home.html` | Single `<h1>`, own title/description/canonical, phone `(916) 702-7802` (`tel:9167027802`) in shell & popups, `HomeAndConstructionBusiness` schema includes real office address `1300 National Dr #120, Sacramento, CA 95834`, `9/9` FAQ items match `FAQPage` JSON-LD, cost calculator defaults to `Sacramento`, `70` local cities, no `imkatconstruction.com` body links | **Offer:** `$5,000` off limited-time discount kept — confirm still active. **Facts:** Hero shows `68 Reviews` vs `100+`/`110`; Projects heading shows `Over 200 ADUs`. **City without main page:** `Parkway` rendered as a non-link chip (`Rocklin` links to `/cities/rocklin/`). |
+- Copy mistakes: "Subline" and "CTA:" notes, "We IMKAT is", "Sacramento" on pages for another office, two-bedroom text on a three-bedroom page, "my Sacramento?" in a question.
+- The rent table on the two-bedroom pages was labelled "Sacramento monthly rent" on all three Bay Area sites. It now uses the rents given elsewhere on the same live pages.
+- Project and model cards keep their real names and places.
+- Review and rating numbers stay the same as the main site.
+- Cities without a page (Diablo, Alum Rock, Monte Sereno and others) are listed without a link and are not in the city directory.
 
-## Pages built (Step 2 — service pages)
+## For the owner to confirm
 
-| Address | Copy source | Checks done | Open questions / notes |
-|---------|-------------|-------------|------------------------|
-| `/walnut-creek/adu-process/` | `.captures/walnut-creek/adu-process.html` | 22 swaps, 6 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/detached-adu/` | `.captures/walnut-creek/detached-adu.html` | 45 swaps, 6 FAQs match JSON-LD, HTML audit passed | Capture `<title>` says `"Walnut Creek Home Extensions & Attached ADUs | Imkat Homes"` — kept from capture; owner may want it updated to match detached ADU copy |
-| `/walnut-creek/adu-finance/` | `.captures/walnut-creek/adu-finance.html` | 43 swaps, 5 FAQs match JSON-LD, HTML audit passed | Verify lender/rate terms if applicable |
-| `/walnut-creek/adu-retirement/` | `.captures/walnut-creek/adu-retirement.html` | 28 swaps, 5 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/adus-for-investors/` | `.captures/walnut-creek/adus-for-investors.html` | 36 swaps, 5 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/tiny-home-builder/` | `.captures/walnut-creek/tiny-home-builder.html` | 54 swaps, HTML audit passed | Main page has no FAQ section |
-| `/walnut-creek/permits/` | `.captures/walnut-creek/permits.html` | 33 swaps, 5 FAQs match JSON-LD, HTML audit passed | Verify city permit timelines/fees |
-| `/walnut-creek/pre-construction/` | `.captures/walnut-creek/pre-construction.html` | 18 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/engineering/` | `.captures/walnut-creek/engineering.html` | 25 swaps, 4 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/adu-design/` | `.captures/walnut-creek/adu-design.html` | 18 swaps, 6 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/garage-conversion-cost-сalifornia/` | `.captures/walnut-creek/garage-conversion-cost-california.html` | 22 swaps, Cyrillic `с` kept in URL, HTML audit passed | Main page has no FAQ section; verify cost numbers |
-| `/walnut-creek/faq/` | `.captures/walnut-creek/faq.html` | 2 swaps, 20 FAQs match JSON-LD, HTML audit passed | Converted Elementor `e-n-accordion` to `imk-faq__list` |
-| `/san-jose/adu-process/` | `.captures/san-jose/adu-process.html` | 20 swaps, 6 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/detached-adu/` | `.captures/san-jose/detached-adu.html` | 47 swaps, 6 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/adu-finance/` | `.captures/san-jose/adu-finance.html` | 64 swaps, 5 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/adu-retirement/` | `.captures/san-jose/adu-retirement.html` | 16 swaps, 6 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/adus-for-investors/` | `.captures/san-jose/adus-for-investors.html` | 43 swaps, 5 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/tiny-home-builder/` | `.captures/san-jose/tiny-home-builder.html` | 62 swaps, HTML audit passed | Main page has no FAQ section |
-| `/san-jose/permits/` | `.captures/san-jose/permits.html` | 29 swaps, 6 FAQs match JSON-LD, HTML audit passed | Verify city permit timelines/fees |
-| `/san-jose/pre-construction/` | `.captures/san-jose/pre-construction.html` | 25 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/engineering/` | `.captures/san-jose/engineering.html` | 34 swaps, 4 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/adu-design/` | `.captures/san-jose/adu-design.html` | 25 swaps, 6 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/garage-conversion-cost-сalifornia/` | `.captures/san-jose/garage-conversion-cost-california.html` | 25 swaps, Cyrillic `с` kept in URL, HTML audit passed | Main page has no FAQ section; verify cost numbers |
-| `/san-jose/faq/` | `.captures/san-jose/faq.html` | 1 swap, 20 FAQs match JSON-LD, HTML audit passed | Converted Elementor `e-n-accordion` to `imk-faq__list` |
-| `/sacramento/about-us/` | `.captures/sacramento/about-us.html` | 8 swaps, 3 FAQs match JSON-LD, HTML audit passed | Real office address included in schema |
-| `/sacramento/adu-process/` | `.captures/sacramento/adu-process.html` | 19 swaps, 6 FAQs match JSON-LD, HTML audit passed | Real office address included in schema |
-| `/sacramento/open-event/` | `.captures/sacramento/open-event.html` | 27 swaps, 4 FAQs match JSON-LD, HTML audit passed | Real office address included in schema |
+- Is the $5,000 offer still running on all four sites?
+- Is the "3 months of free in-home care" offer on the retirement pages still valid?
+- `/walnut-creek/detached-adu/` is about attached ADUs and home extensions on the live site, and so here.
+- The sites count 200+ ADUs in some places and 250+ in others.
+- Rent: the two-bedroom pages show "From about $4,300" for three bedrooms, taken from the live Bay Area three-bedroom page.
 
-## Pages built (Step 3 — remaining pages)
+## Pages
 
-| Address | Copy source | Checks done | Open questions / notes |
-|---------|-------------|-------------|------------------------|
-| `/walnut-creek/about-us/` | `.captures/walnut-creek/about-us.html` | 17 swaps, 4 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/adu-models/` | `.captures/walnut-creek/adu-models.html` | 3 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/1-bedroom-adu-model/` | `.captures/walnut-creek/1-bedroom-adu-model.html` | 6 swaps, HTML audit passed | Main page has no FAQ section |
-| `/walnut-creek/2-bedroom-adu-models/` | `.captures/walnut-creek/2-bedroom-adu-models.html` | 70 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/3-bedroom-adu-models/` | `.captures/walnut-creek/3-bedroom-adu-models.html` | 22 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/duplex-adu-models/` | `.captures/walnut-creek/duplex-adu-models.html` | 20 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/adu-projects/` | `.captures/walnut-creek/adu-projects.html` | 14 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/interior/` | `.captures/walnut-creek/interior.html` | 4 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/customize-adu/` | `.captures/walnut-creek/customize-adu.html` | 6 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/open-event/` | `.captures/walnut-creek/open-event.html` | 27 swaps, 4 FAQs match JSON-LD, HTML audit passed | — |
-| `/walnut-creek/cities/` | `.captures/walnut-creek/cities.html` | 16 swaps, HTML audit passed | City cards link to main `/cities/<slug>/` |
-| `/san-jose/about-us/` | `.captures/san-jose/about-us.html` | 17 swaps, 3 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/adu-models/` | `.captures/san-jose/adu-models.html` | 2 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/1-bedroom-adu-model/` | `.captures/san-jose/1-bedroom-adu-model.html` | 30 swaps, HTML audit passed | Main page has no FAQ section |
-| `/san-jose/2-bedroom-adu-models/` | `.captures/san-jose/2-bedroom-adu-models.html` | 59 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/3-bedroom-adu-models/` | `.captures/san-jose/3-bedroom-adu-models.html` | 34 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/duplex-adu-models/` | `.captures/san-jose/duplex-adu-models.html` | 29 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/adu-projects/` | `.captures/san-jose/adu-projects.html` | 8 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/interior/` | `.captures/san-jose/interior.html` | 2 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/customize-adu/` | `.captures/san-jose/customize-adu.html` | 6 swaps, 9 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/open-event/` | `.captures/san-jose/open-event.html` | 19 swaps, 4 FAQs match JSON-LD, HTML audit passed | — |
-| `/san-jose/cities/` | `.captures/san-jose/cities.html` | 12 swaps, HTML audit passed | City cards link to main `/cities/<slug>/` |
-| `/san-jose/contact-us/` | `.captures/san-jose/contact-us.html` | 4 swaps, 9 FAQs match JSON-LD, HTML audit passed | No street address in schema |
-| `/san-jose/refer-a-client/` | `.captures/san-jose/refer-a-client.html` | 26 swaps, 5 FAQs match JSON-LD, HTML audit passed | Local popup `4691` phone replaced |
-| `/sacramento/cities/` | `.captures/sacramento/cities.html` | 43 swaps, HTML audit passed | City cards link to main `/cities/<slug>/`; real office address in schema |
-
-## Copy fixes applied
-
-- Walnut Creek hero subtitle: removed leading period (`".A full-service..."` → `"A full-service..."`).
-- Walnut Creek editor notes (`"Creating Spaces Where Families Grow Closer Subline"` and `"CTA: Build Your Walnut Creek ADU Today"`) do not appear in the redesigned layout.
-- Popup `5650` placeholder phone `(916) 555-7890` is swapped to each local site's real phone in its local popup copy (`<site>:5650`).
-
-## Files changed
-
-- `content/local/walnut-creek.json` (new)
-- `content/local/san-jose.json` (new)
-- `content/local/sacramento.json` (new)
-- `lib/localSites.js` (new)
-- `lib/content.js` (import + add `local.pages`, `local.parts`, `local.popups`)
-- `redirects.mjs` (office-site block only; exclusions built from `content/local/*.json`)
-- `docs/local-sites-progress.md` (new)
-
-No locked files or disallowed files were touched. No `.captures/` files were committed.
+| Address | Text lines | Questions |
+|---|---|---|
+| `/walnut-creek/` | 39 | 9 |
+| `/walnut-creek/adu-process/` | 20 | 6 |
+| `/walnut-creek/detached-adu/` | 36 | 6 |
+| `/walnut-creek/adu-finance/` | 30 | 5 |
+| `/walnut-creek/adu-retirement/` | 51 | 5 |
+| `/walnut-creek/adus-for-investors/` | 53 | 5 |
+| `/walnut-creek/tiny-home-builder/` | 37 | - |
+| `/walnut-creek/permits/` | 37 | 4 |
+| `/walnut-creek/pre-construction/` | 40 | 9 |
+| `/walnut-creek/engineering/` | 41 | 4 |
+| `/walnut-creek/adu-design/` | 42 | 6 |
+| `/walnut-creek/garage-conversion-cost-сalifornia/` | 27 | - |
+| `/walnut-creek/faq/` | 2 | 20 |
+| `/walnut-creek/about-us/` | 9 | 4 |
+| `/walnut-creek/adu-models/` | 7 | 9 |
+| `/walnut-creek/1-bedroom-adu-model/` | 59 | - |
+| `/walnut-creek/2-bedroom-adu-models/` | 126 | 9 |
+| `/walnut-creek/3-bedroom-adu-models/` | 57 | 9 |
+| `/walnut-creek/duplex-adu-models/` | 55 | 9 |
+| `/walnut-creek/adu-projects/` | 7 | 9 |
+| `/walnut-creek/interior/` | 6 | 9 |
+| `/walnut-creek/customize-adu/` | 14 | 9 |
+| `/walnut-creek/open-event/` | 31 | 3 |
+| `/walnut-creek/cities/` | 50 | - |
+| `/san-jose/` | 33 | 9 |
+| `/san-jose/adu-process/` | 27 | 6 |
+| `/san-jose/detached-adu/` | 56 | 6 |
+| `/san-jose/adu-finance/` | 71 | 5 |
+| `/san-jose/adu-retirement/` | 47 | 6 |
+| `/san-jose/adus-for-investors/` | 65 | 5 |
+| `/san-jose/tiny-home-builder/` | 58 | - |
+| `/san-jose/permits/` | 58 | 6 |
+| `/san-jose/pre-construction/` | 34 | 9 |
+| `/san-jose/engineering/` | 45 | 4 |
+| `/san-jose/adu-design/` | 33 | 6 |
+| `/san-jose/garage-conversion-cost-сalifornia/` | 29 | - |
+| `/san-jose/faq/` | 3 | 20 |
+| `/san-jose/about-us/` | 11 | 3 |
+| `/san-jose/adu-models/` | 11 | 9 |
+| `/san-jose/1-bedroom-adu-model/` | 41 | - |
+| `/san-jose/2-bedroom-adu-models/` | 87 | 9 |
+| `/san-jose/3-bedroom-adu-models/` | 38 | 9 |
+| `/san-jose/duplex-adu-models/` | 41 | 9 |
+| `/san-jose/adu-projects/` | 12 | 9 |
+| `/san-jose/interior/` | 11 | 9 |
+| `/san-jose/customize-adu/` | 13 | 9 |
+| `/san-jose/open-event/` | 25 | 4 |
+| `/san-jose/cities/` | 49 | - |
+| `/san-jose/contact-us/` | 2 | 9 |
+| `/san-jose/refer-a-client/` | 23 | 5 |
+| `/sacramento/` | 26 | 9 |
+| `/sacramento/about-us/` | 9 | 3 |
+| `/sacramento/adu-process/` | 22 | 6 |
+| `/sacramento/open-event/` | 29 | 4 |
+| `/sacramento/cities/` | 10 | - |
+| `/bay-area/` | 29 | 9 |
+| `/bay-area/adu-process/` | 18 | 6 |
+| `/bay-area/detached-adu/` | 45 | 6 |
+| `/bay-area/adu-finance/` | 36 | 5 |
+| `/bay-area/adu-retirement/` | 34 | 6 |
+| `/bay-area/adus-for-investors/` | 24 | 6 |
+| `/bay-area/tiny-home-builder/` | 35 | - |
+| `/bay-area/permits/` | 47 | 5 |
+| `/bay-area/pre-construction/` | 25 | 9 |
+| `/bay-area/engineering/` | 32 | 5 |
+| `/bay-area/adu-design/` | 18 | 6 |
+| `/bay-area/garage-conversion-cost-сalifornia/` | 17 | - |
+| `/bay-area/faq/` | 2 | 21 |
+| `/bay-area/about-us/` | 7 | 3 |
+| `/bay-area/adu-models/` | 3 | 9 |
+| `/bay-area/1-bedroom-adu-model/` | 33 | - |
+| `/bay-area/2-bedroom-adu-models/` | 62 | 9 |
+| `/bay-area/3-bedroom-adu-models/` | 37 | 9 |
+| `/bay-area/duplex-adu-models/` | 31 | 9 |
+| `/bay-area/adu-projects/` | 8 | 9 |
+| `/bay-area/interior/` | 6 | 9 |
+| `/bay-area/customize-adu/` | 6 | 11 |
+| `/bay-area/open-event/` | 28 | 5 |
+| `/bay-area/cities/` | 40 | - |
+| `/bay-area/contact-us/` | 2 | 9 |
+| `/bay-area/career/` | 12 | - |
+| `/bay-area/pool-house-adu-builder-sacramento/` | 29 | 5 |
+| `/bay-area/pre-approved-plans/` | 25 | 9 |
+| `/bay-area/pre-planned/` | 29 | 9 |

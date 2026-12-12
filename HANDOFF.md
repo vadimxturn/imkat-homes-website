@@ -11,7 +11,7 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 | 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | Done |
 | 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | Done |
-| 14 | Review and repair of the local sites `/walnut-creek/`, `/san-jose/`, `/sacramento/`, and building `/bay-area/` (taken over from session C on the owner's request) | `content/local/`, `lib/localSites.js`, `redirects.mjs` (office block), `docs/local-sites*.md` | In progress |
+| 14 | Local sites `/walnut-creek/`, `/san-jose/`, `/sacramento/` and `/bay-area/` (84 pages). If you reword a line on a main page and the build warns from `lib/localSites.js`, update the same line in `content/local/` | `content/local/`, `lib/localSites.js`, `redirects.mjs` (office block), `docs/local-sites*.md` | Done; files unlocked |
 
 ### Merging into `cms`
 
@@ -36,8 +36,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Done, reviewed by session B |
 | C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Paused after the first 10 cities; C5 comes first |
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
-| **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Built; session B took over review and the rest (task 14). Session C: please stop here |
-| C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Built; session B took over review and the rest (task 14). Session C: please stop here |
+| **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Done by session B (task 14). Session C: nothing left to do here |
+| C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Done by session B (task 14). Session C: nothing left to do here |
 | **C7** | **Ad landing pages: 29 pages that exist on the live domain and are 404 here** (full brief in `docs/landing-pages.md`) | `session-c/landing-pages` | `content/landing/`, `lib/landingPages.js`, `public/wp/landing/`, `docs/landing-pages-progress.md`; in `lib/content.js` only the import and adding these pages | Assigned, start now. First `/stockton/` and `/santa-cruz/`, then stop for review |
 
 **Rules for session C**
@@ -98,7 +98,7 @@ Merged into `main` by session B on 2026-12-12. These files are unlocked, but ple
 - Real FAQ on `/attached-adu/`
 - Duplex ADU Open House (Dec 18 2026) and interior package pages 1-4, main and Reno: `content/extra/`, `lib/extra.js`, `lib/packages.js`, `public/wp/css/packages.css`
 - One `<h1>` per page: `lib/seo.js`
-- `/sacramento/` and `/bay-area/` office sites redirect here: `redirects.mjs`
+- `/sacramento/`, `/bay-area/`, `/walnut-creek/` and `/san-jose/`: built pages are in `content/local/`; every other old office address redirects to the main page: `redirects.mjs`
 - 130 more city pages that only existed on the `/sacramento/` and `/bay-area/` office sites: data in `content/extra/cities.json`, rendered by `lib/moreCities.js` with `content/cities/template.html` (template changes apply to them automatically; a new `{{MARKER}}` also needs a value in `lib/moreCities.js`). They are added to the `/cities/` list when it renders, so `cities.html` is unchanged. They are not in the CMS; a CMS city with the same slug wins.
 - Images from the old WordPress server now live in `public/wp/img/old/`, listed in `content/extra/old-media.json` and swapped in by `localMedia()` in `lib/seo.js`. Do not add new links to `imkatconstruction.com/.../uploads/`. `tools/build_all.sh` would undo the one edit in `public/wp/reno/css/global.css` (footer background).
 - Reno posts link straight to main-site city pages that have no Reno copy: `localLinks()` in `lib/seo.js`
