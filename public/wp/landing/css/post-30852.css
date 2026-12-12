@@ -64,3 +64,7 @@
 .ikl-vsep{width:1px!important;align-self:center}/* End custom CSS */
 /* Start custom CSS */#elementor-popup-modal-30852 .dialog-close-button{width:36px;height:36px;border-radius:999px;display:flex;align-items:center;justify-content:center}
 #elementor-popup-modal-30852 .dialog-message{max-height:100vh;overflow-y:auto}/* End custom CSS */
+/* local fixes: let the form column shrink to the popup, and advance step 1 by tapping an option (script in popups/30852.html) */
+.elementor-30852 .elementor-element.elementor-element-589602e5{flex:1 1 0;min-width:0}
+.elementor-30852 .elementor-field-group-step_1 .e-form__buttons__wrapper__button-next{display:none}
+@media(max-width:767px){.elementor-30852 .elementor-element.elementor-element-589602e5{flex:0 1 auto;width:100%}}
