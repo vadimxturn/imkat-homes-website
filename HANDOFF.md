@@ -38,6 +38,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
 | **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Built; session B took over review and the rest (task 14). Session C: please stop here |
 | C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Built; session B took over review and the rest (task 14). Session C: please stop here |
+| **C7** | **Ad landing pages: 29 pages that exist on the live domain and are 404 here** (full brief in `docs/landing-pages.md`) | `session-c/landing-pages` | `content/landing/`, `lib/landingPages.js`, `public/wp/landing/`, `docs/landing-pages-progress.md`; in `lib/content.js` only the import and adding these pages | Assigned, start now. First `/stockton/` and `/santa-cruz/`, then stop for review |
 
 **Rules for session C**
 
