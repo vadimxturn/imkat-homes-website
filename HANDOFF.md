@@ -61,6 +61,7 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | Cities collection in the CMS (`/admin` → City pages), CMS-first rendering of `/cities/<slug>/` | `cms/collections/Cities.js`, `cms/lib/*`, `app/cms-import/route.js` (cms branch) | Done; data import waits for the first admin login |
 | Merged session B's `main` into `cms` (package.json: cms version; lead route: cms version + 503 when a lead is neither saved nor forwarded) | | Done 2026-12-12 |
 | Still to do: add the Dec 18 Duplex ADU Open House as a CMS event (needs the admin login) | | Open |
+| City page map → real Google Maps embed (new `{{MAP_Q}}` marker; value added in `lib/moreCities.js`) | `content/cities/template.html`, `tools/build_cities.py`, `lib/moreCities.js` (one line), `public/wp/css/custom.css`, `cms/lib/renderEntries.js` | Done, on `main` and `cms` |
 
 Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
 
