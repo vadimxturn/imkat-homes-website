@@ -140,6 +140,8 @@ def btn_href(b):
     h = b["href"]
     if "elementor-action" in h or not h or h == "#":
         return "{{QUOTE}}"
+    if "page_id=27355" in h:  # the Sacramento pre-approved plans page
+        return "/pre-approved-plans/"
     return re.sub(r"^https?://(www\.)?imkatconstruction\.com", "", h)
 
 
@@ -271,7 +273,7 @@ def render(d, idx, total, pid, cream):
             lis = "".join(f'<li><span class="imk-num">{i + 1:02d}</span><div><h3>{e(it["title"])}</h3><p>{e(it["text"])}</p></div></li>' for i, it in enumerate(items))
             body = f'<ol class="imk-numlist">{lis}</ol>'
         elif photo_each and len(items) <= 6:
-            lis = "".join(f'<li><img class="imk-svc-grid__img" src="{imgs[i]}" alt="{e(it["title"])}" loading="lazy"><div class="imk-svc-grid__body"><h3>{e(it["title"])}</h3><p>{e(it["text"])}</p></div></li>' for i, it in enumerate(items))
+            lis = "".join(f'<li><img class="imk-svc-grid__img" src="{imgs[i]}" alt="{e(it["title"])}" loading="lazy"><div class="imk-svc-grid__body"><h3>{e(it["title"])}</h3>{card_extra({"meta": it.get("meta")}) if it.get("meta") else ""}<p>{e(it["text"])}</p>{card_extra({"links": it.get("links")}) if it.get("links") else ""}</div></li>' for i, it in enumerate(items))
             body = f'<ul class="imk-svc-grid{" imk-svc-grid--cream" if not cream else ""} imk-svc-grid--photo imk-svc-grid--n{len(items)}">{lis}</ul>'
         elif imgs and len(items) <= 6:
             lis = "".join(f'<li>{ico(i)}<div><h3>{e(it["title"])}</h3><p>{e(it["text"])}</p></div></li>' for i, it in enumerate(items))
