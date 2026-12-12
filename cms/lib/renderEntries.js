@@ -206,6 +206,7 @@ export function renderCity(d) {
     H_REASONS: esc(d.h_reasons || `Smart Reasons to Build an ADU on Your ${n} Property`), REASONS: nl(d.reasons),
     H_CTA: esc(d.h_cta || `Request a Free ${n} ADU Estimate`), CTA: nl(d.cta), PROJECTS: tpl.projects,
     NEARBY: near.map((c) => `<li><a href="/cities/${esc(c.slug)}/">${esc(c.name)}</a></li>`).join(''),
+    MAP_Q: encodeURIComponent(`${n}, CA`),
     MAP_CITY: esc(has(d.lat) && has(d.lng) ? JSON.stringify({ name: n, lat: d.lat, lng: d.lng }) : ''),
     MAP_NEAR: esc(JSON.stringify(near.filter((c) => has(c.lat) && has(c.lng)).map((c) => ({ name: c.name, lat: c.lat, lng: c.lng, url: `/cities/${c.slug}/` })))),
   });
