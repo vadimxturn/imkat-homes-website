@@ -2050,3 +2050,7 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 #elementor-popup-modal-6531 [data-id="a4bba51"] > .e-con-inner { flex-wrap: nowrap !important; }
 #elementor-popup-modal-6531 .e-form__indicators__indicator--state-active .e-form__indicators__indicator__label { text-align: left !important; width: auto !important; }
 #elementor-popup-modal-6531 .main_item .aud-title p { text-align: left !important; }
+#elementor-popup-modal-6531 [data-id="a952066"] { padding-top: 0 !important; margin-top: 0 !important; }
+#elementor-popup-modal-6531 [data-id="a952066"] > .elementor-widget-container { padding: 0 !important; margin: 0 !important; }
+#elementor-popup-modal-6531 [data-id="6da0685"] .elementor-widget-container { margin: 0 !important; padding: 0 !important; }
+#elementor-popup-modal-6531 [data-id="5896bed"] { align-self: center !important; justify-content: center !important; }
