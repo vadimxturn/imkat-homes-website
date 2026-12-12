@@ -1645,3 +1645,4 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   .imk-cov--v2 .imk-cov__map { height: 380px; }
   .imk-cov--v2 .imk-cov__regions { grid-template-columns: 1fr; }
 }
+.imk-cov__card .imk-eyebrow { align-self: flex-start; }
