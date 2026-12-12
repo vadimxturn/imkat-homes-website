@@ -2041,3 +2041,7 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 #elementor-popup-modal-6531 [data-id="a4bba51"] > .e-con-inner { width: 100% !important; max-width: none !important; padding: 0 !important; justify-content: space-between !important; align-items: center !important; }
 #elementor-popup-modal-6531 [data-id="412e239"] { width: auto !important; padding: 0 !important; }
 #elementor-popup-modal-6531 [data-id="6bfa013"] { margin: 0 !important; }
+#elementor-popup-modal-6531 .elementor-field-group > .elementor-field-label { text-align: left !important; justify-content: flex-start !important; width: 100% !important; }
+#elementor-popup-modal-6531 .e-form__buttons { width: 100% !important; max-width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; padding: 0 !important; box-sizing: border-box; }
+#elementor-popup-modal-6531 .elementor-form-fields-wrapper { margin-left: 0 !important; margin-right: 0 !important; }
+#elementor-popup-modal-6531 .elementor-field-group { padding-left: 0 !important; padding-right: 0 !important; }
