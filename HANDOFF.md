@@ -11,6 +11,7 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 | 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | Done |
 | 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | Done |
+| 14 | Review and repair of the local sites `/walnut-creek/`, `/san-jose/`, `/sacramento/`, and building `/bay-area/` (taken over from session C on the owner's request) | `content/local/`, `lib/localSites.js`, `redirects.mjs` (office block), `docs/local-sites*.md` | In progress |
 
 ### Merging into `cms`
 
@@ -35,8 +36,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Done, reviewed by session B |
 | C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Paused after the first 10 cities; C5 comes first |
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
-| **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Assigned, start now. Step 1 (three front pages), then stop for review |
-| C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | After C5 |
+| **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Built; session B took over review and the rest (task 14). Session C: please stop here |
+| C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Built; session B took over review and the rest (task 14). Session C: please stop here |
 
 **Rules for session C**
 
