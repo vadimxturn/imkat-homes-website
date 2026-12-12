@@ -36,6 +36,17 @@ for tpl_path in sorted(glob.glob(os.path.join(TPL_DIR, "**", "*.html"), recursiv
         return str(el)
 
     tpl = re.sub(r"\{\{HTML:(.+?)\}\}", lambda m: grab(m.group(1)), tpl)
+
+    def projects(m):
+        # {{PROJECTS:duplex}}: six project cards, the ones matching the word first
+        import json as _j
+        cards = _j.load(open(os.path.join(REPO, "public", "wp", "reno" if prefix else "", "cards.json")))["projects"]
+        word = m.group(1).lower()
+        first = [c for c in cards if word in c["href"].lower() or word in c["html"].lower()]
+        rest = [c for c in cards if c not in first]
+        return '<div class="projects-wrapper">' + "".join(c["html"] for c in (first + rest)[:6]) + "</div>"
+
+    tpl = re.sub(r"\{\{PROJECTS:(\w+)\}\}", projects, tpl)
     tpl = tpl.replace("{{REVIEWS}}", grab(".imk-rev")).replace("{{FAQ}}", grab(".imk-faq"))
     if "{{FINANCE}}" in tpl:
         fin = open(os.path.join(REPO, "content", "overrides", "_global", "finance.html")).read()
