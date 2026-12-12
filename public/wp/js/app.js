@@ -366,6 +366,69 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------ "Load more" under partial model / project grids */
+  function initLoadMore() {
+    var path = location.pathname;
+    var cardsP = null;
+    var getCards = function () {
+      return cardsP || (cardsP = fetch(wpBase() + '/cards.json').then(function (r) { return r.json(); }).catch(function () { return { models: [], projects: [] }; }));
+    };
+    var grids = Array.prototype.filter.call(document.querySelectorAll('main .models-grid, main .projects-wrapper'), function (g) {
+      if (g.id === 'our-models-grid' || g.closest('.wp-header, .wp-footer, .elementor-location-popup')) return false;
+      if (g.matches('.projects-wrapper') && /\/adu-projects\/$/.test(path)) return false;
+      if (g.parentElement && g.parentElement.closest('.models-grid, .projects-wrapper')) return false;
+      return true;
+    });
+    grids.forEach(function (grid) {
+      var type = grid.matches('.projects-wrapper') ? 'projects' : 'models';
+      var cardSel = type === 'projects' ? '.project-item' : '.model-card';
+      var initial = grid.querySelectorAll(cardSel + ':not(.slick-cloned)').length || 3;
+      var batch = Math.max(3, Math.min(6, initial));
+      var wrap = document.createElement('div');
+      wrap.className = 'imk-more';
+      wrap.hidden = true;
+      wrap.innerHTML = '<button type="button" class="imk-more__btn">Load more ' + (type === 'projects' ? 'projects' : 'models') + '</button>';
+      grid.parentNode.insertBefore(wrap, grid.nextSibling);
+      var btn = wrap.firstChild;
+      var shown = function () {
+        var s = {};
+        Array.prototype.forEach.call(grid.querySelectorAll(cardSel + ' a[href]'), function (a) { s[a.getAttribute('href').replace(/^https?:\/\/[^/]+/, '')] = 1; });
+        return s;
+      };
+      var bedroom = function () {
+        var holder = grid.closest('.models-wrapper');
+        var li = holder && holder.querySelector('#models-tabs li.active');
+        return li ? String(li.getAttribute('data-bedroom') || '') : '';
+      };
+      var remaining = function (cards) {
+        var s = shown(), bed = type === 'models' ? bedroom() : '';
+        return (cards[type] || []).filter(function (c) { return !s[c.href] && (!bed || (c.beds || []).indexOf(bed) !== -1); });
+      };
+      var update = function () { getCards().then(function (cards) { wrap.hidden = !remaining(cards).length; }); };
+      btn.addEventListener('click', function () {
+        btn.disabled = true;
+        getCards().then(function (cards) {
+          var next = remaining(cards).slice(0, batch);
+          var $ = window.jQuery;
+          next.forEach(function (c) {
+            if ($ && $(grid).hasClass('slick-initialized')) $(grid).slick('slickAdd', c.html);
+            else grid.insertAdjacentHTML('beforeend', c.html);
+          });
+          btn.disabled = false;
+          update();
+        });
+      });
+      // tab switches reload the grid: re-check what's left
+      var t = null;
+      new MutationObserver(function () { clearTimeout(t); t = setTimeout(update, 150); }).observe(grid, { childList: true });
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); update(); } }, { rootMargin: '800px 0px' });
+        io.observe(grid);
+      } else update();
+    });
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -1044,6 +1107,7 @@
     try { initInstagramFeed(); } catch (e) { console.error(e); }
     try { initAreas(); } catch (e) { console.error(e); }
     try { initSvcVideo(); } catch (e) { console.error(e); }
+    setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }
     try { initCounters(); } catch (e) { console.error(e); }
