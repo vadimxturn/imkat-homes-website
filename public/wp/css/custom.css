@@ -1842,3 +1842,71 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-office__hours span { color: #6B6B6B; }
 .imk-office__hours strong { color: #0F0F0F; font-weight: 600; text-align: right; }
 @media (max-width: 900px) { .imk-legal__grid { grid-template-columns: minmax(0, 1fr); } .imk-legal__toc { position: static; } .imk-office { grid-template-columns: 1fr; } .imk-office:nth-child(even) .imk-office__map { order: 0; } .imk-office__map, .imk-office__map iframe { min-height: 260px; } }
+
+/* ================= Blog post template (every post; same markup on the CMS branch) ================= */
+[data-elementor-type="single-post"] > [data-id="f9d3399"] { padding: clamp(120px, 12vw, 150px) 20px clamp(24px, 3vw, 40px) !important; background: #FAF8F3 !important; }
+[data-elementor-type="single-post"] [data-id="826b829"], [data-elementor-type="single-post"] [data-id="7fb84c1"] { max-width: 1160px !important; margin: 0 auto !important; padding: 0 !important; }
+[data-elementor-type="single-post"] [data-id="928dab5"] { max-width: 860px !important; width: 100% !important; margin: 0 auto !important; padding: 0 !important; display: flex !important; flex-wrap: wrap !important; align-items: center !important; justify-content: center !important; gap: 10px 14px !important; text-align: center; }
+[data-elementor-type="single-post"] [data-id="04d5c97"] { width: auto !important; }
+[data-elementor-type="single-post"] [data-id="04d5c97"] * { display: inline-block; padding: 4px 12px !important; border-radius: 60px !important; background: #D7B285 !important; color: #5A4B38 !important; font-size: 12px !important; font-weight: 600 !important; letter-spacing: .06em; text-transform: uppercase; line-height: 1.4 !important; }
+[data-elementor-type="single-post"] [data-id="04d5c97"] * * { padding: 0 !important; background: none !important; }
+[data-elementor-type="single-post"] [data-id="0fd5869"] { width: auto !important; }
+[data-elementor-type="single-post"] [data-id="0fd5869"] *, [data-elementor-type="single-post"] [data-id="0fd5869"] a { color: #6B6B6B !important; font-size: 14px !important; }
+[data-elementor-type="single-post"] [data-id="e3557eb"] { width: 100% !important; flex: 0 0 100% !important; }
+[data-elementor-type="single-post"] [data-id="e3557eb"] .elementor-heading-title { margin: 6px 0 0 !important; color: #0F0F0F !important; font-family: Montserrat, sans-serif !important; font-size: clamp(32px, 4.4vw, 54px) !important; font-weight: 600 !important; line-height: 1.08 !important; letter-spacing: -.03em !important; text-align: center !important; }
+[data-elementor-type="single-post"] [data-id="c95e554"] { max-width: 1160px !important; width: 100% !important; margin: clamp(28px, 4vw, 44px) auto 0 !important; }
+[data-elementor-type="single-post"] [data-id="c95e554"] img { display: block; width: 100% !important; height: auto !important; max-height: 620px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 28px !important; }
+[data-elementor-type="single-post"] > [data-id="4fcd6f5"] { padding: clamp(40px, 6vw, 72px) 20px !important; }
+.adu-blog-content-wrapper { display: grid !important; grid-template-columns: 250px minmax(0, 760px) !important; justify-content: center !important; gap: clamp(32px, 5vw, 72px) !important; max-width: 1160px; margin: 0 auto !important; align-items: start !important; }
+.adu-blog-nav { position: sticky !important; top: 110px !important; width: auto !important; padding: 22px !important; border-radius: 20px !important; background: #FAF8F3 !important; }
+.adu-blog-nav::before { content: "In this article"; display: block; margin: 0 0 12px; color: #A88A62; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.adu-blog-nav ul { list-style: none !important; margin: 0 !important; padding: 0 !important; display: grid; gap: 4px; }
+.adu-blog-nav li { margin: 0 !important; padding: 0 !important; border: 0 !important; }
+.adu-blog-nav a { display: block; padding: 8px 10px !important; border-radius: 10px; color: #3D3D3D !important; font-size: 14px !important; font-weight: 500 !important; line-height: 1.35 !important; text-decoration: none !important; }
+.adu-blog-nav a:hover, .adu-blog-nav a.active, .adu-blog-nav li.active a { background: #fff; color: #0F0F0F !important; }
+.adu-blog-content { width: auto !important; color: #3D3D3D; font-family: Montserrat, sans-serif; font-size: 17px; line-height: 1.75; }
+.adu-blog-section { margin: 0 0 clamp(28px, 4vw, 40px) !important; padding: 0 !important; scroll-margin-top: 110px; }
+.adu-blog-section .blog-section-title { margin: 0 0 14px !important; color: #0F0F0F !important; font-family: Montserrat, sans-serif !important; font-size: clamp(24px, 2.4vw, 30px) !important; font-weight: 600 !important; line-height: 1.2 !important; letter-spacing: -.02em !important; }
+.adu-blog-content .section-text p { margin: 0 0 16px !important; font-size: 17px !important; line-height: 1.75 !important; color: #3D3D3D !important; }
+.adu-blog-content .section-text h3 { margin: 26px 0 10px !important; color: #0F0F0F !important; font-size: 20px !important; font-weight: 600 !important; line-height: 1.3 !important; }
+.adu-blog-content .section-text h4 { margin: 20px 0 8px !important; color: #0F0F0F !important; font-size: 17px !important; font-weight: 600 !important; }
+.adu-blog-content .section-text ul, .adu-blog-content .section-text ol { margin: 0 0 18px !important; padding-left: 22px !important; }
+.adu-blog-content .section-text li { margin: 0 0 8px !important; font-size: 17px !important; line-height: 1.65 !important; color: #3D3D3D !important; }
+.adu-blog-content .section-text li::marker { color: #A88A62; }
+.adu-blog-content .section-text strong { color: #0F0F0F; font-weight: 600; }
+.adu-blog-content .section-text a { color: #0F0F0F !important; text-decoration: underline !important; text-decoration-color: #D7B285 !important; text-underline-offset: 3px; }
+.adu-blog-content .section-text img { max-width: 100%; height: auto; border-radius: 20px; margin: 10px 0 18px; }
+.adu-blog-content .section-text table { width: 100%; margin: 6px 0 22px; border-collapse: separate; border-spacing: 0; border: 1px solid #EFE9DF; border-radius: 16px; overflow: hidden; font-size: 15px; }
+.adu-blog-content .section-text th, .adu-blog-content .section-text td { padding: 12px 14px; border-bottom: 1px solid #EFE9DF; text-align: left; vertical-align: top; }
+.adu-blog-content .section-text th { background: #FAF8F3; color: #0F0F0F; font-weight: 600; }
+.adu-blog-content .section-text tr:last-child td { border-bottom: 0; }
+.adu-blog-content .section-text blockquote { margin: 20px 0; padding: 18px 22px; border-left: 3px solid #D7B285; border-radius: 0 16px 16px 0; background: #FAF8F3; color: #0F0F0F; }
+@media (max-width: 960px) {
+  .adu-blog-content-wrapper { grid-template-columns: minmax(0, 1fr) !important; }
+  .adu-blog-nav { position: static !important; }
+  .adu-blog-content .section-text table { display: block; overflow-x: auto; white-space: nowrap; }
+}
+@media (max-width: 600px) { .adu-blog-content, .adu-blog-content .section-text p, .adu-blog-content .section-text li { font-size: 16px !important; } }
+
+/* ================= Events listing ================= */
+[data-id="9957e2b"] { padding: clamp(120px, 12vw, 150px) 20px clamp(48px, 6vw, 80px) !important; background: linear-gradient(180deg, #FAF8F3 0, #FAF8F3 340px, #fff 340px) !important; }
+[data-id="879b5e3"] { max-width: 1240px !important; width: 100% !important; margin: 0 auto clamp(28px, 4vw, 44px) !important; padding: 0 !important; }
+[data-id="879b5e3"]::before { content: "Open Houses & Events"; display: inline-block; margin-bottom: 14px; padding: 4px 12px; border-radius: 60px; background: #D7B285; color: #5A4B38; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+[data-id="998675e"] .elementor-heading-title { color: #0F0F0F !important; font-family: Montserrat, sans-serif !important; font-size: clamp(36px, 5vw, 60px) !important; font-weight: 600 !important; line-height: 1.05 !important; letter-spacing: -.03em !important; }
+[data-id="879b5e3"]::after { content: "Walk through finished IMKAT ADUs, meet the team and get your questions answered in person."; display: block; max-width: 620px; margin-top: 14px; color: #6B6B6B; font-size: 17px; line-height: 1.55; }
+[data-id="7d59800"] { max-width: 1240px !important; width: 100% !important; margin: 0 auto !important; }
+.events-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 20px !important; }
+.event-card { display: flex !important; flex-direction: column; width: auto !important; margin: 0 !important; border: 0 !important; border-radius: 24px !important; overflow: hidden; background: #fff !important; box-shadow: 0 1px 0 #EFE9DF, 0 14px 40px rgba(15,15,15,.06) !important; transition: transform .3s ease, box-shadow .3s ease; }
+.event-card:hover { transform: translateY(-4px); box-shadow: 0 1px 0 #EFE9DF, 0 22px 50px rgba(15,15,15,.1) !important; }
+.event-card .event-image { width: 100% !important; margin: 0 !important; padding: 0 !important; }
+.event-card .event-image img { display: block; width: 100% !important; height: auto !important; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 0 !important; }
+.event-card .event-content { width: auto !important; flex: 1; display: flex !important; flex-direction: column; gap: 10px; padding: 22px 22px 24px !important; }
+.event-card .event-title { margin: 0 !important; font-family: Montserrat, sans-serif !important; font-size: 20px !important; font-weight: 600 !important; line-height: 1.25 !important; }
+.event-card .event-title a { color: #0F0F0F !important; text-decoration: none !important; }
+.event-card .event-title a::after { content: ""; position: absolute; inset: 0; }
+.event-card { position: relative; }
+.event-card .event-content a:not(.event-title a) { position: relative; z-index: 1; }
+.event-card .event-location, .event-card .event-date, .event-card [class*="event-"] p { color: #6B6B6B !important; font-size: 14px !important; }
+.event-card svg path { stroke: #A88A62 !important; }
+@media (max-width: 1024px) { .events-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 640px) { .events-grid { grid-template-columns: 1fr !important; } }
