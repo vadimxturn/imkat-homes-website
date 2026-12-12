@@ -19,6 +19,13 @@ def hidden_everywhere(el):
 def empty_section(sec):
     if hidden_everywhere(sec):
         return True
+    import copy as _c
+    probe = _c.copy(sec)
+    for el in probe.find_all(class_="elementor-hidden-desktop"):
+        if el.attrs is not None and hidden_everywhere(el):
+            el.decompose()
+    if not probe.get_text(strip=True) and not probe.find(["img", "iframe", "video", "svg", "form"]):
+        return True
     kids = [c for c in sec.find_all(recursive=False) if getattr(c, "name", None)]
     inner = sec.find(class_="e-con-inner", recursive=False)
     if inner is not None:
@@ -27,6 +34,7 @@ def empty_section(sec):
 
 
 removed = fixed = 0
+LOG = []
 city_ids = {}
 for fn, sub in (("pages.json", ""), ("pages-reno.json", "")):
     for p, m in json.load(open(os.path.join(REPO, "content", "wp", fn))).items():
@@ -41,6 +49,7 @@ for fp in glob.glob(os.path.join(REPO, "content/wp/html/*.html")) + glob.glob(os
     changed = False
     for sec in list(root.find_all(recursive=False)):
         if getattr(sec, "name", None) and sec.get("data-id") and empty_section(sec):
+            LOG.append((pid, sec.get("data-id"), (sec.get_text(" ", strip=True) or "")[:40]))
             sec.decompose()
             removed += 1
             changed = True
@@ -68,3 +77,4 @@ for fp in glob.glob(os.path.join(REPO, "content/wp/html/*.html")) + glob.glob(os
     if changed:
         open(fp, "w").write(str(s))
 print("empty sections removed:", removed, "| San Jose copy fixed:", fixed)
+json.dump(LOG, open("/tmp/removed_sections.json", "w"))
