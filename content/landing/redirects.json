@@ -1,6 +1,66 @@
 [
-  { "source": "/general-landing-old/", "destination": "/general-landing/" },
-  { "source": "/investment-landing-old/", "destination": "/investment-landing/" },
-  { "source": "/reno/stockton/", "destination": "/stockton/" },
-  { "source": "/reno/santa-cruz/", "destination": "/santa-cruz/" }
+  {
+    "source": "/general-landing-old/",
+    "destination": "/general-landing/"
+  },
+  {
+    "source": "/investment-landing-old/",
+    "destination": "/investment-landing/"
+  },
+  {
+    "source": "/reno/stockton/",
+    "destination": "/stockton/"
+  },
+  {
+    "source": "/reno/santa-cruz/",
+    "destination": "/santa-cruz/"
+  },
+  {
+    "source": "/reno/adu-sacramento/",
+    "destination": "/adu-sacramento/"
+  },
+  {
+    "source": "/reno/davis-meta/",
+    "destination": "/davis-meta/"
+  },
+  {
+    "source": "/reno/fairfield-meta/",
+    "destination": "/fairfield-meta/"
+  },
+  {
+    "source": "/reno/freemont-lp-v1/",
+    "destination": "/freemont-lp-v1/"
+  },
+  {
+    "source": "/reno/hayward-meta/",
+    "destination": "/hayward-meta/"
+  },
+  {
+    "source": "/reno/marin-county-lp-v1/",
+    "destination": "/marin-county-lp-v1/"
+  },
+  {
+    "source": "/reno/napa-meta/",
+    "destination": "/napa-meta/"
+  },
+  {
+    "source": "/reno/pleasanton-meta/",
+    "destination": "/pleasanton-meta/"
+  },
+  {
+    "source": "/reno/san-jose-lpv12/",
+    "destination": "/san-jose-lpv12/"
+  },
+  {
+    "source": "/reno/south-san-fransisco-lp-v1/",
+    "destination": "/south-san-fransisco-lp-v1/"
+  },
+  {
+    "source": "/reno/vacaville-lp-v1/",
+    "destination": "/vacaville-lp-v1/"
+  },
+  {
+    "source": "/reno/vallejo-meta/",
+    "destination": "/vallejo-meta/"
+  }
 ]

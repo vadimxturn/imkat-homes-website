@@ -9,7 +9,13 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": ["Tracy", "Lodi", "Linden", "Manteca", "Lathrop"],
+    "nearby": [
+      "Tracy",
+      "Lodi",
+      "Linden",
+      "Manteca",
+      "Lathrop"
+    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31411",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114801/Stockton-and-surrounding-service-map.png",
@@ -30,7 +36,13 @@
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
-    "nearby": ["Scotts Valley", "Live Oak", "Capitola", "Aptos", "Rio Del Mar"],
+    "nearby": [
+      "Scotts Valley",
+      "Live Oak",
+      "Capitola",
+      "Aptos",
+      "Rio Del Mar"
+    ],
     "mapImage": {
       "class": "attachment-full size-full wp-image-31405",
       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01114055/Santa-Cruz-service-area-map.png",
@@ -39,6 +51,331 @@
       "width": 1000,
       "height": 667,
       "alt": "Santa Cruz and surrounding service area map"
+    }
+  },
+  {
+    "path": "/adu-sacramento/",
+    "id": "adu-sacramento",
+    "postId": "30874",
+    "city": "Sacramento",
+    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "description": "Sacramento ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Elk Grove",
+      "Roseville",
+      "Folsom",
+      "Rocklin",
+      "Lincoln"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31191",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28054347/Expanded-Greater-Sacramento-service-area-map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28054347/Expanded-Greater-Sacramento-service-area-map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28054347/Expanded-Greater-Sacramento-service-area-map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28054347/Expanded-Greater-Sacramento-service-area-map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "Sacramento and surrounding service area map"
+    },
+    "usePopup30852": true
+  },
+  {
+    "path": "/davis-meta/",
+    "id": "davis-meta",
+    "postId": "31050",
+    "city": "Davis",
+    "title": "ADU Builder in Davis, CA | IMKAT Homes",
+    "description": "Davis ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Mace Ranch",
+      "Wildhorse",
+      "Covell Park",
+      "Northstar",
+      "Stonegate"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31053",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24153958/Davis-City-Service-Area-Map-1.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24153958/Davis-City-Service-Area-Map-1.png 1519w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24153958/Davis-City-Service-Area-Map-1-300x205.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24153958/Davis-City-Service-Area-Map-1-1024x698.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24153958/Davis-City-Service-Area-Map-1-768x524.png 768w",
+      "sizes": "(max-width: 1519px) 100vw, 1519px",
+      "width": 1519,
+      "height": 1036,
+      "alt": "Davis and surrounding service area map"
+    }
+  },
+  {
+    "path": "/fairfield-meta/",
+    "id": "fairfield-meta",
+    "postId": "31017",
+    "city": "Fairfield",
+    "title": "ADU Builder in Fairfield, CA | IMKAT Homes",
+    "description": "Fairfield ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Downtown Fairfield",
+      "Cordelia",
+      "Rancho Solano",
+      "Paradise Valley",
+      "Paradise Valley North"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31021",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24142442/Napa-Valley-Service-Area-Map-2-1.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24142442/Napa-Valley-Service-Area-Map-2-1.png 700w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24142442/Napa-Valley-Service-Area-Map-2-1-300x204.png 300w",
+      "sizes": "(max-width: 700px) 100vw, 700px",
+      "width": 700,
+      "height": 477,
+      "alt": "Fairfield and surrounding service area map"
+    }
+  },
+  {
+    "path": "/freemont-lp-v1/",
+    "id": "freemont-lp-v1",
+    "postId": "31299",
+    "city": "Fremont",
+    "title": "ADU Builder in Fremont, CA | IMKAT Homes",
+    "description": "Fremont ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Hayward",
+      "Union City",
+      "Newark",
+      "San Lorenzo",
+      "Castro Valley"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31305",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28231446/Expanded-East-Bay-Service-Area-Map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28231446/Expanded-East-Bay-Service-Area-Map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28231446/Expanded-East-Bay-Service-Area-Map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28231446/Expanded-East-Bay-Service-Area-Map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "Fremont and surrounding service area map"
+    }
+  },
+  {
+    "path": "/hayward-meta/",
+    "id": "hayward-meta",
+    "postId": "31044",
+    "city": "Hayward",
+    "title": "ADU Builder in Hayward, CA | IMKAT Homes",
+    "description": "Hayward ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Castro Valley",
+      "San Leandro",
+      "Redwood City",
+      "San Lorenzo",
+      "Union City"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31046",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24150452/East-Bay-Service-Map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24150452/East-Bay-Service-Map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24150452/East-Bay-Service-Map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24150452/East-Bay-Service-Map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "Hayward and surrounding service area map"
+    }
+  },
+  {
+    "path": "/marin-county-lp-v1/",
+    "id": "marin-county-lp-v1",
+    "postId": "31418",
+    "city": "Marin County",
+    "title": "ADU Builder in Marin County, CA | IMKAT Homes",
+    "description": "Marin County ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Mill Valley",
+      "Novato",
+      "Sausalito",
+      "Fairfax",
+      "San Rafael"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31423",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01115514/Marin-County-golden-service-map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01115514/Marin-County-golden-service-map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01115514/Marin-County-golden-service-map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/01115514/Marin-County-golden-service-map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "Marin County and surrounding service area map"
+    }
+  },
+  {
+    "path": "/napa-meta/",
+    "id": "napa-meta",
+    "postId": "31010",
+    "city": "Napa",
+    "title": "ADU Builder in Napa, CA | IMKAT Homes",
+    "description": "Napa ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Napa Valley",
+      "St. Helena",
+      "Yountville",
+      "Imola",
+      "Union"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31013",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24140541/Napa-Valley-Service-Area-Map-2.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24140541/Napa-Valley-Service-Area-Map-2.png 600w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24140541/Napa-Valley-Service-Area-Map-2-300x205.png 300w",
+      "sizes": "(max-width: 600px) 100vw, 600px",
+      "width": 600,
+      "height": 409,
+      "alt": "Napa and surrounding service area map"
+    }
+  },
+  {
+    "path": "/pleasanton-meta/",
+    "id": "pleasanton-meta",
+    "postId": "31199",
+    "city": "Pleasanton",
+    "title": "ADU Builder in Pleasanton, CA | IMKAT Homes",
+    "description": "Pleasanton ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "San Ramon",
+      "Dublin",
+      "Livermore",
+      "Verona",
+      "Springtown"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31201",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28120717/Tri-Valley-Service-Area-Map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28120717/Tri-Valley-Service-Area-Map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28120717/Tri-Valley-Service-Area-Map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28120717/Tri-Valley-Service-Area-Map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "Pleasanton and surrounding service area map"
+    }
+  },
+  {
+    "path": "/san-jose-lpv12/",
+    "id": "san-jose-lpv12",
+    "postId": "31206",
+    "city": "San Jose",
+    "title": "ADU Builder in San Jose, CA | IMKAT Homes",
+    "description": "San Jose ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Gilroy",
+      "Milpitas",
+      "Campbell",
+      "Los Gatos",
+      "Mountain View"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31209",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28124751/Expanded-South-Bay-service-area-map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28124751/Expanded-South-Bay-service-area-map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28124751/Expanded-South-Bay-service-area-map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28124751/Expanded-South-Bay-service-area-map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "San Jose and surrounding service area map"
+    }
+  },
+  {
+    "path": "/south-san-fransisco-lp-v1/",
+    "id": "south-san-fransisco-lp-v1",
+    "postId": "31381",
+    "city": "South San Francisco",
+    "title": "ADU Builder in South San Francisco, CA | IMKAT Homes",
+    "description": "South San Francisco ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Daly City",
+      "Redwood City",
+      "Foster City",
+      "Pacifica",
+      "San Mateo"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31039",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24145439/Davis-Peninsula-Service-Area-Map.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24145439/Davis-Peninsula-Service-Area-Map.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24145439/Davis-Peninsula-Service-Area-Map-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24145439/Davis-Peninsula-Service-Area-Map-768x512.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 667,
+      "alt": "South San Francisco and surrounding service area map"
+    }
+  },
+  {
+    "path": "/vacaville-lp-v1/",
+    "id": "vacaville-lp-v1",
+    "postId": "31248",
+    "city": "Vacaville",
+    "title": "ADU Builder in Vacaville, CA | IMKAT Homes",
+    "description": "Vacaville ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Fairfield",
+      "Dixon",
+      "Elmira",
+      "Cordelia",
+      "Green Valley"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31250",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151357/Vacaville%E2%80%93Dixon%E2%80%93Fairfield-service-area-map.webp",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151357/Vacaville%E2%80%93Dixon%E2%80%93Fairfield-service-area-map.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151357/Vacaville%E2%80%93Dixon%E2%80%93Fairfield-service-area-map-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151357/Vacaville%E2%80%93Dixon%E2%80%93Fairfield-service-area-map-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151357/Vacaville%E2%80%93Dixon%E2%80%93Fairfield-service-area-map-768x512.webp 768w",
+      "sizes": "(max-width: 1536px) 100vw, 1536px",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Vacaville and surrounding service area map"
+    }
+  },
+  {
+    "path": "/vallejo-meta/",
+    "id": "vallejo-meta",
+    "postId": "30994",
+    "city": "Vallejo",
+    "title": "ADU Builder in Vallejo, CA | IMKAT Homes",
+    "description": "Vallejo ADU builder · 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "nofollow, noindex",
+    "phone": "(916) 702-7802",
+    "tel": "9167027802",
+    "nearby": [
+      "Central Vallejo",
+      "Glen Cove",
+      "Hiddenbrooke",
+      "Northgate",
+      "Mare Island"
+    ],
+    "mapImage": {
+      "class": "attachment-full size-full wp-image-31003",
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24134802/Vallejo-Service-Area-Map-1.png",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24134802/Vallejo-Service-Area-Map-1.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24134802/Vallejo-Service-Area-Map-1-300x205.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/24134802/Vallejo-Service-Area-Map-1-768x524.png 768w",
+      "sizes": "(max-width: 1000px) 100vw, 1000px",
+      "width": 1000,
+      "height": 682,
+      "alt": "Vallejo and surrounding service area map"
     }
   }
 ]

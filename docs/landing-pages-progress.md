@@ -1,60 +1,66 @@
 # Landing pages progress (Task C7)
 
 Branch: `session-c/landing-pages`
-Status: **Step 1 starter pages built (`/stockton/` and `/santa-cruz/`). Stopping here for review before building the remaining 12 city pages and Steps 2–4.**
+Status: **Step 1 complete (all 14 city landing pages built).** Ready for review before starting Step 2 (`general-landing`, `bay-general-landing`, `walnut-creek-general-landing`, `san-jose-general-landing`).
 
 ## Build & verification summary
 
-- `npm run build`: **PASSED** (Next.js 15.5.29, 809/809 static pages generated, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
-- Local `next start` smoke test (with mock `LEAD_WEBHOOK_URL` on `127.0.0.1`):
-  - `GET /stockton/` → `200` (910,010 bytes)
-  - `GET /santa-cruz/` → `200` (910,018 bytes)
-  - `GET /sitemap.xml` → `200` (neither `/stockton/` nor `/santa-cruz/` appears)
-  - `GET /wp/landing/css/post-31409.css` → `200` (235,083 bytes)
-  - `GET /wp/landing/css/city-lp-inline.css` → `200` (2,052 bytes)
-  - `POST /api/lead/` → `200 {"ok":true,"forwarded":true}` (mock webhook received JSON payload cleanly; never submitted on live site or Vercel).
-- Visual screenshot check (375px & 1280px side by side with live): **not yet done** — deferred to browser review before rolling out the remaining 12 city pages.
+- `npm run build`: **PASSED** (Next.js 15.5.29, `821/821` static pages generated — +12 from starter commit, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
+- Automated audit across all 14 built pages in `.next/server/app/`: **14/14 PASSED**
+  - Exact title (`ADU Builder in <City>, CA | IMKAT Homes`)
+  - `robots` includes `noindex` (`noindex, follow`)
+  - Excluded from `/sitemap.xml`
+  - Exactly 1 `<h1>` containing the correctly spelled city name
+  - All 5 distinct nearby areas rendered
+  - Zero `imkatconstruction.com` links or images inside `<main>`
+  - Zero leaked `Stockton` references in the other 13 pages
+  - Popup `30852` (`#GetaFreeQuoteADU`) rendered **only** on `/adu-sacramento/`
+- Previous local `next start` smoke test (starter commit, mock `LEAD_WEBHOOK_URL` on `127.0.0.1`): `/stockton/` 200, `/santa-cruz/` 200, `/sitemap.xml` 200, `POST /api/lead/` → `200 {"ok":true,"forwarded":true}`. Never submitted a form on the live site or Vercel.
+- Visual screenshot comparison (375px & 1280px side by side with live): **not yet done in a browser**.
 
-## Pages built
+## Step 1 city pages (14/14 built)
 
-| Address | Template / IDs | Checks done | Form fields (popup `6531` `#GetaFreeQuote`) | Where form goes | Phone | Offers / dates | Open questions |
-|---------|----------------|-------------|---------------------------------------------|-----------------|-------|----------------|----------------|
-| `/stockton/` | `city-lp.html` (from Stockton capture, `post-31409`) | HTTP 200, 1 `<h1>` ("Your Trusted ADU Builder in Stockton"), exact title, `noindex, follow`, excluded from `/sitemap.xml`, no `Santa Cruz` in `<main>`, all 5 nearby cities (`Tracy`, `Lodi`, `Linden`, `Manteca`, `Lathrop`), 0 `imkatconstruction.com` links/images in `<main>`, all 13 CSS files exist locally | `detached_radio`, `square_data`, `adu_project`, `projectggs`, `nameggs`, `lastname`, `emailggs`, `phoneggs`, `field_78d9cc9`, `utm_source`, `utm_campaign`, `utm_content`, `field_45170bd`, `utm_keyword`, `page_url`, `gclid`, `lead_journey`, `franchise_name`, `first_touch_source`, `last_touch_source`, `turnx_vid` | Currently inline success in `app.js` (no redirect) | `(916) 702-7802` (`tel:916-702-7802` / `tel:9167027802` in header/footer) | `$1,500/month`, `$125,000`, `$300,000+`; years `2016`, `2020` | Dead popup ref `30852` remapped to `6531`; Trustindex widget script stripped (see below) |
-| `/santa-cruz/` | `city-lp.html` (data from Santa Cruz capture, `post-31390`) | HTTP 200, 1 `<h1>` ("Your Trusted ADU Builder in Santa Cruz"), exact title, `noindex, follow`, excluded from `/sitemap.xml`, no `Stockton` in `<main>`, all 5 nearby cities (`Scotts Valley`, `Live Oak`, `Capitola`, `Aptos`, `Rio Del Mar`), 0 `imkatconstruction.com` links/images in `<main>`, all 13 CSS files exist locally | Same as `/stockton/` (popup `6531`) | Currently inline success in `app.js` (no redirect) | `(916) 702-7802` (`tel:916-702-7802` / `tel:9167027802` in header/footer) | `$1,500/month`, `$125,000`, `$300,000+`; years `2016`, `2020` | Uses Stockton's `post-31409.css` (adds mobile eyebrow `order:1` rules) and clean eyebrows (`ADU MODELS`, `PROJECTS`, `REVIEWS`); removes stray `<gwmw>` Grammarly tag from Santa Cruz capture |
+All 14 pages share `content/landing/templates/city-lp.html`, `post-31409.css`, `city-lp-inline.css`, header `h959`, footer `f759`, and popup `6531` (`#GetaFreeQuote`). `/adu-sacramento/` additionally includes popup `30852` (`#GetaFreeQuoteADU`) and `post-30852.css`.
 
-## Files changed (all within brief)
+| Address | Post ID | City (spelled) | Nearby areas | Form / redirect | Phone | Offers / dates | Notes & open questions |
+|---------|---------|----------------|--------------|-----------------|-------|----------------|------------------------|
+| `/stockton/` | 31409 | Stockton | Tracy, Lodi, Linden, Manteca, Lathrop | Popup `6531` (`#GetaFreeQuote`), inline success | `(916) 702-7802` | `$1,500/month`, `$125,000`, `$300,000+`; 2016/2020 | Template source; dead popup `30852` remapped to `6531` |
+| `/santa-cruz/` | 31390 | Santa Cruz | Scotts Valley, Live Oak, Capitola, Aptos, Rio Del Mar | Popup `6531`, inline success | `(916) 702-7802` | Same | Removed stray `<gwmw>` Grammarly tag; normalized eyebrows |
+| `/adu-sacramento/` | 30874 | Sacramento | Elk Grove, Roseville, Folsom, Rocklin, Lincoln | Popup `6531` + Popup `30852` (`#GetaFreeQuoteADU`, extra fields: `bedrooms`, `start_timeline`, `lead_type`, `city`) on 5th CTA button | `(916) 702-7802` | Same | Live title `"Sacramento - Meta - ..."` normalized; **popup `30852` preserved verbatim** with `post-30852.css` |
+| `/davis-meta/` | 31050 | Davis | Mace Ranch, Wildhorse, Covell Park, Northstar, Stonegate | Popup `6531`, inline success | `(916) 702-7802` | Same | Dead popup `30852` remapped to `6531` |
+| `/fairfield-meta/` | 31017 | Fairfield | Downtown Fairfield, Cordelia, Rancho Solano, Paradise Valley, Paradise Valley North | Popup `6531`, inline success | `(916) 702-7802` | Same | Live title normalized; **flag:** S3 map filename is `Napa-Valley-Service-Area-Map-2-1.png` (confirm visually) |
+| `/freemont-lp-v1/` | 31299 | Fremont | Hayward, Union City, Newark, San Lorenzo, Castro Valley | Popup `6531`, inline success | `(916) 702-7802` | Same | Kept misspelled URL `/freemont-lp-v1/`; fixed spelling to **Fremont** in title/description/visible text |
+| `/hayward-meta/` | 31044 | Hayward | Castro Valley, San Leandro, Redwood City, San Lorenzo, Union City | Popup `6531`, inline success | `(916) 702-7802` | Same | Live title normalized |
+| `/marin-county-lp-v1/` | 31418 | Marin County | Mill Valley, Novato, Sausalito, Fairfax, San Rafael | Popup `6531`, inline success | `(916) 702-7802` | Same | Dead popup `30852` remapped to `6531` |
+| `/napa-meta/` | 31010 | Napa | Napa Valley, St. Helena, Yountville, Imola, Union | Popup `6531`, inline success | `(916) 702-7802` | Same | Live title `"Napa ADU Builder"` normalized |
+| `/pleasanton-meta/` | 31199 | Pleasanton | San Ramon, Dublin, Livermore, Verona, Springtown | Popup `6531`, inline success | `(916) 702-7802` | Same | Dead popup `30852` remapped to `6531` |
+| `/san-jose-lpv12/` | 31206 | San Jose | Gilroy, Milpitas, Campbell, Los Gatos, Mountain View | Popup `6531`, inline success | `(916) 702-7802` | Same | Dead popup `30852` remapped to `6531` |
+| `/south-san-fransisco-lp-v1/` | 31381 | South San Francisco | Daly City, Redwood City, Foster City, Pacifica, San Mateo | Popup `6531`, inline success | `(916) 702-7802` | Same | Kept misspelled URL `/south-san-fransisco-lp-v1/`; fixed spelling to **South San Francisco**; **flag:** S3 map filename is `Davis-Peninsula-Service-Area-Map.png` (confirm visually) |
+| `/vacaville-lp-v1/` | 31248 | Vacaville | Fairfield, Dixon, Elmira, Cordelia, Green Valley | Popup `6531`, inline success | `(916) 702-7802` | Same | Fixed nearby typo `"Fairifeld"` → `"Fairfield"` |
+| `/vallejo-meta/` | 30994 | Vallejo | Central Vallejo, Glen Cove, Hiddenbrooke, Northgate, Mare Island | Popup `6531`, inline success | `(916) 702-7802` | Same | Live title normalized; trimmed trailing period on `"Central Vallejo."` |
 
-- `content/landing/templates/city-lp.html` (shared city landing template extracted from `.captures/landing/stockton.html`)
-- `content/landing/city-pages.json` (data for `/stockton/` and `/santa-cruz/`)
-- `content/landing/redirects.json` (redirect list for `general-landing-old`, `investment-landing-old`, `/reno/stockton/`, `/reno/santa-cruz/`; `redirects.mjs` untouched)
-- `lib/landingPages.js` (loader)
-- `lib/content.js` (only import + adding `landing` to `rebuilt`)
-- `public/wp/landing/css/` (`post-31409.css`, `city-lp-inline.css`, `widget-spacer.min.css`, `widget-divider.min.css`, `custom-widget-accordion.min.css`)
-- `docs/landing-pages-progress.md` (this report)
+## Redirects list (`content/landing/redirects.json`)
+
+16 entries ready for Session B to connect in `redirects.mjs`:
+- `/general-landing-old/` → `/general-landing/`
+- `/investment-landing-old/` → `/investment-landing/`
+- `/reno/<slug>/` → `/<slug>/` for all 14 Step 1 city pages
 
 ## Tracking IDs & scripts removed (not added)
 
-Found in both `.captures/landing/stockton.html` and `.captures/landing/santa-cruz.html`:
 - Google Tag Manager: `GTM-MLXFTQMZ`
 - Google Ads: `AW-10801221166`
 - Meta Pixel: `1514673965980853`
-- Trustindex reviews widget (inside Testimonials section): `https://cdn.trustindex.io/loader.js?53c342141def348289063425b89` — stripped with all other `<script>` tags. Decide whether to lazy-load it via `app.js` (like the footer Instagram feed) or replace with static review cards.
+- Trustindex reviews widget: `https://cdn.trustindex.io/loader.js?53c342141def348289063425b89`
 
 ## Findings in files we did not touch
 
-1. **`public/wp/js/app.js` lead form handler (lines 661–690):**
-   - Sends `{ form, page: location.href, ...formFields }` to `/api/lead/` and strips `post_id`, `form_id`, `referer_title`, `queried_id`, `referrer`.
-   - Does **not** populate `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `utm_keyword`, `gclid`, or `fbclid` from `location.search` into the form payload (hidden inputs send empty unless filled by JS).
-   - Does **not** redirect to `/thank-you/` (or any per-form redirect target) after submission; it renders an inline success message instead.
-   - Error message reads `"An error occurred. Please call (916) 347-5679."`, which does not match the `(916) 702-7802` phone number shown on `/stockton/` and `/santa-cruz/`.
-2. **Dead popup ID `30852` in live captures:**
-   - The "Get my free estimate" button on both captures triggers `popup:open` for ID `30852`, which does not exist in either capture's HTML or in `content/wp/shell.json`. Remapped to `6531` (the "Get a Free Quote" popup that IS present) inside `city-lp.html`.
-3. **Header/footer/popups (`content/wp/shell.json`):**
-   - Both pages reuse existing `h959`, `f759`, and popups `6531` + `128`.
-4. **Redirects (`redirects.mjs`):**
-   - Not edited; starter entries placed in `content/landing/redirects.json` for Session B to wire up.
+1. **`public/wp/js/app.js` (lines 661–690):**
+   - Does not populate `utm_*`, `gclid`, or `fbclid` from `location.search` into hidden form inputs.
+   - Shows inline success instead of redirecting to `/thank-you/`.
+   - Error message shows `(916) 347-5679` instead of `(916) 702-7802`.
+2. **`redirects.mjs`:** not edited; redirect list maintained in `content/landing/redirects.json`.
 
-## Next (after review)
+## Next (Step 2)
 
-- Verify `/stockton/` and `/santa-cruz/` visually at 375px and 1280px side by side with the live site.
-- Build the remaining 12 city landing pages from `city-lp.html` + `city-pages.json` (checking `adu-sacramento` line by line for its two extra forms), then Steps 2–4.
+- Build the 4 general landing pages (`general-landing`, `bay-general-landing`, `walnut-creek-general-landing`, `san-jose-general-landing`) from one shared template.
