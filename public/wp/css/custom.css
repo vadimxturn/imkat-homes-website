@@ -1316,3 +1316,14 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   .imk-svc-cta__box--img { padding-right: clamp(24px, 5vw, 56px); padding-bottom: 260px; }
   .imk-svc-cta__img { width: 260px; }
 }
+/* centered hero with a big background video (same component as the original retirement hero) */
+.imk-svc-hero--center { text-align: center; }
+.imk-svc-hero--center .imk-svc-hero__copy { max-width: 860px; margin: 0 auto 48px; }
+.imk-svc-hero--center .imk-svc-hero__text { margin-left: auto; margin-right: auto; }
+.imk-svc-hero--center .imk-svc__ctas { justify-content: center; }
+.imk-svc-hero--center .imk-svc-checks--hero { max-width: 640px; margin: 0 auto 30px; padding: 0; border: 0; text-align: left; }
+.imk-svc-video { position: relative; width: 100%; aspect-ratio: 16 / 7.5; border-radius: 28px; overflow: hidden; background: #ddd; }
+.imk-svc-video__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .6s; z-index: 1; }
+.imk-svc-video.is-playing .imk-svc-video__poster { opacity: 0; }
+.imk-svc-video iframe { position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; min-width: calc(100% * 1.0); border: 0; pointer-events: none; transform: translate(-50%, -50%) scale(1.42); }
+@media (max-width: 760px) { .imk-svc-video { aspect-ratio: 4 / 3.4; border-radius: 20px; } .imk-svc-video iframe { transform: translate(-50%, -50%) scale(2.4); } .imk-svc-hero--center .imk-svc-hero__copy { margin-bottom: 32px; } }

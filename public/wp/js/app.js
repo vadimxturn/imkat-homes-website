@@ -349,6 +349,23 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------ service page background video (muted YouTube loop over a poster) */
+  function initSvcVideo() {
+    Array.prototype.forEach.call(document.querySelectorAll('.imk-svc-video[data-yt]'), function (box) {
+      if (box.querySelector('iframe')) return;
+      var id = box.getAttribute('data-yt');
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1&loop=1&playlist=' + id + '&controls=0&playsinline=1&modestbranding=1&rel=0&iv_load_policy=3&disablekb=1';
+      f.title = 'IMKAT retirement ADU video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture';
+      f.setAttribute('tabindex', '-1');
+      f.setAttribute('aria-hidden', 'true');
+      f.addEventListener('load', function () { setTimeout(function () { box.classList.add('is-playing'); }, 900); });
+      box.appendChild(f);
+    });
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -1026,6 +1043,7 @@
     try { initEventBar(); } catch (e) { console.error(e); }
     try { initInstagramFeed(); } catch (e) { console.error(e); }
     try { initAreas(); } catch (e) { console.error(e); }
+    try { initSvcVideo(); } catch (e) { console.error(e); }
     try { initHomeMotion(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }
     try { initCounters(); } catch (e) { console.error(e); }
