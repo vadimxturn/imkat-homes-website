@@ -1604,3 +1604,14 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-cov__tip { padding: 3px 8px !important; border: 0 !important; border-radius: 999px !important; background: #0F0F0F !important; color: #fff !important; font: 600 11px Montserrat, sans-serif !important; box-shadow: none !important; }
 .imk-cov__tip::before { display: none !important; }
 .imk-cov__pin b.is-left { left: auto; right: 16px; }
+
+/* ---------- City pages (Bay Area template): option columns become cards ---------- */
+[data-id="53d0d18a"] { gap: 16px !important; align-items: stretch !important; }
+[data-id="53d0d18a"] > .e-con { min-height: 0 !important; height: auto !important; padding: 28px !important; border-radius: 20px !important; background: #FAF8F3 !important; justify-content: flex-start !important; transition: transform .25s, box-shadow .25s; }
+[data-id="53d0d18a"] > .e-con:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(15,15,15,.07); }
+[data-id="53d0d18a"] > .e-con > .e-con { padding: 0 !important; min-height: 0 !important; }
+[data-id="53d0d18a"] .elementor-heading-title { font-size: 20px !important; font-weight: 600 !important; margin-bottom: 8px !important; }
+[data-id="53d0d18a"] .elementor-widget-text-editor, [data-id="53d0d18a"] .elementor-widget-text-editor p { color: #555 !important; font-size: 15px !important; line-height: 1.65 !important; }
+[data-id="55c1ae07"] { padding-bottom: clamp(56px, 7vw, 96px) !important; min-height: 0 !important; }
+/* both city templates: modern type */
+[data-id="2f679a42"] h1, [data-id="7e163fc"] h1 { font-weight: 500 !important; letter-spacing: -.02em !important; text-wrap: balance; }

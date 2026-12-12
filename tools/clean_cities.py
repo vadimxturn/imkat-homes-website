@@ -53,6 +53,9 @@ for fp in glob.glob(os.path.join(REPO, "content/wp/html/*.html")) + glob.glob(os
             sec.decompose()
             removed += 1
             changed = True
+    for w in root.select('.models-wrapper[data-count="12"]'):
+        w["data-count"] = "6"
+        changed = True
     path = city_ids.get(pid, "")
     is_city = re.match(r"^(/reno)?/cities/[^/]+/$", path or "")
     if is_city and "san-jose" not in path:
