@@ -542,6 +542,55 @@
     feedOk().then(function (ok) { if (ok) wrap.hidden = page >= (total || 1); else cards().then(function (all) { var have = shown(); wrap.hidden = !all.some(function (c) { return !have[c.href]; }); }); });
   }
 
+
+  /* ------------------------------------------------------------------ service area map (Leaflet, loaded only when the map is on the page) */
+  function initCoverageMap() {
+    var el = document.getElementById('imk-cov-map');
+    if (!el) return;
+    var CITIES = [
+      ['Yuba City', 39.140, -121.617, ''], ['Grass Valley', 39.219, -121.061, 'grass-valley-adu-builder'], ['Roseville', 38.752, -121.288, 'roseville-adu-builder'],
+      ['Placerville', 38.730, -120.799, 'placerville-adu-builder'], ['Davis', 38.545, -121.741, 'davis-adu-builder'], ['Sacramento', 38.582, -121.494, 'sacramento-adu-builder'],
+      ['Elk Grove', 38.409, -121.372, 'elk-grove-adu-builder'], ['Stockton', 37.958, -121.291, ''], ['Santa Rosa', 38.440, -122.714, 'santa-rosa-adu-builder'],
+      ['Napa', 38.297, -122.286, 'napa-adu-builder'], ['Walnut Creek', 37.910, -122.065, 'walnut-creek-adu-builder'], ['Oakland', 37.804, -122.271, 'oakland-adu-builder'],
+      ['San Francisco', 37.775, -122.419, 'san-francisco-adu-builder'], ['Pleasanton', 37.662, -121.875, 'pleasanton-adu-builder'], ['San Mateo', 37.563, -122.325, 'san-mateo-adu-builder'],
+      ['Fremont', 37.548, -121.989, 'fremont'], ['Palo Alto', 37.442, -122.143, 'palo-alto-adu-builder'], ['San Jose', 37.338, -121.886, 'san-jose-adu-builder'],
+      ['Santa Cruz', 36.974, -122.031, ''], ['Gilroy', 37.006, -121.568, 'gilroy-adu-builder']
+    ];
+    var AREA = [[39.32, -121.78], [39.30, -121.00], [38.95, -120.72], [38.62, -120.62], [38.20, -121.02], [37.85, -121.08], [37.55, -121.38], [37.12, -121.42],
+      [36.90, -121.55], [36.88, -121.90], [36.92, -122.12], [37.25, -122.42], [37.60, -122.52], [37.82, -122.56], [38.08, -122.78], [38.42, -122.98],
+      [38.62, -122.80], [38.62, -122.25], [38.82, -122.00], [39.10, -121.92]];
+    var css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';
+    document.head.appendChild(css);
+    var start = function () {
+      var L = window.L;
+      var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true, tap: true });
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+        maxZoom: 13, subdomains: 'abcd',
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>'
+      }).addTo(map);
+      var area = L.polygon(AREA, { color: '#A88A62', weight: 2, fillColor: '#D7B285', fillOpacity: .28, smoothFactor: 2 }).addTo(map);
+      CITIES.forEach(function (c) {
+        var icon = L.divIcon({ className: 'imk-cov__pin', html: '<span></span><b>' + c[0] + '</b>', iconSize: [12, 12], iconAnchor: [6, 6] });
+        var m = L.marker([c[1], c[2]], { icon: icon, keyboard: !!c[3], title: c[0] }).addTo(map);
+        if (c[3]) m.on('click', function () { location.href = '/cities/' + c[3] + '/'; });
+      });
+      map.fitBounds(area.getBounds(), { padding: [16, 16] });
+    };
+    var load = function () {
+      if (window.L) return start();
+      var sc = document.createElement('script');
+      sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+      sc.onload = start;
+      document.head.appendChild(sc);
+    };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: '600px 0px' });
+      io.observe(el);
+    } else load();
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -1221,6 +1270,7 @@
     try { initAreas(); } catch (e) { console.error(e); }
     try { initSvcVideo(); } catch (e) { console.error(e); }
     try { initProjectsPage(); } catch (e) { console.error(e); }
+    try { initCoverageMap(); } catch (e) { console.error(e); }
     setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 800);
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }
