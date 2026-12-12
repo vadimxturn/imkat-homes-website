@@ -1284,3 +1284,8 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   .imk-svc-care__offer { min-height: 420px; background-size: 90% auto; background-position: right -30px bottom -10px; }
 }
 @media (max-width: 520px) { .imk-svc-stats { grid-template-columns: 1fr 1fr; gap: 10px; } .imk-svc-stats li { padding: 22px 18px; } }
+@media (min-width: 1025px) {
+  .imk-svc-sec .models-wrapper:not(.slick-initialized), .imk-svc-sec .projects-wrapper:not(.slick-initialized) { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 16px !important; }
+  .imk-svc-sec .models-wrapper > *, .imk-svc-sec .projects-wrapper > * { width: auto !important; max-width: none !important; margin: 0 !important; }
+  .imk-svc-sec .model-image-wrapper img, .imk-svc-sec .project-image img { height: 440px !important; width: 100% !important; object-fit: cover; }
+}
