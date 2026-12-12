@@ -23,6 +23,32 @@ The Dec 18 Duplex ADU Open House also has to be added as an event in the CMS, be
 
 It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ and drop the Dec 18 event card. Restore `attached-adu.html` and `events.html` from git afterwards.
 
+## LOCKED: session C (two separate copies, reviewed by session B)
+
+> **WARNING: other sessions, do not start these tasks or edit these files.**
+
+| # | Task | Branch | Only these files may be changed | Status |
+|---|------|--------|---------------------------------|--------|
+| C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Not started |
+| C2 | Add real photos for the 41 cities below, then check pages at phone width | `session-c/photos-phone` | `public/wp/img/cities/`, `docs/phone-check.md` | Not started |
+
+**Rules for session C**
+
+- Work only in your own copy and on your own branch. Change only your files in the table. Need another file? Write it down in your `docs/` report instead.
+- Commit to your branch in small steps. **Do not push, merge, switch branches, or touch `main` or `cms`.** Session B reviews and merges.
+- Run `npm run build` before your last commit and say in your report whether it passed.
+
+**C1**
+- Keep the JSON structure and key order, and keep 1-space indentation. Change text values only, never paths, photos or coordinates.
+- Correct a rule or fee only when an official city, county or state page says otherwise. Never guess. If you find no official source, leave the text and list it as "not confirmed".
+- In `docs/city-rules-check.md`, add a row per city: city, what was checked, old text, new text, source link, date checked.
+
+**C2**
+- Use only photos the owner supplies or IMKAT already owns. No images from Google, stock sites or AI generators.
+- Save each as `public/wp/img/cities/<name>.webp`, at most 1200px wide and about 200 KB, using the names below. Session B connects them to the pages.
+- Names: albany, cameron-park, clarksburg, clayton, colfax, courtland, diamond-springs, el-cerrito, el-dorado, emeryville, florin, foothill-farms, foresthill, freeport, hercules, hood, isleton, kings-beach, knights-landing, la-riviera, live-oak, mcclellan-park, meadow-vista, moraga, newark, newcastle, north-auburn, oakley, olympic-valley, orinda, piedmont, pinole, pittsburg, rescue, rio-oso, shingle-springs, south-lake-tahoe, sutter, tahoe-city, union-city, west-plainfield
+- Phone check: at 375px wide, look for sideways scrolling, cut-off text, broken images and buttons that do not work, on the main page types of both sites (`/` and `/reno/`). Do not submit any forms. Do not fix anything; list page, problem and how to see it in `docs/phone-check.md`.
+
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
 Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app.js`, `tools/`, and the CMS (`cms/`, `payload.config.js`). Session B stays out of these. Session A: add your own tasks here.
