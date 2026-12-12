@@ -49,8 +49,10 @@ export async function POST(req) {
   }
 
   if (!webhook) {
-    console.warn('No webhook set; lead not forwarded', lead);
-    return Response.json({ ok: true, forwarded: false });
+    // Saved in the CMS is fine; never tell a visitor "successful" when nobody will receive the lead.
+    if (saved) return Response.json({ ok: true, forwarded: false });
+    console.error('No webhook set and lead not saved; lead not delivered', lead);
+    return Response.json({ ok: false, error: 'Lead not delivered' }, { status: 503 });
   }
   const res = await fetch(webhook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) });
   if (saved && res.ok) {
