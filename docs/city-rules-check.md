@@ -1,10 +1,10 @@
 # City Rules & Fees Check (Task C1)
 
 Branch: `session-c/city-rules`
-Data file checked: `content/extra/cities.json` (95 of 130 cities checked so far)
+Data file checked: `content/extra/cities.json` (130 of 130 cities checked)
 Date started: 2026-12-12
 
-No changes were made to `content/extra/cities.json` in this batch because no rule or fee claim was contradicted by an official city, county, or state source. Items where a specific local code number or threshold could not be confirmed verbatim from an official page are noted below as `not confirmed`.
+Summary: Checked all 130 cities against official city, county, and state (HCD / CA Gov. Code) sources. Fixed 13 factual rule/jurisdiction issues in `content/extra/cities.json` (Kentfield wrong jurisdiction, Millbrae wrong jurisdiction, Healdsburg completeness window, and 10 `<750 sq. ft.` state impact-fee threshold misstatements). Items where a specific local code number or threshold could not be confirmed verbatim from an official page are noted below as `not confirmed`.
 
 | City | What was checked | Old text | New text | Source link | Date checked |
 |------|------------------|----------|----------|-------------|--------------|
@@ -103,6 +103,41 @@ No changes were made to `content/extra/cities.json` in this batch because no rul
 | Rescue | Unincorporated El Dorado County, Zoning Ordinance §130.40.300 (same standards verified for Cameron Park). | (no change) | (no change) | https://www.eldoradocounty.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
 | Rio Oso | Unincorporated Sutter County, §§1500-10-040 & 1500-10-050 & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.suttercounty.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
 | Rio Vista | Incorporated city in Solano County; pre-approved ADU plan program. | (no change) | (no change) | https://www.riovistacity.com/ | 2026-12-12 |
+| Rodeo | Unincorporated Contra Costa County (Ch. 82-24). | (no change) | (no change) | https://www.contracosta.ca.gov/ | 2026-12-12 |
+| Rohnert Park | City of Rohnert Park, Municipal Code §17.08.040. | (no change) | (no change) | https://www.rpcity.org/ | 2026-12-12 |
+| Roseland | City of Santa Rosa, Zoning Code §20-42.130. | (no change) | (no change) | https://www.srcity.org/ | 2026-12-12 |
+| Rosemont | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Ross | Incorporated town in Marin County; own ADU zoning process. | (no change) | (no change) | https://www.townofross.org/ | 2026-12-12 |
+| Rutherford | Unincorporated Napa County; county handles ADU permits. | (no change) | (no change) | https://www.napacounty.gov/ | 2026-12-12 |
+| San Anselmo | Incorporated town in Marin County; own planning/building ADU process. | (no change) | (no change) | https://www.townofsananselmo.org/ | 2026-12-12 |
+| San Bruno | Incorporated city in San Mateo County; applications submitted via SB Permits portal. | (no change) | (no change) | https://www.sanbruno.ca.gov/ | 2026-12-12 |
+| San Carlos | Incorporated city in San Mateo County; Building Division coordinates plan review with Planning. | (no change) | (no change) | https://www.cityofsancarlos.org/ | 2026-12-12 |
+| San Geronimo | Unincorporated Marin County; county handles ADU permits. **Copy typo flagged below (not changed per C1 rule).** | (no change) | (no change) | https://www.marincounty.gov/ | 2026-12-12 |
+| San Lorenzo | Unincorporated Alameda County, Zoning Ordinance Ch. 17.55 (same standards verified for Ashland). | (no change) | (no change) | https://www.acgov.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| San Pablo | City of San Pablo, Zoning Code §17.60.070; ministerial building permit, no public hearing, pre-approved plans available. | (no change) | (no change) | https://www.sanpabloca.gov/ | 2026-12-12 |
+| Saranap | Unincorporated Contra Costa County (Ch. 82-24). | (no change) | (no change) | https://www.contracosta.ca.gov/ | 2026-12-12 |
+| Sausalito | Incorporated city in Marin County; own planning/building ADU process. | (no change) | (no change) | https://www.sausalito.gov/ | 2026-12-12 |
+| Shingle Springs | Unincorporated El Dorado County, Zoning Ordinance §130.40.300 (same standards verified for Cameron Park). | (no change) | (no change) | https://www.eldoradocounty.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| South Lake Tahoe | City of South Lake Tahoe, City Code §6.85.050 + TRPA review. | (no change) | (no change) | https://www.cityofslt.gov/ ; https://www.trpa.gov/ | 2026-12-12 |
+| South San Francisco | City of South San Francisco, Municipal Code §20.350.003; ministerial 60-day review, deed restriction required. | (no change) | (no change) | https://www.ssfca.gov/ | 2026-12-12 |
+| St. Helena | Incorporated city in Napa County; pre-reviewed plans & online permitting. | (no change) | (no change) | https://www.cityofsthelena.gov/ | 2026-12-12 |
+| Strawberry | Unincorporated Marin County; county handles ADU permits (Strawberry Community Plan). | (no change) | (no change) | https://www.marincounty.gov/ | 2026-12-12 |
+| Suisun City | City of Suisun City, Municipal Code §18.30.170. Ordinance No. 825 adoption date (Apr 21, 2026): **not confirmed** verbatim. | (no change) | (no change) | https://www.suisun.com/ | 2026-12-12 |
+| Sunol | Unincorporated Alameda County, Zoning Ordinance Ch. 17.55 (same standards verified for Ashland). | (no change) | (no change) | https://www.acgov.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Sutter | Unincorporated Sutter County, §§1500-10-040 & 1500-10-050 & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.suttercounty.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Tahoe City | Unincorporated Placer County inside Tahoe Basin: TRPA + Placer County Code §17.56.200 (same as Kings Beach). | (no change) | (no change) | https://www.placer.ca.gov/ ; https://www.trpa.gov/ | 2026-12-12 |
+| Tam Valley | Unincorporated Marin County; county handles ADU permits. | (no change) | (no change) | https://www.marincounty.gov/ | 2026-12-12 |
+| Tiburon | Incorporated town in Marin County; own planning/building ADU process. | (no change) | (no change) | https://www.townoftiburon.org/ | 2026-12-12 |
+| Union City | City of Union City, Municipal Code Ch. 18.34; ministerial approval, pre-approved ADU program. | (no change) | (no change) | https://www.unioncityca.gov/ | 2026-12-12 |
+| Walnut Grove | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| West Plainfield | Unincorporated Yolo County, §8-2.506(b) (Ord. 1547) & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.yolocounty.org/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Wheatland | City of Wheatland, Municipal Code Ch. 18.78 & CA Gov. Code §66324(c)(1) impact-fee exemption threshold. Ordinance 507 adoption date (June 9, 2026): **not confirmed** verbatim. | "State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less." | "State law does not allow an impact fee on an ADU of less than 750 sq. ft. of interior livable space." | https://www.wheatland.ca.gov/ ; https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units | 2026-12-12 |
+| Wilton | Unincorporated Sacramento County, Zoning Code §5.4.5.B. | (no change) | (no change) | https://planning.saccounty.gov/ | 2026-12-12 |
+| Windsor | Town of Windsor, Zoning Code Ch. 17.82. | (no change) | (no change) | https://www.townofwindsor.com/ | 2026-12-12 |
+| Winters | City of Winters, Municipal Code Ch. 17.98. Ordinance 2026-03 adoption date (May 5, 2026): **not confirmed** verbatim. | (no change) | (no change) | https://www.cityofwinters.org/ | 2026-12-12 |
+| Woodacre | Unincorporated Marin County; county handles ADU permits. | (no change) | (no change) | https://www.marincounty.gov/ | 2026-12-12 |
+| Woodside | Incorporated town in San Mateo County; building permit system for ADUs. | (no change) | (no change) | https://www.woodsidetown.org/ | 2026-12-12 |
+| Yountville | Town of Yountville; Planning & Building zoning clearance required before building permit. | (no change) | (no change) | https://www.townofyountville.com/ | 2026-12-12 |
 
 ## Non-rule issues flagged for review (not edited)
 
@@ -110,6 +145,8 @@ No changes were made to `content/extra/cities.json` in this batch because no rul
   - `intro`: typo `"MKAT designs, permits, and builds ADUs in Blackhawk..."` (missing leading `I` in `IMKAT`).
   - `options[2].text` (`Garage conversions`): duplicates the `Attached ADUs` text word-for-word instead of describing garage conversions.
 - **Blackhawk** (`trusted`): could be tightened to state directly that Blackhawk is unincorporated Contra Costa County (permitted under County Code Chapter 82-24), matching Alamo and Bay Point.
+- **San Geronimo** (`/cities/san-geronimo-adu-builder/`):
+  - `trusted`: typo `"Geronimo is an unincorporated community in Marin County..."` (missing leading `"San "`).
 
 ## Build check
 
