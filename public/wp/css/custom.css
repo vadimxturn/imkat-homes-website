@@ -1680,3 +1680,11 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   .imk-city-chips { justify-content: flex-start; }
   .imk-city-chips a { height: 38px; padding: 0 14px; font-size: 14px; }
 }
+.imk-city .imk-svc-sec--cream .imk-steps7 li:not(:last-child) { background: #fff; }
+@media (max-width: 767px) {
+  .imk-city .models-wrapper.city-models { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -20px; padding: 0 20px 4px; scroll-padding: 0 20px; }
+  .imk-city .models-wrapper.city-models::-webkit-scrollbar { display: none; }
+  .imk-city .models-wrapper.city-models > * { scroll-snap-align: start; }
+}
+/* projects slider on redesigned pages: the old theme hides .projects-wrapper on phones (it had a separate mobile grid) */
+@media (max-width: 767px) { .imk-svc .imk-svc-sec .projects-wrapper { display: block !important; } }

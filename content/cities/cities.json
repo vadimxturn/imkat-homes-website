@@ -2583,7 +2583,12 @@
   "nearby": [
    "/cities/lodi-adu-builder/",
    "/cities/tracy-adu-builder/",
-   "/cities/manteca-adu-builder/"
+   "/cities/manteca-adu-builder/",
+   "/cities/galt-adu-builder/",
+   "/cities/elk-grove-adu-builder/",
+   "/cities/livermore-adu-builder/",
+   "/cities/brentwood-adu-builder/",
+   "/cities/antioch-adu-builder/"
   ]
  },
  {
@@ -2610,7 +2615,12 @@
   "nearby": [
    "/cities/stockton-adu-builder/",
    "/cities/tracy-adu-builder/",
-   "/cities/manteca-adu-builder/"
+   "/cities/manteca-adu-builder/",
+   "/cities/galt-adu-builder/",
+   "/cities/elk-grove-adu-builder/",
+   "/cities/livermore-adu-builder/",
+   "/cities/brentwood-adu-builder/",
+   "/cities/antioch-adu-builder/"
   ]
  },
  {
@@ -2637,7 +2647,12 @@
   "nearby": [
    "/cities/stockton-adu-builder/",
    "/cities/lodi-adu-builder/",
-   "/cities/manteca-adu-builder/"
+   "/cities/manteca-adu-builder/",
+   "/cities/galt-adu-builder/",
+   "/cities/elk-grove-adu-builder/",
+   "/cities/livermore-adu-builder/",
+   "/cities/brentwood-adu-builder/",
+   "/cities/antioch-adu-builder/"
   ]
  },
  {
@@ -2664,7 +2679,12 @@
   "nearby": [
    "/cities/stockton-adu-builder/",
    "/cities/lodi-adu-builder/",
-   "/cities/tracy-adu-builder/"
+   "/cities/tracy-adu-builder/",
+   "/cities/galt-adu-builder/",
+   "/cities/elk-grove-adu-builder/",
+   "/cities/livermore-adu-builder/",
+   "/cities/brentwood-adu-builder/",
+   "/cities/antioch-adu-builder/"
   ]
  },
  {
@@ -2787,7 +2807,12 @@
   "nearby": [
    "/cities/scotts-valley-adu-builder/",
    "/cities/watsonville-adu-builder/",
-   "/cities/capitola-adu-builder/"
+   "/cities/capitola-adu-builder/",
+   "/cities/gilroy-adu-builder/",
+   "/cities/morgan-hill-adu-builder/",
+   "/cities/los-gatos-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/san-jose-adu-builder/"
   ]
  },
  {
@@ -2814,7 +2839,12 @@
   "nearby": [
    "/cities/santa-cruz-adu-builder/",
    "/cities/watsonville-adu-builder/",
-   "/cities/capitola-adu-builder/"
+   "/cities/capitola-adu-builder/",
+   "/cities/gilroy-adu-builder/",
+   "/cities/morgan-hill-adu-builder/",
+   "/cities/los-gatos-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/san-jose-adu-builder/"
   ]
  },
  {
@@ -2841,7 +2871,12 @@
   "nearby": [
    "/cities/santa-cruz-adu-builder/",
    "/cities/scotts-valley-adu-builder/",
-   "/cities/capitola-adu-builder/"
+   "/cities/capitola-adu-builder/",
+   "/cities/gilroy-adu-builder/",
+   "/cities/morgan-hill-adu-builder/",
+   "/cities/los-gatos-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/san-jose-adu-builder/"
   ]
  },
  {
@@ -2868,7 +2903,12 @@
   "nearby": [
    "/cities/santa-cruz-adu-builder/",
    "/cities/scotts-valley-adu-builder/",
-   "/cities/watsonville-adu-builder/"
+   "/cities/watsonville-adu-builder/",
+   "/cities/gilroy-adu-builder/",
+   "/cities/morgan-hill-adu-builder/",
+   "/cities/los-gatos-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/san-jose-adu-builder/"
   ]
  }
 ]
