@@ -1,12 +1,13 @@
 # Landing pages progress (Task C7)
 
 Branch: `session-c/landing-pages`
-Status: **Step 1 complete (all 14 city landing pages built).** Ready for review before starting Step 2 (`general-landing`, `bay-general-landing`, `walnut-creek-general-landing`, `san-jose-general-landing`).
+Status: **Steps 1 and 2 complete (18/29 pages built).** Ready for Step 3 (`investment-landing`, `seminar-landing-page`, `landing-new`, `google-ads-lp-bay-area`, `adu-sacramento-landing-page-2`, `adu-builder-sacramento-google`, `bay-area-fb`, `solar-promo`).
 
 ## Build & verification summary
 
-- `npm run build`: **PASSED** (Next.js 15.5.29, `821/821` static pages generated — +12 from starter commit, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
-- Automated audit across all 14 built pages in `.next/server/app/`: **14/14 PASSED**
+- `npm run build`: **PASSED** (Next.js 15.5.29, `825/825` static pages generated — +16 total landing pages + 2 more added from Step 1 = 18/29, no new warnings; only pre-existing `lib/localSites.js` warnings from restored main-site pages).
+- Automated audit across all 14 Step 1 city pages: **14/14 PASSED**.
+- Automated audit across all 4 Step 2 general canvas pages: **4/4 PASSED** (exact title, `noindex`, excluded from `/sitemap.xml`, empty `.wp-header` & `.wp-footer`, single `<h1>`, `tel:9167027802` only, zero `imkatconstruction.com` http URLs in `<main>`).
   - Exact title (`ADU Builder in <City>, CA | IMKAT Homes`)
   - `robots` includes `noindex` (`noindex, follow`)
   - Excluded from `/sitemap.xml`
@@ -39,12 +40,25 @@ All 14 pages share `content/landing/templates/city-lp.html`, `post-31409.css`, `
 | `/vacaville-lp-v1/` | 31248 | Vacaville | Fairfield, Dixon, Elmira, Cordelia, Green Valley | Popup `6531`, inline success | `(916) 702-7802` | Same | Fixed nearby typo `"Fairifeld"` → `"Fairfield"` |
 | `/vallejo-meta/` | 30994 | Vallejo | Central Vallejo, Glen Cove, Hiddenbrooke, Northgate, Mare Island | Popup `6531`, inline success | `(916) 702-7802` | Same | Live title normalized; trimmed trailing period on `"Central Vallejo."` |
 
+## Step 2 general canvas pages (4/4 built)
+
+All 4 pages use Elementor Canvas layout (**no site header or footer**), achieved by passing `header: 'empty'`, `footer: 'empty'` with `parts: { empty: ' ' }` (single space so `WpPage.jsx` does not fall back to `h959`/`f759`). Each carries popup `6531` (`#GetaFreeQuote`) and its own `post-<id>.css` plus `widget-off-canvas.min.css`.
+
+| Address | Post ID | Title (normalized) | `<h1>` | Phone fixed | Notes & open questions |
+|---------|---------|--------------------|--------|-------------|------------------------|
+| `/general-landing/` | 8248 | ADU Builder in Sacramento, CA \| IMKAT Homes | `Build A 2nd Home (ADU) On Your Property` (promoted from first `<h2>`) | `tel:9167027802` (clean) | Live title `"Sac General Landing - ..."` normalized; home logo link `https://imkatconstruction.com` → `/` |
+| `/bay-general-landing/` | 26725 | ADU Builder in the Bay Area, CA \| IMKAT Homes | `Build A 2nd Home (ADU) On Your Property` (promoted from first `<h2>`) | **Fixed** `tel:415-233-4961` → `tel:9167027802` (anchor showed `(916) 702-7802`) | Flag `(415) 233-4961` for owner in case intentional |
+| `/walnut-creek-general-landing/` | 26884 | ADU Builder in Walnut Creek, CA \| IMKAT Homes | `Build A 2nd Home (ADU) On Your Property` (promoted from first `<h2>`) | **Fixed** `916-20702-7802` / `tel:916-20702-7802` / `tel:(916)%20702-7802` → `(916) 702-7802` / `tel:9167027802` | Live title normalized |
+| `/san-jose-general-landing/` | 26879 | ADU Builder in San Jose, CA \| IMKAT Homes | `About Imkat Homes` (as captured) | **Fixed** `916-20702-7802` / `tel:916-20702-7802` / `tel:(916)%20702-7802` → `(916) 702-7802` / `tel:9167027802` | Live title normalized; hero heading is `<h2>` while `About Imkat Homes` is `<h1>` (kept as captured) |
+
+Note: each general page is ~1.8–1.9 MB on disk because of inline `<svg>` illustrations carried over from the live capture (`122–278` inline SVGs per page).
+
 ## Redirects list (`content/landing/redirects.json`)
 
-16 entries ready for Session B to connect in `redirects.mjs`:
+20 entries ready for Session B to connect in `redirects.mjs`:
 - `/general-landing-old/` → `/general-landing/`
 - `/investment-landing-old/` → `/investment-landing/`
-- `/reno/<slug>/` → `/<slug>/` for all 14 Step 1 city pages
+- `/reno/<slug>/` → `/<slug>/` for all 14 Step 1 city pages + 4 Step 2 general pages
 
 ## Tracking IDs & scripts removed (not added)
 
@@ -61,6 +75,6 @@ All 14 pages share `content/landing/templates/city-lp.html`, `post-31409.css`, `
    - Error message shows `(916) 347-5679` instead of `(916) 702-7802`.
 2. **`redirects.mjs`:** not edited; redirect list maintained in `content/landing/redirects.json`.
 
-## Next (Step 2)
+## Next (Step 3)
 
-- Build the 4 general landing pages (`general-landing`, `bay-general-landing`, `walnut-creek-general-landing`, `san-jose-general-landing`) from one shared template.
+- Build the 8 single pages: `investment-landing`, `seminar-landing-page`, `landing-new` (video), `google-ads-lp-bay-area`, `adu-sacramento-landing-page-2`, `adu-builder-sacramento-google`, `bay-area-fb`, `solar-promo`.

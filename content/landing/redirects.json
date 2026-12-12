@@ -62,5 +62,21 @@
   {
     "source": "/reno/vallejo-meta/",
     "destination": "/vallejo-meta/"
+  },
+  {
+    "source": "/reno/general-landing/",
+    "destination": "/general-landing/"
+  },
+  {
+    "source": "/reno/bay-general-landing/",
+    "destination": "/bay-general-landing/"
+  },
+  {
+    "source": "/reno/walnut-creek-general-landing/",
+    "destination": "/walnut-creek-general-landing/"
+  },
+  {
+    "source": "/reno/san-jose-general-landing/",
+    "destination": "/san-jose-general-landing/"
   }
 ]

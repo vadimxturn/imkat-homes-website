@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/general-landing/",
+    "id": "general-landing",
+    "postId": "8248",
+    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "description": "Build a second home (ADU) on your Sacramento property. 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "follow, noindex",
+    "css": "/wp/landing/css/post-8248.css"
+  },
+  {
+    "path": "/bay-general-landing/",
+    "id": "bay-general-landing",
+    "postId": "26725",
+    "title": "ADU Builder in the Bay Area, CA | IMKAT Homes",
+    "description": "Build a second home (ADU) on your Bay Area property. 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "follow, noindex",
+    "css": "/wp/landing/css/post-26725.css"
+  },
+  {
+    "path": "/walnut-creek-general-landing/",
+    "id": "walnut-creek-general-landing",
+    "postId": "26884",
+    "title": "ADU Builder in Walnut Creek, CA | IMKAT Homes",
+    "description": "Build a second home (ADU) on your Walnut Creek property. 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "follow, noindex",
+    "css": "/wp/landing/css/post-26884.css"
+  },
+  {
+    "path": "/san-jose-general-landing/",
+    "id": "san-jose-general-landing",
+    "postId": "26879",
+    "title": "ADU Builder in San Jose, CA | IMKAT Homes",
+    "description": "Build a second home (ADU) on your San Jose property. 200+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "robots": "follow, noindex",
+    "css": "/wp/landing/css/post-26879.css"
+  }
+]
