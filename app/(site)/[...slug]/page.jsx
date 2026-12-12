@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import WpPage from '@/components/WpPage';
 import { getPage, allPaths, metadataFor, SITE_URL } from '@/lib/content';
 import { getPostByPath, getAllPostPaths, getEntryByPath } from '@/cms/lib/cms';
-import { renderEvent, renderProject, entryMetadata, entrySchema } from '@/cms/lib/renderEntries';
+import { renderEvent, renderProject, renderCity, entryMetadata, entrySchema } from '@/cms/lib/renderEntries';
 import { renderPost, postMetadata, postSchema } from '@/cms/lib/renderPost';
 
 // New blog posts published in the CMS get their page on first visit (then cached until edited).
@@ -41,7 +41,7 @@ export default async function Page({ params }) {
   }
   const entry = await getEntryByPath(p);
   if (entry) {
-    const { tpl, html } = entry.collection === 'events' ? renderEvent(entry.doc) : await renderProject(entry.doc);
+    const { tpl, html } = entry.collection === 'events' ? renderEvent(entry.doc) : entry.collection === 'cities' ? renderCity(entry.doc) : await renderProject(entry.doc);
     const fallback = getPage(p);
     const schema = entrySchema(entry.collection, entry.doc, SITE_URL);
     return <WpPage page={{ ...tpl, schema: schema.length ? schema : fallback?.schema || [] }} html={html} />;

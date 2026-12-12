@@ -64,7 +64,7 @@ export const getLatestPosts = cache(async (site, limit = 200) => {
 });
 
 // URL folder of each collection inside an office site
-export const ROUTE = { events: '/events', projects: '/project' };
+export const ROUTE = { events: '/events', projects: '/project', cities: '/cities' };
 
 // "/events/slug/", "/reno/project/slug/" -> { collection, doc }
 export const getEntryByPath = cache(async (p) => {

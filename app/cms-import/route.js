@@ -32,7 +32,7 @@ export async function POST(req) {
   const url = new URL(req.url);
   const site = url.searchParams.get('site') || 'main';
   const kind = url.searchParams.get('kind') || 'posts';
-  if (!['posts', 'events', 'projects'].includes(kind)) return Response.json({ error: 'unknown kind' }, { status: 400 });
+  if (!['posts', 'events', 'projects', 'cities'].includes(kind)) return Response.json({ error: 'unknown kind' }, { status: 400 });
   const offset = Number(url.searchParams.get('offset') || 0);
   const limit = Number(url.searchParams.get('limit') || 15);
   if (!SITES[site]) return Response.json({ error: 'unknown site' }, { status: 400 });
@@ -41,6 +41,12 @@ export async function POST(req) {
   const tenant = await siteId(payload, site);
   const editorConfig = await editorConfigFactory.default({ config: payload.config });
   const toLexical = (html) => convertHTMLToLexical({ editorConfig, html, JSDOM });
+  // cities: nearby links point at other city entries (run the import a second time with update=1 to fill them all)
+  if (kind === 'cities') {
+    const r = await payload.find({ collection: 'cities', where: { tenant: { equals: tenant } }, limit: 1000, depth: 0, draft: true, select: { slug: true } });
+    const ids = Object.fromEntries(r.docs.map((x) => [x.slug, x.id]));
+    for (const d of all) d.nearbyIds = (d.nearby || []).map((s) => ids[s]).filter(Boolean);
+  }
 
   const created = [], skipped = [], failed = [];
   for (const d of all.slice(offset, offset + limit)) {
@@ -86,6 +92,14 @@ function toData(kind, d, toLexical) {
           : { blockType: 'html', html: b.html }),
       })),
       seo: d.seo, wpPath: d.wpPath,
+    };
+  }
+  if (kind === 'cities') {
+    return {
+      name: d.name, slug: d.slug, county: d.county, region: d.region, order: d.order, heroImage: d.heroImage,
+      intro: d.intro, trusted: d.trusted, regulations: d.regulations, opt_detached: d.opt_detached, opt_attached: d.opt_attached,
+      opt_garage: d.opt_garage, estimate: d.estimate, process: d.process, reasons: d.reasons, cta: d.cta,
+      ...(d.nearbyIds && d.nearbyIds.length ? { nearby: d.nearbyIds } : {}), seo: d.seo, wpPath: d.wpPath,
     };
   }
   if (kind === 'events') {

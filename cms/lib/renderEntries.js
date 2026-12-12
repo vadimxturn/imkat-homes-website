@@ -170,14 +170,30 @@ export async function renderProject(d) {
   return { tpl, html };
 }
 
+// ---------------------------------------------------------------- cities
+const nl = (s) => esc(s).replace(/\n+/g, ' ');
+export function renderCity(d) {
+  const tpl = cmsTemplate('city-template-main');
+  const h = imageOf(d.heroImage);
+  const near = (d.nearby || []).filter((c) => c && typeof c === 'object' && c.slug && c._status !== 'draft');
+  const html = fill(tpl.html, {
+    CITY: esc(d.name), COUNTY: esc(d.county), REGION: esc(d.region || 'Northern California'), HERO: esc(h.url || ''),
+    INTRO: nl(d.intro), TRUSTED: nl(d.trusted), REGULATIONS: nl(d.regulations), OPT_DETACHED: nl(d.opt_detached),
+    OPT_ATTACHED: nl(d.opt_attached), OPT_GARAGE: nl(d.opt_garage), ESTIMATE: nl(d.estimate), PROCESS: nl(d.process),
+    REASONS: nl(d.reasons), CTA: nl(d.cta), PROJECTS: tpl.projects,
+    NEARBY: near.map((c) => `<li><a href="/cities/${esc(c.slug)}/">${esc(c.name)}</a></li>`).join(''),
+  });
+  return { tpl, html };
+}
+
 // ---------------------------------------------------------------- shared
 export function entryMetadata(collection, d) {
   const seo = d.seo || {};
   const p = entryUrl(collection, d);
   const image =
     seo.ogImage ||
-    (collection === 'events' ? imageOf(d.heroImage).url : (photos(d.featuredPhotos)[0] || photos(d.gallery)[0] || {}).url);
-  const title = seo.metaTitle || d.title;
+    (collection === 'events' || collection === 'cities' ? imageOf(d.heroImage).url : (photos(d.featuredPhotos)[0] || photos(d.gallery)[0] || {}).url);
+  const title = seo.metaTitle || d.title || `ADU Builders in ${d.name}, CA | IMKAT Homes`;
   return {
     title: { absolute: title },
     description: seo.metaDescription || undefined,
@@ -191,6 +207,13 @@ export function entrySchema(collection, d, siteUrl) {
   const seo = d.seo || {};
   if (Array.isArray(seo.schema) && seo.schema.length) return seo.schema.map((s) => (typeof s === 'string' ? s : JSON.stringify(s)));
   const url = siteUrl + entryUrl(collection, d);
+  if (collection === 'cities') {
+    const tpl = cmsTemplate('city-template-main');
+    return [tpl.faqSchema, JSON.stringify({
+      '@context': 'https://schema.org', '@type': 'HomeAndConstructionBusiness', name: 'IMKAT Homes', url, telephone: '+1-916-702-7802',
+      areaServed: { '@type': 'City', name: `${d.name}, CA` }, description: seo.metaDescription || undefined,
+    })].filter(Boolean);
+  }
   if (collection === 'events') {
     return [JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Event', name: d.title, startDate: d.eventDate, url,

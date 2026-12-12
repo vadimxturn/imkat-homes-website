@@ -1,7 +1,7 @@
 import { revalidatePath } from 'next/cache';
 
-const ROUTE = { posts: '', events: '/events', projects: '/project' };
-const LISTS = { posts: [], events: ['/events/', '/open-event/'], projects: ['/adu-projects/', '/project/'] };
+const ROUTE = { posts: '', events: '/events', projects: '/project', cities: '/cities' };
+const LISTS = { posts: [], events: ['/events/', '/open-event/'], projects: ['/adu-projects/', '/project/'], cities: ['/cities/', '/'] };
 
 // After an edit: refresh the entry's page, its office's listing pages and the feeds.
 export const revalidateEntry = (collection) => async ({ doc, previousDoc, req }) => {

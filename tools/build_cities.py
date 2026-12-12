@@ -92,7 +92,30 @@ for c in cities:
 
 json.dump(pages, open(os.path.join(WP, "pages.json"), "w"), ensure_ascii=False)
 os.makedirs(os.path.join(REPO, "content", "cms"), exist_ok=True)
-json.dump({"html": base}, open(os.path.join(REPO, "content", "cms", "city-template-main.json"), "w"), ensure_ascii=False)
+# CMS template: the page shell + design with per-city markers; PROJECTS default baked in
+ts = BeautifulSoup(shell_html, "html.parser")
+troot = ts.find(attrs={"data-elementor-type": True})
+troot.clear()
+troot["class"] = [x for x in (troot.get("class") or []) if x != "imk-svc"] + ["imk-svc", "imk-city"]
+troot["data-imk-custom"] = "1"
+troot.append(BeautifulSoup("@@BODY@@", "html.parser"))
+tmeta = {k: src_meta[k] for k in ("css", "globalCss", "wpBase", "header", "footer", "popups", "site", "bodyClass") if k in src_meta}
+tmeta.update({"html": str(ts).replace("@@BODY@@", base), "referencePath": "/cities/auburn-adu-builder/",
+              "projects": '<div class="projects-wrapper">' + "".join(p["html"] for p in cards["projects"][:6]) + "</div>",
+              "faqSchema": faq_schema})
+json.dump(tmeta, open(os.path.join(REPO, "content", "cms", "city-template-main.json"), "w"), ensure_ascii=False)
+# CMS import data (POST /cms-import/?kind=cities)
+FIELDS = ("intro", "trusted", "regulations", "opt_detached", "opt_attached", "opt_garage", "estimate", "process", "reasons", "cta")
+imp = []
+for i, c in enumerate(cities):
+    m = pages.get(c["path"], {})
+    imp.append({"name": c["name"], "slug": c["slug"], "county": c["county"], "region": c["region"], "order": i,
+                "heroImage": {"url": c["hero"], "alt": f'ADU built by IMKAT Homes near {c["name"]}, CA'},
+                **{k: c[k] for k in FIELDS}, "nearby": [p.strip("/").split("/")[-1] for p in c["nearby"]],
+                "seo": {"metaTitle": m.get("title") or c["title"], "metaDescription": m.get("description") or c["description"],
+                        "ogImage": m.get("ogImage") or c["hero"], "schema": m.get("schema") or []},
+                "wpPath": c["path"]})
+json.dump(imp, open(os.path.join(REPO, "content", "cms", "import-cities-main.json"), "w"), ensure_ascii=False)
 print(f"city pages: {done} rendered, {new} new")
 
 # ---- list the new cities wherever cities are listed (main site only)
