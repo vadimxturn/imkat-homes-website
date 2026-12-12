@@ -953,6 +953,648 @@
           "a": "<p>If a change comes up, we review it with you first. We explain any effect on cost or timeline and proceed only once you approve.</p>"
         }
       ]
+    },
+    "/walnut-creek/about-us/": {
+      "mainPath": "/about-us/",
+      "title": "About IMKAT Homes | Walnut Creek ADU Builder",
+      "description": "Meet IMKAT Homes, a design-build ADU company serving Walnut Creek and Contra Costa. 250+ ADUs built, with design and permits in-house.",
+      "canonical": "/walnut-creek/about-us/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "ADUs Completed. 100% Client Satisfaction.": "ADUs Completed. Rated 4.9 on Google.",
+        "IMKAT Homes is a full-service ADU builder creating functional, modern spaces that fit your family’s needs and your property’s potential.": "IMKAT Homes is a full-service ADU builder creating functional, modern spaces that fit your family&#8217;s needs and your Walnut Creek property&#8217;s potential.",
+        "WHY IMKAT": "WHY adu",
+        "WHY adu": "Play Video",
+        "Our success comes from teamwork, transparency, and shared passion for quality. Every IMKAT project reflects the dedication of the people behind it.": "Our success comes from teamwork, transparency and a shared commitment to quality. Every IMKAT project reflects the people behind it.",
+        "Ruvim Yakimyuk": "Ruvim Yakimiyuk",
+        "From a small Sacramento team to one of California’s leading ADU builders — every milestone reflects our dedication to quality, trust, and innovation.": "From a small Sacramento team to 250+ ADUs across Northern California, every milestone reflects our commitment to quality and trust.",
+        "ADUs Designed & Built": "ADUs Designed &#038; Built",
+        "Go beyond the website see real projects, site updates, and design inspiration shared straight from our team.": "Go beyond the website. See real projects, site updates and design inspiration shared straight from our team.",
+        "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.": "Explore a few of our recently built ADUs across Northern California, designed to offer comfort, physical accessibility, and lifelong independence for retirees.",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "C1 Model ADU",
+        "Davis CA": "Citrus Heights, CA",
+        "Attached ADU": "Model A3 ADU",
+        "736 SQFT ADU": "C1 Model ADU",
+        "Burnett Duplex ADU": "Model B1 ADU"
+      },
+      "faq": [
+        {
+          "q": "When did IMKAT Homes start?",
+          "a": "<p>The Katrenyak brothers founded IMKAT in 2016 as a restoration and drywall company. We moved into general contracting in 2019, built our first ADU in 2020, and have specialized in ADUs since 2021.</p>"
+        },
+        {
+          "q": "How many ADUs has IMKAT built so far?",
+          "a": "<p>More than 250, with new projects completed every month. Our in-house design, permitting and construction teams let us run many projects at once without handing work between separate firms.</p>"
+        },
+        {
+          "q": "Why do homeowners trust IMKAT with their ADU?",
+          "a": "<p>Because the whole project stays with one team. Design, engineering, permits and construction are all in-house, so you have one point of contact from start to finish. We have completed 250+ ADUs, hold a 4.9 Google rating, and are fully licensed and insured (CSLB #1094866).</p>"
+        },
+        {
+          "q": "Do you build in Walnut Creek?",
+          "a": "<p>Yes. We build across Walnut Creek and nearby Contra Costa communities, including Lafayette, Pleasant Hill, Concord, Danville, Alamo and San Ramon. Tell us your address and we will confirm what your city or the county allows on your lot.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/adu-models/": {
+      "mainPath": "/adu-models/",
+      "title": "ADU Models and Floor Plans in Walnut Creek | Studio to 4-Bedroom | IMKAT",
+      "description": "Browse IMKAT ADU models and floor plans for Walnut Creek homeowners, from compact one-bedrooms to two-story duplexes. Book a free consultation.",
+      "canonical": "/walnut-creek/adu-models/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Explore ADU Models and Floor Plans": "ADU Models and Floor Plans for Walnut Creek Homes",
+        "Explore our most popular ADU designs — from compact studios to spacious two-story units. Each model is engineered for efficiency, comfort, and long-term value.": "Browse our most popular ADU designs, from compact one-bedrooms to spacious two-story units. Each model is planned for efficiency, comfort, and everyday use.",
+        "Licensed & insured Sacramento ADU builders": "Licensed and insured ADU builders serving the East Bay"
+      },
+      "faq": [
+        {
+          "q": "Can I build an ADU in Walnut Creek?",
+          "a": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+        },
+        {
+          "q": "How many ADUs can I build on my lot?",
+          "a": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+        },
+        {
+          "q": "How large can my ADU be?",
+          "a": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+        },
+        {
+          "q": "How tall can it be, and how close to the property line?",
+          "a": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+        },
+        {
+          "q": "Do I need to add parking?",
+          "a": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+        },
+        {
+          "q": "How long does the permit take?",
+          "a": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+        },
+        {
+          "q": "What fees will I pay?",
+          "a": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+        },
+        {
+          "q": "Do I have to live on the property?",
+          "a": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/1-bedroom-adu-model/": {
+      "mainPath": "/1-bedroom-adu-model/",
+      "title": "1-Bedroom ADU Floor Plans in Walnut Creek, CA | IMKAT",
+      "description": "Compare five 1-bedroom ADU floor plans from 462 to 780 sq ft. IMKAT designs, permits, and builds for Walnut Creek homeowners. Book a free consultation.",
+      "canonical": "/walnut-creek/1-bedroom-adu-model/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "One Bedroom ADU Models and Floor Plans": "One-Bedroom ADU Models and Floor Plans in Walnut Creek",
+        "Explore IMKAT’s most-loved one-bedroom ADUs — energy-efficient, city-approved, and beautifully designed for rental income, guest living, or family comfort.": "Browse IMKAT&#8217;s one-bedroom ADU designs for Walnut Creek lots, from 462 to 780 sq ft. Use one for rental income, guests, aging parents, or a backyard office.",
+        "Book Free Consultation": "Schedule a Free Consultation",
+        "100+ Reviews": "68 Reviews",
+        "Explore Designs That Fit Your Space": "Choose the 1-Bedroom Layout That Fits Your Backyard",
+        "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento ho"
+      }
+    },
+    "/walnut-creek/2-bedroom-adu-models/": {
+      "mainPath": "/2-bedroom-adu-models/",
+      "title": "2-Bedroom ADU Floor Plans in Walnut Creek, CA | IMKAT",
+      "description": "Explore six 2-bedroom ADU floor plans from 692 to 985 sq ft. IMKAT designs, permits, and builds for Walnut Creek homeowners. Book a free consultation.",
+      "canonical": "/walnut-creek/2-bedroom-adu-models/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "2-BEDROOM ADU MODELS": "Two-Bedroom Backyard Homes",
+        "Two Bedroom ADU Models and Floor Plans": "Two-Bedroom ADU Models and Floor Plans in Walnut Creek",
+        "Discover IMKAT’s most popular Two-bedroom ADUs thoughtfully crafted for comfort, privacy, and lasting value. Perfect for multigenerational living, rental income, or expanding your main home’s livable space.": "Compare IMKAT&#8217;s two-bedroom ADU designs for Walnut Creek lots, from 692 to 985 sq ft. They give you separate bedrooms for a parent, an adult child, roommates, or a long-term tenant, with room to share a kitchen and living area.",
+        "100+ Reviews": "68 Reviews",
+        "Explore Designs That Fit Your Space": "Six Floor Plans, Two Bedrooms Each",
+        "Find the Perfect 2-Bedroom ADU for Your Property": "Match a Two-Bedroom Plan to Your Lot and Household",
+        "Browse our fully permitted 2-bedroom ADU models — designed for families, rentals, and multigenerational living. Each model blends comfort, space efficiency, and modern craftsmanship to fit your property and lifestyle.": "A second bedroom opens up more ways to use the unit. All six plans below fall under Walnut Creek&#8217;s 1,000 sq ft limit for detached ADUs with two or more bedrooms.",
+        "Let’s Build Your Dream ADU Together": "Let's Find the Right Two-Bedroom Plan for Your Lot",
+        "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You have compared the models. A short conversation about your lot, your household, and your budget will show which one fits.",
+        "Free consultation & on-site assessment": "Free consultation and lot walk-through",
+        "Licensed & insured Sacramento ADU builders": "Design-to-build support from one team",
+        "Flexible financing available": "Help with permits and project management",
+        "Built For California Living": "Built For Walnut Creek Living",
+        "Two-Bedroom ADU Models & Floor Plans Built for California Living": "Two-Bedroom ADUs That Suit Walnut Creek Homes and Lots",
+        "Some homeowners have already decided to come to us. Others spend weeks comparing layouts and running numbers, yet still land on a two-bedroom unit. After 200+ ADU builds across California, the pattern is consistent: the two-bedroom ADU outperforms every other size when it comes to long-term versatility. It works as a rental, works for aging parents, and works for an adult child who needs their own front door. And it adapts as your life changes in ways a one-bedroom never can.": "IMKAT has built more than 200 ADUs across California, and two-bedroom plans keep coming up for the same reasons: they can rent to a family or roommates, house an aging parent, give an adult child a place of their own, or simply give you room to grow.",
+        "The Practical Choice": "A Balanced Size",
+        "The 2-bedroom ADU is the most practical choice for the widest range of homeowners, and it’s the most-built category in our portfolio by a significant margin.": "At 692 to 985 sq ft, a two-bedroom ADU balances usable space against build cost and lot coverage. That makes it a sound fit for a rental, a multigenerational household, or a homeowner who wants a second home on the property.",
+        "Our 2-bedroom ADU models weren’t developed in a design studio. They were shaped through real projects on real California lots – tight city parcels, open suburban yards, Sacramento backyards. Every layout reflects actual permit feedback and the lived experience of the families using them today. If you’re looking at 2-bedroom ADU floor plans and want to move forward with confidence, we know what you need.": "Our plans come from building on real California lots, from tight city parcels to wide suburban backyards. Each layout is drawn for practical living, efficient use of space, and the requirements California places on new ADUs.",
+        "Find Your Fit": "Choose by Size",
+        "Pick Your Plan by Square Footage": "Let Square Footage Guide Your Choice",
+        "Square footage shapes everything: your total budget, backyard footprint, how the space functions, and what it rents for.": "Six two-bedroom plans cover the sizes most homeowners weigh when adding a second home.",
+        "sq ft standard lineup": "Standard Lineup",
+        "The everyday range most homeowners build within.": "Our standard 2-bedroom ADU models cover the everyday range many homeowners consider when planning a new secondary home.",
+        "sq ft Spanish-style model": "Spanish-Style Model",
+        "A featured plan for a full-sized secondary home.": "A completed larger home, shown for reference. Local size limits decide what fits your lot.",
+        "Clearer direction than browsing floor plans alone.": "Walk through your lot and goals with our team and leave with a clearer next step.",
+        "Our 2-bedroom ADU floor plans range from 692 to 985 square feet in the standard lineup, with a featured Spanish-style model at 1,198 sq ft for those who want a full-sized secondary home. Smaller plans make sense when you’re prioritizing budget or working within strict lot coverage rules. Larger plans are right when you’re targeting premium rental rates or housing a full household.": "Our six standard two-bedroom plans run from 692 to 985 sq ft. If you want something larger, the 1,198 sq ft Spanish-style project shows what a bigger home can look like.",
+        "Our team works through this calculation during every free consultation (it usually takes thirty minutes and gives you clearer direction than browsing floor plans alone).": "Go smaller when budget or a tight lot is the priority. Go larger when you need more living space or a roomier layout.",
+        "One-Bath Plans · 692–748 Sq Ft": "Compact Plans · 692 to 748 Sq Ftt",
+        "One-Bath Plans (692-748 Sq Ft)": "Efficient Two-Bedroom Layouts",
+        "Our one-bath models sit at the compact, cost-effective end of the lineup – designed for tighter lots and projects where keeping a 2-bedroom ADU cost under control is a genuine priority.": "The four smallest plans (B2, B3, L-1, and B1) keep the footprint efficient while still giving you two real bedrooms. They suit lots where coverage and yard space matter.",
+        "What makes them work is how the square footage is distributed: one centrally located bathroom frees up meaningful space in the kitchen and living areas, where daily life actually happens. These 2-bedroom ADU layouts make the footprint feel larger than the number suggests. Ideal for:": "A smaller footprint generally means a lower build cost and more yard left over.",
+        "Homeowners who need a clean rental unit on a budget": "A practical long-term rental",
+        "Families housing an aging parent or young adult on the property": "A parent or adult child who wants their own space",
+        "Owners working within city coverage rules who want a smooth, fast permit process": "Lots with limited coverage or yard space",
+        "Lower upfront, lower ceiling": "Lower cost, smaller footprint",
+        "A one-bedroom ADU costs less upfront but caps rental income and limits your tenant pool for the entire life of the property. The construction savings rarely offset the long-term income difference.": "A one-bedroom ADU usually costs less to build and uses less of your yard. It suits a single tenant, a couple, or a parent, though a smaller unit may appeal to a narrower group of renters.",
+        "2-Bedroom · Recommended": "2-Bedroom &middot; Recommended",
+        "The practical center": "Two Bedrooms",
+        "The two-bedroom ADU is the practical center. It costs enough that most homeowners can finance, fits cleanly on a standard lot, and qualifies smoothly under most California ADU ordinances.": "Two bedrooms add flexibility for families, roommates, and multigenerational living while staying within Walnut Creek&#8217;s 1,000 sq ft limit. Costs rise with size, but so does the range of people who can comfortably live there",
+        "Maximum size, maximum complexity": "Most space, most to plan",
+        "A three-bedroom ADU gives you maximum square footage with maximum complexity — higher costs, longer permitting, and a larger lot footprint than most standard California yards can comfortably absorb.": "A three-bedroom ADU gives you the most room, but it also costs more, takes more design and permit work, and needs a larger part of the lot. In Walnut Creek, units with two or more bedrooms share the same 1,000 sq ft cap, so three bedrooms means smaller rooms.",
+        "Among all the ADU models Sacramento homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.": "The right answer depends on your lot, your budget, and who will live in the unit. A consultation can test all three options against your property.",
+        "Milpitas ADU regulations": "Standard Inclusions",
+        "What Comes With Every IMKAT 2-Bedroom ADU": "Included in Every IMKAT Two-Bedroom ADU",
+        "Everything below is standard on every 2-bedroom ADU we deliver:": "Each of these comes standard on the two-bedroom plans we build:",
+        "Complete in-house permitting and engineering": "Design and Permitting Through One Team",
+        "Architectural design, structural calculations, Title 24 compliance, permit submissions, and city approvals – managed internally. One point of contact, no separate firms.": "Architectural design, structural calculations, Title 24 documentation, permit submittals, and city follow-up are handled through IMKAT, with one point of contact for you.",
+        "Move-in-ready finishes": "Ready-to-Furnish Finishes",
+        "Durable flooring, painted drywall, modern interior doors, and finished baseboards throughout.": "Durable flooring, painted drywall, modern interior doors, and finished baseboards run throughout.",
+        "Fully equipped kitchen": "Equipped Kitchen",
+        "Finished bathrooms": "Complete Bathrooms",
+        "Quality tile, proper vanities, efficient fixtures.": "Quality tile, proper vanities, and efficient fixtures complete each bathroom.",
+        "Title 24 energy compliance.": "Energy Code Compliance",
+        "High-performance insulation, double-pane windows, and efficient climate systems built in.": "High-performance insulation, double-pane windows, and efficient climate systems are built in to meet Title 24.",
+        "Full structural warranty": "Structural Warranty on Every Build",
+        "on every project, regardless of size or price point.": "Every project carries a structural warranty, whatever its size or price.",
+        "Transparent Numbers": "Cost Guide",
+        "2-Bedroom ADU Pricing & Payment Options": "Two-Bedroom ADU Cost Guide for Walnut Creek",
+        "$150K – $300K+": "$150K to $300K+",
+        "2-bedroom ADU costs range from $150,000 to over $300,000, depending on finishes and site conditions. A detached 2-bedroom ADU on a straightforward lot falls on the lower end of that range compared to a custom build on a complex site. The most accurate number comes from a free estimate based on your actual property.": "Across the East Bay, detached ADUs often run $400 to $600 per square foot, which puts the six standard plans in this range. Simple, level lots tend to land at the low end; hillside sites, long utility runs, and premium finishes push toward the high end. The most accurate figure comes from a free estimate on your actual property.",
+        "We work with trusted lenders who specialize in ADU financing:": "We work with lenders that understand ADU projects:",
+        "Structured monthly payments": "Predictable monthly payments",
+        "Fast pre-approval": "Pre-approval guidance",
+        "Home equity options": "Home equity based loans",
+        "What we don’t do is underquote to win the contract and recover the margin through change orders. The estimate you receive reflects the actual build, and that predictability is what a meaningful share of our referrals come back to mention.": "We do not lowball a bid to win the job and make up the difference with change orders. Your estimate reflects the real build, and that predictability is something past clients mention when they refer friends.",
+        "Let’s Talk": "Next Step",
+        "Book a Design Consultation": "Plan Your Two-Bedroom ADU With Our Team",
+        "Book a free consultation, and our team will walk your lot, review your goals, and show you which of our 2-bedroom ADU models makes sense for your situation. You’ll leave with a clear picture of the project: the timeline, a realistic cost, and a layout that fits your backyard and your plans for it.": "In a free consultation, our team reviews your Walnut Creek lot, listens to your goals, and shows you which two-bedroom plan suits your situation. You leave with a clearer view of the timeline, a realistic cost range, and a layout that works in your backyard.",
+        "We’re licensed, bonded, insured, and building across Sacramento and the Bay Area. The projects page shows the finished work. When you’re ready to talk about yours, the first conversation is free.": "We&rsquo;re licensed, bonded, insured, and building across Sacramento and the Bay Area. The projects page shows the finished work. When you&rsquo;re ready to talk about yours, the first conversation is free."
+      },
+      "faq": [
+        {
+          "q": "Can I build an ADU in Walnut Creek?",
+          "a": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+        },
+        {
+          "q": "How many ADUs can I build on my lot?",
+          "a": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+        },
+        {
+          "q": "How large can my ADU be?",
+          "a": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+        },
+        {
+          "q": "How tall can it be, and how close to the property line?",
+          "a": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+        },
+        {
+          "q": "Do I need to add parking?",
+          "a": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+        },
+        {
+          "q": "How long does the permit take?",
+          "a": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+        },
+        {
+          "q": "What fees will I pay?",
+          "a": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+        },
+        {
+          "q": "Do I have to live on the property?",
+          "a": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/3-bedroom-adu-models/": {
+      "mainPath": "/3-bedroom-adu-models/",
+      "title": "3-Bedroom ADU Floor Plans in Walnut Creek, CA | IMKAT",
+      "description": "See IMKAT's 3-bedroom ADU floor plans of 1,035 and 1,185 sq ft. Design, permitting, and construction for Walnut Creek homeowners. Book a free consultation.",
+      "canonical": "/walnut-creek/3-bedroom-adu-models/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "3-BEDROOM ADU MODELS": "Three-Bedroom Backyard Homes",
+        "Three Bedroom ADU Models and Floor Plans": "Three-Bedroom ADU Models and Floor Plans in Walnut Creek",
+        "Discover IMKAT’s most versatile 3-bedroom ADUs — thoughtfully designed for growing families, multi-generational living, or creating a high-value rental home. Each model blends generous living space, energy efficiency, and timeless architecture to deliver the comfort and functionality of a full-sized home.": "Browse IMKAT&#8217;s three-bedroom ADU designs for Walnut Creek lots. With room for a growing family, multigenerational living, or a larger rental, they come closest to the feel of a full-size house.",
+        "100+ Reviews": "68 Reviews",
+        "Explore Designs That Fit Your Space": "Two Plans for Larger Households",
+        "Find the Perfect 3-Bedroom ADU for Your Property": "Choose a Three-Bedroom Plan for Your Backyard",
+        "Explore our fully permitted 3-bedroom ADU models — designed for families, rentals, and multigenerational living. Each spacious model features an open-concept floor plan, modern finishes, and energy-efficient construction to create a comfortable, full-size living experience in your backyard.": "Both three-bedroom plans have two bathrooms and an open living area, with modern finishes and energy-efficient construction. Because they are large, lot size and local rules matter, so we confirm what fits your Walnut Creek property before design starts.",
+        "Flexible Financing for Your 3-Bedroom ADU": "Funding a Larger ADU Project",
+        "Building your dream 3-bedroom ADU is easier than ever with IMKAT’s flexible payment options. Whether you’re creating a full-family home, a long-term rental, or a multigenerational suite, our tailored financing plans help you start now and pay over time — without compromising on quality.": "A three-bedroom ADU is among the larger investments you can make on your lot, so the financing plan deserves early attention. We can introduce you to ADU-focused lenders and help you compare options against your budget and your home&#8217;s equity.",
+        "Low-Interest ADU Loans:": "Loan options for qualifying projects:",
+        "Special financing programs designed exclusively for 3-bedroom ADU projects.": "ADU-focused lenders and renovation loans, including our partner RenoFi, may fit a larger build.",
+        "Start Now, Pay Later:": "Payment planning:",
+        "Begin construction with little to no upfront cost and manageable monthly payments.": "We help you map construction costs against monthly payments before you commit.",
+        "Fast Loan Approval:": "Pre-qualification help:",
+        "Get pre-qualified quickly and move closer to completing your spacious 3-bedroom ADU.": "We help you gather what lenders ask for so you can get pre-qualified.",
+        "Boost Property Value Instantly:": "Total-cost view:",
+        "A 3-bedroom ADU can increase your property’s worth by up to 40% while generating stable rental income.": "Plan for permit, utility, and landscaping costs along with the build itself, so the budget holds.",
+        "Let’s Build Your Dream ADU Together": "Ready to Plan a Three-Bedroom ADU in Walnut Creek?",
+        "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "Bring your lot details and your wish list. We will show you what size can fit, what it may cost, and what comes next.",
+        "Free consultation & on-site assessment": "Free consultation with a site assessment",
+        "Licensed & insured Sacramento ADU builders": "Licensed and insured ADU builders",
+        "Flexible financing available": "Financing options available"
+      },
+      "faq": [
+        {
+          "q": "Can I build an ADU in Walnut Creek?",
+          "a": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+        },
+        {
+          "q": "How many ADUs can I build on my lot?",
+          "a": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+        },
+        {
+          "q": "How large can my ADU be?",
+          "a": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+        },
+        {
+          "q": "How tall can it be, and how close to the property line?",
+          "a": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+        },
+        {
+          "q": "Do I need to add parking?",
+          "a": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+        },
+        {
+          "q": "How long does the permit take?",
+          "a": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+        },
+        {
+          "q": "What fees will I pay?",
+          "a": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+        },
+        {
+          "q": "Do I have to live on the property?",
+          "a": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/duplex-adu-models/": {
+      "mainPath": "/duplex-adu-models/",
+      "title": "Duplex ADU Models in Walnut Creek, CA | IMKAT",
+      "description": "See IMKAT's duplex ADU: two private units, four bedrooms, 1,200 sq ft in one structure. Built for Walnut Creek homeowners. Book a free consultation.",
+      "canonical": "/walnut-creek/duplex-adu-models/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Custom Duplex ADU Models for Sacramento Properties": "Duplex ADU Models for Walnut Creek Properties",
+        "Explore IMKAT’s duplex ADU models featuring two private, fully functional living units under one thoughtfully designed structure. Ideal for rental income, multigenerational living, and long term property value.": "IMKAT&#8217;s duplex ADU puts two separate homes in one backyard structure. Rent both, or house family in one unit and a tenant in the other, subject to what your Walnut Creek lot allows.",
+        "100+ Reviews": "68 Reviews",
+        "EXPLORE SPACIOUS, FLEXIBLE DUPLEX ADU MODELS": "See How a Duplex ADU Is Laid Out",
+        "Find the Perfect Duplex ADU for Your": "See How a Duplex ADU Is Laid Out",
+        "FLEXIBLE FINANCING OPTION": "Paying for a Duplex",
+        "Smart Financing for Your Duplex ADU": "Financing a Two-Unit Build",
+        "Building a duplex ADU is one of the smartest property investments you can make — and IMKAT’s simple, flexible financing options make it even easier. Whether you’re adding dual rental units, creating multigenerational living, or boosting long-term equity, our financing plans help you start sooner while keeping payments manageable.": "A duplex ADU costs more than a single unit and can also bring in more rent, so the numbers deserve a careful look. We can introduce you to ADU-focused lenders, including our partner RenoFi, and help you compare payment options before you commit.",
+        "Financing programs tailored for two-unit ADUs, offering strong approval potential and competitive monthly payments.": "ADU-focused lenders and renovation loans may fit a two-unit build.",
+        "Start Now, Pay Later:": "Payment planning:",
+        "Begin construction with minimal upfront costs and spread payments with flexible monthly plans.": "We help you compare monthly payments against expected rent, using realistic figures.",
+        "Fast Loan Approval:": "Pre-qualification help:",
+        "Get pre-qualified quickly so you can move forward without delays — perfect for homeowners planning a high-ROI duplex.": "GetWe help you gather what lenders request so you can move forward with confidence.",
+        "Maximize Your Returns:": "Rent and value in context:",
+        "A duplex ADU can generate double rental income, strengthening your financial stability while the units appreciate in value.": "Weigh the build cost against rent and resale together, and budget for permit, utility, and landscaping costs.",
+        "Let’s Build Your Dream Duplex ADU Together": "Talk Through a Duplex ADU for Your Walnut Creek Lot",
+        "You’re almost there — now see how IMKAT Homes turns your backyard into a fully permitted, income-generating duplex that’s built to last.": "Share your lot details and goals, and we will tell you whether a duplex fits, what to expect on cost, and how the process runs.",
+        "Free consultation & on-site assessment": "Free consultation and lot review",
+        "Licensed & insured Sacramento ADU builders": "Licensed, bonded, and insured builders",
+        "Flexible financing available": "Financing guidance available"
+      },
+      "faq": [
+        {
+          "q": "Can I build an ADU in Walnut Creek?",
+          "a": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+        },
+        {
+          "q": "How many ADUs can I build on my lot?",
+          "a": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+        },
+        {
+          "q": "How large can my ADU be?",
+          "a": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+        },
+        {
+          "q": "How tall can it be, and how close to the property line?",
+          "a": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+        },
+        {
+          "q": "Do I need to add parking?",
+          "a": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+        },
+        {
+          "q": "How long does the permit take?",
+          "a": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+        },
+        {
+          "q": "What fees will I pay?",
+          "a": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+        },
+        {
+          "q": "Do I have to live on the property?",
+          "a": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/adu-projects/": {
+      "mainPath": "/adu-projects/",
+      "title": "Completed ADU Projects | Walnut Creek and Northern California | IMKAT",
+      "description": "See completed IMKAT ADU projects, from backyard one-bedrooms to two-story duplexes, and book a free consultation for your Walnut Creek property.",
+      "canonical": "/walnut-creek/adu-projects/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Our Completed ADU Projects in Sacramento": "Our Completed ADU Projects Across Northern California",
+        "Explore real ADU projects built by our team — from cozy backyard rentals to two-story duplexes. Every home is designed with precision, functionality, and long-term value in mind.": "Explore ADU projects built by our team, from compact backyard rentals to two-story duplexes. Each home is planned with care for function, comfort, and long-term use.",
+        "Spanish ADU": "Model A3 ADU",
+        "Davis ADU": "C1 Model ADU",
+        "Davis CA": "Citrus Heights, CA",
+        "Burnett Duplex ADU": "Ottoman ADU",
+        "2 Bathrooms": "1 Bathroom",
+        "Orchard ADU": "Office ADU",
+        "Attached ADU": "Model A3 ADU",
+        "Sacramento": "Sacramento, CA",
+        "943 SQFT Spanish ADU": "Attached ADU",
+        "Ascolano ADU": "Ottoman ADU",
+        "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "See how IMKAT Homes turns practical ideas into well-built ADUs for Walnut Creek homeowners.",
+        "Licensed & insured Sacramento ADU builders": "Licensed and insured ADU builders serving the East Bay"
+      },
+      "faq": [
+        {
+          "q": "Can I build an ADU in Walnut Creek?",
+          "a": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+        },
+        {
+          "q": "How many ADUs can I build on my lot?",
+          "a": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+        },
+        {
+          "q": "How large can my ADU be?",
+          "a": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+        },
+        {
+          "q": "How tall can it be, and how close to the property line?",
+          "a": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+        },
+        {
+          "q": "Do I need to add parking?",
+          "a": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+        },
+        {
+          "q": "How long does the permit take?",
+          "a": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+        },
+        {
+          "q": "What fees will I pay?",
+          "a": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+        },
+        {
+          "q": "Do I have to live on the property?",
+          "a": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/interior/": {
+      "mainPath": "/interior/",
+      "title": "ADU Interior Design Packages in Walnut Creek | Finish Options | IMKAT",
+      "description": "Four curated interior finish packages for Walnut Creek ADUs, with coordinated cabinets, flooring, tile, and countertops. Book a free IMKAT consultation.",
+      "canonical": "/walnut-creek/interior/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "INTERIOR DESIGN PACKAGES": "Interior Design Packages",
+        "Interior Design Packages for Custom ADUs Four professionally curated finish packages with coordinated cabinets, flooring, tile, and countertops—simple, stylish, and ADU-optimized.": "Four curated finish packages with coordinated cabinets, flooring, tile, and countertops. Simple, stylish, and chosen to suit ADU living.",
+        "See exactly how your future ADU will look and function. From floor plans to 3D renderings, our design team creates layouts that maximize space, comfort, and long-term value.": "ee how your future ADU will look and function, from floor plans to 3D renderings. Our design team plans layouts for space, comfort, and everyday use.",
+        "Licensed & insured Sacramento ADU builders": "Licensed and insured ADU builders serving the East Bay"
+      },
+      "faq": [
+        {
+          "q": "Can I build an ADU in Walnut Creek?",
+          "a": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+        },
+        {
+          "q": "How many ADUs can I build on my lot?",
+          "a": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+        },
+        {
+          "q": "How large can my ADU be?",
+          "a": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+        },
+        {
+          "q": "How tall can it be, and how close to the property line?",
+          "a": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+        },
+        {
+          "q": "Do I need to add parking?",
+          "a": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+        },
+        {
+          "q": "How long does the permit take?",
+          "a": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+        },
+        {
+          "q": "What fees will I pay?",
+          "a": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+        },
+        {
+          "q": "Do I have to live on the property?",
+          "a": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/customize-adu/": {
+      "mainPath": "/customize-adu/",
+      "title": "ADU Customizer for Walnut Creek | 3D Design Tool | IMKAT",
+      "description": "Pick from 15 IMKAT ADU floor plans, customize the layout and finishes in 3D, then request an estimate for your Walnut Creek property.",
+      "canonical": "/walnut-creek/customize-adu/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Customize Your ADU Model With Our Interactive 3D Design Tool": "Design Your Walnut Creek ADU in Our Interactive 3D Customizer",
+        "Choose a model, customize the design, and preview your ADU before construction begins.": "Pick a floor plan, adjust the layout and finishes, and preview the result before you commit to a build.",
+        "Browse our curated ADU floor plans and select the layout that fits your space, lifestyle, and budget. Every model is fully customizable—interiors, exteriors, and layout options are all available inside the ADU Customizer.": "Browse our floor plans, from a compact 328 sq ft one-bedroom to a 1,200 sq ft four-bedroom, and start with the one closest to your needs. In the customizer you can explore interior, exterior, and layout options, within what your lot and the City of Walnut Creek allow.",
+        "How the Customizer Works": "How It Works",
+        "Design Your ADU in Four Simple Steps": "From Floor Plan to Estimate in Four Steps",
+        "Our customizer makes it easy to visualize your ADU, compare layout options, and explore finishes—all before you begin the pre-construction process.": "Use the customizer to see your ADU, compare layouts, and try out finishes. Everything you choose carries into your estimate and into the pre-construction stage."
+      },
+      "faq": [
+        {
+          "q": "Can I build an ADU in Walnut Creek?",
+          "a": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+        },
+        {
+          "q": "How many ADUs can I build on my lot?",
+          "a": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+        },
+        {
+          "q": "How large can my ADU be?",
+          "a": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+        },
+        {
+          "q": "How tall can it be, and how close to the property line?",
+          "a": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+        },
+        {
+          "q": "Do I need to add parking?",
+          "a": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+        },
+        {
+          "q": "How long does the permit take?",
+          "a": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+        },
+        {
+          "q": "What fees will I pay?",
+          "a": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+        },
+        {
+          "q": "Do I have to live on the property?",
+          "a": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+        },
+        {
+          "q": "Can I rent out my ADU?",
+          "a": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/open-event/": {
+      "mainPath": "/open-event/",
+      "title": "ADU Open Houses & Events Near Walnut Creek | IMKAT",
+      "description": "Tour completed ADUs, meet IMKAT's design and build team, and get answers on cost and permits at free ADU events for Walnut Creek homeowners.",
+      "canonical": "/walnut-creek/open-event/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "View the Latest IMKAT Events": "ADU Open Houses and Events Near Walnut Creek",
+        "IMKAT ADU Events, Open Houses, and Seminars": "IMKAT ADU Events, Open Houses and Seminars",
+        "Expand your home with a connected custom ADU addition that blends perfectly with your main house.": "See finished ADUs in person, meet the team who designs and builds them, and get straight answers about cost, permits and what fits your lot. Every event is free.",
+        "Explore completed Accessory Dwelling Units and see professional design, finishes, and space planning in person.": "Walk through completed ADUs and see the design, finishes and space planning up close.",
+        "Get free advice from licensed ADU builders and learn how to start your own project.": "Get free advice from our licensed design and build team and learn how to start your own project.",
+        "Learn about ADU pricing, financing options, and city permit requirements in California.": "Learn about ADU pricing, financing and what Walnut Creek requires for size, design and permits.",
+        "Discover modern ADU layouts, materials, and backyard design ideas for your property.": "Discover ADU layouts, materials and backyard ideas that suit East Bay homes and hillside lots.",
+        "See what’s happening near you": "See what&#8217;s happening near you",
+        "Be the first to hear about upcoming ADU open houses, home tours, and events near you.": "Be the first to hear about ADU open houses, home tours and seminars in Walnut Creek and the East Bay.",
+        "WHY adu": "WHY ADU",
+        "The Benefits of an ADU": "The Benefits of an ADU in Walnut Creek",
+        "Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space — all without moving.": "Discover how an ADU can turn your property into an income source, a retirement plan or a modern family space, without leaving Walnut Creek.",
+        "Earn Passive Income": "Earn Rental Income",
+        "$2,500/month": "$2,400 to $2,900",
+        "in rental income from your backyard.": "a month.",
+        "Expand": "Expand Your",
+        "Add up to 1,200 sq. ft. of extra living area perfect for guests or work-from-home.": "Add up to 1,000 sq. ft. of finished living space with its own kitchen and bath.",
+        "Build a flexible space that adapts with your family’s changing needs.": "Build a flexible space that adapts as your family&#8217;s needs change.",
+        "IMKAT handles design, permits, and construction start to finish.": "IMKAT handles design, Walnut Creek permits and construction from start to finish.",
+        "Increase Property Value": "Add Value to Your Property",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "C1 Model ADU",
+        "Davis CA": "Citrus Heights, CA",
+        "Attached ADU": "Model A3 ADU",
+        "736 SQFT ADU": "C1 Model ADU",
+        "Burnett Duplex ADU": "Model B1 ADU"
+      },
+      "faq": [
+        {
+          "q": "Who should attend these events?",
+          "a": "<p>Our events are a good fit for:<br />• Homeowners thinking about building an ADU<br />• Families planning for multigenerational living<br />• Property owners looking to create rental income<br />• Anyone exploring ADUs for retirement<br />No prior knowledge is needed.</p>"
+        },
+        {
+          "q": "Where are events held?",
+          "a": "<p>Open houses take place at completed ADUs, so locations change with each event. Seminars and workshops are held at our offices or local venues. Each listing above shows the address, and if nothing is scheduled near Walnut Creek, we are happy to meet you at your property instead.</p>"
+        },
+        {
+          "q": "Can I see a real ADU in person?",
+          "a": "<p>Yes. Many of our events include open house tours where you can walk through completed ADUs, see the finishes and get a feel for the space.</p>"
+        },
+        {
+          "q": "Can I see a real ADU in person?",
+          "a": "<p>What types of events does IMKAT host? We host several kinds of events so you can learn about ADUs in the way that suits you.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/walnut-creek/cities/": {
+      "mainPath": "/cities/",
+      "title": "Cities We Serve | IMKAT Homes ADU Builder",
+      "description": "Cities Archive: Walnut Creek ADU builder | Imkat Homes",
+      "canonical": "/walnut-creek/cities/",
+      "robots": "follow, index",
+      "text": {
+        "100+ Reviews": "68 Reviews",
+        "ADU Builders Across California": "ADU Builders in Walnut Creek and Nearby East Bay Cities",
+        "Oakland, CA": "Diablo, CA",
+        "Full-service ADU solutions — from design to city permit approval.": "Custom ADUs for Concord lots, from Todos Santos and Dana Estates to Sun Terrace and Clayton Road. Design, city permits, and construction from one team.",
+        "Roseville, CA": "Lafayette, CA",
+        "Why California Homeowners Build With IMKAT": "Why East Bay Homeowners Build With IMKAT",
+        "— licensed (CSLB #1094866), rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We’re also": "We are a custom ADU builder, licensed and rated 4.9 on Google, with clear fixed-price proposals and no vague allowances",
+        "We evaluate your Milpitas lot, utility access, and goals to create a clear project roadmap.": "We review your lot, utility access, and goals to create a clear project roadmap",
+        "100+ verified reviews from California homeowners we’ve built with.": "Verified Google reviews from homeowners we have built with.",
+        "Fixed-price contracts. No surprise change orders, no vague allowances.": "Fixed-price contracts that spell out what is included, so there are fewer surprises along the way.",
+        "Sign this quarter and take $5,000 off your ADU — applied at contract.": "Ask about our current promotion. Terms and eligibility apply and are confirmed at contract.",
+        "Design, Permits & Construction — One Team": "Design, Permits & Construction: One Team",
+        "handling every stage from concept to keys. No juggling separate designers, engineers, and general contractors — one coordinated team, one point of contact, one accountable timeline.": "We handle each stage from concept to completion, so you are not juggling separate designers, engineers, and contractors. One coordinated team, one point of contact, one clear timeline.",
+        "City-specific code knowledge, Title-24 energy compliance, and relationships with local plan-check desks mean faster approvals when you search": "City-specific code knowledge and Title 24 energy compliance help us prepare plans that fit each jurisdiction&#8217;s requirements",
+        "Get Your Free ADU Estimate Today": "Get Your Free ADU Estimate",
+        "Free, no-obligation quote — usually back to you within 24 hours. As the": "Request a free, no-obligation quote. We aim to get back to you within one business day. We will price your project clearly before you sign anything."
+      }
     }
   }
 }
