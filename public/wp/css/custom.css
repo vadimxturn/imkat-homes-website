@@ -1735,3 +1735,24 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   .imk-svc .models-wrapper.city-models > * { scroll-snap-align: start; }
 }
 .imk-svc .imk-svc__head--center > .imk-svc__btn { margin-top: 18px; }
+/* About Us */
+.imk-about-hero { position: relative; display: flex; align-items: flex-end; min-height: min(86vh, 760px); padding: 160px 0 clamp(48px, 7vw, 88px); overflow: hidden; color: #fff; }
+.imk-about-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.imk-about-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,15,15,.15) 0%, rgba(15,15,15,.25) 40%, rgba(15,15,15,.82) 100%); }
+.imk-about-hero__inner { position: relative; z-index: 1; width: 100%; }
+.imk-about-hero__title { margin: 14px 0 14px; max-width: 760px; color: #fff; font-family: Montserrat, sans-serif; font-size: clamp(38px, 5.4vw, 68px); font-weight: 600; line-height: 1.04; letter-spacing: -.03em; }
+.imk-about-hero__text { max-width: 620px; margin: 0 0 28px; color: rgba(255,255,255,.86); font-size: clamp(16px, 1.4vw, 18px); line-height: 1.55; }
+.imk-people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.imk-people li { border-radius: 22px; overflow: hidden; background: #fff; }
+.imk-people img { display: block; width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: center top; background: #EEEBE5; }
+.imk-people li > div { padding: 16px 18px 18px; }
+.imk-people h3 { margin: 0 0 2px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: 17px; font-weight: 600; }
+.imk-people p { margin: 0; color: #A88A62; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.imk-journey { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; counter-reset: j; }
+.imk-journey li { display: flex; align-items: center; justify-content: center; padding: 22px; border-radius: 22px; background: #FAF8F3; }
+.imk-journey img { display: block; width: 100%; height: auto; }
+.imk-about-count { margin: 18px 0 0 !important; color: rgba(255,255,255,.8); }
+.imk-about-count strong { color: #D7B285; font-size: 28px; font-weight: 600; margin-right: 6px; }
+@media (max-width: 1100px) { .imk-people { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .imk-journey { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .imk-people { grid-template-columns: repeat(2, minmax(0, 1fr)); } .imk-about-hero { min-height: 640px; padding-top: 120px; } }
