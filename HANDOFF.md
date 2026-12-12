@@ -30,8 +30,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | # | Task | Branch | Only these files may be changed | Status |
 |---|------|--------|---------------------------------|--------|
 | C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Done, reviewed and merged by session B |
-| C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Assigned |
-| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Assigned, start after C2 |
+| C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Done, reviewed by session B |
+| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Assigned, next |
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
 
 **Rules for session C**
@@ -73,6 +73,7 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | Merged session B's `main` into `cms` (package.json: cms version; lead route: cms version + 503 when a lead is neither saved nor forwarded) | | Done 2026-12-12 |
 | Still to do: add the Dec 18 Duplex ADU Open House as a CMS event (needs the admin login) | | Open |
 | City page map → real Google Maps embed (new `{{MAP_Q}}` marker; value added in `lib/moreCities.js`) | `content/cities/template.html`, `tools/build_cities.py`, `lib/moreCities.js` (one line), `public/wp/css/custom.css`, `cms/lib/renderEntries.js` | Done, on `main` and `cms` |
+| From the phone check (`docs/phone-check.md`), design fixes at 375px, requested by session B: the Reno header turns dark grey behind a dark logo (the main site uses a white header); the contact page email wraps inside ".com"; the `/blog/` hero badge sits under the header; filter tabs are cut off with no scroll hint; the `/cities/` checklist centres wrapped lines | `public/wp/css/custom.css`, `public/wp/js/app.js` | Open |
 
 Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
 
@@ -92,3 +93,5 @@ Merged into `main` by session B on 2026-12-12. These files are unlocked, but ple
 - Images from the old WordPress server now live in `public/wp/img/old/`, listed in `content/extra/old-media.json` and swapped in by `localMedia()` in `lib/seo.js`. Do not add new links to `imkatconstruction.com/.../uploads/`. `tools/build_all.sh` would undo the one edit in `public/wp/reno/css/global.css` (footer background).
 - Reno posts link straight to main-site city pages that have no Reno copy: `localLinks()` in `lib/seo.js`
 - Large drawings in the footer and popups are served once from `/wp-svg/` instead of inside every page (pages are about 30% smaller): `lib/svg.js`, `app/wp-svg/`, `components/WpPage.jsx`
+- Reno city hero photos, Reno icon fonts and two event page fonts now load from this repo. `tools/build_all.sh` would undo these edits in `public/wp/reno/css/` and `public/wp/css/p/`.
+- Copy slips ("462 sq", "We IMKAT is"): `fixCopy()` in `lib/seo.js`
