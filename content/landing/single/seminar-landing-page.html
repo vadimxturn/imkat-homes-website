@@ -1122,7 +1122,32 @@ Your Property Value. Learn
 				<div class="elementor-element elementor-element-3cd07a2 elementor-widget elementor-widget-text-editor" data-id="3cd07a2" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									<p>Saturday November 1st at 11AM<br />4400 Rosewood Dr, Pleasanton, CA 94588, USA</p>								</div>
 				</div>
-				</div>
+				<script type="text/imkat-inline">document.addEventListener("DOMContentLoaded", function () {
+  const hero = document.querySelector(".hero-section");
+  const fixedSection = document.querySelector(".hide-on-hero");
+
+  if (!hero || !fixedSection) return;
+
+  const observer = new IntersectionObserver(
+    ([entry]) => {
+      if (entry.isIntersecting) {
+        fixedSection.classList.add("is-hidden");
+      } else {
+        fixedSection.classList.remove("is-hidden");
+      }
+    },
+    { threshold: 0.1 }
+  );
+
+  observer.observe(hero);
+});</script>
+<script type="text/imkat-inline">(function(){var all=[].slice.call(document.querySelectorAll('.elementor-countdown-wrapper[data-date]'));if(!all.length)return;
+var two=function(n){return (n<10?'0':'')+n};
+var tick=function(){var now=Date.now()/1000;all.forEach(function(w){var s=Math.max(0,Math.floor(w.getAttribute('data-date')-now));
+var v={days:Math.floor(s/86400),hours:Math.floor(s/3600)%24,minutes:Math.floor(s/60)%60,seconds:s%60};
+Object.keys(v).forEach(function(k){var e=w.querySelector('.elementor-countdown-'+k);if(e)e.textContent=two(v[k])})})};
+tick();setInterval(tick,1000)})();</script>
+</div>
 		
 
 <!-- CallRail WordPress Integration -->

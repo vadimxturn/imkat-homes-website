@@ -8,7 +8,10 @@ const shell = getShell();
 const LAZY_RENDER = / data-wpr-lazyrender(="[^"]*")?/g;
 const PATHS = new Set(allPaths());
 
-function popupMarkup(id, html) {
+function popupMarkup(id, content) {
+  // popups and page forms reuse the same field ids, and a label works on the first match in the page: without
+  // this, tapping an option in one form ticks it in another. Text field ids stay, the form CSS uses them.
+  const html = content.replace(/(\s(?:id|for)=["'])(form-field-[\w-]+-\d+["'])/g, `$1popup-${id}-$2`);
   return (
     `<div class="dialog-widget dialog-lightbox-widget dialog-type-buttons dialog-type-lightbox elementor-popup-modal" id="elementor-popup-modal-${id}" aria-modal="true" role="document" tabindex="0" style="display:none">` +
     `<div class="dialog-widget-content dialog-lightbox-widget-content animated">` +
