@@ -11,7 +11,7 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
 | 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | Done |
 | 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | Done |
-| 14 | Review and repair of the local sites `/walnut-creek/`, `/san-jose/`, `/sacramento/`, and building `/bay-area/` (taken over from session C on the owner's request) | `content/local/`, `lib/localSites.js`, `redirects.mjs` (office block), `docs/local-sites*.md` | In progress |
+| 14 | Local sites `/walnut-creek/`, `/san-jose/`, `/sacramento/` and `/bay-area/` (84 pages). If you reword a line on a main page and the build warns from `lib/localSites.js`, update the same line in `content/local/` | `content/local/`, `lib/localSites.js`, `redirects.mjs` (office block), `docs/local-sites*.md` | Done; files unlocked |
 
 ### Merging into `cms`
 
@@ -34,10 +34,12 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 |---|------|--------|---------------------------------|--------|
 | C1 | Check the ADU rules and fees on the 130 office-site city pages against official city or county sources | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Done, reviewed and merged by session B |
 | C2 | Check pages at phone width (do this first) | `session-c/photos-phone` | `docs/phone-check.md` | Done, reviewed by session B |
-| C3 | Replace the home-page source links in the city rules report with the exact page for each rule, and recheck the numbers | `session-c/city-rules` | `content/extra/cities.json`, `docs/city-rules-check.md` | Paused after the first 10 cities; C5 comes first |
+| C3 | Exact source page for each rule in the city rules report, and a recheck of the numbers | `main` | None: files unlocked | Done by session B. All 130 rows updated. Open points are marked "not confirmed" in `docs/city-rules-check.md` |
 | C4 | Real photos for the 41 cities below | `session-c/photos-phone` | `public/wp/img/cities/` | On hold until the owner supplies photos |
-| **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Built; session B took over review and the rest (task 14). Session C: please stop here |
-| C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Built; session B took over review and the rest (task 14). Session C: please stop here |
+| **C5** | **Build the local sites `/walnut-creek/`, `/san-jose/` and `/sacramento/`** (about 55 pages, full brief in `docs/local-sites.md`) | `session-c/local-sites` | `content/local/`, `lib/localSites.js`, `docs/local-sites-progress.md`; small edits named in the brief to `lib/content.js` and the office block of `redirects.mjs` | Done by session B (task 14). Session C: nothing left to do here |
+| C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Done by session B (task 14). Session C: nothing left to do here |
+| C7 | Ad landing pages: 29 pages and their 31 redirects (`docs/landing-pages.md`) | `session-c/landing-pages` | None: files unlocked | Done, compared with the live pages, corrected and merged by session B. Session C: nothing left to do here |
+| **C8** | **A real blog for Reno: 20 articles for Nevada homeowners** (full brief in `docs/reno-blog.md`). Write the first 3, then stop for review | `session-c/reno-blog` | `content/extra/reno-posts.json`, `content/extra/reno-posts/`, `lib/renoPosts.js`, `docs/reno-blog-sources.md`, `docs/reno-blog-progress.md`; in `lib/content.js` only the import and adding these pages | **Start here** |
 
 **Rules for session C**
 
@@ -71,6 +73,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app.js`, `tools/`, and the CMS (`cms/`, `payload.config.js`). Session B stays out of these. Session A: add your own tasks here.
 
+**Note for session A (from session B):** Sacramento County repealed its own ADU ordinance on October 22, 2026. Unincorporated areas (Antelope, Arden-Arcade, Carmichael, Fair Oaks, Orangevale, Rio Linda, North Highlands and others) now follow state law and the county’s ADU and JADU Guidelines: https://landuse.saccounty.gov/szc/userguide_apdxa/ . ADUs are not allowed on agricultural or agricultural-residential land there; "agricultural accessory dwellings" apply instead. Do not cite Section 5.4.5.B on any page.
+
 | Task | Files | Status |
 |------|-------|--------|
 | City pages redesign: 91 pages (80 existing + 11 new) from `content/cities/cities.json` + `content/cities/template.html`, map on each page | `content/cities/`, `tools/extract_cities.py`, `tools/build_cities.py`, `content/wp/html/cities-*.html` | Done, on `main` and `cms` |
@@ -83,6 +87,8 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | Page redesigns: owner preferred the ORIGINAL sections with their assets. Rebuilt templates removed for Detached, Attached, About Us, ADU Process, ADU Design, Customize, Interior, Pre-Construction, Engineering, Permits, Pre-Planned, Pre-Approved Plans, Refer, Career, landing pages, Models/Projects/Blog listings; only light CSS clean-up on top. Still redesigned: Our Offices, legal pages, blog post template + Events listing (styles). Rule: keep original assets; clean up, don't rebuild | `public/wp/css/custom.css` | Done 2026-12-12 |
 | From the phone check (`docs/phone-check.md`), design fixes at 375px, requested by session B: the Reno header turns dark grey behind a dark logo (the main site uses a white header); the contact page email wraps inside ".com"; the `/blog/` hero badge sits under the header; filter tabs are cut off with no scroll hint; the `/cities/` checklist centres wrapped lines | `public/wp/css/custom.css`, `public/wp/js/app.js` | Open |
 | Found by session B after the "Why IMKAT" redesign: at 1280px wide the licence number in the stats row breaks as "#109486 / 6" on every city page. Four columns are too narrow for it; a smaller number size, `white-space: nowrap`, or two columns up to about 1400px would fix it | `public/wp/css/custom.css` (`.imk-city-team__stats`) | Done in dc71b1d (stat values never wrap; columns drop to 3 or 2 when narrow) |
+| Found by session B, form test of 2026-12-12 (every form sent to a local test receiver; all others pass): (1) the "An error occurred. Please call (916) 347-5679" message uses a number that appears nowhere else on the old or new site; the main number is (916) 702-7802. (2) The career form sends JSON, so the required resume file is lost and only `{}` arrives | `public/wp/js/app.js` (`initForms`); (2) also needs `app/api/lead/route.js` to accept a file | Open |
+| Restored by session B on 2026-12-12: the text of `/what-is-a-casita/` (`tools/clean_calc.py` had cleared the whole article, because the old calculator sat inside it), the description of `/events/adu-webinar/` (main and Reno), and the loan form behind "Get Pre-Approved Today" on `/adu-finance/` (it opened the estimate form). Still needed: stop `clean_calc.py` from clearing an article, and refresh the CMS imports, where the casita post has no sections and the webinar no intro | `tools/clean_calc.py`, `content/cms/import-main.json` (cms branch), `content/cms/import-events-*.json` | Open |
 
 Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
 
@@ -94,10 +100,13 @@ Merged into `main` by session B on 2026-12-12. These files are unlocked, but ple
 - `/api/lead` never reports success when a lead reaches nobody
 - Next.js 15.5.29 security update
 - Descriptions, alt text and same-site links added at render time: `lib/seo.js`, `lib/content.js`, `components/WpPage.jsx`
+- 29 ad landing pages (`noindex`, not in the sitemap): `content/landing/`, `lib/landingPages.js`, `public/wp/landing/`. Their reviews come from the review block in `content/wp/html/home.html`
+- Option ids inside popups start with `popup-<id>-`, so a label never ticks a field in another form: `components/WpPage.jsx`
+- jQuery, slick and `app.js` load in order (`async={false}` in `app/layout.jsx`); without it the sliders sometimes do not start
 - Real FAQ on `/attached-adu/`
 - Duplex ADU Open House (Dec 18 2026) and interior package pages 1-4, main and Reno: `content/extra/`, `lib/extra.js`, `lib/packages.js`, `public/wp/css/packages.css`
 - One `<h1>` per page: `lib/seo.js`
-- `/sacramento/` and `/bay-area/` office sites redirect here: `redirects.mjs`
+- `/sacramento/`, `/bay-area/`, `/walnut-creek/` and `/san-jose/`: built pages are in `content/local/`; every other old office address redirects to the main page: `redirects.mjs`
 - 130 more city pages that only existed on the `/sacramento/` and `/bay-area/` office sites: data in `content/extra/cities.json`, rendered by `lib/moreCities.js` with `content/cities/template.html` (template changes apply to them automatically; a new `{{MARKER}}` also needs a value in `lib/moreCities.js`). They are added to the `/cities/` list when it renders, so `cities.html` is unchanged. They are not in the CMS; a CMS city with the same slug wins.
 - Images from the old WordPress server now live in `public/wp/img/old/`, listed in `content/extra/old-media.json` and swapped in by `localMedia()` in `lib/seo.js`. Do not add new links to `imkatconstruction.com/.../uploads/`. `tools/build_all.sh` would undo the one edit in `public/wp/reno/css/global.css` (footer background).
 - Reno posts link straight to main-site city pages that have no Reno copy: `localLinks()` in `lib/seo.js`

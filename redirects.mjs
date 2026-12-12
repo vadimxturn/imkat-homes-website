@@ -12,6 +12,7 @@ const both = (from, to, permanent) => [
 const noPageHere = [
   ...both('/packages/', '/interior/', false),
   ...both('/category/:slug/', '/blog/', false),
+  ...both('/author/:slug/', '/blog/', false),
 ];
 
 // WordPress model categories -> the matching model list page
@@ -67,7 +68,6 @@ const cityGroups = Array.from({ length: Math.ceil(cityPages.length / 60) }, (_, 
 const office = '/:office(sacramento|bay-area)';
 const newOffice = '/:office(walnut-creek|san-jose)';
 const officeSites = [
-  { source: '/bay-area/', destination: '/adu-builder-bay-area/', permanent: true },
   { source: `${office}/city/`, destination: '/cities/', permanent: true },
   { source: `${newOffice}/city/`, destination: '/cities/', permanent: false },
   { source: `${office}/cities/:city(fremont|rocklin)-adu-builder/`, destination: '/cities/:city/', permanent: true },
@@ -78,10 +78,13 @@ const officeSites = [
   { source: `${newOffice}/cities/:city/`, destination: '/cities/', permanent: false },
   { source: `${office}/category/:slug/`, destination: '/blog/', permanent: false },
   { source: `${newOffice}/category/:slug/`, destination: '/blog/', permanent: false },
-  { source: '/bay-area/:path+/', destination: '/:path+/', permanent: true },
+  localCatchAll('bay-area'),
   localCatchAll('sacramento'),
   localCatchAll('walnut-creek'),
   localCatchAll('san-jose'),
 ];
 
-export const legacyRedirects = [...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
+// Ad landing pages: old versions, and /reno/ copies of pages that only exist on the main site
+const landing = JSON.parse(fs.readFileSync(new URL('./content/landing/redirects.json', import.meta.url), 'utf8')).map((r) => ({ ...r, permanent: false }));
+
+export const legacyRedirects = [...landing, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];

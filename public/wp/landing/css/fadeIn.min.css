@@ -1,0 +1,2 @@
+/* "body" in front of general selectors: this site loads global.css after page styles, so ties would be lost */
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}body .fadeIn{animation-name:fadeIn}

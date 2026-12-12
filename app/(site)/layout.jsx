@@ -22,9 +22,10 @@ export default function RootLayout({ children }) {
         <a className="skip-link screen-reader-text" href="#content">Skip to content</a>
         {children}
         <script dangerouslySetInnerHTML={{ __html: `window.IMKAT_PATHS=${JSON.stringify(allPaths())};` }} />
-        <Script src="https://code.jquery.com/jquery-3.7.1.min.js" strategy="afterInteractive" />
-        <Script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" strategy="afterInteractive" />
-        <Script src="/wp/js/app.js" strategy="afterInteractive" />
+        {/* async={false}: run in this order; slick fails without jQuery, and the model grids with it */}
+        <Script src="https://code.jquery.com/jquery-3.7.1.min.js" strategy="afterInteractive" async={false} />
+        <Script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" strategy="afterInteractive" async={false} />
+        <Script src="/wp/js/app.js" strategy="afterInteractive" async={false} />
       </body>
     </html>
   );

@@ -1,0 +1,2 @@
+/* "body" in front of general selectors: this site loads global.css after page styles, so ties would be lost */
+@keyframes slideInUp{from{transform:translate3d(0,100%,0);visibility:visible}to{transform:translate3d(0,0,0)}}body .slideInUp{animation-name:slideInUp}
