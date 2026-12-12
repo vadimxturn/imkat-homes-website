@@ -41,12 +41,13 @@ for tpl_path in sorted(glob.glob(os.path.join(TPL_DIR, "**", "*.html"), recursiv
         # {{PROJECTS:duplex}}: six project cards, the ones matching the word first
         import json as _j
         cards = _j.load(open(os.path.join(REPO, "public", "wp", "reno" if prefix else "", "cards.json")))["projects"]
-        word = m.group(1).lower()
+        word = m.group(1).lower() or "\x00"
         first = [c for c in cards if word in c["href"].lower() or word in c["html"].lower()]
         rest = [c for c in cards if c not in first]
         return '<div class="projects-wrapper">' + "".join(c["html"] for c in (first + rest)[:6]) + "</div>"
 
     tpl = re.sub(r"\{\{PROJECTS:(\w+)\}\}", projects, tpl)
+    tpl = re.sub(r"\{\{PROJECTS()\}\}", projects, tpl)  # plain {{PROJECTS}}: site order (featured first)
     if "{{REVIEWS}}" in tpl: tpl = tpl.replace("{{REVIEWS}}", grab(".imk-rev"))
     if "{{FAQ}}" in tpl: tpl = tpl.replace("{{FAQ}}", grab(".imk-faq") if soup.select_one(".imk-faq") else "")
     if "{{FINANCE}}" in tpl:
