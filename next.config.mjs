@@ -11,6 +11,15 @@ const nextConfig = {
       ...(await import('./redirects.mjs')).legacyRedirects,
     ];
   },
+  async rewrites() {
+    // card data with phone-size photos (app/wp-data)
+    return {
+      beforeFiles: [
+        { source: '/wp/:name(cards|ajax|blog).json', destination: '/wp-data/:name.json' },
+        { source: '/wp/reno/:name(cards|ajax|blog).json', destination: '/wp-data/reno-:name.json' },
+      ],
+    };
+  },
 };
 
 export default nextConfig;

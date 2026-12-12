@@ -9,8 +9,8 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
-| 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | In progress |
-| 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | In progress |
+| 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | Done |
+| 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | Done |
 
 ### Merging into `cms`
 
