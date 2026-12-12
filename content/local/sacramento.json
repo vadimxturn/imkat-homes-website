@@ -381,6 +381,157 @@
           "a": "<p>Yes! We partner with specialized lenders like <a href=\"https://www.renofi.com/\" target=\"_blank\" rel=\"noopener\"><b>RenoFi</b></a> to offer flexible financing solutions tailored for Sacramento homeowners, allowing you to borrow against your home equity without stressing your monthly household budget.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p>"
         }
       ]
+    },
+    "/sacramento/about-us/": {
+      "mainPath": "/about-us/",
+      "title": "About IMKAT Homes | Sacramento ADU Builders",
+      "description": "Meet IMKAT Homes, Sacramento's trusted ADU builder. We deliver 250+ custom backyard homes with in-house design, permits, and construction.",
+      "canonical": "/sacramento/about-us/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Ruvim Yakimyuk": "Ruvim Yakimiyuk",
+        "Recently Completed ADUs Designed for Independent Living": "Recently Completed Sacramento ADUs",
+        "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.": "Recently Completed Sacramento ADUs",
+        "See All Projects": "Explore a few of our recently built ADUs across the Sacramento region, designed to offer comfort, accessibility, and independence.",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "Office ADU",
+        "Davis CA": "Roseville CA"
+      },
+      "faq": [
+        {
+          "q": "When did Imkat homes start?",
+          "a": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento. By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p>"
+        },
+        {
+          "q": "How many ADUs had Imkat Built so far?",
+          "a": "<p>IMKAT Homes has built over 200 ADUs across California and continues to deliver new projects every month. With one of the largest ADU portfolios in the state, we are known for our proven process, fast build times, and consistent quality at scale. Our in house design, permitting, and construction teams allow us to build more ADUs, faster, and with fewer delays than traditional builders.</p>"
+        },
+        {
+          "q": "Why is IMKAT Homes considered one of Sacramento’s most trusted ADU builders?",
+          "a": "<p>Homeowners trust IMKAT because we manage the entire project under one roof. By eliminating subcontractors and streamlining architectural design, structural engineering, city permitting, and construction, we deliver transparent pricing, reliable timelines, and superior craftsmanship from start to finish.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/sacramento/adu-process/": {
+      "mainPath": "/adu-process/",
+      "title": "Our ADU Building Process in Sacramento | IMKAT Homes",
+      "description": "Discover IMKAT’s step-by-step ADU building process in Sacramento. From site assessment and custom design to permits and construction, we handle it all.",
+      "canonical": "/sacramento/adu-process/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Here’s How Your ADU Comes to Life": "Here’s How Your Sacramento ADU Comes to Life",
+        "Learn how IMKAT helps homeowners navigate every stage — from site assessment and permits to design and final hand-off.": "Learn how IMKAT helps homeowners navigate every stage, from initial site assessment and permits to architectural design and final hand-off.",
+        "Interior Design": "Site Preparation & Construction",
+        "Our designers collaborate with you to select colors, textures, and materials that reflect your vision and make your ADU feel like home.": "Our licensed construction team gets to work, managing grading, foundation pours, framing, and all utility tie-ins. You receive regular progress updates until final inspections are complete.",
+        "Site Preparation & Construction": "Hand-Off",
+        "Our construction team gets to work — managing grading, foundation, framing, and all utilities. You’ll receive updates at every stage until inspection is complete.": "Once your ADU is fully completed, we perform a detailed walkthrough, handle final finishing touches, and hand you the keys. Whether for family, guests, or rental income, your space is move-in ready.",
+        "One of the top reasons homeowners build ADUs is to keep family close , giving aging parents or adult children their own private space without moving away.": ", giving aging parents or adult children their own private, independent space without moving away.",
+        "Recently Completed ADUs Designed for Independent Living": "Recently Completed Sacramento ADUs",
+        "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.": "Recently Completed Sacramento ADUs",
+        "See All Projects": "Explore a few of our recently built ADUs across the Sacramento region, designed to offer comfort, accessibility, and independence.",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "Office ADU",
+        "Davis CA": "Roseville CA",
+        "City of Sacramento vs Sacramento County: Which ADU Rules Apply to You": "Building an ADU on a Sloped Lot: Engineering, Grading and Real Costs",
+        "Owner-Builder ADU in California: What You Save and What You Risk": "What to Check in an ADU Construction Contract Before You Sign",
+        "Soundproofing and Fire Separation for Attached ADUs and JADUs": "Building an ADU in a Fire Hazard Severity Zone: WUI Requirements",
+        "Start Your ADU Journey": "Talk to an ADU Expert",
+        "Ready to Start Phase 1?": "Frequently Asked"
+      },
+      "faq": [
+        {
+          "q": "How long does IMKAT take to build an ADU?",
+          "a": "<p>IMKAT Homes is one of the fastest builders in the region. Thanks to our fully in-house design, engineering, and permitting teams, most ADU projects are completed in approximately <b>6 to 9 months</b>, depending on local municipal approvals and project scope. Our streamlined turnkey process minimizes bureaucratic delays, allowing us to deliver high-quality ADUs faster than traditional builders.</p>"
+        },
+        {
+          "q": "Is there a deposit to get started?",
+          "a": "<p>Yes. We require a <b>$1,000 initial deposit</b> to begin your architectural design, property feasibility review, and official onboarding into our active production pipeline.</p>"
+        },
+        {
+          "q": "What happens after permits are approved?",
+          "a": "<p>Once your structural permits are officially issued by the city or county building department, physical construction begins immediately. Your project moves through a structured, milestone-based build schedule accompanied by regular progress updates from your project manager.</p>"
+        },
+        {
+          "q": "Will I have a dedicated point of contact?",
+          "a": "<p>While every effort is made to stick strictly to schedule, construction can occasionally encounter external variables. Timelines can be influenced by municipal inspection schedules, utility coordination, or unforeseen subterranean site conditions. If any adjustments are ever necessary, our team communicates proactively so you are always fully informed.</p>"
+        },
+        {
+          "q": "Can timelines change once the project starts?",
+          "a": "<p>While every effort is made to stay on schedule, there are occasional outliers. Timelines can be affected by city approvals, inspections, or unforeseen site conditions, and some projects may be more complex than others. If adjustments are needed, our team communicates proactively so you are always informed.</p>"
+        },
+        {
+          "q": "What happens if I want to make changes during the process?",
+          "a": "<p>If you decide to adjust material selections or design elements mid-stream, any modifications from your original contract will require a formal change order. Depending on the scope, changes may impact the overall project cost and timeline. All change orders are transparently reviewed and approved by you before any additional work begins, ensuring full clarity and control over your budget.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
+    },
+    "/sacramento/open-event/": {
+      "mainPath": "/open-event/",
+      "title": "ADU Open Events & Seminars in Sacramento | IMKAT Homes",
+      "description": "Join IMKAT’s free ADU open events and educational seminars in Sacramento. Tour real completed backyard homes, meet builders, and learn about permits.",
+      "canonical": "/sacramento/open-event/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "View the Latest IMKAT Events": "View the Latest IMKAT Events in Sacramento",
+        "IMKAT ADU Events, Open Houses, and Seminars": "IMKAT ADU EVENTS, OPEN HOUSES & SEMINARS",
+        "Expand your home with a connected custom ADU addition that blends perfectly with your main house.": "Expand your property potential by attending our live open houses, community workshops, and educational seminars. Tour real completed ADUs and learn how to build your backyard home with confidence.",
+        "Explore completed Accessory Dwelling Units and see professional design, finishes, and space planning in person.": "Explore completed accessory dwelling units in person and see professional design, custom finishes, and smart space planning first-hand.",
+        "Get free advice from licensed ADU builders and learn how to start your own project.": "Get free, no-pressure advice from licensed ADU builders and learn how to navigate your specific property layout.",
+        "Learn about ADU pricing, financing options, and city permit requirements in California.": "Learn about realistic turnkey ADU pricing, flexible financing options, and local city or county permit requirements in Greater Sacramento.",
+        "Discover modern ADU layouts, materials, and backyard design ideas for your property.": "Discover modern floor plan layouts, durable exterior materials, and backyard design ideas tailored for your property.",
+        "Get Notified About Future Events": "Get Notified About Future Sacramento Events",
+        "Be the first to hear about upcoming ADU open houses, home tours, and events near you.": "Be the first to hear about upcoming ADU open houses, neighborhood home tours, and educational seminars near you.",
+        "The Benefits of an ADU": "The Benefits of a Sacramento ADU",
+        "Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space — all without moving.": "Discover how an ADU can transform your property into a steady income source, retirement plan, or modern family space without moving.",
+        "Earn up to": "Generate up to",
+        "$2,500/month": "$2,500+/month",
+        "in rental income from your backyard.": "in long-term rental income from your backyard.",
+        "Add up to 1,200 sq. ft. of extra living area perfect for guests or work-from-home.": "Add up to 1,200 sq ft of extra living area perfect for guests or home offices.",
+        "Build a flexible space that adapts with your family’s changing needs.": "Build a flexible space that adapts as your family’s needs change over time.",
+        "IMKAT handles design, permits, and construction start to finish.": "IMKAT handles architectural design, city permits, and construction start to finish.",
+        "Thousands of retirees are downsizing with accessible, low-maintenance ADUs.": "Downsize gracefully with an accessible, low-maintenance retirement unit.",
+        "Boost your home’s value by": "Boost your home’s resale market value by",
+        "Explore a few of our recently built ADUs across California": "Explore a few of our recently built ADUs across the Sacramento region, designed to offer comfort, accessibility, and independence.",
+        "Spanish ADU": "Model A3 ADU",
+        "Sacramento CA": "Sacramento, CA",
+        "Davis ADU": "Office ADU",
+        "Davis CA": "Roseville CA",
+        "749 SQFT ADU": "Model A3 ADU",
+        "Pleasant Hill CA": "Sacramento, CA",
+        "736 SQFT ADU": "Office ADU"
+      },
+      "faq": [
+        {
+          "q": "Who should attend these events?",
+          "a": "<p>Our events are perfect for:</p><p>• Homeowners interested in building an ADU<br />• Families planning for multigenerational living<br />• Property owners looking to create rental income<br />• Anyone exploring adu-retirement housing options</p><p>No prior knowledge is needed.</p>"
+        },
+        {
+          "q": "Are the events free to attend?",
+          "a": "<p>Yes. All IMKAT educational events and open houses are completely free. Our goal is to provide clear, helpful information so you can make confident decisions.</p>"
+        },
+        {
+          "q": "Can I see a real ADU in person?",
+          "a": "<p>Yes. Many of our events include open house tours where you can walk through completed ADUs, see finishes, and experience the space firsthand.</p>"
+        },
+        {
+          "q": "What types of events does IMKAT host?",
+          "a": "<p>IMKAT hosts a variety of educational and in-person events designed to help homeowners learn about ADUs in different ways:</p><ul><li><p><b>Open House Tours:</b> Visit real completed ADUs, walk through the floor plans, see finishes, and experience what it feels like to live in one.</p></li><li><p><b>Educational Seminars:</b> Attend presentations where we break down ADU construction costs, build timelines, financing options, design choices, and the full permitting process step-by-step.</p></li><li><p><b>Homeowner Workshops:</b> Smaller, interactive sessions focused on specific topics like planning for retirement housing, creating rental income, or maximizing property value.</p></li><li><p><b>Community &amp; Trade Shows:</b> Meet our team at local home improvement expos, community events, and housing shows where we share educational resources.</p></li><li><p><b>Private Property Consultations:</b> By request, we can also host one-on-one meetings to evaluate your specific Sacramento parcel and discuss your ADU possibilities.</p></li></ul>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
+      }
     }
   }
 }
