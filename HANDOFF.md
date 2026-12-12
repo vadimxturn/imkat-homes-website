@@ -9,6 +9,8 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
 | 11 | Main flooring for interior Package 3 | `content/extra/packages.json` | Waiting for the owner's answer |
+| 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | In progress |
+| 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | In progress |
 
 ### Merging into `cms`
 
@@ -74,7 +76,7 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | Still to do: add the Dec 18 Duplex ADU Open House as a CMS event (needs the admin login) | | Open |
 | City page map → real Google Maps embed (new `{{MAP_Q}}` marker; value added in `lib/moreCities.js`) | `content/cities/template.html`, `tools/build_cities.py`, `lib/moreCities.js` (one line), `public/wp/css/custom.css`, `cms/lib/renderEntries.js` | Done, on `main` and `cms` |
 | City pages: redesign the "Why IMKAT" section (team photo + stats row); project cards show the city above the name | `content/cities/template.html`, `public/wp/css/custom.css`, `content/wp/html/cities-*.html` | Done, on `main` and `cms` |
-| Featured projects: 6 chosen projects first in every main-site project grid, Load more and CMS order (`tools/feature_projects.py`, runs after `build_cards.py`) | `tools/feature_projects.py`, `tools/build_all.sh`, `content/cms/import-projects-main.json`, `public/wp/cards.json`, `content/wp/html/*` (project grids only) | Done, on `main` and `cms` |
+| Featured projects: 6 chosen projects first in every main-site project grid, Load more and CMS order (`tools/feature_projects.py`, runs after `build_cards.py`) | `tools/feature_projects.py`, `tools/build_all.sh`, `content/cms/import-projects-main.json`, `public/wp/cards.json`, `content/wp/html/*` (project grids only) | In progress |
 | From the phone check (`docs/phone-check.md`), design fixes at 375px, requested by session B: the Reno header turns dark grey behind a dark logo (the main site uses a white header); the contact page email wraps inside ".com"; the `/blog/` hero badge sits under the header; filter tabs are cut off with no scroll hint; the `/cities/` checklist centres wrapped lines | `public/wp/css/custom.css`, `public/wp/js/app.js` | Open |
 | Found by session B after the "Why IMKAT" redesign: at 1280px wide the licence number in the stats row breaks as "#109486 / 6" on every city page. Four columns are too narrow for it; a smaller number size, `white-space: nowrap`, or two columns up to about 1400px would fix it | `public/wp/css/custom.css` (`.imk-city-team__stats`) | Done in dc71b1d (stat values never wrap; columns drop to 3 or 2 when narrow) |
 
