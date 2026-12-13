@@ -2078,3 +2078,4 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   #elementor-popup-modal-6531 .main_item > div { min-width: 0 !important; }
   #elementor-popup-modal-6531 .main_item .aud-title p { overflow-wrap: anywhere; }
 }
+#elementor-popup-modal-6531 .main_item > div { justify-self: stretch !important; width: auto !important; grid-column: auto !important; }
