@@ -593,6 +593,16 @@ for _pid in ("privacy-policy", "terms-and-conditions", "solar-offer-terms-and-co
 
 
 # ---------------------------------------------------------------- Our Offices
+# office pins (owner's list, 2026-12-13). Street addresses only where the site states one; the rest are city-level pins.
+OFFICE_PINS = [
+    {"name": "Sacramento", "lat": 38.6455, "lng": -121.5150, "addr": "1300 National Dr #120, Sacramento, CA", "url": "/sacramento/"},
+    {"name": "Walnut Creek", "lat": 37.9101, "lng": -122.0652, "addr": "Walnut Creek, CA", "url": "/walnut-creek/"},
+    {"name": "Pleasanton", "lat": 37.6930, "lng": -121.8870, "addr": "415 Boulder Ct STE 200, Pleasanton, CA 94566", "url": "/bay-area/"},
+    {"name": "San Jose", "lat": 37.3382, "lng": -121.8863, "addr": "San Jose, CA", "url": "/san-jose/"},
+    {"name": "Reno", "lat": 39.5296, "lng": -119.8138, "addr": "Reno, NV", "url": "/reno/"},
+]
+
+
 def offices():
     p = Page("our-offices")
     eb, h, lead = p.head("73395e1")
@@ -627,11 +637,18 @@ def offices():
 <div class="imk-svc__ctas"><a class="imk-svc__btn" href="{e(c["href"])}">Visit Website <span aria-hidden="true">→</span></a><a class="imk-svc__btn imk-svc__btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination={e(q)}" target="_blank" rel="noopener">Get Directions</a></div>
 </div>
 </li>''')
-    body = f'''<section class="imk-legal-hero imk-legal-hero--offices" aria-labelledby="pg-title">
+    body = f'''<section class="imk-legal-hero imk-legal-hero--offices imk-legal-hero--center" aria-labelledby="pg-title">
 <div class="imk-svc__inner">
 <p class="imk-eyebrow">{e(eb)}</p>
 <h1 id="pg-title">{e(h)}</h1>
 <p class="imk-legal-hero__text">{e(lead)}</p>
+</div>
+</section>
+
+<section class="imk-svc-sec imk-offmap-sec" aria-label="Map of IMKAT offices">
+<div class="imk-svc__inner">
+<div class="imk-offmap" id="imk-offices-map" data-offices="{e(json.dumps(OFFICE_PINS))}" role="img" aria-label="Map of IMKAT offices in Sacramento, Walnut Creek, Pleasanton, San Jose and Reno"></div>
+<ul class="imk-offmap__legend">{"".join(f'<li><a href="{o["url"]}"><span aria-hidden="true"></span>{e(o["name"])}</a></li>' for o in OFFICE_PINS)}</ul>
 </div>
 </section>
 

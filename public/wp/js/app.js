@@ -642,6 +642,45 @@
     } else load();
   }
 
+  /* ------------------------------------------------------------------ Our Offices map: one pin per office */
+  function initOfficesMap() {
+    var el = document.getElementById('imk-offices-map');
+    if (!el) return;
+    var offices;
+    try { offices = JSON.parse(el.getAttribute('data-offices')); } catch (e) { return; }
+    var start = function () {
+      var L = window.L;
+      var map = L.map(el, { scrollWheelZoom: false, zoomControl: false, zoomSnap: 0.25 });
+      L.control.zoom({ position: 'bottomright' }).addTo(map);
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 16, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
+      }).addTo(map);
+      var pts = [];
+      offices.forEach(function (o) {
+        pts.push([o.lat, o.lng]);
+        var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+        var m = L.marker([o.lat, o.lng], {
+          icon: L.divIcon({ className: 'imk-cov__pin is-major imk-off-pin', html: '<span></span><b>' + esc(o.name) + '</b>', iconSize: [16, 16], iconAnchor: [8, 8] }),
+          title: o.name + ' office'
+        }).addTo(map);
+        m.bindPopup('<strong>IMKAT ' + esc(o.name) + ' Office</strong><br>' + esc(o.addr) +
+          '<br><a href="' + esc(o.url) + '">Office page</a> · <a href="https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(o.addr) + '" target="_blank" rel="noopener">Directions</a>', { className: 'imk-off-pop' });
+      });
+      map.fitBounds(L.latLngBounds(pts), { padding: [50, 50] });
+    };
+    var load = function () {
+      if (window.L) return start();
+      if (!document.querySelector('link[href*="leaflet.min.css"]')) {
+        var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'; document.head.appendChild(css);
+      }
+      var sc = document.createElement('script'); sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'; sc.onload = start; document.head.appendChild(sc);
+    };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: '600px 0px' });
+      io.observe(el);
+    } else load();
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -1323,6 +1362,7 @@
     try { initProjectsPage(); } catch (e) { console.error(e); }
     try { initCoverageMap(); } catch (e) { console.error(e); }
     try { initCityMap(); } catch (e) { console.error(e); }
+    try { initOfficesMap(); } catch (e) { console.error(e); }
     setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 800);
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }
