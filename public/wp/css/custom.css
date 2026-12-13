@@ -2144,3 +2144,6 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con .elementor-widget-text-editor, :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con .elementor-widget-text-editor * { font-size: 14px !important; line-height: 1.5 !important; }
   :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con .elementor-heading-title { font-size: 18px !important; }
 }
+@media (min-width: 1025px) {
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con { padding-top: 34px !important; overflow: visible !important; }
+}
