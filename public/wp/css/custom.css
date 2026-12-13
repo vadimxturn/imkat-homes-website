@@ -2054,3 +2054,13 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 #elementor-popup-modal-6531 [data-id="a952066"] > .elementor-widget-container { padding: 0 !important; margin: 0 !important; }
 #elementor-popup-modal-6531 [data-id="6da0685"] .elementor-widget-container { margin: 0 !important; padding: 0 !important; }
 #elementor-popup-modal-6531 [data-id="5896bed"] { align-self: center !important; justify-content: center !important; }
+/* estimate popup: centered single column, no photo panel (owner, 2026-12-13) */
+#elementor-popup-modal-6531 [data-id="49ded42e"] { padding: 0 !important; }
+#elementor-popup-modal-6531 [data-id="49ded42e"]::before, #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: none !important; display: none !important; }
+#elementor-popup-modal-6531 [data-id="49ded42e"] > .elementor-container { max-width: 720px !important; }
+#elementor-popup-modal-6531 .e-form__step .elementor-field-label, #elementor-popup-modal-6531 .form-field-instruction, #elementor-popup-modal-6531 .e-form__step .elementor-field-type-html h2, #elementor-popup-modal-6531 .e-form__step .elementor-field-type-html h3, #elementor-popup-modal-6531 .e-form__step .elementor-field-type-html p:not(.aud-title p) { text-align: center !important; }
+#elementor-popup-modal-6531 .e-form__indicators__indicator--state-active .e-form__indicators__indicator__label { left: 50% !important; transform: translateX(-50%); }
+#elementor-popup-modal-6531 .e-form__buttons { justify-content: center !important; }
+#elementor-popup-modal-6531 .main_item { justify-content: center !important; }
+/* the name / email fields keep left-aligned labels */
+#elementor-popup-modal-6531 .elementor-field-type-text > .elementor-field-label, #elementor-popup-modal-6531 .elementor-field-type-email > .elementor-field-label, #elementor-popup-modal-6531 .elementor-field-type-tel > .elementor-field-label, #elementor-popup-modal-6531 .elementor-field-type-textarea > .elementor-field-label + * { text-align: left !important; }
