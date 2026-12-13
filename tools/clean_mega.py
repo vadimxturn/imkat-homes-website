@@ -70,6 +70,36 @@ def rebuild(mega):
     mega["class"] = mega.get("class", []) + ["imk-mega-wrap"]
 
 
+# owner's fixes for single menu entries: title and/or picture, matched by the link's path
+ITEM_OVERRIDES = {
+    "/detached-adu/": {"title": "Attached ADUs", "img": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09085607/Triff-Ct-optimized-1.webp"},
+}
+
+
+def apply_overrides(s):
+    n = 0
+    for a in s.select("a.imk-mega__item"):
+        path = re.sub(r"^https?://[^/]+", "", a.get("href", ""))
+        path = re.sub(r"^/reno(?=/)", "", path)
+        ov = ITEM_OVERRIDES.get(path)
+        if not ov:
+            continue
+        t = a.select_one(".imk-mega__item-title")
+        if t and ov.get("title"):
+            for node in list(t.contents):
+                if isinstance(node, str):
+                    node.extract()
+            t.insert(0, ov["title"])
+        th = a.select_one(".imk-mega__thumb")
+        if th is not None and ov.get("img"):
+            if th.name == "img":
+                th["src"] = ov["img"]
+            else:
+                th.replace_with(BeautifulSoup(f'<img class="imk-mega__thumb" src="{e(ov["img"])}" alt="" loading="lazy" decoding="async">', "html.parser"))
+        n += 1
+    return n
+
+
 done = 0
 for fn in os.listdir(os.path.join(REPO, "content", "wp")):
     if not (fn.startswith("shell") and fn.endswith(".json")):
@@ -77,12 +107,14 @@ for fn in os.listdir(os.path.join(REPO, "content", "wp")):
     fp = os.path.join(REPO, "content", "wp", fn)
     shell = json.load(open(fp))
     for key, part in shell["parts"].items():
-        if "mega-menu" not in part or "imk-mega" in part:
+        if "mega-menu" not in part:
             continue
         s = BeautifulSoup(part, "html.parser")
-        for m in s.select(".mega-menu"):
-            rebuild(m)
-            done += 1
+        if "imk-mega" not in part:
+            for m in s.select(".mega-menu"):
+                rebuild(m)
+                done += 1
+        apply_overrides(s)
         shell["parts"][key] = str(s)
     json.dump(shell, open(fp, "w"), ensure_ascii=False)
 print(json.dumps({"panels": done}))
