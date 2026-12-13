@@ -2116,3 +2116,25 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 .imk-offmap__legend a { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; background: #FAF8F3; border: 1px solid #EFE9DF; color: #0F0F0F !important; font-size: 14px; font-weight: 600; text-decoration: none !important; }
 .imk-offmap__legend a span { width: 8px; height: 8px; border-radius: 50%; background: #0F0F0F; box-shadow: 0 0 0 3px rgba(215,178,133,.5); }
 .imk-offmap__legend a:hover { background: #0F0F0F; color: #fff !important; }
+
+/* ================= Events page (/open-event/) and listing: same content, tidier layout ================= */
+.events-grid { grid-template-columns: repeat(auto-fit, minmax(290px, 380px)) !important; justify-content: center !important; }
+.event-card .event-content { background: #fff !important; border-radius: 0 !important; padding: 20px 22px 24px !important; }
+.event-card .event-title-wrapper { margin-bottom: 2px; }
+.event-card .event-timing-details { display: flex !important; flex-wrap: wrap; gap: 8px 18px !important; padding-top: 12px; margin-top: 4px; border-top: 1px solid #EFE9DF; }
+[data-id="c0bb6e7"] .elementor-heading-title { letter-spacing: .14em !important; font-size: clamp(12px, 1.1vw, 15px) !important; }
+@media (max-width: 767px) { .events-grid { grid-template-columns: 1fr !important; } }
+
+/* ================= ADU Process: every step and photo kept; cards in two columns, phase title stays in view ================= */
+@media (min-width: 1025px) {
+  :is([data-id="609b68c"], [data-id="9194499"], [data-id="81a6e15"]) { position: sticky !important; top: 120px; align-self: flex-start !important; height: auto !important; }
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 16px !important; align-content: start; height: auto !important; }
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con { width: auto !important; min-height: 470px !important; height: auto !important; margin: 0 !important; padding: 16px !important; border-radius: 22px !important; }
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 420px !important; }
+  :is([data-id="1e9a865"], [data-id="286eee9"], [data-id="be7df23"]) { align-items: flex-start !important; height: auto !important; }
+  :is([data-id="dccb6cd"], [data-id="61f2238"], [data-id="6f3eb39"]) { height: auto !important; min-height: 0 !important; }
+}
+@media (max-width: 1024px) {
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con { min-height: 440px !important; height: auto !important; }
+  :is([data-id="1e9a865"], [data-id="286eee9"], [data-id="be7df23"]), :is([data-id="609b68c"], [data-id="9194499"], [data-id="81a6e15"], [data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) { height: auto !important; }
+}
