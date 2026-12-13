@@ -1,4 +1,4 @@
-"""Sections the owner asked to remove, kept removed across rebuilds.  usage: remove_sections.py REPO"""
+"""Owner's small page edits kept across rebuilds: sections to remove and exact text to shorten.  usage: remove_sections.py REPO"""
 import json, os, sys
 from bs4 import BeautifulSoup
 
@@ -17,4 +17,21 @@ for path, ids in REMOVE.items():
             el.decompose()
             n += 1
     open(fp, "w").write(str(s))
-print("sections removed:", n)
+# exact text swaps (file names under content/wp/html/)
+TEXT = {
+    ("detached-adu.html", "reno/reno-detached-adu.html"): [("Add Space. Add Comfort. Add Value Without Moving", "Add Space Without Moving")],  # owner, 2026-12-13: fits on phones
+}
+t = 0
+for files, swaps in TEXT.items():
+    for f in files:
+        fp = os.path.join(REPO, "content", "wp", "html", f)
+        if not os.path.exists(fp):
+            continue
+        raw = open(fp).read()
+        new = raw
+        for a, b in swaps:
+            new = new.replace(a, b)
+        if new != raw:
+            open(fp, "w").write(new)
+            t += 1
+print("sections removed:", n, "| text edits:", t)
