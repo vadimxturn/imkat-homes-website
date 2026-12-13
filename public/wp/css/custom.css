@@ -2138,3 +2138,9 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con { min-height: 440px !important; height: auto !important; }
   :is([data-id="1e9a865"], [data-id="286eee9"], [data-id="be7df23"]), :is([data-id="609b68c"], [data-id="9194499"], [data-id="81a6e15"], [data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) { height: auto !important; }
 }
+@media (min-width: 1025px) {
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con { min-height: 540px !important; }
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con { padding: 16px 18px !important; border-radius: 16px !important; gap: 6px !important; }
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con .elementor-widget-text-editor, :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con .elementor-widget-text-editor * { font-size: 14px !important; line-height: 1.5 !important; }
+  :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con .elementor-heading-title { font-size: 18px !important; }
+}
