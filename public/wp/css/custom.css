@@ -2064,3 +2064,17 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 #elementor-popup-modal-6531 .main_item { justify-content: center !important; }
 /* the name / email fields keep left-aligned labels */
 #elementor-popup-modal-6531 .elementor-field-type-text > .elementor-field-label, #elementor-popup-modal-6531 .elementor-field-type-email > .elementor-field-label, #elementor-popup-modal-6531 .elementor-field-type-tel > .elementor-field-label, #elementor-popup-modal-6531 .elementor-field-type-textarea > .elementor-field-label + * { text-align: left !important; }
+/* estimate popup: tile content centered on desktop */
+#elementor-popup-modal-6531 .main_item > div { align-items: center !important; text-align: center !important; }
+#elementor-popup-modal-6531 .main_item .aud-title p { text-align: center !important; }
+#elementor-popup-modal-6531 .main_item .option-content-wrapper { width: 100%; }
+/* budget step on phones: one clean row per price range (icon + amount), no uneven tiles */
+@media (max-width: 600px) {
+  #elementor-popup-modal-6531 .main_item.flex_css_step { grid-template-columns: 1fr !important; gap: 10px !important; }
+  #elementor-popup-modal-6531 .main_item.flex_css_step > div { flex-direction: row !important; align-items: center !important; justify-content: flex-start !important; gap: 14px !important; min-width: 0 !important; padding: 12px 48px 12px 12px !important; text-align: left !important; }
+  #elementor-popup-modal-6531 .main_item.flex_css_step .adu-image-wrapper { flex: 0 0 auto; width: 42px !important; height: 42px !important; border-radius: 12px !important; }
+  #elementor-popup-modal-6531 .main_item.flex_css_step .aud-title p { text-align: left !important; font-size: 16px !important; white-space: nowrap; }
+  #elementor-popup-modal-6531 .main_item.flex_css_step > div.active::after { top: 50%; transform: translateY(-50%); right: 14px; }
+  #elementor-popup-modal-6531 .main_item > div { min-width: 0 !important; }
+  #elementor-popup-modal-6531 .main_item .aud-title p { overflow-wrap: anywhere; }
+}
