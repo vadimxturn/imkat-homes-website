@@ -104,7 +104,7 @@ def defaults(name, county):
         "h_process": "A Simple, Predictable ADU Process", "h_reasons": f"Smart Reasons to Build an ADU on Your {name} Property",
         "h_cta": f"Request a Free {name} ADU Estimate",
         "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
-        "hero_checks": ["200+ ADUs built across California", "Licensed, bonded & insured, CSLB #1094866", "4.9★ from 100+ Google reviews", "Design, permits & construction in-house"],
+        "hero_checks": ["250+ ADUs built across California", "Licensed, bonded & insured, CSLB #1094866", "4.9★ from 100+ Google reviews", "Design, permits & construction in-house"],
         "stats": [{"value": "200+", "label": "ADUs designed & built"}, {"value": "4.9★", "label": "Google rating, 100+ reviews"},
                   {"value": "#1094866", "label": "CSLB licensed, bonded & insured"}, {"value": "1 team", "label": "Design, permits & construction"}],
         "cta": f"Every {name} lot has its own layout, utility picture and numbers, so the estimate that matters is the one based on your actual property. We’ll walk your lot, run the numbers and give you an honest picture of what’s possible, free and with no obligation.",
