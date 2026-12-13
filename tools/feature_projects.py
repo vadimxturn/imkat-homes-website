@@ -19,6 +19,9 @@ FEATURED = [
     "/project/larch-adu-2/",        # Larch ADU
 ]
 SKIP_PAGES = {"/adus-for-investors/"}
+# pages whose projects row starts with its own projects (owner, 2026-12-13)
+ATTACHED = ["/project/attached-adu-2/", "/project/attached-adu/", "/project/farmhouse-adu/"]  # Elk Grove, Folsom, Farmhouse ADU in Penryn
+PAGE_FIRST = {"/detached-adu/": ATTACHED, "/attached-adu/": ATTACHED}
 
 REPO = sys.argv[1]
 slug = lambda h: h.strip("/").split("/")[-1]
@@ -76,7 +79,8 @@ for path, meta in pages.items():
             continue
         n = len(items)
         current = [href_of(i) for i in items]
-        want = [h for h in FEATURED if h in card_html] + [h for h in current if h not in rank]
+        first = PAGE_FIRST.get(path, [])
+        want = [h for h in first if h in card_html] + [h for h in FEATURED if h in card_html and h not in first] + [h for h in current if h not in rank and h not in first]
         want = want[:n]
         if want == current:
             continue
