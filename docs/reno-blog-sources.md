@@ -1,0 +1,80 @@
+# Reno blog sources (Task C8)
+
+Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog articles is recorded below from official sources opened directly on **2026-12-14**.
+
+## 1. City of Reno — Accessory Dwelling Unit (ADU) Guide and FAQs
+- **Source:** City of Reno Development Services, *Accessory Dwelling Unit (ADU) Guide and Frequently Asked Questions (FAQs)* (Revised date `10/13/25`)
+- **URL:** `https://www.reno.gov/Documents/Business%20and%20Development/Development%20Services/Building%20Permits/Resources%20to%20Assist%20with%20The%20Application%20Process%20and%20Plan%20Submission/Accessory%20Dwelling%20Unit%20Guide.pdf`
+- **Date opened:** 2026-12-14 (HTTP 200, PDF read directly)
+- **Contacts:** City of Reno Planning `775-321-8309` / `Planning@reno.gov`; City of Reno Building `775-334-2063` / `Permits@reno.gov`; Truckee Meadows Water Authority (TMWA) `775-834-8080`; NV Energy `775-834-7873` / `customerservice@nvenergy.com`.
+- **Verified wording / facts:**
+  - "(1) Maximum density standards shall not apply to ADUs."
+  - "(2) ADUs may be attached to and integrated with the principal single-family structure or may be located in a detached accessory structure."
+  - "(3) No more than one ADU shall be established on the same lot."
+  - "(4) ADU height shall not exceed the height of the existing primary residence."
+  - "(5) The minimum lot size shall be 5,000 square feet."
+  - "(6) ADUs shall not conflict with private restrictions per 18.01.305, Conflicting Provisions."
+  - "(7) One designated parking space shall be provided on-site."
+  - "(8) Both attached and detached ADUs shall comply with the principal structure setback requirements."
+  - "(9) Attached ADUs shall: ... Follow the dimensional standards for detached ADUs for area, maximum found in tables 3-6 and 3-7. For example, an attached ADU in SF-3 can only be 1,600 square feet or 50% of the principal structure (whichever is less). ... The front door of the attached ADU shall not be visible from the same street that the front door of the principal structure faces."
+  - "(10) Detached ADUs shall: Maintain a single-family image and shall be subordinate to the principal dwelling unit in size, location, and appearance." Exterior finish, architectural features, and roof pitch must be compatible with / match the existing principal building.
+  - "ADUs may be rented out both long-term and short-term."
+  - "ADUs cannot be sold separate from the primary residence."
+  - "Building & Safety Division classifies an ADU as either a One- or Two-Family Dwelling Unit from the current adopted International Residential Code (IRC)."
+  - "How do I get started on an ADU project?" (4 steps: talk to planner at `planning@reno.gov`, talk to building plan reviewer at `permits@reno.gov`, submit drawings/specifications/materials online at `onenv.us`, all applicable divisions review).
+  - Fees listed in the 10/13/25 guide: Regional Road Impact Fee "Approximately $3,700"; Park Fee "Approximately $800-$1,000"; Police Impact Fee "$100-$140"; Sewer Connection Fee "Typically ranges from $8,744-$13,235." Note: "These fees are subject to change and need to be verified at time of building permit."
+
+## 2. City of Reno — Adopted Fees and Charges FY 26/27: Sewer Connection
+- **Source:** City of Reno, *Adopted Fees and Charges FY 26/27 — Sewer Connection* (RMC `12.16.290`–`12.16.308`)
+- **URL:** `https://www.reno.gov/Documents/Business%20and%20Development/Development%20Services/Building%20Permits/Fees/FY26.27%20Sewer%20Connection%20Fees.pdf`
+- **Date opened:** 2026-12-14 (HTTP 200, PDF read directly)
+- **Verified numbers (CPI-adjusted per RMC 12.16.290):**
+  - Single-Family Dwelling up to 31 fixture units (per dwelling): TMWRF **$13,115.00**, Lawton-Verdi/TMWRF **$15,946.00**, RSWRF **$13,010.00**.
+  - Single-Family Dwelling >31 fixture units: base plus fixture unit fee (TMWRF **$605.00**, Lawton-Verdi/TMWRF **$735.00**, RSWRF **$600.00** per fixture unit exceeding 31).
+  - Multi-Family Residential Dwelling (micro-unit, 600 sq ft or less, up to 15 fixture units): TMWRF **$9,080.00**, Lawton-Verdi/TMWRF **$11,030.00**, RSWRF **$8,998.00**.
+
+## 3. City of Reno — Building Permits page
+- **Source:** City of Reno Development Services, *Building Permits*
+- **URL:** `https://www.reno.gov/business-development/development-services/building-permits.php`
+- **Date opened:** 2026-12-14 (HTTP 200, HTML read directly)
+- **Verified wording / facts:**
+  - "All Building Permit Applications are to be submitted electronically through our online permitting portal at www.onenv.us."
+  - "Beginning July 1, 2026, all building permit document and file handling—from initial document submittal to hold comment responses, to accessing final approved documents—will be handled through the Digital Projects component on our permitting portal. www.onenv.us"
+  - Contact Permit Services: `775-334-2063`.
+  - "The 2024 Building Codes along with the 2023 NEC were adopted by the City of Reno on July 1, 2025. ... Effective January 1, 2026, plans will only be accepted under the 2024 edition of the building codes." Lists: 2024 IBC, 2024 IRC, 2024 IEBC, 2024 IECC, 2024 IFGC, 2024 IMC, 2024 UPC, 2024 UMC, 2023 NEC, and 2024 Northern Nevada Amendments.
+  - Application expiration: "If no activity is recorded for a period of more than 180 days, the application will be expired."
+  - Permit expiration: "a Pass or Partial inspection status must be completed within the first 180 days and every subsequent 180 day period."
+  - Extension requests: one-time courtesy 30 days prior to expiration via `www.onenv.us` (not available for EZ permits). Fees: Application Extension Fee **$135.00**, Permit Extension Fee **$135.00**.
+  - Additional fee categories beyond base building permit and plan review fee: Permit Application, Permit Issuance, Engineering, Planning plan review and inspection fees, health, fire, sewer, and impact fees.
+
+## 4. Washoe County — Detached Accessory Dwelling Checklist
+- **Source:** Washoe County Community Services Department, Planning Division, *Detached Accessory Dwellings / Detached Accessory Dwelling Checklist* (dated April 2, 2024)
+- **URL:** `https://www.washoecounty.gov/csd/planning_and_development/applications/files-planning-development/application_files/DADAR_CHECK_LIST.pdf`
+- **Date opened:** 2026-12-14 (HTTP 200, PDF read directly)
+- **Contacts:** `(775) 328-6100` / `planning@washoecounty.gov` / `1001 E. 9th Street, Reno, NV 89512`.
+- **Verified wording / facts:**
+  - Definition: dwelling unit on the same lot, physically separated from the main dwelling unit, with permanent kitchen and bathroom (toilet) facilities.
+  - Property size: under 12,000 sq. ft. (0.28 acres) — not allowed; 12,000 sq. ft. or more — may be permissible; Incline Village or Crystal Bay — minimum 1 acre; if on septic — minimum 2 acres (for a second septic system, Health District requirement for the second kitchen).
+  - Regulatory zones:
+    - Medium Density Suburban (MDS): Administrative Review Permit (AR) required before building permit; max size **50% of living area of main house, up to 1,200 sq. ft., whichever is less**.
+    - Low Density Suburban (LDS), High Density Rural (HDR), Medium Density Rural (MDR), Low Density Rural (LDR), General Rural (GR), General Rural Agriculture (GRA): allowed by right if > 0.5 acres; AR required if ≤ 0.5 acres. Max size for LDS/HDR/MDR/GR: **50% of living area of main house, up to 1,500 sq. ft., whichever is less**. (Note: checklist has a typo repeating "HDR" instead of "LDR" on line 3.b — we note LDR size cap should be confirmed with Washoe County Planning.) GRA: no size limit.
+    - All other regulatory zones: not allowed.
+  - Water/well rules: municipal (TMWA or GID) requires proof of compliance; same well requires State Engineer-approved affidavit (`http://water.nv.gov/forms/forms09/Accessory_Dwelling09.pdf`) and a water meter; > 2.02 acre-feet combined annual use or a second/separate well requires additional water right permitting by the State Engineer.
+  - "All structures require a Building Permit, in addition to the Special Use Permit or Administrative Permit (if required)."
+  - "All detached accessory dwellings are required to pay the Regional Road Impact Fee when applying for a building permit."
+
+## 5. ONE Regional Licensing & Permits (`onenv.info`)
+- **Source:** ONE Regional Licensing & Permits Help and FAQs
+- **URL:** `https://www.onenv.info/`
+- **Date opened:** 2026-12-14 (HTTP 200, HTML read directly)
+- **Verified wording / facts:** Shared online permitting system (`ONENV.us`) for "Reno, Sparks, Washoe County and Washoe County Health District." Used to apply for permits, make payments, and request inspections 24/7.
+
+## 6. City of Sparks — Existing IMKAT page & Municipal Code note
+- **Source:** `content/extra/reno-cities.json` (`/reno/cities/sparks-adu-builder/`) — existing approved repo copy citing Sparks Municipal Code Section `20.03.003`.
+- **Verified repo wording:** Unit must match architectural style and materials of the main house; uses the same water, electric, and gas meters as the house; city does not issue a separate address.
+- **Not yet opened directly:** Live Municode text for Sparks Municipal Code `20.03.003` was not directly accessible via curl/HTTP in this environment, so **exact Sparks lot-size, setback, height, and square-footage numbers are marked "confirm with City of Sparks Planning (`775-353-2300` / `planningreview@sparksnv.gov`)" rather than stated from memory.**
+
+## 7. Existing IMKAT `/reno/` figures reused (no new prices invented)
+- `/reno/cities/reno-adu-builder/` (`content/extra/reno-cities.json`): `$125,000 to $300,000` typical range already published on site.
+- `/reno/garage-conversion-cost-reno/` (`content/wp/html/reno/reno-garage-conversion-cost-reno.html`): `$85,000 to $210,000` published garage conversion reference (linked, not repeated).
+- `/reno/adu-finance/` (`content/wp/html/reno/reno-adu-finance.html`): linked for financing options.

@@ -1,0 +1,41 @@
+[
+  {
+    "path": "/reno/adu-rules-reno-sparks-washoe-county/",
+    "id": "adu-rules-reno-sparks-washoe-county",
+    "category": "Reno ADU Rules",
+    "title": "ADU Rules: Reno, Sparks & Washoe County",
+    "h1": "ADU Rules in Reno, Sparks, and Washoe County Compared",
+    "description": "Compare ADU lot size, unit size, parking, well/septic, and approval rules across the City of Reno, City of Sparks, and unincorporated Washoe County.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/sparks-city.webp",
+    "photoAlt": "Residential neighborhood in the Reno-Sparks area of Northern Nevada",
+    "approved": false,
+    "sections": [
+      { "id": "section-1", "title": "Which Rules Apply?" },
+      { "id": "section-2", "title": "Side-by-Side Comparison" },
+      { "id": "section-3", "title": "City of Reno Rules" },
+      { "id": "section-4", "title": "City of Sparks Rules" },
+      { "id": "section-5", "title": "Washoe County Rules" },
+      { "id": "section-6", "title": "Official Sources" }
+    ],
+    "faq": [
+      {
+        "q": "What is the minimum lot size for an ADU in Reno vs. Washoe County?",
+        "a": "In the City of Reno, the minimum lot size for an ADU is 5,000 square feet. In unincorporated Washoe County, a detached ADU requires at least 12,000 square feet (0.28 acres), 1 acre in Incline Village or Crystal Bay, or 2 acres if the property uses a septic system."
+      },
+      {
+        "q": "Can I rent out my ADU in the City of Reno?",
+        "a": "According to the City of Reno ADU Guide (revised October 13, 2025), ADUs may be rented out both long-term and short-term, and cannot be sold separately from the primary residence."
+      },
+      {
+        "q": "When does Washoe County require an Administrative Review Permit?",
+        "a": "In unincorporated Washoe County, a detached ADU in Medium Density Suburban (MDS) requires an Administrative Review Permit before applying for a building permit. In LDS, HDR, MDR, LDR, GR, and GRA zones, an Administrative Review Permit is required if the lot is half an acre or smaller."
+      },
+      {
+        "q": "Can a Washoe County detached ADU share the same domestic well?",
+        "a": "Yes, if you submit an affidavit approved by the Nevada State Engineer and install a water meter on the well. If total combined use exceeds 2.02 acre-feet per year, or if you add a second separate well, additional water right permitting is required."
+      }
+    ]
+  }
+]
