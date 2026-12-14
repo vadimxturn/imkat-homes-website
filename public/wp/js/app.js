@@ -475,7 +475,7 @@
     var box = list.closest('.projects-filter-wrapper') || list.parentElement;
     var sentinel = box.querySelector('.projects-sentinel');
     if (sentinel) sentinel.remove();
-    Array.prototype.forEach.call(box.querySelectorAll('.projects-loader, .projects-load-more-mobile-wrap, .projects-wrapper-mobile'), function (el) { el.style.display = 'none'; });
+    Array.prototype.forEach.call(box.querySelectorAll('.projects-loader, .projects-load-more-mobile-wrap, .projects-wrapper-mobile, .load-more-mg-wrap'), function (el) { el.style.display = 'none'; });
     var site = wpBase().split('/')[2] || 'main';
     var PER = 9, page = 1, bedroom = '', feed = null, total = null;
     var wrap = document.createElement('div');
