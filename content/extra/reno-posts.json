@@ -661,5 +661,120 @@
         "a": "Yes. Exterior finish materials, architectural features (trim, windows, gables), and roof pitch must be compatible with the existing primary residence."
       }
     ]
+  },
+  {
+    "path": "/reno/tiny-home-vs-adu-nevada/",
+    "id": "tiny-home-vs-adu-nevada",
+    "category": "Reno ADU Planning",
+    "title": "Tiny Home vs. ADU in Reno & Nevada",
+    "h1": "Tiny Home vs. ADU in Reno and Washoe County: What Counts as Legal",
+    "description": "Learn how City of Reno and Washoe County treat permanent ADUs vs. tiny homes on wheels: 2024 IRC requirements, foundations, utilities, and lot minimums.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/sparks-city.webp",
+    "photoAlt": "Residential neighborhood in Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "What Is the Difference?"
+      },
+      {
+        "id": "section-2",
+        "title": "City of Reno ADU Rules"
+      },
+      {
+        "id": "section-3",
+        "title": "Washoe County & Sparks"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is an ADU classified by the City of Reno?",
+        "a": "Building & Safety classifies an ADU as a One- or Two-Family Dwelling Unit under the adopted 2024 International Residential Code (IRC), requiring a permanent foundation and full code compliance."
+      },
+      {
+        "q": "Who should I ask before buying a tiny-home kit?",
+        "a": "Confirm eligibility with City of Reno Planning (775-321-8309), City of Sparks Planning (775-353-2300), or Washoe County Planning (775-328-6100) before purchasing."
+      }
+    ]
+  },
+  {
+    "path": "/reno/adu-for-aging-parents-reno/",
+    "id": "adu-for-aging-parents-reno",
+    "category": "Reno ADU Planning",
+    "title": "Building an ADU for Aging Parents in Reno",
+    "h1": "Designing an ADU for Aging Parents in Reno and Washoe County",
+    "description": "Plan a comfortable, single-level ADU for aging parents in Northern Nevada: step-free entries, winter walkway safety, grab-bar blocking, and zoning checks.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+    "photoAlt": "Aerial view of a residential property in the Reno area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Planning for Family"
+      },
+      {
+        "id": "section-2",
+        "title": "Key Comfort Features"
+      },
+      {
+        "id": "section-3",
+        "title": "Zoning & Ownership"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can an ADU built for family be sold separately later in Reno?",
+        "a": "No. Per the City of Reno ADU Guide (revised October 13, 2025), ADUs cannot be sold separately from the primary residence."
+      }
+    ]
+  },
+  {
+    "path": "/reno/how-long-to-build-an-adu-reno/",
+    "id": "how-long-to-build-an-adu-reno",
+    "category": "Reno ADU Planning",
+    "title": "How Long Does It Take to Build a Reno ADU?",
+    "h1": "How Long It Takes to Build an ADU in Reno: Stages and Deadlines",
+    "description": "See the four stages of a Reno ADU build, what drives permitting and construction time, and City of Reno 180-day application and permit expiration rules.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/washoe-valley-street.webp",
+    "photoAlt": "Residential street in Washoe County, Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "What Drives Timeline"
+      },
+      {
+        "id": "section-2",
+        "title": "The Four Project Stages"
+      },
+      {
+        "id": "section-3",
+        "title": "180-Day Expiration Rules"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What happens if a Reno ADU permit sits idle for 180 days?",
+        "a": "Both applications and issued permits expire after 180 days of inactivity. A one-time courtesy extension may be requested 30 days prior to expiration on onenv.us for $135.00."
+      }
+    ]
   }
 ]
