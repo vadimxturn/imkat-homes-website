@@ -2182,3 +2182,27 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 
 /* General landing pages: "COMMON CHALLENGES WE HEAR EVERYDAY" ran the words together ("CHALLENGESWE") */
 .green-heading .green-word-wrap { margin-right: .28em; }
+
+/* ================= General landing pages (/general-landing/, /bay-, /walnut-creek-, /san-jose-general-landing/): hero ================= */
+@media (min-width: 1025px) {
+  .elementor-element-8f0db1a { min-height: min(760px, 92vh) !important; padding: 110px max(40px, calc((100vw - 1200px) / 2)) 64px !important; align-items: center; }
+  .elementor-element-8f0db1a::before { background-image: linear-gradient(90deg, rgba(12,11,10,.86) 0%, rgba(12,11,10,.72) 38%, rgba(12,11,10,.28) 70%, rgba(12,11,10,.08) 100%) !important; }
+  .elementor-element-10fb395 { max-width: 620px !important; gap: 18px !important; }
+  /* headline: one clean block, the scribble under "ADU" no longer pushes the first line apart */
+  .elementor-element-3658e74 > div { font-size: clamp(42px, 3.9vw, 56px) !important; font-weight: 600 !important; line-height: 1.08 !important; letter-spacing: -.03em !important; }
+  .elementor-element-3658e74 > div > span { display: inline !important; position: relative; color: #E7C79C; }
+  .elementor-element-3658e74 > div > span > svg { position: absolute; left: -4%; bottom: -.34em; width: 108%; height: auto; pointer-events: none; }
+  .elementor-element-36cb0d0, .elementor-element-36cb0d0 p { color: rgba(255,255,255,.86) !important; font-size: 17px !important; line-height: 1.6 !important; max-width: 560px; }
+  .elementor-element-403f2e8 .elementor-icon-list-text, .elementor-element-49e8f27 .elementor-icon-list-text { color: #fff !important; font-size: 15px !important; }
+  .elementor-element-403f2e8 .elementor-icon-list-items { column-gap: 22px !important; }
+  .elementor-element-f85f69e .elementor-button { min-height: 56px; padding: 0 34px !important; border-radius: 999px !important; font-size: 17px !important; font-weight: 600 !important; }
+  .elementor-element-f85f69e { width: auto !important; margin-top: 6px; }
+  .elementor-element-35a36b0, .elementor-element-35a36b0 p { color: rgba(255,255,255,.7) !important; font-size: 13px !important; font-weight: 500 !important; }
+  .elementor-element-75326c2 .elementor-icon-list-text { color: rgba(255,255,255,.9) !important; }
+}
+/* phones: the see-through header turned grey on the cream hero; give it a solid dark bar so the white logo reads */
+@media (max-width: 1024px) {
+  .elementor-element-a6d901d { background-color: #0F0F0F !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  .elementor-element-8e06043 { padding-top: 28px !important; }
+  .elementor-element-8e06043 h1, .elementor-element-8e06043 h2 { font-size: clamp(32px, 9vw, 40px) !important; line-height: 1.1 !important; letter-spacing: -.03em !important; font-weight: 600 !important; }
+}
