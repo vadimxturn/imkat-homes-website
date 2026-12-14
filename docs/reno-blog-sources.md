@@ -118,7 +118,7 @@ Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog
 - `/reno/garage-conversion-cost-reno/` (`content/wp/html/reno/reno-garage-conversion-cost-reno.html`): `$85,000 to $210,000` published garage conversion reference (linked, not repeated).
 - `/reno/adu-finance/` (`content/wp/html/reno/reno-adu-finance.html`): linked for financing options.
 
-## 10. Review by session B, 2026-12-14 (read this before writing more articles)
+## 12. Review by session B, 2026-12-14 (read this before writing more articles)
 
 - **The county checklist of April 2, 2024 (section 4) is out of date.** Washoe County's amendment summary (June 26, 2026 edition, `https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Amendment%20Summary%2006-26-26.pdf`) lists:
   - Ordinance 1753, effective January 23, 2026: maximum ADU size "from 50% to 80% of the size of the main dwelling". Square-foot caps unchanged: 1,200 in MDS, 1,500 in the other zones. Also MDS, HDS and urban zones for attached units: 1,200.
@@ -128,3 +128,8 @@ Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog
 - **Nevada Assembly Bill 396 (2025), in force July 1, 2026**, limits what Washoe County, Reno and Sparks may require (parking, side and rear setbacks, kitchens, long-term rental). The legislature's website refused automated requests, so this was read in two independent summaries (backyardpermit.com/nevada, adupilot.com) and not in the law itself. **Open: check the wording at leg.state.nv.us (NRS 278.257) before an article is approved.**
 - Sparks, Section 20.03.003 (Ord. 2512, 2015): read in a copy of the code at zoneomics.com, because Municode asks for a bot check. It agrees with `/reno/cities/sparks-adu-builder/`. **Open: confirm with Sparks Planning that it has not changed since July 1, 2026.**
 - Compared with the official documents and correct: all City of Reno ADU Guide facts, the FY 26/27 sewer fees, the assessor's rules, the county short-term rental page.
+
+### The last 8 articles (reviewed 2026-12-14)
+
+- Corrected: the Tahoe 1-acre minimum in the tiny home article (removed by Ordinance 1743), and small wording slips. The wildfire distances agree with the fire district's page (`https://tmfpd.us/defensible-space/`).
+- **Open for the client before `check-nevada-licensed-contractor` and `nevada-adu-construction-contract` are approved:** both tell readers to hire only a contractor with an active Nevada license, and IMKAT has none. The contractors board says a person may not act as a contractor in Nevada "or submit a bid on a job situated within this state without having an active license" (NRS 624.700, `https://www.nvcontractorsboard.com/investigations/unlicensed-contracting-penalties-law/`).
