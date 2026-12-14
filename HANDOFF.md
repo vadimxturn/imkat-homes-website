@@ -12,6 +12,11 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | 12 | Reno: the 26 `/reno/cities/` pages and 4 service pages (`adu-finance`, `adu-retirement`, `adus-for-investors`, `tiny-home-builder`) in the new design. Rendered from the shared `content/cities/template.html` (read only, session A still owns it) | `lib/renoCities.js`, `lib/renoServices.js`, `content/extra/reno-*.json`, `lib/content.js`, `components/WpPage.jsx` | Done |
 | 13 | Phone speed: smaller copies of large photos, served by screen size | `lib/images.js`, `components/WpPage.jsx`, `next.config.mjs` | Done |
 | 14 | Local sites `/walnut-creek/`, `/san-jose/`, `/sacramento/` and `/bay-area/` (84 pages). If you reword a line on a main page and the build warns from `lib/localSites.js`, update the same line in `content/local/` | `content/local/`, `lib/localSites.js`, `redirects.mjs` (office block), `docs/local-sites*.md` | Done; files unlocked |
+| 15 | Finish the ADU count (250+) on the pages that still say 150+ or 200+: office-site city pages, Reno city pages, Reno services, three local sites | `lib/moreCities.js`, `lib/renoCities.js`, `content/extra/reno-services.json`, `content/local/` | In progress |
+| 16 | Job applications: the résumé now has to arrive with the application; the form error message shows the right phone number | `app/api/lead/route.js`, `lib/leadBody.js`, `public/wp/js/site-extra.js`, `app/layout.jsx` | In progress |
+| 17 | Past events leave the events page and the home page ticket by themselves | `public/wp/js/site-extra.js` | In progress |
+| 18 | Phone fixes after the redesign: narrow step cards on `/adu-process/`, the email address on `/contact-us/`, the `/blog/` hero label. They go in a separate file, so `custom.css` stays with session A | `public/wp/css/site-extra.css` | In progress |
+| 19 | Launch check: every old address, page speed, accessibility, search data | `docs/launch-check.md` | Next |
 
 ### Merging into `cms`
 
@@ -40,6 +45,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | C6 | The same for `/bay-area/` | `session-c/local-sites` | As C5 | Done by session B (task 14). Session C: nothing left to do here |
 | C7 | Ad landing pages: 29 pages and their 31 redirects (`docs/landing-pages.md`) | `session-c/landing-pages` | None: files unlocked | Done, compared with the live pages, corrected and merged by session B. Session C: nothing left to do here |
 | **C8** | **A real blog for Reno: 20 articles for Nevada homeowners** (full brief in `docs/reno-blog.md`). Write the first 3, then stop for review | `session-c/reno-blog` | `content/extra/reno-posts.json`, `content/extra/reno-posts/`, `lib/renoPosts.js`, `docs/reno-blog-sources.md`, `docs/reno-blog-progress.md`; in `lib/content.js` only the import and adding these pages | **Start here** |
+| **C9** | **Second phone, tablet and desktop check, after the redesign** (do this after the first 3 articles of C8). Widths 375, 768 and 1280. Same rules as C2 | `session-c/photos-phone` | `docs/phone-check-2.md` | Ready |
+| **C10** | **Proofread the 130 office-site city pages and the 84 local-site pages** (do this after C9): spelling, wrong city names, repeated sentences, text that contradicts itself | `session-c/photos-phone` | `docs/proofread.md` | Ready |
 
 **Rules for session C**
 
@@ -68,6 +75,20 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 - Use only photos the owner supplies or IMKAT already owns. No images from Google, stock sites or AI generators.
 - Save each as `public/wp/img/cities/<name>.webp`, at most 1200px wide and about 200 KB. Session B connects them to the pages.
 - Names: albany, cameron-park, clarksburg, clayton, colfax, courtland, diamond-springs, el-cerrito, el-dorado, emeryville, florin, foothill-farms, foresthill, freeport, hercules, hood, isleton, kings-beach, knights-landing, la-riviera, live-oak, mcclellan-park, meadow-vista, moraga, newark, newcastle, north-auburn, oakley, olympic-valley, orinda, piedmont, pinole, pittsburg, rescue, rio-oso, shingle-springs, south-lake-tahoe, sutter, tahoe-city, union-city, west-plainfield
+
+**C9**
+- Pages, on the main site and `/reno/` where they exist: `/`, `/our-offices/`, `/about-us/`, `/adu-process/`, `/events/`, `/attached-adu/`, `/detached-adu/`, `/contact-us/`, `/blog/`, one post, `/cities/`, two city pages, `/adu-models/`, `/adu-projects/`, `/career/`, `/adu-finance/`, the four local home pages (`/sacramento/`, `/bay-area/`, `/walnut-creek/`, `/san-jose/`) and two landing pages from `docs/landing-pages.md`.
+- Open the estimate popup, the brochure popup and the menu at each width. Go through the steps, but do not send a form.
+- Report only. Same table as `docs/phone-check.md`: page, width, what is wrong, how to see it, how bad it is.
+
+**C10**
+- Read the page text in the browser (`npm run dev`), not only the JSON. City pages are the 130 in `content/extra/cities.json`; local pages are listed in `docs/local-sites-progress.md`.
+- Do not change content. In `docs/proofread.md` write: page, exact wrong text, suggested text, why. Do not judge ADU rules or numbers; those were checked in C3.
+- Commit every 25 pages.
+
+## Later: the CMS (do not start yet)
+
+Turned on just before launch, when the design is approved. Still missing on `cms`: the 156 city pages that are not in the collection, the Reno design, the `/cities/` list and the sitemap. Then import everything once and test.
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
