@@ -12,12 +12,30 @@
     "photoAlt": "Residential neighborhood in the Reno-Sparks area of Northern Nevada",
     "approved": false,
     "sections": [
-      { "id": "section-1", "title": "Which Rules Apply?" },
-      { "id": "section-2", "title": "Side-by-Side Comparison" },
-      { "id": "section-3", "title": "City of Reno Rules" },
-      { "id": "section-4", "title": "City of Sparks Rules" },
-      { "id": "section-5", "title": "Washoe County Rules" },
-      { "id": "section-6", "title": "Official Sources" }
+      {
+        "id": "section-1",
+        "title": "Which Rules Apply?"
+      },
+      {
+        "id": "section-2",
+        "title": "Side-by-Side Comparison"
+      },
+      {
+        "id": "section-3",
+        "title": "City of Reno Rules"
+      },
+      {
+        "id": "section-4",
+        "title": "City of Sparks Rules"
+      },
+      {
+        "id": "section-5",
+        "title": "Washoe County Rules"
+      },
+      {
+        "id": "section-6",
+        "title": "Official Sources"
+      }
     ],
     "faq": [
       {
@@ -35,6 +53,59 @@
       {
         "q": "Can a Washoe County detached ADU share the same domestic well?",
         "a": "Yes, if you submit an affidavit approved by the Nevada State Engineer and install a water meter on the well. If total combined use exceeds 2.02 acre-feet per year, or if you add a second separate well, additional water right permitting is required."
+      }
+    ]
+  },
+  {
+    "path": "/reno/adu-cost-reno/",
+    "id": "adu-cost-reno",
+    "category": "Reno ADU Cost",
+    "title": "How Much Does an ADU Cost in Reno?",
+    "h1": "What an ADU Costs in Reno: Construction and City Fees",
+    "description": "See typical ADU construction costs in Reno ($125,000–$300,000), City of Reno FY 26/27 sewer connection and impact fees, and what drives your budget.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+    "photoAlt": "Aerial view of a residential property in the Reno area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Typical ADU Cost Range"
+      },
+      {
+        "id": "section-2",
+        "title": "City Impact & Sewer Fees"
+      },
+      {
+        "id": "section-3",
+        "title": "Additional Fee Categories"
+      },
+      {
+        "id": "section-4",
+        "title": "What Drives Cost"
+      },
+      {
+        "id": "section-5",
+        "title": "How to Budget"
+      },
+      {
+        "id": "section-6",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the City of Reno sewer connection fee for an ADU?",
+        "a": "The October 13, 2025 City of Reno ADU Guide lists a typical range of $8,744 to $13,235. Under the adopted FY 26/27 sewer connection schedule, single-family dwellings up to 31 fixture units are $13,115.00 (TMWRF), $15,946.00 (Lawton-Verdi/TMWRF), or $13,010.00 (RSWRF). Confirm your exact classification with Permit Services."
+      },
+      {
+        "q": "What impact fees apply to a Reno ADU?",
+        "a": "The City of Reno ADU Guide (revised October 13, 2025) lists an approximate Regional Road Impact Fee of $3,700, a Park Fee of $800 to $1,000, and a Police Impact Fee of $100 to $140, in addition to sewer connection and valuation-based building fees."
+      },
+      {
+        "q": "How much does a permit extension cost if my project pauses?",
+        "a": "In the City of Reno, applications and issued permits expire after 180 days of inactivity. A one-time courtesy extension may be requested 30 days before expiration through onenv.us for $135.00."
       }
     ]
   }
