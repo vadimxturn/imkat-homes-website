@@ -1,0 +1,87 @@
+/* Small additions by session B (see HANDOFF.md, task 18). custom.css belongs to session A. */
+
+/* /adu-process/: on phones the step cards filled only 70% of the width */
+@media (max-width: 767px) {
+  body :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) { width: 100% !important; max-width: 100% !important; --width: 100%; }
+}
+/* room for the step number above the title (desktop has this in custom.css) */
+@media (max-width: 1024px) {
+  body :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con { padding-top: 38px !important; }
+}
+
+/* /contact-us/: keep the email address on one line on phones */
+@media (max-width: 420px) {
+  body .imk-contact__body strong { font-size: 14px; letter-spacing: -.01em; }
+}
+
+/* /blog/: the label on the top card sat under the fixed header */
+@media (max-width: 1024px) {
+  body main [data-id="eb9ea7f"] { padding-top: 84px !important; }
+}
+
+.imk-no-events { grid-column: 1 / -1; text-align: center; padding: 40px 20px; font-size: 17px; line-height: 1.6; }
+body main .imk-no-events a { color: #0F0F0F; font-weight: 600; text-decoration: underline; }
+
+/* /events/ and /reno/events/: Elementor places ::before/::after of its boxes absolutely and stretches them, so the
+   label covered the title and the intro line sat behind it. Event photos kept a fixed height with a blank gap below. */
+body main [data-id="879b5e3"] { display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center; }
+body main [data-id="879b5e3"]::before,
+body main [data-id="879b5e3"]::after { position: static !important; width: auto !important; height: auto !important; min-width: 0 !important; min-height: 0 !important; inset: auto !important; opacity: 1 !important; }
+body main [data-id="879b5e3"]::before { order: -1; margin-bottom: 6px; }
+body main .event-card .event-image { position: relative !important; flex: none; height: auto !important; min-height: 0 !important; aspect-ratio: 16 / 10; }
+body main .event-card .event-image img { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; }
+body main .event-card .event-content { position: static !important; transform: none !important; }
+
+/* Estimate popup: the same Google rating as the reviews section (content/reviews.json) */
+body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free ADU Estimate\A\A✓  No cost, no obligation\A✓  Six quick questions\A✓  An ADU specialist follows up with exact pricing\A\A Rated 4.8 on Google · 110 reviews"; }
+
+/* Solutions menu: nine tiles in two rows of five, the estimate tile takes two columns */
+@media (min-width: 1025px) {
+  .imk-mega__list--nine .imk-mega__hero { grid-column: span 2; }
+}
+
+/* Detached ADU pages: photos of standalone homes instead of the attached Triff Ct project */
+.page-id-3394 .elementor-element.elementor-element-4454807:not(.elementor-motion-effects-element-type-background),
+.page-id-3394 .elementor-element.elementor-element-4454807 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: linear-gradient(rgba(15,15,15,.32), rgba(15,15,15,.32)), url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp") !important; }
+.page-id-3394 .elementor-element.elementor-element-f96d2f5:not(.elementor-motion-effects-element-type-background),
+.page-id-3394 .elementor-element.elementor-element-f96d2f5 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp") !important; }
+
+/* Reno inner pages: the header has a dark logo and dark menu text, so it gets a white bar (like the main site) */
+.wp-header .elementor-element-35da468.she-header-yes,
+.wp-header .elementor-element-35da468.she-header-yes.elementor-sticky--effects { background-color: #fff !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* /reno/city/: Sparks instead of the Los Angeles skyline */
+main[data-wp-base*="reno"] .elementor-element.elementor-element-db42103:not(.elementor-motion-effects-element-type-background),
+main[data-wp-base*="reno"] .elementor-element.elementor-element-db42103 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: linear-gradient(rgba(15,15,15,.45), rgba(15,15,15,.45)), url("/wp/img/old/sparks-city.webp") !important; background-size: cover !important; background-position: center !important; }
+
+/* Main menu on laptops: labels and the estimate button stay on one line (below 1200px they still wrap) */
+@media (min-width: 1200px) and (max-width: 1440px) {
+  .wp-header .elementor-element-6fdef54 { padding-left: 24px !important; padding-right: 24px !important; gap: 14px !important; }
+  .wp-header .elementor-element-5888cfd2 { gap: clamp(6px, .8vw, 12px) !important; }
+  .wp-header .elementor-element-5888cfd2 > .e-con { flex: 0 0 auto !important; width: auto !important; gap: 2px !important; }
+  .wp-header .elementor-element-5888cfd2 > .e-con > .elementor-widget :is(.elementor-heading-title, p),
+  .wp-header .elementor-element-5888cfd2 > .e-con > .e-con > .elementor-widget :is(.elementor-heading-title, p) { font-size: clamp(12px, 1.05vw, 14px) !important; white-space: nowrap; }
+  .wp-header .elementor-element-5888cfd2 .imk-mega :is(.elementor-heading-title, p) { white-space: normal; }
+  .wp-header .elementor-element-228a6ac3 { flex: 0 0 auto !important; width: auto !important; }
+  .wp-header .elementor-element-228a6ac3 .elementor-button { white-space: nowrap; padding: 8px 18px !important; font-size: 14px !important; }
+}
+
+/* ADU Process on phones and tablets: the phase title and intro use the full width */
+@media (max-width: 1024px) {
+  body main :is([data-id="609b68c"], [data-id="9194499"], [data-id="81a6e15"]) { width: 100% !important; align-self: stretch !important; }
+}
+
+/* Reno articles: the row of related guides */
+.imk-reno-more { max-width: 1240px; margin: 0 auto; padding: 24px 24px 48px; }
+.imk-reno-more h2 { margin: 0 0 18px; font-family: Montserrat, sans-serif; font-size: 28px; font-weight: 500; color: #0F0F0F; }
+.imk-reno-more ul { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; list-style: none; }
+body main .imk-reno-more a { display: block; padding: 12px 20px; border-radius: 999px; background: #FAF8F3; color: #0F0F0F; font-size: 15px; font-weight: 600; text-decoration: none; }
+body main .imk-reno-more a:hover { background: #D7B285; }
+
+/* Phones: smaller copy of a background photo set in a style attribute (lib/backgrounds.js) */
+@media (max-width: 767px) {
+  [style*="--imk-phone-bg"] { background-image: var(--imk-phone-bg) !important; }
+}
+
+/* Home page slideshow: the hidden slides wait until the first photo and the rest of the page are there (class set in WpPage.jsx) */
+html:not(.imk-loaded) #hero-slideshow .slide:not(.active) { background-image: none !important; }

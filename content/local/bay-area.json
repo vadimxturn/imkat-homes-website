@@ -735,37 +735,42 @@
         "Ready to Build Your Detached ADU in Sacramento?": "Ready to Build Your Detached ADU in the Bay Area?",
         "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team.",
         "Explore Our Latest ADU Builds": "Detached ADUs We've Recently Built",
-        "See how IMKAT Homes designs modern, ADUs that maximize comfort, privacy, and backyard potential.": "A few of the detached backyard homes we have completed across California — designed to maximize comfort, privacy and backyard potential."
+        "See how IMKAT Homes designs modern, ADUs that maximize comfort, privacy, and backyard potential.": "A few of the detached backyard homes we have completed across California — designed to maximize comfort, privacy and backyard potential.",
+        "Simple 3-Step Process": "Ways to Use It",
+        "Start Your Home Addition Project": "Start Your Detached ADU",
+        "Save Big on Costs": "No Land to Buy",
+        "Less Stress, Faster Results": "Your House Stays Livable",
+        "Smarter Than Moving": "Why Detached"
       },
       "faq": [
         {
-          "q": "How big can an attached ADU be?",
-          "a": "<p>Under California law a detached ADU can be up to 1,200 square feet, regardless of the size of your existing home. Local ordinances vary on lot coverage, setbacks and height, and some Bay Area cities apply tighter limits. State law also prevents a city from blocking a detached ADU of at least 800 square feet that meets basic setback and height requirements.</p>"
+          "q": "How big can a detached ADU be in the Bay Area?",
+          "a": "<p>California law allows a detached ADU of up to 1,200 square feet, whatever the size of your main house. Your city may set limits on lot coverage, height and placement, but it cannot use lot coverage to block a unit of up to 800 square feet that meets the basic height and setback rules. Some Bay Area cities apply tighter limits above that size.</p>"
         },
         {
-          "q": "What is an attached ADU (also known as a home extension)?",
-          "a": "<p>A detached ADU is a standalone dwelling on the same lot as your main house — its own building, with its own entrance, kitchen, bathroom and living space. It is fully independent in daily use, but it stays part of your property and is sold with it.</p>"
+          "q": "What is a detached ADU?",
+          "a": "<p>A detached ADU is a separate building on the same lot as your house. It has its own foundation, roof, entrance, kitchen and bathroom, and shares no walls with the main home.</p>"
         },
         {
           "q": "Where on my lot can a detached ADU go?",
-          "a": "<p>Most are placed in the rear or side yard. Placement depends on your city&#8217;s setback and lot coverage rules, fire separation requirements, and practical things like access for construction equipment and how far utilities have to run. We work it out during the site visit.</p>"
+          "a": "<p>Most are built in the rear yard, at least 4 feet from the side and rear property lines. Utility easements, trees, slope, access for equipment and the distance to your sewer line all affect the final spot. We check each of these during the site visit.</p>"
         },
         {
-          "q": "What is the difference between an attached ADU and a home extension?",
-          "a": "<p>An attached ADU is a fully permitted, independent living unit that happens to be connected to the main home. A standard home extension may simply add space to the existing house, while an attached ADU is legally classified as a separate dwelling with its own entrance, kitchen, and bathroom.</p>"
+          "q": "How much does a detached ADU cost?",
+          "a": "<p>In the Bay Area, most detached ADUs run from $250,000 to $450,000. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
         },
         {
-          "q": "Can an attached ADU share walls but still be a separate unit?",
-          "a": "<p>Yes. Sharing one or more walls with the main home is what defines an attached ADU. Despite this, it remains its own permitted unit with independent living facilities.</p>"
+          "q": "How long does it take to build a detached ADU?",
+          "a": "<p>Construction usually takes 6 to 9 months after the permit is approved. Design and permitting come first and commonly add 2 to 6 months, depending on your city.</p>"
         },
         {
-          "q": "Are attached ADUs cheaper than detached ADUs?",
-          "a": "<p>Usually, yes. A detached unit needs its own foundation, exterior walls, roof and utility connections, none of which can be shared with the existing house. In return you get a larger permitted size, genuine separation, and no structural work on your main home — which in older Bay Area housing can avoid retrofitting costs that erode the attached unit&#8217;s saving.</p>"
+          "q": "Is a detached ADU better than an attached one?",
+          "a": "<p>A detached unit gives more privacy, can be larger when the main house is small, and usually rents for more. An attached unit shares a wall and utility connections, so it is often cheaper and keeps more of the yard open. See <a href=\"/attached-adu/\">attached ADUs</a> if your lot is tight.</p>"
         }
       ],
       "faqHead": {
         "title": "Frequently Asked Questions About Detached ADUs",
-        "text": "Everything you need to know about building, pricing and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build, these answers cover it all."
+        "text": "Size, placement, cost and timing for a detached backyard home in the Bay Area."
       }
     },
     "/bay-area/adu-finance/": {
@@ -1837,7 +1842,7 @@
         },
         {
           "q": "Do you offer pre designed ADU floor plans?",
-          "a": "<p>Yes — a range of models developed from real homeowner needs, city requirements and years of building experience. Our models include studios, one-bedroom, two-bedroom and two-storey layouts, from 328 to 1,200 sq. ft. Each is designed to maximize space, natural light, storage and long-term livability, and each can be customized to your property.</p>"
+          "a": "<p>Yes — a range of models developed from real homeowner needs, city requirements and years of building experience. Our models include studios, one-bedroom, two-bedroom and two-story layouts, from 328 to 1,200 sq. ft. Each is designed to maximize space, natural light, storage and long-term livability, and each can be customized to your property.</p>"
         },
         {
           "q": "What factors affect ADU design choices in the Bay Area?",
@@ -2113,6 +2118,7 @@
       "canonical": "/bay-area/2-bedroom-adu-models/",
       "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
       "text": {
+        "Among all the ADU models Sacramento homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.": "Among all the ADU models homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.",
         "Discover IMKAT’s most popular Two-bedroom ADUs thoughtfully crafted for comfort, privacy, and lasting value. Perfect for multigenerational living, rental income, or expanding your main home’s livable space.": "IMKAT’s most popular two-bedroom ADUs, designed for comfort, privacy and lasting value — for multigenerational living, rental income, or simply more space on the lot you already own.",
         "Browse our fully permitted 2-bedroom ADU models — designed for families, rentals, and multigenerational living. Each model blends comfort, space efficiency, and modern craftsmanship to fit your property and lifestyle.": "Browse our two-bedroom ADU models — designed for families, rentals and multigenerational living. Each one balances comfort, space efficiency and modern craftsmanship to suit your property.",
         "A two-Bedroom ADU is more than extra space — it’s a flexible investment that increases property value, builds new income opportunities, and adapts to your family’s changing lifestyle.": "A two-bedroom ADU is more than extra space — it is a flexible asset that adds property value, creates income, and adapts as your family changes.",
@@ -2411,7 +2417,7 @@
       "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
       "text": {
         "Projects in Sacramento": "Projects in Bay Area",
-        "Explore real ADU projects built by our team — from cozy backyard rentals to two-story duplexes. Every home is designed with precision, functionality, and long-term value in mind.": "Real ADUs built by our team — from compact backyard studios to two-storey duplexes. Every one designed for its lot, its owner and its long-term value.",
+        "Explore real ADU projects built by our team — from cozy backyard rentals to two-story duplexes. Every home is designed with precision, functionality, and long-term value in mind.": "Real ADUs built by our team — from compact backyard studios to two-story duplexes. Every one designed for its lot, its owner and its long-term value.",
         "Ascolano ADU": "Roseville CA",
         "L-Shaped ADU": "Sacramento CA",
         "No more projects to load.": "",
@@ -2598,13 +2604,6 @@
         "Learn about ADU pricing, financing options, and city permit requirements in California.": "Learn what an ADU costs in the Bay Area, what financing looks like, and how permitting works in your specific city.",
         "Discover modern ADU layouts, materials, and backyard design ideas for your property.": "See modern ADU layouts, materials and backyard design ideas suited to Bay Area lots.",
         "Explore all upcoming IMKAT ADU events across California. Visit completed ADUs, meet our builders, and learn everything you need to start your own project.": "Upcoming IMKAT events across the Bay Area. Visit completed ADUs, meet our builders, and get what you need to start your own project.",
-        "746 SQFT ADU Open House": "No events found.",
-        "Rancho Cordova": "",
-        "11:00 am - 4:00 pm": "",
-        "View Details": "",
-        "Coffee and ADUs in Concord": "",
-        "Gratitude Coffee Bar": "",
-        "4:00 pm - 6:00 pm": "",
         "Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space — all without moving.": "Discover how an ADU can turn your property into an income source, a retirement plan, or a modern family space — all without leaving the Bay Area.",
         "Earn Passive Income": "Earn Rental Income",
         "Earn up to": "A one-bedroom ADU in the Bay Area rents for roughly $2,100 to $4,200 a month depending on your city",

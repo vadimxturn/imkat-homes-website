@@ -99,6 +99,57 @@
    "/cities/el-sobrante-adu-builder/"
   ]
  },
+ "/cities/alum-rock-adu-builder/": {
+  "name": "Alum Rock",
+  "county": "Santa Clara",
+  "title": "Alum Rock ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in unincorporated Alum Rock, from White Road and Mt. Hamilton Road to the foothills. Santa Clara County permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/alum-rock.webp",
+  "lat": 37.3661,
+  "lng": -121.8272,
+  "h_hero": "Alum Rock ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in unincorporated Alum Rock. One team handles the plans, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Alum Rock",
+  "trusted": "An unincorporated Alum Rock project is permitted by the County of Santa Clara under Zoning Ordinance Section 4.10.015, adopted by Ordinance NS-1200.371 on March 10, 2020, and amended by Ordinance NS-1200.383 on January 24, 2023.",
+  "h_options": "ADU options for Alum Rock houses",
+  "options_lead": "A single-family lot in unincorporated Alum Rock can take one ADU and one junior ADU of up to 500 sq. ft. The junior unit is inside the house or inside the ADU. It has its own exterior door and an efficiency kitchen or a full kitchen. The owner lives in the house or in the junior unit, unless the owner is a government agency, a land trust, or a housing organization.",
+  "h_estimate": "What an ADU costs in Alum Rock",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. Under state law, an ADU of 750 sq. ft. or less is exempt from impact fees. A larger ADU is charged in proportion to the house. A junior ADU is exempt. A new unit of more than 500 sq. ft. pays a school impact fee to the school district before the building permit. A unit of 500 sq. ft. or less does not. Alum Rock Union School District and East Side Union High School District serve most addresses. We check the district. We confirm the water supplier. A lot on a septic system is reviewed by Santa Clara County Environmental Health. Where a sewer main is available, the unit connects to that sewer. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "White Road, Mt. Hamilton Road, and the foothills",
+  "regulations": "We build in unincorporated Alum Rock, from White Road and Mt. Hamilton Road to Clayton Road and the foothills. The City of San Jose permits its own addresses, including the Alum Rock district inside the city. Alum Rock Park is inside San Jose. VTA buses run on Alum Rock Avenue and White Road. The community has no Caltrain station and no BART station. We check the county zoning district, any combining district, and whether the lot is on sewer or a septic system before design.",
+  "h_process": "How an Alum Rock ADU gets built",
+  "process": "We start with the address and confirm it is in unincorporated Santa Clara County, not inside the City of San Jose. We check the zoning district, combining districts, the bus stop, and whether the lot is on sewer or a septic system. A new unit in a design-review or scenic-roadway combining district uses a light reflectivity of 45 or less on the walls and the roof. Then we design the unit to the 1,200 sq. ft. detached cap and the 4 ft side and rear setbacks, complete engineering and the Title 24 report, and submit a building permit at 70 W. Hedding Street. A complete application is decided within 60 days. The county’s pre-approved 800 and 1,200 sq. ft. plans can shorten review outside a wildland-urban interface, a flood zone, or a geologic hazard zone. A junior ADU that shares a bathroom with the house includes the property’s legal description. The County Fire Marshal reviews fire access. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Alum Rock homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s 1,200 sq. ft. detached cap, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Alum Rock",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check whether the address is in unincorporated Alum Rock or in San Jose, then check the setbacks, sewer or septic, and send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The unit may be up to 1,200 sq. ft. and stays at least 6 ft from the house. Side and rear setbacks are 4 ft. The front setback matches the house. Height is 16 ft when the unit sits inside the setback required for the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition to the house, with its own exterior door and a common wall of at least 8 ft. When the house is 1,600 sq. ft. or less, the unit may be up to 800 sq. ft. When the house is 1,601 to 2,400 sq. ft., the unit may be up to half the house."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other legal accessory building turned into living space. A detached building that had its final inspection before January 1, 2017, may be converted or rebuilt on the same footprint, and no new setback is required. Up to 150 sq. ft. may be added for the entry if the addition does not push farther into the setback."
+   }
+  ],
+  "nearby": [
+   "/cities/east-foothills-adu-builder/",
+   "/cities/san-jose-adu-builder/",
+   "/cities/milpitas-adu-builder/",
+   "/cities/burbank-adu-builder/",
+   "/cities/santa-clara-adu-builder/",
+   "/cities/fruitdale-adu-builder/",
+   "/cities/campbell-adu-builder/",
+   "/cities/sunnyvale-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
+ },
  "/cities/angwin-adu-builder/": {
   "name": "Angwin",
   "county": "Napa",
@@ -548,6 +599,57 @@
    "/cities/san-francisco-adu-builder/",
    "/cities/pacifica-adu-builder/"
   ]
+ },
+ "/cities/burbank-adu-builder/": {
+  "name": "Burbank",
+  "county": "Santa Clara",
+  "title": "Burbank ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in unincorporated Burbank, from Bascom Avenue and West San Carlos Street to Wabash. Santa Clara County permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/burbank.webp",
+  "lat": 37.3233,
+  "lng": -121.9316,
+  "h_hero": "Burbank ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in unincorporated Burbank. One team handles the plans, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Burbank",
+  "trusted": "An unincorporated Burbank project is permitted by the County of Santa Clara under Zoning Ordinance Section 4.10.015, adopted by Ordinance NS-1200.371 on March 10, 2020, and amended by Ordinance NS-1200.383 on January 24, 2023.",
+  "h_options": "ADU options for Burbank houses",
+  "options_lead": "A single-family lot in unincorporated Burbank can take one ADU and one junior ADU of up to 500 sq. ft. The junior unit is inside the house or inside the ADU. It has its own exterior door and an efficiency kitchen or a full kitchen. The owner lives in the house or in the junior unit, unless the owner is a government agency, a land trust, or a housing organization.",
+  "h_estimate": "What an ADU costs in Burbank",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. Under state law, an ADU of 750 sq. ft. or less is exempt from impact fees. A larger ADU is charged in proportion to the house. A junior ADU is exempt. A new unit of more than 500 sq. ft. pays a school impact fee to the school district before the building permit. A unit of 500 sq. ft. or less does not. Luther Burbank School District serves kindergarten through eighth grade. Campbell Union High School District serves high school. We check the district. San Jose Water Company supplies the water. Burbank Sanitary District collects sewer inside its boundary and sends treatment to the San Jose to Santa Clara Regional Wastewater Facility. Some nearby unincorporated pockets are on West Valley Sanitation. We confirm which district serves the address. A new unit may need its own sewer lateral. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Bascom Avenue, West San Carlos Street, and Wabash",
+  "regulations": "We build in unincorporated Burbank, from Bascom Avenue and West San Carlos Street to Wabash, Scott Street, and Flagg Avenue. The City of San Jose permits its own addresses on every side of the island. Many nearby houses share ZIP 95128 with the county lots. VTA buses run on Bascom Avenue and West San Carlos Street. The island has no Caltrain station, no light rail, and no BART station. We check the county zoning district, any combining district, and whether the lot is on the Burbank Sanitary District or West Valley Sanitation before design.",
+  "h_process": "How a Burbank ADU gets built",
+  "process": "We start with the address and confirm it is in unincorporated Santa Clara County, not inside the City of San Jose. We check the zoning district, combining districts, the bus stop, and whether the lot is on the Burbank Sanitary District or West Valley Sanitation. A new unit in a design-review or scenic-roadway combining district uses a light reflectivity of 45 or less on the walls and the roof. Then we design the unit to the 1,200 sq. ft. detached cap and the 4 ft side and rear setbacks, complete engineering and the Title 24 report, and submit a building permit at 70 W. Hedding Street. A complete application is decided within 60 days. The county’s pre-approved 800 and 1,200 sq. ft. plans can shorten review outside a wildland-urban interface, a flood zone, or a geologic hazard zone. A junior ADU that shares a bathroom with the house includes the property’s legal description. The County Fire Marshal reviews fire access. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Burbank homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s 1,200 sq. ft. detached cap, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Burbank",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check whether the address is in unincorporated Burbank or in San Jose, then check the setbacks, water, and sewer, and send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The unit may be up to 1,200 sq. ft. and stays at least 6 ft from the house. Side and rear setbacks are 4 ft. The front setback matches the house. Height is 16 ft when the unit sits inside the setback required for the house. When it meets those house setbacks, it may use the height allowed for the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition to the house, with its own exterior door and a common wall of at least 8 ft. When the house is 1,600 sq. ft. or less, the unit may be up to 800 sq. ft. When the house is 1,601 to 2,400 sq. ft., the unit may be up to half the house."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other legal accessory building turned into living space. A detached building that had its final inspection before January 1, 2017, may be converted or rebuilt on the same footprint, and no new setback is required."
+   }
+  ],
+  "nearby": [
+   "/cities/fruitdale-adu-builder/",
+   "/cities/santa-clara-adu-builder/",
+   "/cities/san-jose-adu-builder/",
+   "/cities/campbell-adu-builder/",
+   "/cities/cupertino-adu-builder/",
+   "/cities/alum-rock-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/sunnyvale-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
  },
  "/cities/burlingame-adu-builder/": {
   "name": "Burlingame",
@@ -1249,6 +1351,57 @@
    "/cities/fetters-hot-springs-agua-caliente-adu-builder/"
   ]
  },
+ "/cities/diablo-adu-builder/": {
+  "name": "Diablo",
+  "county": "Contra Costa",
+  "title": "Diablo ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in Diablo, from Calle Arroyo and Alameda Diablo to Caballo Ranchero. Contra Costa County permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/diablo.webp",
+  "lat": 37.8349,
+  "lng": -121.958,
+  "h_hero": "Diablo ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in unincorporated Diablo. One team handles the plans, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Diablo",
+  "trusted": "A Diablo project outside the town limits is permitted by Contra Costa County under Ordinance Code Chapter 82-24, as rewritten by Ordinance 2025-07. The county’s Department of Conservation and Development approves the planning application, and the county issues the building permit. The Diablo Community Services District maintains the roads. It does not issue the building permit. A unit that meets the standards is approved ministerially, with no public hearing, within 60 days of a complete application.",
+  "h_options": "ADU options for Diablo houses",
+  "options_lead": "A single-family lot in Diablo can take one junior ADU of up to 500 sq. ft. inside the house, and one ADU converted from existing space. A new detached ADU of 800 sq. ft. or less, with 4 ft side and rear setbacks, can be combined with the junior ADU. A new detached ADU by itself may be up to 1,000 sq. ft., or 1,200 sq. ft. on a lot of 12,000 sq. ft. or more. A lot in an agricultural district may take a detached unit of up to 1,200 sq. ft. A Williamson Act contract can prohibit the unit.",
+  "h_estimate": "What an ADU costs in Diablo",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more, and a 1,200 sq. ft. unit costs more than a 1,000 sq. ft. unit. Park impact fees and school district fees apply when the ADU is 750 sq. ft. or larger. An ADU smaller than 750 sq. ft. is not charged those fees. At 750 sq. ft. or larger, the fee is charged in proportion to the main house. San Ramon Valley Unified School District fees are part of that review. EBMUD water charges are separate. Where the lot is on sewer, Central Contra Costa Sanitary District connection charges are separate. A lot on septic needs Environmental Health approval before the unit is established. Diablo sits at the base of Mount Diablo. A lot in a fire hazard severity zone may need the wildfire building standards. That does not bar the ADU. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Calle Arroyo, Alameda Diablo, and Caballo Ranchero",
+  "regulations": "We build in unincorporated Diablo: Calle Arroyo, Alameda Diablo, Caballo Ranchero, Avenida Nueva, and the lots by the Diablo Country Club. The Town of Danville, to the west, permits an address inside the town. Alamo and Blackhawk are unincorporated, so the county permits those addresses too. Mount Diablo State Park is to the east. The Diablo post office uses 94528. A mailing label that says Danville can still be a county lot. Diablo has no BART station. We check the parcel before design.",
+  "h_process": "How a Diablo ADU gets built",
+  "process": "We start with the address: unincorporated Diablo, the Town of Danville, unincorporated Alamo, or unincorporated Blackhawk. We check the zoning district, the lot size, whether the unit is new or a conversion, sewer or septic, and any Williamson Act contract. Then we design the unit, complete engineering and the Title 24 report, and submit it to Contra Costa County. Planning approval comes first. The county then issues the building permit. A complete application that meets the standards is decided within 60 days. The county application includes a written legal description of the lot. A junior ADU that shares a bathroom with the house includes that legal description, and every junior ADU needs a deed restriction before the permit. Work in a Diablo Community Services District road is separate from that permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Diablo homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s size cap, files it with Contra Costa County, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Diablo",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check the zoning district, the lot size, sewer or septic, and whether the address is in unincorporated Diablo or the Town of Danville, then send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home in the rear yard with its own kitchen and bath. A new detached ADU of 800 sq. ft. or less, with 4 ft side and rear setbacks, is approved without the county’s other development standards. A larger detached ADU may be up to 1,000 sq. ft. On a lot of 12,000 sq. ft. or more, it may be up to 1,200 sq. ft. Side and rear setbacks are 4 ft. In the R-20 and R-40 districts the front setback is 25 ft, and 20 ft on the other frontage of a corner lot."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition that shares a wall with the main house, with its own entrance. A new attached ADU may be up to half the living area of the house. The cap is 1,000 sq. ft., or 1,200 sq. ft. on a lot of 12,000 sq. ft. or more. The half-house rule cannot hold the unit under 850 sq. ft. when it has one bedroom, or under 1,000 sq. ft. when it has more than one bedroom. Side and rear setbacks are 4 ft. In the R-20 and R-40 districts the front setback is 25 ft. If the unit sits in a required yard, height is 25 ft or the district limit, whichever is lower, and not more than two stories."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other permitted structure turned into living space. A conversion that stays inside the existing shell has no size cap and no new setback, and it may add up to 150 sq. ft. for the entry. Anything beyond that 150 sq. ft. follows the attached or detached standards. No replacement parking is required."
+   }
+  ],
+  "nearby": [
+   "/cities/danville-adu-builder/",
+   "/cities/blackhawk-adu-builder/",
+   "/cities/alamo-adu-builder/",
+   "/cities/san-ramon-adu-builder/",
+   "/cities/saranap-adu-builder/",
+   "/cities/clayton-adu-builder/",
+   "/cities/walnut-creek-adu-builder/",
+   "/cities/moraga-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
+ },
  "/cities/diamond-springs-adu-builder/": {
   "name": "Diamond Springs",
   "county": "El Dorado",
@@ -1298,6 +1451,57 @@
    "/cities/pollock-pines-adu-builder/",
    "/cities/georgetown-adu-builder/"
   ]
+ },
+ "/cities/east-foothills-adu-builder/": {
+  "name": "East Foothills",
+  "county": "Santa Clara",
+  "title": "East Foothills ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in unincorporated East Foothills, from Alum Rock Avenue and McKee Road to Mount Hamilton Road. Santa Clara County permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/east-foothills.webp",
+  "lat": 37.3813,
+  "lng": -121.8141,
+  "h_hero": "East Foothills ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in unincorporated East Foothills. One team handles the plans, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for East Foothills",
+  "trusted": "An unincorporated East Foothills project is permitted by the County of Santa Clara under Zoning Ordinance Section 4.10.015, adopted by Ordinance NS-1200.371 on March 10, 2020, and amended by Ordinance NS-1200.383 on January 24, 2023.",
+  "h_options": "ADU options for East Foothills houses",
+  "options_lead": "A single-family lot in unincorporated East Foothills can take one ADU and one junior ADU of up to 500 sq. ft. The junior unit is inside the house or inside the ADU. It has its own exterior door and an efficiency kitchen or a full kitchen. The owner lives in the house or in the junior unit, unless the owner is a government agency, a land trust, or a housing organization.",
+  "h_estimate": "What an ADU costs in East Foothills",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. Under state law, an ADU of 750 sq. ft. or less is exempt from impact fees. A larger ADU is charged in proportion to the house. A junior ADU is exempt. A new unit of more than 500 sq. ft. pays a school impact fee to the school district before the building permit. A unit of 500 sq. ft. or less does not. Most addresses are in the Alum Rock Union Elementary School District. A smaller portion is in the Berryessa Union Elementary School District. East Side Union High School District serves the community. We check the district. We confirm the water supplier. A lot on a septic system is reviewed by Santa Clara County Environmental Health. Where a sewer main is available, the unit connects to that sewer. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Alum Rock Avenue, McKee Road, and Mount Hamilton Road",
+  "regulations": "We build in unincorporated East Foothills, from Alum Rock Avenue and McKee Road to East Hills Drive, Miguelita Road, and Mount Hamilton Road. The City of San Jose permits its own addresses along the west side of the community. Many nearby houses share ZIP 95127. Unincorporated Alum Rock is the neighboring community to the south. Alum Rock Park is inside San Jose. VTA buses run on Alum Rock Avenue and McKee Road. The community has no Caltrain station and no BART station. We check the county zoning district, any combining district, and whether the lot is on sewer or a septic system before design. Many hillside lots sit in a wildland-urban interface.",
+  "h_process": "How an East Foothills ADU gets built",
+  "process": "We start with the address and confirm it is in unincorporated Santa Clara County, not inside the City of San Jose. We check the zoning district, combining districts, the bus stop, and whether the lot is on sewer or a septic system. A new unit in a design-review or scenic-roadway combining district uses a light reflectivity of 45 or less on the walls and the roof. Then we design the unit to the 1,200 sq. ft. detached cap and the 4 ft side and rear setbacks, complete engineering and the Title 24 report, and submit a building permit at 70 W. Hedding Street. A complete application is decided within 60 days. The county’s pre-approved 800 and 1,200 sq. ft. plans can shorten review outside a wildland-urban interface, a flood zone, or a geologic hazard zone. Many hillside lots are in one of those zones, so we check before we rely on the expedited path. A junior ADU that shares a bathroom with the house includes the property’s legal description. The County Fire Marshal reviews fire access. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why East Foothills homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s 1,200 sq. ft. detached cap, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in East Foothills",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check whether the address is in unincorporated East Foothills or in San Jose, then check the setbacks, sewer or septic, and send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The unit may be up to 1,200 sq. ft. and stays at least 6 ft from the house. Side and rear setbacks are 4 ft. The front setback matches the house. Height is 16 ft when the unit sits inside the setback required for the house. When it meets those house setbacks, it may use the height allowed for the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition to the house, with its own exterior door and a common wall of at least 8 ft. When the house is 1,600 sq. ft. or less, the unit may be up to 800 sq. ft. When the house is 1,601 to 2,400 sq. ft., the unit may be up to half the house."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other legal accessory building turned into living space. A detached building that had its final inspection before January 1, 2017, may be converted or rebuilt on the same footprint, and no new setback is required."
+   }
+  ],
+  "nearby": [
+   "/cities/alum-rock-adu-builder/",
+   "/cities/san-jose-adu-builder/",
+   "/cities/milpitas-adu-builder/",
+   "/cities/burbank-adu-builder/",
+   "/cities/santa-clara-adu-builder/",
+   "/cities/fruitdale-adu-builder/",
+   "/cities/campbell-adu-builder/",
+   "/cities/sunnyvale-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
  },
  "/cities/east-palo-alto-adu-builder/": {
   "name": "East Palo Alto",
@@ -2198,6 +2402,57 @@
    "/cities/sacramento-adu-builder/",
    "/cities/vineyard-adu-builder/"
   ]
+ },
+ "/cities/fruitdale-adu-builder/": {
+  "name": "Fruitdale",
+  "county": "Santa Clara",
+  "title": "Fruitdale ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in unincorporated Fruitdale, from Fruitdale Avenue and Southwest Expressway to South Bascom. Santa Clara County permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/fruitdale.webp",
+  "lat": 37.3112,
+  "lng": -121.9358,
+  "h_hero": "Fruitdale ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in unincorporated Fruitdale. One team handles the plans, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Fruitdale",
+  "trusted": "An unincorporated Fruitdale project is permitted by the County of Santa Clara under Zoning Ordinance Section 4.10.015, adopted by Ordinance NS-1200.371 on March 10, 2020, and amended by Ordinance NS-1200.383 on January 24, 2023.",
+  "h_options": "ADU options for Fruitdale houses",
+  "options_lead": "A single-family lot in unincorporated Fruitdale can take one ADU and one junior ADU of up to 500 sq. ft. The junior unit is inside the house or inside the ADU. It has its own exterior door and an efficiency kitchen or a full kitchen. The owner lives in the house or in the junior unit, unless the owner is a government agency, a land trust, or a housing organization.",
+  "h_estimate": "What an ADU costs in Fruitdale",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. Under state law, an ADU of 750 sq. ft. or less is exempt from impact fees. A larger ADU is charged in proportion to the house. A junior ADU is exempt. A new unit of more than 500 sq. ft. pays a school impact fee to the school district before the building permit. A unit of 500 sq. ft. or less does not. The address may fall in San Jose Unified, Campbell Union, Luther Burbank, or Campbell Union High. We check the district. San Jose Water Company supplies water in this area. We confirm the supplier and the sewer district for the address. A new unit may need its own sewer lateral. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Fruitdale Avenue, Southwest Expressway, and South Bascom",
+  "regulations": "We build in the unincorporated Fruitdale pocket, along Fruitdale Avenue, Southwest Expressway, and South Bascom Avenue. The City of San Jose borders the pocket on the north, west, and east and permits the Fruitdale district inside the city. San Jose City College and Santa Clara Valley Medical Center are inside the city. The City of Campbell borders the pocket on the south. Many nearby houses share ZIP 95128, including unincorporated Burbank to the north. VTA light rail stops at Fruitdale station. Buses run on Fruitdale Avenue. The pocket has no Caltrain station and no BART station. We check the county zoning district and the sewer district before design.",
+  "h_process": "How a Fruitdale ADU gets built",
+  "process": "We start with the address and confirm it is in unincorporated Santa Clara County, not inside the City of San Jose and not inside the City of Campbell. We check the zoning district, combining districts, the bus stop or light rail station, and the sewer district. A new unit in a design-review or scenic-roadway combining district uses a light reflectivity of 45 or less on the walls and the roof. Then we design the unit to the 1,200 sq. ft. detached cap and the 4 ft side and rear setbacks, complete engineering and the Title 24 report, and submit a building permit at 70 W. Hedding Street. A complete application is decided within 60 days. The county’s pre-approved 800 and 1,200 sq. ft. plans can shorten review outside a wildland-urban interface, a flood zone, or a geologic hazard zone. A junior ADU that shares a bathroom with the house includes the property’s legal description. The County Fire Marshal reviews fire access. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Fruitdale homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s 1,200 sq. ft. detached cap, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Fruitdale",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check whether the address is in unincorporated Fruitdale, in San Jose, or in Campbell, then check the setbacks, water, and sewer, and send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The unit may be up to 1,200 sq. ft. and stays at least 6 ft from the house. Side and rear setbacks are 4 ft. The front setback matches the house. Height is 16 ft when the unit sits inside the setback required for the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition to the house, with its own exterior door and a common wall of at least 8 ft. When the house is 1,600 sq. ft. or less, the unit may be up to 800 sq. ft. When the house is 1,601 to 2,400 sq. ft., the unit may be up to half the house."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other legal accessory building turned into living space. A detached building that had its final inspection before January 1, 2017, may be converted or rebuilt on the same footprint, and no new setback is required."
+   }
+  ],
+  "nearby": [
+   "/cities/burbank-adu-builder/",
+   "/cities/campbell-adu-builder/",
+   "/cities/santa-clara-adu-builder/",
+   "/cities/san-jose-adu-builder/",
+   "/cities/cupertino-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/monte-sereno-adu-builder/",
+   "/cities/los-gatos-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
  },
  "/cities/georgetown-adu-builder/": {
   "name": "Georgetown",
@@ -3149,6 +3404,57 @@
    "/cities/tam-valley-adu-builder/"
   ]
  },
+ "/cities/lexington-hills-adu-builder/": {
+  "name": "Lexington Hills",
+  "county": "Santa Clara",
+  "title": "Lexington Hills ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in unincorporated Lexington Hills, from Old Santa Cruz Highway and Summit Road to Aldercroft Heights. Santa Clara County permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/lexington-hills.webp",
+  "lat": 37.1633,
+  "lng": -121.9733,
+  "h_hero": "Lexington Hills ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in unincorporated Lexington Hills. One team handles the plans, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Lexington Hills",
+  "trusted": "An unincorporated Lexington Hills project is permitted by the County of Santa Clara under Zoning Ordinance Section 4.10.015, adopted by Ordinance NS-1200.371 on March 10, 2020, and amended by Ordinance NS-1200.383 on January 24, 2023.",
+  "h_options": "ADU options for Lexington Hills houses",
+  "options_lead": "A single-family lot in unincorporated Lexington Hills can take one ADU and one junior ADU of up to 500 sq. ft. The junior unit is inside the house or inside the ADU. It has its own exterior door and an efficiency kitchen or a full kitchen. The owner lives in the house or in the junior unit, unless the owner is a government agency, a land trust, or a housing organization.",
+  "h_estimate": "What an ADU costs in Lexington Hills",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. Under state law, an ADU of 750 sq. ft. or less is exempt from impact fees. A larger ADU is charged in proportion to the house. A junior ADU is exempt. A new unit of more than 500 sq. ft. pays a school impact fee to the school district before the building permit. A unit of 500 sq. ft. or less does not. Most addresses are in the Los Gatos Union Elementary School District. A portion is in the Loma Prieta Joint Union Elementary School District. Los Gatos-Saratoga Joint Union High School District serves high school. We check the district. Water comes from a private well, a spring, a mutual water system, or the Montevina pipeline supplied by San Jose Water. We confirm the source. A lot on a septic system is reviewed by Santa Clara County Environmental Health, including a septic review for the new unit. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Old Santa Cruz Highway, Summit Road, and Aldercroft Heights",
+  "regulations": "We build in unincorporated Lexington Hills, from Old Santa Cruz Highway and Summit Road to Aldercroft Heights, Redwood Estates, Holy City, and Chemeketa Park. The Town of Los Gatos permits its own addresses to the north. Santa Cruz County permits addresses south of the county line. Many houses use a Los Gatos mailing address and ZIP 95033. Lexington Reservoir County Park is a county park. The community has no Caltrain station, no light rail, and no BART station. We check the county zoning district, any combining district, the water source, and the septic system before design. These lots sit in a wildland-urban interface.",
+  "h_process": "How a Lexington Hills ADU gets built",
+  "process": "We start with the address and confirm it is in unincorporated Santa Clara County, not inside the Town of Los Gatos and not in Santa Cruz County. We check the zoning district, combining districts, the water source, and the septic system. A new unit in a design-review or scenic-roadway combining district uses a light reflectivity of 45 or less on the walls and the roof. Then we design the unit to the 1,200 sq. ft. detached cap and the 4 ft side and rear setbacks, complete engineering and the Title 24 report, and submit a building permit at 70 W. Hedding Street. A complete application is decided within 60 days. The county’s pre-approved 800 and 1,200 sq. ft. plans do not get expedited review in a wildland-urban interface, a flood zone, or a geologic hazard zone. Lexington Hills lots are in the wildland-urban interface, so we do not rely on that expedited path. A junior ADU that shares a bathroom with the house includes the property’s legal description. The County Fire Marshal reviews fire access. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Lexington Hills homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s 1,200 sq. ft. detached cap, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Lexington Hills",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check whether the address is in unincorporated Lexington Hills, in Los Gatos, or in Santa Cruz County, then check the setbacks, water, and septic, and send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The unit may be up to 1,200 sq. ft. and stays at least 6 ft from the house. Side and rear setbacks are 4 ft. The front setback matches the house. Height is 16 ft when the unit sits inside the setback required for the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition to the house, with its own exterior door and a common wall of at least 8 ft. When the house is 1,600 sq. ft. or less, the unit may be up to 800 sq. ft. When the house is 1,601 to 2,400 sq. ft., the unit may be up to half the house."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other legal accessory building turned into living space. A detached building that had its final inspection before January 1, 2017, may be converted or rebuilt on the same footprint, and no new setback is required."
+   }
+  ],
+  "nearby": [
+   "/cities/los-gatos-adu-builder/",
+   "/cities/monte-sereno-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/scotts-valley-adu-builder/",
+   "/cities/campbell-adu-builder/",
+   "/cities/fruitdale-adu-builder/",
+   "/cities/burbank-adu-builder/",
+   "/cities/cupertino-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
+ },
  "/cities/linda-adu-builder/": {
   "name": "Linda",
   "county": "Yuba",
@@ -3248,6 +3554,57 @@
    "/cities/wheatland-adu-builder/",
    "/cities/rio-oso-adu-builder/"
   ]
+ },
+ "/cities/los-altos-hills-adu-builder/": {
+  "name": "Los Altos Hills",
+  "county": "Santa Clara",
+  "title": "Los Altos Hills ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in Los Altos Hills, from Fremont Road to the west hills and Magdalena. Town of Los Altos Hills permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/los-altos-hills.webp",
+  "lat": 37.3797,
+  "lng": -122.1375,
+  "h_hero": "Los Altos Hills ADU Builder for Hillside Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in the Town of Los Altos Hills. One team handles the plans, the town submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Los Altos Hills",
+  "trusted": "A Los Altos Hills project is permitted by the Town of Los Altos Hills under Municipal Code Section 10-1.1401 and the sections that follow, as amended by Ordinance 612 on July 20, 2024. The town issues the building permit. A complete application is approved ministerially, with no public hearing, within 60 days. A lot can take one ADU and one junior ADU if water and sewer or septic service are adequate. A new detached unit is one story and 16 ft tall.",
+  "h_options": "ADU options for Los Altos Hills houses",
+  "options_lead": "A lot in Los Altos Hills can take one ADU and one junior ADU of up to 500 sq. ft. inside the existing house. The junior unit has its own exterior door and an efficiency kitchen. A junior ADU that shares a bathroom with the house includes the property’s legal description and needs an interior door into the house. The owner lives in the house or in the junior unit.",
+  "h_estimate": "What an ADU costs in Los Altos Hills",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more, and a septic upgrade costs more. An ADU under 750 sq. ft. is not charged impact fees. At 750 sq. ft. or larger, those fees apply in proportion to the house. Purissima Hills Water District supplies most of the town. California Water Service supplies some addresses. We check which one. Most hillside lots are on septic. Santa Clara County Environmental Health has to confirm the system can serve the unit before the building permit. Town sewer, where it exists, is a separate charge. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Fremont Road, the west hills, and Magdalena",
+  "regulations": "We build inside the Town of Los Altos Hills, from Fremont Road to the west hills and Magdalena. The City of Los Altos, the City of Palo Alto, and the City of Cupertino permit their own addresses. The town has no Caltrain station and no BART station. We check the slope, the septic system, and the walking distance to a bus stop before design.",
+  "h_process": "How a Los Altos Hills ADU gets built",
+  "process": "We start with the address and confirm it is inside the Town of Los Altos Hills, not Los Altos, Palo Alto, or Cupertino. We check the slope, easements, creek setback, seismic zone, heritage oaks, and whether the lot is on septic or town sewer. Then we design the unit to the 16 ft height and the 40 ft front setback, complete engineering and the Title 24 report, and submit a building permit to the town. A unit outside those hazard areas is decided within 60 days, with no public hearing. A junior ADU that shares a bathroom with the house includes the property’s legal description. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Los Altos Hills homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the town’s size cap and hillside rules, files it with the town, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Los Altos Hills",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check the slope, the septic system, the setbacks, and whether the address is in Los Altos Hills or Los Altos, then send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. A studio or one bedroom may be up to 850 sq. ft. A unit with more than one bedroom may be up to 1,000 sq. ft. Height is one story and 16 ft. Within a half-mile walk of a major transit stop or a high-quality transit corridor, height is 18 ft, or 20 ft when the roof pitch matches the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition that reads as part of the house, with its own entrance. It may be up to 1,000 sq. ft. or half the living area of the house, whichever is less. At least 800 sq. ft. is allowed when half the house is smaller than that."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other permitted structure turned into living space. A conversion of existing floor area has no size cap, and a new unit built in the same place and to the same size is treated as a conversion."
+   }
+  ],
+  "nearby": [
+   "/cities/los-altos-adu-builder/",
+   "/cities/mountain-view-adu-builder/",
+   "/cities/stanford-adu-builder/",
+   "/cities/ladera-adu-builder/",
+   "/cities/palo-alto-adu-builder/",
+   "/cities/portola-valley-adu-builder/",
+   "/cities/sunnyvale-adu-builder/",
+   "/cities/east-palo-alto-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
  },
  "/cities/marin-city-adu-builder/": {
   "name": "Marin City",
@@ -3548,6 +3905,57 @@
    "/cities/hillsborough-adu-builder/",
    "/cities/burlingame-adu-builder/"
   ]
+ },
+ "/cities/monte-sereno-adu-builder/": {
+  "name": "Monte Sereno",
+  "county": "Santa Clara",
+  "title": "Monte Sereno ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in Monte Sereno, from Daves Avenue and Winchester Boulevard to Quito Road and Saratoga-Los Gatos Road. City of Monte Sereno permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/monte-sereno.webp",
+  "lat": 37.2363,
+  "lng": -121.9925,
+  "h_hero": "Monte Sereno ADU Builder for City Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in the City of Monte Sereno. One team handles the plans, the city submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Monte Sereno",
+  "trusted": "A Monte Sereno project is permitted by the City of Monte Sereno under Municipal Code Section 10.06.140, as amended by Ordinance NS-239 on November 7, 2023. The code edition current through October 4, 2026 is the rule set. The city issues the building permit. The Building Official and the Planning Director review a complete application ministerially, with no public hearing, and the decision is final. State law requires that decision within 60 days.",
+  "h_options": "ADU options for Monte Sereno houses",
+  "options_lead": "A single-family lot in Monte Sereno can take one ADU and one junior ADU of up to 500 sq. ft. inside the existing or proposed house, including an attached garage. The junior unit has its own exterior door and an efficiency kitchen. It cannot be a separate building. The owner lives on the property. If the junior unit is rented, the owner lives in the house. The owner records a deed restriction with the County Recorder and files a copy with the city.",
+  "h_estimate": "What an ADU costs in Monte Sereno",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. An ADU under 750 sq. ft., and every junior ADU, is exempt from impact fees. At 750 sq. ft. or larger, those fees apply in proportion to the house. The city waives its planning fee when the owner records a deed restriction, before the certificate of occupancy, to rent the unit for at least ten years to a low-income or very-low-income household. San Jose Water supplies the city. West Valley Sanitation District serves the sewer. The unit is allowed only on a lot that is already connected to that sewer. Most addresses are in the Los Gatos Union School District or the Saratoga Union School District, and in the Los Gatos-Saratoga Joint Union High School District. A few addresses near the north end are in a Campbell district. We check the district. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Daves Avenue, Winchester Boulevard, Quito Road, and Saratoga-Los Gatos Road",
+  "regulations": "We build inside the City of Monte Sereno, from Daves Avenue and Winchester Boulevard to Quito Road and Saratoga-Los Gatos Road. The Town of Los Gatos, the City of Saratoga, and the City of Campbell permit their own addresses. Unincorporated pockets are permitted by Santa Clara County. Monte Sereno has no Caltrain station and no BART station. VTA buses run on Saratoga-Los Gatos Road. We check the zoning district, the sewer connection, and the walking distance to a bus stop before design.",
+  "h_process": "How a Monte Sereno ADU gets built",
+  "process": "We start with the address and confirm it is inside the City of Monte Sereno, not Los Gatos, Saratoga, Campbell, or unincorporated Santa Clara County. We check the zoning district, the lot size, the coverage limit, and the sewer connection. Then we design the unit to the 16 ft height and the 4 ft side and rear setbacks, complete engineering and the Title 24 report, and submit a building permit to the city at 18041 Saratoga-Los Gatos Road. A complete application is decided within 60 days, with no public hearing. A junior ADU needs the recorded deed restriction, with a copy filed with the city. A junior ADU that shares a bathroom with the house includes the property’s legal description. The city does not issue the ADU’s certificate of occupancy until the house has one. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Monte Sereno homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the district size cap, files it with the city, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in Monte Sereno",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check the zoning district, the sewer connection, the setbacks, and whether the address is in Monte Sereno or Los Gatos, then send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. In the R-1-44 district it may be up to 1,200 sq. ft. In the R-1-8 and R-1-20 districts a unit with more than one bedroom may be up to 1,000 sq. ft., and a studio or one bedroom may be up to 850 sq. ft. Height is 16 ft. Within a half-mile walk of a major transit stop or a high-quality transit corridor, height is 18 ft, plus 2 ft when the roof pitch matches the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition that reads as part of the house, with its own entrance. A unit with one bedroom may be up to half the living area of the house, and not more than 850 sq. ft. At least 800 sq. ft. is allowed when half the house is smaller than that."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other permitted structure turned into living space. A conversion keeps the setbacks of the existing building when those setbacks are enough for fire safety. Up to 150 sq. ft. may be added for the entry."
+   }
+  ],
+  "nearby": [
+   "/cities/los-gatos-adu-builder/",
+   "/cities/saratoga/",
+   "/cities/campbell-adu-builder/",
+   "/cities/lexington-hills-adu-builder/",
+   "/cities/fruitdale-adu-builder/",
+   "/cities/cupertino-adu-builder/",
+   "/cities/burbank-adu-builder/",
+   "/cities/santa-clara-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
  },
  "/cities/moraga-adu-builder/": {
   "name": "Moraga",
@@ -5299,6 +5707,57 @@
    "/cities/alameda-adu-builder/"
   ]
  },
+ "/cities/san-martin-adu-builder/": {
+  "name": "San Martin",
+  "county": "Santa Clara",
+  "title": "San Martin ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs in unincorporated San Martin, from Monterey Road and Llagas Avenue to Murphy Avenue. Santa Clara County permits and construction. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/san-martin.webp",
+  "lat": 37.0849,
+  "lng": -121.6102,
+  "h_hero": "San Martin ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs in unincorporated San Martin. One team handles the plans, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for San Martin",
+  "trusted": "An unincorporated San Martin project is permitted by the County of Santa Clara under Zoning Ordinance Section 4.10.015, adopted by Ordinance NS-1200.371 on March 10, 2020, and amended by Ordinance NS-1200.383 on January 24, 2023.",
+  "h_options": "ADU options for San Martin houses",
+  "options_lead": "A single-family lot in unincorporated San Martin can take one ADU and one junior ADU of up to 500 sq. ft. The junior unit is inside the house or inside the ADU. It has its own exterior door and an efficiency kitchen or a full kitchen. The owner lives in the house or in the junior unit, unless the owner is a government agency, a land trust, or a housing organization.",
+  "h_estimate": "What an ADU costs in San Martin",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. Under state law, an ADU of 750 sq. ft. or less is exempt from impact fees. A larger ADU is charged in proportion to the house. A junior ADU is exempt. A new unit of more than 500 sq. ft. pays a school impact fee to the school district before the building permit. A unit of 500 sq. ft. or less does not. Morgan Hill Unified School District serves San Martin. We check the school. Some addresses are on the San Martin County Water District or West San Martin Water. Many lots use a private well. We confirm the source. A lot on a septic system is reviewed by Santa Clara County Environmental Health, including a septic review for the new unit. You get a written estimate after we see the lot. Financing is available through RenoFi.",
+  "h_rules": "Monterey Road, Llagas Avenue, and Murphy Avenue",
+  "regulations": "We build in unincorporated San Martin, from Monterey Road and Llagas Avenue to Murphy Avenue and the valley floor between the Santa Cruz Mountains and the Diablo Range. The City of Morgan Hill permits its own addresses to the north. The City of Gilroy permits its own addresses to the south. Many nearby houses share a Morgan Hill or Gilroy mailing address. The San Martin ZIP is 95046. Caltrain stops at the San Martin station on Monterey Road, with peak-hour South County Connector trains. VTA buses connect at that station. The community has no light rail and no BART station. South County Airport is in San Martin. We check the county zoning district, any combining district, the distance to the station, the water source, and the septic system before design.",
+  "h_process": "How a San Martin ADU gets built",
+  "process": "We start with the address and confirm it is in unincorporated Santa Clara County, not inside the City of Morgan Hill and not inside the City of Gilroy. We check the zoning district, combining districts, the distance to the Caltrain station, whether the lot is near South County Airport, the water source, and the septic system. A new unit in a design-review or scenic-roadway combining district uses a light reflectivity of 45 or less on the walls and the roof. Then we design the unit to the 1,200 sq. ft. detached cap and the 4 ft side and rear setbacks, complete engineering and the Title 24 report, and submit a building permit at 70 W. Hedding Street. A complete application is decided within 60 days. The county’s pre-approved 800 and 1,200 sq. ft. plans can shorten review outside a wildland-urban interface, a flood zone, or a geologic hazard zone. A junior ADU that shares a bathroom with the house includes the property’s legal description. The County Fire Marshal reviews fire access. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why San Martin homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s 1,200 sq. ft. detached cap, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate in San Martin",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check whether the address is in unincorporated San Martin, in Morgan Hill, or in Gilroy, then check the setbacks, water, and septic, and send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The unit may be up to 1,200 sq. ft. and stays at least 6 ft from the house. Side and rear setbacks are 4 ft. The front setback matches the house. Height is 16 ft when the unit sits inside the setback required for the house."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition to the house, with its own exterior door and a common wall of at least 8 ft. When the house is 1,600 sq. ft. or less, the unit may be up to 800 sq. ft. When the house is 1,601 to 2,400 sq. ft., the unit may be up to half the house."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other legal accessory building turned into living space. A detached building that had its final inspection before January 1, 2017, may be converted or rebuilt on the same footprint, and no new setback is required. Up to 150 sq. ft. may be added for the entry if the addition does not push farther into the setback."
+   }
+  ],
+  "nearby": [
+   "/cities/morgan-hill-adu-builder/",
+   "/cities/gilroy-adu-builder/",
+   "/cities/watsonville-adu-builder/",
+   "/cities/capitola-adu-builder/",
+   "/cities/lexington-hills-adu-builder/",
+   "/cities/los-gatos-adu-builder/",
+   "/cities/scotts-valley-adu-builder/",
+   "/cities/alum-rock-adu-builder/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
+ },
  "/cities/san-pablo-adu-builder/": {
   "name": "San Pablo",
   "county": "Contra Costa",
@@ -5649,6 +6108,57 @@
    "/cities/fetters-hot-springs-agua-caliente-adu-builder/"
   ]
  },
+ "/cities/stanford-adu-builder/": {
+  "name": "Stanford",
+  "county": "Santa Clara",
+  "title": "Stanford ADU Builder | IMKAT Homes",
+  "description": "IMKAT designs, permits, and builds ADUs on unincorporated Stanford ground leases, from Lower San Juan and Upper San Juan to Campus Drive.",
+  "hero": "/wp/img/cities/stanford.webp",
+  "lat": 37.4241,
+  "lng": -122.1661,
+  "h_hero": "Stanford ADU Builder for County Lots",
+  "intro": "IMKAT designs, permits, and builds ADUs on unincorporated Stanford ground leases. One team handles the plans, the Stanford review, the county submittal, and the construction. Call (916) 702-7802 for a free estimate.",
+  "h_trusted": "ADU design and construction for Stanford",
+  "trusted": "An unincorporated Stanford ground lease is permitted by the County of Santa Clara under Zoning Ordinance Section 4.10.015, adopted by Ordinance NS-1200.371 on March 10, 2020, and amended by Ordinance NS-1200.383 on January 24, 2023.",
+  "h_options": "ADU options for Stanford houses",
+  "options_lead": "A single-family ground lease in unincorporated Stanford can take one ADU and one junior ADU of up to 500 sq. ft. The junior unit converts existing space inside the house. It has its own exterior door and an efficiency kitchen or a full kitchen. The owner lives in the house or in the junior unit, unless the owner is a government agency, a land trust, or a housing organization.",
+  "h_estimate": "What an ADU costs at Stanford",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion of an existing building is usually the lower end. A new detached home costs more. Under state law, an ADU of 750 sq. ft. or less is exempt from impact fees. A larger ADU is charged in proportion to the house. A junior ADU is exempt. A new unit of more than 500 sq. ft. pays a school impact fee to the school district before the building permit. A unit of 500 sq. ft. or less does not. Palo Alto Unified School District serves most Stanford addresses. We check the district. We confirm whether the house is on Stanford utilities or another supplier. You get a written estimate after we see the lot and the lease. Financing is available through RenoFi.",
+  "h_rules": "Lower San Juan, Upper San Juan, and Campus Drive",
+  "regulations": "We build on unincorporated Stanford ground leases in Lower San Juan, Upper San Juan, Frenchman Hill, Pine Hill, the Hill Site, and Ryan Court. Lower San Juan uses a 25 ft front and rear setback and a 5 ft side setback. Upper San Juan uses 30 ft in front and rear and 10 ft on the side, and lot coverage there is 20 percent. A lot on Junipero Serra Boulevard has a 100 ft scenic-road setback. A lot on Campus Drive stays 50 ft from the face of the curb. Peter Coutts and Pearce Mitchell also follow their own recorded rules. The City of Palo Alto permits Stanford land inside the city. Menlo Park and San Mateo County permit Stanford land on their side of the line. Many houses use a Palo Alto mailing address and ZIP 94305. Stanford’s Marguerite shuttle serves the campus. Caltrain stops in Palo Alto. The campus has no BART station. We check the lease, the neighborhood setback, and the utility before design.",
+  "h_process": "How a Stanford ADU gets built",
+  "process": "We start with the address and confirm it is an unincorporated Stanford ground lease, not inside the City of Palo Alto, Menlo Park, or San Mateo County. We check the neighborhood setback, the lease, and whether the house was built before 1955. Then we design the unit to the 1,200 sq. ft. detached cap and the 5 ft side and rear floor, complete engineering and the Title 24 report, and submit it to Faculty Staff Housing. The county will not accept the exterior plans without that stamp. After the stamp, we file the building permit at 70 W. Hedding Street. A complete application is decided within 60 days. A junior ADU that shares a bathroom with the house includes the property’s legal description. The County Fire Marshal reviews fire access. After approval, our crew builds the unit and walks it with you at handover.",
+  "h_reasons": "Why Stanford homeowners build with IMKAT",
+  "reasons": "One licensed team designs the unit to the county’s 1,200 sq. ft. detached cap and Stanford’s 5 ft setback floor, gets the Faculty Staff Housing stamp, files it with the county, and builds it. The price is in the proposal before construction starts. California license #1094866.",
+  "h_cta": "Get a free ADU estimate at Stanford",
+  "cta": "Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check whether the address is an unincorporated Stanford ground lease or inside Palo Alto, then check the setbacks and the lease, and send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone home with its own kitchen and bath. The unit may be up to 1,200 sq. ft. and stays separate from the house. The side and rear setback follows the neighborhood table and is never less than 5 ft, except that the table cannot block an 800 sq. ft. unit. The front setback follows the neighborhood table or the house, whichever is farther from the street."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition to the house, with its own exterior door and a shared wall. When the house is 1,600 sq. ft. or less, the unit may be up to 800 sq. ft. When the house is 1,601 to 2,400 sq. ft., the unit may be up to half the house. When the house is larger than 2,400 sq. ft., the unit may be up to 1,200 sq. ft. The side and rear setback is never less than 5 ft. The front setback follows the neighborhood table or the house, whichever is farther from the street."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "An existing garage or other legal accessory building turned into living space. The conversion stays within the permitted footprint. Up to 150 sq. ft. may be added for the entry if the addition does not push farther into the setback."
+   }
+  ],
+  "nearby": [
+   "/cities/palo-alto-adu-builder/",
+   "/cities/ladera-adu-builder/",
+   "/cities/atherton-adu-builder/",
+   "/cities/los-altos-hills-adu-builder/",
+   "/cities/east-palo-alto-adu-builder/",
+   "/cities/los-altos-adu-builder/",
+   "/cities/menlo-park-adu-builder/",
+   "/cities/north-fair-oaks-adu-builders/"
+  ],
+  "heroAlt": "Design of a backyard ADU"
+ },
  "/cities/strawberry-adu-builder/": {
   "name": "Strawberry",
   "county": "Marin",
@@ -5998,6 +6508,57 @@
    "/cities/mill-valley-adu-builder/",
    "/cities/larkspur-adu-builder/"
   ]
+ },
+ "/cities/travis-afb-adu-builder/": {
+  "name": "Travis AFB",
+  "county": "Solano",
+  "title": "Travis AFB ADU Builder | IMKAT Homes",
+  "description": "A house on Travis Air Force Base is not a city ADU permit. IMKAT checks the fence line before any Solano County or Fairfield filing. Call (916) 702-7802.",
+  "hero": "/wp/img/cities/travis-afb.webp",
+  "lat": 38.2721,
+  "lng": -121.9397,
+  "h_hero": "Travis AFB Is Not a City ADU Permit",
+  "intro": "IMKAT checks whether the house is on the base, in a city, or in the Travis Reserve Area before any plans are drawn. Call (916) 702-7802.",
+  "h_trusted": "Where a Travis-area house is actually permitted",
+  "trusted": "A house on Travis Air Force Base is not permitted by Fairfield or by Solano County. On-base family housing is managed by Travis Family Homes, and the Military Housing Office is the Air Force contact. A house inside Fairfield follows that city’s rules, and a house in Vacaville or Suisun City follows the rules of that city. A house in unincorporated Solano County, outside the Travis Reserve Area, follows the county’s ADU section, 28.72.10(B)(2). Where the county’s text is stricter than state law, state law controls.",
+  "h_options": "ADU options around the base",
+  "options_lead": "Travis Air Force Base is federal land and has no city ADU chapter. An off-base house is checked against the city line and the Travis Reserve Area before anything is filed.",
+  "h_estimate": "What an off-base ADU costs near Travis",
+  "estimate": "IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes, on a house we permit with a city or with Solano County. Permit fees and utility work are separate from the build range. You get a written estimate after we see the lot and confirm who issues the permit. Financing for an off-base project is available through RenoFi.",
+  "h_rules": "The base and the city line",
+  "regulations": "We do not build a California ADU on a leased house inside the fence. Fairfield is the city to the west, Vacaville is north, and Suisun City is southwest. The Travis Reserve Area is unincorporated land around the base, and Section 28.65 does not permit a new residential use there. ZIP code 94535 is the base. A Fairfield mailing address is checked against the city limit. A lot on a well, on a septic system, in a floodplain, or in a fire hazard severity zone is checked with the jurisdiction that covers it.",
+  "h_process": "How a Travis-area address is sorted",
+  "process": "We start with the street and confirm whether it is inside the fence. A base address goes to the Military Housing Office at 344 Hangar Avenue, Building 576, or to Travis Family Homes at 1000 First Street, not to a city building counter. A Fairfield, Vacaville, or Suisun City address uses that city. An unincorporated address outside the Travis Reserve Area goes to Solano County at 675 Texas Street, Suite 5500, Fairfield. After the jurisdiction is confirmed, we design the unit, file it, and build it, and walk it with you at handover.",
+  "h_reasons": "Why the fence line comes first",
+  "reasons": "One licensed team checks the base boundary, the city line, and the Travis Reserve Area before it draws a plan. A base house is not filed as a city ADU. California license #1094866.",
+  "h_cta": "Get a free estimate off the base",
+  "cta": "Tell us the street and whether the house is inside the fence, in Fairfield, in Vacaville, in Suisun City, or on county land. We will check the line and, if a city or the county issues the permit, send a price range. Call (916) 702-7802.",
+  "region": "San Francisco Bay Area",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A detached cottage is not possible through a city permit on the base: on-base family housing is a lease with Travis Family Homes. Off the base, the city or county that covers the address sets the size, height, and setbacks."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An addition on a base house is work for the housing company, not a city ADU. A house in Fairfield, Vacaville, or Suisun City uses the rules of that city."
+   },
+   {
+    "title": "Garage conversions",
+    "text": "A garage on the base is not converted through a city ADU permit. In the Travis Reserve Area, Section 28.65 does not permit a new residential use, so a legal house there is checked with the county first."
+   }
+  ],
+  "nearby": [
+   "/cities/suisun-city-adu-builder/",
+   "/cities/fairfield-adu-builder/",
+   "/cities/vacaville-adu-builder/",
+   "/cities/cordelia-adu-builder/",
+   "/cities/green-valley-adu-builder/",
+   "/cities/dixon-adu-builder/",
+   "/cities/rio-vista-adu-builder/",
+   "/cities/bay-point-adu-builder/"
+  ],
+  "heroAlt": "Small house in an open field"
  },
  "/cities/union-city-adu-builder/": {
   "name": "Union City",

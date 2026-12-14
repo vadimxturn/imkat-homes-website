@@ -1,14 +1,11 @@
 import { getPayloadClient, getSiteId, siteOf } from '@/cms/lib/cms';
+import { readLead } from '@/lib/leadBody';
 
 // Receives every form on both sites: saves it in the CMS (Form submissions, per office) and
 // forwards it to that office's webhook (Office sites -> leadWebhookUrl), falling back to LEAD_WEBHOOK_URL.
 export async function POST(req) {
-  let body;
-  try {
-    body = await req.json();
-  } catch {
-    return Response.json({ ok: false, error: 'Invalid JSON' }, { status: 400 });
-  }
+  const { body, error, status } = await readLead(req);
+  if (error) return Response.json({ ok: false, error }, { status });
 
   let pagePath = '/';
   try { pagePath = new URL(body.page || '/', 'https://x').pathname; } catch {}
