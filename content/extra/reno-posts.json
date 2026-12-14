@@ -776,5 +776,87 @@
         "a": "Both applications and issued permits expire after 180 days of inactivity. A one-time courtesy extension may be requested 30 days prior to expiration on onenv.us for $135.00."
       }
     ]
+  },
+  {
+    "path": "/reno/nevada-adu-construction-contract/",
+    "id": "nevada-adu-construction-contract",
+    "category": "Reno ADU Planning",
+    "title": "Nevada ADU Construction Contract Checklist",
+    "h1": "What Belongs in a Nevada ADU Construction Contract Before You Sign",
+    "description": "Review key items for a Reno ADU contract: scope and 2024 code edition, city/utility fees, milestone payments, change orders, and NSCB license checks.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/sparks-city.webp",
+    "photoAlt": "Residential neighborhood in Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Contract Overview"
+      },
+      {
+        "id": "section-2",
+        "title": "Items to Check"
+      },
+      {
+        "id": "section-3",
+        "title": "Verify NSCB First"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which agency oversees contractor licensing and limits in Nevada?",
+        "a": "The Nevada State Contractors Board (NSCB) enforces NRS 624, including license classifications, bond requirements, contractual limits, and disciplinary actions."
+      },
+      {
+        "q": "Should city and utility fees be listed explicitly in the contract?",
+        "a": "Yes. Confirm in writing whether Reno sewer connection, road impact, park/police, TMWA, and NV Energy charges are included or paid directly by the homeowner."
+      }
+    ]
+  },
+  {
+    "path": "/reno/check-nevada-licensed-contractor/",
+    "id": "check-nevada-licensed-contractor",
+    "category": "Reno ADU Planning",
+    "title": "How to Check a Licensed Nevada Contractor",
+    "h1": "Choosing and Checking a Licensed Contractor in Nevada (NSCB Guide)",
+    "description": "Verify any contractor on nvcontractorsboard.com under NRS 624: active status, scope classification, contractual monetary limit, bond, and discipline.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+    "photoAlt": "Aerial view of a residential property in the Reno area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Why Check NSCB First"
+      },
+      {
+        "id": "section-2",
+        "title": "Five Items to Verify"
+      },
+      {
+        "id": "section-3",
+        "title": "Interview Questions"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where do I verify a Nevada contractor license?",
+        "a": "Verify active status, field/scope classification, contractual monetary limit, bond status, and disciplinary history directly on the Nevada State Contractors Board website (nvcontractorsboard.com)."
+      },
+      {
+        "q": "What does NSCB contractual monetary limit mean?",
+        "a": "Under NRS 624, NSCB sets a contractual limit per licensee. Make sure your total project price does not exceed the contractor’s approved limit."
+      }
+    ]
   }
 ]
