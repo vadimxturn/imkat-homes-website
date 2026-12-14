@@ -2191,11 +2191,12 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   /* headline: one clean block, the scribble under "ADU" no longer pushes the first line apart */
   .elementor-element-3658e74 > div { font-size: clamp(42px, 3.9vw, 56px) !important; font-weight: 600 !important; line-height: 1.08 !important; letter-spacing: -.03em !important; }
   .elementor-element-3658e74 > div > span { display: inline !important; position: relative; color: #E7C79C; }
-  .elementor-element-3658e74 > div > span > svg { position: absolute; left: -4%; bottom: -.34em; width: 108%; height: auto; pointer-events: none; }
+  .elementor-element-3658e74 > div { padding-bottom: 4px; }
+  .elementor-element-3658e74 > div > span > svg { position: absolute; left: -2%; bottom: -.12em; width: 104%; height: .26em; pointer-events: none; }
   .elementor-element-36cb0d0, .elementor-element-36cb0d0 p { color: rgba(255,255,255,.86) !important; font-size: 17px !important; line-height: 1.6 !important; max-width: 560px; }
   .elementor-element-403f2e8 .elementor-icon-list-text, .elementor-element-49e8f27 .elementor-icon-list-text { color: #fff !important; font-size: 15px !important; }
   .elementor-element-403f2e8 .elementor-icon-list-items { column-gap: 22px !important; }
-  .elementor-element-f85f69e .elementor-button { min-height: 56px; padding: 0 34px !important; border-radius: 999px !important; font-size: 17px !important; font-weight: 600 !important; }
+  .elementor-element-f85f69e .elementor-button { display: inline-flex !important; align-items: center; justify-content: center; min-height: 56px; padding: 0 34px !important; border-radius: 999px !important; font-size: 17px !important; font-weight: 600 !important; }
   .elementor-element-f85f69e { width: auto !important; margin-top: 6px; }
   .elementor-element-35a36b0, .elementor-element-35a36b0 p { color: rgba(255,255,255,.7) !important; font-size: 13px !important; font-weight: 500 !important; }
   .elementor-element-75326c2 .elementor-icon-list-text { color: rgba(255,255,255,.9) !important; }
