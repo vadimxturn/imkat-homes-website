@@ -17,6 +17,9 @@ RULES = [
     (re.compile(r"\b(?:150|200)\+((?:\s|&nbsp;|\\u00a0)?(?:custom\s)?(?:ADUs?|[Bb]ackyard [Hh]omes)\b)"), COUNT + r"+\1"),
     # "over 200 ADUs", "more than 200 ADUs", "Over 150 ADUs"
     (re.compile(r"\b([Oo]ver|[Mm]ore than) (?:150|200) (ADUs?|backyard homes)\b"), r"\1 " + COUNT + r" \2"),
+    # landing pages: "<span ...>200+</span> ADUs Completed", "200+ California families", "Trusted by 200+ homeowners"
+    (re.compile(r"\b(?:150|200)\+(</span>\s*ADUs?\b)"), COUNT + r"+\1"),
+    (re.compile(r"\b(?:150|200)\+( (?:[A-Za-z]+ ){0,3}(?:[Ff]amilies|[Hh]omeowners|[Cc]lients)\b)"), COUNT + r"+\1"),
 ]
 
 
@@ -50,7 +53,7 @@ def fix_counters(s):
     def rep(m):
         nonlocal n
         block = m.group(0)
-        if "ADU" not in block:
+        if "ADU" not in block and "Projects Completed" not in block:
             return block
         n += 1
         return re.sub(r'data-to-value="(?:150|200)"', f'data-to-value="{COUNT}"', block, count=1)
