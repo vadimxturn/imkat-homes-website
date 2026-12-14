@@ -1,5 +1,5 @@
 import { pageHtml, getPage, getShell, allPaths, SITE_URL } from '@/lib/content';
-import { withAlt, fixCopy, localLinks, localMedia, nameLinks, singleH1 } from '@/lib/seo';
+import { withAlt, fixCopy, localLinks, localMedia, nameLinks, oneRating, singleH1 } from '@/lib/seo';
 import { linkSvgs } from '@/lib/svg';
 import { responsive, MENU } from '@/lib/images';
 
@@ -28,7 +28,8 @@ function popupMarkup(id, content) {
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
 export default function WpPage({ page, html: htmlOverride }) {
-  const html = named(responsive(singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS)))).replace(LAZY_RENDER, '');
+  const rated = page.site === 'reno' || /^extra:\/reno\//.test(page.id) ? (h) => h : oneRating;
+  const html = rated(named(responsive(singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS))))).replace(LAZY_RENDER, '');
   // app.js adds this class to the header after load; having it from the start stops the page from jumping
   const header = named(responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU)).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
   const footer = named(linkSvgs(shell.parts[page.footer] || shell.parts.f759 || ''));

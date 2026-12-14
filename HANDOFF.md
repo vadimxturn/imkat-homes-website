@@ -17,6 +17,7 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | 17 | Past events leave the events page and the home page ticket by themselves | `public/wp/js/site-extra.js` | Done |
 | 18 | Phone fixes after the redesign: narrow step cards on `/adu-process/`, the email address on `/contact-us/`, the `/blog/` hero label. They go in a separate file, so `custom.css` stays with session A | `public/wp/css/site-extra.css` | Done |
 | 19 | Launch check: every old address, page speed, accessibility, search data | `docs/launch-check.md` | Done, see `docs/launch-check.md` |
+| 20 | Reno and local content: `/reno/project/` (showed "No city selected"), `/reno/our-offices/` on the new layout, wrong city names, upcoming events on the four local event pages, one Google rating (4.8, from `content/reviews.json`) on the main site | `lib/content.js`, `lib/events.js`, `lib/seo.js`, `lib/localSites.js`, `content/extra/reno-services.json`, `content/local/` | Done. `lib/events.js`: the event cards on every `/open-event/` page come from `events.html`, so add a new event there only |
 
 ### Merging into `cms`
 

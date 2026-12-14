@@ -31,3 +31,6 @@ body main [data-id="879b5e3"]::before { order: -1; margin-bottom: 6px; }
 body main .event-card .event-image { position: relative !important; flex: none; height: auto !important; min-height: 0 !important; aspect-ratio: 16 / 10; }
 body main .event-card .event-image img { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; }
 body main .event-card .event-content { position: static !important; transform: none !important; }
+
+/* Estimate popup: the same Google rating as the reviews section (content/reviews.json) */
+body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free ADU Estimate\A\A✓  No cost, no obligation\A✓  Six quick questions\A✓  An ADU specialist follows up with exact pricing\A\A Rated 4.8 on Google · 110 reviews"; }
