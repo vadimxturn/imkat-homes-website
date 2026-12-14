@@ -21,6 +21,10 @@
         "title": "Side-by-Side Comparison"
       },
       {
+        "id": "section-state",
+        "title": "Nevada State Law"
+      },
+      {
         "id": "section-3",
         "title": "City of Reno Rules"
       },
@@ -40,7 +44,7 @@
     "faq": [
       {
         "q": "What is the minimum lot size for an ADU in Reno vs. Washoe County?",
-        "a": "In the City of Reno, the minimum lot size for an ADU is 5,000 square feet. In unincorporated Washoe County, a detached ADU requires at least 12,000 square feet (0.28 acres), 1 acre in Incline Village or Crystal Bay, or 2 acres if the property uses a septic system."
+        "a": "In the City of Reno, the minimum lot size for an ADU is 5,000 square feet. In unincorporated Washoe County, a detached ADU requires at least 12,000 square feet (0.28 acres), or 2 acres for a second septic system. Incline Village and Crystal Bay follow the separate Tahoe Area rules."
       },
       {
         "q": "Can I rent out my ADU in the City of Reno?",
@@ -211,7 +215,7 @@
       },
       {
         "q": "What is the detached ADU size limit in Washoe County MDS zones?",
-        "a": "In unincorporated Washoe County Medium Density Suburban (MDS) zones, a detached ADU is capped at 50% of the main house living area, up to 1,200 square feet, whichever is less."
+        "a": "In unincorporated Washoe County Medium Density Suburban (MDS) zones, a detached ADU is capped at 80% of the main house, up to 1,200 square feet, whichever is less. The limit was 50% until January 23, 2026."
       }
     ]
   },
@@ -531,7 +535,7 @@
     "faq": [
       {
         "q": "Where can I find garage conversion pricing for Reno?",
-        "a": "We maintain a dedicated breakdown on our garage conversion cost in Reno page rather than duplicating those numbers here."
+        "a": "Our Reno garage conversion cost page lists current price ranges and what changes them."
       },
       {
         "q": "Which building codes govern a garage conversion in Reno?",
