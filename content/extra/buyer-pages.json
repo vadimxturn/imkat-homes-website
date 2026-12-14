@@ -1,0 +1,31 @@
+{
+  "plans": {
+    "/project/model-a1-adu/": "/models/model-a1/",
+    "/project/462-sqft-adu-project/": "/models/model-a1/",
+    "/project/orchard-adu/": "/models/model-a2-494-sqft-adu-1br-1ba/",
+    "/project/model-a3-adu/": "/models/model-a3/",
+    "/project/736-sqft-adu/": "/models/model-a4/",
+    "/project/model-b1-adu/": "/models/model-b1/",
+    "/project/model-b1-adu-2/": "/models/model-b1/",
+    "/project/676-sqft-adu/": "/models/model-b2/",
+    "/project/model-b2-adu/": "/models/model-b2/",
+    "/project/c1-model-adu/": "/models/model-c1/",
+    "/project/c2-model-ad/": "/models/model-c2/"
+  },
+  "kinds": {
+    "/project/attached-adu/": "attached",
+    "/project/attached-adu-2/": "attached",
+    "/project/farmhouse-adu/": "attached",
+    "/project/studio-adu/": "conversion",
+    "/project/pool-house-adu/": "pool house",
+    "/project/office-adu/": "office"
+  },
+  "unsure": ["/project/custom-750-sqft-adu/", "/project/auburn-adu-2/"],
+  "counties": {
+    "Sacramento": "Sacramento", "Tahoe Park": "Sacramento", "Citrus Heights": "Sacramento", "Elk Grove": "Sacramento", "Fair Oaks": "Sacramento",
+    "Folsom": "Sacramento", "Galt": "Sacramento", "Rancho Cordova": "Sacramento", "Orangevale": "Sacramento",
+    "Roseville": "Placer", "Rocklin": "Placer", "Auburn": "Placer", "Loomis": "Placer", "Penryn": "Placer",
+    "Pleasant Hill": "Contra Costa", "Martinez": "Contra Costa", "Alamo": "Contra Costa",
+    "El Dorado Hills": "El Dorado", "Davis": "Yolo", "Vacaville": "Solano"
+  }
+}
