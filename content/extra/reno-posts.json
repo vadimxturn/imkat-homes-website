@@ -165,5 +165,136 @@
         "a": "For City of Reno projects, contact Planning at 775-321-8309 (Planning@reno.gov), Building at 775-334-2063 (Permits@reno.gov), TMWA at 775-834-8080, and NV Energy at 775-834-7873."
       }
     ]
+  },
+  {
+    "path": "/reno/adu-size-height-setback-reno/",
+    "id": "adu-size-height-setback-reno",
+    "category": "Reno ADU Rules",
+    "title": "ADU Size, Height & Setback Limits in Reno",
+    "h1": "ADU Size, Height, and Setback Limits in Reno and Washoe County",
+    "description": "Compare official ADU size caps, height limits, and setback rules in the City of Reno (SF-3: 1,600 sq. ft. or 50%) and unincorporated Washoe County.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/sparks-city.webp",
+    "photoAlt": "Residential neighborhood in the Reno-Sparks area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "How Big Can an ADU Be?"
+      },
+      {
+        "id": "section-2",
+        "title": "City of Reno Limits"
+      },
+      {
+        "id": "section-3",
+        "title": "Washoe County Limits"
+      },
+      {
+        "id": "section-4",
+        "title": "Sparks & Design Rules"
+      },
+      {
+        "id": "section-5",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the maximum ADU size in Reno SF-3 zoning?",
+        "a": "Per the City of Reno ADU Guide (revised October 13, 2025), an ADU in SF-3 zoning is capped at 1,600 square feet or 50% of the principal structure, whichever is less."
+      },
+      {
+        "q": "Can a Reno ADU be taller than the main house?",
+        "a": "No. ADU height in the City of Reno cannot exceed the height of the existing primary residence."
+      },
+      {
+        "q": "What is the detached ADU size limit in Washoe County MDS zones?",
+        "a": "In unincorporated Washoe County Medium Density Suburban (MDS) zones, a detached ADU is capped at 50% of the main house living area, up to 1,200 square feet, whichever is less."
+      }
+    ]
+  },
+  {
+    "path": "/reno/adu-parking-requirements-reno/",
+    "id": "adu-parking-requirements-reno",
+    "category": "Reno ADU Rules",
+    "title": "ADU Parking Requirements in Reno, NV",
+    "h1": "ADU Parking Requirements in Reno, Sparks, and Washoe County",
+    "description": "City of Reno requires one designated on-site parking space for every ADU. Learn what to verify for driveways, garage conversions, Sparks, and Washoe County.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/washoe-valley-street.webp",
+    "photoAlt": "Residential street in Washoe County, Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Do You Need Extra Parking?"
+      },
+      {
+        "id": "section-2",
+        "title": "City of Reno Parking Rule"
+      },
+      {
+        "id": "section-3",
+        "title": "Sparks & Washoe County"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How many parking spaces does an ADU require in the City of Reno?",
+        "a": "Per the City of Reno ADU Guide (revised October 13, 2025), one designated parking space must be provided on-site for the ADU."
+      },
+      {
+        "q": "What if I convert my existing garage into an ADU?",
+        "a": "Converting a garage removes covered parking for the main house, so verify with City of Reno Planning (775-321-8309) how both the main home and ADU parking spaces must be shown on your site plan."
+      }
+    ]
+  },
+  {
+    "path": "/reno/adu-utility-connections-fees-reno/",
+    "id": "adu-utility-connections-fees-reno",
+    "category": "Reno ADU Cost",
+    "title": "ADU Utility Connections & Fees in Reno",
+    "h1": "ADU Utility Connections and Fees in Reno: Sewer, Water, and Power",
+    "description": "Review City of Reno FY 26/27 sewer connection fees ($8,998–$15,946), TMWA water contacts, and NV Energy coordination rules for building an ADU.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+    "photoAlt": "Aerial view of a residential property in the Reno area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Which Utilities Apply?"
+      },
+      {
+        "id": "section-2",
+        "title": "FY 26/27 Sewer Fees"
+      },
+      {
+        "id": "section-3",
+        "title": "TMWA & NV Energy"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the FY 26/27 City of Reno sewer connection fees?",
+        "a": "For a single-family dwelling up to 31 fixture units, adopted FY 26/27 fees are $13,115.00 (TMWRF), $15,946.00 (Lawton-Verdi/TMWRF), or $13,010.00 (RSWRF). Micro-units 600 sq. ft. or less (up to 15 fixture units) are $9,080.00, $11,030.00, or $8,998.00."
+      },
+      {
+        "q": "Who supplies water and power for a Reno ADU?",
+        "a": "Truckee Meadows Water Authority (TMWA, 775-834-8080) handles water service and NV Energy (775-834-7873) handles electricity and natural gas."
+      }
+    ]
   }
 ]
