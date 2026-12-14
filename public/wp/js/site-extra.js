@@ -41,6 +41,29 @@
     }).catch(function () {});
   }
 
+  /* ---------- page of one event: after the date it shows the next event instead of the booking form (lib/events.js) ---------- */
+  function eventPage(sec) {
+    var d = new Date(sec.getAttribute('data-imk-date'));
+    if (isNaN(d)) return;
+    d.setHours(23, 59, 59);
+    if (d < new Date()) sec.classList.add('is-past');
+    var link = sec.querySelector('[data-imk-ev-next]');
+    if (!link || !sec.classList.contains('is-past')) return;
+    fetch(link.getAttribute('data-imk-ev-next')).then(function (r) { return r.text(); }).then(function (html) {
+      var next = $all('.events-grid .event-card', new DOMParser().parseFromString(html, 'text/html'))
+        .filter(function (c) { return !isPast(c); })
+        .sort(function (a, b) { return when(a) - when(b); })[0];
+      var q = function (s) { var e = next && next.querySelector(s); return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
+      var a = next && next.querySelector('.event-title a');
+      if (!a) return;
+      link.querySelector('b').textContent = q('.event-title');
+      link.querySelector('span').textContent = [q('.event-date p'), q('.event-time p'), q('.event-location p')].filter(Boolean).join(' · ');
+      link.setAttribute('href', a.getAttribute('href'));
+      link.hidden = false;
+    }).catch(function () {});
+  }
+  function when(card) { return +new Date(card.querySelector('.event-date p').textContent.replace(/\s+/g, ' ').trim()) || Infinity; }
+
   /* ---------- forms with a file: send the file itself (app.js sends JSON, which loses it) ---------- */
   function message(form, ok, text) {
     $all('.elementor-message', form).forEach(function (m) { m.remove(); });
@@ -92,4 +115,5 @@
 
   cleanGrids();
   $all('[data-imk-next-event]').forEach(fillTicket);
+  $all('.imk-ev[data-imk-date]').forEach(eventPage);
 })();
