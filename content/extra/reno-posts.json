@@ -296,5 +296,124 @@
         "a": "Truckee Meadows Water Authority (TMWA, 775-834-8080) handles water service and NV Energy (775-834-7873) handles electricity and natural gas."
       }
     ]
+  },
+  {
+    "path": "/reno/adu-wells-septic-washoe-county/",
+    "id": "adu-wells-septic-washoe-county",
+    "category": "Reno ADU Rules",
+    "title": "ADUs on Wells & Septic in Washoe County",
+    "h1": "Building an ADU on a Well or Septic System in Washoe County",
+    "description": "Washoe County requires 2 acres for a detached ADU on septic, plus a State Engineer affidavit and meter for shared domestic wells. See official checklist rules.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/washoe-valley-street.webp",
+    "photoAlt": "Rural residential property in Washoe County, Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Can You Build on Well or Septic?"
+      },
+      {
+        "id": "section-2",
+        "title": "Septic Rules (2-Acre Minimum)"
+      },
+      {
+        "id": "section-3",
+        "title": "Well & Water-Right Rules"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much land do I need for a detached ADU on septic in Washoe County?",
+        "a": "Per the Washoe County Detached Accessory Dwelling Checklist (April 2, 2024), a minimum of 2 acres is required for a second septic system (a Health District requirement for the second kitchen)."
+      },
+      {
+        "q": "Can a detached ADU share the main house well in Washoe County?",
+        "a": "Yes, with a State Engineer-approved affidavit and a water meter installed on the well. Exceeding 2.02 acre-feet combined per year — or drilling a separate second well — requires additional water right permitting."
+      }
+    ]
+  },
+  {
+    "path": "/reno/hoas-and-adus-nevada/",
+    "id": "hoas-and-adus-nevada",
+    "category": "Reno ADU Rules",
+    "title": "HOAs and ADUs in Reno & Northern Nevada",
+    "h1": "HOAs and ADUs in Reno and Northern Nevada: What to Check First",
+    "description": "Can an HOA block your ADU in Reno? Yes — RMC 18.01.305 requires ADUs to comply with private restrictions. Learn what to verify in your CC&Rs before designing.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/sparks-city.webp",
+    "photoAlt": "Residential neighborhood in Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Can an HOA Block an ADU?"
+      },
+      {
+        "id": "section-2",
+        "title": "What to Check in CC&Rs"
+      },
+      {
+        "id": "section-3",
+        "title": "Local Planning Contacts"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does City of Reno zoning override HOA rules for an ADU?",
+        "a": "No. Per the City of Reno ADU Guide (revised October 13, 2025), ADUs may not conflict with private restrictions under RMC 18.01.305, Conflicting Provisions."
+      }
+    ]
+  },
+  {
+    "path": "/reno/renting-out-adu-reno/",
+    "id": "renting-out-adu-reno",
+    "category": "Reno ADU Rules",
+    "title": "Renting Out an ADU in Reno & Washoe County",
+    "h1": "Renting Out an ADU in Reno and Washoe County: Long- and Short-Term Rules",
+    "description": "Learn City of Reno long-term and short-term ADU rental rules, why ADUs cannot be sold separately, and Washoe County Article 319 STR permit basics.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+    "photoAlt": "Aerial view of a residential property in the Reno area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Can You Rent Out an ADU?"
+      },
+      {
+        "id": "section-2",
+        "title": "City of Reno Rental Rules"
+      },
+      {
+        "id": "section-3",
+        "title": "Washoe County STR Permits"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I rent out an ADU short-term or long-term in Reno?",
+        "a": "Per the City of Reno ADU Guide (revised October 13, 2025), ADUs may be rented out both long-term and short-term, though they cannot be sold separately from the main home."
+      },
+      {
+        "q": "When does Washoe County accept Tier II STR applications?",
+        "a": "Per Washoe County Planning (updated July 28, 2026), Tier II Administrative Permit applications are accepted on the 8th of each month (or the next business day if non-working)."
+      }
+    ]
   }
 ]
