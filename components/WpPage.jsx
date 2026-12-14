@@ -9,6 +9,13 @@ const LAZY_RENDER = / data-wpr-lazyrender(="[^"]*")?/g;
 const PATHS = new Set(allPaths());
 const named = (html) => nameLinks(html, (p) => getPage(p)?.title);
 
+// The short project list on phones ended in a "Load more" button that needed WordPress; it now leads to all projects
+const moreProjects = (html, site) => {
+  if (!html.includes('id="projects-mobile-grid-list"')) return html;
+  const href = PATHS.has(`/${site}/adu-projects/`) ? `/${site}/adu-projects/` : '/adu-projects/';
+  return html.replace(/<button\b[^>]*class="load-more-mg-btn"[^>]*>[\s\S]*?<\/button>/g, `<a class="load-more-mg-btn" href="${href}">See all projects</a>`);
+};
+
 function popupMarkup(id, content) {
   // popups and page forms reuse the same field ids, and a label works on the first match in the page: without
   // this, tapping an option in one form ticks it in another. Text field ids stay, the form CSS uses them.
@@ -28,8 +35,9 @@ function popupMarkup(id, content) {
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
 export default function WpPage({ page, html: htmlOverride }) {
-  const rated = page.site === 'reno' || /^extra:\/reno\//.test(page.id) ? (h) => h : oneRating;
-  const html = rated(named(responsive(singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS))))).replace(LAZY_RENDER, '');
+  const reno = page.site === 'reno' || /^extra:\/reno\//.test(page.id);
+  const rated = reno ? (h) => h : oneRating;
+  const html = moreProjects(rated(named(responsive(singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS))))), reno ? 'reno' : page.site).replace(LAZY_RENDER, '');
   // app.js adds this class to the header after load; having it from the start stops the page from jumping
   const header = named(responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU)).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
   const footer = named(linkSvgs(shell.parts[page.footer] || shell.parts.f759 || ''));

@@ -34,3 +34,14 @@ body main .event-card .event-content { position: static !important; transform: n
 
 /* Estimate popup: the same Google rating as the reviews section (content/reviews.json) */
 body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free ADU Estimate\A\A✓  No cost, no obligation\A✓  Six quick questions\A✓  An ADU specialist follows up with exact pricing\A\A Rated 4.8 on Google · 110 reviews"; }
+
+/* Solutions menu: nine tiles in two rows of five, the estimate tile takes two columns */
+@media (min-width: 1025px) {
+  .imk-mega__list--nine .imk-mega__hero { grid-column: span 2; }
+}
+
+/* Detached ADU pages: photos of standalone homes instead of the attached Triff Ct project */
+.page-id-3394 .elementor-element.elementor-element-4454807:not(.elementor-motion-effects-element-type-background),
+.page-id-3394 .elementor-element.elementor-element-4454807 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: linear-gradient(rgba(15,15,15,.32), rgba(15,15,15,.32)), url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp") !important; }
+.page-id-3394 .elementor-element.elementor-element-f96d2f5:not(.elementor-motion-effects-element-type-background),
+.page-id-3394 .elementor-element.elementor-element-f96d2f5 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp") !important; }
