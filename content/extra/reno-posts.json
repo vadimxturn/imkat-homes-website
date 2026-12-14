@@ -538,5 +538,128 @@
         "a": "Plans submitted as of January 1, 2026 must meet the 2024 IRC, 2024 IECC, 2024 UPC, 2024 IMC, 2023 NEC, and 2024 Northern Nevada Amendments."
       }
     ]
+  },
+  {
+    "path": "/reno/adu-snow-frost-wind-design-reno/",
+    "id": "adu-snow-frost-wind-design-reno",
+    "category": "Reno ADU Planning",
+    "title": "Snow, Frost & Wind Design for Reno ADUs",
+    "h1": "Building an ADU for Snow, Frost, and Wind in the Truckee Meadows",
+    "description": "Plan a Reno ADU for Northern Nevada winters: 2024 IRC and Northern Nevada Amendments, parcel-specific snow loads, frost-depth footings, and wind design.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/washoe-valley-street.webp",
+    "photoAlt": "Residential street in Washoe County, Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Why Local Climate Matters"
+      },
+      {
+        "id": "section-2",
+        "title": "Snow, Frost & Wind Items"
+      },
+      {
+        "id": "section-3",
+        "title": "Who Sets Criteria"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which building codes cover snow, frost, and wind for Reno ADUs?",
+        "a": "Plans submitted as of January 1, 2026 must follow the 2024 IRC, 2024 IBC, 2024 IECC, and the 2024 Northern Nevada Amendments."
+      },
+      {
+        "q": "Are snow load requirements the same across all of Reno?",
+        "a": "No. Snow load engineering depends on the specific parcel and elevation, so confirm the required values with your building division and structural engineer."
+      }
+    ]
+  },
+  {
+    "path": "/reno/adu-wildfire-areas-washoe-county/",
+    "id": "adu-wildfire-areas-washoe-county",
+    "category": "Reno ADU Planning",
+    "title": "Building an ADU in Washoe Wildfire Areas",
+    "h1": "Building an ADU in Wildfire Areas of Washoe County (WUI Rules)",
+    "description": "TMFPD WUI defensible-space distances: 30 ft (Moderate), 50 ft (High), and 100 ft (Extreme), plus 10-foot tree separation and insurance guidance.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/sparks-city.webp",
+    "photoAlt": "Foothills and residential neighborhood in Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Do Wildfire Rules Apply?"
+      },
+      {
+        "id": "section-2",
+        "title": "Table 603.2 Distances"
+      },
+      {
+        "id": "section-3",
+        "title": "Planning Your Site"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are TMFPD defensible-space distances under WUI Table 603.2?",
+        "a": "Moderate hazard requires 30 feet, High hazard requires 50 feet, and Extreme hazard requires 100 feet. Distances can increase up to 1.5 times based on water supply availability at construction."
+      },
+      {
+        "q": "How far must tree crowns be separated from structures?",
+        "a": "Figure 603.2.2 on TMFPD’s Defensible Space page specifies a 10-foot separation between tree crowns and structures."
+      }
+    ]
+  },
+  {
+    "path": "/reno/detached-vs-attached-adu-reno/",
+    "id": "detached-vs-attached-adu-reno",
+    "category": "Reno ADU Planning",
+    "title": "Detached vs. Attached ADU in Reno, NV",
+    "h1": "Detached vs. Attached ADU in Reno: Rules, Privacy, and Site Fit",
+    "description": "Compare detached and attached ADUs under City of Reno rules: IRC classification, front-door placement, exterior matching, yard space, and sewer fees.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+    "photoAlt": "Aerial view of a residential property in the Reno area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Which Fits Your Lot?"
+      },
+      {
+        "id": "section-2",
+        "title": "Reno Rule Differences"
+      },
+      {
+        "id": "section-3",
+        "title": "Practical Pros & Cons"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where can the front door of an attached ADU face in Reno?",
+        "a": "Per the City of Reno ADU Guide (revised October 13, 2025), the front door of an attached ADU cannot be visible from the same street that the primary home’s front door faces."
+      },
+      {
+        "q": "Do detached ADUs have to match the main house in Reno?",
+        "a": "Yes. Exterior finish materials, architectural features (trim, windows, gables), and roof pitch must be compatible with the existing primary residence."
+      }
+    ]
   }
 ]
