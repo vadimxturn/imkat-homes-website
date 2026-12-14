@@ -76,11 +76,11 @@
       "cities": [
         {
           "name": "Alum Rock",
-          "href": null
+          "href": "/cities/alum-rock-adu-builder/"
         },
         {
           "name": "Burbank",
-          "href": null
+          "href": "/cities/burbank-adu-builder/"
         },
         {
           "name": "Campbell",
@@ -92,11 +92,11 @@
         },
         {
           "name": "East Foothills",
-          "href": null
+          "href": "/cities/east-foothills-adu-builder/"
         },
         {
           "name": "Fruitdale",
-          "href": null
+          "href": "/cities/fruitdale-adu-builder/"
         },
         {
           "name": "Gilroy",
@@ -104,7 +104,7 @@
         },
         {
           "name": "Lexington Hills",
-          "href": null
+          "href": "/cities/lexington-hills-adu-builder/"
         },
         {
           "name": "Los Altos",
@@ -112,7 +112,7 @@
         },
         {
           "name": "Los Altos Hills",
-          "href": null
+          "href": "/cities/los-altos-hills-adu-builder/"
         },
         {
           "name": "Los Gatos",
@@ -124,7 +124,7 @@
         },
         {
           "name": "Monte Sereno",
-          "href": null
+          "href": "/cities/monte-sereno-adu-builder/"
         },
         {
           "name": "Morgan Hill",
@@ -144,7 +144,7 @@
         },
         {
           "name": "San Martin",
-          "href": null
+          "href": "/cities/san-martin-adu-builder/"
         },
         {
           "name": "Santa Clara",
@@ -156,7 +156,7 @@
         },
         {
           "name": "Stanford",
-          "href": null
+          "href": "/cities/stanford-adu-builder/"
         },
         {
           "name": "Sunnyvale",
@@ -781,14 +781,16 @@
               "href": "/cities/saratoga/"
             },
             {
-              "name": "Monte Sereno"
+              "name": "Monte Sereno",
+              "href": "/cities/monte-sereno-adu-builder/"
             },
             {
               "name": "Los Altos",
               "href": "/cities/los-altos-adu-builder/"
             },
             {
-              "name": "Los Altos Hills"
+              "name": "Los Altos Hills",
+              "href": "/cities/los-altos-hills-adu-builder/"
             }
           ]
         },
@@ -821,25 +823,32 @@
           "title": "Unincorporated Santa Clara County",
           "cities": [
             {
-              "name": "Alum Rock"
+              "name": "Alum Rock",
+              "href": "/cities/alum-rock-adu-builder/"
             },
             {
-              "name": "Burbank"
+              "name": "Burbank",
+              "href": "/cities/burbank-adu-builder/"
             },
             {
-              "name": "East Foothills"
+              "name": "East Foothills",
+              "href": "/cities/east-foothills-adu-builder/"
             },
             {
-              "name": "Fruitdale"
+              "name": "Fruitdale",
+              "href": "/cities/fruitdale-adu-builder/"
             },
             {
-              "name": "Lexington Hills"
+              "name": "Lexington Hills",
+              "href": "/cities/lexington-hills-adu-builder/"
             },
             {
-              "name": "San Martin"
+              "name": "San Martin",
+              "href": "/cities/san-martin-adu-builder/"
             },
             {
-              "name": "Stanford"
+              "name": "Stanford",
+              "href": "/cities/stanford-adu-builder/"
             }
           ]
         }
@@ -2317,6 +2326,84 @@
       "faqHead": {
         "title": "Frequently Asked Questions About ADUs",
         "text": "Everything you need to know about joining, referring homeowners, and earning commissions with IMKAT. Whether you are a real estate agent or a past client, these answers cover how the program works."
+      }
+    },
+    "/san-jose/pool-house-adu-builder-san-jose/": {
+      "mainPath": "/pool-house-adu-builder-sacramento/",
+      "title": "Pool House ADU Builder in San Jose | Custom Backyard Suites",
+      "description": "Build a custom pool house ADU in San Jose and Santa Clara County. Permitted poolside guest suites, backyard offices, and rental cottages by IMKAT Homes.",
+      "canonical": "/san-jose/pool-house-adu-builder-san-jose/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Pool House Builder in Sacramento": "Pool House Builder in San Jose",
+        "Pool House ADU Builder in Sacramento": "Pool House ADU Builder in San Jose",
+        "Create a relaxing retreat steps from your door. IMKAT’s custom pool house ADUs combine comfort, style and smart design, perfect for guests, lounging or rental income.": "Create a resort-style retreat steps from your back door. IMKAT builds custom pool house ADUs that blend indoor-outdoor living, guest comfort, and Silicon Valley rental value.",
+        "Custom-built designs tailored to your space": "Custom layouts tailored to poolside lots",
+        "Perfect for guests, recreation or storage": "Ideal for guests, entertaining, or workouts",
+        "Boosts property value & monthly income": "Adds property equity and rental income",
+        "Fast construction, fully permitted in Sacramento": "Turnkey permitting across Santa Clara County",
+        "Fully permitted in Sacramento": "Fully permitted in San Jose",
+        "Your Backyard, Reimagined with a Pool House ADU": "Your San Jose Backyard, Reimagined With a Pool House ADU",
+        "A Pool House ADU (Accessory Dwelling Unit) is a detached living space built near your pool or backyard for relaxation and function. It can serve as a guest suite, home office, fitness studio, or entertainment area — all within steps of your main home. IMKAT Homes designs pool houses that combine modern style with practical value for Sacramento homeowners.": "A Pool House ADU (Accessory Dwelling Unit) is a permitted, standalone living suite built beside your swimming pool for year-round enjoyment and versatility. It functions as a private guest cottage, poolside lounge, executive home office, or income-producing rental unit right in your San Jose backyard.",
+        "Private living space with bath & kitchenette": "Private living suite with bath and compact kitchen",
+        "Perfect for guest stays or poolside gatherings": "Built for overnight guests and poolside entertaining",
+        "Adds comfort and resale value to your property": "Boosts everyday livability and South Bay resale value",
+        "Why Homeowners Love Pool House ADUs": "Why San Jose Homeowners Love Pool House ADUs",
+        "A pool house blends relaxation, beauty and everyday function. Here’s why Sacramento homeowners choose IMKAT for their poolside builds.": "In San Jose’s sunny climate, a pool house ADU turns your rear yard into a private retreat that also works as a high-value housing asset.",
+        "Guest-ready comfort": "Guest & rental ready",
+        "Create a private guest suite or Airbnb-ready retreat for visiting family or passive income.": "Host visiting family in private comfort or lease your unit for 30+ day corporate and long-term stays.",
+        "Sustainable & smart design": "Pool-safe & code compliant",
+        "Eco-friendly materials, energy-efficient systems and California code compliance.": "Engineered with tempered poolside safety glazing, compliant door alarms, and Title 24 energy efficiency.",
+        "Versatile living space": "Multi-use flex space",
+        "Turn your pool house into a gym, home office or creative studio.": "Use your poolside build as a sunlit work-from-home office, private fitness studio, or media lounge.",
+        "Poolside relaxation zone": "Indoor-outdoor pool living",
+        "A post-swim shower, shaded lounge or quiet retreat steps from your pool.": "Add a dedicated post-swim shower, shaded patio overhang, and folding glass doors beside your deck.",
+        "Sacramento’s Modern ADU & Pool House Specialists": "San Jose’s Modern ADU & Pool House Specialists",
+        "Sacramento’s Pool House Specialists": "San Jose’s Pool House Specialists",
+        "From design to construction, IMKAT Homes brings clarity, craftsmanship, and care to every pool house and ADU project.": "From initial site layout to final pool-safety inspection, IMKAT Homes brings clear pricing and skilled craftsmanship to every build.",
+        "Energy-Efficient Construction": "Title 24 Energy Efficiency",
+        "Every IMKAT Pool House is designed with sustainability in mind — using eco-friendly materials and modern HVAC systems.": "Every pool house features high-performance insulation, dual-pane tempered glass, and efficient mini-split HVAC systems.",
+        "We’re fully licensed, bonded, and insured — giving homeowners complete peace of mind with every project.": "We hold California CSLB License #1094866 and carry full bonding and liability insurance.",
+        "Transparent & On-Time Delivery": "Transparent Pricing & Schedules",
+        "No hidden fees, no last-minute surprises. Just clear timelines, fair pricing, and guaranteed satisfaction.": "Detailed scopes of work, tracked weekly build milestones, and zero surprise change orders.",
+        "Local Sacramento Specialists": "San Jose Permitting Experts",
+        "We know the local codes, neighborhoods, and building regulations — which means faster permits and fewer headaches.": "We navigate City of San Jose pool setbacks, equipotential bonding rules, and fire access clearances.",
+        "Design-to-Build Service": "Turnkey Design-Build Service",
+        "Our in-house team manages the full process from 3D design to final inspection — ensuring a smooth, one-team experience.": "Our in-house team handles 3D architectural design, structural engineering, permits, trenching, and full construction.",
+        "Finance Your Pool House Without the Stress": "Finance Your Pool House ADU With Ease",
+        "Simple, flexible financing options. Whether you’re using home equity or starting from scratch, we’ll guide you to the plan that fits your budget.": "IMKAT Homes connects you with flexible lending options so you can build your poolside retreat without draining savings. Tap your existing South Bay home equity or borrow against future post-build value.",
+        "Let’s Build Your Dream Pool House Together": "Let’s Build Your San Jose Pool House Together",
+        "From the first sketch to the final tile, IMKAT Homes delivers custom Pool House ADUs built to your lifestyle, your property, and your timeline.": "From the first site plan to the final poolside tile, IMKAT Homes delivers custom Pool House ADUs tailored to your lot.",
+        "Free consultation & on-site assessment": "Free on-site pool setback & lot assessment",
+        "Licensed & insured Sacramento ADU builders": "Licensed & insured San Jose ADU builders",
+        "Discover Our Latest ADU Builds": "Explore Our Completed ADU Builds",
+        "From modern retreats to guest-ready spaces, a few of our most popular builds.": "From poolside guest retreats to income-generating backyard cottages, a few of our completed builds across Northern California."
+      },
+      "faq": [
+        {
+          "q": "What is a pool house ADU?",
+          "a": "<p>A pool house ADU is a fully permitted, independent secondary dwelling built beside your backyard swimming pool. Unlike an unconditioned pool cabana or storage shed, a pool house ADU includes a permanent kitchen, full bathroom, sleeping area, and climate control so it can legally house overnight guests or long-term tenants.</p>"
+        },
+        {
+          "q": "Can a pool house ADU be built next to an existing pool in San Jose?",
+          "a": "<p>Yes, provided the structure meets foundation setback, glazing, and pool-barrier safety codes. Typically, an ADU foundation must sit at least 5 to 6 feet from the pool water’s edge (or use engineered deep footings so the structure does not surcharge the pool shell), and any windows or glass doors within 5 feet of the water require tempered safety glass.</p>"
+        },
+        {
+          "q": "Do pool houses require different permits than standard ADUs?",
+          "a": "<p>A pool house ADU goes through the same City of San José ADU building permit review, but plans must also satisfy the California Swimming Pool Safety Act (CRC Appendix AX). If the ADU’s doors or windows open directly into the pool enclosure without a separate 60-inch barrier fence between them, the city requires audible exit alarms or self-closing, self-latching door hardware mounted at least 54 inches high, plus equipotential bonding for metal within 5 feet of the pool.</p>"
+        },
+        {
+          "q": "Can a pool house ADU have a full kitchen or just a kitchenette?",
+          "a": "<p>To be permitted as a legal ADU in California, your pool house must include permanent cooking facilities (a cooktop or range, sink, refrigerator space, and food prep counters). If you only want a wet bar, sink, and under-counter fridge without a stove, the structure is permitted as an accessory pool cabana rather than a residential ADU.</p>"
+        },
+        {
+          "q": "Does an existing swimming pool reduce the ADU size I can build in San Jose?",
+          "a": "<p>In most cases, no. Swimming pools are excluded from the 40% rear yard coverage calculation for detached ADUs, and California state law guarantees the right to build up to an 800 square foot ADU regardless of rear yard coverage. As long as your lot has space to meet pool, main-house, and property-line clearances, you can still build a generous poolside unit.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About Pool House ADUs",
+        "text": "Everything you need to know about designing, permitting, and building a pool house ADU in San Jose with IMKAT."
       }
     }
   }

@@ -1,5 +1,5 @@
 import { pageHtml, getPage, getShell, allPaths, SITE_URL } from '@/lib/content';
-import { withAlt, fixCopy, localLinks, localMedia, nameLinks, oneRating, singleH1 } from '@/lib/seo';
+import { withAlt, fixCopy, fixRetirement, localLinks, localMedia, nameLinks, oneRating, singleH1 } from '@/lib/seo';
 import { linkSvgs } from '@/lib/svg';
 import { responsive, lazyImages, MENU } from '@/lib/images';
 import { cssHref, heroPhotos, lightInline } from '@/lib/backgrounds';
@@ -81,7 +81,7 @@ export default function WpPage({ page, html: htmlOverride }) {
       {/* only the popups this page can open, like the live WordPress page */}
       <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id.split(':').pop(), linkSvgs(reno ? officeNumber(shell.popups[id]) : shell.popups[id]))).join('') }} />
       {page.schema.map((s, i) => (
-        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: localMedia(s, SITE_URL) }} />
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: fixRetirement(localMedia(s, SITE_URL)) }} />
       ))}
     </>
   );

@@ -37,6 +37,23 @@ const misc = [
   { source: '/reno/garage-conversion-cost-%D1%81alifornia/', destination: '/reno/garage-conversion-cost-reno/', permanent: true },
 ];
 
+// Published on the live WordPress site, found when all its pages were compared with this site (docs/live-site-comparison.md)
+const liveOnly = [
+  // two offers that have expired (July 31 and September 30, 2026)
+  { source: '/promo/:slug/', destination: '/contact-us/', permanent: false },
+  { source: '/:office(reno|sacramento|bay-area|san-jose|walnut-creek)/promo/:slug/', destination: '/contact-us/', permanent: false },
+  { source: '/reno/general-landing-old/', destination: '/general-landing/', permanent: false },
+  { source: '/reno/investment-landing-old/', destination: '/investment-landing/', permanent: false },
+  // page 2 and up of the old lists: everything is on one page here
+  ...both('/category/:slug/page/:n/', '/blog/', false),
+  ...both('/blog/page/:n/', '/blog/', false),
+  ...both('/models/page/:n/', '/models/', false),
+  ...both('/project/page/:n/', '/project/', false),
+  // the old sitemap, also linked in the footer of the old site
+  { source: '/sitemap_index.xml', destination: '/sitemap.xml', permanent: true },
+  { source: '/:office(reno|sacramento|bay-area|san-jose|walnut-creek)/sitemap_index.xml', destination: '/sitemap.xml', permanent: true },
+];
+
 // WordPress attachment pages linked from a photo gallery
 const attachments = [
   ...both('/project/larch-adu/:photo(larch-ln-exterior-edit|inez-exterior-edit)/', '/project/larch-adu/', true),
@@ -72,8 +89,8 @@ const newOffice = '/:office(walnut-creek|san-jose)';
 const officeSites = [
   { source: `${office}/city/`, destination: '/cities/', permanent: true },
   { source: `${newOffice}/city/`, destination: '/cities/', permanent: false },
-  { source: `${office}/cities/:city(fremont|rocklin)-adu-builder/`, destination: '/cities/:city/', permanent: true },
-  { source: `${newOffice}/cities/:city(fremont|rocklin)-adu-builder/`, destination: '/cities/:city/', permanent: false },
+  { source: `${office}/cities/:city(fremont|rocklin|saratoga)-adu-builder/`, destination: '/cities/:city/', permanent: true },
+  { source: `${newOffice}/cities/:city(fremont|rocklin|saratoga)-adu-builder/`, destination: '/cities/:city/', permanent: false },
   ...cityGroups.map((group) => ({ source: `${office}/cities/:city(${group})/`, destination: '/cities/:city/', permanent: true })),
   ...cityGroups.map((group) => ({ source: `${newOffice}/cities/:city(${group})/`, destination: '/cities/:city/', permanent: false })),
   { source: `${office}/cities/:city/`, destination: '/cities/', permanent: false },
@@ -89,4 +106,4 @@ const officeSites = [
 // Ad landing pages: old versions, and /reno/ copies of pages that only exist on the main site
 const landing = JSON.parse(fs.readFileSync(new URL('./content/landing/redirects.json', import.meta.url), 'utf8')).map((r) => ({ ...r, permanent: false }));
 
-export const legacyRedirects = [...landing, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
+export const legacyRedirects = [...landing, ...liveOnly, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];

@@ -101,7 +101,7 @@
         },
         {
           "name": "Diablo",
-          "href": null
+          "href": "/cities/diablo-adu-builder/"
         },
         {
           "name": "Lafayette",
@@ -624,7 +624,8 @@
               "href": "/cities/alamo-adu-builder/"
             },
             {
-              "name": "Diablo"
+              "name": "Diablo",
+              "href": "/cities/diablo-adu-builder/"
             },
             {
               "name": "Clayton",
@@ -2024,6 +2025,60 @@
           "text": "Custom ADUs for San Ramon lots, from Dougherty Valley and Gale Ranch to Windemere and Bollinger Canyon. Design, city permits, and construction from one team."
         }
       ]
+    },
+    "/walnut-creek/pool-house-adu-builder-walnut-creek/": {
+      "mainPath": "/pool-house-adu-builder-sacramento/",
+      "title": "Walnut Creek Pool House ADU Builder | Poolside Cabanas",
+      "description": "Build a custom pool house ADU in Walnut Creek. IMKAT designs and constructs permitted poolside guest suites across the East Bay.",
+      "canonical": "/walnut-creek/pool-house-adu-builder-walnut-creek/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "text": {
+        "Pool House Builder in Sacramento": "Pool House Builder in Walnut Creek",
+        "Pool House ADU Builder in Sacramento": "Pool House ADU Builder in Walnut Creek",
+        "Custom-built designs tailored to your space": "Custom-built designs tailored to your backyard space",
+        "Perfect for guests, recreation or storage": "Perfect for guests, recreation, or poolside storage",
+        "Boosts property value & monthly income": "Boosts East Bay property value & monthly income",
+        "Fast construction, fully permitted in Sacramento": "Fast construction, fully permitted in Walnut Creek",
+        "Fully permitted in Sacramento": "Fully permitted in Walnut Creek",
+        "Your Backyard, Reimagined with a Pool House ADU": "Your Walnut Creek Backyard, Reimagined With a Pool House ADU",
+        "A Pool House ADU (Accessory Dwelling Unit) is a detached living space built near your pool or backyard for relaxation and function. It can serve as a guest suite, home office, fitness studio, or entertainment area — all within steps of your main home. IMKAT Homes designs pool houses that combine modern style with practical value for Sacramento homeowners.": "A Pool House ADU is a detached living space built near your pool for relaxation and function. It can serve as a guest suite, home office, fitness studio, or entertainment area, all within steps of your main home. IMKAT Homes designs pool houses that combine modern style with practical value for East Bay homeowners.",
+        "Adds comfort and resale value to your property": "Adds comfort and resale value to your Contra Costa property",
+        "Why Homeowners Love Pool House ADUs": "Why Walnut Creek Homeowners Love Pool House ADUs",
+        "A pool house blends relaxation, beauty and everyday function. Here’s why Sacramento homeowners choose IMKAT for their poolside builds.": "A Pool House ADU transforms your backyard into a space that blends relaxation, beauty, and everyday functionality. Here is why homeowners across the East Bay are choosing IMKAT for their poolside builds.",
+        "Create a private guest suite or Airbnb-ready retreat for visiting family or passive income.": "Create a private guest suite, perfect for visiting family or earning rental income.",
+        "Eco-friendly materials, energy-efficient systems and California code compliance.": "Built with eco-friendly materials, energy-efficient systems, and strict California Title 24 code compliance.",
+        "Sacramento’s Modern ADU & Pool House Specialists": "Walnut Creek’s Modern ADU & Pool House Specialists",
+        "Sacramento’s Pool House Specialists": "Walnut Creek’s Pool House Specialists",
+        "Why Homeowners Choose IMKAT Homes": "Why East Bay Homeowners Choose IMKAT Homes",
+        "Local Sacramento Specialists": "Local Walnut Creek Specialists",
+        "We know the local codes, neighborhoods, and building regulations — which means faster permits and fewer headaches.": "We know the local codes, neighborhoods, and Contra Costa County building regulations, which means faster permits and fewer headaches.",
+        "Let’s Build Your Dream Pool House Together": "Let’s Build Your Dream Pool House Together in Walnut Creek",
+        "Free consultation & on-site assessment": "Free consultation & on-site backyard assessment",
+        "Licensed & insured Sacramento ADU builders": "Licensed & insured East Bay ADU builders",
+        "Discover Our Latest ADU Builds": "Discover Our Latest East Bay ADU Builds"
+      },
+      "faq": [
+        {
+          "q": "What is a pool house ADU?",
+          "a": "<p>A pool house ADU is a fully permitted accessory dwelling unit built near or around a pool area. Unlike a simple unpermitted pool cabana or shed, a pool house ADU includes a full kitchen, bathroom, and living space, allowing it to function as a legal, independent residential dwelling.</p>"
+        },
+        {
+          "q": "Can a pool house ADU be built over or around an existing pool?",
+          "a": "<p>In most cases, a pool house ADU must be built with required structural setbacks from both the pool edge and your property lines. Structural placement depends on your specific lot layout, underground pool equipment routing, safety requirements, and Contra Costa County zoning rules. Our team manages all site planning to ensure safe clearance.</p>"
+        },
+        {
+          "q": "Do pool houses require different permits than standard ADUs?",
+          "a": "<p>Pool house ADUs generally follow the same permitting process as standard ADUs, but they often require additional review related to pool safety, setbacks, access, and utility routing. Cities may require extra inspections or safety measures due to proximity to the pool, which can add complexity compared to a standard detached ADU.</p>"
+        },
+        {
+          "q": "Can a pool house ADU have a full kitchen or just a kitchenette?",
+          "a": "<p>A pool house ADU can absolutely include a full kitchen as long as it meets standard ADU requirements. To be permitted as a legal ADU, the unit must have permanent cooking facilities, which typically include a stove or cooktop, sink, and food preparation space. A simple kitchenette without a stove may be allowed for non-dwelling pool houses, but it would not qualify as a legal ADU.</p>"
+        }
+      ],
+      "faqHead": {
+        "title": "Frequently Asked Questions About ADUs",
+        "text": "Everything you need to know about building, pricing, and designing your poolside retreat in Walnut Creek with IMKAT."
+      }
     }
   }
 }
