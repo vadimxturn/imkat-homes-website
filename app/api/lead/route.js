@@ -1,12 +1,10 @@
+import { readLead } from '@/lib/leadBody';
+
 // Receives every form on the site and forwards it to GoHighLevel (or any webhook).
 // Set LEAD_WEBHOOK_URL in Vercel → Project → Settings → Environment Variables.
 export async function POST(req) {
-  let body;
-  try {
-    body = await req.json();
-  } catch {
-    return Response.json({ ok: false, error: 'Invalid JSON' }, { status: 400 });
-  }
+  const { body, error, status } = await readLead(req);
+  if (error) return Response.json({ ok: false, error }, { status });
 
   const lead = {
     ...body,

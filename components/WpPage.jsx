@@ -1,5 +1,5 @@
-import { pageHtml, getShell, allPaths, SITE_URL } from '@/lib/content';
-import { withAlt, fixCopy, localLinks, localMedia, singleH1 } from '@/lib/seo';
+import { pageHtml, getPage, getShell, allPaths, SITE_URL } from '@/lib/content';
+import { withAlt, fixCopy, localLinks, localMedia, nameLinks, singleH1 } from '@/lib/seo';
 import { linkSvgs } from '@/lib/svg';
 import { responsive, MENU } from '@/lib/images';
 
@@ -7,6 +7,7 @@ const shell = getShell();
 // left over from the old WordPress cache plugin: it gives whole sections no height until they are drawn, so the page jumps
 const LAZY_RENDER = / data-wpr-lazyrender(="[^"]*")?/g;
 const PATHS = new Set(allPaths());
+const named = (html) => nameLinks(html, (p) => getPage(p)?.title);
 
 function popupMarkup(id, content) {
   // popups and page forms reuse the same field ids, and a label works on the first match in the page: without
@@ -27,10 +28,10 @@ function popupMarkup(id, content) {
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
  */
 export default function WpPage({ page, html: htmlOverride }) {
-  const html = responsive(singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS))).replace(LAZY_RENDER, '');
+  const html = named(responsive(singleH1(localLinks(withAlt(fixCopy(localMedia(htmlOverride ?? pageHtml(page.id)))), PATHS)))).replace(LAZY_RENDER, '');
   // app.js adds this class to the header after load; having it from the start stops the page from jumping
-  const header = responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
-  const footer = linkSvgs(shell.parts[page.footer] || shell.parts.f759 || '');
+  const header = named(responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU)).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
+  const footer = named(linkSvgs(shell.parts[page.footer] || shell.parts.f759 || ''));
   return (
     <>
       {page.css.map((href) => (

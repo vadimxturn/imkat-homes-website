@@ -1,0 +1,33 @@
+/* Small additions by session B (see HANDOFF.md, task 18). custom.css belongs to session A. */
+
+/* /adu-process/: on phones the step cards filled only 70% of the width */
+@media (max-width: 767px) {
+  body :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) { width: 100% !important; max-width: 100% !important; --width: 100%; }
+}
+/* room for the step number above the title (desktop has this in custom.css) */
+@media (max-width: 1024px) {
+  body :is([data-id="37eae8c"], [data-id="300600b"], [data-id="36aa025"]) > .e-con > .e-con { padding-top: 38px !important; }
+}
+
+/* /contact-us/: keep the email address on one line on phones */
+@media (max-width: 420px) {
+  body .imk-contact__body strong { font-size: 14px; letter-spacing: -.01em; }
+}
+
+/* /blog/: the label on the top card sat under the fixed header */
+@media (max-width: 1024px) {
+  body main [data-id="eb9ea7f"] { padding-top: 84px !important; }
+}
+
+.imk-no-events { grid-column: 1 / -1; text-align: center; padding: 40px 20px; font-size: 17px; line-height: 1.6; }
+body main .imk-no-events a { color: #0F0F0F; font-weight: 600; text-decoration: underline; }
+
+/* /events/ and /reno/events/: Elementor places ::before/::after of its boxes absolutely and stretches them, so the
+   label covered the title and the intro line sat behind it. Event photos kept a fixed height with a blank gap below. */
+body main [data-id="879b5e3"] { display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center; }
+body main [data-id="879b5e3"]::before,
+body main [data-id="879b5e3"]::after { position: static !important; width: auto !important; height: auto !important; min-width: 0 !important; min-height: 0 !important; inset: auto !important; opacity: 1 !important; }
+body main [data-id="879b5e3"]::before { order: -1; margin-bottom: 6px; }
+body main .event-card .event-image { position: relative !important; flex: none; height: auto !important; min-height: 0 !important; aspect-ratio: 16 / 10; }
+body main .event-card .event-image img { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; }
+body main .event-card .event-content { position: static !important; transform: none !important; }
