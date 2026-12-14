@@ -99,3 +99,14 @@ Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog
 - `/reno/cities/reno-adu-builder/` (`content/extra/reno-cities.json`): `$125,000 to $300,000` typical range already published on site.
 - `/reno/garage-conversion-cost-reno/` (`content/wp/html/reno/reno-garage-conversion-cost-reno.html`): `$85,000 to $210,000` published garage conversion reference (linked, not repeated).
 - `/reno/adu-finance/` (`content/wp/html/reno/reno-adu-finance.html`): linked for financing options.
+
+## 10. Review by session B, 2026-12-14 (read this before writing more articles)
+
+- **The county checklist of April 2, 2024 (section 4) is out of date.** Washoe County's amendment summary (June 26, 2026 edition, `https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Amendment%20Summary%2006-26-26.pdf`) lists:
+  - Ordinance 1753, effective January 23, 2026: maximum ADU size "from 50% to 80% of the size of the main dwelling". Square-foot caps unchanged: 1,200 in MDS, 1,500 in the other zones. Also MDS, HDS and urban zones for attached units: 1,200.
+  - Ordinance 1743: ADU rules of the Tahoe Area changed; the 1-acre minimum in Incline Village and Crystal Bay is gone (details on `/reno/cities/incline-village-adu-builder/`).
+  - Ordinance 1732, effective September 27, 2024: "prohibit new STRs in accessory dwellings in the Tahoe Planning Area".
+- Wording of Sections 110.306.20 and 110.306.25 read in the working copy of Ordinance 1753 (`https://www.washoecounty.gov/bcc/files/ordinance%20files/2025/BCC12-16-25-WDCA25-0008_Ordinance.pdf`): 12,000 sq. ft. lot for a detached unit, 5,000 for an attached one, one added off-street parking space, one ADU or guest quarters per parcel, administrative review on half an acre or less, units under 500 sq. ft. and 12 ft tall may sit 5 ft from side and rear lines. There is no "no size limit" for GRA.
+- **Nevada Assembly Bill 396 (2025), in force July 1, 2026**, limits what Washoe County, Reno and Sparks may require (parking, side and rear setbacks, kitchens, long-term rental). The legislature's website refused automated requests, so this was read in two independent summaries (backyardpermit.com/nevada, adupilot.com) and not in the law itself. **Open: check the wording at leg.state.nv.us (NRS 278.257) before an article is approved.**
+- Sparks, Section 20.03.003 (Ord. 2512, 2015): read in a copy of the code at zoneomics.com, because Municode asks for a bot check. It agrees with `/reno/cities/sparks-adu-builder/`. **Open: confirm with Sparks Planning that it has not changed since July 1, 2026.**
+- Compared with the official documents and correct: all City of Reno ADU Guide facts, the FY 26/27 sewer fees, the assessor's rules, the county short-term rental page.

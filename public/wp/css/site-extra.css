@@ -53,3 +53,27 @@ body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free AD
 /* /reno/city/: Sparks instead of the Los Angeles skyline */
 main[data-wp-base*="reno"] .elementor-element.elementor-element-db42103:not(.elementor-motion-effects-element-type-background),
 main[data-wp-base*="reno"] .elementor-element.elementor-element-db42103 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: linear-gradient(rgba(15,15,15,.45), rgba(15,15,15,.45)), url("/wp/img/old/sparks-city.webp") !important; background-size: cover !important; background-position: center !important; }
+
+/* Main menu on laptops: labels and the estimate button stay on one line (below 1200px they still wrap) */
+@media (min-width: 1200px) and (max-width: 1440px) {
+  .wp-header .elementor-element-6fdef54 { padding-left: 24px !important; padding-right: 24px !important; gap: 14px !important; }
+  .wp-header .elementor-element-5888cfd2 { gap: clamp(6px, .8vw, 12px) !important; }
+  .wp-header .elementor-element-5888cfd2 > .e-con { flex: 0 0 auto !important; width: auto !important; gap: 2px !important; }
+  .wp-header .elementor-element-5888cfd2 > .e-con > .elementor-widget :is(.elementor-heading-title, p),
+  .wp-header .elementor-element-5888cfd2 > .e-con > .e-con > .elementor-widget :is(.elementor-heading-title, p) { font-size: clamp(12px, 1.05vw, 14px) !important; white-space: nowrap; }
+  .wp-header .elementor-element-5888cfd2 .imk-mega :is(.elementor-heading-title, p) { white-space: normal; }
+  .wp-header .elementor-element-228a6ac3 { flex: 0 0 auto !important; width: auto !important; }
+  .wp-header .elementor-element-228a6ac3 .elementor-button { white-space: nowrap; padding: 8px 18px !important; font-size: 14px !important; }
+}
+
+/* ADU Process on phones and tablets: the phase title and intro use the full width */
+@media (max-width: 1024px) {
+  body main :is([data-id="609b68c"], [data-id="9194499"], [data-id="81a6e15"]) { width: 100% !important; align-self: stretch !important; }
+}
+
+/* Reno articles: the row of related guides */
+.imk-reno-more { max-width: 1240px; margin: 0 auto; padding: 24px 24px 48px; }
+.imk-reno-more h2 { margin: 0 0 18px; font-family: Montserrat, sans-serif; font-size: 28px; font-weight: 500; color: #0F0F0F; }
+.imk-reno-more ul { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; list-style: none; }
+body main .imk-reno-more a { display: block; padding: 12px 20px; border-radius: 999px; background: #FAF8F3; color: #0F0F0F; font-size: 15px; font-weight: 600; text-decoration: none; }
+body main .imk-reno-more a:hover { background: #D7B285; }
