@@ -69,3 +69,25 @@ Session C wrote the first texts and collected the quotes in `city-details-source
 
 To ask the city: whether Capitola really wants replacement parking in the Coastal Zone.
 Left out on purpose: Fairfield and Dixon dollar amounts, and everything the sources file marks "not confirmed".
+
+### Last 14, written by session B, published December 14, 2026
+
+"Copy of the code" means a site that republishes the municipal code. It is not the city's own page, so check it first if a rule is questioned.
+
+| City | Source | Note |
+|---|---|---|
+| San Mateo | [City standards table](https://www.cityofsanmateo.org/DocumentCenter/View/97477) | City document |
+| Watsonville | [How-to guide, 2025](https://www.watsonville.gov/DocumentCenter/View/26570/ADU-How-To-Guide-2025), [ADU page](https://watsonville.gov/2120/Accessory-Dwelling-Units-ADUs) | City documents |
+| Lodi | [How-to guide, July 2024](https://www.lodi.gov/DocumentCenter/View/7827/City-of-Lodi-ADU-How-to-Guide-PDF), [ADU page](https://www.lodi.gov/1390/Accessory-Dwelling-Units) | City documents. Attached limit is the greater figure, as in the guide |
+| Santa Cruz | [ADU page](https://www.santacruzca.gov/Business-Development/Planning-Division/Accessory-Dwelling-Units-ADUs), [checklist, September 2026](https://www.santacruzca.gov/files/assets/city/v/3/pl/documents/building-amp-safety/adu-jadu-submittal-guide-checklist.pdf), [copy of chapter 24.16](https://gocodebook.com/library/us/ca/santa-cruz-zoning/title-24/part-2-accessory-dwelling-units) | Coastal Zone parking rule not read |
+| Tracy | [ADU page](https://www.cityoftracy.org/Departments/Community-and-Economic-Development/Building-Safety/Accessory-Dwelling-Units-ADUs) | City page for plans, solar, sprinklers, review time. Sizes and heights are state law: the city's current ADU section could not be read |
+| Redwood City | [Draft of the new Article 37, 2026](https://ccag.ca.gov/wp-content/uploads/2026/04/5-A3-RWC-Zoning-Code-Maintenance-Update.pdf) | **Adoption not confirmed.** Only rules that also follow from state law or appear in search results for the current article (20 / 24 ft) are used. Size limit: ask the city |
+| Napa | [Copy of 17.52.015](https://www.zoneomics.com/code/napa-CA/chapter_27) | Amended by O2025-013, September 2, 2025 |
+| Novato | [Copy of 19.34.030](https://gocodebook.com/library/us/ca/novato/chapter-xix-zoning-1/article-3-site-planning-and-general-development-standards/division-19.34-standards-for-specific-land-uses) | Ordinance 1721, January 28, 2025 |
+| Mill Valley | [Copy of chapter 20.90](https://www.zoneomics.com/code/mill-valley-CA/chapter_40) | Ordinance 1362, November 17, 2025 |
+| Scotts Valley | [Copy of chapter 17.57](https://www.zoneomics.com/code/scotts-valley-CA/chapter_36) | Ordinance 16.143, December 17, 2025 |
+| San Rafael | [Copy of 14.16.285](https://www.zoneomics.com/code/san-rafael-CA/chapter_4), [ADU page](https://www.cityofsanrafael.org/adu/) (search result only) | Code from 2022, state law used where it is newer |
+| Pacifica | [Copy of article 4.5](https://www.zoneomics.com/code/pacifica-CA/chapter_5) | Code from 2021, state law used where it is newer |
+| Grass Valley, Manteca | Session C's word-for-word quotes of the code | Codes from 2022. Not opened again: the sites refuse automated reading |
+
+The neighborhood names come from general knowledge, not from a city map. To ask the cities: Redwood City's size limit, Tracy's current ADU section, parking in Santa Cruz's Coastal Zone.
