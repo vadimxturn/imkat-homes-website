@@ -105,7 +105,7 @@ Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog
   - Figure 603.2.2: **10-foot separation** between tree crowns and structures.
   - Defensible space must be maintained for the life of the building; failure to maintain it may impact an insurance claim.
 
-## 10. Nevada State Contractors Board (NSCB)
+## 10a. Nevada State Contractors Board (NSCB)
 - **Source:** Nevada State Contractors Board, official home page
 - **URL:** `https://www.nvcontractorsboard.com/`
 - **Date opened:** 2026-12-14 (HTTP 200, HTML read directly)
@@ -113,7 +113,7 @@ Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog
   - Enabling statute: **NRS 624**.
   - NSCB determines applicant qualifications (written examinations, background investigations, financial responsibility assessments), sets license conditions (field and scope limitations, bond requirements, contractual limits), adopts rules under NRS 624, and enforces discipline (penalties, suspensions, license revocations).
 
-## 11. Existing IMKAT `/reno/` figures reused (no new prices invented)
+## 10b. Existing IMKAT `/reno/` figures reused (no new prices invented)
 - `/reno/cities/reno-adu-builder/` (`content/extra/reno-cities.json`): `$125,000 to $300,000` typical range already published on site.
 - `/reno/garage-conversion-cost-reno/` (`content/wp/html/reno/reno-garage-conversion-cost-reno.html`): `$85,000 to $210,000` published garage conversion reference (linked, not repeated).
 - `/reno/adu-finance/` (`content/wp/html/reno/reno-adu-finance.html`): linked for financing options.
