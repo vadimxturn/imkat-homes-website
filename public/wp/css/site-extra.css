@@ -45,3 +45,11 @@ body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free AD
 .page-id-3394 .elementor-element.elementor-element-4454807 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: linear-gradient(rgba(15,15,15,.32), rgba(15,15,15,.32)), url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp") !important; }
 .page-id-3394 .elementor-element.elementor-element-f96d2f5:not(.elementor-motion-effects-element-type-background),
 .page-id-3394 .elementor-element.elementor-element-f96d2f5 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp") !important; }
+
+/* Reno inner pages: the header has a dark logo and dark menu text, so it gets a white bar (like the main site) */
+.wp-header .elementor-element-35da468.she-header-yes,
+.wp-header .elementor-element-35da468.she-header-yes.elementor-sticky--effects { background-color: #fff !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* /reno/city/: Sparks instead of the Los Angeles skyline */
+main[data-wp-base*="reno"] .elementor-element.elementor-element-db42103:not(.elementor-motion-effects-element-type-background),
+main[data-wp-base*="reno"] .elementor-element.elementor-element-db42103 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: linear-gradient(rgba(15,15,15,.45), rgba(15,15,15,.45)), url("/wp/img/old/sparks-city.webp") !important; background-size: cover !important; background-position: center !important; }
