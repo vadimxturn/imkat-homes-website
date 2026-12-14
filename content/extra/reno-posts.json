@@ -108,5 +108,62 @@
         "a": "In the City of Reno, applications and issued permits expire after 180 days of inactivity. A one-time courtesy extension may be requested 30 days before expiration through onenv.us for $135.00."
       }
     ]
+  },
+  {
+    "path": "/reno/adu-permit-process-reno/",
+    "id": "adu-permit-process-reno",
+    "category": "Reno ADU Permits",
+    "title": "Reno ADU Permit Process: Step by Step",
+    "h1": "Getting an ADU Permit in Reno: Step-by-Step Guide",
+    "description": "Walk through the City of Reno ADU permit process: zoning checks, 2024 building codes, online submittal via onenv.us, fees, and 180-day expiration rules.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/washoe-valley-street.webp",
+    "photoAlt": "Residential street in Washoe County, Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "How Permitting Works"
+      },
+      {
+        "id": "section-2",
+        "title": "Step 1: Zoning Check"
+      },
+      {
+        "id": "section-3",
+        "title": "Step 2: Codes & Utilities"
+      },
+      {
+        "id": "section-4",
+        "title": "Step 3: Submit on OneNV"
+      },
+      {
+        "id": "section-5",
+        "title": "Step 4: Fees & Inspections"
+      },
+      {
+        "id": "section-6",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where do I submit an ADU building permit in Reno?",
+        "a": "All City of Reno building permit applications must be submitted electronically through ONE Regional Licensing & Permits at www.onenv.us. Beginning July 1, 2026, all file handling and hold-comment responses go through the Digital Projects component on that portal."
+      },
+      {
+        "q": "Which building codes apply to a new Reno ADU?",
+        "a": "The City of Reno adopted the 2024 Building Codes and 2023 NEC on July 1, 2025. Effective January 1, 2026, plans are accepted only under the 2024 editions along with the 2024 Northern Nevada Amendments."
+      },
+      {
+        "q": "How long do I have before a Reno permit application or permit expires?",
+        "a": "Both applications and issued permits expire after 180 days of inactivity. Issued permits need a Pass or Partial inspection within the first 180 days and every 180 days afterward. A one-time extension can be requested 30 days before expiration for $135.00."
+      },
+      {
+        "q": "Who do I contact for water, power, planning, and building questions?",
+        "a": "For City of Reno projects, contact Planning at 775-321-8309 (Planning@reno.gov), Building at 775-334-2063 (Permits@reno.gov), TMWA at 775-834-8080, and NV Energy at 775-834-7873."
+      }
+    ]
   }
 ]
