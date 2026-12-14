@@ -334,7 +334,9 @@
         "Ready to Build Your Attached ADU in Sacramento?": "Ready to Build Your Detached ADU in San Jose?",
         "Let IMKAT Homes turn your backyard into a private, profitable living space. From design to permits, we handle it all — on time and within budget.": "Let IMKAT Homes transform your backyard into a private, income-producing living space. From design to permits, we handle everything on time and on budget.",
         "Ready to Build Your Detached ADU in Sacramento?": "Ready to Build Your Detached ADU in San Jose?",
-        "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+        "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical.",
+        "Start Your Home Addition Project": "Start Your Detached ADU",
+        "Smarter Than Moving": "Why Detached"
       },
       "faq": [
         {
@@ -342,24 +344,24 @@
           "a": "<p>A detached ADU on a single-family lot up to 9,000 square feet can be up to 1,000 square feet. On lots of 9,000 square feet or larger, you can build up to 1,200 square feet, subject to 40% rear yard coverage (with at least 800 square feet guaranteed by state law).</p>"
         },
         {
-          "q": "What is an attached ADU (also known as a home extension)?",
-          "a": "<p>An attached ADU, also known as a home extension, is a fully independent living unit that is physically connected to the main home. Even though it is attached, it functions as its own unit with a separate entrance, kitchen, bathroom, and living space.</p>"
+          "q": "What is a detached ADU?",
+          "a": "<p>A detached ADU is a separate building on the same lot as your house. It has its own foundation, roof, entrance, kitchen and bathroom, and shares no walls with the main home.</p>"
         },
         {
-          "q": "Where are attached ADUs usually built?",
-          "a": "<p>Attached ADUs are commonly added to the side or rear of the existing home or created by converting and expanding existing space.</p>"
+          "q": "Where on my lot can a detached ADU go?",
+          "a": "<p>Most are built in the rear yard, at least 4 feet from the side and rear property lines. Utility easements, trees, slope, access for equipment and the distance to your sewer line all affect the final spot. We check each of these during the site visit.</p>"
         },
         {
-          "q": "What is the difference between an attached ADU and a home extension?",
-          "a": "<p>An attached ADU is a fully permitted, independent living unit that happens to be connected to the main home. A standard home extension may simply add space to the existing house, while an attached ADU is legally classified as a separate dwelling with its own entrance, kitchen, and bathroom.</p>"
+          "q": "How much does a detached ADU cost?",
+          "a": "<p>In San Jose and Santa Clara County, most detached ADUs run from $250,000 to $450,000. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
         },
         {
-          "q": "Can an attached ADU share walls but still be a separate unit?",
-          "a": "<p>Yes. Sharing one or more walls with the main home is what defines an attached ADU. Despite this, it remains its own permitted unit with independent living facilities.</p>"
+          "q": "How long does it take to build a detached ADU?",
+          "a": "<p>Construction usually takes 6 to 9 months after the permit is approved. Design and permitting come first and commonly add 2 to 6 months, depending on your city.</p>"
         },
         {
-          "q": "Are attached ADUs cheaper than detached ADUs?",
-          "a": "<p>Generally, attached ADUs can be more cost effective since they may share walls, foundations, or utilities. However, costs vary based on site conditions and structural complexity. In some cases, demolition, retrofitting, or structural upgrades to the existing home may be required, which can reduce or eliminate the cost savings compared to a detached ADU.</p>"
+          "q": "Is a detached ADU better than an attached one?",
+          "a": "<p>A detached unit gives more privacy, can be larger when the main house is small, and usually rents for more. An attached unit shares a wall and utility connections, so it is often cheaper and keeps more of the yard open. See <a href=\"/attached-adu/\">attached ADUs</a> if your lot is tight.</p>"
         }
       ],
       "faqHead": {
