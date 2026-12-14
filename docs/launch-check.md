@@ -30,4 +30,15 @@ Checked on a local production build of `main`. Run it again after the domain mov
 
 - Event photos are large: the Duplex photo is 1.1 MB on wide screens. Phones already get a small copy.
 - Job application files are limited to 3 MB (PDF, Word, text or image), because Vercel refuses requests over 4.5 MB.
-- Page speed scores (Lighthouse) were not measured here.
+- Page speed, measured 2026-12-14 in Chrome as a phone on slow 4G with a slow processor. "Main photo" is when the largest item of the first screen is drawn. The "after" column was measured on a local copy of the build.
+
+  | Page | Main photo before | after | First load before | after |
+  |---|---|---|---|---|
+  | `/` | 11.8 s | 6.3 s | 3.1 MB | 1.4 MB |
+  | `/reno/` | 6.7 s | 3.0 s | 5.1 MB | 0.9 MB |
+  | `/blog/` | 22.1 s | 4.1 s | 10.2 MB | 1.0 MB |
+  | `/detached-adu/` | 16.0 s | 3.1 s | 4.4 MB | 1.5 MB |
+  | `/adu-models/` | 16.0 s | 5.5 s | 3.0 MB | 1.1 MB |
+  | `/interior/` | 6.9 s | 4.5 s | 1.3 MB | 1.2 MB |
+
+  Still heavy, because no smaller copy exists on the server: a 6.8 MB drawing on `/attached-adu/`, a 21 MB animated picture, the home page's phone photo (290 KB), about 50 small background pictures and about 110 PNG photos whose "small" copies are still up to 1.5 MB.

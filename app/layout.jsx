@@ -1,4 +1,5 @@
 import Script from 'next/script';
+import { cssHref } from '@/lib/backgrounds';
 import { BASE_BODY_CLASS, SITE_URL, allPaths } from '@/lib/content';
 
 export const metadata = {
@@ -16,8 +17,8 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="preconnect" href="https://imkat-media.s3.amazonaws.com" />
         <link rel="stylesheet" href="/wp/css/fixes.css" />
-        <link rel="stylesheet" href="/wp/css/custom.css" />
-        <link rel="stylesheet" href="/wp/css/site-extra.css" />
+        <link rel="stylesheet" href={cssHref('/wp/css/custom.css')} />
+        <link rel="stylesheet" href={cssHref('/wp/css/site-extra.css')} />
       </head>
       <body className={BASE_BODY_CLASS} suppressHydrationWarning>
         <a className="skip-link screen-reader-text" href="#content">Skip to content</a>

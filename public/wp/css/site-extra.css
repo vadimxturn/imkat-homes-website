@@ -77,3 +77,11 @@ main[data-wp-base*="reno"] .elementor-element.elementor-element-db42103 > .eleme
 .imk-reno-more ul { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; list-style: none; }
 body main .imk-reno-more a { display: block; padding: 12px 20px; border-radius: 999px; background: #FAF8F3; color: #0F0F0F; font-size: 15px; font-weight: 600; text-decoration: none; }
 body main .imk-reno-more a:hover { background: #D7B285; }
+
+/* Phones: smaller copy of a background photo set in a style attribute (lib/backgrounds.js) */
+@media (max-width: 767px) {
+  [style*="--imk-phone-bg"] { background-image: var(--imk-phone-bg) !important; }
+}
+
+/* Home page slideshow: the hidden slides wait until the first photo and the rest of the page are there (class set in WpPage.jsx) */
+html:not(.imk-loaded) #hero-slideshow .slide:not(.active) { background-image: none !important; }
