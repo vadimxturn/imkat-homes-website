@@ -39,5 +39,5 @@ each pair of pages was compared.
 
 ## To check or decide
 
-- The city rules are the client's own published text. The figures were not checked against each city's code here.
+- The city rules were checked on December 14, 2026: see `city-details-check.md`. All 55 against state law, seven against the city's or county's own text. Nine places may have newer rules that a person has to confirm.
 - Ad and visitor tracking (Google Tag Manager, CallRail, Ahrefs, Cloudflare, Trustindex) runs on the live site and not here. On hold.

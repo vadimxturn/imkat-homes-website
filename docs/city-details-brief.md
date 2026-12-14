@@ -69,6 +69,9 @@ Plain sentences, 3 to 10 per key. No headings, lists or links inside the text. W
 5. State rules to keep right: a junior ADU is up to 500 sq. ft. inside the house. Impact fees are not charged on an ADU of
    750 sq. ft. of interior livable space or less. The decision is due within 60 days of a complete application. A city cannot block
    an 800 sq. ft. unit with 4 ft side and rear setbacks.
+   The owner has to live on the property for a junior ADU only when that unit shares a bathroom with the house. No school fee under
+   500 sq. ft. State law also lets one lot combine a conversion, a detached unit of up to 800 sq. ft. and a junior ADU (Section 66323).
+   Check whether the city adopted new ADU rules in 2026: several did.
 6. Do not write about prices, rent, financing, the number of homes IMKAT built there, or anything about IMKAT that is not in the examples.
 7. Do not copy sentences from another city's entry and only change the name. If a fact is not confirmed for this city, leave it out.
 
