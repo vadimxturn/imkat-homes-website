@@ -81,3 +81,20 @@ Plain sentences, 3 to 10 per key. No headings, lists or links inside the text. W
 - Commit after every 3 cities, with the sources.
 - After the first 3 cities, stop and tell the user, so session B can check the quality before you go on.
 - Before the last commit, run `npm run build` and write in the sources file whether it passed.
+
+## Review of the first 9 cities (session B, December 14, 2026)
+
+The sources table is very good: keep doing it exactly like that. The 9 texts are corrected and on the site
+(`content/extra/city-details.json`). Compare yours with the published ones, then write the other 14 the same way:
+
+1. **Length: 500 to 700 words per city in total.** The drafts had 800 to 1,230. Keep what a homeowner needs. Leave out code paragraph
+   numbers, meter sizes, appeal periods and building-code details.
+2. **No research notes in the text.** Never write "could not be opened", "not confirmed", "during research", "the PDF was not readable".
+   Those go in `docs/city-details-sources.md` only. If a fact is missing, leave the sentence out.
+3. **Do not explain conflicts** ("the code still cites older numbering"). Write the rule that applies today.
+4. **An old local code is not the rule.** If a city's code is from before 2020, look for the city's ADU handout first. Daly City was
+   written from its 2017 code, but its own guide says state law replaced it.
+5. **If a PDF is a scan,** take a screenshot of each page and read it. Do not skip it.
+6. **Check that each neighborhood is really inside the city.** Lincoln Village is county land, not Stockton.
+7. No email addresses or phone numbers.
+8. Commit only. Do not push and do not merge into `main`: session B does that after the check.

@@ -51,3 +51,21 @@ A person has to open these, or ask the city. Their pages refuse automated readin
 | San Jose | A zoning update was planned for mid-2026 |
 
 All other cities in the file: no newer ordinance was looked for. Their local figures have not been compared with the city's code.
+
+## The 23 cities of C11
+
+Session C wrote the first texts and collected the quotes in `city-details-sources.md`. Session B checks, shortens and publishes them.
+
+### First 9, published December 14, 2026
+
+| City | Opened again by session B | Result |
+|---|---|---|
+| Hayward | [Checklist, April 2026](https://www.hayward-ca.gov/sites/default/files/2026-08/DSP-SFR-ADU-Checklist-APR26-With-Attachments.pdf) | Right |
+| Stockton | [ADU Guide, June 2026](https://cms3.revize.com/revize/stockton/ADU%20Guide_June2026.pdf) | Right. "Lincoln Village" removed from the places inside the city: it is county land |
+| Benicia | [Summary sheet, July 2026](https://beniciacarebuild.govoffice2.com/vertical/Sites/%7BF991A639-AAED-4E1A-9735-86EA195E2C8D%7D/uploads/Benicia_ADU_Flyer_2026_7.6.26.pdf) and Ordinance 25-12 | Right. The sheet still prints an older attached size limit. The ordinance's table is used |
+| Daly City | [ADU Guide](https://www.dalycity.org/DocumentCenter/View/1145/Accessory-Dwelling-Unit-Guide-PDF) (a scan, read with text recognition) | **Rewritten.** The draft used the city's 2017 code. The guide says state law has replaced its conflicting rules since January 1, 2020. Height is 18 / 20 ft, attached up to 850 / 1,000 sq. ft. or half the house |
+| American Canyon | [City ADU page](https://www.americancanyon.gov/Work/Community-Infrastructure-Development/Community-Development/Building-Division/Accessory-Dwelling-Units-ADUs) | Right |
+| Walnut Creek, Capitola, Dixon, Fairfield | Not opened again: the sites refuse automated reading | Compared with session C's word-for-word quotes and with state law |
+
+To ask the city: whether Capitola really wants replacement parking in the Coastal Zone.
+Left out on purpose: Fairfield and Dixon dollar amounts, and everything the sources file marks "not confirmed".
