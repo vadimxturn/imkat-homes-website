@@ -35,3 +35,27 @@ for files, swaps in TEXT.items():
             open(fp, "w").write(new)
             t += 1
 print("sections removed:", n, "| text edits:", t)
+
+# model pages: the "Let's turn your backyard into a beautiful, income-generating space" line and its
+# "Book Your Free Consultation" button above the estimate block (owner, 2026-12-14). The estimate block stays.
+import re
+LINE = re.compile(r"turn your backyard into a beautiful, income-generating space")
+r = 0
+for f in ("1-bedroom-adu-model.html", "reno/reno-1-bedroom-adu-model.html", "reno/reno-2-bedroom-adu-models.html",
+          "reno/reno-3-bedroom-adu-models.html", "reno/reno-duplex-adu-models.html"):
+    fp = os.path.join(REPO, "content", "wp", "html", f)
+    if not os.path.exists(fp):
+        continue
+    s = BeautifulSoup(open(fp).read(), "html.parser")
+    hit = s.find(string=LINE)
+    if not hit:
+        continue
+    box = next(p for p in hit.parents if "e-con" in (p.get("class") or []))
+    nxt = box.find_next_sibling(attrs={"data-widget_type": "button.default"})
+    if nxt and "Consultation" in nxt.get_text():
+        nxt.decompose()
+    box.decompose()
+    open(fp, "w").write(str(s))
+    r += 1
+print("model pages: consultation line removed on", r)
+
