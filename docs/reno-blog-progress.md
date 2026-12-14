@@ -1,12 +1,12 @@
 # Reno blog progress (Task C8)
 
 Branch: `session-c/reno-blog`
-Status: **Steps 1 and 2 complete (12/20 articles built).** Ready for Step 3 (final 8 articles: snow/frost/wind, wildfire areas, detached vs. attached, tiny home vs. ADU, aging parents, build timeline, Nevada construction contract, checking a licensed Nevada contractor).
+Status: **All 3 steps complete (20/20 Nevada/Reno blog articles built).** All articles stay `"approved": false` (`noindex`, excluded from `/sitemap.xml`) until the owner reviews and approves them.
 
 ## Build & verification summary
 
-- `npm run build`: **PASSED** (Next.js 15.5.29, `877/877` static pages generated, **zero errors and zero warnings**).
-- Automated audit across all **12/12** built articles: **12/12 PASSED** (1 `<h1>`, title ≤ 60c, description 120–159c, `noindex`, excluded from `/sitemap.xml`, zero California/Sacramento/Bay Area/Title 24/CSLB/CalHFA/JADU/`AB ##`/`SB ##`/Nevada license hits; the single case-insensitive `ab ` match on `/reno/garage-conversion-adu-reno/` was the word `"Slab"`).
+- `npm run build`: **PASSED** (Next.js 15.5.29, `885/885` static pages generated, **zero errors and zero warnings**).
+- Full automated audit across all **20/20** built articles: **20/20 PASSED** (1 `<h1>`, title ≤ 60c, description 120–159c, `noindex`, excluded from `/sitemap.xml`, zero California/Sacramento/Bay Area/Title 24/CSLB/CalHFA/JADU/`AB ##`/`SB ##`/Nevada license hits).
 - Live `next start` + automated audit across all 3 Step 1 articles: **3/3 PASSED**:
   - `OK=True | HTTP 200 | /reno/adu-rules-reno-sparks-washoe-county/ | h1=1 | title=39c | desc=148c | noindex=True | in_sitemap=False | banned=[]`
   - `OK=True | HTTP 200 | /reno/adu-cost-reno/ | h1=1 | title=34c | desc=148c | noindex=True | in_sitemap=False | banned=[]`
@@ -37,6 +37,19 @@ Status: **Steps 1 and 2 complete (12/20 articles built).** Ready for Step 3 (fin
 | `/reno/adu-property-tax-nevada/` | `Property Tax After Adding an ADU in NV` (38) | 157 | Washoe County Assessor Real Property (`NRS 361.227`, `361.260`, `361.025`) |
 | `/reno/adu-financing-options-reno/` | `How to Finance an ADU in Reno, NV` (33) | 153 | Existing `/reno/adu-finance/` & `/reno/adu-cost-reno/` (no invented rates) |
 | `/reno/garage-conversion-adu-reno/` | `Turning a Garage Into an ADU in Reno` (36) | 155 | City of Reno ADU Guide (`10/13/25`), Building Permits page; links to `/reno/garage-conversion-cost-reno/` |
+
+## Step 3 articles (8/8 built)
+
+| Address | Title (chars) | Desc (chars) | Official source(s) used |
+| --- | --- | --- | --- |
+| `/reno/adu-snow-frost-wind-design-reno/` | `Snow, Frost & Wind Design for Reno ADUs` (39) | 150 | City of Reno Building Permits (2024 IRC / Northern Nevada Amendments), ADU Guide |
+| `/reno/adu-wildfire-areas-washoe-county/` | `Building an ADU in Washoe Wildfire Areas` (40) | 145 | Truckee Meadows Fire Protection District (`tmfpd.us/defensible-space/`, WUI Table 603.2) |
+| `/reno/detached-vs-attached-adu-reno/` | `Detached vs. Attached ADU in Reno, NV` (37) | 145 | City of Reno ADU Guide (`10/13/25`) |
+| `/reno/tiny-home-vs-adu-nevada/` | `Tiny Home vs. ADU in Reno & Nevada` (34) | 148 | City of Reno ADU Guide (`10/13/25`), Washoe County Checklist (`April 2, 2024`) |
+| `/reno/adu-for-aging-parents-reno/` | `Building an ADU for Aging Parents in Reno` (41) | 152 | City of Reno ADU Guide (`10/13/25`) |
+| `/reno/how-long-to-build-an-adu-reno/` | `How Long Does It Take to Build a Reno ADU?` (42) | 152 | City of Reno Building Permits (180-day deadlines), Washoe County Checklist |
+| `/reno/nevada-adu-construction-contract/` | `Nevada ADU Construction Contract Checklist` (42) | 149 | Nevada State Contractors Board (`NRS 624`), City of Reno Building Permits |
+| `/reno/check-nevada-licensed-contractor/` | `How to Check a Licensed Nevada Contractor` (41) | 148 | Nevada State Contractors Board (`nvcontractorsboard.com`, `NRS 624`) |
 
 ## Files changed (all within brief)
 

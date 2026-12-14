@@ -95,7 +95,25 @@ Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog
   - STR Administrative Permit (Tier II) applications accepted on standard intake day — **the 8th of each month** (next business day if non-working).
   - Permit renewals cannot start earlier than **30 days before permit expiration**.
 
-## 9. Existing IMKAT `/reno/` figures reused (no new prices invented)
+## 9. Truckee Meadows Fire Protection District — Defensible Space (WUI)
+- **Source:** Truckee Meadows Fire Protection District (TMFPD), *Defensible Space*
+- **URL:** `https://tmfpd.us/defensible-space/`
+- **Date opened:** 2026-12-14 (HTTP 200, HTML read directly)
+- **Verified wording / facts:**
+  - "Any building or structure built in the jurisdiction of the Truckee Meadows Fire Protection on or after August 2013 has been subjected to the provisions of the International Wildland-Urban Interface Code (WUI) if the building or structure was built in an area designated as Moderate, High, or Extreme Hazard."
+  - Table 603.2 Required Defensible Space (fuel modification distance): **Moderate hazard 30 feet**, **High hazard 50 feet**, **Extreme hazard 100 feet** (may increase up to 1.5× depending on water supply availability at construction, or per site-specific fire protection plan).
+  - Figure 603.2.2: **10-foot separation** between tree crowns and structures.
+  - Defensible space must be maintained for the life of the building; failure to maintain it may impact an insurance claim.
+
+## 10. Nevada State Contractors Board (NSCB)
+- **Source:** Nevada State Contractors Board, official home page
+- **URL:** `https://www.nvcontractorsboard.com/`
+- **Date opened:** 2026-12-14 (HTTP 200, HTML read directly)
+- **Verified wording / facts:**
+  - Enabling statute: **NRS 624**.
+  - NSCB determines applicant qualifications (written examinations, background investigations, financial responsibility assessments), sets license conditions (field and scope limitations, bond requirements, contractual limits), adopts rules under NRS 624, and enforces discipline (penalties, suspensions, license revocations).
+
+## 11. Existing IMKAT `/reno/` figures reused (no new prices invented)
 - `/reno/cities/reno-adu-builder/` (`content/extra/reno-cities.json`): `$125,000 to $300,000` typical range already published on site.
 - `/reno/garage-conversion-cost-reno/` (`content/wp/html/reno/reno-garage-conversion-cost-reno.html`): `$85,000 to $210,000` published garage conversion reference (linked, not repeated).
 - `/reno/adu-finance/` (`content/wp/html/reno/reno-adu-finance.html`): linked for financing options.
