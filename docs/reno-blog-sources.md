@@ -74,7 +74,28 @@ Every rule, number, fee, code section, and deadline used in the Step 1 Reno blog
 - **Verified repo wording:** Unit must match architectural style and materials of the main house; uses the same water, electric, and gas meters as the house; city does not issue a separate address.
 - **Not yet opened directly:** Live Municode text for Sparks Municipal Code `20.03.003` was not directly accessible via curl/HTTP in this environment, so **exact Sparks lot-size, setback, height, and square-footage numbers are marked "confirm with City of Sparks Planning (`775-353-2300` / `planningreview@sparksnv.gov`)" rather than stated from memory.**
 
-## 7. Existing IMKAT `/reno/` figures reused (no new prices invented)
+## 7. Washoe County Assessor — Real Property Valuation (NRS 361)
+- **Source:** Washoe County Assessor's Office, *Real Property*
+- **URL:** `https://www.washoecounty.gov/assessor/real_property/index.php`
+- **Date opened:** 2026-12-14 (HTTP 200, HTML read directly)
+- **Verified wording / facts:**
+  - All Nevada counties must use the **cost approach** under **NRS 361.227**: "taxable value" = full cash value of the land + estimated replacement cost of improvements (using **Marshall & Swift Valuation Service**) minus statutory depreciation of **1.5% per year of age**.
+  - **NRS 361.260**: Assessor determines taxable value annually (statute requires reappraisal at least once every 5 years; Washoe County currently reappraises annually).
+  - **NRS 361.025**: Total taxable value cannot exceed "full cash value" (market value).
+  - Appeals to the **Washoe County Board of Equalization** must be returned **no later than January 15** of the year taxes are due.
+
+## 8. Washoe County Planning — Short-Term Rentals (Article 319)
+- **Source:** Washoe County Community Services Department, Planning Division, *Short Term Rentals* (updated July 28, 2026)
+- **URL:** `https://www.washoecounty.gov/csd/planning_and_development/short_term_rentals/index.php`
+- **Date opened:** 2026-12-14 (HTTP 200, HTML read directly)
+- **Contacts:** `str@washoecounty.gov` / `775-328-6100`.
+- **Verified wording / facts:**
+  - Adopted ordinance: **Washoe County Code Chapter 110, Article 319**.
+  - Master Fee Schedule updated annually on **July 1**.
+  - STR Administrative Permit (Tier II) applications accepted on standard intake day — **the 8th of each month** (next business day if non-working).
+  - Permit renewals cannot start earlier than **30 days before permit expiration**.
+
+## 9. Existing IMKAT `/reno/` figures reused (no new prices invented)
 - `/reno/cities/reno-adu-builder/` (`content/extra/reno-cities.json`): `$125,000 to $300,000` typical range already published on site.
 - `/reno/garage-conversion-cost-reno/` (`content/wp/html/reno/reno-garage-conversion-cost-reno.html`): `$85,000 to $210,000` published garage conversion reference (linked, not repeated).
 - `/reno/adu-finance/` (`content/wp/html/reno/reno-adu-finance.html`): linked for financing options.

@@ -1,11 +1,12 @@
 # Reno blog progress (Task C8)
 
 Branch: `session-c/reno-blog`
-Status: **Step 1 complete (3/20 articles built). Stopping here for review before writing Step 2 (9 articles) and Step 3 (8 articles).**
+Status: **Steps 1 and 2 complete (12/20 articles built).** Ready for Step 3 (final 8 articles: snow/frost/wind, wildfire areas, detached vs. attached, tiny home vs. ADU, aging parents, build timeline, Nevada construction contract, checking a licensed Nevada contractor).
 
 ## Build & verification summary
 
-- `npm run build`: **PASSED** (Next.js 15.5.29, `868/868` static pages generated, **zero errors and zero warnings**).
+- `npm run build`: **PASSED** (Next.js 15.5.29, `877/877` static pages generated, **zero errors and zero warnings**).
+- Automated audit across all **12/12** built articles: **12/12 PASSED** (1 `<h1>`, title ≤ 60c, description 120–159c, `noindex`, excluded from `/sitemap.xml`, zero California/Sacramento/Bay Area/Title 24/CSLB/CalHFA/JADU/`AB ##`/`SB ##`/Nevada license hits; the single case-insensitive `ab ` match on `/reno/garage-conversion-adu-reno/` was the word `"Slab"`).
 - Live `next start` + automated audit across all 3 Step 1 articles: **3/3 PASSED**:
   - `OK=True | HTTP 200 | /reno/adu-rules-reno-sparks-washoe-county/ | h1=1 | title=39c | desc=148c | noindex=True | in_sitemap=False | banned=[]`
   - `OK=True | HTTP 200 | /reno/adu-cost-reno/ | h1=1 | title=34c | desc=148c | noindex=True | in_sitemap=False | banned=[]`
@@ -22,6 +23,20 @@ Status: **Step 1 complete (3/20 articles built). Stopping here for review before
 | `/reno/adu-rules-reno-sparks-washoe-county/` | `ADU Rules: Reno, Sparks & Washoe County` (39) | 148 | ~1,204 | HTTP 200, 1 `<h1>`, `noindex`, excluded from sitemap, 0 banned terms, official Reno + Washoe PDFs opened directly (`docs/reno-blog-sources.md`) | (1) Live Municode text for Sparks SMC `20.03.003` could not be opened directly here, so Sparks lot-size/setback/height/size rows say "Confirm with Sparks Planning" — verify if you want exact numbers added. (2) Washoe County's April 2, 2024 checklist has a typo repeating "HDR" instead of "LDR" on line 3.b — confirm LDR cap with Washoe County Planning. (3) Confirm Nevada contractor's license wording before publishing. |
 | `/reno/adu-cost-reno/` | `How Much Does an ADU Cost in Reno?` (34) | 148 | ~881 | HTTP 200, 1 `<h1>`, `noindex`, excluded from sitemap, 0 banned terms, official Reno ADU Guide + FY 26/27 Sewer Connection PDFs opened directly | (1) Confirm the `$125,000–$300,000` range already published on `/reno/cities/reno-adu-builder/` is still current for Reno. (2) Note FY 26/27 sewer connection rates (`$13,115` TMWRF / `$15,946` Lawton-Verdi / `$13,010` RSWRF) are higher than the `10/13/25` ADU Guide range (`$8,744–$13,235`); both are presented clearly. |
 | `/reno/adu-permit-process-reno/` | `Reno ADU Permit Process: Step by Step` (37) | 152 | ~955 | HTTP 200, 1 `<h1>`, `noindex`, excluded from sitemap, 0 banned terms, official Reno Building Permits page + ADU Guide + OneNV opened directly | Confirm whether you want to publish a target plan-review turnaround estimate after checking Reno's current average cycle time (not stated in the opened PDFs). |
+
+## Step 2 articles (9/9 built)
+
+| Address | Title (chars) | Desc (chars) | Official source(s) used |
+| --- | --- | --- | --- |
+| `/reno/adu-size-height-setback-reno/` | `ADU Size, Height & Setback Limits in Reno` (41) | 147 | City of Reno ADU Guide (`10/13/25`), Washoe County Checklist (`April 2, 2024`) |
+| `/reno/adu-parking-requirements-reno/` | `ADU Parking Requirements in Reno, NV` (36) | 156 | City of Reno ADU Guide (`10/13/25`), Washoe County Checklist |
+| `/reno/adu-utility-connections-fees-reno/` | `ADU Utility Connections & Fees in Reno` (38) | 143 | City of Reno FY 26/27 Sewer Connection Fees, ADU Guide (`10/13/25`) |
+| `/reno/adu-wells-septic-washoe-county/` | `ADUs on Wells & Septic in Washoe County` (39) | 159 | Washoe County Detached Accessory Dwelling Checklist (`April 2, 2024`) |
+| `/reno/hoas-and-adus-nevada/` | `HOAs and ADUs in Reno & Northern Nevada` (39) | 158 | City of Reno ADU Guide (`10/13/25`, citing RMC `18.01.305`) |
+| `/reno/renting-out-adu-reno/` | `Renting Out an ADU in Reno & Washoe County` (42) | 146 | City of Reno ADU Guide (`10/13/25`), Washoe County STR page (`July 28, 2026`, Article 319) |
+| `/reno/adu-property-tax-nevada/` | `Property Tax After Adding an ADU in NV` (38) | 157 | Washoe County Assessor Real Property (`NRS 361.227`, `361.260`, `361.025`) |
+| `/reno/adu-financing-options-reno/` | `How to Finance an ADU in Reno, NV` (33) | 153 | Existing `/reno/adu-finance/` & `/reno/adu-cost-reno/` (no invented rates) |
+| `/reno/garage-conversion-adu-reno/` | `Turning a Garage Into an ADU in Reno` (36) | 155 | City of Reno ADU Guide (`10/13/25`), Building Permits page; links to `/reno/garage-conversion-cost-reno/` |
 
 ## Files changed (all within brief)
 
