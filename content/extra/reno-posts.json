@@ -415,5 +415,128 @@
         "a": "Per Washoe County Planning (updated July 28, 2026), Tier II Administrative Permit applications are accepted on the 8th of each month (or the next business day if non-working)."
       }
     ]
+  },
+  {
+    "path": "/reno/adu-property-tax-nevada/",
+    "id": "adu-property-tax-nevada",
+    "category": "Reno ADU Cost",
+    "title": "Property Tax After Adding an ADU in NV",
+    "h1": "How Adding an ADU Affects Property Tax in Reno and Washoe County",
+    "description": "Under NRS 361.227, Washoe County values ADUs using the cost approach (Marshall & Swift minus 1.5%/yr depreciation). Learn valuation rules and Jan 15 appeals.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13063200/Fairway-DJI-0377-1-scaled-1-1-1.webp",
+    "photoAlt": "Aerial view of a residential property in the Reno area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "How ADUs Affect Tax"
+      },
+      {
+        "id": "section-2",
+        "title": "Nevada Cost Approach"
+      },
+      {
+        "id": "section-3",
+        "title": "Appeal Deadline (Jan 15)"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How does the Washoe County Assessor value a new ADU?",
+        "a": "Under NRS 361.227, all Nevada counties use the cost approach: full cash value of the land plus replacement cost of improvements (using Marshall & Swift Valuation Service) minus 1.5% depreciation per year of age."
+      },
+      {
+        "q": "When is the deadline to appeal a Washoe County property assessment?",
+        "a": "Completed appeal forms to the Washoe County Board of Equalization must be returned no later than January 15 of the year in which the taxes are due."
+      }
+    ]
+  },
+  {
+    "path": "/reno/adu-financing-options-reno/",
+    "id": "adu-financing-options-reno",
+    "category": "Reno ADU Cost",
+    "title": "How to Finance an ADU in Reno, NV",
+    "h1": "Ways to Finance an ADU in Reno, Sparks, and Washoe County",
+    "description": "Compare common ADU financing options in Reno — cash, HELOC, home equity loan, cash-out refinance, and construction loans — plus questions to ask lenders.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/sparks-city.webp",
+    "photoAlt": "Residential neighborhood in the Reno-Sparks area",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Financing Overview"
+      },
+      {
+        "id": "section-2",
+        "title": "Common Loan Options"
+      },
+      {
+        "id": "section-3",
+        "title": "Questions for Lenders"
+      },
+      {
+        "id": "section-4",
+        "title": "Related Resources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the main ways to pay for an ADU in Reno?",
+        "a": "Homeowners typically use cash/savings, a HELOC or home equity loan, a cash-out refinance, or a renovation/construction loan. Compare total fees, draw schedules, and rate impact with a licensed lender."
+      },
+      {
+        "q": "Should I budget for city fees separately from construction?",
+        "a": "Yes. City of Reno sewer connection, road impact, park, and police fees are due at permit issuance, so keep them clearly separated in your budget."
+      }
+    ]
+  },
+  {
+    "path": "/reno/garage-conversion-adu-reno/",
+    "id": "garage-conversion-adu-reno",
+    "category": "Reno ADU Rules",
+    "title": "Turning a Garage Into an ADU in Reno",
+    "h1": "Turning a Garage Into an ADU in Reno: Rules, Parking, and Permits",
+    "description": "Plan a garage-to-ADU conversion in Reno: lot size, on-site parking, 2024 building codes, utilities, and OneNV permitting. Links to current Reno cost guide.",
+    "date": "December 14, 2026",
+    "isoDate": "2026-12-14",
+    "photo": "/wp/img/old/washoe-valley-street.webp",
+    "photoAlt": "Residential street in Washoe County, Northern Nevada",
+    "approved": false,
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "Is a Garage Conversion Allowed?"
+      },
+      {
+        "id": "section-2",
+        "title": "Zoning & Parking Checks"
+      },
+      {
+        "id": "section-3",
+        "title": "Codes, Utilities & Permits"
+      },
+      {
+        "id": "section-4",
+        "title": "Official Sources"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where can I find garage conversion pricing for Reno?",
+        "a": "We maintain a dedicated breakdown on our garage conversion cost in Reno page rather than duplicating those numbers here."
+      },
+      {
+        "q": "Which building codes govern a garage conversion in Reno?",
+        "a": "Plans submitted as of January 1, 2026 must meet the 2024 IRC, 2024 IECC, 2024 UPC, 2024 IMC, 2023 NEC, and 2024 Northern Nevada Amendments."
+      }
+    ]
   }
 ]
