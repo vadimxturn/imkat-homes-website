@@ -2176,3 +2176,6 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   .imk-ty .imk-svc__ctas { flex-direction: column; align-items: stretch; }
 }
 @media (max-width: 767px) { .imk-ty-proj .projects-wrapper { display: block !important; } }
+
+/* Projects page: the old WordPress "Load More" button is replaced by the site's own (.imk-more) */
+.projects-filter-wrapper .load-more-mg-wrap { display: none !important; }
