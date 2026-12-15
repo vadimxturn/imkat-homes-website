@@ -309,3 +309,56 @@ export interface EventSharedSection {
 
 export type EventSection = EventDetailsSection | EventSharedSection;
 export type EventSectionType = EventSection['type'];
+
+// ---- model pages (content/templates/model-page.json)
+
+/** Photo, name, size and rooms, "Build This Model" and the consultation popup; drawn once for wide screens, once for phones */
+export interface ModelHeroSection {
+  type: 'modelHero';
+  build: TemplateText;
+  consult: Link;
+}
+
+export interface ModelOverviewSection {
+  type: 'modelOverview';
+  title: TemplateText;
+  featuresTitle: TemplateText;
+}
+
+export interface ModelStylesSection {
+  type: 'modelStyles';
+}
+
+/** Main site: what the plan costs (with the calculator) and how it compares with the closest plans */
+export interface ModelBuySection {
+  type: 'modelBuy';
+  cost: { eyebrow: TemplateText; title: TemplateText };
+  compare: {
+    eyebrow: TemplateText;
+    title: TemplateText;
+    text: TemplateText;
+    duplexText: TemplateText;
+    columns: { plan: string; size: string; rooms: string; cost: string; fees: string };
+    current: TemplateText;
+    note: TemplateText;
+  };
+}
+
+/** A block every model page of the site shows as captured; the designer and closing blocks link to this plan */
+export interface ModelSharedSection {
+  type: 'modelShared';
+  block: 'designer' | 'resources' | 'reviews' | 'cta';
+}
+
+export interface ModelRelatedSection {
+  type: 'modelRelated';
+}
+
+export interface ModelFaqSection {
+  type: 'modelFaq';
+  /** Main site: the plan's own questions first, under this head. Left out: the site's questions as captured */
+  own?: FaqHead;
+}
+
+export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelBuySection | ModelSharedSection | ModelRelatedSection | ModelFaqSection;
+export type ModelSectionType = ModelSection['type'];

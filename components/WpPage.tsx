@@ -13,10 +13,11 @@ import CityTemplate from '@/components/templates/CityTemplate';
 import PostTemplate from '@/components/templates/PostTemplate';
 import ProjectTemplate from '@/components/templates/ProjectTemplate';
 import EventTemplate from '@/components/templates/EventTemplate';
+import ModelTemplate from '@/components/templates/ModelTemplate';
 import type { PageTemplateRef } from '@/types/content';
 
 // The components that draw the page types built from data
-const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate };
+const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate, model: ModelTemplate };
 
 const shell: Shell = getShell();
 // Elementor hides the background photos of sections further down until a script marks them as loaded. PHOTOS_ON_SCROLL

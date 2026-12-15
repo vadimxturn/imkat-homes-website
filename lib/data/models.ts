@@ -1,0 +1,110 @@
+// Every model plan page of the main site (/models/…/) and of /reno/models/…/ in one shape (types/model.ts), read from
+// the captured WordPress pages. A page whose HTML is not the shared model layout stays a captured page.
+import fs from 'node:fs';
+import path from 'node:path';
+import mainPages from '@/content/wp/pages.json';
+import renoPages from '@/content/wp/pages-reno.json';
+import { attr, byDataId, decode, inner, plain } from '@/lib/html/elements';
+import { pagePath } from '@/lib/data/validate';
+import { fixProjectCopy } from '@/lib/buyerPages';
+import { fixCopy, localLinks } from '@/lib/seo';
+import { pathSet } from '@/lib/render/polish';
+import { renoCopy } from '@/lib/renoCopy';
+import type { PageRecord, PagePath, SiteId } from '@/types/content';
+import type { Model } from '@/types/model';
+
+// Elementor ids of the model layout (WordPress template 2347). The hero is drawn twice: wide screens and phones.
+const PART = {
+  category: { wide: '32cee82', phone: 'e89c0a5' },
+  name: { wide: '46c47fe', phone: '71e980c' },
+  facts: { wide: '5cf5a83', phone: 'f0f8f8d' },
+  build: '5168937',
+  floorPlan: '9bf748b',
+  intro: '4b2f7f9',
+  features: '7012723',
+  styles: '8ecad26',
+  related: '2c57f2b',
+} as const;
+const LAYOUT = 'elementor-2347';
+const IS_MODEL = /^(\/reno)?\/models\/[a-z0-9-]+\/$/;
+const DESIGNER = /https:\/\/contradovip\.com\/[^"]+/g;
+
+const read = (id: string) => fs.readFileSync(path.join(process.cwd(), 'content', 'wp', 'html', `${id}.html`), 'utf8');
+const items = (html: string | undefined) => [...(html ?? '').matchAll(/<span class="elementor-icon-list-text">([\s\S]*?)<\/span>/g)].map((m) => plain(m[1]!));
+
+function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { sourceId: string }) | undefined {
+  const raw = read(page.id);
+  const rootClass = attr(raw.match(/^\s*<div\b[^>]*>/)?.[0] ?? '', 'class');
+  if (!rootClass?.includes(LAYOUT)) return undefined;
+  // the copy fixes and local links every captured model page gets (lib/content.js, lib/render/polish.ts)
+  const html: string = localLinks(fixCopy(site === 'reno' ? renoCopy(raw) : fixProjectCopy(raw)), pathSet());
+  const fail = (what: string): never => {
+    throw new Error(`lib/data/models.ts: content/wp/html/${page.id}.html has the model layout but ${what}`);
+  };
+  const both = (part: { wide: string; phone: string }, read: (html: string | undefined) => string | undefined, what: string) => {
+    const wide = read(byDataId(html, part.wide));
+    if (!wide) fail(`no ${what}`);
+    if (read(byDataId(html, part.phone)) !== wide) fail(`the phone hero's ${what} differs from the wide one`);
+    return wide!;
+  };
+  const link = (w: string | undefined) => w?.match(/<a class="elementor-post-info__terms-list-item" href="([^"]+)">([\s\S]*?)<\/a>/);
+  const categoryHref = both(PART.category, (w) => link(w)?.[1], 'category link');
+  const categoryLabel = both(PART.category, (w) => (link(w) ? plain(link(w)![2]!) : undefined), 'category');
+  const name = both(PART.name, (w) => (w ? plain(inner(w)) : undefined), 'name');
+  const heroFacts = both(PART.facts, (w) => items(w).join('|') || undefined, 'size and rooms').split('|');
+  const features = items(byDataId(html, PART.features));
+  if (heroFacts.length !== 3 || features.length !== 4 || features.slice(0, 3).join('|') !== heroFacts.join('|')) fail('features that differ from the hero');
+  const designers = [...new Set(html.match(DESIGNER) ?? [])];
+  if (designers.length !== 1) fail('not exactly one 3D designer link');
+  const floorPlan = byDataId(html, PART.floorPlan);
+  const intro = byDataId(html, PART.intro);
+  const styles = byDataId(html, PART.styles);
+  const related = byDataId(html, PART.related);
+  if (!floorPlan || intro === undefined || !styles || !related) fail('no floor plan, overview text, styles or related plans');
+  const tabs = [...styles!.matchAll(/<button class="style-tab[^"]*" data-slide="\d+">([\s\S]*?)<\/button>/g)].map((m) => plain(m[1]!));
+  const slides = (styles!.match(/<img\b[^>]*>/g) ?? []).map((tag) => ({ name: plain(attr(tag, 'alt') ?? ''), src: decode(attr(tag, 'src') ?? '') }));
+  if (slides.some((slide) => !slide.src)) fail('a style photo without an address');
+  const active = plain(styles!.match(/<div class="active-style-name">([\s\S]*?)<\/div>/)?.[1] ?? '');
+  if (!tabs.length || tabs.join('|') !== slides.map((s) => s.name).join('|') || active !== tabs[0]) fail('style tabs that do not match their photos');
+  const [area, bedrooms, bathrooms, closets] = features as [string, string, string, string];
+  return {
+    sourceId: page.id,
+    path: p,
+    site,
+    rootClass,
+    name,
+    category: { label: categoryLabel, href: decode(categoryHref) },
+    facts: { area, bedrooms, bathrooms, closets },
+    designerHref: decode(designers[0]!),
+    floorPlanHtml: inner(floorPlan!).trim(),
+    introHtml: inner(intro!),
+    styles: slides,
+    relatedHtml: related!,
+  };
+}
+
+let cache: Map<PagePath, Model & { sourceId: string }> | undefined;
+function models() {
+  if (cache) return cache;
+  cache = new Map();
+  const captured: [Record<string, PageRecord>, SiteId][] = [
+    [mainPages as Record<string, PageRecord>, 'main'],
+    [renoPages as Record<string, PageRecord>, 'reno'],
+  ];
+  for (const [pages, site] of captured) {
+    for (const [p, page] of Object.entries(pages)) {
+      if (!IS_MODEL.test(p)) continue;
+      const model = fromCaptured(pagePath(p, `content/wp/pages ${p}`), page, site);
+      if (model) cache.set(model.path, model);
+    }
+  }
+  return cache;
+}
+
+/** The model drawn at this address, if `recordId` is the page record it was read from */
+export function getModel(path: string, recordId?: string): Model | undefined {
+  const model = models().get(path as PagePath);
+  return model && (recordId === undefined || model.sourceId === recordId) ? model : undefined;
+}
+
+export const allModels = (): Model[] => [...models().values()];
