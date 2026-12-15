@@ -7,7 +7,7 @@
 //
 // Writes qa/screens/<label>/<page>-<width>.png (not committed). Take one set from `main` before a change ("before") and
 // one after it ("after"), then look at the pairs.
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync, existsSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -115,5 +115,7 @@ for (const path of PAGES) {
   console.log(path);
 }
 ws.close();
-chrome.kill();
+// on Windows kill() stops only the first process: its helpers kept running and piled up over many runs
+if (process.platform === 'win32') spawnSync('taskkill', ['/F', '/T', '/PID', String(chrome.pid)], { stdio: 'ignore' });
+else chrome.kill();
 console.log(`screenshots in ${dir}/`);

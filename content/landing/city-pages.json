@@ -18,7 +18,6 @@
       "height": 667,
       "alt": "Stockton and surrounding service area map"
     },
-    "text": {},
     "areas": [
       {
         "id": "5cccc655",
@@ -49,7 +48,9 @@
         "id": "5cfa7f15",
         "name": "And More"
       }
-    ]
+    ],
+    "lines": {},
+    "layout": {}
   },
   {
     "path": "/santa-cruz/",
@@ -70,7 +71,6 @@
       "height": 667,
       "alt": "Santa Cruz and surrounding service area map"
     },
-    "text": {},
     "areas": [
       {
         "id": "5cccc655",
@@ -102,15 +102,11 @@
         "name": "And More"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      }
-    },
-    "pillLabels": true
+    "lines": {},
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone"
+    }
   },
   {
     "path": "/adu-sacramento/",
@@ -130,14 +126,6 @@
       "width": 1000,
       "height": 667,
       "alt": "Sacramento and surrounding service area map"
-    },
-    "usePopup30852": true,
-    "text": {
-      "one CA team": "one Sacramento team",
-      "is a CA family business": "is a Sacramento family business",
-      "<p>Local team</p>": "<p>Local Sacramento team</p>",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Sacramento to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.",
-      "We build across the {{CITY}} region</p>": "We build across the Sacramento region, within a 30-mile radius.</p>"
     },
     "areas": [
       {
@@ -211,45 +199,26 @@
         "name": "Auburn"
       }
     ],
-    "visibility": {
-      "3928e712": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "1df11694": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      },
-      "6517606": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6a8f82c0": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "437896cf": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "2bf564b3": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      }
+    "lines": {
+      "team": "one Sacramento team",
+      "family": "is a Sacramento family business",
+      "localTeam": "Local Sacramento team",
+      "projectsText": "From Sacramento to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.",
+      "areasText": "We build across the Sacramento region, within a 30-mile radius."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone",
+      "fullHeadingsOnPhone": [
+        "models",
+        "projects"
+      ],
+      "hideBadges": {
+        "team": "phone",
+        "license": "phone"
+      },
+      "longEstimateForm": true
+    }
   },
   {
     "path": "/davis-meta/",
@@ -269,11 +238,6 @@
       "width": 1519,
       "height": 1036,
       "alt": "Davis and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Davis team",
-      "<p>Local team</p>": "<p>Local Davis team</p>",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Davis to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -319,35 +283,19 @@
         "name": "Rose Creek"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      },
-      "6517606": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6a8f82c0": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "437896cf": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "2bf564b3": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      }
+    "lines": {
+      "team": "one Davis team",
+      "localTeam": "Local Davis team",
+      "projectsText": "From Davis to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone",
+      "fullHeadingsOnPhone": [
+        "models",
+        "projects"
+      ]
+    }
   },
   {
     "path": "/fairfield-meta/",
@@ -367,11 +315,6 @@
       "width": 700,
       "height": 477,
       "alt": "Fairfield and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Fairfield team",
-      "<p>Local team</p>": "<p>Local Fairfield team</p>",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Fairfield to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -395,35 +338,19 @@
         "name": "Paradise Valley North"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      },
-      "6517606": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6a8f82c0": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "437896cf": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "2bf564b3": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      }
+    "lines": {
+      "team": "one Fairfield team",
+      "localTeam": "Local Fairfield team",
+      "projectsText": "From Fairfield to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone",
+      "fullHeadingsOnPhone": [
+        "models",
+        "projects"
+      ]
+    }
   },
   {
     "path": "/freemont-lp-v1/",
@@ -443,10 +370,6 @@
       "width": 1000,
       "height": 667,
       "alt": "Fremont and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Fremont team",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Fremont to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -479,15 +402,14 @@
         "name": "And More"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      }
+    "lines": {
+      "team": "one Fremont team",
+      "projectsText": "From Fremont to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone"
+    }
   },
   {
     "path": "/hayward-meta/",
@@ -507,11 +429,6 @@
       "width": 1000,
       "height": 667,
       "alt": "Hayward and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Hayward team",
-      "<p>Local team</p>": "<p>Local Hayward team</p>",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Hayward to Sacramento – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -539,35 +456,19 @@
         "name": "Union City"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      },
-      "6517606": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6a8f82c0": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "437896cf": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "2bf564b3": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      }
+    "lines": {
+      "team": "one Hayward team",
+      "localTeam": "Local Hayward team",
+      "projectsText": "From Hayward to Sacramento – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone",
+      "fullHeadingsOnPhone": [
+        "models",
+        "projects"
+      ]
+    }
   },
   {
     "path": "/marin-county-lp-v1/",
@@ -588,7 +489,6 @@
       "height": 667,
       "alt": "Marin County and surrounding service area map"
     },
-    "text": {},
     "areas": [
       {
         "id": "5cccc655",
@@ -619,7 +519,9 @@
         "id": "5cfa7f15",
         "name": "And More"
       }
-    ]
+    ],
+    "lines": {},
+    "layout": {}
   },
   {
     "path": "/napa-meta/",
@@ -639,12 +541,6 @@
       "width": 600,
       "height": 409,
       "alt": "Napa and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Napa team",
-      "is a CA family business": "is a Napa family business",
-      "<p>Local team</p>": "<p>Local Napa team</p>",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Napa to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -672,35 +568,20 @@
         "name": "Calistoga"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      },
-      "6517606": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6a8f82c0": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "437896cf": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "2bf564b3": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      }
+    "lines": {
+      "team": "one Napa team",
+      "family": "is a Napa family business",
+      "localTeam": "Local Napa team",
+      "projectsText": "From Napa to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone",
+      "fullHeadingsOnPhone": [
+        "models",
+        "projects"
+      ]
+    }
   },
   {
     "path": "/pleasanton-meta/",
@@ -720,10 +601,6 @@
       "width": 1000,
       "height": 667,
       "alt": "Pleasanton and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Pleasanton team",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Pleasanton to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -756,35 +633,18 @@
         "name": "Ulmar"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      },
-      "6517606": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6a8f82c0": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "437896cf": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "2bf564b3": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      }
+    "lines": {
+      "team": "one Pleasanton team",
+      "projectsText": "From Pleasanton to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone",
+      "fullHeadingsOnPhone": [
+        "models",
+        "projects"
+      ]
+    }
   },
   {
     "path": "/san-jose-lpv12/",
@@ -804,11 +664,6 @@
       "width": 1000,
       "height": 667,
       "alt": "San Jose and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one San Jose team",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From San Jose to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.",
-      "Serving {{CITY}} <span": "Serving {{CITY}} and more <span"
     },
     "areas": [
       {
@@ -853,15 +708,15 @@
         "name": "Santa Clara"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      }
+    "lines": {
+      "team": "one San Jose team",
+      "projectsText": "From San Jose to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.",
+      "areasTitle": "Serving San Jose and more"
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone"
+    }
   },
   {
     "path": "/south-san-fransisco-lp-v1/",
@@ -881,9 +736,6 @@
       "width": 1000,
       "height": 667,
       "alt": "South San Francisco and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one South San Francisco team"
     },
     "areas": [
       {
@@ -916,15 +768,13 @@
         "name": "Half Moon Bay"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      }
+    "lines": {
+      "team": "one South San Francisco team"
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone"
+    }
   },
   {
     "path": "/vacaville-lp-v1/",
@@ -944,10 +794,6 @@
       "width": 1536,
       "height": 1024,
       "alt": "Vacaville and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Vacaville team",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Vacaville to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -980,15 +826,14 @@
         "name": "And More"
       }
     ],
-    "visibility": {
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      }
+    "lines": {
+      "team": "one Vacaville team",
+      "projectsText": "From Vacaville to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone"
+    }
   },
   {
     "path": "/vallejo-meta/",
@@ -1008,10 +853,6 @@
       "width": 1000,
       "height": 682,
       "alt": "Vallejo and surrounding service area map"
-    },
-    "text": {
-      "one CA team": "one Vallejo team",
-      "Every IMKAT project reflects craftsmanship, trust, and long-term value.": "From Vallejo to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "areas": [
       {
@@ -1048,31 +889,19 @@
         "name": "St. Vincent’s Hill"
       }
     ],
-    "visibility": {
-      "3928e712": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet",
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6833e464": {
-        "add": [
-          "elementor-hidden-desktop",
-          "elementor-hidden-tablet"
-        ]
-      },
-      "6517606": {
-        "remove": [
-          "elementor-hidden-mobile"
-        ]
-      },
-      "6a8f82c0": {
-        "add": [
-          "elementor-hidden-mobile"
-        ]
-      }
+    "lines": {
+      "team": "one Vallejo team",
+      "projectsText": "From Vallejo to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
-    "pillLabels": true
+    "layout": {
+      "pills": true,
+      "familyEyebrow": "phone",
+      "fullHeadingsOnPhone": [
+        "models"
+      ],
+      "hideBadges": {
+        "team": "all"
+      }
+    }
   }
 ]

@@ -56,6 +56,7 @@ already in `package.json` (`npm install --no-save --no-package-lock` restores th
 | **Project template**: 110 project pages (57 main, 53 Reno) | `components/templates/ProjectTemplate.tsx`, `content/templates/project-page.json`, `lib/data/projects.ts`, `components/sections/project/`; main-site extras from `projectExtras()` in `lib/buyerPages.js` |
 | **Event template**: 49 single event pages (29 main, 20 Reno) | `components/templates/EventTemplate.tsx`, `content/templates/event-page.json`, `lib/data/events.ts`, `lib/data/eventFragments.ts`, `components/sections/event/`; the "This event is over" card and its styles stay in `lib/events.js` (`pastCard`, `EVENT_CSS`), shared with `/events/duplex-adu-open-house/`, which is still captured (`content/extra/`, newer reviews block than the others) |
 | **Model template**: 30 model plan pages (15 main, 15 Reno) | `components/templates/ModelTemplate.tsx`, `content/templates/model-page.json`, `lib/data/models.ts`, `lib/data/modelFragments.ts`, `lib/data/modelFaq.ts`, `components/sections/model/`; main-site cost, closest plans, questions and related cards from `modelExtras()` in `lib/buyerPages.js`. The 3D designer and closing blocks are still captured, with the plan's 3D-tool link filled in |
+| **City landing template**: the 14 city ad landing pages (`/stockton/`, `/adu-sacramento/` …, noindex) | `components/templates/LandingTemplate.tsx`, `content/templates/landing-page.json`, `lib/data/landings.ts`, `lib/data/landingFragments.ts`, `components/sections/landing/`; data in `content/landing/city-pages.json` (each city's own `lines` and `layout` choices). Hero and service areas are components; the other blocks are still cut from `content/landing/templates/city-lp.html`. The 4 general and 8 single landing pages are still captured |
 
 One Reno post (`/reno/what-is-a-casita/`) has a different layout and stays captured. That is on purpose: the data layer
 reads only posts that have the shared layout.
@@ -133,8 +134,8 @@ Do not touch the other worktrees (`imkat-homes-city-rules`, `-landing`, `-local-
 
 ## 7. Next tasks, in order
 
-1. Office-site home pages (`lib/localSites.js`), Reno service pages (`lib/renoServices.js`), landing pages
-   (`lib/landingPages.js`).
+1. Office-site home pages (`lib/localSites.js`) and Reno service pages (`lib/renoServices.js`). The city landing pages
+   are done; the 4 general and 8 single landing pages are one-off pages and stay captured.
 2. Task 18b: move the business facts still written in code (phone numbers in `lib/packages.js`, `lib/buyerPages.js`,
    `lib/landingPages.js`, `lib/localSites.js`, `app/(site)/garage-conversion/page.jsx`, `officeNumber` in
    `components/WpPage.tsx`) into `content/settings/sites.json` as each type is converted.

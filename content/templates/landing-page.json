@@ -1,0 +1,91 @@
+{
+ "_about": "Sections of the city ad landing pages (/stockton/, /adu-sacramento/ …; content/landing/city-pages.json), in order. \"lines\" are the template wording of the lines a city may word its own way (its \"lines\" in city-pages.json). Text may use {city}, {quote} (the estimate popup) and the line names ({team}, {areasTitle} …). Blocks of type landingBlock come from content/landing/templates/city-lp.html (lib/data/landingFragments.ts). Rendered by components/templates/LandingTemplate.tsx.",
+ "main": {
+  "lines": {
+   "team": "one CA team",
+   "family": "is a CA family business",
+   "localTeam": "Local team",
+   "projectsText": "Every IMKAT project reflects craftsmanship, trust, and long-term value.",
+   "areasTitle": "Serving {city}",
+   "areasText": "We build across the {city} region"
+  },
+  "sections": [
+   {
+    "type": "landingHero",
+    "eyebrow": "{city} ADU builder · 250+ ADUs built",
+    "title": "Your Trusted ADU Builder in",
+    "text": "Design, engineering, permits and construction, {team} from first sketch to keys. Rent it out, house family, or downsize without moving.",
+    "phoneText": "Design, engineering, permits and construction, {team} from first sketch to keys.",
+    "button": {
+     "label": "See what my ADU would cost",
+     "href": "{quote}"
+    },
+    "note": "Free · No obligation · Takes about 60 seconds",
+    "rating": "4.9 · 100+ Google reviews",
+    "license": "CA Lic. #1094866",
+    "bbb": "BBB A+"
+   },
+   {
+    "type": "landingBlock",
+    "block": "proof"
+   },
+   {
+    "type": "landingBlock",
+    "block": "calculator"
+   },
+   {
+    "type": "landingBlock",
+    "block": "family"
+   },
+   {
+    "type": "landingBlock",
+    "block": "reasons"
+   },
+   {
+    "type": "landingBlock",
+    "block": "models"
+   },
+   {
+    "type": "landingBlock",
+    "block": "whyImkat"
+   },
+   {
+    "type": "landingBlock",
+    "block": "projects"
+   },
+   {
+    "type": "landingBlock",
+    "block": "process"
+   },
+   {
+    "type": "landingBlock",
+    "block": "financing"
+   },
+   {
+    "type": "landingBlock",
+    "block": "reviews"
+   },
+   {
+    "type": "landingAreas",
+    "eyebrow": "SERVICE AREAS",
+    "titleAccent": "homeowners.",
+    "button": {
+     "label": "Get my free estimate",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "landingBlock",
+    "block": "faq"
+   },
+   {
+    "type": "landingBlock",
+    "block": "estimate"
+   },
+   {
+    "type": "landingBlock",
+    "block": "scripts"
+   }
+  ]
+ }
+}

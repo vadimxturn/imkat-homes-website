@@ -362,3 +362,37 @@ export interface ModelFaqSection {
 
 export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelBuySection | ModelSharedSection | ModelRelatedSection | ModelFaqSection;
 export type ModelSectionType = ModelSection['type'];
+
+// ---- city ad landing pages (content/templates/landing-page.json)
+
+/** City headline over the hero photo, the estimate button and the proof row (rating, licence, BBB) */
+export interface LandingHeroSection {
+  type: 'landingHero';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+  phoneText: TemplateText;
+  button: Link;
+  note: TemplateText;
+  rating: TemplateText;
+  license: TemplateText;
+  bbb: TemplateText;
+}
+
+/** The map of the city and the towns around it */
+export interface LandingAreasSection {
+  type: 'landingAreas';
+  eyebrow: TemplateText;
+  /** After the city's title line ({areasTitle}), in gold */
+  titleAccent: TemplateText;
+  button: Link;
+}
+
+/** A block every city landing page shows from the template (content/landing/templates/city-lp.html) */
+export interface LandingBlockSection {
+  type: 'landingBlock';
+  block: 'proof' | 'calculator' | 'family' | 'reasons' | 'models' | 'whyImkat' | 'projects' | 'process' | 'financing' | 'reviews' | 'faq' | 'estimate' | 'scripts';
+}
+
+export type LandingSection = LandingHeroSection | LandingAreasSection | LandingBlockSection;
+export type LandingSectionType = LandingSection['type'];

@@ -14,10 +14,15 @@ import PostTemplate from '@/components/templates/PostTemplate';
 import ProjectTemplate from '@/components/templates/ProjectTemplate';
 import EventTemplate from '@/components/templates/EventTemplate';
 import ModelTemplate from '@/components/templates/ModelTemplate';
+import LandingTemplate from '@/components/templates/LandingTemplate';
+import { getLanding } from '@/lib/data/landings';
+import { landingHeroSource } from '@/lib/data/landingFragments';
 import type { PageTemplateRef } from '@/types/content';
 
 // The components that draw the page types built from data
-const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate, model: ModelTemplate };
+const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate, model: ModelTemplate, landing: LandingTemplate };
+// Templates whose hero photo is a background in the page styles: the captured hero, to find that photo and preload it
+const HERO_SOURCE: Partial<Record<PageTemplateRef['type'], (path: string) => string>> = { landing: (p) => landingHeroSource(getLanding(p)!) };
 
 const shell: Shell = getShell();
 // Elementor hides the background photos of sections further down until a script marks them as loaded. PHOTOS_ON_SCROLL
@@ -66,8 +71,9 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const Template = template && TEMPLATES[template.type];
   const html = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
   const globalCss = page.globalCss || '/wp/css/global.css';
-  // a template's hero is a real <img> that the browser finds by itself
-  const [heroPhone, heroDesktop] = template ? [] : heroPhotos([globalCss, ...page.css, '/wp/css/custom.css', '/wp/css/site-extra.css'], html, page.bodyClass);
+  // most templates' hero is a real <img> that the browser finds by itself
+  const heroSource = template ? HERO_SOURCE[template.type]?.(template.path) : html;
+  const [heroPhone, heroDesktop] = heroSource ? heroPhotos([globalCss, ...page.css, '/wp/css/custom.css', '/wp/css/site-extra.css'], heroSource, page.bodyClass) : [];
   // app.js adds this class to the header after load; having it from the start stops the page from jumping
   const header = named(responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU)).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
   const footer = lightInline(lazyImages(named(linkSvgs(shell.parts[page.footer] || shell.parts.f759 || '')), 0));
