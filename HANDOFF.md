@@ -2,6 +2,9 @@
 
 Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 
+> **Continuing the rebuild? Read `docs/handover.md` first**: what is done, how a template is built, the checks to run
+> before every push, and the next tasks in order. Session B's rows 30–32 are Done, so their files are unlocked.
+
 > **NEW, December 15, 2026: the code is being rebuilt as a real Next.js + TypeScript project. Session A, please read
 > `docs/rebuild-plan.md` before your next change.** The owner asked for it: pages are still captured WordPress HTML
 > changed by search-and-replace, which is hard to maintain and cannot be edited in the CMS. Session B converts one page

@@ -172,7 +172,7 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 18c. ☐ The same for the other repeated pages, one template each: office-site home pages, Reno service pages, models, projects, events, landing pages
 18b. ☐ Business facts still written in code outside the city pages (phone numbers, estimate popup link, licence): move them to `content/settings/sites.json` as each page type is converted
 19. ☐ Stage 3b: local office sites on the shared templates
-20. ☐ Stage 3c: blog post template and blog lists; Reno blog
+20. ☐ Stage 3c: blog lists (`/blog/`, Reno blog list). The blog post template is done (18a)
 21. ☐ Stage 3d–3f: models, projects, services, events, landing pages, single pages
 22. ☐ Stage 4: remove WordPress leftovers, `next/image`, CSS clean-up, speed check
 23. ☐ Stage 5: CMS on the typed components
