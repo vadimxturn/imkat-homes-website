@@ -76,6 +76,48 @@ until stage 4, so nothing looks different.
 | 5 | CMS: Payload collections fill the new components (merge with `cms`) | Session A and B | Not started |
 | 6 | Launch: domain, Search Console, final SEO check against the live site | Owner, session A and B | Not started |
 
+## Templates (how repeated pages are built)
+
+One template per page type. A page is **data + a section list + section components**, nothing else:
+
+| Part | Where | Who changes it |
+|------|-------|----------------|
+| Business facts: phone, licence, rating figures, estimate popup, site address | `content/settings/sites.json` (typed in `types/site.ts`) | Editor (CMS "Settings") |
+| Which sections a page type shows, in which order, and their fixed text and links, per site | `content/templates/<type>.json`, e.g. `city-page.json` (typed in `types/templates.ts`) | Editor (CMS "Templates") |
+| Each page's own content | `content/cities/*.json`… read and checked by `lib/data/<type>.ts` into one typed shape (`types/city.ts`) | Editor/author (CMS collections) |
+| Markup and design | `components/sections/<type>/*.tsx` and `components/ui/*` | Developer |
+| Template | `components/templates/<Type>Template.tsx`: maps each section in the list to its component | Developer |
+
+Rules that keep it robust:
+
+- **Nothing is written twice.** Text with `{city}`, `{place}`… tokens; links written once as on the main site (a Reno page
+  gets the `/reno/` copy when it exists, `lib/render/links.ts`).
+- **Bad content stops the build, it never reaches a page.** Missing field, unknown section, unknown `{token}`, a page
+  address that is not one, a city defined twice: each names the file and the field (`lib/data/validate.ts`).
+- **Nevada rules are enforced.** Reno template text that the Nevada copy rules would change (a Nevada licence claim, the
+  California phone number) stops the build and says what to write (`lib/templates/cityPage.ts`).
+- **Safe by default.** React escapes all text; captured HTML only where a piece has not been converted yet
+  (`components/ui/CapturedHtml.tsx`); page addresses checked against a strict pattern.
+- **Fast.** Every page is static HTML built once; photos get phone-size copies (`components/ui/Img.tsx`), only the hero
+  loads first; no extra JavaScript.
+- **SEO.** Title, description, canonical and structured data stay in the page record; one `h1` per template; business
+  structured data from one function (`lib/schema/business.ts`).
+
+## User roles (for the CMS, stage 5)
+
+The CMS (Payload, `cms` branch) edits the same three layers, so the roles follow them. Planned, to agree with the owner
+and session A before it is built:
+
+| Role | Can | Cannot |
+|------|-----|--------|
+| Admin | Everything, including users and roles | |
+| Editor | Edit and publish all pages, templates (section order and fixed text) and settings | Manage users |
+| Author | Write and edit pages (cities, posts, events) as drafts | Publish, change templates or settings |
+| SEO | Edit titles, descriptions, canonical and redirects on any page | Change page text or design |
+
+Access rules live in Payload's access control per collection and per field, checked on the server; the site itself
+stays static and public. Every change is versioned, so a wrong edit can be rolled back.
+
 ## Working with session A (the client's Claude)
 
 - The task board (`HANDOFF.md`) says which page type is being converted. That type's files are locked until it is done.
@@ -120,8 +162,10 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 14. ☐ Stage 2: header and menu component, mobile menu without jQuery
 15. ☐ Stage 2: estimate popup and brochure popup as components, form logic in TypeScript
 16. ☐ Stage 2: lead form API typed and tested with a local receiver (never on the live site)
-17. ☐ Stage 3a: city data typed (`content/cities/cities.json`, `content/extra/cities.json`, Reno cities) and `CityPage` template
-18. ☐ Stage 3a: switch city pages one group at a time (main → office-site → Reno), SEO compare after each
+17. ✅ Stage 3a: all 258 city pages (91 main, 141 office-site, 26 Reno) drawn by one template, `CityTemplate` (see "Templates" below). The three old builders are gone
+18. ✅ Stage 3a checked: every other page byte-for-byte unchanged, 167 of 258 city pages unchanged, 0 critical SEO differences, screenshots the same. The 91 main-site pages changed on purpose: map search with the county, the rules checklist says "handle the submittals" (not every place is a city), and project cards chosen by the project's real location (Antelope showed Davis and Rocklin projects as nearby)
+18a. ☐ The same for the other repeated pages, one template each: office-site home pages, Reno service pages, blog posts, models, projects, events, landing pages
+18b. ☐ Business facts still written in code outside the city pages (phone numbers, estimate popup link, licence): move them to `content/settings/sites.json` as each page type is converted
 19. ☐ Stage 3b: local office sites on the shared templates
 20. ☐ Stage 3c: blog post template and blog lists; Reno blog
 21. ☐ Stage 3d–3f: models, projects, services, events, landing pages, single pages

@@ -1,0 +1,91 @@
+{
+ "main": {
+  "id": "main",
+  "name": "IMKAT Homes",
+  "origin": "https://imkatconstruction.com",
+  "basePath": "",
+  "state": {
+   "code": "CA",
+   "name": "California"
+  },
+  "phone": {
+   "display": "(916) 702-7802",
+   "e164": "+19167027802",
+   "schema": "+1-916-702-7802"
+  },
+  "quoteHref": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+  "useSiteRating": true,
+  "trust": {
+   "checks": [
+    "250+ ADUs built across California",
+    "Licensed, bonded & insured, CSLB #1094866",
+    "4.9★ from 100+ Google reviews",
+    "Design, permits & construction in-house"
+   ],
+   "stats": [
+    {
+     "value": "250+",
+     "label": "ADUs designed & built"
+    },
+    {
+     "value": "4.9★",
+     "label": "Google rating, 100+ reviews"
+    },
+    {
+     "value": "#1094866",
+     "label": "CSLB licensed, bonded & insured"
+    },
+    {
+     "value": "1 team",
+     "label": "Design, permits & construction"
+    }
+   ]
+  },
+  "projectsText": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value."
+ },
+ "reno": {
+  "id": "reno",
+  "name": "IMKAT Homes",
+  "origin": "https://imkatconstruction.com",
+  "basePath": "/reno",
+  "state": {
+   "code": "NV",
+   "name": "Nevada"
+  },
+  "phone": {
+   "display": "(775) 525-9346",
+   "e164": "+17755259346",
+   "schema": "+1-775-525-9346"
+  },
+  "quoteHref": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+  "useSiteRating": false,
+  "trust": {
+   "checks": [
+    "250+ ADUs built across California",
+    "California license #1094866, bonded and insured",
+    "4.9★ from 68 Google reviews",
+    "Design, permits & construction in-house"
+   ],
+   "stats": [
+    {
+     "value": "250+",
+     "label": "ADUs completed in California"
+    },
+    {
+     "value": "4.9★",
+     "label": "Google rating, 68 reviews"
+    },
+    {
+     "value": "#1094866",
+     "label": "California license"
+    },
+    {
+     "value": "1 team",
+     "label": "Design, permits & construction"
+    }
+   ]
+  },
+  "projectsText": "",
+  "region": "Northern Nevada"
+ }
+}

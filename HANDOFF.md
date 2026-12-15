@@ -13,6 +13,14 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > the `typecheck` script in `package.json`, and add `"@payload-config": ["./payload.config.js"]` to the `paths` of
 > `tsconfig.json` (it replaces `jsconfig.json`, which Next.js ignores once `tsconfig.json` exists).
 
+> **Session A, December 15: the city pages are now drawn by a template made of components, not from
+> `content/cities/template.html`.** The owner asked for it. Your `content/cities/cities.json` is still the data of the 91
+> main-site pages and still yours. To change a city page from now on: section order, eyebrows, buttons, process steps
+> and other fixed text in `content/templates/city-page.json`; markup in `components/sections/city/*.tsx` (same classes,
+> so `custom.css` works unchanged); phone, licence and rating in `content/settings/sites.json`. Edits to `template.html`
+> or the `cities-*.html` files that `tools/build_cities.py` writes no longer show on these pages. Please tell us on this
+> board before you change the city design, so it lands in the components.
+
 ## LOCKED: session B owns these (branch `claude/pending-fixes`)
 
 > **WARNING: do not start these tasks and do not edit these files. Session B will finish them.**
@@ -38,7 +46,8 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | 27 | Check of the local rules on the 55 city pages: all against state law, seven against the city's own text (Vallejo rewritten, San Francisco and Woodland corrected). Nine places may have newer rules that a person has to confirm: `docs/city-details-check.md` | `content/extra/city-details.json` |
 | 28 | The 15 model pages and 57 project pages of the main site: typical cost, comparison with the closest plans, finished homes of the same plan or size, link to the city page, questions for that size, own titles | `lib/buyerPages.js`, `content/extra/buyer-pages.json`, `public/wp/css/buyer.css`, `public/wp/js/site-extra.js`, `lib/content.js` | Done; files unlocked. The prices repeat the calculator in `app.js` (`initImkCalc`): if its numbers change, change `BASE` and `MARKUP` in `lib/buyerPages.js` too. A new project or model needs a card in `public/wp/cards.json`; which project was built from which plan is in `content/extra/buyer-pages.json` |
 | 29 | Local ADU rules for 23 city pages (was C11). All 23 are on the site. Sources and open points: `docs/city-details-check.md` | None: files unlocked | Done |
-| **30** | **Rebuild, stages 0 and 1** (`docs/rebuild-plan.md`): SEO baseline and compare script, screenshots, permanent redirects for old office-site articles, TypeScript set-up, content types, page renderer split into components (same HTML on every page) | `docs/rebuild-plan.md`, `scripts/`, `qa/`, `types/`, `tsconfig.json`, `next-env.d.ts`, `package.json`, `redirects.mjs`, `components/sections/`, `components/ui/`, `components/layout/`, `components/templates/`; while being converted, `lib/*.js` except `lib/buyerPages.js` and `lib/moreCities.js` (ask here before editing those) | **In progress** |
+| **30** | **Rebuild, stages 0 and 1** (`docs/rebuild-plan.md`): SEO baseline and compare script, screenshots, permanent redirects for old office-site articles, TypeScript set-up, content types, page renderer split into components (same HTML on every page) | `docs/rebuild-plan.md`, `scripts/`, `qa/`, `types/`, `tsconfig.json`, `next-env.d.ts`, `package.json`, `redirects.mjs`, `components/sections/`, `components/ui/`, `components/layout/`, `components/templates/`; while being converted, `lib/*.js` except `lib/buyerPages.js` and `lib/moreCities.js` (ask here before editing those) | Done; files unlocked except as row 31 says |
+| **31** | **City page template** (`docs/rebuild-plan.md`, "Templates"): all 258 city pages (main, office-site, Reno) are drawn by `components/templates/CityTemplate.tsx` from their data. Sections and their fixed text per site: `content/templates/city-page.json`. Phone, licence, rating, estimate link: `content/settings/sites.json` | `components/`, `lib/data/`, `lib/templates/`, `lib/render/`, `lib/text/`, `lib/schema/`, `content/templates/`, `content/settings/`, `types/`, `lib/moreCities.ts`, `lib/renoCities.ts`, `lib/renoCopy.js`, `lib/content.js` | In progress |
 
 ### Merging into `cms`
 

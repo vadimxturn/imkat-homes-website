@@ -1,0 +1,76 @@
+// A city page: the sections listed for its site in content/templates/city-page.json, in that order, filled with the
+// city's content (lib/data/cities.ts). Adding, removing or reordering sections is a change to that file only.
+import type { ComponentType } from 'react';
+import { getCity } from '@/lib/data/cities';
+import { getSite } from '@/lib/data/sites';
+import { cityPageTemplate } from '@/lib/templates/cityPage';
+import { fillTokens } from '@/lib/text/tokens';
+import { siteHref, siteLinks } from '@/lib/render/links';
+import { polishHtml } from '@/lib/render/polish';
+import { renoCopy } from '@/lib/renoCopy';
+import type { CitySection } from '@/types/templates';
+import type { CityContext, SectionProps } from '@/components/sections/city/context';
+import Hero from '@/components/sections/city/Hero';
+import Team from '@/components/sections/city/Team';
+import Options from '@/components/sections/city/Options';
+import Models from '@/components/sections/city/Models';
+import Cost from '@/components/sections/city/Cost';
+import Rules from '@/components/sections/city/Rules';
+import LocalRules from '@/components/sections/city/LocalRules';
+import Process from '@/components/sections/city/Process';
+import Projects from '@/components/sections/city/Projects';
+import Reasons from '@/components/sections/city/Reasons';
+import { Faq, Reviews } from '@/components/sections/city/Shared';
+import Nearby from '@/components/sections/city/Nearby';
+import Cta from '@/components/sections/city/Cta';
+
+type SectionComponent = ComponentType<SectionProps<never>>;
+const SECTIONS: Record<CitySection['type'], SectionComponent> = {
+  hero: Hero,
+  team: Team,
+  options: Options,
+  models: Models,
+  cost: Cost,
+  rules: Rules,
+  localRules: LocalRules,
+  process: Process,
+  projects: Projects,
+  reasons: Reasons,
+  reviews: Reviews,
+  faq: Faq,
+  nearby: Nearby,
+  cta: Cta,
+};
+
+export default function CityTemplate({ path, wpBase }: { path: string; wpBase: string }) {
+  const city = getCity(path);
+  if (!city) throw new Error(`CityTemplate: no city page at ${path}`);
+  const site = getSite(city.site);
+  const tokens = {
+    city: city.name,
+    county: city.county,
+    place: city.place,
+    cityPlace: city.cityPlace,
+    region: city.region,
+    state: site.state.name,
+    stateCode: site.state.code,
+    quote: site.quoteHref,
+  };
+  const where = `content/templates/city-page.json (${path})`;
+  const reno = city.site === 'reno';
+  const ctx: CityContext = {
+    city,
+    site,
+    t: (text) => fillTokens(text, tokens, where),
+    href: (href) => siteHref(site, fillTokens(href, tokens, where)),
+    polish: (html) => polishHtml(siteLinks(site, reno ? renoCopy(html) : html), { site: city.site, wpBase, reno, eager: 0 }),
+  };
+  return (
+    <div className="elementor elementor-location-single imk-svc imk-city" data-imk-custom="1">
+      {cityPageTemplate(city.site).sections.map((section, i) => {
+        const Section = SECTIONS[section.type] as ComponentType<SectionProps<typeof section>>;
+        return <Section key={`${section.type}-${i}`} section={section} ctx={ctx} />;
+      })}
+    </div>
+  );
+}

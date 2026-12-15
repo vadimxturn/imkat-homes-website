@@ -1,6 +1,6 @@
 {
- "base": "http://localhost:4397",
- "taken": "2026-12-15T05:41:27.384Z",
+ "base": "http://localhost:4402",
+ "taken": "2026-12-15T06:27:10.258Z",
  "sitemapCount": 678,
  "pages": {
   "/": {
@@ -10017,8 +10017,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5652,
-   "textHash": "2ce40381d8f8",
+   "words": 5651,
+   "textHash": "eba07c721b04",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -10435,8 +10435,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5467,
-   "textHash": "0331daebb399",
+   "words": 5466,
+   "textHash": "8e14c6754959",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -10624,11 +10624,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Antelope",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Antelope Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -10643,8 +10643,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5536,
-   "textHash": "cd94e56221bf",
+   "words": 5535,
+   "textHash": "c9dd1486d76f",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -10690,10 +10690,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -10726,12 +10726,12 @@
     "What You Can Build in Antioch",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Antioch",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Antioch Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -10746,8 +10746,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5517,
-   "textHash": "125605cbabc1",
+   "words": 5516,
+   "textHash": "fc8e7ca92f45",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -10793,11 +10793,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -10830,11 +10830,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Arden-Arcade",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Arden Arcade Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -10849,8 +10849,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5559,
-   "textHash": "00ad537f641d",
+   "words": 5558,
+   "textHash": "5d18f319ffe6",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -10896,10 +10896,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -11142,12 +11142,12 @@
     "What You Can Build in Auburn",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Auburn",
-    "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
-    "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
+    "Spanish ADU",
+    "610 SQFT ADU",
+    "Auburn ADU",
+    "884 SQFT ADU",
+    "Farmhouse ADU",
     "Smart Reasons to Build an ADU on Your Auburn Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -11164,8 +11164,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5541,
-   "textHash": "8fe65731bc10",
+   "words": 5540,
+   "textHash": "6347e6ba697c",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -11211,12 +11211,12 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
-    "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
-    "/project/spanish-adu/",
+    "/project/auburn-adu/",
+    "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
+    "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
@@ -11562,12 +11562,12 @@
     "What You Can Build in Benicia",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Benicia",
+    "Pool House ADU",
     "Spanish ADU",
     "Davis ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Benicia Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -11584,8 +11584,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5331,
-   "textHash": "ce18c1f46732",
+   "words": 5328,
+   "textHash": "962eb002f04e",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -11635,7 +11635,7 @@
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/pool-house-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -11689,8 +11689,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5306,
-   "textHash": "b10693f6b871",
+   "words": 5305,
+   "textHash": "d3409493deaa",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -11982,12 +11982,12 @@
     "What You Can Build in Brentwood",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Brentwood",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Brentwood Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -12004,8 +12004,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5844,
-   "textHash": "54b91927ceac",
+   "words": 5843,
+   "textHash": "6df7e0e64efc",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -12051,11 +12051,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -12634,8 +12634,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5322,
-   "textHash": "27f630cdd5d2",
+   "words": 5321,
+   "textHash": "1f78a53b3036",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -12740,8 +12740,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5380,
-   "textHash": "536ddd3b9f8b",
+   "words": 5379,
+   "textHash": "5830c8018a5d",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -12824,11 +12824,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Carmichael",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Carmichael Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -12845,8 +12845,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5327,
-   "textHash": "02e6f6fb36c4",
+   "words": 5326,
+   "textHash": "e0ff051f933e",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -12892,10 +12892,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -12950,8 +12950,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5255,
-   "textHash": "818fbcd068c2",
+   "words": 5254,
+   "textHash": "4bbf26b07342",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -13138,11 +13138,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Citrus Heights",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Citrus Heights Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -13157,8 +13157,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 4940,
-   "textHash": "1d499354ee56",
+   "words": 4939,
+   "textHash": "af97403089a1",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -13204,10 +13204,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -13554,12 +13554,12 @@
     "Downtown Colfax, Main Street, and the blocks south of the tracks",
     "How a Colfax ADU gets built",
     "ADUs We’ve Built Near Colfax",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Colfax homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -13578,7 +13578,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5230,
-   "textHash": "afeace163389",
+   "textHash": "8fb82e5c5d52",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -13626,9 +13626,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -13765,12 +13765,12 @@
     "What You Can Build in Concord",
     "Our ADU Construction Process in Concord",
     "ADUs We’ve Built Near Concord",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Why Choose IMKAT as Your Concord ADU Builder",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -13786,7 +13786,7 @@
    ],
    "jsonld": [],
    "words": 5915,
-   "textHash": "b5eadaee1789",
+   "textHash": "e28353ec6b2b",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -13832,11 +13832,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -14310,8 +14310,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5373,
-   "textHash": "ba490e3aecc6",
+   "words": 5372,
+   "textHash": "506fc7a014d1",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -14413,8 +14413,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5834,
-   "textHash": "a2ef308b8678",
+   "words": 5833,
+   "textHash": "da0a75061d12",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -14495,12 +14495,12 @@
     "Danville ADU Regulations Made Simple",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Danville",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Danville Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -14515,8 +14515,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5121,
-   "textHash": "429a15c29a08",
+   "words": 5120,
+   "textHash": "2684f11fb235",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -14562,11 +14562,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -14597,8 +14597,8 @@
     "Davis ADU Regulations Made Simple",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Davis",
-    "Spanish ADU",
     "Davis ADU",
+    "Spanish ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
@@ -14617,8 +14617,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5154,
-   "textHash": "dcb6537366f8",
+   "words": 5153,
+   "textHash": "e345a6c8a691",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -15015,12 +15015,12 @@
     "What You Can Build in Dixon",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Dixon",
+    "Pool House ADU",
     "Spanish ADU",
     "Davis ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Dixon Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -15035,8 +15035,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5761,
-   "textHash": "477b0656049b",
+   "words": 5758,
+   "textHash": "725fb7069d4a",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -15086,7 +15086,7 @@
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/pool-house-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -15137,8 +15137,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5238,
-   "textHash": "60badd8467f1",
+   "words": 5237,
+   "textHash": "5a3b2f1b5f04",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -15639,12 +15639,12 @@
     "El Dorado County ADU Regulations Made Simple",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near El Dorado Hills",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your El Dorado Hills Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -15659,8 +15659,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 5240,
-   "textHash": "1a32e34f1b41",
+   "words": 5241,
+   "textHash": "b6b7f9b98684",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -15708,9 +15708,9 @@
     "/privacy-policy/",
     "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
+    "/project/750-sqft-adu-el-dorado-hills/",
     "/project/auburn-adu-2/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -16058,11 +16058,11 @@
     "Our ADU Building Process",
     "ADUs We’ve Built Near Elk Grove",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Why Elk Grove Homeowners Choose IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -16078,7 +16078,7 @@
    ],
    "jsonld": [],
    "words": 5392,
-   "textHash": "11e241cea357",
+   "textHash": "f1bac3e75016",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -16124,10 +16124,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -16581,11 +16581,11 @@
     "Sacramento County Approvals, Handled for You",
     "ADUs We’ve Built Near Fair Oaks",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "A Home for Aging Parents - Without the Care Facility",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -16601,7 +16601,7 @@
    ],
    "jsonld": [],
    "words": 5721,
-   "textHash": "f80d861692b2",
+   "textHash": "cc6ee848068b",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -16647,10 +16647,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -16788,12 +16788,12 @@
     "What You Can Build in Fairfield",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Fairfield",
+    "Pool House ADU",
     "Spanish ADU",
     "Davis ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Fairfield Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -16810,8 +16810,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5343,
-   "textHash": "3b2b4a598c8e",
+   "words": 5340,
+   "textHash": "efdd32d5b3a3",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -16861,7 +16861,7 @@
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/pool-house-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -17208,11 +17208,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Folsom",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Folsom Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -17227,8 +17227,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 4924,
-   "textHash": "b7ca19bcecc1",
+   "words": 4923,
+   "textHash": "14487521c5db",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -17274,10 +17274,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -17414,12 +17414,12 @@
     "Foresthill Road, Main Street, and Todd Valley",
     "How a Foresthill ADU gets built",
     "ADUs We’ve Built Near Foresthill",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Foresthill homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -17438,7 +17438,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5307,
-   "textHash": "86ec62ea0c00",
+   "textHash": "98b2bdb393b1",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -17486,9 +17486,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -17749,8 +17749,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 4918,
-   "textHash": "d58b7e2ab3e1",
+   "words": 4917,
+   "textHash": "aa18d2ddc0b1",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -17938,11 +17938,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Galt",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Galt Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -17960,8 +17960,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5413,
-   "textHash": "4d6acb9b0230",
+   "words": 5412,
+   "textHash": "f04a82299113",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -18007,10 +18007,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -18170,8 +18170,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5386,
-   "textHash": "fda372b3ebf1",
+   "words": 5385,
+   "textHash": "67490513bc79",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -18359,11 +18359,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Gold River",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Gold River Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -18380,8 +18380,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5417,
-   "textHash": "ce38482c91c7",
+   "words": 5416,
+   "textHash": "c478c23b6c5c",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -18427,10 +18427,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -18463,12 +18463,12 @@
     "What You Can Build in Granite Bay",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Granite Bay",
-    "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
-    "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
+    "Spanish ADU",
+    "610 SQFT ADU",
+    "Auburn ADU",
+    "884 SQFT ADU",
+    "Farmhouse ADU",
     "Smart Reasons to Build an ADU on Your Granite Bay Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -18485,8 +18485,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5595,
-   "textHash": "61e795685f4a",
+   "words": 5594,
+   "textHash": "f6a82dc7c37d",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -18532,12 +18532,12 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
-    "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
-    "/project/spanish-adu/",
+    "/project/auburn-adu/",
+    "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
+    "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
@@ -18590,8 +18590,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5414,
-   "textHash": "737500eaf721",
+   "words": 5413,
+   "textHash": "a548314433f5",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -19010,8 +19010,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5316,
-   "textHash": "3d8eb11231a4",
+   "words": 5315,
+   "textHash": "a7567a1d067c",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -19932,12 +19932,12 @@
     "Highway 28, Brockway, and the town center",
     "How a Kings Beach ADU gets built",
     "ADUs We’ve Built Near Kings Beach",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Kings Beach homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -19956,7 +19956,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5448,
-   "textHash": "2a0c577fb0bc",
+   "textHash": "6bf7642616da",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -20004,9 +20004,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -20353,12 +20353,12 @@
     "What You Can Build in Lafayette",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Lafayette",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Lafayette Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -20375,8 +20375,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5567,
-   "textHash": "c399c8ba1796",
+   "words": 5566,
+   "textHash": "0e7d51c69a25",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -20422,11 +20422,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -20458,11 +20458,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Land Park",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Land Park Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -20479,8 +20479,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 4621,
-   "textHash": "b993263a1e44",
+   "words": 4620,
+   "textHash": "77d6150b662b",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -20526,10 +20526,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -20877,12 +20877,12 @@
     "What You Can Build in Lincoln",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Lincoln",
-    "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
-    "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
+    "Spanish ADU",
+    "610 SQFT ADU",
+    "Auburn ADU",
+    "884 SQFT ADU",
+    "Farmhouse ADU",
     "Smart Reasons to Build an ADU on Your Lincoln Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -20899,8 +20899,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5440,
-   "textHash": "eb6414f2c41a",
+   "words": 5439,
+   "textHash": "38bd09a12325",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -20946,12 +20946,12 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
-    "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
-    "/project/spanish-adu/",
+    "/project/auburn-adu/",
+    "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
+    "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
@@ -21214,8 +21214,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5793,
-   "textHash": "e975b1e5e508",
+   "words": 5792,
+   "textHash": "26daffd247c7",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -21320,8 +21320,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5405,
-   "textHash": "17de4226c662",
+   "words": 5404,
+   "textHash": "2889b13d6176",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -21403,12 +21403,12 @@
     "What You Can Build in Loomis",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Loomis",
-    "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
-    "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
+    "Spanish ADU",
+    "610 SQFT ADU",
+    "Auburn ADU",
+    "884 SQFT ADU",
+    "Farmhouse ADU",
     "Smart Reasons to Build an ADU on Your Loomis Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -21425,8 +21425,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5517,
-   "textHash": "603a03bee374",
+   "words": 5516,
+   "textHash": "ab75e2d04cfc",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -21472,12 +21472,12 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
-    "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
-    "/project/spanish-adu/",
+    "/project/auburn-adu/",
+    "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
+    "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
@@ -21530,8 +21530,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5429,
-   "textHash": "f75aae3e2f6e",
+   "words": 5428,
+   "textHash": "871f020b5712",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -21740,8 +21740,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5479,
-   "textHash": "d23e039bff67",
+   "words": 5478,
+   "textHash": "36d3a3d59b74",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -21846,8 +21846,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5397,
-   "textHash": "810fa869f674",
+   "words": 5396,
+   "textHash": "64ab4dc39f4e",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -22034,12 +22034,12 @@
     "What You Can Build in Martinez",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Martinez",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Martinez Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -22056,8 +22056,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5467,
-   "textHash": "8b44aba6291c",
+   "words": 5466,
+   "textHash": "3146f2eb0c81",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -22103,11 +22103,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -22162,8 +22162,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5256,
-   "textHash": "03602deba7d6",
+   "words": 5255,
+   "textHash": "e82974fa5edc",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -22349,12 +22349,12 @@
     "Placer Hills Road, Combie Road, and the surrounding acreage",
     "How a Meadow Vista ADU gets built",
     "ADUs We’ve Built Near Meadow Vista",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Meadow Vista homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -22373,7 +22373,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5309,
-   "textHash": "ba445f2110f2",
+   "textHash": "a9713bac8a77",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -22421,9 +22421,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -22582,8 +22582,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5377,
-   "textHash": "8a18a763be4b",
+   "words": 5376,
+   "textHash": "8e6fc1585ca9",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -22791,7 +22791,7 @@
    ],
    "jsonld": [],
    "words": 5672,
-   "textHash": "d89431e30ed7",
+   "textHash": "fbac60230bfd",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -23210,8 +23210,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5406,
-   "textHash": "b30c543fb477",
+   "words": 5405,
+   "textHash": "b869999ae96d",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -23420,8 +23420,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5478,
-   "textHash": "8b81c92b2ddd",
+   "words": 5477,
+   "textHash": "dc0f9581915b",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -23525,8 +23525,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5326,
-   "textHash": "a65c6215cdfb",
+   "words": 5325,
+   "textHash": "abf57e1c84fb",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -23608,11 +23608,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Natomas",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Natomas Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -23629,8 +23629,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 4598,
-   "textHash": "7d46b2c38e36",
+   "words": 4597,
+   "textHash": "dd036ee5a0bb",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -23676,10 +23676,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -23816,12 +23816,12 @@
     "Taylor Road, Old State Highway, and Indian Hill Road",
     "How a Newcastle ADU gets built",
     "ADUs We’ve Built Near Newcastle",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Newcastle homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -23840,7 +23840,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5292,
-   "textHash": "2ece6cd1b5c6",
+   "textHash": "f5a2bd0672ee",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -23888,9 +23888,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -23921,12 +23921,12 @@
     "Highway 49, Bell Road, and Dry Creek Road",
     "How a North Auburn ADU gets built",
     "ADUs We’ve Built Near North Auburn",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why North Auburn homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -23945,7 +23945,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5307,
-   "textHash": "594bb6dd63a7",
+   "textHash": "3a972a3089df",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -23993,9 +23993,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -24133,11 +24133,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near North Highlands",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your North Highlands Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -24154,8 +24154,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5371,
-   "textHash": "4c8b447a18e4",
+   "words": 5370,
+   "textHash": "2a08b430ce29",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -24201,10 +24201,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -24364,8 +24364,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5331,
-   "textHash": "678b56cb82a2",
+   "words": 5330,
+   "textHash": "fde92bd9b189",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -24466,8 +24466,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 4898,
-   "textHash": "45e3194b5b81",
+   "words": 4897,
+   "textHash": "aecdb20dbd8b",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -24863,12 +24863,12 @@
     "Olympic Valley Road and the valley floor",
     "How an Olympic Valley ADU gets built",
     "ADUs We’ve Built Near Olympic Valley",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Olympic Valley homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -24887,7 +24887,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5397,
-   "textHash": "cf5d6a557a29",
+   "textHash": "631e6ffe0597",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -24935,9 +24935,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -24970,11 +24970,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Orangevale",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Orangevale Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -24991,8 +24991,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5393,
-   "textHash": "2fee3ffd63fa",
+   "words": 5392,
+   "textHash": "48ac39c3b104",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -25038,10 +25038,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -25306,8 +25306,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5366,
-   "textHash": "11411bc2cbad",
+   "words": 5365,
+   "textHash": "ca251175973f",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -25411,8 +25411,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5459,
-   "textHash": "159ef74b7bd5",
+   "words": 5458,
+   "textHash": "c975f4d5adfa",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -25599,12 +25599,12 @@
     "What You Can Build in Penryn",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Penryn",
-    "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
-    "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
+    "Spanish ADU",
+    "610 SQFT ADU",
+    "Auburn ADU",
+    "884 SQFT ADU",
+    "Farmhouse ADU",
     "Smart Reasons to Build an ADU on Your Penryn Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -25621,8 +25621,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5615,
-   "textHash": "41e55cb8a2bb",
+   "words": 5614,
+   "textHash": "0af18d9a4f03",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -25668,12 +25668,12 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
-    "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
-    "/project/spanish-adu/",
+    "/project/auburn-adu/",
+    "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
+    "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
@@ -26124,12 +26124,12 @@
     "What You Can Build in Placerville",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Placerville",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Placerville Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -26146,8 +26146,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5699,
-   "textHash": "aca86cb6245a",
+   "words": 5700,
+   "textHash": "c25b787ab93f",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -26195,9 +26195,9 @@
     "/privacy-policy/",
     "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
+    "/project/750-sqft-adu-el-dorado-hills/",
     "/project/auburn-adu-2/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -26229,12 +26229,12 @@
     "What You Can Build in Pleasant Hill",
     "Our Step-by-Step ADU Building Process",
     "ADUs We’ve Built Near Pleasant Hill",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Why Pleasant Hill Homeowners Trust IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -26250,7 +26250,7 @@
    ],
    "jsonld": [],
    "words": 5612,
-   "textHash": "6c2e0e9dae6e",
+   "textHash": "e683c9c1d2be",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -26296,11 +26296,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -26351,8 +26351,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 4892,
-   "textHash": "8320c2c32514",
+   "words": 4891,
+   "textHash": "8bfde44bd202",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -26750,11 +26750,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Rancho Cordova",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Rancho Cordova Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -26771,8 +26771,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5510,
-   "textHash": "ab047e4a6399",
+   "words": 5509,
+   "textHash": "e472db5039aa",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -26818,10 +26818,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -26876,8 +26876,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5413,
-   "textHash": "7ef0085b26bf",
+   "words": 5412,
+   "textHash": "8903e5675a82",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -27064,12 +27064,12 @@
     "What You Can Build in Richmond",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Richmond",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Richmond Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -27086,8 +27086,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5261,
-   "textHash": "90f814bd316f",
+   "words": 5260,
+   "textHash": "61b48b23b85c",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -27133,11 +27133,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -27170,11 +27170,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Rio Linda",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Rio Linda Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -27191,8 +27191,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5425,
-   "textHash": "d4936ae85d87",
+   "words": 5424,
+   "textHash": "04efd5681c90",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -27238,10 +27238,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -27483,12 +27483,12 @@
     "Rocklin ADU Regulations Made Simple",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Rocklin",
-    "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
-    "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
+    "Spanish ADU",
+    "610 SQFT ADU",
+    "Auburn ADU",
+    "884 SQFT ADU",
+    "Farmhouse ADU",
     "Smart Reasons to Build an ADU on Your Rocklin Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -27503,8 +27503,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 4910,
-   "textHash": "4d52eab1539e",
+   "words": 4909,
+   "textHash": "08120aef4201",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -27550,12 +27550,12 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
-    "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
-    "/project/spanish-adu/",
+    "/project/auburn-adu/",
+    "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
+    "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
@@ -28006,12 +28006,12 @@
     "What You Can Build in Roseville",
     "Our Proven ADU Build Process",
     "ADUs We’ve Built Near Roseville",
-    "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
-    "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
+    "Spanish ADU",
+    "610 SQFT ADU",
+    "Auburn ADU",
+    "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Roseville Homeowners Choose IMKAT Over Other Builders",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -28027,7 +28027,7 @@
    ],
    "jsonld": [],
    "words": 5528,
-   "textHash": "4366a4179fd1",
+   "textHash": "f866a2369e58",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -28073,12 +28073,12 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
-    "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
-    "/project/spanish-adu/",
+    "/project/auburn-adu/",
+    "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
+    "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
@@ -28301,7 +28301,7 @@
    "status": 200,
    "inSitemap": true,
    "title": "Sacramento - ADU Builder in Sacramento | Imkat Homes",
-   "description": "Looking for a reliable Sacramento ADU builder to expand your living space?",
+   "description": null,
    "robots": null,
    "canonical": "https://imkatconstruction.com/cities/sacramento-adu-builder/",
    "ogTitle": "Sacramento - ADU Builder in Sacramento | Imkat Homes",
@@ -28320,11 +28320,11 @@
     "Our Sacramento ADU Building Process",
     "ADUs We’ve Built Near Sacramento",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Why Homeowners Choose IMKAT as Their Sacramento ADU Builder",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -28340,7 +28340,7 @@
    ],
    "jsonld": [],
    "words": 5337,
-   "textHash": "0480384e6c50",
+   "textHash": "da1b527f811d",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -28386,10 +28386,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -28759,8 +28759,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5409,
-   "textHash": "0126ff6a6ade",
+   "words": 5408,
+   "textHash": "c694e9e61add",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -29072,8 +29072,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5264,
-   "textHash": "a8762292839d",
+   "words": 5263,
+   "textHash": "c982d1742177",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -29386,7 +29386,7 @@
    ],
    "jsonld": [],
    "words": 5638,
-   "textHash": "1352741509bc",
+   "textHash": "7ed36f050be6",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -29595,8 +29595,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5366,
-   "textHash": "717d2f6e6fb1",
+   "words": 5365,
+   "textHash": "4a0108c016e4",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -29678,12 +29678,12 @@
     "What You Can Build in San Ramon",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near San Ramon",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your San Ramon Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -29700,8 +29700,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5606,
-   "textHash": "dfd866ce6119",
+   "words": 5605,
+   "textHash": "5705b1ab5b15",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -29747,11 +29747,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -29802,8 +29802,8 @@
     "Legal Pages"
    ],
    "jsonld": [],
-   "words": 4971,
-   "textHash": "a8c994f6a83f",
+   "words": 4970,
+   "textHash": "cdb601c97752",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -29908,8 +29908,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5360,
-   "textHash": "3e9a7ca46751",
+   "words": 5359,
+   "textHash": "d201efa789f1",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -30013,8 +30013,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5391,
-   "textHash": "2afc9c385f56",
+   "words": 5390,
+   "textHash": "2015b16418de",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -30223,8 +30223,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5456,
-   "textHash": "b12f14e44adf",
+   "words": 5455,
+   "textHash": "baa9a001e925",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -30434,8 +30434,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5407,
-   "textHash": "1f2d3323c7a0",
+   "words": 5406,
+   "textHash": "e32af45714f5",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -30539,8 +30539,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5352,
-   "textHash": "d1acc9947c7e",
+   "words": 5351,
+   "textHash": "014b45f0e949",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -30749,8 +30749,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5286,
-   "textHash": "8bc89667ff86",
+   "words": 5285,
+   "textHash": "ab97f980409a",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -31275,8 +31275,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5341,
-   "textHash": "083ca8dbacc5",
+   "words": 5340,
+   "textHash": "0934734833ee",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -31590,8 +31590,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5456,
-   "textHash": "acf3e4adf1c3",
+   "words": 5455,
+   "textHash": "b644e2dd7ac9",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -31882,12 +31882,12 @@
     "Highway 28, Highway 89, and Dollar Point",
     "How a Tahoe City ADU gets built",
     "ADUs We’ve Built Near Tahoe City",
-    "Auburn ADU",
     "736 SQFT ADU",
     "Spanish ADU",
     "610 SQFT ADU",
     "Auburn ADU",
     "884 SQFT ADU",
+    "Farmhouse ADU",
     "Why Tahoe City homeowners build with IMKAT",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -31906,7 +31906,7 @@
     "HomeAndConstructionBusiness"
    ],
    "words": 5479,
-   "textHash": "39d9f6c139fb",
+   "textHash": "7cc2a0af27c1",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -31954,9 +31954,9 @@
     "/privacy-policy/",
     "/project/610-sqft-adu-project/",
     "/project/736-sqft-adu/",
-    "/project/auburn-adu-2/",
     "/project/auburn-adu/",
     "/project/carr-hall-ad/",
+    "/project/farmhouse-adu/",
     "/project/spanish-adu-project/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -32221,8 +32221,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5387,
-   "textHash": "8e10203e0e3e",
+   "words": 5386,
+   "textHash": "e176fe886c1b",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -32514,12 +32514,12 @@
     "What You Can Build in Vacaville",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Vacaville",
+    "Pool House ADU",
     "Spanish ADU",
     "Davis ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Vacaville Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -32536,8 +32536,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5128,
-   "textHash": "c03533858917",
+   "words": 5125,
+   "textHash": "24144b862cde",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -32587,7 +32587,7 @@
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/pool-house-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -32619,12 +32619,12 @@
     "What You Can Build in Vallejo",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Vallejo",
+    "Pool House ADU",
     "Spanish ADU",
     "Davis ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
-    "Larch ADU",
     "Smart Reasons to Build an ADU on Your Vallejo Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -32641,8 +32641,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5331,
-   "textHash": "19cc74b47fd2",
+   "words": 5328,
+   "textHash": "31b320309a22",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -32692,7 +32692,7 @@
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/pool-house-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -32725,11 +32725,11 @@
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Vineyard",
     "Spanish ADU",
-    "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
     "Larch ADU",
+    "Attached ADU",
+    "Burnett Duplex ADU",
+    "943 SQFT Spanish ADU",
     "Smart Reasons to Build an ADU on Your Vineyard Property",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -32746,8 +32746,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5349,
-   "textHash": "bcf87db86911",
+   "words": 5348,
+   "textHash": "3dd2773c9309",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -32793,10 +32793,10 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
-    "/project/749-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
     "/project/auburn-adu-2/",
-    "/project/davis-adu-project/",
+    "/project/burnett-duplex-adu/",
     "/project/larch-adu-2/",
     "/project/spanish-adu/",
     "/refer-a-client/",
@@ -32829,12 +32829,12 @@
     "What You Can Build in Walnut Creek",
     "How Our ADU Process Works",
     "ADUs We’ve Built Near Walnut Creek",
+    "749 SQFT ADU",
+    "Orchard ADU",
+    "750 SQFT ADU",
     "Spanish ADU",
     "Davis ADU",
-    "749 SQFT ADU",
     "Auburn ADU",
-    "736 SQFT ADU",
-    "Larch ADU",
     "Why Choose IMKAT in Walnut Creek",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
@@ -32850,7 +32850,7 @@
    ],
    "jsonld": [],
    "words": 5558,
-   "textHash": "fd56f3a74bda",
+   "textHash": "642f21122e7f",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -32896,11 +32896,11 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
-    "/project/736-sqft-adu/",
     "/project/749-sqft-adu/",
     "/project/auburn-adu-2/",
+    "/project/custom-750-sqft-adu/",
     "/project/davis-adu-project/",
-    "/project/larch-adu-2/",
+    "/project/orchard-adu/",
     "/project/spanish-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
@@ -33060,8 +33060,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5375,
-   "textHash": "83b94b8ec935",
+   "words": 5374,
+   "textHash": "cdcd97f38d78",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -33248,8 +33248,8 @@
     "What You Can Build in West Sacramento",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near West Sacramento",
-    "Spanish ADU",
     "Davis ADU",
+    "Spanish ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
@@ -33270,8 +33270,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5507,
-   "textHash": "f1a0baac01ff",
+   "words": 5506,
+   "textHash": "08c31ed28728",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -33878,8 +33878,8 @@
     "What You Can Build in Woodland",
     "A Simple, Predictable ADU Process",
     "ADUs We’ve Built Near Woodland",
-    "Spanish ADU",
     "Davis ADU",
+    "Spanish ADU",
     "749 SQFT ADU",
     "Auburn ADU",
     "736 SQFT ADU",
@@ -33900,8 +33900,8 @@
    "jsonld": [
     "FAQPage"
    ],
-   "words": 5641,
-   "textHash": "91dc0dfc2c56",
+   "words": 5640,
+   "textHash": "bbfaa0f19df7",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -34216,8 +34216,8 @@
     "FAQPage",
     "HomeAndConstructionBusiness"
    ],
-   "words": 5753,
-   "textHash": "b439fc2bd67a",
+   "words": 5752,
+   "textHash": "2864d93811b5",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -81885,357 +81885,357 @@
    "status": 200,
    "to": "/1-bedroom-adu-floor-plans/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/2-bedroom-adu-floor-plans-layouts-that-maximize-space/": {
    "status": 200,
    "to": "/2-bedroom-adu-floor-plans-layouts-that-maximize-space/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/9-essential-steps-to-building-an-adu-in-california-2/": {
    "status": 200,
    "to": "/9-essential-steps-to-building-an-adu-in-california-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/a-practical-adu-cost-guide-by-type-and-city/": {
    "status": 200,
    "to": "/a-practical-adu-cost-guide-by-type-and-city/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-appraisal/": {
    "status": 200,
    "to": "/adu-appraisal/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-builder-bay-area/": {
    "status": 200,
    "to": "/adu-builder-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-builder-sacramento-google/": {
    "status": 200,
    "to": "/adu-builder-sacramento-google/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-construction-contract-checklist/": {
    "status": 200,
    "to": "/adu-construction-contract-checklist/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-construction-costs-in-the-bay-area-in-2026/": {
    "status": 200,
    "to": "/adu-construction-costs-in-the-bay-area-in-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-financing-options-in-california-2026/": {
    "status": 200,
    "to": "/adu-financing-options-in-california-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-fire-hazard-severity-zone-wui-requirements/": {
    "status": 200,
    "to": "/adu-fire-hazard-severity-zone-wui-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-fire-sprinkler-requirements-in-california/": {
    "status": 200,
    "to": "/adu-fire-sprinkler-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-for-aging-parents-build-a-comfortable-retirement-unit/": {
    "status": 200,
    "to": "/adu-for-aging-parents-build-a-comfortable-retirement-unit/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-for-investors-how-to-maximize-rental-income-in-california/": {
    "status": 200,
    "to": "/adu-for-investors-how-to-maximize-rental-income-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-impact-fees-in-california/": {
    "status": 200,
    "to": "/adu-impact-fees-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-insurance-in-california-what-homeowners-need-to-know/": {
    "status": 200,
    "to": "/adu-insurance-in-california-what-homeowners-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-interior-design-ideas-for-small-spaces-that-live-large/": {
    "status": 200,
    "to": "/adu-interior-design-ideas-for-small-spaces-that-live-large/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-interior-design-ideas-to-make-a-small-space-feel-bigger/": {
    "status": 200,
    "to": "/adu-interior-design-ideas-to-make-a-small-space-feel-bigger/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-laws-in-california-2026-what-actually-changed/": {
    "status": 200,
    "to": "/adu-laws-in-california-2026-what-actually-changed/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-on-sloped-hillside-lot/": {
    "status": 200,
    "to": "/adu-on-sloped-hillside-lot/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-parking-requirements-in-california-what-you-need-to-know/": {
    "status": 200,
    "to": "/adu-parking-requirements-in-california-what-you-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-rental-income-guide-for-california-homeowners/": {
    "status": 200,
    "to": "/adu-rental-income-guide-for-california-homeowners/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-roi-and-cost-rental-calculator-estimate-your-returns/": {
    "status": 200,
    "to": "/adu-roi-and-cost-rental-calculator-estimate-your-returns/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-sacramento-landing-page-2/": {
    "status": 200,
    "to": "/adu-sacramento-landing-page-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-setback-and-lot-requirements-in-california/": {
    "status": 200,
    "to": "/adu-setback-and-lot-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-solar-panel-requirements-in-california/": {
    "status": 200,
    "to": "/adu-solar-panel-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-tax-benefits-california/": {
    "status": 200,
    "to": "/adu-tax-benefits-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-utility-connections-separate-meters/": {
    "status": 200,
    "to": "/adu-utility-connections-separate-meters/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-vs-adu-retirement/": {
    "status": 200,
    "to": "/adu-vs-adu-retirement/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/adu-vs-home-addition-which-one-adds-more-value/": {
    "status": 200,
    "to": "/adu-vs-home-addition-which-one-adds-more-value/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/all-electric-adu-requirements-in-california/": {
    "status": 200,
    "to": "/all-electric-adu-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/are-tiny-homes-legal-in-california/": {
    "status": 200,
    "to": "/are-tiny-homes-legal-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/attached-adu/": {
    "status": 200,
    "to": "/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/bay-area-fb/": {
    "status": 200,
    "to": "/bay-area-fb/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/bay-general-landing/": {
    "status": 200,
    "to": "/bay-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/blog/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/brochure-thank-you/": {
    "status": 200,
    "to": "/brochure-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/building-an-adu-for-aging-parents-a-complete-guide/": {
    "status": 200,
    "to": "/building-an-adu-for-aging-parents-a-complete-guide/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/building-an-adu-on-a-septic-system-in-california/": {
    "status": 200,
    "to": "/building-an-adu-on-a-septic-system-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/california-adu-laws-in-2026-what-every-homeowner-should-know/": {
    "status": 200,
    "to": "/california-adu-laws-in-2026-what-every-homeowner-should-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/california-adu-laws-in-2026-what-you-need-to-know/": {
    "status": 200,
    "to": "/california-adu-laws-in-2026-what-you-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/can-an-adu-be-your-primary-residence-the-rules-explained/": {
    "status": 200,
    "to": "/can-an-adu-be-your-primary-residence-the-rules-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/can-an-hoa-stop-you-from-building-an-adu-in-california/": {
    "status": 200,
    "to": "/can-an-hoa-stop-you-from-building-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/can-i-build-an-adu-on-my-property/": {
    "status": 200,
    "to": "/can-i-build-an-adu-on-my-property/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/can-you-airbnb-an-adu-in-california/": {
    "status": 200,
    "to": "/can-you-airbnb-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/can-you-build-a-two-story-adu-in-california/": {
    "status": 200,
    "to": "/can-you-build-a-two-story-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/can-you-build-an-adu-on-your-property-eligibility-checklist/": {
    "status": 200,
    "to": "/can-you-build-an-adu-on-your-property-eligibility-checklist/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/category/cost/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/category/featured/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/category/guide/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/category/uncategorized/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/cities/alameda-adu-builder/": {
@@ -83152,217 +83152,217 @@
    "status": 200,
    "to": "/cost-to-build-an-adu-in-san-jose-2026-pricing-guide/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/cost-to-build-an-adu-in-the-bay-area/": {
    "status": 200,
    "to": "/cost-to-build-an-adu-in-the-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/detached-vs-attached-adu-cost-comparison/": {
    "status": 200,
    "to": "/detached-vs-attached-adu-cost-comparison/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/detached-vs-attached-adu-which-is-right-for-your-backyard/": {
    "status": 200,
    "to": "/detached-vs-attached-adu-which-is-right-for-your-backyard/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you/": {
    "status": 200,
    "to": "/detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/": {
    "status": 200,
    "to": "/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/event-thank-you/": {
    "status": 200,
    "to": "/event-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/1100-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/1100-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/2-story-adu-open-house/": {
    "status": 200,
    "to": "/events/2-story-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/500-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/500-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/554-sqft-adu/": {
    "status": 200,
    "to": "/events/554-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/690-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/690-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/736-sqft-adu-open-house-san-jose/": {
    "status": 200,
    "to": "/events/736-sqft-adu-open-house-san-jose/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/742-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/742-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/748-sqft-adu/": {
    "status": 200,
    "to": "/events/748-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/748-sqft-citrus-heights-open-house/": {
    "status": 200,
    "to": "/events/748-sqft-citrus-heights-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/adu-webinar/": {
    "status": 200,
    "to": "/events/adu-webinar/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/ascolano-open-house-2/": {
    "status": 200,
    "to": "/events/ascolano-open-house-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/citrus-height-open-house/": {
    "status": 200,
    "to": "/events/citrus-height-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/duplex-adu/": {
    "status": 200,
    "to": "/events/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/elk-grove-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/elk-grove-attached-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-attached-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/l-shape-adu-open-house/": {
    "status": 200,
    "to": "/events/l-shape-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/pause-coffee-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-coffee-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/pause-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/sacramento-adu-seminar/": {
    "status": 200,
    "to": "/events/sacramento-adu-seminar/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/events/san-jose-open-house/": {
    "status": 200,
    "to": "/events/san-jose-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/every-adu-inspection-from-foundation-to-final/": {
    "status": 200,
    "to": "/every-adu-inspection-from-foundation-to-final/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/finance-thank-you/": {
    "status": 200,
    "to": "/finance-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/garage-conversion-adu-turn-your-garage-into-a-livable-home/": {
    "status": 200,
    "to": "/garage-conversion-adu-turn-your-garage-into-a-livable-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/general-landing-old/": {
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -83370,105 +83370,105 @@
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/google-ads-lp-bay-area/": {
    "status": 200,
    "to": "/google-ads-lp-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-an-adu-affects-your-property-taxes-in-california/": {
    "status": 200,
    "to": "/how-an-adu-affects-your-property-taxes-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-big-can-an-adu-be-in-california-size-limits-explained/": {
    "status": 200,
    "to": "/how-big-can-an-adu-be-in-california-size-limits-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline/": {
    "status": 200,
    "to": "/how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-many-adus-can-you-build-on-one-property-in-california/": {
    "status": 200,
    "to": "/how-many-adus-can-you-build-on-one-property-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-much-does-an-adu-cost-in-california-in-2026/": {
    "status": 200,
    "to": "/how-much-does-an-adu-cost-in-california-in-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-much-does-it-cost-to-build-an-adu-in-california/": {
    "status": 200,
    "to": "/how-much-does-it-cost-to-build-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-much-value-does-an-adu-add-to-your-home/": {
    "status": 200,
    "to": "/how-much-value-does-an-adu-add-to-your-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/": {
    "status": 200,
    "to": "/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-to-finance-an-adu-in-california-your-options-explained/": {
    "status": 200,
    "to": "/how-to-finance-an-adu-in-california-your-options-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-to-finance-an-adu-in-california/": {
    "status": 200,
    "to": "/how-to-finance-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-to-get-an-adu-permit-in-california-without-the-headache/": {
    "status": 200,
    "to": "/how-to-get-an-adu-permit-in-california-without-the-headache/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/how-to-legalize-an-unpermitted-adu-in-california/": {
    "status": 200,
    "to": "/how-to-legalize-an-unpermitted-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/investment-landing-old/": {
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -83476,735 +83476,735 @@
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/is-an-adu-subject-to-rent-control/": {
    "status": 200,
    "to": "/is-an-adu-subject-to-rent-control/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/is-building-an-adu-worth-it-the-real-roi/": {
    "status": 200,
    "to": "/is-building-an-adu-worth-it-the-real-roi/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/landing-new/": {
    "status": 200,
    "to": "/landing-new/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/": {
    "status": 200,
    "to": "/models/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/b-3-model/": {
    "status": 200,
    "to": "/models/b-3-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/l-1-model/": {
    "status": 200,
    "to": "/models/l-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-a1/": {
    "status": 200,
    "to": "/models/model-a1/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-a2-494-sqft-adu-1br-1ba/": {
    "status": 200,
    "to": "/models/model-a2-494-sqft-adu-1br-1ba/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-a3/": {
    "status": 200,
    "to": "/models/model-a3/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-a4/": {
    "status": 200,
    "to": "/models/model-a4/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-b1/": {
    "status": 200,
    "to": "/models/model-b1/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-b2/": {
    "status": 200,
    "to": "/models/model-b2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-c1/": {
    "status": 200,
    "to": "/models/model-c1/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-c2/": {
    "status": 200,
    "to": "/models/model-c2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-r1/": {
    "status": 200,
    "to": "/models/model-r1/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-r2/": {
    "status": 200,
    "to": "/models/model-r2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-r3/": {
    "status": 200,
    "to": "/models/model-r3/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/model-s1/": {
    "status": 200,
    "to": "/models/model-s1/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/models/y-1-model/": {
    "status": 200,
    "to": "/models/y-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/multifamily-adus-california/": {
    "status": 200,
    "to": "/multifamily-adus-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/our-offices/": {
    "status": 200,
    "to": "/our-offices/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/packages/package-1/": {
    "status": 200,
    "to": "/packages/package-1/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/packages/package-2/": {
    "status": 200,
    "to": "/packages/package-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/packages/package-3/": {
    "status": 200,
    "to": "/packages/package-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/packages/package-4/": {
    "status": 200,
    "to": "/packages/package-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/": {
    "status": 200,
    "to": "/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/pre-approved-adu-plans-california/": {
    "status": 200,
    "to": "/pre-approved-adu-plans-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/prefab-vs-custom-adu-which-should-you-build-in-california/": {
    "status": 200,
    "to": "/prefab-vs-custom-adu-which-should-you-build-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/privacy-policy/": {
    "status": 200,
    "to": "/privacy-policy/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/3-story-duplex/": {
    "status": 200,
    "to": "/project/3-story-duplex/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/393-sqft-adu/": {
    "status": 200,
    "to": "/project/393-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/462-sqft-adu-project/": {
    "status": 200,
    "to": "/project/462-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/490-sqft-adu/": {
    "status": 200,
    "to": "/project/490-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/600-sqft-adu/": {
    "status": 200,
    "to": "/project/600-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/610-sqft-adu-project/": {
    "status": 200,
    "to": "/project/610-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/624-sqft-adu/": {
    "status": 200,
    "to": "/project/624-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/676-sqft-adu/": {
    "status": 200,
    "to": "/project/676-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/747-sqft-adu/": {
    "status": 200,
    "to": "/project/747-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/749-sqft-adu/": {
    "status": 200,
    "to": "/project/749-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/750-sqft-adu-el-dorado-hills/": {
    "status": 200,
    "to": "/project/750-sqft-adu-el-dorado-hills/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/750-sqft-country-home/": {
    "status": 200,
    "to": "/project/750-sqft-country-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/943-sqft-spanish-adu/": {
    "status": 200,
    "to": "/project/943-sqft-spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/997-sqft-adu/": {
    "status": 200,
    "to": "/project/997-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/ascolano-adu/": {
    "status": 200,
    "to": "/project/ascolano-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/attached-adu/": {
    "status": 200,
    "to": "/project/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/auburn-adu-2/": {
    "status": 200,
    "to": "/project/auburn-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/auburn-adu/": {
    "status": 200,
    "to": "/project/auburn-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/benham-adu/": {
    "status": 200,
    "to": "/project/benham-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/c1-model-adu/": {
    "status": 200,
    "to": "/project/c1-model-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/c2-model-ad/": {
    "status": 200,
    "to": "/project/c2-model-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/carr-hall-ad/": {
    "status": 200,
    "to": "/project/carr-hall-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/crested-adu/": {
    "status": 200,
    "to": "/project/crested-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/custom-750-sqft-adu/": {
    "status": 200,
    "to": "/project/custom-750-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/davis-adu-project/": {
    "status": 200,
    "to": "/project/davis-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/duplex-adu-2/": {
    "status": 200,
    "to": "/project/duplex-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/duplex-adu-3/": {
    "status": 200,
    "to": "/project/duplex-adu-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/duplex-adu-4/": {
    "status": 200,
    "to": "/project/duplex-adu-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/duplex-adu-5/": {
    "status": 200,
    "to": "/project/duplex-adu-5/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/duplex-adu-6/": {
    "status": 200,
    "to": "/project/duplex-adu-6/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/duplex-adu/": {
    "status": 200,
    "to": "/project/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/falcon-adu/": {
    "status": 200,
    "to": "/project/falcon-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/farmhouse-adu-2/": {
    "status": 200,
    "to": "/project/farmhouse-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/farmhouse-adu/": {
    "status": 200,
    "to": "/project/farmhouse-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/l-shaped-adu/": {
    "status": 200,
    "to": "/project/l-shaped-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/larch-adu-2/": {
    "status": 200,
    "to": "/project/larch-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/larch-adu/": {
    "status": 200,
    "to": "/project/larch-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/loft-adu/": {
    "status": 200,
    "to": "/project/loft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/model-a1-adu/": {
    "status": 200,
    "to": "/project/model-a1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/model-a3-adu/": {
    "status": 200,
    "to": "/project/model-a3-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/model-b1-adu-2/": {
    "status": 200,
    "to": "/project/model-b1-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/model-b1-adu/": {
    "status": 200,
    "to": "/project/model-b1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/model-b2-adu/": {
    "status": 200,
    "to": "/project/model-b2-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/montril-adu/": {
    "status": 200,
    "to": "/project/montril-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/office-adu/": {
    "status": 200,
    "to": "/project/office-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/ottoman-adu/": {
    "status": 200,
    "to": "/project/ottoman-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/pool-house-adu/": {
    "status": 200,
    "to": "/project/pool-house-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/spanish-adu-2/": {
    "status": 200,
    "to": "/project/spanish-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/spanish-adu-project/": {
    "status": 200,
    "to": "/project/spanish-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/spanish-adu/": {
    "status": 200,
    "to": "/project/spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/studio-adu/": {
    "status": 200,
    "to": "/project/studio-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/u-st-adu/": {
    "status": 200,
    "to": "/project/u-st-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/project/urban-adu/": {
    "status": 200,
    "to": "/project/urban-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/refer-a-client/": {
    "status": 200,
    "to": "/refer-a-client/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/sebastopol-adu-sale-announcement-sonoma-county/": {
    "status": 200,
    "to": "/sebastopol-adu-sale-announcement-sonoma-county/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/sell-adu-separately-ab-1033/": {
    "status": 200,
    "to": "/sell-adu-separately-ab-1033/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/": {
    "status": 200,
    "to": "/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/seminar-landing-page/": {
    "status": 200,
    "to": "/seminar-landing-page/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/small-adu-floor-plan-ideas-to-maximize-space/": {
    "status": 200,
    "to": "/small-adu-floor-plan-ideas-to-maximize-space/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/solar-offer-terms-and-conditions/": {
    "status": 200,
    "to": "/solar-offer-terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/solar-promo/": {
    "status": 200,
    "to": "/solar-promo/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/terms-and-conditions/": {
    "status": 200,
    "to": "/terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/thank-you/": {
    "status": 200,
    "to": "/thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/the-california-adu-permit-process-step-by-step/": {
    "status": 200,
    "to": "/the-california-adu-permit-process-step-by-step/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/tiny-home-vs-adu-whats-the-difference-in-california/": {
    "status": 200,
    "to": "/tiny-home-vs-adu-whats-the-difference-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/tiny-homes-vs-adus-vs-prefab-adus/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus-vs-prefab-adus/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/tiny-homes-vs-adus/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/what-happened-to-anchor-tiny-homes/": {
    "status": 200,
    "to": "/what-happened-to-anchor-tiny-homes/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/what-is-a-adu/": {
    "status": 200,
    "to": "/what-is-a-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/what-is-a-casita/": {
    "status": 200,
    "to": "/what-is-a-casita/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/what-is-a-jadu-junior-adus-explained/": {
    "status": 200,
    "to": "/what-is-a-jadu-junior-adus-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/what-is-an-adu-a-complete-guide-for-california-homeowners/": {
    "status": 200,
    "to": "/what-is-an-adu-a-complete-guide-for-california-homeowners/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/what-is-an-adu-in-real-estate/": {
    "status": 200,
    "to": "/what-is-an-adu-in-real-estate/",
    "hops": [
-    307
+    308
    ]
   },
   "/bay-area/what-makes-imkat-homes-different-adu-builder/": {
    "status": 200,
    "to": "/what-makes-imkat-homes-different-adu-builder/",
    "hops": [
-    307
+    308
    ]
   },
   "/category/cost/": {
@@ -84442,441 +84442,441 @@
    "status": 200,
    "to": "/1-bedroom-adu-floor-plans/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/1-bedroom-adu-model/": {
    "status": 200,
    "to": "/1-bedroom-adu-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/2-bedroom-adu-floor-plans-layouts-that-maximize-space/": {
    "status": 200,
    "to": "/2-bedroom-adu-floor-plans-layouts-that-maximize-space/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/2-bedroom-adu-models/": {
    "status": 200,
    "to": "/2-bedroom-adu-models/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/3-bedroom-adu-models/": {
    "status": 200,
    "to": "/3-bedroom-adu-models/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/9-essential-steps-to-building-an-adu-in-california-2/": {
    "status": 200,
    "to": "/9-essential-steps-to-building-an-adu-in-california-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/a-practical-adu-cost-guide-by-type-and-city/": {
    "status": 200,
    "to": "/a-practical-adu-cost-guide-by-type-and-city/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-appraisal/": {
    "status": 200,
    "to": "/adu-appraisal/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-builder-sacramento-google/": {
    "status": 200,
    "to": "/adu-builder-sacramento-google/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-construction-contract-checklist/": {
    "status": 200,
    "to": "/adu-construction-contract-checklist/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-construction-costs-in-the-bay-area-in-2026/": {
    "status": 200,
    "to": "/adu-construction-costs-in-the-bay-area-in-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-design-trends-in-sacramento/": {
    "status": 200,
    "to": "/adu-design-trends-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-design/": {
    "status": 200,
    "to": "/adu-design/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-finance/": {
    "status": 200,
    "to": "/adu-finance/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-financing-options-in-california-2026/": {
    "status": 200,
    "to": "/adu-financing-options-in-california-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-fire-hazard-severity-zone-wui-requirements/": {
    "status": 200,
    "to": "/adu-fire-hazard-severity-zone-wui-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-fire-sprinkler-requirements-in-california/": {
    "status": 200,
    "to": "/adu-fire-sprinkler-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-for-aging-parents-build-a-comfortable-retirement-unit/": {
    "status": 200,
    "to": "/adu-for-aging-parents-build-a-comfortable-retirement-unit/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-for-investors-how-to-maximize-rental-income-in-california/": {
    "status": 200,
    "to": "/adu-for-investors-how-to-maximize-rental-income-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-impact-fees-in-california/": {
    "status": 200,
    "to": "/adu-impact-fees-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-insurance-in-california-what-homeowners-need-to-know/": {
    "status": 200,
    "to": "/adu-insurance-in-california-what-homeowners-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-interior-design-ideas-for-small-spaces-that-live-large/": {
    "status": 200,
    "to": "/adu-interior-design-ideas-for-small-spaces-that-live-large/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-interior-design-ideas-to-make-a-small-space-feel-bigger/": {
    "status": 200,
    "to": "/adu-interior-design-ideas-to-make-a-small-space-feel-bigger/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-laws-in-california-2026-what-actually-changed/": {
    "status": 200,
    "to": "/adu-laws-in-california-2026-what-actually-changed/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-models/": {
    "status": 200,
    "to": "/adu-models/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-on-sloped-hillside-lot/": {
    "status": 200,
    "to": "/adu-on-sloped-hillside-lot/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-parking-requirements-in-california-what-you-need-to-know/": {
    "status": 200,
    "to": "/adu-parking-requirements-in-california-what-you-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-projects/": {
    "status": 200,
    "to": "/adu-projects/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-rental-income-guide-for-california-homeowners/": {
    "status": 200,
    "to": "/adu-rental-income-guide-for-california-homeowners/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-retirement/": {
    "status": 200,
    "to": "/adu-retirement/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-roi-and-cost-rental-calculator-estimate-your-returns/": {
    "status": 200,
    "to": "/adu-roi-and-cost-rental-calculator-estimate-your-returns/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-sacramento-landing-page-2/": {
    "status": 200,
    "to": "/adu-sacramento-landing-page-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-setback-and-lot-requirements-in-california/": {
    "status": 200,
    "to": "/adu-setback-and-lot-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-solar-panel-requirements-in-california/": {
    "status": 200,
    "to": "/adu-solar-panel-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-tax-benefits-california/": {
    "status": 200,
    "to": "/adu-tax-benefits-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-utility-connections-separate-meters/": {
    "status": 200,
    "to": "/adu-utility-connections-separate-meters/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-vs-adu-retirement/": {
    "status": 200,
    "to": "/adu-vs-adu-retirement/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adu-vs-home-addition-which-one-adds-more-value/": {
    "status": 200,
    "to": "/adu-vs-home-addition-which-one-adds-more-value/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/adus-for-investors/": {
    "status": 200,
    "to": "/adus-for-investors/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/all-electric-adu-requirements-in-california/": {
    "status": 200,
    "to": "/all-electric-adu-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/are-tiny-homes-legal-in-california/": {
    "status": 200,
    "to": "/are-tiny-homes-legal-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/attached-adu/": {
    "status": 200,
    "to": "/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/bay-area-fb/": {
    "status": 200,
    "to": "/bay-area-fb/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/bay-general-landing/": {
    "status": 200,
    "to": "/bay-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/best-sacramento-neighborhoods-for-building-an-adu/": {
    "status": 200,
    "to": "/best-sacramento-neighborhoods-for-building-an-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/blog/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/brochure-thank-you/": {
    "status": 200,
    "to": "/brochure-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/building-an-adu-for-aging-parents-a-complete-guide/": {
    "status": 200,
    "to": "/building-an-adu-for-aging-parents-a-complete-guide/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/building-an-adu-on-a-septic-system-in-california/": {
    "status": 200,
    "to": "/building-an-adu-on-a-septic-system-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/california-adu-laws-in-2026-what-every-homeowner-should-know/": {
    "status": 200,
    "to": "/california-adu-laws-in-2026-what-every-homeowner-should-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/california-adu-laws-in-2026-what-you-need-to-know/": {
    "status": 200,
    "to": "/california-adu-laws-in-2026-what-you-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/can-an-adu-be-your-primary-residence-the-rules-explained/": {
    "status": 200,
    "to": "/can-an-adu-be-your-primary-residence-the-rules-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/can-an-hoa-stop-you-from-building-an-adu-in-california/": {
    "status": 200,
    "to": "/can-an-hoa-stop-you-from-building-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/can-i-build-an-adu-on-my-property/": {
    "status": 200,
    "to": "/can-i-build-an-adu-on-my-property/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/can-you-airbnb-an-adu-in-california/": {
    "status": 200,
    "to": "/can-you-airbnb-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/can-you-build-a-two-story-adu-in-california/": {
    "status": 200,
    "to": "/can-you-build-a-two-story-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/can-you-build-an-adu-on-your-property-eligibility-checklist/": {
    "status": 200,
    "to": "/can-you-build-an-adu-on-your-property-eligibility-checklist/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/career/": {
    "status": 200,
    "to": "/career/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/category/cost/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/category/design/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/category/featured/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/category/guide/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/category/uncategorized/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/cities/antelope-adu-builder/": {
@@ -85380,273 +85380,273 @@
    "status": 200,
    "to": "/contact-us/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/cost-to-build-an-adu-in-san-jose-2026-pricing-guide/": {
    "status": 200,
    "to": "/cost-to-build-an-adu-in-san-jose-2026-pricing-guide/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/cost-to-build-an-adu-in-the-bay-area/": {
    "status": 200,
    "to": "/cost-to-build-an-adu-in-the-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/customize-adu/": {
    "status": 200,
    "to": "/customize-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/detached-adu/": {
    "status": 200,
    "to": "/detached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/detached-vs-attached-adu-cost-comparison/": {
    "status": 200,
    "to": "/detached-vs-attached-adu-cost-comparison/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/detached-vs-attached-adu-which-is-right-for-your-backyard/": {
    "status": 200,
    "to": "/detached-vs-attached-adu-which-is-right-for-your-backyard/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you/": {
    "status": 200,
    "to": "/detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/": {
    "status": 200,
    "to": "/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/duplex-adu-models/": {
    "status": 200,
    "to": "/duplex-adu-models/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/engineering/": {
    "status": 200,
    "to": "/engineering/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/event-thank-you/": {
    "status": 200,
    "to": "/event-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/1100-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/1100-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/2-story-adu-open-house/": {
    "status": 200,
    "to": "/events/2-story-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/500-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/500-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/554-sqft-adu/": {
    "status": 200,
    "to": "/events/554-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/690-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/690-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/736-sqft-adu-open-house-san-jose/": {
    "status": 200,
    "to": "/events/736-sqft-adu-open-house-san-jose/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/742-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/742-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/748-sqft-adu/": {
    "status": 200,
    "to": "/events/748-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/748-sqft-citrus-heights-open-house/": {
    "status": 200,
    "to": "/events/748-sqft-citrus-heights-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/adu-webinar/": {
    "status": 200,
    "to": "/events/adu-webinar/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/ascolano-open-house-2/": {
    "status": 200,
    "to": "/events/ascolano-open-house-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/citrus-height-open-house/": {
    "status": 200,
    "to": "/events/citrus-height-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/duplex-adu/": {
    "status": 200,
    "to": "/events/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/elk-grove-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/elk-grove-attached-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-attached-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/l-shape-adu-open-house/": {
    "status": 200,
    "to": "/events/l-shape-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/pause-coffee-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-coffee-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/pause-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/sacramento-adu-seminar/": {
    "status": 200,
    "to": "/events/sacramento-adu-seminar/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/events/san-jose-open-house/": {
    "status": 200,
    "to": "/events/san-jose-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/every-adu-inspection-from-foundation-to-final/": {
    "status": 200,
    "to": "/every-adu-inspection-from-foundation-to-final/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/faq/": {
    "status": 200,
    "to": "/faq/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/finance-thank-you/": {
    "status": 200,
    "to": "/finance-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/garage-conversion-adu-turn-your-garage-into-a-livable-home/": {
    "status": 200,
    "to": "/garage-conversion-adu-turn-your-garage-into-a-livable-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/garage-conversion-cost-%d1%81alifornia/": {
    "status": 200,
    "to": "/garage-conversion-cost-%d1%81alifornia/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/garage-conversion-to-adu-in-sacramento/": {
    "status": 200,
    "to": "/garage-conversion-to-adu-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/general-landing-old/": {
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -85654,147 +85654,147 @@
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/google-ads-lp-bay-area/": {
    "status": 200,
    "to": "/google-ads-lp-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-an-adu-affects-your-property-taxes-in-california/": {
    "status": 200,
    "to": "/how-an-adu-affects-your-property-taxes-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-big-can-an-adu-be-in-california-size-limits-explained/": {
    "status": 200,
    "to": "/how-big-can-an-adu-be-in-california-size-limits-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline/": {
    "status": 200,
    "to": "/how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-many-adus-can-you-build-on-one-property-in-california/": {
    "status": 200,
    "to": "/how-many-adus-can-you-build-on-one-property-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-much-does-an-adu-cost-in-california-in-2026/": {
    "status": 200,
    "to": "/how-much-does-an-adu-cost-in-california-in-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-much-does-it-cost-to-build-an-adu-in-california/": {
    "status": 200,
    "to": "/how-much-does-it-cost-to-build-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-much-does-it-cost-to-build-an-adu-in-sacramento/": {
    "status": 200,
    "to": "/how-much-does-it-cost-to-build-an-adu-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-much-value-does-an-adu-add-to-your-home/": {
    "status": 200,
    "to": "/how-much-value-does-an-adu-add-to-your-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/": {
    "status": 200,
    "to": "/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-to-choose-the-right-adu-builder/": {
    "status": 200,
    "to": "/how-to-choose-the-right-adu-builder/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-to-finance-an-adu-in-california-your-options-explained/": {
    "status": 200,
    "to": "/how-to-finance-an-adu-in-california-your-options-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-to-finance-an-adu-in-california/": {
    "status": 200,
    "to": "/how-to-finance-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-to-get-an-adu-permit-in-california-without-the-headache/": {
    "status": 200,
    "to": "/how-to-get-an-adu-permit-in-california-without-the-headache/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-to-legalize-an-unpermitted-adu-in-california/": {
    "status": 200,
    "to": "/how-to-legalize-an-unpermitted-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/how-to-rent-out-an-adu-in-sacramento/": {
    "status": 200,
    "to": "/how-to-rent-out-an-adu-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/imkat-meta-landing-page/": {
    "status": 200,
    "to": "/imkat-meta-landing-page/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/imkhome/": {
    "status": 200,
    "to": "/imkhome/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/interior/": {
    "status": 200,
    "to": "/interior/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/investment-landing-old/": {
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -85802,966 +85802,966 @@
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/is-an-adu-subject-to-rent-control/": {
    "status": 200,
    "to": "/is-an-adu-subject-to-rent-control/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/is-building-an-adu-worth-it-the-real-roi/": {
    "status": 200,
    "to": "/is-building-an-adu-worth-it-the-real-roi/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/landing-new/": {
    "status": 200,
    "to": "/landing-new/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/b-3-model/": {
    "status": 200,
    "to": "/models/b-3-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/l-1-model/": {
    "status": 200,
    "to": "/models/l-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-a1/": {
    "status": 200,
    "to": "/models/model-a1/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-a2-494-sqft-adu-1br-1ba/": {
    "status": 200,
    "to": "/models/model-a2-494-sqft-adu-1br-1ba/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-a3/": {
    "status": 200,
    "to": "/models/model-a3/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-a4/": {
    "status": 200,
    "to": "/models/model-a4/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-b1/": {
    "status": 200,
    "to": "/models/model-b1/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-b2/": {
    "status": 200,
    "to": "/models/model-b2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-c1/": {
    "status": 200,
    "to": "/models/model-c1/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-c2/": {
    "status": 200,
    "to": "/models/model-c2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-r1/": {
    "status": 200,
    "to": "/models/model-r1/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-r2/": {
    "status": 200,
    "to": "/models/model-r2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-r3/": {
    "status": 200,
    "to": "/models/model-r3/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/model-s1/": {
    "status": 200,
    "to": "/models/model-s1/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/models/y-1-model/": {
    "status": 200,
    "to": "/models/y-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/multifamily-adus-california/": {
    "status": 200,
    "to": "/multifamily-adus-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/our-offices/": {
    "status": 200,
    "to": "/our-offices/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/packages/package-1/": {
    "status": 200,
    "to": "/packages/package-1/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/packages/package-2/": {
    "status": 200,
    "to": "/packages/package-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/packages/package-3/": {
    "status": 200,
    "to": "/packages/package-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/packages/package-4/": {
    "status": 200,
    "to": "/packages/package-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/permits/": {
    "status": 200,
    "to": "/permits/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/": {
    "status": 200,
    "to": "/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/pool-house-adu-builder-sacramento/": {
    "status": 200,
    "to": "/pool-house-adu-builder-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/pre-approved-adu-plans-california/": {
    "status": 200,
    "to": "/pre-approved-adu-plans-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/pre-approved-plans/": {
    "status": 200,
    "to": "/pre-approved-plans/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/pre-construction/": {
    "status": 200,
    "to": "/pre-construction/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/pre-planned/": {
    "status": 200,
    "to": "/pre-planned/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/prefab-vs-custom-adu-which-should-you-build-in-california/": {
    "status": 200,
    "to": "/prefab-vs-custom-adu-which-should-you-build-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/privacy-policy/": {
    "status": 200,
    "to": "/privacy-policy/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/3-story-duplex/": {
    "status": 200,
    "to": "/project/3-story-duplex/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/393-sqft-adu/": {
    "status": 200,
    "to": "/project/393-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/462-sqft-adu-project/": {
    "status": 200,
    "to": "/project/462-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/490-sqft-adu/": {
    "status": 200,
    "to": "/project/490-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/600-sqft-adu/": {
    "status": 200,
    "to": "/project/600-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/610-sqft-adu-project/": {
    "status": 200,
    "to": "/project/610-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/624-sqft-adu/": {
    "status": 200,
    "to": "/project/624-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/676-sqft-adu/": {
    "status": 200,
    "to": "/project/676-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/747-sqft-adu/": {
    "status": 200,
    "to": "/project/747-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/749-sqft-adu/": {
    "status": 200,
    "to": "/project/749-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/750-sqft-adu-el-dorado-hills/": {
    "status": 200,
    "to": "/project/750-sqft-adu-el-dorado-hills/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/750-sqft-country-home/": {
    "status": 200,
    "to": "/project/750-sqft-country-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/943-sqft-spanish-adu/": {
    "status": 200,
    "to": "/project/943-sqft-spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/997-sqft-adu/": {
    "status": 200,
    "to": "/project/997-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/ascolano-adu/": {
    "status": 200,
    "to": "/project/ascolano-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/attached-adu/": {
    "status": 200,
    "to": "/project/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/auburn-adu-2/": {
    "status": 200,
    "to": "/project/auburn-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/auburn-adu/": {
    "status": 200,
    "to": "/project/auburn-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/benham-adu/": {
    "status": 200,
    "to": "/project/benham-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/c1-model-adu/": {
    "status": 200,
    "to": "/project/c1-model-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/c2-model-ad/": {
    "status": 200,
    "to": "/project/c2-model-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/carr-hall-ad/": {
    "status": 200,
    "to": "/project/carr-hall-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/crested-adu/": {
    "status": 200,
    "to": "/project/crested-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/custom-750-sqft-adu/": {
    "status": 200,
    "to": "/project/custom-750-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/davis-adu-project/": {
    "status": 200,
    "to": "/project/davis-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/duplex-adu-2/": {
    "status": 200,
    "to": "/project/duplex-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/duplex-adu-3/": {
    "status": 200,
    "to": "/project/duplex-adu-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/duplex-adu-4/": {
    "status": 200,
    "to": "/project/duplex-adu-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/duplex-adu-5/": {
    "status": 200,
    "to": "/project/duplex-adu-5/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/duplex-adu-6/": {
    "status": 200,
    "to": "/project/duplex-adu-6/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/duplex-adu/": {
    "status": 200,
    "to": "/project/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/falcon-adu/": {
    "status": 200,
    "to": "/project/falcon-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/farmhouse-adu-2/": {
    "status": 200,
    "to": "/project/farmhouse-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/farmhouse-adu/": {
    "status": 200,
    "to": "/project/farmhouse-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/l-shaped-adu/": {
    "status": 200,
    "to": "/project/l-shaped-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/larch-adu-2/": {
    "status": 200,
    "to": "/project/larch-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/larch-adu/": {
    "status": 200,
    "to": "/project/larch-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/loft-adu/": {
    "status": 200,
    "to": "/project/loft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/model-a1-adu/": {
    "status": 200,
    "to": "/project/model-a1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/model-a3-adu/": {
    "status": 200,
    "to": "/project/model-a3-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/model-b1-adu-2/": {
    "status": 200,
    "to": "/project/model-b1-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/model-b1-adu/": {
    "status": 200,
    "to": "/project/model-b1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/model-b2-adu/": {
    "status": 200,
    "to": "/project/model-b2-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/montril-adu/": {
    "status": 200,
    "to": "/project/montril-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/office-adu/": {
    "status": 200,
    "to": "/project/office-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/ottoman-adu/": {
    "status": 200,
    "to": "/project/ottoman-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/pool-house-adu/": {
    "status": 200,
    "to": "/project/pool-house-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/spanish-adu-2/": {
    "status": 200,
    "to": "/project/spanish-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/spanish-adu-project/": {
    "status": 200,
    "to": "/project/spanish-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/spanish-adu/": {
    "status": 200,
    "to": "/project/spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/studio-adu/": {
    "status": 200,
    "to": "/project/studio-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/u-st-adu/": {
    "status": 200,
    "to": "/project/u-st-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/project/urban-adu/": {
    "status": 200,
    "to": "/project/urban-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/refer-a-client/": {
    "status": 200,
    "to": "/refer-a-client/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/san-jose-general-landing/": {
    "status": 200,
    "to": "/san-jose-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/sebastopol-adu-sale-announcement-sonoma-county/": {
    "status": 200,
    "to": "/sebastopol-adu-sale-announcement-sonoma-county/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/sell-adu-separately-ab-1033/": {
    "status": 200,
    "to": "/sell-adu-separately-ab-1033/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/": {
    "status": 200,
    "to": "/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/seminar-landing-page/": {
    "status": 200,
    "to": "/seminar-landing-page/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/small-adu-floor-plan-ideas-to-maximize-space/": {
    "status": 200,
    "to": "/small-adu-floor-plan-ideas-to-maximize-space/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/solar-offer-terms-and-conditions/": {
    "status": 200,
    "to": "/solar-offer-terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/solar-promo/": {
    "status": 200,
    "to": "/solar-promo/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/terms-and-conditions/": {
    "status": 200,
    "to": "/terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/thank-you/": {
    "status": 200,
    "to": "/thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/the-california-adu-permit-process-step-by-step/": {
    "status": 200,
    "to": "/the-california-adu-permit-process-step-by-step/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/tiny-home-builder/": {
    "status": 200,
    "to": "/tiny-home-builder/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/tiny-home-vs-adu-whats-the-difference-in-california/": {
    "status": 200,
    "to": "/tiny-home-vs-adu-whats-the-difference-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/tiny-homes-vs-adus-vs-prefab-adus/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus-vs-prefab-adus/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/tiny-homes-vs-adus/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/top-adu-builders-in-sacramento-a-market-overview/": {
    "status": 200,
    "to": "/top-adu-builders-in-sacramento-a-market-overview/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/walnut-creek-general-landing/": {
    "status": 200,
    "to": "/walnut-creek-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/what-happened-to-anchor-tiny-homes/": {
    "status": 200,
    "to": "/what-happened-to-anchor-tiny-homes/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/what-is-a-adu/": {
    "status": 200,
    "to": "/what-is-a-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/what-is-a-casita/": {
    "status": 200,
    "to": "/what-is-a-casita/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/what-is-a-jadu-junior-adus-explained/": {
    "status": 200,
    "to": "/what-is-a-jadu-junior-adus-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/what-is-an-adu-a-complete-guide-for-california-homeowners/": {
    "status": 200,
    "to": "/what-is-an-adu-a-complete-guide-for-california-homeowners/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/what-is-an-adu-in-real-estate/": {
    "status": 200,
    "to": "/what-is-an-adu-in-real-estate/",
    "hops": [
-    307
+    308
    ]
   },
   "/sacramento/what-makes-imkat-homes-different-adu-builder/": {
    "status": 200,
    "to": "/what-makes-imkat-homes-different-adu-builder/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/1-bedroom-adu-floor-plans/": {
    "status": 200,
    "to": "/1-bedroom-adu-floor-plans/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/2-bedroom-adu-floor-plans-layouts-that-maximize-space/": {
    "status": 200,
    "to": "/2-bedroom-adu-floor-plans-layouts-that-maximize-space/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-appraisal/": {
    "status": 200,
    "to": "/adu-appraisal/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-builder-bay-area/": {
    "status": 200,
    "to": "/adu-builder-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-builder-sacramento-google/": {
    "status": 200,
    "to": "/adu-builder-sacramento-google/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-construction-contract-checklist/": {
    "status": 200,
    "to": "/adu-construction-contract-checklist/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-financing-options-in-california-2026/": {
    "status": 200,
    "to": "/adu-financing-options-in-california-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-fire-hazard-severity-zone-wui-requirements/": {
    "status": 200,
    "to": "/adu-fire-hazard-severity-zone-wui-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-fire-sprinkler-requirements-in-california/": {
    "status": 200,
    "to": "/adu-fire-sprinkler-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-for-aging-parents-build-a-comfortable-retirement-unit/": {
    "status": 200,
    "to": "/adu-for-aging-parents-build-a-comfortable-retirement-unit/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-impact-fees-in-california/": {
    "status": 200,
    "to": "/adu-impact-fees-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-insurance-in-california-what-homeowners-need-to-know/": {
    "status": 200,
    "to": "/adu-insurance-in-california-what-homeowners-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-interior-design-ideas-for-small-spaces-that-live-large/": {
    "status": 200,
    "to": "/adu-interior-design-ideas-for-small-spaces-that-live-large/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-laws-in-california-2026-what-actually-changed/": {
    "status": 200,
    "to": "/adu-laws-in-california-2026-what-actually-changed/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-on-sloped-hillside-lot/": {
    "status": 200,
    "to": "/adu-on-sloped-hillside-lot/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-parking-requirements-in-california-what-you-need-to-know/": {
    "status": 200,
    "to": "/adu-parking-requirements-in-california-what-you-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-sacramento-landing-page-2/": {
    "status": 200,
    "to": "/adu-sacramento-landing-page-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-setback-and-lot-requirements-in-california/": {
    "status": 200,
    "to": "/adu-setback-and-lot-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-solar-panel-requirements-in-california/": {
    "status": 200,
    "to": "/adu-solar-panel-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-tax-benefits-california/": {
    "status": 200,
    "to": "/adu-tax-benefits-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-utility-connections-separate-meters/": {
    "status": 200,
    "to": "/adu-utility-connections-separate-meters/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/adu-vs-home-addition-which-one-adds-more-value/": {
    "status": 200,
    "to": "/adu-vs-home-addition-which-one-adds-more-value/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/all-electric-adu-requirements-in-california/": {
    "status": 200,
    "to": "/all-electric-adu-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/attached-adu/": {
    "status": 200,
    "to": "/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/author/harshik/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -86769,63 +86769,63 @@
    "status": 200,
    "to": "/bay-area-fb/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/bay-general-landing/": {
    "status": 200,
    "to": "/bay-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/blog/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/brochure-thank-you/": {
    "status": 200,
    "to": "/brochure-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/building-an-adu-on-a-septic-system-in-california/": {
    "status": 200,
    "to": "/building-an-adu-on-a-septic-system-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/can-an-hoa-stop-you-from-building-an-adu-in-california/": {
    "status": 200,
    "to": "/can-an-hoa-stop-you-from-building-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/can-you-airbnb-an-adu-in-california/": {
    "status": 200,
    "to": "/can-you-airbnb-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/can-you-build-a-two-story-adu-in-california/": {
    "status": 200,
    "to": "/can-you-build-a-two-story-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/career/": {
    "status": 200,
    "to": "/career/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/cities/alum-rock-adu-builder/": {
@@ -86993,196 +86993,196 @@
    "status": 200,
    "to": "/cost-to-build-an-adu-in-san-jose-2026-pricing-guide/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/cost-to-build-an-adu-in-the-bay-area/": {
    "status": 200,
    "to": "/cost-to-build-an-adu-in-the-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/": {
    "status": 200,
    "to": "/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/event-thank-you/": {
    "status": 200,
    "to": "/event-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/1100-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/1100-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/2-story-adu-open-house/": {
    "status": 200,
    "to": "/events/2-story-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/500-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/500-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/554-sqft-adu/": {
    "status": 200,
    "to": "/events/554-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/690-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/690-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/736-sqft-adu-open-house-san-jose/": {
    "status": 200,
    "to": "/events/736-sqft-adu-open-house-san-jose/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/742-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/742-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/748-sqft-adu/": {
    "status": 200,
    "to": "/events/748-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/748-sqft-citrus-heights-open-house/": {
    "status": 200,
    "to": "/events/748-sqft-citrus-heights-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/adu-webinar/": {
    "status": 200,
    "to": "/events/adu-webinar/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/ascolano-open-house-2/": {
    "status": 200,
    "to": "/events/ascolano-open-house-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/citrus-height-open-house/": {
    "status": 200,
    "to": "/events/citrus-height-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/duplex-adu/": {
    "status": 200,
    "to": "/events/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/elk-grove-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/elk-grove-attached-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-attached-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/l-shape-adu-open-house/": {
    "status": 200,
    "to": "/events/l-shape-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/pause-coffee-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-coffee-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/pause-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/sacramento-adu-seminar/": {
    "status": 200,
    "to": "/events/sacramento-adu-seminar/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/events/san-jose-open-house/": {
    "status": 200,
    "to": "/events/san-jose-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/every-adu-inspection-from-foundation-to-final/": {
    "status": 200,
    "to": "/every-adu-inspection-from-foundation-to-final/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/finance-thank-you/": {
    "status": 200,
    "to": "/finance-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/garage-conversion-adu-turn-your-garage-into-a-livable-home/": {
    "status": 200,
    "to": "/garage-conversion-adu-turn-your-garage-into-a-livable-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/general-landing-old/": {
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -87190,63 +87190,63 @@
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/google-ads-lp-bay-area/": {
    "status": 200,
    "to": "/google-ads-lp-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/how-an-adu-affects-your-property-taxes-in-california/": {
    "status": 200,
    "to": "/how-an-adu-affects-your-property-taxes-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/how-many-adus-can-you-build-on-one-property-in-california/": {
    "status": 200,
    "to": "/how-many-adus-can-you-build-on-one-property-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/": {
    "status": 200,
    "to": "/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/how-to-legalize-an-unpermitted-adu-in-california/": {
    "status": 200,
    "to": "/how-to-legalize-an-unpermitted-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/imkat-meta-landing-page/": {
    "status": 200,
    "to": "/imkat-meta-landing-page/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/imkhome/": {
    "status": 200,
    "to": "/imkhome/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/investment-landing-old/": {
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -87254,1001 +87254,1001 @@
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/is-an-adu-subject-to-rent-control/": {
    "status": 200,
    "to": "/is-an-adu-subject-to-rent-control/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/landing-new/": {
    "status": 200,
    "to": "/landing-new/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/b-3-model/": {
    "status": 200,
    "to": "/models/b-3-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/l-1-model/": {
    "status": 200,
    "to": "/models/l-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-a1/": {
    "status": 200,
    "to": "/models/model-a1/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-a2-494-sqft-adu-1br-1ba/": {
    "status": 200,
    "to": "/models/model-a2-494-sqft-adu-1br-1ba/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-a3/": {
    "status": 200,
    "to": "/models/model-a3/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-a4/": {
    "status": 200,
    "to": "/models/model-a4/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-b1/": {
    "status": 200,
    "to": "/models/model-b1/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-b2/": {
    "status": 200,
    "to": "/models/model-b2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-c1/": {
    "status": 200,
    "to": "/models/model-c1/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-c2/": {
    "status": 200,
    "to": "/models/model-c2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-r1/": {
    "status": 200,
    "to": "/models/model-r1/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-r2/": {
    "status": 200,
    "to": "/models/model-r2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-r3/": {
    "status": 200,
    "to": "/models/model-r3/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/model-s1/": {
    "status": 200,
    "to": "/models/model-s1/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/models/y-1-model/": {
    "status": 200,
    "to": "/models/y-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/multifamily-adus-california/": {
    "status": 200,
    "to": "/multifamily-adus-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/our-offices/": {
    "status": 200,
    "to": "/our-offices/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/packages/package-1/": {
    "status": 200,
    "to": "/packages/package-1/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/packages/package-2/": {
    "status": 200,
    "to": "/packages/package-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/packages/package-3/": {
    "status": 200,
    "to": "/packages/package-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/packages/package-4/": {
    "status": 200,
    "to": "/packages/package-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/": {
    "status": 200,
    "to": "/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/pre-approved-adu-plans-california/": {
    "status": 200,
    "to": "/pre-approved-adu-plans-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/pre-approved-plans/": {
    "status": 200,
    "to": "/pre-approved-plans/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/pre-planned/": {
    "status": 200,
    "to": "/pre-planned/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/privacy-policy/": {
    "status": 200,
    "to": "/privacy-policy/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/3-story-duplex/": {
    "status": 200,
    "to": "/project/3-story-duplex/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/393-sqft-adu/": {
    "status": 200,
    "to": "/project/393-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/462-sqft-adu-project/": {
    "status": 200,
    "to": "/project/462-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/490-sqft-adu/": {
    "status": 200,
    "to": "/project/490-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/600-sqft-adu/": {
    "status": 200,
    "to": "/project/600-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/610-sqft-adu-project/": {
    "status": 200,
    "to": "/project/610-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/624-sqft-adu/": {
    "status": 200,
    "to": "/project/624-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/676-sqft-adu/": {
    "status": 200,
    "to": "/project/676-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/747-sqft-adu/": {
    "status": 200,
    "to": "/project/747-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/749-sqft-adu/": {
    "status": 200,
    "to": "/project/749-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/750-sqft-adu-el-dorado-hills/": {
    "status": 200,
    "to": "/project/750-sqft-adu-el-dorado-hills/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/750-sqft-country-home/": {
    "status": 200,
    "to": "/project/750-sqft-country-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/943-sqft-spanish-adu/": {
    "status": 200,
    "to": "/project/943-sqft-spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/997-sqft-adu/": {
    "status": 200,
    "to": "/project/997-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/ascolano-adu/": {
    "status": 200,
    "to": "/project/ascolano-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/attached-adu/": {
    "status": 200,
    "to": "/project/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/auburn-adu-2/": {
    "status": 200,
    "to": "/project/auburn-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/auburn-adu/": {
    "status": 200,
    "to": "/project/auburn-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/benham-adu/": {
    "status": 200,
    "to": "/project/benham-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/c1-model-adu/": {
    "status": 200,
    "to": "/project/c1-model-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/c2-model-ad/": {
    "status": 200,
    "to": "/project/c2-model-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/carr-hall-ad/": {
    "status": 200,
    "to": "/project/carr-hall-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/crested-adu/": {
    "status": 200,
    "to": "/project/crested-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/custom-750-sqft-adu/": {
    "status": 200,
    "to": "/project/custom-750-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/davis-adu-project/": {
    "status": 200,
    "to": "/project/davis-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/duplex-adu-2/": {
    "status": 200,
    "to": "/project/duplex-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/duplex-adu-3/": {
    "status": 200,
    "to": "/project/duplex-adu-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/duplex-adu-4/": {
    "status": 200,
    "to": "/project/duplex-adu-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/duplex-adu-5/": {
    "status": 200,
    "to": "/project/duplex-adu-5/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/duplex-adu-6/": {
    "status": 200,
    "to": "/project/duplex-adu-6/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/duplex-adu/": {
    "status": 200,
    "to": "/project/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/falcon-adu/": {
    "status": 200,
    "to": "/project/falcon-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/farmhouse-adu-2/": {
    "status": 200,
    "to": "/project/farmhouse-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/farmhouse-adu/": {
    "status": 200,
    "to": "/project/farmhouse-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/l-shaped-adu/": {
    "status": 200,
    "to": "/project/l-shaped-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/larch-adu-2/": {
    "status": 200,
    "to": "/project/larch-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/larch-adu/": {
    "status": 200,
    "to": "/project/larch-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/loft-adu/": {
    "status": 200,
    "to": "/project/loft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/model-a1-adu/": {
    "status": 200,
    "to": "/project/model-a1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/model-a3-adu/": {
    "status": 200,
    "to": "/project/model-a3-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/model-b1-adu-2/": {
    "status": 200,
    "to": "/project/model-b1-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/model-b1-adu/": {
    "status": 200,
    "to": "/project/model-b1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/model-b2-adu/": {
    "status": 200,
    "to": "/project/model-b2-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/montril-adu/": {
    "status": 200,
    "to": "/project/montril-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/office-adu/": {
    "status": 200,
    "to": "/project/office-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/ottoman-adu/": {
    "status": 200,
    "to": "/project/ottoman-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/pool-house-adu/": {
    "status": 200,
    "to": "/project/pool-house-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/spanish-adu-2/": {
    "status": 200,
    "to": "/project/spanish-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/spanish-adu-project/": {
    "status": 200,
    "to": "/project/spanish-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/spanish-adu/": {
    "status": 200,
    "to": "/project/spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/studio-adu/": {
    "status": 200,
    "to": "/project/studio-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/u-st-adu/": {
    "status": 200,
    "to": "/project/u-st-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/project/urban-adu/": {
    "status": 200,
    "to": "/project/urban-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/san-jose-general-landing/": {
    "status": 200,
    "to": "/san-jose-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/sell-adu-separately-ab-1033/": {
    "status": 200,
    "to": "/sell-adu-separately-ab-1033/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/": {
    "status": 200,
    "to": "/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/seminar-landing-page/": {
    "status": 200,
    "to": "/seminar-landing-page/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/solar-offer-terms-and-conditions/": {
    "status": 200,
    "to": "/solar-offer-terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/solar-promo/": {
    "status": 200,
    "to": "/solar-promo/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/terms-and-conditions/": {
    "status": 200,
    "to": "/terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/thank-you/": {
    "status": 200,
    "to": "/thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/walnut-creek-general-landing/": {
    "status": 200,
    "to": "/walnut-creek-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/what-is-a-jadu-junior-adus-explained/": {
    "status": 200,
    "to": "/what-is-a-jadu-junior-adus-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/san-jose/what-makes-imkat-homes-different-adu-builder/": {
    "status": 200,
    "to": "/what-makes-imkat-homes-different-adu-builder/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/1-bedroom-adu-floor-plans/": {
    "status": 200,
    "to": "/1-bedroom-adu-floor-plans/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/2-bedroom-adu-floor-plans-layouts-that-maximize-space/": {
    "status": 200,
    "to": "/2-bedroom-adu-floor-plans-layouts-that-maximize-space/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/9-essential-steps-to-building-an-adu-in-california-2/": {
    "status": 200,
    "to": "/9-essential-steps-to-building-an-adu-in-california-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/a-practical-adu-cost-guide-by-type-and-city/": {
    "status": 200,
    "to": "/a-practical-adu-cost-guide-by-type-and-city/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-appraisal/": {
    "status": 200,
    "to": "/adu-appraisal/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-builder-bay-area/": {
    "status": 200,
    "to": "/adu-builder-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-builder-sacramento-google/": {
    "status": 200,
    "to": "/adu-builder-sacramento-google/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-construction-contract-checklist/": {
    "status": 200,
    "to": "/adu-construction-contract-checklist/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-construction-costs-in-the-bay-area-in-2026/": {
    "status": 200,
    "to": "/adu-construction-costs-in-the-bay-area-in-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-design-trends-in-sacramento/": {
    "status": 200,
    "to": "/adu-design-trends-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-financing-options-in-california-2026/": {
    "status": 200,
    "to": "/adu-financing-options-in-california-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-fire-hazard-severity-zone-wui-requirements/": {
    "status": 200,
    "to": "/adu-fire-hazard-severity-zone-wui-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-fire-sprinkler-requirements-in-california/": {
    "status": 200,
    "to": "/adu-fire-sprinkler-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-for-aging-parents-build-a-comfortable-retirement-unit/": {
    "status": 200,
    "to": "/adu-for-aging-parents-build-a-comfortable-retirement-unit/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-for-investors-how-to-maximize-rental-income-in-california/": {
    "status": 200,
    "to": "/adu-for-investors-how-to-maximize-rental-income-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-impact-fees-in-california/": {
    "status": 200,
    "to": "/adu-impact-fees-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-insurance-in-california-what-homeowners-need-to-know/": {
    "status": 200,
    "to": "/adu-insurance-in-california-what-homeowners-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-interior-design-ideas-for-small-spaces-that-live-large/": {
    "status": 200,
    "to": "/adu-interior-design-ideas-for-small-spaces-that-live-large/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-interior-design-ideas-to-make-a-small-space-feel-bigger/": {
    "status": 200,
    "to": "/adu-interior-design-ideas-to-make-a-small-space-feel-bigger/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-laws-in-california-2026-what-actually-changed/": {
    "status": 200,
    "to": "/adu-laws-in-california-2026-what-actually-changed/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-on-sloped-hillside-lot/": {
    "status": 200,
    "to": "/adu-on-sloped-hillside-lot/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-parking-requirements-in-california-what-you-need-to-know/": {
    "status": 200,
    "to": "/adu-parking-requirements-in-california-what-you-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-rental-income-guide-for-california-homeowners/": {
    "status": 200,
    "to": "/adu-rental-income-guide-for-california-homeowners/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-roi-and-cost-rental-calculator-estimate-your-returns/": {
    "status": 200,
    "to": "/adu-roi-and-cost-rental-calculator-estimate-your-returns/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-sacramento-landing-page-2/": {
    "status": 200,
    "to": "/adu-sacramento-landing-page-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-setback-and-lot-requirements-in-california/": {
    "status": 200,
    "to": "/adu-setback-and-lot-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-solar-panel-requirements-in-california/": {
    "status": 200,
    "to": "/adu-solar-panel-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-tax-benefits-california/": {
    "status": 200,
    "to": "/adu-tax-benefits-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-utility-connections-separate-meters/": {
    "status": 200,
    "to": "/adu-utility-connections-separate-meters/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-vs-adu-retirement/": {
    "status": 200,
    "to": "/adu-vs-adu-retirement/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/adu-vs-home-addition-which-one-adds-more-value/": {
    "status": 200,
    "to": "/adu-vs-home-addition-which-one-adds-more-value/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/all-electric-adu-requirements-in-california/": {
    "status": 200,
    "to": "/all-electric-adu-requirements-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/are-tiny-homes-legal-in-california/": {
    "status": 200,
    "to": "/are-tiny-homes-legal-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/attached-adu/": {
    "status": 200,
    "to": "/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/bay-area-fb/": {
    "status": 200,
    "to": "/bay-area-fb/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/bay-general-landing/": {
    "status": 200,
    "to": "/bay-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/best-sacramento-neighborhoods-for-building-an-adu/": {
    "status": 200,
    "to": "/best-sacramento-neighborhoods-for-building-an-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/blog/": {
    "status": 200,
    "to": "/blog/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/brochure-thank-you/": {
    "status": 200,
    "to": "/brochure-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/building-an-adu-for-aging-parents-a-complete-guide/": {
    "status": 200,
    "to": "/building-an-adu-for-aging-parents-a-complete-guide/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/building-an-adu-on-a-septic-system-in-california/": {
    "status": 200,
    "to": "/building-an-adu-on-a-septic-system-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/california-adu-laws-in-2026-what-every-homeowner-should-know/": {
    "status": 200,
    "to": "/california-adu-laws-in-2026-what-every-homeowner-should-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/california-adu-laws-in-2026-what-you-need-to-know/": {
    "status": 200,
    "to": "/california-adu-laws-in-2026-what-you-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/can-an-adu-be-your-primary-residence-the-rules-explained/": {
    "status": 200,
    "to": "/can-an-adu-be-your-primary-residence-the-rules-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/can-an-hoa-stop-you-from-building-an-adu-in-california/": {
    "status": 200,
    "to": "/can-an-hoa-stop-you-from-building-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/can-i-build-an-adu-on-my-property/": {
    "status": 200,
    "to": "/can-i-build-an-adu-on-my-property/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/can-you-airbnb-an-adu-in-california/": {
    "status": 200,
    "to": "/can-you-airbnb-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/can-you-build-a-two-story-adu-in-california/": {
    "status": 200,
    "to": "/can-you-build-a-two-story-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/can-you-build-an-adu-on-your-property-eligibility-checklist/": {
    "status": 200,
    "to": "/can-you-build-an-adu-on-your-property-eligibility-checklist/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/career/": {
    "status": 200,
    "to": "/career/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/cities/alamo-adu-builder/": {
@@ -88346,231 +88346,231 @@
    "status": 200,
    "to": "/contact-us/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/cost-to-build-an-adu-in-san-jose-2026-pricing-guide/": {
    "status": 200,
    "to": "/cost-to-build-an-adu-in-san-jose-2026-pricing-guide/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/cost-to-build-an-adu-in-the-bay-area/": {
    "status": 200,
    "to": "/cost-to-build-an-adu-in-the-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/detached-vs-attached-adu-cost-comparison/": {
    "status": 200,
    "to": "/detached-vs-attached-adu-cost-comparison/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/detached-vs-attached-adu-which-is-right-for-your-backyard/": {
    "status": 200,
    "to": "/detached-vs-attached-adu-which-is-right-for-your-backyard/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you/": {
    "status": 200,
    "to": "/detached-vs-attached-vs-garage-conversion-which-adu-is-right-for-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/": {
    "status": 200,
    "to": "/does-an-adu-need-a-kitchen-and-bathroom-california-requirements/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/event-thank-you/": {
    "status": 200,
    "to": "/event-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/1100-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/1100-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/2-story-adu-open-house/": {
    "status": 200,
    "to": "/events/2-story-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/500-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/500-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/554-sqft-adu/": {
    "status": 200,
    "to": "/events/554-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/690-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/690-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/736-sqft-adu-open-house-san-jose/": {
    "status": 200,
    "to": "/events/736-sqft-adu-open-house-san-jose/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/742-sqft-adu-open-house/": {
    "status": 200,
    "to": "/events/742-sqft-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/748-sqft-adu/": {
    "status": 200,
    "to": "/events/748-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/748-sqft-citrus-heights-open-house/": {
    "status": 200,
    "to": "/events/748-sqft-citrus-heights-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/adu-webinar/": {
    "status": 200,
    "to": "/events/adu-webinar/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/ascolano-open-house-2/": {
    "status": 200,
    "to": "/events/ascolano-open-house-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/citrus-height-open-house/": {
    "status": 200,
    "to": "/events/citrus-height-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/duplex-adu/": {
    "status": 200,
    "to": "/events/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/elk-grove-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/elk-grove-attached-adu-open-house/": {
    "status": 200,
    "to": "/events/elk-grove-attached-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/l-shape-adu-open-house/": {
    "status": 200,
    "to": "/events/l-shape-adu-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/pause-coffee-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-coffee-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/pause-meet-and-greet/": {
    "status": 200,
    "to": "/events/pause-meet-and-greet/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/sacramento-adu-seminar/": {
    "status": 200,
    "to": "/events/sacramento-adu-seminar/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/events/san-jose-open-house/": {
    "status": 200,
    "to": "/events/san-jose-open-house/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/every-adu-inspection-from-foundation-to-final/": {
    "status": 200,
    "to": "/every-adu-inspection-from-foundation-to-final/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/finance-thank-you/": {
    "status": 200,
    "to": "/finance-thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/garage-conversion-adu-turn-your-garage-into-a-livable-home/": {
    "status": 200,
    "to": "/garage-conversion-adu-turn-your-garage-into-a-livable-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/garage-conversion-to-adu-in-sacramento/": {
    "status": 200,
    "to": "/garage-conversion-to-adu-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/general-landing-old/": {
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -88578,140 +88578,140 @@
    "status": 200,
    "to": "/general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/google-ads-lp-bay-area/": {
    "status": 200,
    "to": "/google-ads-lp-bay-area/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-an-adu-affects-your-property-taxes-in-california/": {
    "status": 200,
    "to": "/how-an-adu-affects-your-property-taxes-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-big-can-an-adu-be-in-california-size-limits-explained/": {
    "status": 200,
    "to": "/how-big-can-an-adu-be-in-california-size-limits-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline/": {
    "status": 200,
    "to": "/how-long-does-it-take-to-build-an-adu-a-step-by-step-timeline/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-many-adus-can-you-build-on-one-property-in-california/": {
    "status": 200,
    "to": "/how-many-adus-can-you-build-on-one-property-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-much-does-an-adu-cost-in-california-in-2026/": {
    "status": 200,
    "to": "/how-much-does-an-adu-cost-in-california-in-2026/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-much-does-it-cost-to-build-an-adu-in-california/": {
    "status": 200,
    "to": "/how-much-does-it-cost-to-build-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-much-does-it-cost-to-build-an-adu-in-sacramento/": {
    "status": 200,
    "to": "/how-much-does-it-cost-to-build-an-adu-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-much-value-does-an-adu-add-to-your-home/": {
    "status": 200,
    "to": "/how-much-value-does-an-adu-add-to-your-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/": {
    "status": 200,
    "to": "/how-to-choose-a-trustworthy-adu-builder-amid-industry-fraud/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-to-choose-the-right-adu-builder/": {
    "status": 200,
    "to": "/how-to-choose-the-right-adu-builder/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-to-finance-an-adu-in-california-your-options-explained/": {
    "status": 200,
    "to": "/how-to-finance-an-adu-in-california-your-options-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-to-finance-an-adu-in-california/": {
    "status": 200,
    "to": "/how-to-finance-an-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-to-get-an-adu-permit-in-california-without-the-headache/": {
    "status": 200,
    "to": "/how-to-get-an-adu-permit-in-california-without-the-headache/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-to-legalize-an-unpermitted-adu-in-california/": {
    "status": 200,
    "to": "/how-to-legalize-an-unpermitted-adu-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/how-to-rent-out-an-adu-in-sacramento/": {
    "status": 200,
    "to": "/how-to-rent-out-an-adu-in-sacramento/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/imkat-meta-landing-page/": {
    "status": 200,
    "to": "/imkat-meta-landing-page/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/imkhome/": {
    "status": 200,
    "to": "/imkhome/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/investment-landing-old/": {
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307,
+    308,
     307
    ]
   },
@@ -88719,763 +88719,763 @@
    "status": 200,
    "to": "/investment-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/is-an-adu-subject-to-rent-control/": {
    "status": 200,
    "to": "/is-an-adu-subject-to-rent-control/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/is-building-an-adu-worth-it-the-real-roi/": {
    "status": 200,
    "to": "/is-building-an-adu-worth-it-the-real-roi/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/landing-new/": {
    "status": 200,
    "to": "/landing-new/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/b-3-model/": {
    "status": 200,
    "to": "/models/b-3-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/l-1-model/": {
    "status": 200,
    "to": "/models/l-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-a1/": {
    "status": 200,
    "to": "/models/model-a1/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-a2-494-sqft-adu-1br-1ba/": {
    "status": 200,
    "to": "/models/model-a2-494-sqft-adu-1br-1ba/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-a3/": {
    "status": 200,
    "to": "/models/model-a3/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-a4/": {
    "status": 200,
    "to": "/models/model-a4/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-b1/": {
    "status": 200,
    "to": "/models/model-b1/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-b2/": {
    "status": 200,
    "to": "/models/model-b2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-c1/": {
    "status": 200,
    "to": "/models/model-c1/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-c2/": {
    "status": 200,
    "to": "/models/model-c2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-r1/": {
    "status": 200,
    "to": "/models/model-r1/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-r2/": {
    "status": 200,
    "to": "/models/model-r2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-r3/": {
    "status": 200,
    "to": "/models/model-r3/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/model-s1/": {
    "status": 200,
    "to": "/models/model-s1/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/models/y-1-model/": {
    "status": 200,
    "to": "/models/y-1-model/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/multifamily-adus-california/": {
    "status": 200,
    "to": "/multifamily-adus-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/our-offices/": {
    "status": 200,
    "to": "/our-offices/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/packages/package-1/": {
    "status": 200,
    "to": "/packages/package-1/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/packages/package-2/": {
    "status": 200,
    "to": "/packages/package-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/packages/package-3/": {
    "status": 200,
    "to": "/packages/package-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/packages/package-4/": {
    "status": 200,
    "to": "/packages/package-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/": {
    "status": 200,
    "to": "/pool-house-adu-add-a-stylish-guest-suite-to-your-backyard/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/pre-approved-adu-plans-california/": {
    "status": 200,
    "to": "/pre-approved-adu-plans-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/pre-approved-plans/": {
    "status": 200,
    "to": "/pre-approved-plans/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/pre-planned/": {
    "status": 200,
    "to": "/pre-planned/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/prefab-vs-custom-adu-which-should-you-build-in-california/": {
    "status": 200,
    "to": "/prefab-vs-custom-adu-which-should-you-build-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/privacy-policy/": {
    "status": 200,
    "to": "/privacy-policy/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/3-story-duplex/": {
    "status": 200,
    "to": "/project/3-story-duplex/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/393-sqft-adu/": {
    "status": 200,
    "to": "/project/393-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/462-sqft-adu-project/": {
    "status": 200,
    "to": "/project/462-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/490-sqft-adu/": {
    "status": 200,
    "to": "/project/490-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/600-sqft-adu/": {
    "status": 200,
    "to": "/project/600-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/610-sqft-adu-project/": {
    "status": 200,
    "to": "/project/610-sqft-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/624-sqft-adu/": {
    "status": 200,
    "to": "/project/624-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/676-sqft-adu/": {
    "status": 200,
    "to": "/project/676-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/747-sqft-adu/": {
    "status": 200,
    "to": "/project/747-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/749-sqft-adu/": {
    "status": 200,
    "to": "/project/749-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/750-sqft-adu-el-dorado-hills/": {
    "status": 200,
    "to": "/project/750-sqft-adu-el-dorado-hills/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/750-sqft-country-home/": {
    "status": 200,
    "to": "/project/750-sqft-country-home/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/943-sqft-spanish-adu/": {
    "status": 200,
    "to": "/project/943-sqft-spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/997-sqft-adu/": {
    "status": 200,
    "to": "/project/997-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/ascolano-adu/": {
    "status": 200,
    "to": "/project/ascolano-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/attached-adu/": {
    "status": 200,
    "to": "/project/attached-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/auburn-adu-2/": {
    "status": 200,
    "to": "/project/auburn-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/auburn-adu/": {
    "status": 200,
    "to": "/project/auburn-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/benham-adu/": {
    "status": 200,
    "to": "/project/benham-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/c1-model-adu/": {
    "status": 200,
    "to": "/project/c1-model-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/c2-model-ad/": {
    "status": 200,
    "to": "/project/c2-model-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/carr-hall-ad/": {
    "status": 200,
    "to": "/project/carr-hall-ad/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/crested-adu/": {
    "status": 200,
    "to": "/project/crested-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/custom-750-sqft-adu/": {
    "status": 200,
    "to": "/project/custom-750-sqft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/davis-adu-project/": {
    "status": 200,
    "to": "/project/davis-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/duplex-adu-2/": {
    "status": 200,
    "to": "/project/duplex-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/duplex-adu-3/": {
    "status": 200,
    "to": "/project/duplex-adu-3/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/duplex-adu-4/": {
    "status": 200,
    "to": "/project/duplex-adu-4/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/duplex-adu-5/": {
    "status": 200,
    "to": "/project/duplex-adu-5/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/duplex-adu-6/": {
    "status": 200,
    "to": "/project/duplex-adu-6/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/duplex-adu/": {
    "status": 200,
    "to": "/project/duplex-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/falcon-adu/": {
    "status": 200,
    "to": "/project/falcon-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/farmhouse-adu-2/": {
    "status": 200,
    "to": "/project/farmhouse-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/farmhouse-adu/": {
    "status": 200,
    "to": "/project/farmhouse-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/l-shaped-adu/": {
    "status": 200,
    "to": "/project/l-shaped-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/larch-adu-2/": {
    "status": 200,
    "to": "/project/larch-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/larch-adu/": {
    "status": 200,
    "to": "/project/larch-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/loft-adu/": {
    "status": 200,
    "to": "/project/loft-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/model-a1-adu/": {
    "status": 200,
    "to": "/project/model-a1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/model-a3-adu/": {
    "status": 200,
    "to": "/project/model-a3-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/model-b1-adu-2/": {
    "status": 200,
    "to": "/project/model-b1-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/model-b1-adu/": {
    "status": 200,
    "to": "/project/model-b1-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/model-b2-adu/": {
    "status": 200,
    "to": "/project/model-b2-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/montril-adu/": {
    "status": 200,
    "to": "/project/montril-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/office-adu/": {
    "status": 200,
    "to": "/project/office-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/ottoman-adu/": {
    "status": 200,
    "to": "/project/ottoman-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/pool-house-adu/": {
    "status": 200,
    "to": "/project/pool-house-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/spanish-adu-2/": {
    "status": 200,
    "to": "/project/spanish-adu-2/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/spanish-adu-project/": {
    "status": 200,
    "to": "/project/spanish-adu-project/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/spanish-adu/": {
    "status": 200,
    "to": "/project/spanish-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/studio-adu/": {
    "status": 200,
    "to": "/project/studio-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/u-st-adu/": {
    "status": 200,
    "to": "/project/u-st-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/project/urban-adu/": {
    "status": 200,
    "to": "/project/urban-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/refer-a-client/": {
    "status": 200,
    "to": "/refer-a-client/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/san-jose-general-landing/": {
    "status": 200,
    "to": "/san-jose-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/sebastopol-adu-sale-announcement-sonoma-county/": {
    "status": 200,
    "to": "/sebastopol-adu-sale-announcement-sonoma-county/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/sell-adu-separately-ab-1033/": {
    "status": 200,
    "to": "/sell-adu-separately-ab-1033/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/": {
    "status": 200,
    "to": "/selling-a-house-with-an-adu-in-california-what-sellers-need-to-know/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/seminar-landing-page/": {
    "status": 200,
    "to": "/seminar-landing-page/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/small-adu-floor-plan-ideas-to-maximize-space/": {
    "status": 200,
    "to": "/small-adu-floor-plan-ideas-to-maximize-space/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/solar-offer-terms-and-conditions/": {
    "status": 200,
    "to": "/solar-offer-terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/solar-promo/": {
    "status": 200,
    "to": "/solar-promo/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/terms-and-conditions/": {
    "status": 200,
    "to": "/terms-and-conditions/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/thank-you/": {
    "status": 200,
    "to": "/thank-you/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/the-california-adu-permit-process-step-by-step/": {
    "status": 200,
    "to": "/the-california-adu-permit-process-step-by-step/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/tiny-home-vs-adu-whats-the-difference-in-california/": {
    "status": 200,
    "to": "/tiny-home-vs-adu-whats-the-difference-in-california/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/tiny-homes-vs-adus-vs-prefab-adus/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus-vs-prefab-adus/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/tiny-homes-vs-adus/": {
    "status": 200,
    "to": "/tiny-homes-vs-adus/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/top-adu-builders-in-sacramento-a-market-overview/": {
    "status": 200,
    "to": "/top-adu-builders-in-sacramento-a-market-overview/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/walnut-creek-general-landing/": {
    "status": 200,
    "to": "/walnut-creek-general-landing/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/what-happened-to-anchor-tiny-homes/": {
    "status": 200,
    "to": "/what-happened-to-anchor-tiny-homes/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/what-is-a-adu/": {
    "status": 200,
    "to": "/what-is-a-adu/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/what-is-a-casita/": {
    "status": 200,
    "to": "/what-is-a-casita/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/what-is-a-jadu-junior-adus-explained/": {
    "status": 200,
    "to": "/what-is-a-jadu-junior-adus-explained/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/what-is-an-adu-a-complete-guide-for-california-homeowners/": {
    "status": 200,
    "to": "/what-is-an-adu-a-complete-guide-for-california-homeowners/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/what-is-an-adu-in-real-estate/": {
    "status": 200,
    "to": "/what-is-an-adu-in-real-estate/",
    "hops": [
-    307
+    308
    ]
   },
   "/walnut-creek/what-makes-imkat-homes-different-adu-builder/": {
    "status": 200,
    "to": "/what-makes-imkat-homes-different-adu-builder/",
    "hops": [
-    307
+    308
    ]
   }
  }

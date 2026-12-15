@@ -34,6 +34,14 @@ export interface PageRecord {
   footer: string;
   /** Keys of the popups in the shell's `popups` */
   popups: string[];
+  /** Set for pages drawn by a template from their data instead of from captured HTML */
+  template?: PageTemplateRef;
+}
+
+/** Which template draws a page, and for which address */
+export interface PageTemplateRef {
+  type: 'city';
+  path: PagePath;
 }
 
 /** Header, footer and popup HTML shared by many pages (`content/wp/shell.json`, `shell-reno.json`). */

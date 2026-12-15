@@ -1,0 +1,361 @@
+{
+ "_about": "Sections of the city pages, in order, per site. Text may use {city}, {county}, {place}, {cityPlace}, {region}, {state}, {stateCode} and {quote} (the estimate popup). Links to pages are written as on the main site; on another site they point to that site's own copy when it has one. Rendered by components/templates/CityTemplate.tsx.",
+ "main": {
+  "sections": [
+   {
+    "type": "hero",
+    "eyebrow": "ADU Builders in {place}",
+    "primary": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
+    },
+    "secondary": {
+     "label": "See Our Projects",
+     "href": "#city-projects"
+    },
+    "chip": "Building in {city} & {place}"
+   },
+   {
+    "type": "team",
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28144008/IMKAT-Homes_Team_06-1-1.webp",
+     "alt": "The IMKAT Homes team"
+    },
+    "caption": "Our in-house team: design, permits & construction",
+    "eyebrow": "Why IMKAT",
+    "primary": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    },
+    "secondary": {
+     "label": "Meet the Team",
+     "href": "/about-us/"
+    }
+   },
+   {
+    "type": "options",
+    "eyebrow": "ADU Options",
+    "links": [
+     {
+      "match": "garage",
+      "href": "/garage-conversion/",
+      "label": "Learn more →"
+     },
+     {
+      "match": "detached|cottage",
+      "href": "/detached-adu/",
+      "label": "Learn more →"
+     },
+     {
+      "href": "/adu-models/",
+      "label": "See models →"
+     }
+    ]
+   },
+   {
+    "type": "models",
+    "eyebrow": "ADU Models",
+    "title": "Popular ADU Models for {city} Homeowners",
+    "text": "Our most requested designs for {city} lots, rental goals and family living. Every model includes plans, engineering, permits and construction.",
+    "link": {
+     "label": "See All Models",
+     "href": "/adu-models/"
+    }
+   },
+   {
+    "type": "cost",
+    "eyebrow": "Cost Calculator"
+   },
+   {
+    "type": "rules",
+    "eyebrow": "Permits & Rules",
+    "image": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075705/Scroll-05.webp",
+     "alt": "IMKAT team reviewing ADU plans"
+    },
+    "checklist": [
+     {
+      "title": "Plans that meet local code",
+      "text": "Size, setbacks, height and parking checked before we draw."
+     },
+     {
+      "title": "Permits handled for you",
+      "text": "We prepare the drawings and handle the submittals through approval."
+     }
+    ]
+   },
+   {
+    "type": "localRules",
+    "eyebrow": "{city} ADU Rules",
+    "title": "What You Can Build in {city}",
+    "text": "Size, height, setbacks, fees and permits. Local rules change and some depend on the lot, so we confirm them for your address before we design.",
+    "help": {
+     "title": "Not sure what fits your lot?",
+     "text": "Send us the address and we’ll check it.",
+     "link": {
+      "label": "Ask About Your Lot",
+      "href": "/contact-us/"
+     }
+    },
+    "topics": [
+     {
+      "key": "permit",
+      "title": "The permit and the code"
+     },
+     {
+      "key": "where",
+      "title": "Where we build"
+     },
+     {
+      "key": "lot",
+      "title": "How many units fit on one lot"
+     },
+     {
+      "key": "detached",
+      "title": "Detached ADU: size, height and setbacks"
+     },
+     {
+      "key": "attached",
+      "title": "Attached ADU"
+     },
+     {
+      "key": "garage",
+      "title": "Garage conversion"
+     },
+     {
+      "key": "fees",
+      "title": "Permit and impact fees"
+     },
+     {
+      "key": "steps",
+      "title": "From your address to move-in"
+     }
+    ]
+   },
+   {
+    "type": "process",
+    "eyebrow": "How It Works",
+    "steps": [
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075706/Scroll-01-1.webp",
+      "title": "Plan strategically",
+      "text": "We review your lot, utility access and goals to map out a clear plan."
+     },
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075706/Scroll-02-1.webp",
+      "title": "Design & permitting",
+      "text": "Architectural plans, engineering and city approvals, all in-house."
+     },
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075705/Scroll-03-1.webp",
+      "title": "Construction",
+      "text": "Quality work from our licensed crew, with regular updates."
+     },
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075705/Scroll-04.webp",
+      "title": "Move in or rent",
+      "text": "Your ADU is delivered ready for family, guests or rental income."
+     }
+    ]
+   },
+   {
+    "type": "projects",
+    "eyebrow": "Our Projects",
+    "title": "ADUs We’ve Built Near {city}",
+    "link": {
+     "label": "See All Projects",
+     "href": "/adu-projects/"
+    }
+   },
+   {
+    "type": "reasons",
+    "eyebrow": "Why Build Now",
+    "images": [
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145346/city-why-left.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145350/city-why-right.webp"
+    ],
+    "button": {
+     "label": "Explore Financing",
+     "href": "/adu-finance/"
+    }
+   },
+   {
+    "type": "reviews"
+   },
+   {
+    "type": "faq"
+   },
+   {
+    "type": "nearby",
+    "eyebrow": "{region}",
+    "title": "ADU Builders Near {city}",
+    "text": "We build throughout {city}, {place} and the surrounding cities. Pick a nearby city to see its page.",
+    "all": {
+     "label": "All cities we serve →",
+     "href": "/cities/"
+    },
+    "mapTitle": "Google map of {city}, {stateCode}"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Free Feasibility Review",
+    "primary": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
+    }
+   }
+  ]
+ },
+ "reno": {
+  "sections": [
+   {
+    "type": "hero",
+    "eyebrow": "ADU Builders in {place}, Nevada",
+    "primary": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
+    },
+    "secondary": {
+     "label": "See Our Projects",
+     "href": "#city-projects"
+    },
+    "chip": "Serving {cityPlace}"
+   },
+   {
+    "type": "team",
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28144008/IMKAT-Homes_Team_06-1-1.webp",
+     "alt": "The IMKAT Homes team"
+    },
+    "caption": "Our in-house team: design, permits & construction",
+    "eyebrow": "Why IMKAT",
+    "primary": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    },
+    "secondary": {
+     "label": "Meet the Team",
+     "href": "/about-us/"
+    }
+   },
+   {
+    "type": "options",
+    "eyebrow": "ADU Options",
+    "links": [
+     {
+      "match": "detached",
+      "href": "/detached-adu/",
+      "label": "Learn more →"
+     },
+     {
+      "match": "attached",
+      "href": "/attached-adu/",
+      "label": "Learn more →"
+     },
+     {
+      "href": "/adu-models/",
+      "label": "See models →"
+     }
+    ]
+   },
+   {
+    "type": "models",
+    "eyebrow": "ADU Models",
+    "title": "Popular ADU Models for {city} Homeowners",
+    "text": "Our most requested designs. Every model includes plans, engineering, permits and construction.",
+    "link": {
+     "label": "See All Models",
+     "href": "/adu-models/"
+    }
+   },
+   {
+    "type": "cost",
+    "eyebrow": "Cost Calculator",
+    "selectCounty": true,
+    "firstCounties": [
+     "Washoe",
+     "Carson City",
+     "Storey",
+     "Douglas",
+     "Lyon"
+    ]
+   },
+   {
+    "type": "rules",
+    "eyebrow": "Permits & Rules",
+    "image": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075705/Scroll-05.webp",
+     "alt": "IMKAT team reviewing ADU plans"
+    }
+   },
+   {
+    "type": "process",
+    "eyebrow": "How It Works",
+    "steps": [
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075706/Scroll-01-1.webp",
+      "title": "Plan strategically",
+      "text": "We review your lot, utility access and goals to map out a clear plan."
+     },
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075706/Scroll-02-1.webp",
+      "title": "Design & permitting",
+      "text": "Architectural plans, engineering and the permit submittal, all in-house."
+     },
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075705/Scroll-03-1.webp",
+      "title": "Construction",
+      "text": "Quality work from our crew, with regular updates."
+     },
+     {
+      "image": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075705/Scroll-04.webp",
+      "title": "Walkthrough & handover",
+      "text": "We walk the finished unit with you, then hand over the keys."
+     }
+    ]
+   },
+   {
+    "type": "projects",
+    "eyebrow": "Our Projects",
+    "title": "ADU Projects by the Same Team",
+    "link": {
+     "label": "See All Projects",
+     "href": "/adu-projects/"
+    }
+   },
+   {
+    "type": "reasons",
+    "eyebrow": "Where We Build",
+    "images": [
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145346/city-why-left.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145350/city-why-right.webp"
+    ],
+    "button": {
+     "label": "All Nevada Areas",
+     "href": "/cities/"
+    }
+   },
+   {
+    "type": "nearby",
+    "eyebrow": "{region}",
+    "title": "Other Nevada Areas Near {city}",
+    "text": "Rules change from one county and town to the next. Pick a nearby area to see what applies there.",
+    "all": {
+     "label": "All Nevada areas →",
+     "href": "/cities/"
+    },
+    "mapTitle": "Google map of {city}, {stateCode}"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Free Feasibility Review",
+    "primary": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
+    }
+   }
+  ]
+ }
+}
