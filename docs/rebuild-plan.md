@@ -133,3 +133,7 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 
 - Ad and visitor tracking (Google Tag Manager, CallRail…) is not on the new site. On hold until the owner decides.
 - At launch: set `NEXT_PUBLIC_SITE_URL` in Vercel (see `docs/launch-check.md`).
+- Vercel does not always apply redirects in the order `redirects.mjs` lists them: the office catch-all won over the city
+  rules there (found December 15, fixed in 5689300 by keeping the catch-all off `cities/`, `city/` and `category/`). So after any
+  redirect change, run `seo-check compare` against the **live** deployment too, not only on a local build.
+- `/sacramento/city/` and `/bay-area/category/…` used to reach their page in two hops; now one.
