@@ -4,14 +4,19 @@ import { linkSvgs } from '@/lib/svg';
 import { responsive, lazyImages, MENU } from '@/lib/images';
 import { cssHref, heroPhotos, lightInline } from '@/lib/backgrounds';
 import { postList } from '@/lib/blogList';
+import type { PageRecord, Shell } from '@/types/content';
+import PageAssets from '@/components/layout/PageAssets';
+import { SiteFooter, SiteHeader } from '@/components/layout/SiteChrome';
+import Popups from '@/components/layout/Popups';
+import StructuredData from '@/components/seo/StructuredData';
 
-const shell = getShell();
+const shell: Shell = getShell();
 // left over from the old WordPress cache plugin: it gives whole sections no height until they are drawn, so the page jumps
 const LAZY_RENDER = / data-wpr-lazyrender(="[^"]*")?/g;
 // Elementor hides the background photos of sections further down until a script marks them as loaded. PHOTOS_ON_SCROLL
 // does that just before a section comes into view, so a phone does not download the whole page's photos at once.
 // Popups are marked from the start: the browser skips their photos while they are closed.
-const showPhotos = (html) => html.replace(/class="((?:[^"]* )?e-con(?: [^"]*)?)"/g, (all, c) => (/(^| )e-lazyloaded( |$)/.test(c) ? all : `class="${c} e-lazyloaded"`));
+const showPhotos = (html: string) => html.replace(/class="((?:[^"]* )?e-con(?: [^"]*)?)"/g, (all: string, c: string) => (/(^| )e-lazyloaded( |$)/.test(c) ? all : `class="${c} e-lazyloaded"`));
 // a captured page asked for its full-size hero photo even on phones, next to the small copy they really show
 const FULL_PRELOAD = /<link\b[^>]*\bas="image"[^>]*>/g;
 const PHOTOS_ON_SCROLL = `(function(){var s=[].slice.call(document.querySelectorAll('.wp-page .e-con.e-parent,.wp-footer .e-con.e-parent')).filter(function(e){return !e.parentElement.closest('.e-con.e-parent')});
@@ -20,20 +25,20 @@ if(!('IntersectionObserver' in window)){document.documentElement.classList.add('
 var o=new IntersectionObserver(function(l){l.forEach(function(x){if(x.isIntersecting){show(x.target);o.unobserve(x.target)}})},{rootMargin:'800px 0px'});
 s.forEach(function(e){o.observe(e)});addEventListener('beforeprint',function(){s.forEach(show)});
 function rest(){document.documentElement.classList.add('imk-loaded')}document.readyState==='complete'?rest():addEventListener('load',rest)})()`;
-const PATHS = new Set(allPaths());
-const named = (html) => nameLinks(html, (p) => getPage(p)?.title);
+const PATHS = new Set<string>(allPaths());
+const named = (html: string): string => nameLinks(html, (p: string) => getPage(p)?.title);
 
 // The short project list on phones ended in a "Load more" button that needed WordPress; it now leads to all projects
-const moreProjects = (html, site) => {
+const moreProjects = (html: string, site: string): string => {
   if (!html.includes('id="projects-mobile-grid-list"')) return html;
   const href = PATHS.has(`/${site}/adu-projects/`) ? `/${site}/adu-projects/` : '/adu-projects/';
   return html.replace(/<button\b[^>]*class="load-more-mg-btn"[^>]*>[\s\S]*?<\/button>/g, `<a class="load-more-mg-btn" href="${href}">See all projects</a>`);
 };
 
 // the Reno menu is a popup with a call button
-const officeNumber = (html) => html.replace(/916-702-7802/g, '775-525-9346').replace(/\(916\) 702-7802/g, '(775) 525-9346');
+const officeNumber = (html: string): string => html.replace(/916-702-7802/g, '775-525-9346').replace(/\(916\) 702-7802/g, '(775) 525-9346');
 
-function popupMarkup(id, content) {
+function popupMarkup(id: string, content: string): string {
   // popups and page forms reuse the same field ids, and a label works on the first match in the page: without
   // this, tapping an option in one form ticks it in another. Text field ids stay, the form CSS uses them.
   const html = content.replace(/(\s(?:id|for)=["'])(form-field-[\w-]+-\d+["'])/g, `$1popup-${id}-$2`);
@@ -47,14 +52,22 @@ function popupMarkup(id, content) {
   );
 }
 
+interface WpPageProps {
+  page: PageRecord;
+  /** HTML to show instead of the page's own (a page built in code, like /garage-conversion/) */
+  html?: string;
+}
+
 /**
  * Renders one page exactly as designed in WordPress/Elementor:
  * the page's own header variant, markup, footer and the stylesheets it used on the live site.
+ * The page body is still captured HTML; header, footer, popups, styles and structured data are components
+ * (docs/rebuild-plan.md, stage 1).
  */
-export default function WpPage({ page, html: htmlOverride }) {
+export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const reno = page.site === 'reno' || /^extra:\/reno\//.test(page.id);
-  const rated = reno ? (h) => h : oneRating;
-  let html = fixCopy(localMedia(postList(htmlOverride ?? pageHtml(page.id), page.wpBase)));
+  const rated = reno ? (h: string) => h : oneRating;
+  let html: string = fixCopy(localMedia(postList(htmlOverride ?? pageHtml(page.id), page.wpBase)));
   html = singleH1(localLinks(withAlt(html), PATHS));
   html = rated(named(lazyImages(responsive(html))));
   html = lightInline(moreProjects(html, reno ? 'reno' : page.site).replace(LAZY_RENDER, '').replace(FULL_PRELOAD, ''));
@@ -63,26 +76,20 @@ export default function WpPage({ page, html: htmlOverride }) {
   // app.js adds this class to the header after load; having it from the start stops the page from jumping
   const header = named(responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU)).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
   const footer = lightInline(lazyImages(named(linkSvgs(shell.parts[page.footer] || shell.parts.f759 || '')), 0));
+  // only the popups this page can open, like the live WordPress page
+  const popups = (page.popups || Object.keys(shell.popups))
+    .filter((id) => shell.popups[id])
+    .map((id) => popupMarkup(id.split(':').pop()!, linkSvgs(reno ? officeNumber(shell.popups[id]!) : shell.popups[id]!)))
+    .join('');
   return (
     <>
-      {heroPhone && <link rel="preload" as="image" href={heroPhone} media="(max-width:767px)" fetchPriority="high" />}
-      {heroDesktop && <link rel="preload" as="image" href={heroDesktop} media="(min-width:1025px)" fetchPriority="high" />}
-      {page.css.map((href) => (
-        <link key={href} rel="stylesheet" href={cssHref(href)} precedence="page" />
-      ))}
-      {/* each site (main, /reno/) has its own shared Elementor/theme CSS */}
-      <link rel="stylesheet" href={cssHref(globalCss)} precedence="site" />
-      {/* page styles depend on these body classes; set before anything is drawn so the page does not jump */}
-      <script dangerouslySetInnerHTML={{ __html: `document.body.classList.add(...${JSON.stringify((page.bodyClass || '').split(/\s+/).filter(Boolean))})` }} />
-      <div className="wp-header" dangerouslySetInnerHTML={{ __html: header }} />
+      <PageAssets heroPhone={heroPhone} heroDesktop={heroDesktop} css={page.css} globalCss={globalCss} bodyClass={page.bodyClass} />
+      <SiteHeader html={header} />
       <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />
-      <div className="wp-footer" dangerouslySetInnerHTML={{ __html: footer }} />
+      <SiteFooter html={footer} />
       <script dangerouslySetInnerHTML={{ __html: PHOTOS_ON_SCROLL }} />
-      {/* only the popups this page can open, like the live WordPress page */}
-      <div id="imkat-popups" dangerouslySetInnerHTML={{ __html: (page.popups || Object.keys(shell.popups)).filter((id) => shell.popups[id]).map((id) => popupMarkup(id.split(':').pop(), linkSvgs(reno ? officeNumber(shell.popups[id]) : shell.popups[id]))).join('') }} />
-      {page.schema.map((s, i) => (
-        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: fixRetirement(localMedia(s, SITE_URL)) }} />
-      ))}
+      <Popups html={popups} />
+      <StructuredData blocks={page.schema.map((s) => fixRetirement(localMedia(s, SITE_URL)))} />
     </>
   );
 }

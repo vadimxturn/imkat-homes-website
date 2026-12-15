@@ -3,21 +3,34 @@
 const MAX_FILE = 3 * 1024 * 1024; // Vercel rejects requests over 4.5 MB, and base64 adds a third
 const ALLOWED = /\.(pdf|docx?|rtf|txt|odt|pages|jpe?g|png)$/i;
 
-export async function readLead(req) {
+/** A file sent with a form, carried inside the lead. */
+export interface LeadFile {
+  name: string;
+  type: string;
+  size: number;
+  base64: string;
+}
+
+/** The fields of a form. Repeated fields (checkbox groups) are joined with ", ". */
+export type LeadBody = Record<string, unknown>;
+
+export type LeadResult = { body: LeadBody; error?: undefined; status?: undefined } | { body?: undefined; error: string; status: number };
+
+export async function readLead(req: Request): Promise<LeadResult> {
   if (!/^multipart\/form-data/i.test(req.headers.get('content-type') || '')) {
     try {
-      const body = await req.json();
-      if (body && typeof body === 'object' && !Array.isArray(body)) return { body };
+      const body: unknown = await req.json();
+      if (body && typeof body === 'object' && !Array.isArray(body)) return { body: body as LeadBody };
     } catch {}
     return { error: 'Invalid JSON', status: 400 };
   }
-  let form;
+  let form: FormData;
   try {
     form = await req.formData();
   } catch {
     return { error: 'Invalid form data', status: 400 };
   }
-  const body = {};
+  const body: Record<string, string | LeadFile> = {};
   for (const [key, value] of form.entries()) {
     if (typeof value === 'string') {
       body[key] = body[key] ? `${body[key]}, ${value}` : value;

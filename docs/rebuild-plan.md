@@ -63,8 +63,8 @@ until stage 4, so nothing looks different.
 
 | Stage | What | Who | Status |
 |---|---|---|---|
-| 0 | Safety net: SEO baseline and compare script, screenshot set, SEO problems found on the way | Session B | **In progress** |
-| 1 | TypeScript set-up, content types, folders; session B's own `lib/` files to TypeScript | Session B | **In progress** |
+| 0 | Safety net: SEO baseline and compare script, screenshot set, SEO problems found on the way | Session B | Done |
+| 1 | TypeScript set-up, content types, folders, page renderer split into components | Session B | Done |
 | 2 | Shared layout as components: header, menu, footer, estimate and brochure popups, forms (replaces most of `app.js`) | Session B, **with session A's OK** (it owns `app.js` and `custom.css`) | Not started |
 | 3a | City pages (main, office-site and Reno copies: about 350 pages) from one `CityPage` template | Session B, **with session A's OK** (it owns `content/cities/template.html`) | Not started |
 | 3b | Local office sites `/sacramento/`, `/bay-area/`, `/walnut-creek/`, `/san-jose/` (84 pages) | Session B | Not started |
@@ -92,17 +92,24 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 
 1. ✅ Plan and task list (this file); alert session A on the board
 2. ✅ SEO baseline of every page and redirect: `scripts/seo-check.mjs`, `qa/seo-baseline.json`, `qa/legacy-urls.json`
-3. ⏳ Screenshot set of key pages at 375 and 1280 px, to compare converted pages with: `scripts/screens.mjs`
-4. ⏳ SEO fix: 882 old office-site addresses (`/bay-area/…`, `/sacramento/…`, `/walnut-creek/…`, `/san-jose/…`) send
+3. ✅ Screenshot set of key pages at 375 and 1280 px (real phone emulation, whole page): `scripts/screens.mjs`.
+   And `scripts/html-check.mjs`: proof that a refactor leaves the HTML of every page exactly as it was
+4. ✅ SEO fix: 873 old office-site addresses (`/bay-area/…`, `/sacramento/…`, `/walnut-creek/…`, `/san-jose/…`) send
    a **temporary** redirect (307) to the same article on the main site. Make them permanent (308) so their rankings pass on.
-   Cities without a page and the category pages stay as they are for now
-5. ⏳ TypeScript set-up: `tsconfig.json` (strict, JavaScript still allowed), `npm run typecheck`, `next-env.d.ts`
-6. ☐ Types for the content: `types/content.ts`
-7. ☐ Session B's `lib/` files to TypeScript, behaviour unchanged (seo, images, svg, cityDetails, leadBody, events, extra,
-   packages, reviews, menu, blogList, backgrounds, landingPages, localSites, renoCities, renoPosts, renoServices,
-   buyerPages, moreCities, content)
-8. ☐ First real component: the "What You Can Build in <city>" section (`lib/cityDetails.js`) as `components/sections/CityRules.tsx`
-9. ☐ Build, SEO compare (0 critical), screenshots, push
+   Done for the article copies and the category pages. Cities without their own page (they open the city list) and old ad
+   pages stay temporary on purpose
+5. ✅ TypeScript set-up: `tsconfig.json` (strict, JavaScript still allowed), `npm run typecheck`. TypeScript 5.9 (Next.js 15 checks types with it during the build)
+6. ✅ Types for the content: `types/content.ts`
+7. ✅ To TypeScript, the code that stays in the new site: form reader (`lib/leadBody.ts`), `app/robots.ts`, `app/sitemap.ts`,
+   city rules (`lib/cityDetails.ts`). The helpers that only patch WordPress HTML (`lib/seo.js`, `images.js`, `svg.js`,
+   `backgrounds.js`, `menu.js`…) are **not** converted: they are deleted in stage 4, so converting them would be wasted work.
+   Route files in `app/` stay `.jsx` for now: on `cms` they moved into `app/(site)/`, and renaming them on `main` too would
+   give session A merge conflicts. They are converted when `cms` and `main` come together (stage 5)
+8. ✅ The page renderer in components: `components/WpPage.tsx` uses `components/layout/PageAssets.tsx`, `SiteChrome.tsx`
+   (header, footer), `Popups.tsx` and `components/seo/StructuredData.tsx`. Same HTML on all 877 pages (`html-check`: 0 different).
+   The "What You Can Build" section becomes a real component with the city template (stage 3a), where the page around it is
+   components too; cutting it out of captured HTML alone would risk the layout
+9. ✅ Build, SEO compare (0 critical), pushed
 
 ### Next days
 

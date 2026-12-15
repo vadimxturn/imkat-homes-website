@@ -3,3 +3,8 @@ node_modules
 out
 .env*
 .vercel
+qa/screens/
+qa/seo-compare.txt
+*.tsbuildinfo
+next-env.d.ts
+qa/html-snapshot.json

@@ -61,7 +61,9 @@ const attachments = [
 ];
 
 // The live WordPress has separate office sites at /sacramento/, /walnut-creek/, /san-jose/ and /bay-area/.
-// Local pages listed in content/local/*.json are served directly; everything else redirects to the main site.
+// Local pages listed in content/local/*.json are served directly; everything else redirects permanently (308) to the
+// same page on the main site, so search engines pass its ranking on. Should a local version be built later, add it to
+// content/local/ and the redirect stops for that page.
 // Cities without a page go to the city list for now (307), and start pointing at their own page as soon as
 // one is added to content/wp/pages.json or content/extra/cities.json.
 const pathsIn = (file) => Object.keys(JSON.parse(fs.readFileSync(new URL(file, import.meta.url), 'utf8')));
@@ -76,8 +78,8 @@ const localBuilt = (site) => {
 const localCatchAll = (site) => {
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const built = [...new Set(localBuilt(site).flatMap((s) => [s, encodeURI(s)]))].map(esc);
-  if (!built.length) return { source: `/${site}/:path+/`, destination: '/:path+/', permanent: false };
-  return { source: `/${site}/:path((?!(?:${built.join('|')})/?$).+)/`, destination: '/:path/', permanent: false };
+  if (!built.length) return { source: `/${site}/:path+/`, destination: '/:path+/', permanent: true };
+  return { source: `/${site}/:path((?!(?:${built.join('|')})/?$).+)/`, destination: '/:path/', permanent: true };
 };
 const cityPages = [...pathsIn('./content/wp/pages.json'), ...pathsIn('./content/extra/cities.json')]
   .map((p) => p.match(/^\/cities\/([^/]+)\/$/)?.[1])
@@ -95,8 +97,8 @@ const officeSites = [
   ...cityGroups.map((group) => ({ source: `${newOffice}/cities/:city(${group})/`, destination: '/cities/:city/', permanent: false })),
   { source: `${office}/cities/:city/`, destination: '/cities/', permanent: false },
   { source: `${newOffice}/cities/:city/`, destination: '/cities/', permanent: false },
-  { source: `${office}/category/:slug/`, destination: '/blog/', permanent: false },
-  { source: `${newOffice}/category/:slug/`, destination: '/blog/', permanent: false },
+  { source: `${office}/category/:slug/`, destination: '/blog/', permanent: true },
+  { source: `${newOffice}/category/:slug/`, destination: '/blog/', permanent: true },
   localCatchAll('bay-area'),
   localCatchAll('sacramento'),
   localCatchAll('walnut-creek'),
