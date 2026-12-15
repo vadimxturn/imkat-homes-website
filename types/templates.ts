@@ -173,8 +173,8 @@ export interface SharedSection {
   type: 'sharedReviews' | 'sharedFaq';
 }
 
-export interface PostCtaSection {
-  type: 'postCta';
+/** The "Let's Build Your Dream ADU Together" box (posts, projects): drawn twice, wide and phone layouts */
+export interface BuildCtaFields {
   title: TemplateText;
   /** The same message twice: the wide layout and the phone layout were written separately */
   text: TemplateText;
@@ -185,13 +185,95 @@ export interface PostCtaSection {
   button: Link;
 }
 
-export interface PostFaqSection {
-  type: 'postFaq';
+export interface PostCtaSection extends BuildCtaFields {
+  type: 'postCta';
+}
+
+/** The head of a questions section: eyebrow, title, intro and the "ask us" box */
+export interface FaqHead {
   eyebrow: TemplateText;
   title: TemplateText;
   text: TemplateText;
   help: { title: string; text: string; link: Link };
 }
 
+export interface PostFaqSection extends FaqHead {
+  type: 'postFaq';
+}
+
 export type PostSection = PostHeaderSection | ArticleSection | RelatedPostsSection | GuideLinksSection | SharedSection | PostCtaSection | PostFaqSection;
 export type PostSectionType = PostSection['type'];
+
+// ---- project pages (content/templates/project-page.json)
+
+export interface ProjectHeaderSection {
+  type: 'projectHeader';
+  /** Breadcrumb: home, then the projects list */
+  list: Link;
+}
+
+export interface ProjectPhotosSection {
+  type: 'projectPhotos';
+  /** "VIEW ALL {count} PHOTOS" */
+  countLabel: TemplateText;
+}
+
+export interface ProjectOverviewSection {
+  type: 'projectOverview';
+  eyebrow: TemplateText;
+  overviewTitle: TemplateText;
+  detailsTitle: TemplateText;
+  /** Label of each fact, in the page's order */
+  factLabels: Record<'location' | 'area' | 'bedrooms' | 'year' | 'style' | 'bathrooms', string>;
+  box: { title: TemplateText; text: TemplateText; primary: Link; secondary: Link; tour: TemplateText };
+}
+
+export interface ProjectHighlightsSection {
+  type: 'projectHighlights';
+  eyebrow: TemplateText;
+}
+
+export interface BuildLikeSection {
+  type: 'buildLike';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  quote: Link;
+  /** Second button when no plan is close: the plans list */
+  plans: Link;
+  /** "See {plan}" */
+  planLink: TemplateText;
+  note: TemplateText;
+}
+
+export interface ProjectReviewsSection {
+  type: 'projectReviews';
+}
+
+export interface ProjectCtaSection extends BuildCtaFields {
+  type: 'projectCta';
+}
+
+export interface RelatedProjectsSection {
+  type: 'relatedProjects';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+}
+
+export interface ProjectFaqSection {
+  type: 'projectFaq';
+  /** Main site: the project's own questions first, under this heading. Left out: the site's common questions as captured */
+  own?: FaqHead;
+}
+
+export type ProjectSection =
+  | ProjectHeaderSection
+  | ProjectPhotosSection
+  | ProjectOverviewSection
+  | ProjectHighlightsSection
+  | BuildLikeSection
+  | ProjectReviewsSection
+  | ProjectCtaSection
+  | RelatedProjectsSection
+  | ProjectFaqSection;
+export type ProjectSectionType = ProjectSection['type'];

@@ -1,0 +1,28 @@
+// "Project highlights": video tour and the photo gallery
+import { Container, Heading, Widget } from '@/components/elementor/Elementor';
+import CapturedHtml from '@/components/ui/CapturedHtml';
+import type { ProjectSectionProps } from './context';
+import type { ProjectHighlightsSection } from '@/types/templates';
+
+export default function ProjectHighlights({ section, ctx }: ProjectSectionProps<ProjectHighlightsSection>) {
+  const { highlights } = ctx.project;
+  return (
+    <Container id="6efc80b" layout="boxed" level="parent">
+      <Widget id="5f125ee" type="text-editor" extra={['elementor-widget__width-auto']}>
+        <p>{ctx.t(section.eyebrow)}</p>
+      </Widget>
+      {highlights.title && (
+        <Heading id="b8c3446" extra={['elementor-widget__width-inherit']}>
+          {highlights.title}
+        </Heading>
+      )}
+      {highlights.text && (
+        <Widget id="e36d7ab" type="text-editor" extra={['elementor-widget__width-initial']}>
+          {highlights.text}
+        </Widget>
+      )}
+      {highlights.videoHtml && <CapturedHtml html={ctx.polish(highlights.videoHtml)} name={`video of ${ctx.project.path}`} />}
+      <CapturedHtml html={ctx.polish(highlights.galleryHtml)} name={`gallery of ${ctx.project.path}`} />
+    </Container>
+  );
+}

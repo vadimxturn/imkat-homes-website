@@ -1,0 +1,181 @@
+{
+ "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. \"sharedFrom\" is the project whose common questions, reviews and call-to-action drawing the others show. Text may use {quote} (the estimate popup), {count} (photos) and {plan} (the closest plan). Main-site cost, matching homes and own questions come from lib/buyerPages.js (projectExtras). Rendered by components/templates/ProjectTemplate.tsx.",
+ "main": {
+  "sharedFrom": "/project/393-sqft-adu/",
+  "sections": [
+   {
+    "type": "projectHeader",
+    "list": {
+     "label": "Projects",
+     "href": "/adu-projects/"
+    }
+   },
+   {
+    "type": "projectPhotos",
+    "countLabel": "VIEW ALL {count} PHOTOS"
+   },
+   {
+    "type": "projectOverview",
+    "eyebrow": "Case Study",
+    "overviewTitle": "Project Overview",
+    "detailsTitle": "Project details",
+    "factLabels": {
+     "location": "Location",
+     "area": "Area",
+     "bedrooms": "Bedrooms",
+     "year": "Year Built",
+     "style": "Style",
+     "bathrooms": "Bathrooms"
+    },
+    "box": {
+     "title": "Ready to Build Your Own ADU?",
+     "text": "Let IMKAT Homes bring your vision to life with proven ADU models, transparent pricing, and expert project management from design to final inspection.",
+     "primary": {
+      "label": "Start Your ADU Project Today",
+      "href": "{quote}"
+     },
+     "secondary": {
+      "label": "View More ADUs",
+      "href": "/adu-projects/"
+     },
+     "tour": "View 3D Tour"
+    }
+   },
+   {
+    "type": "projectHighlights",
+    "eyebrow": "PROJECT HIGHLIGHTS"
+   },
+   {
+    "type": "buildLike",
+    "eyebrow": "Build one like it",
+    "title": "A home like this on your lot",
+    "quote": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
+    },
+    "plans": {
+     "label": "See All Plans",
+     "href": "/adu-models/"
+    },
+    "planLink": "See {plan}",
+    "note": "Cost from our calculator: design, engineering and construction of a new detached home. Permits and utility connections are quoted separately."
+   },
+   {
+    "type": "projectReviews"
+   },
+   {
+    "type": "projectCta",
+    "title": "Let’s Build Your Dream ADU Together",
+    "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+    "phoneText": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+    "points": [
+     "Free consultation & on-site assessment",
+     "Licensed & insured Sacramento ADU builders",
+     "Flexible financing available"
+    ],
+    "button": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    },
+    "wideParagraph": true
+   },
+   {
+    "type": "relatedProjects",
+    "eyebrow": "RELATED PROJECTS",
+    "title": "Explore More Completed ADU Projects",
+    "text": "See how other homeowners transformed their spaces with IMKAT. Each project is designed for comfort, value, and long-term performance — just like yours could be."
+   },
+   {
+    "type": "projectFaq",
+    "own": {
+     "eyebrow": "FAQ",
+     "title": "Questions about a home like this",
+     "text": "Cost, fees and permits for a home of this size, and answers about ADUs in general.",
+     "help": {
+      "title": "Didn’t find your answer?",
+      "text": "Our team is happy to walk you through it.",
+      "link": {
+       "label": "Talk to an ADU Expert",
+       "href": "/contact-us/"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "reno": {
+  "sharedFrom": "/reno/project/393-sqft-adu/",
+  "sections": [
+   {
+    "type": "projectHeader",
+    "list": {
+     "label": "Projects",
+     "href": "/adu-projects/"
+    }
+   },
+   {
+    "type": "projectPhotos",
+    "countLabel": "VIEW ALL {count} PHOTOS"
+   },
+   {
+    "type": "projectOverview",
+    "eyebrow": "Case Study",
+    "overviewTitle": "Project Overview",
+    "detailsTitle": "Project details",
+    "factLabels": {
+     "location": "Location",
+     "area": "Area",
+     "bedrooms": "Bedrooms",
+     "year": "Year Built",
+     "style": "Style",
+     "bathrooms": "Bathrooms"
+    },
+    "box": {
+     "title": "Ready to Build Your Own ADU?",
+     "text": "Let IMKAT Homes bring your vision to life with proven ADU models, transparent pricing, and expert project management from design to final inspection.",
+     "primary": {
+      "label": "Start Your ADU Project Today",
+      "href": "{quote}"
+     },
+     "secondary": {
+      "label": "View More ADUs",
+      "href": "/adu-projects/"
+     },
+     "tour": "View 3D Tour"
+    }
+   },
+   {
+    "type": "projectHighlights",
+    "eyebrow": "PROJECT HIGHLIGHTS"
+   },
+   {
+    "type": "projectReviews"
+   },
+   {
+    "type": "projectCta",
+    "title": "Let’s Build Your Dream ADU Together",
+    "text": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners in Reno, Sparks, and Washoe County.",
+    "phoneText": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners in Reno, Sparks, and Washoe County.",
+    "wideParagraph": true,
+    "points": [
+     "Free consultation & on-site assessment",
+     "Design, engineering, permits & construction",
+     "Flexible financing available"
+    ],
+    "button": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "relatedProjects",
+    "eyebrow": "RELATED PROJECTS",
+    "title": "Explore More Completed ADU Projects",
+    "text": "See how other homeowners transformed their spaces with IMKAT. Each project is designed for comfort, value, and long-term performance — just like yours could be."
+   },
+   {
+    "type": "projectFaq"
+   }
+  ]
+ }
+}

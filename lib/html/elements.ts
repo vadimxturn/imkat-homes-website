@@ -35,7 +35,9 @@ export function inner(element: string): string {
 
 /** One attribute of the first tag in `tag` */
 export function attr(tag: string, name: string): string | undefined {
-  return tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
+  const open = tag.match(/^\s*<[^>]*>/)?.[0] ?? tag;
+  const m = open.match(new RegExp(`\\s${name}=(?:"([^"]*)"|'([^']*)')`));
+  return m ? (m[1] ?? m[2]) : undefined;
 }
 
 const ENTITY: Record<string, string> = { amp: '&', quot: '"', '#39': "'", '#039': "'", lt: '<', gt: '>', nbsp: ' ', '#8217': '’', '#8211': '–', '#8212': '—' };

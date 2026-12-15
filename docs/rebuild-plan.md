@@ -88,7 +88,7 @@ One template per page type. A page is **data + a section list + section componen
 | Markup and design | `components/sections/<type>/*.tsx` and `components/ui/*` | Developer |
 | Template | `components/templates/<Type>Template.tsx`: maps each section in the list to its component | Developer |
 
-Built so far: city pages (`CityTemplate`, `city-page.json`) and blog posts (`PostTemplate`, `post-page.json`). Both load
+Built so far: city pages (`CityTemplate`, `city-page.json`), blog posts (`PostTemplate`, `post-page.json`) and project pages (`ProjectTemplate`, `project-page.json`). Blocks used by more than one type are in `components/sections/shared/` (the "Let's Build Your Dream ADU" box, the questions section). Both load
 their section list through `lib/templates/load.ts`, which checks every section once. Pages still styled by Elementor
 CSS keep its classes and ids, written in one place (`components/elementor/Elementor.tsx`) until that CSS is replaced.
 
@@ -169,7 +169,8 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 17. ✅ Stage 3a: all 258 city pages (91 main, 141 office-site, 26 Reno) drawn by one template, `CityTemplate` (see "Templates" below). The three old builders are gone
 18. ✅ Stage 3a checked: every other page byte-for-byte unchanged, 167 of 258 city pages unchanged, 0 critical SEO differences, screenshots the same. The 91 main-site pages changed on purpose: map search with the county, the rules checklist says "handle the submittals" (not every place is a city), and project cards chosen by the project's real location (Antelope showed Davis and Rocklin projects as nearby)
 18a. ☑ Blog posts: all 215 (main, captured Reno, new Reno articles) drawn by `PostTemplate` from `lib/data/posts.ts`; sections per layout in `content/templates/post-page.json`
-18c. ☐ The same for the other repeated pages, one template each: office-site home pages, Reno service pages, models, projects, events, landing pages
+18d. ☑ Project pages: all 110 (57 main, 53 Reno) drawn by `ProjectTemplate` from `lib/data/projects.ts`; sections per site in `content/templates/project-page.json`. The main site's cost box, matching homes and own questions come from `projectExtras()` in `lib/buyerPages.js`
+18c. ☐ The same for the other repeated pages, one template each: office-site home pages, Reno service pages, models, events, landing pages
 18b. ☐ Business facts still written in code outside the city pages (phone numbers, estimate popup link, licence): move them to `content/settings/sites.json` as each page type is converted
 19. ☐ Stage 3b: local office sites on the shared templates
 20. ☐ Stage 3c: blog lists (`/blog/`, Reno blog list). The blog post template is done (18a)

@@ -53,6 +53,7 @@ already in `package.json` (`npm install --no-save --no-package-lock` restores th
 | Stages 0 and 1: SEO baseline and checks, screenshots, TypeScript, page renderer split into components, permanent redirects for old office-site articles | commit bdeddbe |
 | **City template**: 258 city pages (91 main, 141 office-site, 26 Reno) | `components/templates/CityTemplate.tsx`, `content/templates/city-page.json`, `lib/data/cities.ts`, `components/sections/city/` |
 | **Blog post template**: 215 posts (107 main, 87 captured Reno, 20 new Reno articles) | `components/templates/PostTemplate.tsx`, `content/templates/post-page.json`, `lib/data/posts.ts`, `components/sections/post/` |
+| **Project template**: 110 project pages (57 main, 53 Reno) | `components/templates/ProjectTemplate.tsx`, `content/templates/project-page.json`, `lib/data/projects.ts`, `components/sections/project/`; main-site extras from `projectExtras()` in `lib/buyerPages.js` |
 
 One Reno post (`/reno/what-is-a-casita/`) has a different layout and stays captured. That is on purpose: the data layer
 reads only posts that have the shared layout.
@@ -130,20 +131,17 @@ Do not touch the other worktrees (`imkat-homes-city-rules`, `-landing`, `-local-
 
 ## 7. Next tasks, in order
 
-1. **Projects**: 57 main + 53 Reno project pages (`/project/…`, `/reno/project/…`). The captured HTML is changed by
-   `lib/buyerPages.js` (`projectPage`), so the template must keep those additions: typical cost, similar homes, and so on.
-   Session A has a row "Featured projects" locking `content/wp/html/*` for **project grids only**. Do not edit those
-   files. Reading them is fine.
-2. **Events**: 29 main + 20 Reno (`lib/events.js`: past events show "This event is over" and lead to the next one).
-3. **Models**: 15 main + 15 Reno (`lib/buyerPages.js` `modelPage`).
-4. Office-site home pages (`lib/localSites.js`), Reno service pages (`lib/renoServices.js`), landing pages
+1. **Events**: 29 main + 20 Reno (`lib/events.js`: past events show "This event is over" and lead to the next one).
+2. **Models**: 15 main + 15 Reno (`lib/buyerPages.js` `modelPage`). Do it like the projects: turn `modelPage` into a
+   data function, as `projectExtras` was, and reuse `components/sections/shared/` (call-to-action box, questions).
+3. Office-site home pages (`lib/localSites.js`), Reno service pages (`lib/renoServices.js`), landing pages
    (`lib/landingPages.js`).
-5. Task 18b: move the business facts still written in code (phone numbers in `lib/packages.js`, `lib/buyerPages.js`,
+4. Task 18b: move the business facts still written in code (phone numbers in `lib/packages.js`, `lib/buyerPages.js`,
    `lib/landingPages.js`, `lib/localSites.js`, `app/(site)/garage-conversion/page.jsx`, `officeNumber` in
    `components/WpPage.tsx`) into `content/settings/sites.json` as each type is converted.
-6. Task 10: 28 indexable pages share a title (mostly Reno copies of main projects and posts). Give each its own title, or
+5. Task 10: 28 indexable pages share a title (mostly Reno copies of main projects and posts). Give each its own title, or
    point its canonical at the main page.
-7. Stage 2 (header, menu, footer, popups) **only after session A agrees on the board**. It touches their `app.js` and
+6. Stage 2 (header, menu, footer, popups) **only after session A agrees on the board**. It touches their `app.js` and
    `custom.css`.
 
 Waiting on others, do not start:

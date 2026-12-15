@@ -16,12 +16,24 @@ export function splitOuter(html: string, where: string): OuterElement {
   const tag = open?.[1]?.toLowerCase();
   const close = tag && html.trimEnd().toLowerCase().endsWith(`</${tag}>`);
   if (!open || !tag || !close) throw new Error(`${where}: expected one outer element`);
-  const attrs: Record<string, string> = {};
-  for (const [, name, a, b, c] of open[2]!.matchAll(ATTR)) {
-    if (name) attrs[name.toLowerCase()] = (a ?? b ?? c ?? '').replace(/&(amp|quot|#39|lt|gt);/g, (_, e: string) => ENTITY[e]!);
-  }
   const body = html.trimEnd();
-  return { tag, attrs, inner: body.slice(open.index! + open[0].length, body.length - tag.length - 3) };
+  return { tag, attrs: parseAttrs(open[2]!), inner: body.slice(open.index! + open[0].length, body.length - tag.length - 3) };
+}
+
+/** The attributes of an opening tag's text */
+function parseAttrs(text: string): Record<string, string> {
+  const attrs: Record<string, string> = {};
+  for (const [, name, a, b, c] of text.matchAll(ATTR)) {
+    if (name && name !== '/') attrs[name.toLowerCase()] = (a ?? b ?? c ?? '').replace(/&(amp|quot|#39|lt|gt);/g, (_, e: string) => ENTITY[e]!);
+  }
+  return attrs;
+}
+
+/** The attributes of one captured tag without contents, such as <img …>, as React props */
+export function tagProps(tag: string, where: string): Record<string, unknown> {
+  const open = tag.match(OPEN);
+  if (!open) throw new Error(`${where}: expected a tag`);
+  return toProps(parseAttrs(open[2]!));
 }
 
 /** HTML attributes as React props; style is turned into an object */

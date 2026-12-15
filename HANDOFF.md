@@ -30,6 +30,11 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > `content/templates/post-page.json`; markup in `components/sections/post/*.tsx` (same classes and ids, so the CSS works
 > unchanged). The new Reno articles are still added in `content/extra/reno-posts.json` and `content/extra/reno-posts/`.
 
+> **Session A, December 15: project pages too** (`components/templates/ProjectTemplate.tsx`, 57 main + 53 Reno).
+> Photos, facts, text and video still come from the captured project files, and the related cards from
+> `public/wp/cards.json`, so your featured-projects work there keeps working. Fixed text is in
+> `content/templates/project-page.json`, markup in `components/sections/project/*.tsx` (same classes and ids).
+
 ## LOCKED: session B owns these (branch `claude/pending-fixes`)
 
 > **WARNING: do not start these tasks and do not edit these files. Session B will finish them.**
@@ -58,7 +63,7 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | **30** | **Rebuild, stages 0 and 1** (`docs/rebuild-plan.md`): SEO baseline and compare script, screenshots, permanent redirects for old office-site articles, TypeScript set-up, content types, page renderer split into components (same HTML on every page) | `docs/rebuild-plan.md`, `scripts/`, `qa/`, `types/`, `tsconfig.json`, `next-env.d.ts`, `package.json`, `redirects.mjs`, `components/sections/`, `components/ui/`, `components/layout/`, `components/templates/`; while being converted, `lib/*.js` except `lib/buyerPages.js` and `lib/moreCities.js` (ask here before editing those) | Done; files unlocked except as row 31 says |
 | **31** | **City page template** (`docs/rebuild-plan.md`, "Templates"): all 258 city pages (main, office-site, Reno) are drawn by `components/templates/CityTemplate.tsx` from their data. Sections and their fixed text per site: `content/templates/city-page.json`. Phone, licence, rating, estimate link: `content/settings/sites.json` | `components/`, `lib/data/`, `lib/templates/`, `lib/render/`, `lib/text/`, `lib/schema/`, `content/templates/`, `content/settings/`, `types/`, `lib/moreCities.ts`, `lib/renoCities.ts`, `lib/renoCopy.js`, `lib/content.js` | Done |
 | **32** | **Blog post template**: all 215 blog posts (main, captured Reno, the 20 new Reno articles) are drawn by `components/templates/PostTemplate.tsx` from `lib/data/posts.ts`; sections and fixed text per layout in `content/templates/post-page.json`. `lib/renoPosts.js` is now `lib/renoPosts.ts` (page records only); a new Reno article is still added in `content/extra/reno-posts.json` + `content/extra/reno-posts/<id>.html` | `components/`, `lib/data/`, `lib/templates/`, `lib/html/`, `content/templates/`, `types/`, `lib/renoPosts.ts`, `lib/images.js`, `lib/content.js` | Done |
-| **33** | **Project page template**: the 57 main and 53 Reno project pages (`/project/…`, `/reno/project/…`) drawn by a template from typed data, like the city and post pages. Reads `content/wp/html/` only, edits none of it (session A's featured-projects work there is untouched) | `components/sections/project/`, `components/templates/ProjectTemplate.tsx`, `lib/data/projects.ts`, `content/templates/project-page.json`, `lib/buyerPages.js`, `lib/content.js`, `components/WpPage.tsx`, `types/` | In progress |
+| **33** | **Project page template**: the 57 main and 53 Reno project pages (`/project/…`, `/reno/project/…`) drawn by a template from typed data, like the city and post pages. Reads `content/wp/html/` only, edits none of it (session A's featured-projects work there is untouched) | `components/sections/project/`, `components/templates/ProjectTemplate.tsx`, `lib/data/projects.ts`, `content/templates/project-page.json`, `lib/buyerPages.js`, `lib/content.js`, `components/WpPage.tsx`, `types/` | Done |
 
 ### Merging into `cms`
 

@@ -1,7 +1,7 @@
 // The fixes every page body gets while rendering: captured WordPress HTML and the captured pieces that templates reuse
 // (cards, calculator, reviews). Pages built from components need none of this for their own markup.
 import { getPage, allPaths } from '@/lib/content';
-import { withAlt, fixCopy, localLinks, localMedia, nameLinks, oneRating, singleH1 } from '@/lib/seo';
+import { withAlt, fixCopy, linkName, localLinks, localMedia, nameLinks, oneRating, singleH1 } from '@/lib/seo';
 import { responsive, lazyImages } from '@/lib/images';
 import { lightInline } from '@/lib/backgrounds';
 import { postList } from '@/lib/blogList';
@@ -16,7 +16,10 @@ let paths: Set<string> | undefined;
 export const pathSet = (): Set<string> => (paths ??= new Set<string>(allPaths()));
 
 /** Names links that hold only a logo or photo after the page they open */
-export const named = (html: string): string => nameLinks(html, (p: string) => getPage(p)?.title);
+const titleOf = (p: string): string | undefined => getPage(p)?.title;
+export const named = (html: string): string => nameLinks(html, titleOf);
+/** The accessible name of a link that holds only an icon or a photo (lib/seo.js) */
+export const linkLabel = (href: string): string | undefined => linkName(href, titleOf);
 
 // The short project list on phones ended in a "Load more" button that needed WordPress; it now leads to all projects
 function moreProjects(html: string, site: string): string {

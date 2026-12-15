@@ -14,11 +14,14 @@ interface ContainerProps {
   extra?: string[];
   /** Elementor's own settings of the container, as captured */
   settings?: string;
-  children: ReactNode;
+  /** Flex box (default) or grid */
+  display?: 'flex' | 'grid';
+  children?: ReactNode;
 }
 
-export function Container({ id, layout = 'full', level = 'child', extra = [], settings, children }: ContainerProps) {
-  const classes = ['elementor-element', `elementor-element-${id}`, ...(layout === 'full' ? ['e-con-full', ...extra, 'e-flex'] : [...extra, 'e-flex', 'e-con-boxed']), 'e-con', `e-${level}`];
+export function Container({ id, layout = 'full', level = 'child', extra = [], settings, display = 'flex', children }: ContainerProps) {
+  const box = `e-${display}`;
+  const classes = ['elementor-element', `elementor-element-${id}`, ...(layout === 'full' ? ['e-con-full', ...extra, box] : [...extra, box, 'e-con-boxed']), 'e-con', `e-${level}`];
   return (
     <div className={classes.join(' ')} data-e-type="container" data-element_type="container" data-id={id} data-settings={settings}>
       {layout === 'boxed' ? <div className="e-con-inner">{children}</div> : children}
@@ -34,20 +37,24 @@ interface WidgetProps {
   extra?: string[];
   /** Classes after the widget's own one */
   after?: string[];
+  /** Elementor's own settings of the widget, as captured */
+  settings?: string;
+  /** The element's id attribute, when the page links to it */
+  domId?: string;
   children?: ReactNode;
   html?: string;
 }
 
-export function Widget({ id, type, extra = [], after = [], children, html }: WidgetProps) {
+export function Widget({ id, type, extra = [], after = [], settings, domId, children, html }: WidgetProps) {
   const className = ['elementor-element', `elementor-element-${id}`, ...extra, 'elementor-widget', `elementor-widget-${type}`, ...after].join(' ');
-  const props = { className, 'data-e-type': 'widget', 'data-element_type': 'widget', 'data-id': id, 'data-widget_type': `${type}.default` };
+  const props = { className, 'data-e-type': 'widget', 'data-element_type': 'widget', 'data-id': id, 'data-settings': settings, 'data-widget_type': `${type}.default`, id: domId };
   return html === undefined ? <div {...props}>{children}</div> : <div {...props} dangerouslySetInnerHTML={{ __html: html }} />;
 }
 
 /** A shortcode widget: WordPress output inside "elementor-shortcode" */
-export function Shortcode({ id, children }: { id: string; children: ReactNode }) {
+export function Shortcode({ id, extra, settings, domId, children }: { id: string; extra?: string[]; settings?: string; domId?: string; children: ReactNode }) {
   return (
-    <Widget id={id} type="shortcode">
+    <Widget id={id} type="shortcode" extra={extra} settings={settings} domId={domId}>
       <div className="elementor-shortcode">{children}</div>
     </Widget>
   );
@@ -69,5 +76,32 @@ export function Heading({ id, level: Tag = 'h2', type = 'heading', extra, after,
     <Widget id={id} type={type} extra={extra} after={after}>
       <Tag className="elementor-heading-title elementor-size-default">{children}</Tag>
     </Widget>
+  );
+}
+
+/** A list item with its icon, as Elementor's icon-list widget draws it */
+export function IconListItem({ icon, children }: { icon: string; children: ReactNode }) {
+  return (
+    <li className="elementor-icon-list-item">
+      <span className="elementor-icon-list-icon" dangerouslySetInnerHTML={{ __html: icon }} />
+      <span className="elementor-icon-list-text">{children}</span>
+    </li>
+  );
+}
+
+/** A link styled as an Elementor button */
+export function ButtonLink({ href, label, newTab, rel }: { href?: string; label: ReactNode; newTab?: boolean; rel?: string }) {
+  return (
+    <a
+      className={href ? 'elementor-button elementor-button-link elementor-size-sm' : 'elementor-button elementor-size-sm'}
+      href={href}
+      rel={rel}
+      role={href ? undefined : 'button'}
+      target={newTab ? '_blank' : undefined}
+    >
+      <span className="elementor-button-content-wrapper">
+        <span className="elementor-button-text">{label}</span>
+      </span>
+    </a>
   );
 }
