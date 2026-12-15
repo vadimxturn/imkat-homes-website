@@ -7,7 +7,7 @@
 //
 // Writes qa/screens/<label>/<page>-<width>.png (not committed). Take one set from `main` before a change ("before") and
 // one after it ("after"), then look at the pairs.
-import { spawn, spawnSync } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import { mkdirSync, existsSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -115,7 +115,14 @@ for (const path of PAGES) {
   console.log(path);
 }
 ws.close();
-// on Windows kill() stops only the first process: its helpers kept running and piled up over many runs
-if (process.platform === 'win32') spawnSync('taskkill', ['/F', '/T', '/PID', String(chrome.pid)], { stdio: 'ignore' });
-else chrome.kill();
+// close the browser itself: on Windows the Edge we started hands over to another process and exits, so kill() alone
+// left a browser running after every run
+try {
+  const { webSocketDebuggerUrl } = await (await fetch(`http://127.0.0.1:${port}/json/version`)).json();
+  const browser = new WebSocket(webSocketDebuggerUrl);
+  await new Promise((r) => browser.addEventListener('open', r, { once: true }));
+  browser.send(JSON.stringify({ id: 1, method: 'Browser.close' }));
+  await sleep(500);
+} catch {}
+chrome.kill();
 console.log(`screenshots in ${dir}/`);
