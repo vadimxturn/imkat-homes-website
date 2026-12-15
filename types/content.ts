@@ -40,7 +40,7 @@ export interface PageRecord {
 
 /** Which template draws a page, and for which address */
 export interface PageTemplateRef {
-  type: 'city';
+  type: 'city' | 'post';
   path: PagePath;
 }
 

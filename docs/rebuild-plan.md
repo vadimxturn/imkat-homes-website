@@ -88,6 +88,10 @@ One template per page type. A page is **data + a section list + section componen
 | Markup and design | `components/sections/<type>/*.tsx` and `components/ui/*` | Developer |
 | Template | `components/templates/<Type>Template.tsx`: maps each section in the list to its component | Developer |
 
+Built so far: city pages (`CityTemplate`, `city-page.json`) and blog posts (`PostTemplate`, `post-page.json`). Both load
+their section list through `lib/templates/load.ts`, which checks every section once. Pages still styled by Elementor
+CSS keep its classes and ids, written in one place (`components/elementor/Elementor.tsx`) until that CSS is replaced.
+
 Rules that keep it robust:
 
 - **Nothing is written twice.** Text with `{city}`, `{place}`… tokens; links written once as on the main site (a Reno page
@@ -95,7 +99,7 @@ Rules that keep it robust:
 - **Bad content stops the build, it never reaches a page.** Missing field, unknown section, unknown `{token}`, a page
   address that is not one, a city defined twice: each names the file and the field (`lib/data/validate.ts`).
 - **Nevada rules are enforced.** Reno template text that the Nevada copy rules would change (a Nevada licence claim, the
-  California phone number) stops the build and says what to write (`lib/templates/cityPage.ts`).
+  California phone number) stops the build and says what to write (`lib/templates/load.ts`).
 - **Safe by default.** React escapes all text; captured HTML only where a piece has not been converted yet
   (`components/ui/CapturedHtml.tsx`); page addresses checked against a strict pattern.
 - **Fast.** Every page is static HTML built once; photos get phone-size copies (`components/ui/Img.tsx`), only the hero
@@ -164,7 +168,8 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 16. ☐ Stage 2: lead form API typed and tested with a local receiver (never on the live site)
 17. ✅ Stage 3a: all 258 city pages (91 main, 141 office-site, 26 Reno) drawn by one template, `CityTemplate` (see "Templates" below). The three old builders are gone
 18. ✅ Stage 3a checked: every other page byte-for-byte unchanged, 167 of 258 city pages unchanged, 0 critical SEO differences, screenshots the same. The 91 main-site pages changed on purpose: map search with the county, the rules checklist says "handle the submittals" (not every place is a city), and project cards chosen by the project's real location (Antelope showed Davis and Rocklin projects as nearby)
-18a. ☐ The same for the other repeated pages, one template each: office-site home pages, Reno service pages, blog posts, models, projects, events, landing pages
+18a. ☑ Blog posts: all 215 (main, captured Reno, new Reno articles) drawn by `PostTemplate` from `lib/data/posts.ts`; sections per layout in `content/templates/post-page.json`
+18c. ☐ The same for the other repeated pages, one template each: office-site home pages, Reno service pages, models, projects, events, landing pages
 18b. ☐ Business facts still written in code outside the city pages (phone numbers, estimate popup link, licence): move them to `content/settings/sites.json` as each page type is converted
 19. ☐ Stage 3b: local office sites on the shared templates
 20. ☐ Stage 3c: blog post template and blog lists; Reno blog

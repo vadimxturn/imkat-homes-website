@@ -10,6 +10,11 @@ import { SiteFooter, SiteHeader } from '@/components/layout/SiteChrome';
 import Popups from '@/components/layout/Popups';
 import StructuredData from '@/components/seo/StructuredData';
 import CityTemplate from '@/components/templates/CityTemplate';
+import PostTemplate from '@/components/templates/PostTemplate';
+import type { PageTemplateRef } from '@/types/content';
+
+// The components that draw the page types built from data
+const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate };
 
 const shell: Shell = getShell();
 // Elementor hides the background photos of sections further down until a script marks them as loaded. PHOTOS_ON_SCROLL
@@ -55,6 +60,7 @@ interface WpPageProps {
 export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const reno = page.site === 'reno' || /^extra:\/reno\//.test(page.id);
   const template = page.template;
+  const Template = template && TEMPLATES[template.type];
   const html = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
   const globalCss = page.globalCss || '/wp/css/global.css';
   // a template's hero is a real <img> that the browser finds by itself
@@ -71,9 +77,9 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
     <>
       <PageAssets heroPhone={heroPhone} heroDesktop={heroDesktop} css={page.css} globalCss={globalCss} bodyClass={page.bodyClass} />
       <SiteHeader html={header} />
-      {template ? (
+      {Template ? (
         <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'}>
-          <CityTemplate path={template.path} wpBase={page.wpBase || '/wp'} />
+          <Template path={template.path} wpBase={page.wpBase || '/wp'} />
         </main>
       ) : (
         <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />

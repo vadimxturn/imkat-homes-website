@@ -1,0 +1,146 @@
+{
+ "_about": "Sections of the blog posts, in order: \"main\" for the main site, \"reno\" for captured Reno posts, \"renoGuide\" for the new Reno articles (content/extra/reno-posts.json). \"sharedFrom\" is the post whose reviews wall, common questions and call-to-action drawing the others show. Text may use {quote} (the estimate popup). Rendered by components/templates/PostTemplate.tsx.",
+ "main": {
+  "sharedFrom": "/1-bedroom-adu-floor-plans/",
+  "sections": [
+   {
+    "type": "postHeader"
+   },
+   {
+    "type": "article"
+   },
+   {
+    "type": "relatedPosts",
+    "eyebrow": "ADU Insights & Resources",
+    "title": "More ADU Articles to Guide Your Build",
+    "text": "From financing options to modern design trends, explore more posts that help Sacramento homeowners make informed, cost-smart building decisions."
+   },
+   {
+    "type": "sharedReviews"
+   },
+   {
+    "type": "postCta",
+    "title": "Let’s Build Your Dream ADU Together",
+    "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+    "phoneText": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+    "points": [
+     "Free consultation & on-site assessment",
+     "Licensed & insured Sacramento ADU builders",
+     "Flexible financing available"
+    ],
+    "button": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "sharedFaq"
+   }
+  ]
+ },
+ "reno": {
+  "sharedFrom": "/reno/adu-construction-contract-checklist/",
+  "sections": [
+   {
+    "type": "postHeader"
+   },
+   {
+    "type": "article"
+   },
+   {
+    "type": "relatedPosts",
+    "eyebrow": "ADU Insights & Resources",
+    "title": "More ADU Articles to Guide Your Build",
+    "text": "From financing options to modern design trends, explore more posts that help homeowners in Reno, Sparks, and Washoe County make informed, cost-smart building decisions."
+   },
+   {
+    "type": "sharedReviews"
+   },
+   {
+    "type": "postCta",
+    "title": "Let’s Build Your Dream ADU Together",
+    "text": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners in Reno, Sparks, and Washoe County.",
+    "phoneText": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners in Reno, Sparks, and Washoe County.",
+    "wideParagraph": true,
+    "points": [
+     "Free consultation & on-site assessment",
+     "Design, engineering, permits & construction",
+     "Flexible financing available"
+    ],
+    "button": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "sharedFaq"
+   }
+  ]
+ },
+ "renoGuide": {
+  "sharedFrom": "/reno/adu-construction-contract-checklist/",
+  "sections": [
+   {
+    "type": "postHeader"
+   },
+   {
+    "type": "article"
+   },
+   {
+    "type": "guideLinks",
+    "title": "More Reno ADU Guides",
+    "links": [
+     {
+      "label": "Reno ADU Builder",
+      "href": "/reno/cities/reno-adu-builder/"
+     },
+     {
+      "label": "Sparks ADU Builder",
+      "href": "/reno/cities/sparks-adu-builder/"
+     },
+     {
+      "label": "Garage Conversion Cost in Reno",
+      "href": "/reno/garage-conversion-cost-reno/"
+     },
+     {
+      "label": "ADU Financing Options",
+      "href": "/reno/adu-finance/"
+     }
+    ]
+   },
+   {
+    "type": "sharedReviews"
+   },
+   {
+    "type": "postCta",
+    "title": "Let’s Build Your Dream ADU Together",
+    "text": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners in Reno, Sparks, and Washoe County.",
+    "phoneText": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners in Reno, Sparks, and Washoe County.",
+    "wideParagraph": true,
+    "points": [
+     "Free consultation & on-site assessment",
+     "Design, engineering, permits & construction",
+     "Flexible financing available"
+    ],
+    "button": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "postFaq",
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "text": "Straight answers for homeowners in Reno, Sparks, and Washoe County.",
+    "help": {
+     "title": "Have a question about your lot?",
+     "text": "Our team can walk you through local rules and next steps.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/reno/contact-us/"
+     }
+    }
+   }
+  ]
+ }
+}

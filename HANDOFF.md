@@ -21,6 +21,12 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > or the `cities-*.html` files that `tools/build_cities.py` writes no longer show on these pages. Please tell us on this
 > board before you change the city design, so it lands in the components.
 
+> **Session A, December 15: blog posts are now drawn by a template too** (`components/templates/PostTemplate.tsx`).
+> Post text, photo, date and related cards still come from the captured post files, so a re-captured post shows as before.
+> Fixed text (the "More ADU Articles" heading, the "Let's Build Your Dream ADU Together" box) is in
+> `content/templates/post-page.json`; markup in `components/sections/post/*.tsx` (same classes and ids, so the CSS works
+> unchanged). The new Reno articles are still added in `content/extra/reno-posts.json` and `content/extra/reno-posts/`.
+
 ## LOCKED: session B owns these (branch `claude/pending-fixes`)
 
 > **WARNING: do not start these tasks and do not edit these files. Session B will finish them.**
@@ -47,8 +53,8 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | 28 | The 15 model pages and 57 project pages of the main site: typical cost, comparison with the closest plans, finished homes of the same plan or size, link to the city page, questions for that size, own titles | `lib/buyerPages.js`, `content/extra/buyer-pages.json`, `public/wp/css/buyer.css`, `public/wp/js/site-extra.js`, `lib/content.js` | Done; files unlocked. The prices repeat the calculator in `app.js` (`initImkCalc`): if its numbers change, change `BASE` and `MARKUP` in `lib/buyerPages.js` too. A new project or model needs a card in `public/wp/cards.json`; which project was built from which plan is in `content/extra/buyer-pages.json` |
 | 29 | Local ADU rules for 23 city pages (was C11). All 23 are on the site. Sources and open points: `docs/city-details-check.md` | None: files unlocked | Done |
 | **30** | **Rebuild, stages 0 and 1** (`docs/rebuild-plan.md`): SEO baseline and compare script, screenshots, permanent redirects for old office-site articles, TypeScript set-up, content types, page renderer split into components (same HTML on every page) | `docs/rebuild-plan.md`, `scripts/`, `qa/`, `types/`, `tsconfig.json`, `next-env.d.ts`, `package.json`, `redirects.mjs`, `components/sections/`, `components/ui/`, `components/layout/`, `components/templates/`; while being converted, `lib/*.js` except `lib/buyerPages.js` and `lib/moreCities.js` (ask here before editing those) | Done; files unlocked except as row 31 says |
-| **31** | **City page template** (`docs/rebuild-plan.md`, "Templates"): all 258 city pages (main, office-site, Reno) are drawn by `components/templates/CityTemplate.tsx` from their data. Sections and their fixed text per site: `content/templates/city-page.json`. Phone, licence, rating, estimate link: `content/settings/sites.json` | `components/`, `lib/data/`, `lib/templates/`, `lib/render/`, `lib/text/`, `lib/schema/`, `content/templates/`, `content/settings/`, `types/`, `lib/moreCities.ts`, `lib/renoCities.ts`, `lib/renoCopy.js`, `lib/content.js` | In progress |
-| **32** | **Blog post template**: all blog posts (main, captured Reno, new Reno articles) drawn by `components/templates/PostTemplate.tsx` from `lib/data/posts.ts`; sections per site in `content/templates/post-page.json` | same files as row 31, plus `lib/renoPosts.js`, `lib/images.js`, `components/elementor/`, `lib/html/` | In progress |
+| **31** | **City page template** (`docs/rebuild-plan.md`, "Templates"): all 258 city pages (main, office-site, Reno) are drawn by `components/templates/CityTemplate.tsx` from their data. Sections and their fixed text per site: `content/templates/city-page.json`. Phone, licence, rating, estimate link: `content/settings/sites.json` | `components/`, `lib/data/`, `lib/templates/`, `lib/render/`, `lib/text/`, `lib/schema/`, `content/templates/`, `content/settings/`, `types/`, `lib/moreCities.ts`, `lib/renoCities.ts`, `lib/renoCopy.js`, `lib/content.js` | Done |
+| **32** | **Blog post template**: all 215 blog posts (main, captured Reno, the 20 new Reno articles) are drawn by `components/templates/PostTemplate.tsx` from `lib/data/posts.ts`; sections and fixed text per layout in `content/templates/post-page.json`. `lib/renoPosts.js` is now `lib/renoPosts.ts` (page records only); a new Reno article is still added in `content/extra/reno-posts.json` + `content/extra/reno-posts/<id>.html` | `components/`, `lib/data/`, `lib/templates/`, `lib/html/`, `content/templates/`, `types/`, `lib/renoPosts.ts`, `lib/images.js`, `lib/content.js` | Done |
 
 ### Merging into `cms`
 

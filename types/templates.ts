@@ -144,3 +144,54 @@ export type CitySectionType = CitySection['type'];
 export interface PageTemplate<S> {
   sections: S[];
 }
+
+// ---- blog posts (content/templates/post-page.json)
+
+export interface PostHeaderSection {
+  type: 'postHeader';
+}
+
+export interface ArticleSection {
+  type: 'article';
+}
+
+export interface RelatedPostsSection {
+  type: 'relatedPosts';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+}
+
+export interface GuideLinksSection {
+  type: 'guideLinks';
+  title: TemplateText;
+  links: Link[];
+}
+
+export interface SharedSection {
+  /** A block every post of the site shows as captured: the reviews wall or the common questions */
+  type: 'sharedReviews' | 'sharedFaq';
+}
+
+export interface PostCtaSection {
+  type: 'postCta';
+  title: TemplateText;
+  /** The same message twice: the wide layout and the phone layout were written separately */
+  text: TemplateText;
+  phoneText: TemplateText;
+  /** The wide layout's text sits in a paragraph, as the phone layout's always does (spacing differs per site) */
+  wideParagraph?: boolean;
+  points: TemplateText[];
+  button: Link;
+}
+
+export interface PostFaqSection {
+  type: 'postFaq';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+  help: { title: string; text: string; link: Link };
+}
+
+export type PostSection = PostHeaderSection | ArticleSection | RelatedPostsSection | GuideLinksSection | SharedSection | PostCtaSection | PostFaqSection;
+export type PostSectionType = PostSection['type'];
