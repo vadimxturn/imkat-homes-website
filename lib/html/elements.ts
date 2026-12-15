@@ -40,12 +40,15 @@ export function attr(tag: string, name: string): string | undefined {
   return m ? (m[1] ?? m[2]) : undefined;
 }
 
-const ENTITY: Record<string, string> = { amp: '&', quot: '"', '#39': "'", '#039': "'", lt: '<', gt: '>', nbsp: ' ', '#8217': '’', '#8211': '–', '#8212': '—' };
+const ENTITY: Record<string, string> = { amp: '&', quot: '"', '#39': "'", '#039': "'", lt: '<', gt: '>', nbsp: '\u00a0', '#8217': '’', '#8211': '–', '#8212': '—' };
+/** Entities decoded, nothing else changed (an attribute's value as the browser reads it) */
+export function decode(text: string): string {
+  return text.replace(/&(#?\w+);/g, (all, e: string) => ENTITY[e] ?? all);
+}
+
 /** Text of a piece of HTML: tags removed, entities decoded, spaces collapsed */
 export function plain(html: string): string {
-  return html
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&(#?\w+);/g, (all, e: string) => ENTITY[e] ?? all)
+  return decode(html.replace(/<[^>]+>/g, ' '))
     .replace(/\s+/g, ' ')
     .trim();
 }

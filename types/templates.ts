@@ -277,3 +277,35 @@ export type ProjectSection =
   | RelatedProjectsSection
   | ProjectFaqSection;
 export type ProjectSectionType = ProjectSection['type'];
+
+// ---- event pages (content/templates/event-page.json)
+
+/** One field of the reservation form; its id is "imk-ev-{key}" and it is sent as form_fields[{key}] */
+export interface EventFormField {
+  key: string;
+  label: TemplateText;
+  placeholder: TemplateText;
+  type: 'text' | 'email' | 'tel';
+  autocomplete: string;
+  required?: boolean;
+  /** Takes the whole row */
+  full?: boolean;
+}
+
+/** The event itself: photo, facts, reservation card, about, map, and the bar on phones */
+export interface EventDetailsSection {
+  type: 'eventDetails';
+  eyebrow: TemplateText;
+  pastEyebrow: TemplateText;
+  reserve: { title: TemplateText; text: TemplateText; formName: TemplateText; fields: EventFormField[]; submit: TemplateText; fine: TemplateText };
+  headings: { about: TemplateText; learn: TemplateText; host: TemplateText; map: TemplateText };
+  bar: { label: TemplateText; price: TemplateText };
+}
+
+/** The blocks every event page of the site shows as captured (benefits, reviews, interior, projects, questions) */
+export interface EventSharedSection {
+  type: 'eventShared';
+}
+
+export type EventSection = EventDetailsSection | EventSharedSection;
+export type EventSectionType = EventSection['type'];
