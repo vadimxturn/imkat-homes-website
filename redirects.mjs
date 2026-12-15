@@ -75,11 +75,14 @@ const localBuilt = (site) => {
     .map((p) => p.replace(new RegExp(`^/${site}/`), '').replace(/\/$/, ''))
     .filter(Boolean);
 };
+// City, city-list and category addresses have their own rules below. Vercel can apply this catch-all before them
+// (it sent /bay-area/cities/fremont-adu-builder/ to a missing page), so it must never match them.
+const OWN_RULES = '(?:cities|city|category)/';
 const localCatchAll = (site) => {
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const built = [...new Set(localBuilt(site).flatMap((s) => [s, encodeURI(s)]))].map(esc);
-  if (!built.length) return { source: `/${site}/:path+/`, destination: '/:path+/', permanent: true };
-  return { source: `/${site}/:path((?!(?:${built.join('|')})/?$).+)/`, destination: '/:path/', permanent: true };
+  const skip = [OWN_RULES, ...(built.length ? [`(?:${built.join('|')})/?$`] : [])].map((s) => `(?!${s})`).join('');
+  return { source: `/${site}/:path(${skip}.+)/`, destination: '/:path/', permanent: true };
 };
 const cityPages = [...pathsIn('./content/wp/pages.json'), ...pathsIn('./content/extra/cities.json')]
   .map((p) => p.match(/^\/cities\/([^/]+)\/$/)?.[1])
