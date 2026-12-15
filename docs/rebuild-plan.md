@@ -1,0 +1,128 @@
+# Rebuild plan: from captured WordPress HTML to a real Next.js + TypeScript site
+
+Started December 15, 2026 by session B, at the owner's request. Read this before you change code.
+
+## Why
+
+The site looks and works like the live site, but it is not built like a Next.js site:
+
+- 344 pages are WordPress/Elementor HTML saved to `content/wp/html/` (80 MB). `components/WpPage.jsx` loads that text,
+  changes it with search-and-replace (`lib/seo.js`, `lib/images.js`, `lib/backgrounds.js`…) and drops it into the page.
+- Menus, popups, sliders and forms run on jQuery, slick and a 1,386-line `public/wp/js/app.js` that edits the page after
+  it loads, plus a 2,209-line `custom.css` of overrides on top of Elementor's CSS.
+- There is one React component and no TypeScript.
+
+That got the site matching the live one quickly, but every change means editing raw HTML or adding another
+search-and-replace, and the CMS cannot edit HTML blobs. The goal is a normal Next.js app: typed data, React components for
+every section and page type, and no WordPress leftovers. The CMS (Payload, on branch `cms`) then fills those components.
+
+## SEO comes first
+
+The site's value is its rankings. The rebuild must not change what Google sees unless we decide to. For every stage:
+
+1. **Same addresses.** Every URL keeps its path and trailing slash. All 1,780 addresses of the live site keep working
+   (`qa/legacy-urls.json`).
+2. **Same signals.** Title, description, canonical, robots, `<h1>`, structured data (JSON-LD), sitemap entry, text and
+   internal links stay the same. A change is made on purpose, in its own commit, and written down.
+3. **Server-rendered.** All text is in the HTML the server sends. Nothing important is drawn only by JavaScript.
+4. **No slower pages.** No layout shift, no larger downloads. Photos keep their sizes and lazy loading.
+5. **Check before every push:**
+   ```bash
+   npm run build && npx next start -p 4000      # in another terminal:
+   node scripts/seo-check.mjs compare http://localhost:4000
+   ```
+   It compares every page with `qa/seo-baseline.json` and exits with an error on any critical difference (page gone,
+   status, title, canonical, robots, h1, structured data, sitemap, redirect, text shrinking by more than 10%).
+   Warnings (description, h2, links, text) are read by a person. When a change is intended, record a new baseline
+   **from `main` before the change** and say so in the commit:
+   `node scripts/seo-check.mjs snapshot http://localhost:4000`.
+6. **Look at it.** Every converted page type is compared with the old one on a phone (375px) and a desktop (1280px).
+
+## How: one page type at a time
+
+No big switch-over. Each stage replaces one part, behind the same URLs, and the site keeps working in between. Old and new
+can live side by side: a page type is served by its new React template as soon as it is done, everything else still by
+`WpPage`.
+
+Folders for new code:
+
+| Folder | What goes there |
+|---|---|
+| `types/` | TypeScript types of the content (page, city, model, project, post, event…) |
+| `lib/data/` | Typed functions that read content (later: from the CMS) |
+| `components/layout/` | Header, footer, menu, page shell |
+| `components/sections/` | Page sections: hero, FAQ, reviews, project grid, city rules, call to action… |
+| `components/ui/` | Small parts: button, card, accordion, form fields, popup |
+| `components/templates/` | One per page type: CityPage, ModelPage, ProjectPage, PostPage… |
+
+Rules: TypeScript (`.ts`/`.tsx`) for all new code, strict mode. Server components by default; `'use client'` only for parts
+that need the browser (menu toggle, popup, form, slider). No jQuery in new code. Styles stay in the current CSS files
+until stage 4, so nothing looks different.
+
+## Stages
+
+| Stage | What | Who | Status |
+|---|---|---|---|
+| 0 | Safety net: SEO baseline and compare script, screenshot set, SEO problems found on the way | Session B | **In progress** |
+| 1 | TypeScript set-up, content types, folders; session B's own `lib/` files to TypeScript | Session B | **In progress** |
+| 2 | Shared layout as components: header, menu, footer, estimate and brochure popups, forms (replaces most of `app.js`) | Session B, **with session A's OK** (it owns `app.js` and `custom.css`) | Not started |
+| 3a | City pages (main, office-site and Reno copies: about 350 pages) from one `CityPage` template | Session B, **with session A's OK** (it owns `content/cities/template.html`) | Not started |
+| 3b | Local office sites `/sacramento/`, `/bay-area/`, `/walnut-creek/`, `/san-jose/` (84 pages) | Session B | Not started |
+| 3c | Blog posts and lists (main and Reno) | Session B | Not started |
+| 3d | Model and project pages and their lists | Session A or B, to agree | Not started |
+| 3e | Service pages, events, ad landing pages, thank-you pages | To agree | Not started |
+| 3f | Home, About, ADU Process and the other single pages | To agree | Not started |
+| 4 | Clean-up: remove `content/wp/html/`, the `wp-css` route, jQuery, slick and `app.js`; photos through `next/image`; one stylesheet system | Session B | Not started |
+| 5 | CMS: Payload collections fill the new components (merge with `cms`) | Session A and B | Not started |
+| 6 | Launch: domain, Search Console, final SEO check against the live site | Owner, session A and B | Not started |
+
+## Working with session A (the client's Claude)
+
+- The task board (`HANDOFF.md`) says which page type is being converted. That type's files are locked until it is done.
+- When a page type is converted, its design changes go into its components, not into `content/wp/html/` or the
+  `tools/` scripts. Session B writes in the board which old files no longer matter.
+- Merging `main` into `cms`: keep `typescript`, `@types/*` and the `typecheck` script from `main`'s `package.json`.
+  `tsconfig.json` replaces `jsconfig.json`; on `cms` add `"@payload-config": ["./payload.config.js"]` to its `paths`.
+
+## Full task list
+
+Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ to do.
+
+### Today, December 15
+
+1. ✅ Plan and task list (this file); alert session A on the board
+2. ✅ SEO baseline of every page and redirect: `scripts/seo-check.mjs`, `qa/seo-baseline.json`, `qa/legacy-urls.json`
+3. ⏳ Screenshot set of key pages at 375 and 1280 px, to compare converted pages with: `scripts/screens.mjs`
+4. ⏳ SEO fix: 882 old office-site addresses (`/bay-area/…`, `/sacramento/…`, `/walnut-creek/…`, `/san-jose/…`) send
+   a **temporary** redirect (307) to the same article on the main site. Make them permanent (308) so their rankings pass on.
+   Cities without a page and the category pages stay as they are for now
+5. ⏳ TypeScript set-up: `tsconfig.json` (strict, JavaScript still allowed), `npm run typecheck`, `next-env.d.ts`
+6. ☐ Types for the content: `types/content.ts`
+7. ☐ Session B's `lib/` files to TypeScript, behaviour unchanged (seo, images, svg, cityDetails, leadBody, events, extra,
+   packages, reviews, menu, blogList, backgrounds, landingPages, localSites, renoCities, renoPosts, renoServices,
+   buyerPages, moreCities, content)
+8. ☐ First real component: the "What You Can Build in <city>" section (`lib/cityDetails.js`) as `components/sections/CityRules.tsx`
+9. ☐ Build, SEO compare (0 critical), screenshots, push
+
+### Next days
+
+10. ☐ 28 duplicate titles on indexable pages (mostly Reno copies of main project pages and blog posts): give each its own title or point its canonical at the main page
+11. ☐ Stage 2 proposal to session A: which parts of `app.js` and `custom.css` move into components, in what order
+12. ☐ Stage 2: page shell (`<html>`, head, fonts, scripts) as a typed layout component
+13. ☐ Stage 2: footer component (same HTML and classes)
+14. ☐ Stage 2: header and menu component, mobile menu without jQuery
+15. ☐ Stage 2: estimate popup and brochure popup as components, form logic in TypeScript
+16. ☐ Stage 2: lead form API typed and tested with a local receiver (never on the live site)
+17. ☐ Stage 3a: city data typed (`content/cities/cities.json`, `content/extra/cities.json`, Reno cities) and `CityPage` template
+18. ☐ Stage 3a: switch city pages one group at a time (main → office-site → Reno), SEO compare after each
+19. ☐ Stage 3b: local office sites on the shared templates
+20. ☐ Stage 3c: blog post template and blog lists; Reno blog
+21. ☐ Stage 3d–3f: models, projects, services, events, landing pages, single pages
+22. ☐ Stage 4: remove WordPress leftovers, `next/image`, CSS clean-up, speed check
+23. ☐ Stage 5: CMS on the typed components
+24. ☐ Stage 6: launch check
+
+### Found while checking (kept here so they are not lost)
+
+- Ad and visitor tracking (Google Tag Manager, CallRail…) is not on the new site. On hold until the owner decides.
+- At launch: set `NEXT_PUBLIC_SITE_URL` in Vercel (see `docs/launch-check.md`).
