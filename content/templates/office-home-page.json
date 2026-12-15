@@ -1,0 +1,93 @@
+{
+ "_about": "Sections of the office-site home pages (/sacramento/, /bay-area/, /walnut-creek/, /san-jose/), in order. Blocks of type officeBlock are the main home page (content/wp/html/home.html) in the office words of content/local/<site>.json (lib/data/officeHomes.ts). Offer, areas and questions take their own text from that file too; the lines here are the same on every office site. Rendered by components/templates/OfficeHomeTemplate.tsx.",
+ "main": {
+  "sections": [
+   {
+    "type": "officeBlock",
+    "block": "hero"
+   },
+   {
+    "type": "officeBlock",
+    "block": "types"
+   },
+   {
+    "type": "officeBlock",
+    "block": "backyard"
+   },
+   {
+    "type": "officeOffer",
+    "name": "Offer",
+    "button": {
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "officeBlock",
+    "block": "models"
+   },
+   {
+    "type": "officeBlock",
+    "block": "calculator"
+   },
+   {
+    "type": "officeBlock",
+    "block": "reviews"
+   },
+   {
+    "type": "officeBlock",
+    "block": "benefits"
+   },
+   {
+    "type": "officeBlock",
+    "block": "openHouse"
+   },
+   {
+    "type": "officeBlock",
+    "block": "projects"
+   },
+   {
+    "type": "officeBlock",
+    "block": "interior"
+   },
+   {
+    "type": "officeBlock",
+    "block": "process"
+   },
+   {
+    "type": "officeBlock",
+    "block": "financing"
+   },
+   {
+    "type": "officeAreas",
+    "eyebrow": "Cities",
+    "search": "Find your city",
+    "count": "cities served",
+    "empty": {
+     "text": "Don’t see your city?",
+     "link": {
+      "label": "Ask us",
+      "href": "/contact-us/"
+     },
+     "after": ", we may still build there."
+    },
+    "more": "Show all cities"
+   },
+   {
+    "type": "officeBlock",
+    "block": "blog"
+   },
+   {
+    "type": "officeFaq",
+    "eyebrow": "FAQ",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   }
+  ]
+ }
+}

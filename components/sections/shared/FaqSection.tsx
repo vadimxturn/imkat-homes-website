@@ -1,5 +1,5 @@
-// A questions section (posts, projects): head, then the page's own questions, then any captured ones. The first
-// question starts open.
+// A questions section (posts, projects, office home pages): head, then the page's own questions, then any captured
+// ones. The first question starts open.
 import CapturedHtml from '@/components/ui/CapturedHtml';
 import type { FaqHead } from '@/types/templates';
 
@@ -12,8 +12,8 @@ export interface FaqItem {
 interface Props {
   head: FaqHead;
   items: FaqItem[];
-  /** How an answer is wrapped: in a text block (posts) or as a bare paragraph (projects) */
-  answer: 'text-block' | 'paragraph';
+  /** How an answer is wrapped: in a text block (posts), as a bare paragraph (projects), or as it is (rich text) */
+  answer: 'text-block' | 'paragraph' | 'html';
   /** Questions kept as captured, each one <details> element, after the page's own */
   captured?: string[];
   t: (text: string) => string;
@@ -49,15 +49,19 @@ export default function FaqSection({ head, items, answer, captured = [], t, href
                 <span>{item.question}</span>
                 <i aria-hidden="true" className="imk-faq__icon" />
               </summary>
-              <div className="imk-faq__a">
-                {answer === 'text-block' ? (
-                  <div className="elementor-widget-text-editor">
+              {answer === 'html' ? (
+                <div className="imk-faq__a" dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
+              ) : (
+                <div className="imk-faq__a">
+                  {answer === 'text-block' ? (
+                    <div className="elementor-widget-text-editor">
+                      <p dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
+                    </div>
+                  ) : (
                     <p dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
-                  </div>
-                ) : (
-                  <p dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
-                )}
-              </div>
+                  )}
+                </div>
+              )}
             </details>
           ))}
           {captured.map((html, i) => (

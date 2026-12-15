@@ -396,3 +396,40 @@ export interface LandingBlockSection {
 
 export type LandingSection = LandingHeroSection | LandingAreasSection | LandingBlockSection;
 export type LandingSectionType = LandingSection['type'];
+
+// ---- office-site home pages (content/templates/office-home-page.json)
+
+/** A block of the main home page, in the office's words (lib/data/officeHomes.ts) */
+export interface OfficeBlockSection {
+  type: 'officeBlock';
+  block: 'hero' | 'types' | 'backyard' | 'models' | 'calculator' | 'reviews' | 'benefits' | 'openHouse' | 'projects' | 'interior' | 'process' | 'financing' | 'blog';
+}
+
+/** The office's own offer, with the estimate button */
+export interface OfficeOfferSection {
+  type: 'officeOffer';
+  /** The section's name for screen readers when the offer has no label */
+  name: TemplateText;
+  button: { href: string };
+}
+
+/** The cities the office serves, with a search box */
+export interface OfficeAreasSection {
+  type: 'officeAreas';
+  eyebrow: TemplateText;
+  search: TemplateText;
+  /** After the number of cities */
+  count: TemplateText;
+  empty: { text: TemplateText; link: Link; after: TemplateText };
+  more: TemplateText;
+}
+
+/** The office's questions; title and intro are the office's own */
+export interface OfficeFaqSection {
+  type: 'officeFaq';
+  eyebrow: TemplateText;
+  help: FaqHead['help'];
+}
+
+export type OfficeHomeSection = OfficeBlockSection | OfficeOfferSection | OfficeAreasSection | OfficeFaqSection;
+export type OfficeHomeSectionType = OfficeHomeSection['type'];
