@@ -1,95 +1,4 @@
 {
- "/": {
-  "removed": [
-   "Join Our Open House",
-   "Explore Our Interior Design Packages",
-   "Explore Our ADU Models",
-   "Alameda",
-   "American Canyon",
-   "Antelope",
-   "Antioch",
-   "Arden Arcade",
-   "Auburn",
-   "Benicia",
-   "Berkeley",
-   "Brentwood",
-   "Campbell",
-   "Carmichael",
-   "Castro Valley",
-   "Citrus Heights",
-   "Concord",
-   "Cupertino",
-   "Daly City",
-   "Danville",
-   "Davis",
-   "Dixon",
-   "Dublin",
-   "El Dorado Hills",
-   "Elk Grove",
-   "Fair Oaks",
-   "Fairfield",
-   "Folsom",
-   "Fremont",
-   "Gilroy",
-   "Gold River",
-   "Granite Bay",
-   "Grass valley",
-   "Hayward",
-   "Lafayette",
-   "Land Park",
-   "Lincoln",
-   "Livermore",
-   "Loomis",
-   "Los Altos",
-   "Los Gatos",
-   "Martinez",
-   "Mill Valley",
-   "Milpitas",
-   "Morgan Hill",
-   "Mountain View",
-   "Napa",
-   "Natomas",
-   "North Highlands",
-   "Novato",
-   "Oakland",
-   "Orangevale",
-   "Pacifica",
-   "Palo Alto",
-   "Penryn",
-   "Placerville",
-   "Pleasant Hill",
-   "Pleasanton",
-   "Rancho Cordova",
-   "Redwood City",
-   "Richmond",
-   "Rio Linda",
-   "Rocklin",
-   "Roseville",
-   "Sacramento",
-   "San Francisco",
-   "San Jose",
-   "San Leandro",
-   "San Mateo",
-   "San Rafael",
-   "San Ramon",
-   "Santa Clara",
-   "Santa Rosa",
-   "Saratoga",
-   "Sebastopol",
-   "Sonoma",
-   "Sunnyvale",
-   "Vacaville",
-   "Vallejo",
-   "Vineyard",
-   "Walnut Creek",
-   "West Sacramento",
-   "Woodland"
-  ],
-  "added": [
-   "Walk through a finished ADU before you build yours.",
-   "Pick a finish package. We handle the rest."
-  ]
- },
  "/1-bedroom-adu-model/": {
   "removed": [
    "Let’s turn your backyard into a beautiful, income-generating space — custom-designed and f"
@@ -201,8 +110,6 @@
    "The Perfect Retirement Plan",
    "Increase Property Value",
    "Creating Spaces Where Families Grow Closer",
-   "Join Our Open House",
-   "Explore Our Interior Design Packages",
    "Explore Our ADU Models",
    "Alameda",
    "Alamo",
@@ -296,9 +203,7 @@
    "Redwood City"
   ],
   "added": [
-   "The Benefits of an ADU in the Bay Area",
-   "Walk through a finished ADU before you build yours.",
-   "Pick a finish package. We handle the rest."
+   "The Benefits of an ADU in the Bay Area"
   ]
  },
  "/bay-area/1-bedroom-adu-model/": {
@@ -5430,42 +5335,6 @@
    "Questions about a home like this"
   ]
  },
- "/reno/": {
-  "removed": [
-   "Join Our Open House",
-   "Explore Our Interior Design Packages",
-   "Carson City",
-   "Cold Springs",
-   "Crystal Bay",
-   "Dayton",
-   "Fernley",
-   "Gardnerville",
-   "Genoa",
-   "Gerlach",
-   "Golden Valley",
-   "Incline Village",
-   "Indian Hills",
-   "Lemmon Valley",
-   "Minden",
-   "Mogul",
-   "New Washoe City",
-   "Nixon",
-   "Reno",
-   "Silver Springs",
-   "Spanish Springs",
-   "Sparks",
-   "Stead",
-   "Sun Valley",
-   "Verdi",
-   "Virginia City",
-   "Wadsworth",
-   "Washoe Valley"
-  ],
-  "added": [
-   "Walk through a finished ADU before you build yours.",
-   "Pick a finish package. We handle the rest."
-  ]
- },
  "/reno/1-bedroom-adu-model/": {
   "removed": [
    "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu"
@@ -6776,9 +6645,7 @@
    "The Perfect Retirement Plan",
    "Increase Property Value",
    "Creating Spaces Where Families Grow Closer",
-   "Join Our Open House in Sacramento",
    "No Template Builds Every ADU Is Uniquely Yours",
-   "Explore Our Interior Design Packages",
    "Explore Our ADU Models",
    "Antelope",
    "Arden Arcade",
@@ -6852,9 +6719,7 @@
    "Yuba City"
   ],
   "added": [
-   "The Benefits of an ADU in Sacramento",
-   "Walk through a finished ADU before you build yours.",
-   "Pick a finish package. We handle the rest."
+   "The Benefits of an ADU in Sacramento"
   ]
  },
  "/sacramento/about-us/": {
@@ -6915,9 +6780,7 @@
    "The Perfect Retirement Plan",
    "Increase Property Value",
    "Creating Spaces Where Families Grow Closer",
-   "Join Our Open House",
    "No Template Builds Every ADU Is Uniquely Yours",
-   "Explore Our Interior Design Packages",
    "Explore Our ADU Models",
    "Alum Rock",
    "Burbank",
@@ -6943,9 +6806,7 @@
    "Sunnyvale"
   ],
   "added": [
-   "The Benefits of an ADU in San Jose",
-   "Walk through a finished ADU before you build yours.",
-   "Pick a finish package. We handle the rest."
+   "The Benefits of an ADU in San Jose"
   ]
  },
  "/san-jose/1-bedroom-adu-model/": {
@@ -7169,9 +7030,7 @@
    "The Perfect Retirement Plan",
    "Add Value to Your Property",
    "Creating Spaces Where Families Grow Closer Subline",
-   "Join Our Open House",
    "No Template Builds Every ADU Is Uniquely Yours",
-   "Explore Our Interior Design Packages",
    "Explore Our ADU Models",
    "Alamo",
    "Blackhawk",
@@ -7186,10 +7045,7 @@
    "Pleasant Hill",
    "San Ramon"
   ],
-  "added": [
-   "Walk through a finished ADU before you build yours.",
-   "Pick a finish package. We handle the rest."
-  ]
+  "added": []
  },
  "/walnut-creek/1-bedroom-adu-model/": {
   "removed": [
