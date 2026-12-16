@@ -2,6 +2,11 @@
 
 Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 
+> **OWNER, December 16, 2026, read first: the site is a COPY of https://imkatconstruction.com, not a redesign.**
+> See rule 0 in `CLAUDE.md`. 342 pages were redesigned between December 10 and 14 and no longer match live; the
+> F tasks below bring them back. **Session A: please stop all redesign work now**, and do not run `tools/build_all.sh`
+> until F0 is done (it re-applies the redesigns). Every session runs `python3 scripts/live-check.py compare` before a push.
+
 > **Continuing the rebuild? Read `docs/handover.md` first**: what is done, how a template is built, the checks to run
 > before every push, and the next tasks in order. Session B's rows 30–32 are Done, so their files are unlocked.
 
@@ -216,6 +221,36 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
   open, write "not confirmed". Never mark a rule as checked from memory or a search summary.
 - For each place: what our page says now (`content/extra/city-details.json`, `content/extra/cities.json`,
   `content/cities/cities.json`), what the source says, suggested new text.
+
+## Session F: bring every page back to the live design (new Claude Code session, assigned 2026-12-16)
+
+> **Goal: every page looks and reads like the same page on https://imkatconstruction.com**, at 375px and 1280px.
+> Keep the Next.js/TypeScript work (templates, components, typed data); change what they DRAW back to the live
+> sections. Do not invent anything: the original markup, text and photos are on the live page and in the first capture
+> of each file in git (`git log --diff-filter=A -- content/wp/html/<page>.html`, e.g. `git show fec439e:content/wp/html/home.html`).
+>
+> **How to see what differs:** `qa/live-sections-known.json` lists, page by page, the sections that were removed
+> ("removed") and the ones that were added ("added") compared with live. It only compares headings, so also look at the
+> page next to live: a section can keep its heading and still be restyled (the FAQ is one).
+>
+> **Checks before each push:** the routine in `docs/handover.md` §6 (build old and new, page compare, SEO check), plus
+> `python3 scripts/live-check.py compare <new build>`. After a task, `python3 scripts/live-check.py known <new build>`:
+> the list must get shorter. Screenshots of 3 pages of the task next to live at 375px and 1280px, in the commit message
+> or the board row. SEO: titles, descriptions, canonicals, h1 and URLs stay as they are; text may change only back to
+> the live text, and then re-record the SEO baseline in the same commit and say so.
+>
+> Agreed differences that stay: ADU count "250+", project card order (CMS order), no Nevada licence on Reno pages,
+> the original cost calculator already restored (row 46, `lib/calculator/`).
+
+| # | Task | Pages | Status |
+|---|------|-------|--------|
+| F0 | **Stop the redesigns coming back.** `tools/build_all.sh` re-runs scripts that rewrite the captured pages with the redesigned sections (`remove_sections.py`, `clean_event.py`, `clean_faq.py`, `clean_areas.py`, `apply_custom_pages.py`, `build_cities.py` and others). Find which ones redesign (not just fix links or counts), take them out of `build_all.sh` with a comment why, and agree it with session A on this board first (the tools are theirs) | tools | Open |
+| F1 | **Home pages**: main `/` and the five office homes (`/sacramento/`, `/san-jose/`, `/reno/`, `/bay-area/`, `/walnut-creek/`). Bring back: the original intro/hero, "Join Our Open House", "Explore Our Interior Design Packages", the "Explore Our ADU Models" floor-plan section (removed in c5dc836), the original finance, Areas We Serve, reviews and FAQ sections. Commits to undo, for reference: 09c75df, 48fe7e6, c5dc836, 4e30f1e, 6143eb6, 50de2fe, a4de9d0, 4764e4b, 8d3d1c7 | 6 | Open |
+| F2 | **Office site pages** (Bay Area, San Jose, Walnut Creek, Sacramento copies): the same sections as F1 where they repeat them; most are fixed by F1 | ~56 | Open |
+| F3 | **City pages** (`/cities/*`, `/reno/cities/*`): today `CityTemplate.tsx` draws a new design. Make the components draw the original city page layout (see a first capture, e.g. `git log --diff-filter=A -- content/wp/html/cities-*`). The 11 new cities and the Reno cities have no live page: give them the same original layout with their own data | 106 (+ new ones) | Open |
+| F4 | **Event pages** (`/events/*`, `/reno/events/*`): bring back the live layout with date, times, address and the "RSVP Now: Limited Spots Available!" block (`EventTemplate.tsx`, `tools/clean_event.py`) | 50 | Open |
+| F5 | **Model pages** (`/models/*`): remove the sections added on December 16 (row 28, `lib/buyerPages.js`: "What … costs to build", "… next to the closest plans", "Questions about …") and bring back the live "similar models" row. **Interior packages** (`/packages/*`, both sites): the live layout, not the new finish lists | 15 + 8 | Open |
+| F6 | **The rest** in `qa/live-sections-known.json`: About Us blocks ("Building Together", stats), retirement, finance and other pages. Then the restyled-but-same-heading sections, starting with the FAQ (8d3d1c7) | ~60 | Open |
 
 ## Later: the CMS (do not start yet)
 

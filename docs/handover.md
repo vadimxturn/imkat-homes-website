@@ -120,6 +120,7 @@ ln -s "$PWD/node_modules" $S/old/node_modules; ln -s "$PWD/node_modules" $S/new/
 | Page structure of the converted pages | `python3 scripts/dom-check.py http://localhost:4410 http://localhost:4411 paths.txt` | Only differences you intended, and you can name each one |
 | Every other page unchanged | `node scripts/html-check.mjs snapshot http://localhost:4410 $S/old.json`, then `node scripts/html-check.mjs compare http://localhost:4411 $S/old.json` | The different count equals the converted pages; no other page. It prints only the first 15, but the count covers all pages |
 | SEO | `node scripts/seo-check.mjs compare http://localhost:4411 qa/seo-baseline.json` | **0 critical.** Warnings only for intended text changes |
+| Same as live | `python3 scripts/live-check.py compare http://localhost:4411` | **No NEW DRIFT.** The site is a copy of imkatconstruction.com (CLAUDE.md rule 0) |
 | Looks the same | `node scripts/screens.mjs http://localhost:4410 old /a/ /b/` and the same with `4411 new`, at 375 and 1280 px (files in `qa/screens/`) | Same page heights; differences only in sliders, animations or map tiles |
 | Types | `npm run typecheck` | nothing |
 
@@ -140,6 +141,7 @@ Do not touch the other worktrees (`imkat-homes-city-rules`, `-landing`, `-local-
 
 ## 7. Next tasks, in order
 
+0. **First: the F tasks in `HANDOFF.md`**, bringing the ~300 redesigned pages back to the live design (owner, 2026-12-16).
 1. Reno service pages (`lib/renoServices.js`): four different main-site layouts in Nevada words, so not one template;
    converting them means converting those four main pages first. City landing pages and office home pages are done;
    the 4 general and 8 single landing pages are one-off pages and stay captured.
@@ -154,6 +156,8 @@ Waiting on others, do not start:
 - Ad and visitor tracking: on hold.
 
 ## 8. Hard rules
+
+- **Copy, don't redesign.** Every page must match https://imkatconstruction.com (CLAUDE.md rule 0).
 
 - **SEO first.** Every page keeps its URL, title, description, canonical, single h1, structured data and text, unless
   the change is intended and you say so.
