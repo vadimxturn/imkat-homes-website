@@ -1,5 +1,10 @@
 # E1 (Task 10): Duplicate Titles Audit
 
+> **Review (2026-12-16):** checked against `qa/seo-baseline.json` of 2026-12-16. Category A is already fixed: the event
+> template (row 34) gave every event page its own title. Still open: groups 5 to 12 (alias pages in the sitemap, the
+> Cyrillic "Сalifornia" title), the Reno copies of California events (canonical to the main page), and the
+> "Citrus Heighrs" typo in the h1 of `/events/citrus-height-open-house/`.
+
 Source checked: `qa/seo-baseline.json` (taken `2026-12-15T08:54:01.091Z`, `sitemapCount: 678`, `690` HTTP 200 indexable pages without `noindex`).
 Result: **12 duplicate-title groups, 28 pages total** (same count both case-sensitive and case-insensitive).
 

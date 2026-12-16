@@ -167,15 +167,18 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 | # | Task | Branch | Only these files may be changed | Status |
 |---|------|--------|---------------------------------|--------|
-| E1 | Task 10: the 28 indexable pages that share a title (mostly Reno copies of main projects and posts). Propose a title of its own for each, or say that its canonical should point at the main page | `antigravity/titles` | `docs/duplicate-titles.md` (new) | Open |
-| E2 | Proofread the 30 model pages and 110 project pages (main and Reno) since the templates of rows 28, 33 and 35: text slips, wrong city or size, cards that don't match, layout faults at 375px and 1400px | `antigravity/proofread` | `docs/proofread-models-projects.md` (new) | Open |
-| E3 | The eight cities under "Not confirmed" in `docs/city-details-check.md` (Sacramento, Roseville, Placer County, Los Gatos, Alameda, West Sacramento, Vacaville, Berkeley), plus what Sacramento County's repeal of its ADU ordinance (October 22, 2026) changes on the pages of unincorporated places (Antelope, Arden-Arcade, Carmichael, Fair Oaks, Orangevale, Rio Linda, North Highlands) | `antigravity/city-rules` | `docs/city-rules-recheck.md` (new) | Open |
+| E1 | Task 10: the 28 indexable pages that share a title (mostly Reno copies of main projects and posts). Propose a title of its own for each, or say that its canonical should point at the main page | `antigravity/titles` | `docs/duplicate-titles.md` (new) | Done, reviewed and merged 2026-12-16. Event titles already fixed by row 34; the rest is for session B |
+| E2 | Proofread the 30 model pages and 110 project pages (main and Reno) since the templates of rows 28, 33 and 35: text slips, wrong city or size, cards that don't match, layout faults at 375px and 1400px | `antigravity/proofread` | `docs/proofread-models-projects.md` (new) | Done, reviewed and merged 2026-12-16. High findings confirmed live; fixes are for session B |
+| E3 | The eight cities under "Not confirmed" in `docs/city-details-check.md` (Sacramento, Roseville, Placer County, Los Gatos, Alameda, West Sacramento, Vacaville, Berkeley), plus what Sacramento County's repeal of its ADU ordinance (October 22, 2026) changes on the pages of unincorporated places (Antelope, Arden-Arcade, Carmichael, Fair Oaks, Orangevale, Rio Linda, North Highlands) | `antigravity/city-rules` | `docs/city-rules-recheck.md` (new) | Done, reviewed and merged 2026-12-16. **Do not remove the "not larger than the house" sentence**: the review note at the top explains why. Five places still not confirmed (state site down): see E4 |
 
 > **Note from session B on E1 (2026-12-16):** task 10 was already done on `main` (commit 5ab70d0): the 8 indexable
 > pages that shared a title got their own titles, and `scripts/seo-check.mjs compare` now stops on any new shared title.
 > What still shares a title is one page at two or three addresses, each with a single canonical (`/models/` and
 > `/adu-models/`, `/project/` and `/adu-projects/`, their Reno copies, and the three spellings of the garage conversion
 > cost address). Nothing to do there; E1 can be skipped.
+| E4 | Finish E3: the places still "not confirmed" (Sacramento ordinance 2026-0001 and resolution 2026-0074, Roseville, Placer County, Los Gatos council vote of August 4, Alameda, West Sacramento, Vacaville, the Berkeley state letter). Try `hcd.ca.gov` again; if a city page will not open, say so | `antigravity/city-rules-2` | `docs/city-rules-recheck-2.md` (new) | Open |
+| E5 | California text on Reno pages, everywhere on `/reno/`: home, about, process, the 26 `/reno/cities/` pages, the 4 service pages, events, blog, footer, header, popups. Look for "California", "CA", California cities given as Reno's area, CA phone numbers, links that leave `/reno/` (E2 found the footer text and the logo link) | `antigravity/reno-text` | `docs/reno-california-text.md` (new) | Open |
+| E6 | Pictures on the 30 model pages: every style button (Classic, Spanish, Modern, Farmhouse), the floor plan and the gallery show this plan and not another (E2 found L-1 and B2 wrong). And the 49 event pages (main and Reno): typos, dates, city and size against the page text | `antigravity/images-events` | `docs/model-images-events.md` (new) | Open |
 
 **Rules for session E**
 
@@ -197,6 +200,10 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 - Same table as `docs/phone-check.md`: page, width, what is wrong, how to see it, how bad it is. Already known, skip
   these: Martinez 750 sq ft (1 bed in text, 2 in table), "Auburn ADU" (Citrus Heights, 1 bed), Model B2 Sacramento
   (2 baths in text, 1 in table), Model C2 home (1,176 vs 1,035 sq ft), Model A1 home (400 vs 462 sq ft), U Street (no size).
+
+**E4 to E6**
+- Same rules as E1 to E3: report only, one new file per task, official sources for rules. In E5 and E6 give the
+  exact text or file name you saw, and the page address, so session B can fix it without searching.
 
 **E3**
 - Use only official city, county or state pages, and give the exact link and the date you read it. If a page refuses to

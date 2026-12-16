@@ -1,5 +1,11 @@
 # E2: Proofread of 30 Model Pages & 110 Project Pages (Main and Reno)
 
+> **Review (2026-12-16):** the high findings were checked on the live site and are real: `/models/l-1-model/` and
+> `/models/model-b2/` load renders of other plans (A-1, B-2, B-1), `/reno/project/ascolano-adu/` has the title "962 SQFT
+> ADU Project in Sacramento" (952 sq ft, Fair Oaks), and Reno pages carry the California footer text and a logo linking
+> to `/`. The county list is the shared calculator's (it serves Reno too), so Washoe and the other Nevada counties are
+> intended; "Jackson" is a calculator zone, check before changing.
+
 Date checked: `2026-12-16`. Branch: `antigravity/proofread`.
 Checked against local dev server (`http://localhost:3012`, `npm run dev`):
 - **All 140 rendered pages audited programmatically** (15 main models, 15 Reno models, 57 main projects, 53 Reno projects).

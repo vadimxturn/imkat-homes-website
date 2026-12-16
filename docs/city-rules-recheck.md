@@ -1,5 +1,10 @@
 # E3: City Rules Recheck & Sacramento County Repeal
 
+> **Review (2026-12-16): do not apply the `detached` and `attached` suggestions in Part 1.** The county's Appendix A
+> does keep the size cap, citing Gov. Code 66321(b)(3): "ADUs may not exceed the square footage of the existing primary
+> dwelling" (a larger new unit makes the house the ADU). The sentence "it cannot be larger than the main house" on our
+> 20 entries stays. The rest of Part 1 (repeal date, AR/AG zones, short-term rental and JADU rules) matches the source.
+
 Date checked: `2026-12-16`. No code or content files were changed. Only official city, county, or state pages that were actually opened and read are cited as confirmed; any page that timed out or could not be opened is marked **`not confirmed`**.
 
 ---
