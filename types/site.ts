@@ -25,6 +25,8 @@ export interface SiteSettings {
   basePath: string;
   state: { code: string; name: string };
   phone: Phone;
+  /** IMKAT's contractor licence: the only one it holds, also on the Reno site (never claim a Nevada one) */
+  license: { state: string; number: string };
   /** Opens the estimate popup */
   quoteHref: string;
   /** Show the Google rating of content/reviews.json in place of older figures in the copy */

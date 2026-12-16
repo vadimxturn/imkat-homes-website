@@ -138,12 +138,9 @@ Do not touch the other worktrees (`imkat-homes-city-rules`, `-landing`, `-local-
 1. Reno service pages (`lib/renoServices.js`): four different main-site layouts in Nevada words, so not one template;
    converting them means converting those four main pages first. City landing pages and office home pages are done;
    the 4 general and 8 single landing pages are one-off pages and stay captured.
-2. Task 18b: move the business facts still written in code (phone numbers in `lib/packages.js`, `lib/buyerPages.js`,
-   `lib/landingPages.js`, `lib/localSites.js`, `app/(site)/garage-conversion/page.jsx`, `officeNumber` in
-   `components/WpPage.tsx`) into `content/settings/sites.json` as each type is converted.
-3. Task 10: 28 indexable pages share a title (mostly Reno copies of main projects and posts). Give each its own title, or
+2. Task 10: 28 indexable pages share a title (mostly Reno copies of main projects and posts). Give each its own title, or
    point its canonical at the main page.
-4. Stage 2 (header, menu, footer, popups) **only after session A agrees on the board**. It touches their `app.js` and
+3. Stage 2 (header, menu, footer, popups) **only after session A agrees on the board**. It touches their `app.js` and
    `custom.css`.
 
 Waiting on others, do not start:

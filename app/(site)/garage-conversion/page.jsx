@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import WpPage from '@/components/WpPage';
 import { getPage, allPaths, metadataFor, SITE_URL } from '@/lib/content';
+import { getSite } from '@/lib/data/sites';
 
 // Garage Conversion service page (replaces the cost guide in the Services menu; the guide stays live and is linked).
 export const dynamic = 'force-static';
@@ -34,7 +35,7 @@ function build() {
     serviceType: 'Garage conversion and garage-to-ADU construction',
     url: SITE_URL + P,
     areaServed: ['Sacramento, CA', 'San Francisco Bay Area, CA'],
-    provider: { '@type': 'HomeAndConstructionBusiness', name: 'IMKAT Homes', telephone: '+1-916-702-7802', url: SITE_URL + '/' },
+    provider: { '@type': 'HomeAndConstructionBusiness', name: 'IMKAT Homes', telephone: getSite('main').phone.schema, url: SITE_URL + '/' },
   };
   const page = {
     ...base,

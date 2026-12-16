@@ -19,6 +19,8 @@ import OfficeHomeTemplate from '@/components/templates/OfficeHomeTemplate';
 import { officeHeroSource } from '@/lib/data/officeHomes';
 import { getLanding } from '@/lib/data/landings';
 import { landingHeroSource } from '@/lib/data/landingFragments';
+import { getSite } from '@/lib/data/sites';
+import { phoneDashed, phonePatterns } from '@/lib/text/phone';
 import type { PageTemplateRef } from '@/types/content';
 
 // The components that draw the page types built from data
@@ -42,7 +44,9 @@ s.forEach(function(e){o.observe(e)});addEventListener('beforeprint',function(){s
 function rest(){document.documentElement.classList.add('imk-loaded')}document.readyState==='complete'?rest():addEventListener('load',rest)})()`;
 
 // the Reno menu is a popup with a call button
-const officeNumber = (html: string): string => html.replace(/916-702-7802/g, '775-525-9346').replace(/\(916\) 702-7802/g, '(775) 525-9346');
+const [MAIN, RENO] = [getSite('main').phone, getSite('reno').phone];
+const MAIN_PHONE = phonePatterns(MAIN);
+const officeNumber = (html: string): string => html.replace(MAIN_PHONE.dashed, phoneDashed(RENO)).replace(MAIN_PHONE.display, RENO.display);
 
 function popupMarkup(id: string, content: string): string {
   // popups and page forms reuse the same field ids, and a label works on the first match in the page: without
@@ -72,6 +76,8 @@ interface WpPageProps {
  */
 export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const reno = page.site === 'reno' || /^extra:\/reno\//.test(page.id);
+  // the site's number, for public/wp/js/site-extra.js (it cannot read content/settings/sites.json)
+  const phone = reno ? RENO : MAIN;
   const template = page.template;
   const Template = template && TEMPLATES[template.type];
   const html = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
@@ -92,11 +98,11 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
       <PageAssets heroPhone={heroPhone} heroDesktop={heroDesktop} css={page.css} globalCss={globalCss} bodyClass={page.bodyClass} />
       <SiteHeader html={header} />
       {Template ? (
-        <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'}>
+        <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} data-phone={phone.display} data-tel={phone.e164}>
           <Template path={template.path} wpBase={page.wpBase || '/wp'} />
         </main>
       ) : (
-        <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} dangerouslySetInnerHTML={{ __html: html }} />
+        <main id="content" className="wp-page" data-body-class={page.bodyClass} data-wp-base={page.wpBase || '/wp'} data-phone={phone.display} data-tel={phone.e164} dangerouslySetInnerHTML={{ __html: html }} />
       )}
       <SiteFooter html={footer} />
       <script dangerouslySetInnerHTML={{ __html: PHOTOS_ON_SCROLL }} />

@@ -171,7 +171,7 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 18a. ☑ Blog posts: all 215 (main, captured Reno, new Reno articles) drawn by `PostTemplate` from `lib/data/posts.ts`; sections per layout in `content/templates/post-page.json`
 18d. ☑ Project pages: all 110 (57 main, 53 Reno) drawn by `ProjectTemplate` from `lib/data/projects.ts`; sections per site in `content/templates/project-page.json`. The main site's cost box, matching homes and own questions come from `projectExtras()` in `lib/buyerPages.js`
 18c. ☐ The same for the other repeated pages, one template each: office-site home pages, Reno service pages, models, events, landing pages
-18b. ☐ Business facts still written in code outside the city pages (phone numbers, estimate popup link, licence): move them to `content/settings/sites.json` as each page type is converted
+18b. ☑ Business facts out of the code: both phone numbers and the licence are read from `content/settings/sites.json` (`license` added) by `lib/renoCopy.js`, `lib/localSites.js`, `components/WpPage.tsx`, the garage conversion page and, through `data-phone`/`data-tel` on `<main>`, `public/wp/js/site-extra.js`. Phone patterns come from `lib/text/phone.ts`
 19. ☐ Stage 3b: local office sites on the shared templates
 20. ☐ Stage 3c: blog lists (`/blog/`, Reno blog list). The blog post template is done (18a)
 21. ☐ Stage 3d–3f: models, projects, services, events, landing pages, single pages

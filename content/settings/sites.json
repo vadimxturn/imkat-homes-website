@@ -41,7 +41,11 @@
     }
    ]
   },
-  "projectsText": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value."
+  "projectsText": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "license": {
+   "state": "California",
+   "number": "1094866"
+  }
  },
  "reno": {
   "id": "reno",
@@ -86,6 +90,10 @@
    ]
   },
   "projectsText": "",
-  "region": "Northern Nevada"
+  "region": "Northern Nevada",
+  "license": {
+   "state": "California",
+   "number": "1094866"
+  }
  }
 }

@@ -1,8 +1,10 @@
 /* Small additions by session B, loaded before app.js (see HANDOFF.md, tasks 16 and 17). */
 (function () {
   'use strict';
-  var RENO = /^\/reno\//.test(location.pathname);
-  var PHONE = RENO ? '(775) 525-9346' : '(916) 702-7802';
+  // the site's phone number, written on <main> by components/WpPage.tsx from content/settings/sites.json
+  var MAIN = document.getElementById('content') || document.body;
+  var PHONE = MAIN.getAttribute('data-phone') || '';
+  var TEL = MAIN.getAttribute('data-tel') || '';
   var $all = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
   /* ---------- past events: an event leaves the list the day after it took place ---------- */
@@ -13,7 +15,7 @@
     d.setHours(23, 59, 59);
     return d < new Date();
   }
-  var NONE = 'New dates are announced regularly. Call <a href="tel:' + (RENO ? '+17755259346' : '+19167027802') + '">' + PHONE + '</a> to ask about the next one.';
+  var NONE = 'New dates are announced regularly. Call <a href="tel:' + TEL + '">' + PHONE + '</a> to ask about the next one.';
   function cleanGrids() {
     $all('.events-grid').forEach(function (grid) {
       var cards = $all('.event-card', grid);
