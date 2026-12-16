@@ -33,7 +33,7 @@ export function imgTag(photo: SizedPhoto, className: string): string {
   const attrs = [
     `alt="${esc(photo.alt)}"`,
     `class="${className}"`,
-    'decoding="async"',
+    photo.decoding ? `decoding="${photo.decoding}"` : '',
     photo.loading === 'eager' ? 'fetchpriority="high"' : '',
     photo.height !== undefined ? `height="${photo.height}"` : '',
     photo.loading ? `loading="${photo.loading}"` : '',

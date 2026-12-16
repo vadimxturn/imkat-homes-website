@@ -9,7 +9,9 @@ import { pagePath } from '@/lib/data/validate';
 import { fixCopy } from '@/lib/seo';
 import { renoCopy } from '@/lib/renoCopy';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
-import type { Event } from '@/types/event';
+import { sameMarkup } from '@/lib/html/sameMarkup';
+import { hostHtml } from '@/lib/render/eventParts';
+import type { Event, EventHost } from '@/types/event';
 
 // Elementor ids of the event layout (WordPress template 1175): each fact is shown twice, at the top and in the card
 export const FACT = { date: 'fb2ed63', start: '50cb236', end: '78f88ec', place: 'b537550' } as const;
@@ -77,10 +79,25 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Event & { s
     ...facts,
     introHtml: inner(intro),
     learn: learn ? [...learn.matchAll(/<span>([\s\S]*?)<\/span>/g)].map((m) => plain(m[1]!)) : [],
-    hostHtml: byOpening(section, /<div class="imk-ev__host">/),
+    host: readHost(byOpening(section, /<div class="imk-ev__host">/), where),
     mapAddress,
     form: sends as Event['form'],
   };
+}
+
+// "Meet your host", read from its block and drawn again to check nothing was missed
+function readHost(block: string | undefined, where: string): EventHost | undefined {
+  if (!block) return undefined;
+  const img = block.match(/<img\b[^>]*>/)?.[0] ?? '';
+  const text = (re: RegExp) => plain(block.match(re)?.[1] ?? '');
+  const host: EventHost = {
+    name: text(/<strong>([\s\S]*?)<\/strong>/),
+    role: text(/<span>([\s\S]*?)<\/span>/),
+    bio: text(/<p>([\s\S]*?)<\/p>/),
+    photo: { src: decode(attr(img, 'src') ?? ''), alt: plain(attr(img, 'alt') ?? '') },
+  };
+  sameMarkup(hostHtml(host), block, `${where} host`);
+  return host;
 }
 
 let cache: Map<PagePath, Event & { sourceId: string }> | undefined;

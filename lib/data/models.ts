@@ -11,6 +11,10 @@ import { fixCopy, localLinks } from '@/lib/seo';
 import { pathSet } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
+import { readImg } from '@/lib/data/photos';
+import { readModelCards } from '@/lib/data/modelCards';
+import { sameMarkup } from '@/lib/html/sameMarkup';
+import { floorPlanImg, modelRowInner } from '@/lib/render/modelParts';
 import type { Model } from '@/types/model';
 
 // Elementor ids of the model layout (WordPress template 2347). The hero is drawn twice: wide screens and phones.
@@ -67,6 +71,15 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { s
   const active = plain(styles!.match(/<div class="active-style-name">([\s\S]*?)<\/div>/)?.[1] ?? '');
   if (!tabs.length || tabs.join('|') !== slides.map((s) => s.name).join('|') || active !== tabs[0]) fail('style tabs that do not match their photos');
   const [area, bedrooms, bathrooms, closets] = features as [string, string, string, string];
+  const planTag = inner(floorPlan!).trim();
+  const mediaId = Number(attr(planTag, 'class')?.match(/\bwp-image-(\d+)\b/)?.[1]);
+  if (!Number.isInteger(mediaId)) fail('a floor plan photo without its media id');
+  const plan = { photo: readImg(planTag), mediaId };
+  sameMarkup(floorPlanImg(plan), planTag, `content/wp/html/${page.id}.html floor plan`);
+  const rowWidget = byDataId(related!, '29b06f9');
+  if (!rowWidget) fail('no plan cards in the related row');
+  const cards = readModelCards(inner(rowWidget!), `content/wp/html/${page.id}.html related plans`);
+  sameMarkup(modelRowInner(cards), inner(rowWidget!).trim(), `content/wp/html/${page.id}.html related plans`);
   return {
     sourceId: page.id,
     path: p,
@@ -76,10 +89,10 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { s
     category: { label: categoryLabel, href: decode(categoryHref) },
     facts: { area, bedrooms, bathrooms, closets },
     designerHref: decode(designers[0]!),
-    floorPlanHtml: inner(floorPlan!).trim(),
+    floorPlan: plan,
     introHtml: inner(intro!),
     styles: slides,
-    relatedHtml: related!,
+    related: cards,
   };
 }
 

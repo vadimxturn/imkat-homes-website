@@ -1,10 +1,24 @@
 // One model plan's page content (/models/…/ and /reno/models/…/), the same shape for both sites.
 import type { PagePath, SiteId } from './content';
+import type { SizedPhoto } from './photo';
 
 export interface ModelStyle {
   /** "Classic", "Spanish" … */
   name: string;
   src: string;
+}
+
+/** A plan's card in a row of plans: photo (a second one on hover), name, size and rooms as shown */
+export interface ModelCard {
+  href: string;
+  name: string;
+  /** "494 sq" */
+  area: string;
+  /** "1 Bedroom" */
+  bedrooms: string;
+  bathrooms: string;
+  photo: SizedPhoto;
+  hover: { src: string; loading?: 'lazy' };
 }
 
 export interface Model {
@@ -19,12 +33,12 @@ export interface Model {
   facts: { area: string; bedrooms: string; bathrooms: string; closets: string };
   /** The plan in the 3D design tool (contradovip.com) */
   designerHref: string;
-  /** The floor plan photo as captured (WordPress's sizes) */
-  floorPlanHtml: string;
+  /** The floor plan photo, with WordPress's media id */
+  floorPlan: { photo: SizedPhoto; mediaId: number };
   /** "Floor Plan Overview" text: rich text as captured */
   introHtml: string;
   /** The same plan in each style, in the order of the tabs */
   styles: ModelStyle[];
-  /** The related plans row as captured (the main site puts the closest plans in it) */
-  relatedHtml: string;
+  /** The plans WordPress showed in the related row (Reno; the main site shows the closest plans instead) */
+  related: ModelCard[];
 }

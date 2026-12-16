@@ -11,6 +11,7 @@ export interface ModelExtras {
   calculatorHtml: string | null;
   compare: { href: string; name: string; photo: string; size: string; rooms: string; cost: string; fees: string; current: boolean }[];
   faq: { question: string; answerHtml: string }[];
+  /** Addresses of the closest plans, drawn as cards in the related row */
   related: string[];
 }
 

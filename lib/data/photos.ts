@@ -40,6 +40,8 @@ export function readImg(tag: string): SizedPhoto {
   const sizes = attr(tag, 'sizes');
   const loading = attr(tag, 'loading');
   if (loading !== undefined && loading !== 'lazy' && loading !== 'eager') throw new Error(`unknown loading="${loading}" in ${tag}`);
+  const decoding = attr(tag, 'decoding');
+  if (decoding !== undefined && decoding !== 'async') throw new Error(`unknown decoding="${decoding}" in ${tag}`);
   const width = attr(tag, 'width');
   const height = attr(tag, 'height');
   return {
@@ -50,6 +52,7 @@ export function readImg(tag: string): SizedPhoto {
     ...(srcset !== undefined && { srcset: decode(srcset) }),
     ...(sizes !== undefined && { sizes: decode(sizes) }),
     ...(loading !== undefined && { loading }),
+    ...(decoding !== undefined && { decoding }),
   };
 }
 

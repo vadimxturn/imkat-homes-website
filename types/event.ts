@@ -1,6 +1,15 @@
 // One event's page content (/events/…/ and /reno/events/…/), the same shape for both sites.
 import type { PagePath, SiteId } from './content';
 
+/** The person who leads the event */
+export interface EventHost {
+  name: string;
+  /** "IMKAT CEO" */
+  role: string;
+  bio: string;
+  photo: { src: string; alt: string };
+}
+
 export interface Event {
   path: PagePath;
   site: SiteId;
@@ -19,8 +28,8 @@ export interface Event {
   introHtml: string;
   /** "What you'll learn": plain text, one item each */
   learn: string[];
-  /** "Meet your host" block as captured (only the seminar has one) */
-  hostHtml?: string;
+  /** "Meet your host" (only the seminar has one) */
+  host?: EventHost;
   /** Address the map shows; no map when left out */
   mapAddress?: string;
   /** What the reservation form sends besides the visitor's details */

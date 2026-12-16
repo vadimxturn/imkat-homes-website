@@ -7,7 +7,7 @@ import type { EventSharedSection } from '@/types/templates';
 const EAGER = 4;
 
 export default function EventShared({ ctx }: EventSectionProps<EventSharedSection>) {
-  let eager = EAGER - 1 - (ctx.event.hostHtml ? 1 : 0);
+  let eager = EAGER - 1 - (ctx.event.host ? 1 : 0);
   return (
     <>
       {ctx.shared.map((block, i) => {

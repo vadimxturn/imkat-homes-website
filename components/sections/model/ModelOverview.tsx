@@ -1,5 +1,6 @@
 // The floor plan, what the plan is like, and its features (size, rooms, closets)
 import { Container, Heading, Widget } from '@/components/elementor/Elementor';
+import { floorPlanImg } from '@/lib/render/modelParts';
 import { InlineList } from './ModelHero';
 import { AREA, BATH, BED, CLOSET } from './icons';
 import type { ModelSectionProps } from './context';
@@ -9,7 +10,7 @@ export default function ModelOverview({ section, ctx }: ModelSectionProps<ModelO
   const { facts } = ctx.model;
   return (
     <Container id="e9a0745" layout="boxed" level="parent">
-      <Widget id="9bf748b" type="image" html={ctx.polish(ctx.model.floorPlanHtml)} />
+      <Widget id="9bf748b" type="image" html={ctx.polish(floorPlanImg(ctx.model.floorPlan))} />
       <Heading id="c45db15" level="h3">
         {ctx.t(section.title)}
       </Heading>

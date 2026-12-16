@@ -1,6 +1,7 @@
 // The event: photo, date, time and place, the reservation card (or "This event is over" once it has passed), what it is
 // about, what visitors learn, the host, the map, and the reservation bar on phones. Classes and data-ids are the ones
 // the event styles (custom.css) and site-extra.js use.
+import { hostHtml } from '@/lib/render/eventParts';
 import CapturedHtml from '@/components/ui/CapturedHtml';
 import { CARD, FACT, mapSrc } from '@/lib/data/events';
 import { EVENT_CSS, isOver, pastCard } from '@/lib/events';
@@ -123,10 +124,10 @@ export default function EventDetails({ section, ctx: { event, t, polish } }: Eve
                 </ul>
               </div>
             )}
-            {event.hostHtml && (
+            {event.host && (
               <div className="imk-ev__block">
                 <h2 className="imk-ev__h2">{t(headings.host)}</h2>
-                <CapturedHtml html={polish(event.hostHtml, 0)} name={`host of ${event.path}`} />
+                <CapturedHtml html={polish(hostHtml(event.host), 0)} name={`host of ${event.path}`} />
               </div>
             )}
             {event.mapAddress && (
