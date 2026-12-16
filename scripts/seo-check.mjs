@@ -7,7 +7,8 @@
 // Pages checked: every URL in <base>/sitemap.xml, every page in .next/prerender-manifest.json (run it in the
 // folder of the build being served), plus every address of the live WordPress site
 // (qa/legacy-urls.json), followed through its redirects. A page that changes its title, description,
-// canonical, robots, h1, structured data, or loses text or links is reported. Exit code 1 on any
+// canonical, robots, h1, structured data, or loses text or links is reported, and so is a title that a second indexable
+// page starts to use (with another canonical). Exit code 1 on any
 // "critical" difference, so it can gate a push.
 //
 // No dependencies: Node 20+ fetch and regular expressions (good enough for the pages this site renders).
@@ -145,6 +146,18 @@ async function collect() {
   return { base: BASE, taken: new Date().toISOString(), sitemapCount: sitemap.length, pages: sort(pages), redirects: sort(redirects) };
 }
 
+// Titles that more than one indexable page uses, where those pages do not point their canonical at the same page:
+// search engines see them as rival pages. Returns title -> its pages.
+function sharedTitles(pages) {
+  const byTitle = new Map();
+  for (const [path, p] of Object.entries(pages)) {
+    if (p.status !== 200 || !p.title || /noindex/i.test(p.robots || '')) continue;
+    if (!byTitle.has(p.title)) byTitle.set(p.title, []);
+    byTitle.get(p.title).push([path, p.canonical]);
+  }
+  return new Map([...byTitle].filter(([, list]) => new Set(list.map(([, c]) => c)).size > 1).map(([t, list]) => [t, list.map(([p]) => p)]));
+}
+
 function compare(before, after) {
   const crit = [];
   const warn = [];
@@ -179,6 +192,10 @@ function compare(before, after) {
     else if (a.hops.some((h) => h !== 308 && h !== 301)) add(warn, path, `temporary redirect ${a.hops}`);
   }
   for (const path of Object.keys(after.pages)) if (!before.pages[path]) add(warn, path, 'new page');
+  const known = sharedTitles(before.pages);
+  for (const [title, paths] of sharedTitles(after.pages)) {
+    if (!known.has(title)) add(crit, paths[0], `title ${short(title)} also used by ${paths.slice(1).join(' ')}`);
+  }
   return { crit, warn };
 }
 
@@ -189,6 +206,8 @@ if (mode === 'snapshot') {
   console.log(`${pages.length} pages (${result.sitemapCount} in sitemap), ${Object.keys(result.redirects).length} redirects -> ${file}`);
   const bad = Object.entries(result.pages).filter(([, p]) => p.status !== 200);
   if (bad.length) console.log('not 200:', bad.map(([k, p]) => `${k} ${p.status}`).join(', '));
+  const shared = sharedTitles(result.pages);
+  if (shared.size) console.log(`titles shared by indexable pages: ${shared.size}`, [...shared].map(([t, ps]) => `\n  ${t}: ${ps.join(' ')}`).join(''));
 } else {
   const { crit, warn } = compare(JSON.parse(readFileSync(file, 'utf8')), result);
   writeFileSync('qa/seo-compare.txt', ['CRITICAL', ...crit, '', 'WARNING', ...warn].join('\n') + '\n');

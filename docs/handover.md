@@ -138,9 +138,7 @@ Do not touch the other worktrees (`imkat-homes-city-rules`, `-landing`, `-local-
 1. Reno service pages (`lib/renoServices.js`): four different main-site layouts in Nevada words, so not one template;
    converting them means converting those four main pages first. City landing pages and office home pages are done;
    the 4 general and 8 single landing pages are one-off pages and stay captured.
-2. Task 10: 28 indexable pages share a title (mostly Reno copies of main projects and posts). Give each its own title, or
-   point its canonical at the main page.
-3. Stage 2 (header, menu, footer, popups) **only after session A agrees on the board**. It touches their `app.js` and
+2. Stage 2 (header, menu, footer, popups) **only after session A agrees on the board**. It touches their `app.js` and
    `custom.css`.
 
 Waiting on others, do not start:

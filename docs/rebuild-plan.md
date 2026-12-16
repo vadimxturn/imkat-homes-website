@@ -159,7 +159,7 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 
 ### Next days
 
-10. ☐ 28 duplicate titles on indexable pages (mostly Reno copies of main project pages and blog posts): give each its own title or point its canonical at the main page
+10. ☑ Shared titles: 8 event pages (main and Reno copies of the same event, two 500 sq ft open houses) get their own titles; the other shared titles already had one canonical. The SEO check now stops a push when a new shared title appears
 11. ☐ Stage 2 proposal to session A: which parts of `app.js` and `custom.css` move into components, in what order
 12. ☐ Stage 2: page shell (`<html>`, head, fonts, scripts) as a typed layout component
 13. ☐ Stage 2: footer component (same HTML and classes)
