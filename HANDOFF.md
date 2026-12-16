@@ -139,6 +139,43 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 - Do not change content. In `docs/proofread.md` write: page, exact wrong text, suggested text, why. Do not judge ADU rules or numbers; those were checked in C3.
 - Commit every 25 pages.
 
+## LOCKED: session E, Antigravity (separate copy, reviewed by session B)
+
+> **WARNING: other sessions, do not start these tasks or edit these files.** Assigned by the owner on 2026-12-16.
+
+| # | Task | Branch | Only these files may be changed | Status |
+|---|------|--------|---------------------------------|--------|
+| E1 | Task 10: the 28 indexable pages that share a title (mostly Reno copies of main projects and posts). Propose a title of its own for each, or say that its canonical should point at the main page | `antigravity/titles` | `docs/duplicate-titles.md` (new) | Open |
+| E2 | Proofread the 30 model pages and 110 project pages (main and Reno) since the templates of rows 28, 33 and 35: text slips, wrong city or size, cards that don't match, layout faults at 375px and 1400px | `antigravity/proofread` | `docs/proofread-models-projects.md` (new) | Open |
+| E3 | The eight cities under "Not confirmed" in `docs/city-details-check.md` (Sacramento, Roseville, Placer County, Los Gatos, Alameda, West Sacramento, Vacaville, Berkeley), plus what Sacramento County's repeal of its ADU ordinance (October 22, 2026) changes on the pages of unincorporated places (Antelope, Arden-Arcade, Carmichael, Fair Oaks, Orangevale, Rio Linda, North Highlands) | `antigravity/city-rules` | `docs/city-rules-recheck.md` (new) | Open |
+
+**Rules for session E**
+
+- Work in your own copy, `~/Desktop/imkat-homes-antigravity` (`git clone` of this repository), one branch per task as above.
+  Change only the file named for that task. **Do not edit code or content, do not push, merge or touch `main` or `cms`.**
+  Session B reviews your report and makes the changes.
+- Commit to your branch in small steps. Read `CLAUDE.md` and the hard rules in `docs/handover.md` (section 8) first.
+- Never submit a form on the live site or send a test lead. Never claim a Nevada contractor licence.
+
+**E1**
+- Find the pages with `node scripts/seo-check.mjs` or by building (`npm run build`) and reading the titles. List every
+  group of pages with the same title.
+- For each page write: address, current title, proposed title (under 60 characters, true to the page: city, size,
+  Nevada for Reno), or "canonical to <main address>" when the Reno page is a plain copy. Do not invent facts.
+
+**E2**
+- Read the pages in the browser (`npm run dev`), not only the data. Check facts against the page itself: size, rooms,
+  city, cost range, the "same plan or size" cards, the questions.
+- Same table as `docs/phone-check.md`: page, width, what is wrong, how to see it, how bad it is. Already known, skip
+  these: Martinez 750 sq ft (1 bed in text, 2 in table), "Auburn ADU" (Citrus Heights, 1 bed), Model B2 Sacramento
+  (2 baths in text, 1 in table), Model C2 home (1,176 vs 1,035 sq ft), Model A1 home (400 vs 462 sq ft), U Street (no size).
+
+**E3**
+- Use only official city, county or state pages, and give the exact link and the date you read it. If a page refuses to
+  open, write "not confirmed". Never mark a rule as checked from memory or a search summary.
+- For each place: what our page says now (`content/extra/city-details.json`, `content/extra/cities.json`,
+  `content/cities/cities.json`), what the source says, suggested new text.
+
 ## Later: the CMS (do not start yet)
 
 Turned on just before launch, when the design is approved. Still missing on `cms`: the 156 city pages that are not in the collection, the Reno design, the `/cities/` list and the sitemap. Then import everything once and test.
