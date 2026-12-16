@@ -9,6 +9,20 @@ export interface ProjectVideo {
   cover?: { id: number; src: string };
 }
 
+/** A related project's card, drawn large (computers, with a second photo shown on hover) and small (phones) */
+export interface RelatedCard {
+  href: string;
+  name: string;
+  location: string;
+  /** Square feet, as shown: "490" */
+  area: string;
+  bedrooms: number;
+  bathrooms: number;
+  photo: SizedPhoto;
+  hoverPhoto: SizedPhoto;
+  phonePhoto: SizedPhoto;
+}
+
 /** "ADU model behind this build": the plan's card, linking to its page */
 export interface PlanCard {
   href: string;
@@ -50,8 +64,9 @@ export interface Project {
     /** "View all photos" leads here */
     gallery: Gallery;
   };
-  /** Reno pages: the related cards as WordPress drew them (the main site chooses them from data) */
-  relatedHtml: string;
+  /** The three related projects WordPress chose (Reno pages, and main projects the card list lacks; the main site
+   *  otherwise chooses them itself) */
+  related: RelatedCard[];
   /** Reno pages: the reviews block as captured */
   reviewsHtml?: string;
 }

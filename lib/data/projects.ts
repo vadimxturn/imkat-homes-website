@@ -6,13 +6,14 @@ import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
 import { attr, byDataId, inner, plain } from '@/lib/html/elements';
 import { pagePath } from '@/lib/data/validate';
-import { readGallery, readSlider } from '@/lib/data/photos';
+import { readGallery, readImg, readSlider } from '@/lib/data/photos';
 import { sameMarkup } from '@/lib/html/sameMarkup';
 import { planCardHtml, videoWidget } from '@/lib/render/projectParts';
+import { relatedCardsInner, type CardLabels } from '@/lib/render/relatedCards';
 import { fixProjectCopy } from '@/lib/buyerPages';
 import { nevadaText } from '@/lib/text/nevada';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
-import type { PlanCard, Project, ProjectFact, ProjectVideo } from '@/types/project';
+import type { PlanCard, Project, ProjectFact, ProjectVideo, RelatedCard } from '@/types/project';
 
 // Elementor ids of the parts of the project layout (WordPress template 7233)
 const PART = {
@@ -85,7 +86,7 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
       video: video ? readVideo(video, `${p} video`) : undefined,
       gallery: readGallery(gallery, PART.gallery, `${p} gallery`),
     },
-    relatedHtml: inner(related).trim(),
+    related: readRelated(inner(related).trim(), `${p} related cards`),
     reviewsHtml: site === 'reno' ? byDataId(html, PART.renoReviews) : undefined,
   };
 }
@@ -117,6 +118,35 @@ function readPlanCard(html: string, where: string): PlanCard | undefined {
   };
   sameMarkup(planCardHtml(card, text(/<div class="adu-project-model-header">([\s\S]*?)<\/div>/)), html, where);
   return card;
+}
+
+// How WordPress worded the cards: always "Bedroom" (the template words "2 Bedrooms" properly), for the check only
+const WORDPRESS_CARD_WORDS: CardLabels = { bedroom: 'Bedroom', bedrooms: 'Bedroom', bathroom: 'Bathroom', bathrooms: 'Bathrooms', view: 'View project' };
+
+// The related cards: each project's facts are read once from its large card and its photo from the small one; drawing
+// both again must give the captured markup
+function readRelated(inner: string, where: string): RelatedCard[] {
+  const large = [...inner.matchAll(/<div class="project-item">[\s\S]*?<div class="bathroom">[\s\S]*?<\/a>\s*<\/div>\s*<\/div>/g)].map((m) => m[0]);
+  const small = [...inner.matchAll(/<div class="project-item-mg">[\s\S]*?<div class="project-meta-mg">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/g)].map((m) => m[0]);
+  if (large.length !== small.length) throw new Error(`${where}: ${large.length} large cards but ${small.length} small ones`);
+  const cards = large.map((card, i): RelatedCard => {
+    const p = (cls: string) => plain(card.match(new RegExp(`<div class="${cls}">[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>`))?.[1] ?? '');
+    const imgs = card.match(/<img\b[^>]*>/g) ?? [];
+    const number = (text: string) => Number(text.match(/^\d+/)?.[0] ?? NaN);
+    return {
+      href: attr(card.match(/<a\b[^>]*>/)?.[0] ?? '', 'href') ?? '',
+      name: plain(card.match(/<h2 class="project-title">([\s\S]*?)<\/h2>/)?.[1] ?? ''),
+      location: p('project-location'),
+      area: p('project-area'),
+      bedrooms: number(p('bedroom')),
+      bathrooms: number(p('bathroom')),
+      photo: readImg(imgs[0] ?? ''),
+      hoverPhoto: readImg(imgs[1] ?? ''),
+      phonePhoto: readImg(small[i]!.match(/<img\b[^>]*>/)?.[0] ?? ''),
+    };
+  });
+  sameMarkup(relatedCardsInner(cards, WORDPRESS_CARD_WORDS), inner, where);
+  return cards;
 }
 
 let cache: Map<PagePath, Project & { sourceId: string }> | undefined;

@@ -257,6 +257,8 @@ export interface ProjectCtaSection extends BuildCtaFields {
 
 export interface RelatedProjectsSection {
   type: 'relatedProjects';
+  /** Words of the cards: "2 Bedrooms", "1 Bathroom", the phone card's arrow */
+  cardLabels: { bedroom: TemplateText; bedrooms: TemplateText; bathroom: TemplateText; bathrooms: TemplateText; view: TemplateText };
   eyebrow: TemplateText;
   title: TemplateText;
   text: TemplateText;

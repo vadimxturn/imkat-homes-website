@@ -28,10 +28,11 @@ export function galleryInner({ photos, settings }: Gallery, slideshow: string): 
   return `<div class="elementor-gallery__container">\n${items.join('\n')}\n</div>`;
 }
 
-function img(photo: SizedPhoto, size: 'large' | 'full'): string {
+/** An <img> of a photo with its copies, attributes in the order WordPress writes them */
+export function imgTag(photo: SizedPhoto, className: string): string {
   const attrs = [
     `alt="${esc(photo.alt)}"`,
-    `class="attachment-${size} size-${size}"`,
+    `class="${className}"`,
     'decoding="async"',
     photo.loading === 'eager' ? 'fetchpriority="high"' : '',
     photo.height !== undefined ? `height="${photo.height}"` : '',
@@ -43,6 +44,7 @@ function img(photo: SizedPhoto, size: 'large' | 'full'): string {
   ];
   return `<img ${attrs.filter(Boolean).join(' ')}/>`;
 }
+const img = (photo: SizedPhoto, size: 'large' | 'full') => imgTag(photo, `attachment-${size} size-${size}`);
 
 /** The inside of the phone slider's shortcode: large slides above, full-size thumbnails below */
 export function sliderInner(slides: SizedPhoto[], thumbs: SizedPhoto[]): string {

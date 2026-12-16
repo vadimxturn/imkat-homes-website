@@ -34,24 +34,27 @@ export function readGallery(widget: string, slideshow: string, where: string): G
   return gallery;
 }
 
-function readImages(html: string, cls: string): SizedPhoto[] {
-  return [...html.matchAll(new RegExp(`<div class="${cls}">\\s*(<img\\b[^>]*>)`, 'g'))].map(([, tag]) => {
-    const t = tag!;
-    const srcset = attr(t, 'srcset');
-    const sizes = attr(t, 'sizes');
-    const loading = attr(t, 'loading');
-    if (loading !== undefined && loading !== 'lazy' && loading !== 'eager') throw new Error(`unknown loading="${loading}" in ${t}`);
-    return {
-      src: decode(attr(t, 'src') ?? ''),
-      width: num(attr(t, 'width')),
-      height: num(attr(t, 'height')),
-      alt: decode(attr(t, 'alt') ?? ''),
-      ...(srcset !== undefined && { srcset: decode(srcset) }),
-      ...(sizes !== undefined && { sizes: decode(sizes) }),
-      ...(loading !== undefined && { loading }),
-    };
-  });
+/** The photo of an <img> tag: file, size, copies and loading */
+export function readImg(tag: string): SizedPhoto {
+  const srcset = attr(tag, 'srcset');
+  const sizes = attr(tag, 'sizes');
+  const loading = attr(tag, 'loading');
+  if (loading !== undefined && loading !== 'lazy' && loading !== 'eager') throw new Error(`unknown loading="${loading}" in ${tag}`);
+  const width = attr(tag, 'width');
+  const height = attr(tag, 'height');
+  return {
+    src: decode(attr(tag, 'src') ?? ''),
+    ...(width !== undefined && { width: num(width) }),
+    ...(height !== undefined && { height: num(height) }),
+    alt: decode(attr(tag, 'alt') ?? ''),
+    ...(srcset !== undefined && { srcset: decode(srcset) }),
+    ...(sizes !== undefined && { sizes: decode(sizes) }),
+    ...(loading !== undefined && { loading }),
+  };
 }
+
+const readImages = (html: string, cls: string): SizedPhoto[] =>
+  [...html.matchAll(new RegExp(`<div class="${cls}">\\s*(<img\\b[^>]*>)`, 'g'))].map(([, tag]) => readImg(tag!));
 
 /** The slides and thumbnails of the theme's phone slider (the inside of its shortcode widget, as captured) */
 export function readSlider(inner: string, where: string): { slides: SizedPhoto[]; thumbs: SizedPhoto[] } {

@@ -12,7 +12,7 @@ const REQUIRED: Record<ProjectSectionType, string[]> = {
   buildLike: ['eyebrow', 'title', 'quote.label', 'quote.href', 'plans.label', 'plans.href', 'planLink', 'note'],
   projectReviews: [],
   projectCta: ['title', 'text', 'phoneText', 'button.label', 'button.href'],
-  relatedProjects: ['eyebrow', 'title', 'text'],
+  relatedProjects: ['eyebrow', 'title', 'text', 'cardLabels.bedroom', 'cardLabels.bedrooms', 'cardLabels.bathroom', 'cardLabels.bathrooms', 'cardLabels.view'],
   projectFaq: [],
 };
 

@@ -2,6 +2,7 @@
 import { tagProps } from '@/lib/render/outer';
 import { Container, Heading, Widget } from '@/components/elementor/Elementor';
 import CapturedHtml from '@/components/ui/CapturedHtml';
+import { relatedCardsInner } from '@/lib/render/relatedCards';
 import { CARD_ARROW, CARD_META, CARD_PIN } from './icons';
 import type { ProjectExtras, ProjectSectionProps } from './context';
 import type { RelatedProjectsSection } from '@/types/templates';
@@ -39,8 +40,8 @@ export default function RelatedProjects({ section, ctx }: ProjectSectionProps<Re
           </div>
         </Widget>
       ) : (
-        // Reno pages, and a project the card list does not have: the cards WordPress drew
-        <Widget id="45c9319" type="shortcode" extra={['elementor-widget__width-inherit']} html={ctx.polish(ctx.project.relatedHtml)} />
+        // Reno pages, and a project the card list does not have: the projects WordPress chose
+        <Widget id="45c9319" type="shortcode" extra={['elementor-widget__width-inherit']} html={ctx.polish(relatedCardsInner(ctx.project.related, section.cardLabels))} />
       )}
     </Container>
   );

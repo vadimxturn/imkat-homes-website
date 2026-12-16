@@ -82,6 +82,7 @@
    },
    {
     "type": "relatedProjects",
+    "cardLabels": { "bedroom": "Bedroom", "bedrooms": "Bedrooms", "bathroom": "Bathroom", "bathrooms": "Bathrooms", "view": "View project" },
     "eyebrow": "RELATED PROJECTS",
     "title": "Explore More Completed ADU Projects",
     "text": "See how other homeowners transformed their spaces with IMKAT. Each project is designed for comfort, value, and long-term performance — just like yours could be."
@@ -171,6 +172,7 @@
    },
    {
     "type": "relatedProjects",
+    "cardLabels": { "bedroom": "Bedroom", "bedrooms": "Bedrooms", "bathroom": "Bathroom", "bathrooms": "Bathrooms", "view": "View project" },
     "eyebrow": "RELATED PROJECTS",
     "title": "Explore More Completed ADU Projects",
     "text": "See how other homeowners transformed their spaces with IMKAT. Each project is designed for comfort, value, and long-term performance — just like yours could be."
