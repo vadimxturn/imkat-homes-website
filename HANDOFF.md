@@ -168,6 +168,12 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | E2 | Proofread the 30 model pages and 110 project pages (main and Reno) since the templates of rows 28, 33 and 35: text slips, wrong city or size, cards that don't match, layout faults at 375px and 1400px | `antigravity/proofread` | `docs/proofread-models-projects.md` (new) | Open |
 | E3 | The eight cities under "Not confirmed" in `docs/city-details-check.md` (Sacramento, Roseville, Placer County, Los Gatos, Alameda, West Sacramento, Vacaville, Berkeley), plus what Sacramento County's repeal of its ADU ordinance (October 22, 2026) changes on the pages of unincorporated places (Antelope, Arden-Arcade, Carmichael, Fair Oaks, Orangevale, Rio Linda, North Highlands) | `antigravity/city-rules` | `docs/city-rules-recheck.md` (new) | Open |
 
+> **Note from session B on E1 (2026-12-16):** task 10 was already done on `main` (commit 5ab70d0): the 8 indexable
+> pages that shared a title got their own titles, and `scripts/seo-check.mjs compare` now stops on any new shared title.
+> What still shares a title is one page at two or three addresses, each with a single canonical (`/models/` and
+> `/adu-models/`, `/project/` and `/adu-projects/`, their Reno copies, and the three spellings of the garage conversion
+> cost address). Nothing to do there; E1 can be skipped.
+
 **Rules for session E**
 
 - Work in your own copy, `~/Desktop/imkat-homes-antigravity` (`git clone` of this repository), one branch per task as above.
