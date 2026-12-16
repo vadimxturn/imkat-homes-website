@@ -1,6 +1,8 @@
 // Pages and templates still carry the compact calculator that tools/clean_calc.py wrote (`<div class="imk-calc"
-// data-imk-calc>`). At render time each one becomes the original calculator, with the same starting choices: its
-// heading, its county, the counties it lists first, and on model pages the start size and plan buttons.
+// data-imk-calc>`), and pages copied from live later (tools/capture_office.py) carry the WordPress plugin's own markup
+// (`<div class="adu_max_container">`, run by jQuery there). At render time each one becomes our calculator
+// (lib/calculator/markup.ts), with the same starting choices: its heading, its county, the counties it lists first,
+// and on model pages the start size and plan buttons.
 import { elementAt, attr, decode, plain } from '@/lib/html/elements';
 import { calculatorHtml } from '@/lib/calculator/markup';
 import { COUNTIES, PRESETS, START_SIZE } from '@/lib/calculator/pricing';
@@ -15,6 +17,8 @@ export const DEFAULT_HEAD: CalculatorHead = {
 // clean_calc.py chose Sacramento where a page asked for no county; the original shows "Select County" there
 const TOOL_DEFAULT = 'Sacramento';
 const OPENING = '<div class="imk-calc" data-imk-calc';
+// the plugin's markup as WordPress sends it (ours adds data-adu-calc, so it is not read twice)
+const PLUGIN = '<div class="adu_max_container">';
 
 /** The counties a list puts before the original order (Reno: the five Nevada ones) */
 export function leadingCounties(names: string[]): string[] {
@@ -42,16 +46,41 @@ export function optionsOf(block: string): CalculatorOptions {
   };
 }
 
-/** Every compact calculator in a piece of HTML, replaced by the original one */
-export function restoreCalculators(html: string): string {
-  if (!html.includes(OPENING)) return html;
+/** The choices of one calculator in the plugin's own markup */
+export function pluginOptionsOf(block: string): CalculatorOptions {
+  const text = (re: RegExp) => {
+    const m = block.match(re);
+    return m ? decode(plain(m[1]!)) : '';
+  };
+  const title = text(/<h2\b[^>]*>([\s\S]*?)<\/h2>/);
+  const options = [...block.matchAll(/<option\b([^>]*)>([^<]*)<\/option>/g)]
+    .map((m) => ({ name: plain(m[2]!), value: attr(`<option${m[1]!}>`, 'value'), selected: /\bselected\b/.test(m[1]!) }))
+    .filter((o) => o.value !== '' && o.name !== 'Select County');
+  const pills = [...block.matchAll(/<div\b[^>]*class="adu_pill[^"]*"[^>]*data-size="(\d+)"[^>]*>\s*<span class="adu_pill_title">([\s\S]*?)<\/span>/g)].map((m) => ({ label: decode(plain(m[2]!)), size: Number(m[1]) }));
+  const start = Number(plain(block.match(/class="adu_size_val_text"[^>]*>([^<]*)</)?.[1] ?? '')) || START_SIZE;
+  return {
+    head: title ? { eyebrow: text(/class="adun_ter_subhead"[^>]*>([\s\S]*?)<\/div>/), title, text: text(/<\/h2>\s*<p\b[^>]*>([\s\S]*?)<\/p>/) } : undefined,
+    size: start,
+    presets: pills.length ? pills : [...PRESETS],
+    county: options.find((o) => o.selected)?.name,
+    firstCounties: leadingCounties(options.map((o) => o.name)),
+  };
+}
+
+function replaceAll(html: string, opening: string, options: (block: string) => CalculatorOptions): string {
+  if (!html.includes(opening)) return html;
   let out = '';
   let from = 0;
-  for (let at = html.indexOf(OPENING); at >= 0; at = html.indexOf(OPENING, from)) {
+  for (let at = html.indexOf(opening); at >= 0; at = html.indexOf(opening, from)) {
     const block = elementAt(html, at);
-    if (!block) throw new Error('calculator: a compact calculator without its closing tag');
-    out += html.slice(from, at) + calculatorHtml(optionsOf(block));
+    if (!block) throw new Error('calculator: a calculator without its closing tag');
+    out += html.slice(from, at) + calculatorHtml(options(block));
     from = at + block.length;
   }
   return out + html.slice(from);
+}
+
+/** Every compact or plugin calculator in a piece of HTML, replaced by ours */
+export function restoreCalculators(html: string): string {
+  return replaceAll(replaceAll(html, OPENING, optionsOf), PLUGIN, pluginOptionsOf);
 }

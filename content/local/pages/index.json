@@ -1,0 +1,30 @@
+{
+ "/bay-area/": {
+  "file": "content/local/pages/bay-area/home.html",
+  "css": "/wp/bay-area/css/home.css",
+  "wpPageId": "8",
+  "captured": "2026-12-16",
+  "from": "https://imkatconstruction.com/bay-area/"
+ },
+ "/sacramento/": {
+  "file": "content/local/pages/sacramento/home.html",
+  "css": "/wp/sacramento/css/home.css",
+  "wpPageId": "8",
+  "captured": "2026-12-16",
+  "from": "https://imkatconstruction.com/sacramento/"
+ },
+ "/san-jose/": {
+  "file": "content/local/pages/san-jose/home.html",
+  "css": "/wp/san-jose/css/home.css",
+  "wpPageId": "8",
+  "captured": "2026-12-16",
+  "from": "https://imkatconstruction.com/san-jose/"
+ },
+ "/walnut-creek/": {
+  "file": "content/local/pages/walnut-creek/home.html",
+  "css": "/wp/walnut-creek/css/home.css",
+  "wpPageId": "8",
+  "captured": "2026-12-16",
+  "from": "https://imkatconstruction.com/walnut-creek/"
+ }
+}
