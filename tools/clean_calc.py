@@ -1,7 +1,10 @@
 """Replace the WordPress ADU cost calculator (every page, both sites) with a compact, phone-first one.
 
 Same pricing as the original (base price per size x 1.4 x county markup, +-8% range, 0.7%/mo);
-the math lives in app.js (initImkCalc). Run after apply_overrides.py.  usage: clean_calc.py REPO
+Run after apply_overrides.py.  usage: clean_calc.py REPO
+
+Since 2026-12-16 the site shows the ORIGINAL calculator again: lib/calculator/fromCompact.ts turns the markup
+written here into it at render time (prices: lib/calculator/pricing.ts), so this markup only carries the start choices.
 """
 import html, os, re, sys
 from bs4 import BeautifulSoup

@@ -115,19 +115,6 @@
     });
   }).observe(document.body, { childList: true, subtree: true });
 
-  /* ---------- model pages: the calculator starts at this plan (app.js always starts at 600 sq ft) ---------- */
-  function startCalc(root, tries) {
-    var out = root.querySelector('[data-size-out]');
-    var plan = root.querySelector('.imk-calc__size[data-size="' + root.getAttribute('data-imk-start') + '"]');
-    if (!out || !plan) return;
-    var before = out.textContent;
-    out.textContent = '';
-    plan.click();
-    if (out.textContent) return; // app.js answered
-    out.textContent = before;
-    if (tries < 60) setTimeout(function () { startCalc(root, tries + 1); }, 100);
-  }
-  $all('[data-imk-start]').forEach(function (root) { startCalc(root, 0); });
 
   cleanGrids();
   $all('[data-imk-next-event]').forEach(fillTicket);

@@ -1,0 +1,554 @@
+/* The original ADU cost calculator (WordPress plugin adu-sf-calculator, as on the live site), for
+   lib/calculator/markup.ts. Ids of the plugin became classes; the size pills are buttons and the estimate link an
+   <a>, so the last block resets what browsers give those. */
+
+.adu_max_container {
+    max-width: 1080px;
+    margin: 0 auto;
+    font-family: 'Montserrat', sans-serif;
+    box-sizing: border-box;
+    padding: 0px 40px;
+}
+
+.adu_max_container *,
+.adu_max_container *::before,
+.adu_max_container *::after {
+    box-sizing: border-box;
+}
+
+.adu_new_turkey_wrap {
+    display: flex;
+    flex-wrap: nowrap;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #E6DFD5;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.03);
+}
+
+/* Left Column */
+.adu_calc_left_col {
+    width: 58%;
+    padding: 44px 44px 40px;
+    background-color: #FFFFFF;
+    border-right: 1px solid #EAE3DA;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Right Column */
+.adu_calc_right_col {
+    width: 42%;
+    padding: 44px 40px 40px;
+    background-color: #F6F3EE;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Header & Title */
+.adu_new_turkey_title {
+    text-align: left;
+    margin-bottom: 28px;
+}
+
+.adun_ter_subhead {
+    background: #C9A97E;
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 60px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: #3B2F1E;
+    margin-bottom: 14px;
+}
+
+.adu_new_turkey_title h2 {
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 1.18;
+    color: #0F0F0F;
+    text-align: left;
+    letter-spacing: -1px;
+    margin: 0 0 14px 0;
+}
+
+.adu_new_turkey_title p {
+    color: #555555;
+    font-size: 14.5px;
+    font-weight: 400;
+    line-height: 1.55;
+    text-align: left;
+    margin: 0;
+}
+
+/* Choose ADU Size Header & Stepper */
+.adu_size_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.adu_new_controllers_title,
+.adu_new_cutom-field__title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #0F0F0F;
+    margin: 0;
+}
+
+.adu_size_header .buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Plus / Minus Stepper Buttons */
+.adu_size_header .buttons .adu_step_btn {
+    cursor: pointer !important;
+    border-radius: 8px !important;
+    border: 1px solid #EAE0D5 !important;
+    background: #F9F5F0 !important;
+    display: flex !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    user-select: none;
+    outline: none !important;
+    box-shadow: none !important;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.adu_size_header .buttons .adu_step_btn svg {
+    pointer-events: none;
+}
+
+.adu_size_header .buttons .adu_step_btn:hover {
+    background: #F1E8DC !important;
+    border-color: #C9A97E !important;
+}
+
+.adu_size_header .buttons .adu_step_btn:active {
+    transform: scale(0.96);
+}
+
+/* SF Display Box (Read-only display) */
+.calculate_input_show {
+    border-radius: 8px;
+    min-width: 130px;
+    height: 44px;
+    border: 1px solid #EAE6DF;
+    background: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 16px;
+    cursor: default;
+    user-select: none;
+    color: #0F0F0F;
+}
+
+.adu_size_val_text {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1;
+    color: #0F0F0F;
+}
+
+.adu_sf_unit {
+    font-size: 13px;
+    font-weight: 500;
+    color: #555555;
+}
+
+/* Interactive Progress Tracker */
+.adu_slider_container {
+    margin-bottom: 20px;
+}
+
+.adu_custom_slider {
+    position: relative;
+    width: 100%;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    touch-action: none;
+    margin: 4px 0;
+}
+
+.adu_slider_track {
+    width: 100%;
+    height: 8px;
+    background-color: #3D3D3D;
+    border-radius: 999px;
+    position: relative;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.adu_slider_fill {
+    height: 100%;
+    background-color: #C9A97E;
+    border-radius: 999px 0 0 999px;
+    width: 33.3333%;
+    pointer-events: none;
+    transition: width 0.08s ease-out;
+}
+
+.adu_slider_thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #C9A97E;
+    border: 2px solid #B59264;
+    position: absolute;
+    top: 50%;
+    left: 33.3333%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+    transition: left 0.08s ease-out;
+}
+
+.adu_slider_labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #555555;
+    font-weight: 400;
+    margin-top: 4px;
+}
+
+/* Preset Bedroom Pills */
+.adu_preset_pills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.adu_pill {
+    border: 1px solid #EAE3DA !important;
+    background: #FFFFFF !important;
+    border-radius: 50px !important;
+    padding: 12px 8px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease;
+    text-align: center;
+    user-select: none;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.adu_pill_title {
+    display: block !important;
+    font-size: 13.5px !important;
+    font-weight: 600 !important;
+    color: #1A1A1A !important;
+    line-height: 1.25 !important;
+    margin-bottom: 3px !important;
+    pointer-events: none;
+}
+
+.adu_pill_sub {
+    display: block !important;
+    font-size: 11.5px !important;
+    font-weight: 400 !important;
+    color: #666666 !important;
+    line-height: 1.2 !important;
+    pointer-events: none;
+}
+
+.adu_pill:hover {
+    border-color: #C9A97E !important;
+}
+
+.adu_pill.active {
+    background: #C9A97E !important;
+    border-color: #C9A97E !important;
+}
+
+.adu_pill.active .adu_pill_title,
+.adu_pill.active .adu_pill_sub {
+    color: #2B2115 !important;
+}
+
+/* Divider */
+.adu_divider {
+    height: 1px;
+    width: 100%;
+    background-color: #EFEAE2;
+    margin: 28px 0 22px;
+}
+
+/* County Section */
+.adu_county_wrapper {
+    text-align: left;
+}
+
+.adu_county_wrapper .adu_new_cutom-field__title {
+    margin-bottom: 10px;
+}
+
+.adu_new_cutom-field__check {
+    position: relative;
+    width: 100%;
+}
+
+.adu_new_cutom-field__check svg {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.calculate_input_show.adu_county_check {
+    width: 100% !important;
+    min-width: 100% !important;
+    height: 48px;
+    padding: 10px 40px 10px 16px;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid #EAE6DF !important;
+    border-radius: 10px !important;
+    outline: none;
+    margin: 0;
+    font-size: 14.5px;
+    font-weight: 400;
+    color: #1F1F1F;
+    text-align: left;
+    background: #FFFFFF !important;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.adu_county_helper {
+    font-size: 12px;
+    color: #666666;
+    margin: 8px 0 0 0;
+    line-height: 1.4;
+}
+
+/* Right Column: Summary Styles */
+.adu_est_total_label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1F1F1F;
+    margin-bottom: 4px;
+}
+
+.adu_new_total-price {
+    font-size: 46px;
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    color: #0F0F0F;
+    margin-bottom: 4px;
+}
+
+.adu_typical_range {
+    font-size: 12.5px;
+    color: #666666;
+    margin-bottom: 22px;
+}
+
+/* Monthly Card */
+.adu_monthly_card {
+    background: #FFFFFF;
+    border: 1px solid #EAE3DA;
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 24px;
+}
+
+.adu_monthly_title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #1F1F1F;
+    margin-bottom: 3px;
+}
+
+.adu_monthly_sub {
+    font-size: 12px;
+    color: #707070;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.adu_monthly_price_wrap {
+    font-size: 30px;
+    font-weight: 500;
+    color: #0F0F0F;
+    line-height: 1.2;
+}
+
+.adu_mo_suffix {
+    font-size: 14px;
+    font-weight: 400;
+    color: #666666;
+    margin-left: 2px;
+}
+
+/* Included List */
+.adu_included_box {
+    margin-bottom: 28px;
+}
+
+.adu_included_title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #1F1F1F;
+    margin-bottom: 12px;
+}
+
+.adu_included_list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 0 12px 0 !important;
+}
+
+.adu_included_list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    color: #4A4A4A;
+    margin-bottom: 8px;
+}
+
+.adu_included_note {
+    font-size: 11.5px;
+    color: #707070;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Bottom CTA Button */
+.adu_new_cost_calc__bottom {
+    text-align: center;
+}
+
+.adu_cta_btn {
+    border-radius: 60px !important;
+    border: 1px solid #B8976C !important;
+    background: #C9A97E !important;
+    box-shadow: 0 -2px 2px 0 #B8976C inset !important;
+    width: 100%;
+    display: flex;
+    height: 54px;
+    padding: 12px 24px !important;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #0F0F0F !important;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.adu_cta_btn:hover {
+    background: #BFA074 !important;
+}
+
+.adu_cta_subtext {
+    font-size: 12px;
+    color: #666666;
+    margin-top: 10px;
+}
+
+/* Responsive Media Queries */
+@media only screen and (max-width: 900px) {
+    .adu_new_turkey_wrap {
+        flex-direction: column;
+    }
+
+    .adu_calc_left_col,
+    .adu_calc_right_col {
+        width: 100%;
+        border-right: none;
+        padding: 32px 24px;
+    }
+
+    .adu_calc_left_col {
+        border-bottom: 1px solid #EAE3DA;
+    }
+
+    .adu_new_turkey_title h2 {
+        font-size: 32px;
+    }
+}
+
+@media only screen and (max-width: 767px) { 
+    .adu_max_container {
+        padding: 0px;
+    }
+}
+
+@media only screen and (max-width: 575px) {
+    .adu_calc_left_col,
+    .adu_calc_right_col {
+        padding: 24px 18px;
+    }
+
+    .adu_new_turkey_title h2 {
+        font-size: 26px;
+    }
+
+    .adu_size_header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .adu_size_header .buttons {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .calculate_input_show {
+        flex: 1;
+    }
+
+    .adu_preset_pills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .adu_new_total-price {
+        font-size: 36px;
+    }
+}
+
+/* buttons and links in place of the plugin's divs */
+.adu_max_container button.adu_pill { font-family: inherit; color: inherit; width: 100%; }
+.adu_max_container a.adu_cta_btn { text-decoration: none !important; }
+.adu_max_container .adu_custom_slider:focus-visible { outline: 2px solid #8C7355; outline-offset: 4px; border-radius: 6px; }
+.adu_max_container .adu_pill:focus-visible,
+.adu_max_container .adu_step_btn:focus-visible { outline: 2px solid #8C7355 !important; outline-offset: 2px; }
+
+/* the theme narrows it to 823px on single pages (`.single .adu_max_container`, !important, for the blog post column);
+   the city and plan sections are wider */
+.wp-page .imk-city-cost .adu_max_container { max-width: 1080px !important; }
+.wp-page .imk-buy .adu_max_container { max-width: none !important; padding: 0; }
+/* plan pages: no heading inside, so the choices stay at the top */
+.imk-buy .adu_calc_left_col { justify-content: flex-start; }
+.imk-buy .adu_divider { margin-top: 24px; }

@@ -451,61 +451,11 @@
 .imk-menu__ctas { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .imk-menu__cta span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-/* ---------- Cost calculator (compact, phone-first; tools/clean_calc.py) ---------- */
-.imk-calc { font-family: Montserrat, sans-serif; color: #0F0F0F; max-width: 560px; margin: 0 auto; }
-.imk-calc__head { text-align: center; margin-bottom: 20px; }
-.imk-calc__eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
-.imk-calc__eyebrow span { width: 8px; height: 8px; border-radius: 2px; background: #D7B285; }
-.imk-calc__title { margin: 0 0 8px; font-size: clamp(28px, 3.4vw, 44px); font-weight: 500; line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; color: #0F0F0F; }
-.imk-calc__sub { margin: 0; font-size: 15px; color: #5A4B38; }
-.imk-calc__card { display: grid; gap: 18px; padding: 20px; border-radius: 24px; background: #fff; box-shadow: 0 1px 2px rgba(15,15,15,.04), 0 12px 40px rgba(15,15,15,.06); border: 1px solid #F0EBE3; }
-.imk-calc__result { display: grid; gap: 4px; padding: 18px 20px; border-radius: 18px; background: #0F0F0F; color: #fff; text-align: center; }
-.imk-calc__label { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #D7B285; }
-.imk-calc__range { font-size: clamp(30px, 8vw, 40px); font-weight: 500; letter-spacing: -.02em; line-height: 1.15; }
-.imk-calc__range b { font-weight: 600; }
-.imk-calc__monthly { font-size: 14px; color: rgba(255,255,255,.7); }
-.imk-calc__monthly b { color: #fff; font-weight: 600; }
-.imk-calc__field { display: grid; gap: 8px; margin: 0; }
-.imk-calc__flabel { font-size: 13px; font-weight: 600; color: #5A4B38; }
-.imk-calc__sizes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-.imk-calc__size { display: grid; gap: 2px; padding: 10px 4px !important; border-radius: 14px !important; border: 1px solid #E5DED3 !important; background: #fff !important; color: #0F0F0F !important; font: inherit; cursor: pointer; text-align: center; box-shadow: none !important; transition: background .15s, border-color .15s; }
-.imk-calc__size b { font-size: 14px; font-weight: 600; }
-.imk-calc__size span { font-size: 11.5px; color: #8A8174; }
-.imk-calc__size[aria-checked="true"] { background: #F6F1EA !important; border-color: #0F0F0F !important; }
-.imk-calc__stepper { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; gap: 8px; height: 48px; padding: 2px; border-radius: 999px; background: #FAF6F0; }
-.imk-calc__stepper button { width: 44px; height: 44px; padding: 0 !important; border-radius: 50% !important; border: 0 !important; background: #fff !important; color: #0F0F0F !important; font-size: 20px; line-height: 1; cursor: pointer; box-shadow: 0 1px 3px rgba(15,15,15,.1) !important; }
-.imk-calc__stepper output { text-align: center; font-size: 15px; font-weight: 600; }
-.imk-calc__county { width: 100%; height: 50px; padding: 0 44px 0 16px !important; border-radius: 14px !important; border: 1px solid #E5DED3 !important; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none'%3E%3Cpath d='m5 7.5 5 5 5-5' stroke='%230F0F0F' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center !important; -webkit-appearance: none; appearance: none; font: 500 15px Montserrat, sans-serif; color: #0F0F0F; }
-.imk-calc__cta { display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 999px; background: #D7B285; color: #0F0F0F !important; font-size: 16px; font-weight: 600; text-decoration: none !important; transition: background .2s; }
-.imk-calc__cta:hover { background: #CBA475; }
-.imk-calc__note { margin: -4px 0 0; font-size: 12px; line-height: 1.5; color: #8A8174; text-align: center; }
-@media (max-width: 767px) {
-  .imk-calc__head { margin-bottom: 16px; }
-  .imk-calc__sub { display: none; }
-  .imk-calc__card { padding: 14px; gap: 14px; border-radius: 20px; }
-  .imk-calc__result { padding: 14px 16px; }
-  .imk-calc__sizes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .imk-calc__size { grid-template-columns: auto auto; justify-content: center; align-items: baseline; gap: 6px; padding: 12px 4px !important; }
-}
+/* ---------- Cost calculator: the original design, components/calculator/calculator.css ---------- */
 
 /* Interior section: one photo */
 .imk-int__media { padding: 0 !important; }
 .imk-int__img--main { aspect-ratio: 5 / 4 !important; }
-
-/* Calculator on desktop: same pieces, side by side — choices left, price + button right */
-@media (min-width: 900px) {
-  .imk-calc { max-width: 1040px; }
-  .imk-calc__card {
-    grid-template-columns: minmax(0, 1fr) 380px; grid-template-areas: "size result" "county result" "county cta" "note note";
-    column-gap: 32px; row-gap: 20px; padding: 28px;
-  }
-  .imk-calc__result { grid-area: result; align-content: center; padding: 28px; }
-  .imk-calc__card > .imk-calc__field:not(label) { grid-area: size; }
-  .imk-calc__card > label.imk-calc__field { grid-area: county; align-self: start; }
-  .imk-calc__cta { grid-area: cta; }
-  .imk-calc__note { grid-area: note; margin: 0; }
-  .imk-calc__range { font-size: 44px; }
-}
 
 /* Menu: top bar lines up with the site header (same logo size/spot, close where the menu button is) */
 .imk-menu__top { padding: 4px 20px !important; min-height: 54px; border-bottom: 1px solid #F0EBE3; }
@@ -931,11 +881,11 @@ main[data-wp-base] { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { .imk-motion .imk-rv { opacity: 1 !important; transform: none !important; } .imk-hero-in .slide, .imk-hero-in h1 .imk-w > span { animation: none !important; } }
 
 /* ---------- One eyebrow style everywhere (the site's tan pill) ---------- */
-.imk-eyebrow, .imk-calc__eyebrow, .imk-contact__eyebrow, .imk-ev__eyebrow, .imk-faq__eyebrow, .imk-int__eyebrow, .imk-intro__eyebrow, .imk-oh__eyebrow, .imk-rev__eyebrow {
+.imk-eyebrow, .imk-contact__eyebrow, .imk-ev__eyebrow, .imk-faq__eyebrow, .imk-int__eyebrow, .imk-intro__eyebrow, .imk-oh__eyebrow, .imk-rev__eyebrow {
   display: inline-flex !important; align-items: center; gap: 0 !important; width: auto; margin: 0 0 18px !important; padding: 4px 12px !important; border-radius: 60px !important;
   background: #D7B285 !important; color: #5A4B38 !important; font-family: Montserrat, sans-serif !important; font-size: 12px !important; font-weight: 600 !important; line-height: 1.6 !important; letter-spacing: .05em !important; text-transform: uppercase !important;
 }
-.imk-calc__eyebrow > span, .imk-contact__eyebrow > span, .imk-ev__eyebrow > span, .imk-faq__eyebrow > span, .imk-int__eyebrow > span, .imk-intro__eyebrow > span, .imk-oh__eyebrow > span, .imk-rev__eyebrow > span, .imk-intro__eyebrow::before { display: none !important; }
+.imk-contact__eyebrow > span, .imk-ev__eyebrow > span, .imk-faq__eyebrow > span, .imk-int__eyebrow > span, .imk-intro__eyebrow > span, .imk-oh__eyebrow > span, .imk-rev__eyebrow > span, .imk-intro__eyebrow::before { display: none !important; }
 [data-id="2db5a60"] .elementor-heading-title { padding: 4px 12px; border-radius: 60px; background: #D7B285; color: #5A4B38 !important; font-size: 12px !important; letter-spacing: .05em; }
 [data-id="2db5a60"] .elementor-heading-title::before { display: none !important; }
 
@@ -1662,9 +1612,6 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
 .imk-city-options li { display: flex; flex-direction: column; }
 .imk-city-options li p { flex: 1; margin-bottom: 18px; }
 .imk-city-options .imk-svc__link { align-self: flex-start; }
-.imk-city-cost .imk-svc__head { max-width: 760px; margin-left: auto; margin-right: auto; }
-.imk-city-calc { max-width: 1100px; margin: 0 auto; }
-.imk-city-calc .imk-calc { margin: 0; }
 .imk-city-trio { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: 12px; }
 .imk-city-trio img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; }
 .imk-city-trio .imk-city-trio__main { grid-column: 1 / -1; aspect-ratio: 16 / 9; border-radius: 24px; }

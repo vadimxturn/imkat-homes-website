@@ -1,10 +1,9 @@
-/* Cost, comparison and matching homes on the model and project pages (lib/buyerPages.js); the rest is .imk-svc and .imk-calc in custom.css */
+/* Cost, comparison and matching homes on the model and project pages (lib/buyerPages.js); the rest is .imk-svc in custom.css and the calculator's own stylesheet */
 .imk-buy { width: 100%; color: #0F0F0F; font-family: Montserrat, sans-serif; }
 .imk-buy__head { max-width: 780px; margin: 0 0 36px; }
 .imk-buy .imk-svc__title { color: #0F0F0F; }
 .imk-buy .imk-svc__text { margin: 0; color: #555; font-size: 16px; line-height: 1.65; }
 .imk-buy__note { margin: 16px 0 0; color: #6B6B6B; font-size: 13px; line-height: 1.6; }
-.imk-buy .imk-calc { margin: 0; }
 .imk-buy a:focus-visible { outline: 2px solid #0F0F0F; outline-offset: 4px; }
 
 .imk-buy-table table { width: 100%; margin: 0; border-collapse: collapse; border: 0; font-size: 15px; }
