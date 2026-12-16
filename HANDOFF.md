@@ -227,7 +227,9 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 - For each place: what our page says now (`content/extra/city-details.json`, `content/extra/cities.json`,
   `content/cities/cities.json`), what the source says, suggested new text.
 
-## Session F: bring every page back to the live design (new Claude Code session, assigned 2026-12-16)
+## LOCKED: session F, bringing every page back to the live design (assigned 2026-12-16; started by the owner's main session, the new Claude Code session continues it)
+
+> **WARNING: other sessions, do not edit the files of an F task that is "In progress".** Today: F0 and F1, so `tools/build_all.sh`, `content/wp/html/home.html`, the office home pages and the home sections in `content/overrides/`.
 
 > **Goal: every page looks and reads like the same page on https://imkatconstruction.com**, at 375px and 1280px.
 > Keep the Next.js/TypeScript work (templates, components, typed data); change what they DRAW back to the live
@@ -249,8 +251,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 | # | Task | Pages | Status |
 |---|------|-------|--------|
-| F0 | **Stop the redesigns coming back.** `tools/build_all.sh` re-runs scripts that rewrite the captured pages with the redesigned sections (`remove_sections.py`, `clean_event.py`, `clean_faq.py`, `clean_areas.py`, `apply_custom_pages.py`, `build_cities.py` and others). Find which ones redesign (not just fix links or counts), take them out of `build_all.sh` with a comment why, and agree it with session A on this board first (the tools are theirs) | tools | Open |
-| F1 | **Home pages**: main `/` and the five office homes (`/sacramento/`, `/san-jose/`, `/reno/`, `/bay-area/`, `/walnut-creek/`). Bring back: the original intro/hero, "Join Our Open House", "Explore Our Interior Design Packages", the "Explore Our ADU Models" floor-plan section (removed in c5dc836), the original finance, Areas We Serve, reviews and FAQ sections. Commits to undo, for reference: 09c75df, 48fe7e6, c5dc836, 4e30f1e, 6143eb6, 50de2fe, a4de9d0, 4764e4b, 8d3d1c7 | 6 | Open |
+| F0 | **Stop the redesigns coming back.** `tools/build_all.sh` re-runs scripts that rewrite the captured pages with the redesigned sections (`remove_sections.py`, `clean_event.py`, `clean_faq.py`, `clean_areas.py`, `apply_custom_pages.py`, `build_cities.py` and others). Find which ones redesign (not just fix links or counts), take them out of `build_all.sh` with a comment why, and agree it with session A on this board first (the tools are theirs) | tools | In progress |
+| F1 | **Home pages**: main `/` and the five office homes (`/sacramento/`, `/san-jose/`, `/reno/`, `/bay-area/`, `/walnut-creek/`). Bring back: the original intro/hero, "Join Our Open House", "Explore Our Interior Design Packages", the "Explore Our ADU Models" floor-plan section (removed in c5dc836), the original finance, Areas We Serve, reviews and FAQ sections. Commits to undo, for reference: 09c75df, 48fe7e6, c5dc836, 4e30f1e, 6143eb6, 50de2fe, a4de9d0, 4764e4b, 8d3d1c7 | 6 | In progress |
 | F2 | **Office site pages** (Bay Area, San Jose, Walnut Creek, Sacramento copies): the same sections as F1 where they repeat them; most are fixed by F1 | ~56 | Open |
 | F3 | **City pages** (`/cities/*`, `/reno/cities/*`): today `CityTemplate.tsx` draws a new design. Make the components draw the original city page layout (see a first capture, e.g. `git log --diff-filter=A -- content/wp/html/cities-*`). The 11 new cities and the Reno cities have no live page: give them the same original layout with their own data | 106 (+ new ones) | Open |
 | F4 | **Event pages** (`/events/*`, `/reno/events/*`): bring back the live layout with date, times, address and the "RSVP Now: Limited Spots Available!" block (`EventTemplate.tsx`, `tools/clean_event.py`) | 50 | Open |
