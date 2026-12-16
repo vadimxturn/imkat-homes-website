@@ -6,6 +6,7 @@ import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
 import { attr, byDataId, inner, plain } from '@/lib/html/elements';
 import { pagePath } from '@/lib/data/validate';
+import { readGallery, readSlider } from '@/lib/data/photos';
 import { fixProjectCopy } from '@/lib/buyerPages';
 import { nevadaText } from '@/lib/text/nevada';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
@@ -70,9 +71,8 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
     rootClass,
     title: fix(plain(title)),
     photoCount: Number(count),
-    coverGalleryHtml: inner(cover).trim(),
-    coverGallerySettings: attr(cover, 'data-settings') ?? '',
-    sliderHtml: inner(slider).trim(),
+    cover: readGallery(cover, PART.coverGallery, `${p} cover`),
+    slider: readSlider(inner(slider).trim(), `${p} slider`),
     modelCardHtml: modelCard.trim(),
     facts,
     details: fix(plain(inner(details))),
@@ -81,7 +81,7 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
       title: fixText(textOf(byDataId(html, PART.highlightTitle))),
       text: fixText(textOf(byDataId(html, PART.highlightText))),
       videoHtml: video,
-      galleryHtml: gallery,
+      gallery: readGallery(gallery, PART.gallery, `${p} gallery`),
     },
     relatedHtml: inner(related).trim(),
     reviewsHtml: site === 'reno' ? byDataId(html, PART.renoReviews) : undefined,

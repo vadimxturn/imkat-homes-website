@@ -1,5 +1,6 @@
 // One finished project's page content, the same shape for the main site and for /reno/ (types/content.ts for records).
 import type { PagePath, SiteId } from './content';
+import type { Gallery, SizedPhoto } from './photo';
 
 /** The facts of the overview grid, in their order on the page */
 export const PROJECT_FACTS = ['location', 'area', 'bedrooms', 'year', 'style', 'bathrooms'] as const;
@@ -13,12 +14,9 @@ export interface Project {
   title: string;
   /** "VIEW ALL 12 PHOTOS" */
   photoCount: number;
-  /** WordPress's photo galleries, kept as they were captured: the cover grid (computers), the slider (phones) and the
-   *  gallery under the video. Each is the inside of its Elementor widget. */
-  coverGalleryHtml: string;
-  sliderHtml: string;
-  /** The Elementor settings of the cover grid and the lower gallery (columns, lightbox) */
-  coverGallerySettings: string;
+  /** The photo grid at the top on computers (four photos), and the slider that replaces it on phones */
+  cover: Gallery;
+  slider: { slides: SizedPhoto[]; thumbs: SizedPhoto[] };
   /** The card of the model plan this home was built from, when the page has one */
   modelCardHtml: string;
   /** Text of each fact; a fact the page does not give is left out */
@@ -32,7 +30,8 @@ export interface Project {
     text?: string;
     /** The video widget as captured (its settings hold the YouTube address and the cover photo) */
     videoHtml?: string;
-    galleryHtml: string;
+    /** "View all photos" leads here */
+    gallery: Gallery;
   };
   /** Reno pages: the related cards as WordPress drew them (the main site chooses them from data) */
   relatedHtml: string;
