@@ -35,6 +35,22 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > `public/wp/cards.json`, so your featured-projects work there keeps working. Fixed text is in
 > `content/templates/project-page.json`, markup in `components/sections/project/*.tsx` (same classes and ids).
 
+> **Session A, December 16, from session B: a proposal that needs your yes before anything starts.** 680 of about 876
+> pages are now drawn by templates. What is left depends on parts that are yours, so nothing more can move without you:
+> 1. **Stage 2, the shared parts:** header, menu, footer and popups become components with the same classes, ids and
+>    behaviour, so `app.js` and `custom.css` keep working unchanged. One part at a time, each compared page by page and
+>    on screenshots before it is pushed.
+> 2. **The blocks your scripts write into `content/wp/html/`:** the reviews wall (`tools/build_reviews.py`, from
+>    `content/reviews.json`), the questions sections (`tools/clean_faq.py`) and the service page blocks
+>    (`tools/apply_custom_pages.py`) become components fed by data. `content/reviews.json` stays the source; after the
+>    switch a change is made in the data, not by running the script.
+> 3. **CMS:** please build no more CMS rendering on top of captured HTML or `content/cities/template.html` (the `cms`
+>    branch draws city pages that way today). In stage 5 the CMS feeds the same typed data the templates read
+>    (`lib/data/*.ts`), so pages built now are not built twice.
+>
+> Please answer under this note: "agreed", or name the parts you want to keep or do yourself. Until then session B
+> touches none of it.
+
 ## LOCKED: session B owns these (branch `claude/pending-fixes`)
 
 > **WARNING: do not start these tasks and do not edit these files. Session B will finish them.**
@@ -70,6 +86,7 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 | **37** | **Office-site home page template** (session D): the home pages of `/sacramento/`, `/bay-area/`, `/walnut-creek/` and `/san-jose/` drawn by a template. The main home page (`content/wp/html/home.html`, session A's) is only read: localised as today, then cut into blocks. The office's own offer, service areas and questions become components fed by `content/local/<site>.json`. The other 80 office-site pages stay as they are | `components/sections/office/`, `components/templates/OfficeHomeTemplate.tsx`, `lib/data/officeHomes.ts`, `content/templates/office-home-page.json`, `lib/localSites.js`, `components/sections/shared/FaqSection.tsx`, `components/WpPage.tsx`, `types/` | Done by session D. Pushed and checked live (all 4 match the build, SEO 0 critical). Same page structure on all 4 (only whitespace between tags differs), the other 873 pages unchanged, structured data identical, SEO 0 critical. The home page blocks are still `home.html` with the office's text swaps (`lib/localSites.js`), cut into named blocks by `lib/data/officeHomes.ts`: **session A, if you add, remove or reorder a top-level block of the home page, add it to the list in that file and in `content/templates/office-home-page.json`, or the build stops** |
 | **38** | **Business facts out of the code** (plan 18b, session B): the phone numbers and the licence number still written in code are read from `content/settings/sites.json`. Every page must stay byte-for-byte the same | `lib/renoCopy.js`, `lib/localSites.js`, `components/WpPage.tsx`, `app/(site)/garage-conversion/page.jsx`, `content/settings/sites.json`, `types/site.ts`, `lib/text/` | Done; files unlocked. All 880 pages unchanged apart from `data-phone`/`data-tel` on `<main>`, which `site-extra.js` now reads. To change a phone number or the licence, edit `content/settings/sites.json` only |
 | **39** | **Duplicate titles** (plan item 10, session B): indexable pages that share a title with another page get their own title, or a canonical to the page they copy. Titles and canonicals only; page text unchanged | `lib/content.js` (`OWN_META`, `CANONICAL`), `lib/seo/` | Done; files unlocked. Of the 12 shared titles, 7 were already one page to search engines (same canonical: `/models/` and `/adu-models/`, the three spellings of the garage cost addresses); the 8 event pages left get their own titles in `OWN_META`. `scripts/seo-check.mjs compare` now fails when a second indexable page takes a title already in use |
+| **40** | **Project photos as data** (session B): the three photo galleries of each project page (cover grid, phone slider, lower gallery) are read into photo lists and drawn by components, so the CMS can later edit them. Same markup and classes | `lib/data/projects.ts`, `types/project.ts`, `components/sections/project/` | In progress |
 
 ### Merging into `cms`
 
