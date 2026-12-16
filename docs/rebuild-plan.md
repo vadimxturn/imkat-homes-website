@@ -162,7 +162,7 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 10. ☑ Shared titles: 8 event pages (main and Reno copies of the same event, two 500 sq ft open houses) get their own titles; the other shared titles already had one canonical. The SEO check now stops a push when a new shared title appears
 11. ☐ Stage 2 proposal to session A: which parts of `app.js` and `custom.css` move into components, in what order
 12. ☐ Stage 2: page shell (`<html>`, head, fonts, scripts) as a typed layout component
-13. ☐ Stage 2: footer component (same HTML and classes)
+13. ✅ Stage 2: footer from data (same HTML and classes): `types/footer.ts`, read and checked by `lib/data/footer.ts`, drawn by `lib/render/footer.ts`, for the main, Reno and office-site footers
 14. ☐ Stage 2: header and menu component, mobile menu without jQuery
 15. ☐ Stage 2: estimate popup and brochure popup as components, form logic in TypeScript
 16. ☐ Stage 2: lead form API typed and tested with a local receiver (never on the live site)
