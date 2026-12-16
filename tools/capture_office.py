@@ -82,7 +82,11 @@ def main():
     paths = sys.argv[2:] or list(json.loads((ROOT / f'content/local/{site}.json').read_text())['pages'])
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
     for p in paths:
-        index[p] = capture(site, p)
+        try:
+            index[p] = capture(site, p)
+        except ValueError:  # an archive or theme template (e.g. the city list): no "wp-page" body to copy
+            print(p, 'SKIPPED: not an Elementor page on live (archive/template), copy it another way')
+            continue
         print(p, '->', index[p]['file'], index[p]['css'])
     INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=1) + '\n')
     # the agreed ADU count ("250+", owner 2026-12-13) on the copied pages too
