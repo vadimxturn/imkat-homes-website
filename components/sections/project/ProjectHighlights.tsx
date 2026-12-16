@@ -2,6 +2,7 @@
 import { Container, Heading, Widget } from '@/components/elementor/Elementor';
 import CapturedHtml from '@/components/ui/CapturedHtml';
 import { galleryInner } from '@/lib/render/gallery';
+import { videoWidget } from '@/lib/render/projectParts';
 
 // the gallery's Elementor id: "view all photos" leads to it (#project-gallery)
 const GALLERY_ID = '8cf8557';
@@ -25,7 +26,7 @@ export default function ProjectHighlights({ section, ctx }: ProjectSectionProps<
           {highlights.text}
         </Widget>
       )}
-      {highlights.videoHtml && <CapturedHtml html={ctx.polish(highlights.videoHtml)} name={`video of ${ctx.project.path}`} />}
+      {highlights.video && <CapturedHtml html={ctx.polish(videoWidget(highlights.video))} name={`video of ${ctx.project.path}`} />}
       <Widget id={GALLERY_ID} type="gallery" settings={highlights.gallery.settings} domId="project-gallery" html={ctx.polish(galleryInner(highlights.gallery, GALLERY_ID))} />
     </Container>
   );

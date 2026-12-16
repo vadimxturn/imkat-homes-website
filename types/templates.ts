@@ -222,6 +222,8 @@ export interface ProjectOverviewSection {
   type: 'projectOverview';
   eyebrow: TemplateText;
   overviewTitle: TemplateText;
+  /** Heading of the plan card ("ADU model behind this build") */
+  planLabel: TemplateText;
   detailsTitle: TemplateText;
   /** Label of each fact, in the page's order */
   factLabels: Record<'location' | 'area' | 'bedrooms' | 'year' | 'style' | 'bathrooms', string>;

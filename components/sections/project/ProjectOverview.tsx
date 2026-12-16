@@ -1,6 +1,7 @@
 // Title, the plan it was built from, the facts grid, the details, and the "ready to build" box
 import { ButtonLink, Container, Heading, IconListItem, Widget } from '@/components/elementor/Elementor';
 import { FACT_ICONS } from './icons';
+import { planCardHtml } from '@/lib/render/projectParts';
 import type { ProjectSectionProps } from './context';
 import type { ProjectOverviewSection } from '@/types/templates';
 import type { ProjectFact } from '@/types/project';
@@ -28,7 +29,7 @@ export default function ProjectOverview({ section, ctx }: ProjectSectionProps<Pr
         <Heading id="3b77106" level="h1" type="theme-post-title" after={['elementor-page-title', 'elementor-widget-heading']}>
           {project.title}
         </Heading>
-        <Widget id="f4dd283" type="shortcode" html={`<div class="elementor-shortcode">${ctx.polish(project.modelCardHtml)}</div>`} />
+        <Widget id="f4dd283" type="shortcode" html={`<div class="elementor-shortcode">${project.planCard ? ctx.polish(planCardHtml(project.planCard, t(section.planLabel))) : ''}</div>`} />
         <Widget id="6c941c7" type="text-editor" extra={['project_overview']}>
           <p>{t(section.overviewTitle)}</p>
         </Widget>

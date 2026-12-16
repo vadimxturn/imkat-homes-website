@@ -7,7 +7,7 @@ import type { ProjectSection, ProjectSectionType } from '@/types/templates';
 const REQUIRED: Record<ProjectSectionType, string[]> = {
   projectHeader: ['list.label', 'list.href'],
   projectPhotos: ['countLabel'],
-  projectOverview: ['eyebrow', 'overviewTitle', 'detailsTitle', 'factLabels.location', 'factLabels.area', 'factLabels.bedrooms', 'factLabels.year', 'factLabels.style', 'factLabels.bathrooms', 'box.title', 'box.text', 'box.primary.label', 'box.primary.href', 'box.secondary.label', 'box.secondary.href', 'box.tour'],
+  projectOverview: ['eyebrow', 'overviewTitle', 'planLabel', 'detailsTitle', 'factLabels.location', 'factLabels.area', 'factLabels.bedrooms', 'factLabels.year', 'factLabels.style', 'factLabels.bathrooms', 'box.title', 'box.text', 'box.primary.label', 'box.primary.href', 'box.secondary.label', 'box.secondary.href', 'box.tour'],
   projectHighlights: ['eyebrow'],
   buildLike: ['eyebrow', 'title', 'quote.label', 'quote.href', 'plans.label', 'plans.href', 'planLink', 'note'],
   projectReviews: [],

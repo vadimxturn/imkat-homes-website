@@ -24,8 +24,9 @@ export interface Gallery {
 /** A photo drawn as an <img> with its smaller copies */
 export interface SizedPhoto {
   src: string;
-  width: number;
-  height: number;
+  /** Left out where the page gives no size (the photo's own size is used) */
+  width?: number;
+  height?: number;
   alt: string;
   /** The copies of the file and when each is used */
   srcset?: string;

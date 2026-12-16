@@ -2,6 +2,24 @@
 import type { PagePath, SiteId } from './content';
 import type { Gallery, SizedPhoto } from './photo';
 
+/** The video tour: a YouTube video that plays in place, behind a cover photo */
+export interface ProjectVideo {
+  youtubeUrl: string;
+  /** WordPress media id and file of the cover photo; without one the player shows YouTube's own picture */
+  cover?: { id: number; src: string };
+}
+
+/** "ADU model behind this build": the plan's card, linking to its page */
+export interface PlanCard {
+  href: string;
+  name: string;
+  photo: SizedPhoto;
+  /** As shown: "462 sq", "1 Bedroom", "1 Bathroom" */
+  area: string;
+  bedrooms: string;
+  bathrooms: string;
+}
+
 /** The facts of the overview grid, in their order on the page */
 export const PROJECT_FACTS = ['location', 'area', 'bedrooms', 'year', 'style', 'bathrooms'] as const;
 export type ProjectFact = (typeof PROJECT_FACTS)[number];
@@ -17,8 +35,8 @@ export interface Project {
   /** The photo grid at the top on computers (four photos), and the slider that replaces it on phones */
   cover: Gallery;
   slider: { slides: SizedPhoto[]; thumbs: SizedPhoto[] };
-  /** The card of the model plan this home was built from, when the page has one */
-  modelCardHtml: string;
+  /** The plan this home was built from, when the page names one */
+  planCard?: PlanCard;
   /** Text of each fact; a fact the page does not give is left out */
   facts: Partial<Record<ProjectFact, string>>;
   /** "Project details": plain text */
@@ -28,8 +46,7 @@ export interface Project {
   highlights: {
     title?: string;
     text?: string;
-    /** The video widget as captured (its settings hold the YouTube address and the cover photo) */
-    videoHtml?: string;
+    video?: ProjectVideo;
     /** "View all photos" leads here */
     gallery: Gallery;
   };

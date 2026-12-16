@@ -34,12 +34,12 @@ function img(photo: SizedPhoto, size: 'large' | 'full'): string {
     `class="attachment-${size} size-${size}"`,
     'decoding="async"',
     photo.loading === 'eager' ? 'fetchpriority="high"' : '',
-    `height="${photo.height}"`,
+    photo.height !== undefined ? `height="${photo.height}"` : '',
     photo.loading ? `loading="${photo.loading}"` : '',
     photo.sizes !== undefined ? `sizes="${esc(photo.sizes)}"` : '',
     `src="${esc(photo.src)}"`,
     photo.srcset !== undefined ? `srcset="${esc(photo.srcset)}"` : '',
-    `width="${photo.width}"`,
+    photo.width !== undefined ? `width="${photo.width}"` : '',
   ];
   return `<img ${attrs.filter(Boolean).join(' ')}/>`;
 }

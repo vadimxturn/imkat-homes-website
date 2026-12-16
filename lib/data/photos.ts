@@ -2,23 +2,13 @@
 // building the markup again from what it read (lib/render/gallery.ts): if one character differs, the build stops,
 // so no photo, size or lightbox setting can be lost on the way from captured HTML to data.
 import { attr } from '@/lib/html/elements';
+import { sameMarkup } from '@/lib/html/sameMarkup';
 import { galleryInner, sliderInner } from '@/lib/render/gallery';
 import type { Gallery, GalleryPhoto, SizedPhoto } from '@/types/photo';
 
 const ENTITY: Record<string, string> = { amp: '&', quot: '"', '#39': "'", lt: '<', gt: '>' };
 const decode = (s: string) => s.replace(/&(amp|quot|#39|lt|gt);/g, (_, e: string) => ENTITY[e]!);
 const num = (s: string | undefined) => (s !== undefined && /^\d+$/.test(s) ? Number(s) : NaN);
-
-// Comments and the spacing between tags do not change the page (Reno pages were captured indented, with comments)
-const markup = (html: string) => html.replace(/<!--[\s\S]*?-->/g, '').replace(/>\s+</g, '><').replace(/\s+/g, ' ').trim();
-
-function same(builtHtml: string, capturedHtml: string, where: string): void {
-  const [built, captured] = [markup(builtHtml), markup(capturedHtml)];
-  if (built === captured) return;
-  let i = 0;
-  while (built[i] === captured[i]) i++;
-  throw new Error(`${where}: the photo data does not draw the captured markup again (first difference at ${i}: "${captured.slice(i, i + 80)}" vs "${built.slice(i, i + 80)}")`);
-}
 
 /** An Elementor gallery widget (as captured: the whole element) as data; `slideshow` is the widget's id */
 export function readGallery(widget: string, slideshow: string, where: string): Gallery {
@@ -40,7 +30,7 @@ export function readGallery(widget: string, slideshow: string, where: string): G
     });
   }
   const gallery = { settings: decode(settings), photos };
-  same(galleryInner(gallery, slideshow), inner, where);
+  sameMarkup(galleryInner(gallery, slideshow), inner, where);
   return gallery;
 }
 
@@ -67,6 +57,6 @@ function readImages(html: string, cls: string): SizedPhoto[] {
 export function readSlider(inner: string, where: string): { slides: SizedPhoto[]; thumbs: SizedPhoto[] } {
   const slides = readImages(inner, 'slide');
   const thumbs = readImages(inner, 'thumb');
-  same(sliderInner(slides, thumbs), inner.trim(), where);
+  sameMarkup(sliderInner(slides, thumbs), inner.trim(), where);
   return { slides, thumbs };
 }

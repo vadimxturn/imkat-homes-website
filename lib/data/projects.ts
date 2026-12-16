@@ -7,10 +7,12 @@ import renoPages from '@/content/wp/pages-reno.json';
 import { attr, byDataId, inner, plain } from '@/lib/html/elements';
 import { pagePath } from '@/lib/data/validate';
 import { readGallery, readSlider } from '@/lib/data/photos';
+import { sameMarkup } from '@/lib/html/sameMarkup';
+import { planCardHtml, videoWidget } from '@/lib/render/projectParts';
 import { fixProjectCopy } from '@/lib/buyerPages';
 import { nevadaText } from '@/lib/text/nevada';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
-import type { Project, ProjectFact } from '@/types/project';
+import type { PlanCard, Project, ProjectFact, ProjectVideo } from '@/types/project';
 
 // Elementor ids of the parts of the project layout (WordPress template 7233)
 const PART = {
@@ -73,19 +75,48 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
     photoCount: Number(count),
     cover: readGallery(cover, PART.coverGallery, `${p} cover`),
     slider: readSlider(inner(slider).trim(), `${p} slider`),
-    modelCardHtml: modelCard.trim(),
+    planCard: readPlanCard(modelCard, `${p} plan card`),
     facts,
     details: fix(plain(inner(details))),
     tourHref: tour.match(/<a\b[^>]*\bhref="([^"]+)"/)?.[1],
     highlights: {
       title: fixText(textOf(byDataId(html, PART.highlightTitle))),
       text: fixText(textOf(byDataId(html, PART.highlightText))),
-      videoHtml: video,
+      video: video ? readVideo(video, `${p} video`) : undefined,
       gallery: readGallery(gallery, PART.gallery, `${p} gallery`),
     },
     relatedHtml: inner(related).trim(),
     reviewsHtml: site === 'reno' ? byDataId(html, PART.renoReviews) : undefined,
   };
+}
+
+// The video widget's settings hold the YouTube address and the cover photo
+function readVideo(widget: string, where: string): ProjectVideo {
+  const settings = JSON.parse(attr(widget, 'data-settings') ?? '{}') as { youtube_url?: string; image_overlay?: { id?: number | ''; url?: string } };
+  const { youtube_url: youtubeUrl, image_overlay: cover } = settings;
+  if (!youtubeUrl) throw new Error(`${where}: video without its YouTube address`);
+  const video: ProjectVideo = { youtubeUrl, ...(typeof cover?.id === 'number' && cover.url && { cover: { id: cover.id, src: cover.url } }) };
+  sameMarkup(videoWidget(video), widget, where);
+  return video;
+}
+
+// The plan card, checked against the captured one with the heading it had there
+function readPlanCard(html: string, where: string): PlanCard | undefined {
+  if (!html.trim()) return undefined;
+  const text = (re: RegExp) => plain(html.match(re)?.[1] ?? '');
+  const facts = [...html.matchAll(/<span>\s*<svg[\s\S]*?<\/svg>([\s\S]*?)<\/span>/g)].map((m) => plain(m[1] ?? ''));
+  const img = html.match(/<div class="adu-image">\s*(<img\b[^>]*>)/)?.[1] ?? '';
+  const loading = attr(img, 'loading');
+  const card: PlanCard = {
+    href: attr(html.match(/<a\b[^>]*>/)?.[0] ?? '', 'href') ?? '',
+    name: text(/<h3>([\s\S]*?)<\/h3>/),
+    photo: { src: attr(img, 'src') ?? '', alt: plain(attr(img, 'alt') ?? ''), ...(loading === 'lazy' && { loading }) },
+    area: facts[0] ?? '',
+    bedrooms: facts[1] ?? '',
+    bathrooms: facts[2] ?? '',
+  };
+  sameMarkup(planCardHtml(card, text(/<div class="adu-project-model-header">([\s\S]*?)<\/div>/)), html, where);
+  return card;
 }
 
 let cache: Map<PagePath, Project & { sourceId: string }> | undefined;
