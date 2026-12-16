@@ -171,11 +171,15 @@ export function readHeader(raw: string, where: string): Header {
   return header;
 }
 
-/** A captured shell with each header layout in it drawn from its data */
-export function drawnHeaders<S extends { parts: Record<string, string> }>(shell: S, where: string): S {
+function withHome(h: Header, home?: string): Header {
+  return home ? { ...h, bar: { ...h.bar, logo: { ...h.bar.logo, href: home } } } : h;
+}
+
+/** A captured shell with each header layout in it drawn from its data; `home` replaces the logo's link */
+export function drawnHeaders<S extends { parts: Record<string, string> }>(shell: S, where: string, home?: string): S {
   const parts = Object.fromEntries(
     Object.entries(shell.parts).map(([key, html]) =>
-      html.includes('elementor-location-header') ? [key, headerHtml(readHeader(html, `${where} ${key}`))] : [key, html],
+      html.includes('elementor-location-header') ? [key, headerHtml(withHome(readHeader(html, `${where} ${key}`), home))] : [key, html],
     ),
   );
   return { ...shell, parts };

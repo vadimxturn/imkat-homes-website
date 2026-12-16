@@ -11,13 +11,15 @@ export default function ModelStyles({ ctx }: ModelSectionProps<ModelStylesSectio
       <Shortcode id="8ecad26">
         <div className="model-style-slider">
           <div className="active-style-name">{styles[0]!.name}</div>
-          <div className="style-tabs">
-            {styles.map((style, i) => (
-              <button className={i === 0 ? 'style-tab active' : 'style-tab'} data-slide={i} key={style.name}>
-                {style.name}
-              </button>
-            ))}
-          </div>
+          {styles.length > 1 && ( // a plan with a render in one style only gets no buttons
+            <div className="style-tabs">
+              {styles.map((style, i) => (
+                <button className={i === 0 ? 'style-tab active' : 'style-tab'} data-slide={i} key={style.name}>
+                  {style.name}
+                </button>
+              ))}
+            </div>
+          )}
           <div className="slick-style-slider">
             {styles.map((style) => (
               <div className="slide-item" key={style.name}>
