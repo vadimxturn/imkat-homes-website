@@ -1,10 +1,17 @@
 // Reading captured WordPress HTML: whole elements found by their Elementor id or by an opening tag, with nested
 // elements of the same kind counted, so the right closing tag is found.
 
-/** The element that starts at `start` (an index of "<tag"), up to and including its own closing tag */
+const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
+
+/** The element that starts at `start` (an index of "<tag"), up to and including its own closing tag (or the tag
+ *  alone, for an element that has none, such as <input>) */
 export function elementAt(html: string, start: number): string | undefined {
   const tag = html.slice(start + 1).match(/^[a-z][a-z0-9]*/i)?.[0];
   if (!tag) return undefined;
+  if (VOID.has(tag.toLowerCase())) {
+    const end = html.indexOf('>', start);
+    return end < 0 ? undefined : html.slice(start, end + 1);
+  }
   const re = new RegExp(`<(/?)${tag}\\b[^>]*>`, 'gi');
   re.lastIndex = start;
   let depth = 0;

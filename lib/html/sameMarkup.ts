@@ -8,7 +8,12 @@ function tag(open: string): string {
   const m = open.match(/^<([a-zA-Z][\w-]*)([\s\S]*?)\/?>$/);
   if (!m) return open;
   const attrs = [...m[2]!.matchAll(/([^\s=/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'))?/g)]
-    .map(([, name, dq, sq]) => (dq ?? sq) === undefined ? name! : `${name}="${value((dq ?? sq)!)}"`)
+    .map(([, name, dq, sq]) => {
+      const v = dq ?? sq;
+      if (v === undefined) return name!;
+      // a class list's spacing does not matter
+      return `${name}="${value(name === 'class' ? v.trim().split(/\s+/).join(' ') : v)}"`;
+    })
     .sort();
   return `<${m[1]}${attrs.map((a) => ` ${a}`).join('')}>`;
 }
@@ -19,6 +24,9 @@ const markup = (html: string) =>
     .replace(/\s*(<[^>]+>)\s*/g, (_, t: string) => (t.startsWith('</') ? t : tag(t)))
     .replace(/\s+/g, ' ')
     .trim();
+
+/** Whether `built` is the captured markup, in the sense above */
+export const isSameMarkup = (builtHtml: string, capturedHtml: string) => markup(builtHtml) === markup(capturedHtml);
 
 /** Stops the build, naming `where` and the first difference, when `built` is not the captured markup */
 export function sameMarkup(builtHtml: string, capturedHtml: string, where: string): void {

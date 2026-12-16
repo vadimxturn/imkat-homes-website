@@ -1,9 +1,11 @@
 // The popups as data, read from the captured popups in content/wp/shell*.json (still edited by session A's tools) and
-// drawn again; the build stops if a popup is something its data cannot describe. Popups not yet converted (the forms)
-// pass through unchanged.
+// drawn again; the build stops if a popup is something its data cannot describe: the phone menu (types/header.ts) and
+// the Elementor popups with their forms (types/elementor.ts, types/form.ts).
 import { attr, decode, elementAt, inner, plain } from '@/lib/html/elements';
 import { sameMarkup } from '@/lib/html/sameMarkup';
 import { phoneMenuHtml } from '@/lib/render/phoneMenu';
+import { popupHtml } from '@/lib/render/elementor';
+import { readPopup } from '@/lib/data/elementor';
 import type { PhoneMenu } from '@/types/header';
 
 const SVG = /<svg\b[\s\S]*?<\/svg>/;
@@ -60,7 +62,9 @@ export function readPhoneMenu(raw: string, where: string): PhoneMenu {
 export function drawnPopups<S extends { popups: Record<string, string> }>(shell: S, where: string): S {
   const popups = Object.fromEntries(
     Object.entries(shell.popups).map(([key, html]) =>
-      html.includes('class="imk-menu"') ? [key, phoneMenuHtml(readPhoneMenu(html, `${where} popup ${key}`))] : [key, html],
+      html.includes('class="imk-menu"')
+        ? [key, phoneMenuHtml(readPhoneMenu(html, `${where} popup ${key}`))]
+        : [key, popupHtml(readPopup(html, `${where} popup ${key}`))],
     ),
   );
   return { ...shell, popups };

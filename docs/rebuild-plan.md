@@ -163,8 +163,8 @@ Session B works through this list top to bottom. ✅ done, ⏳ in progress, ☐ 
 11. ☐ Stage 2 proposal to session A: which parts of `app.js` and `custom.css` move into components, in what order
 12. ☐ Stage 2: page shell (`<html>`, head, fonts, scripts) as a typed layout component
 13. ✅ Stage 2: footer from data (same HTML and classes): `types/footer.ts`, read and checked by `lib/data/footer.ts`, drawn by `lib/render/footer.ts`, for the main, Reno and office-site footers
-14. ✅ Stage 2: header and mega menus from data (`types/header.ts`, `lib/data/header.ts`, `lib/render/header.ts`); the header copy WordPress hid at every width is gone. Still to do: the phone menu popup, and its script without jQuery
-15. ☐ Stage 2: estimate popup and brochure popup as components, form logic in TypeScript
+14. ✅ Stage 2: header and mega menus from data (`types/header.ts`, `lib/data/header.ts`, `lib/render/header.ts`); the header copy WordPress hid at every width is gone. Still to do: the menu and popup script without jQuery (session A's `app.js`)
+15. ✅ Stage 2: all popups from data: the phone menu (`PhoneMenu` in `types/header.ts`, `lib/render/phoneMenu.ts`) and the eight Elementor popups with their forms (`types/elementor.ts`, `types/form.ts`, read by `lib/data/elementor.ts`, drawn by `lib/render/elementor.ts` and `lib/render/form.ts`; `lib/data/popups.ts` joins them). The form script (steps, quiz cards, sending) is still session A's `app.js`
 16. ☐ Stage 2: lead form API typed and tested with a local receiver (never on the live site)
 17. ✅ Stage 3a: all 258 city pages (91 main, 141 office-site, 26 Reno) drawn by one template, `CityTemplate` (see "Templates" below). The three old builders are gone
 18. ✅ Stage 3a checked: every other page byte-for-byte unchanged, 167 of 258 city pages unchanged, 0 critical SEO differences, screenshots the same. The 91 main-site pages changed on purpose: map search with the county, the rules checklist says "handle the submittals" (not every place is a city), and project cards chosen by the project's real location (Antelope showed Davis and Rocklin projects as nearby)
