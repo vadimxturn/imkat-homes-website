@@ -1,10 +1,11 @@
 // The fixes every page body gets while rendering: captured WordPress HTML and the captured pieces that templates reuse
-// (cards, calculator, reviews). Pages built from components need none of this for their own markup.
+// (cards, calculator, reviews). The compact calculator of tools/clean_calc.py becomes the original one here. Pages built from components need none of this for their own markup.
 import { getPage, allPaths } from '@/lib/content';
 import { withAlt, fixCopy, linkName, localLinks, localMedia, nameLinks, oneRating, singleH1 } from '@/lib/seo';
 import { responsive, lazyImages } from '@/lib/images';
 import { lightInline } from '@/lib/backgrounds';
 import { postList } from '@/lib/blogList';
+import { restoreCalculators } from '@/lib/calculator/fromCompact';
 
 // left over from the old WordPress cache plugin: it gives whole sections no height until they are drawn, so the page jumps
 const LAZY_RENDER = / data-wpr-lazyrender(="[^"]*")?/g;
@@ -40,7 +41,7 @@ export interface PolishOptions {
 }
 
 export function polishHtml(html: string, { site, wpBase, reno, eager = 4 }: PolishOptions): string {
-  let out: string = fixCopy(localMedia(postList(html, wpBase)));
+  let out: string = fixCopy(localMedia(postList(restoreCalculators(html), wpBase)));
   out = singleH1(localLinks(withAlt(out), pathSet()));
   out = named(lazyImages(responsive(out), eager));
   if (!reno) out = oneRating(out);

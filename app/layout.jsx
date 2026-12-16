@@ -1,4 +1,5 @@
 import Script from 'next/script';
+import CalculatorRuntime from '@/components/calculator/CalculatorRuntime';
 import { cssHref } from '@/lib/backgrounds';
 import { BASE_BODY_CLASS, SITE_URL, allPaths } from '@/lib/content';
 
@@ -23,6 +24,7 @@ export default function RootLayout({ children }) {
       <body className={BASE_BODY_CLASS} suppressHydrationWarning>
         <a className="skip-link screen-reader-text" href="#content">Skip to content</a>
         {children}
+        <CalculatorRuntime />
         <script dangerouslySetInnerHTML={{ __html: `window.IMKAT_PATHS=${JSON.stringify(allPaths())};` }} />
         {/* async={false}: run in this order; slick fails without jQuery, and the model grids with it */}
         <Script src="https://code.jquery.com/jquery-3.7.1.min.js" strategy="afterInteractive" async={false} />

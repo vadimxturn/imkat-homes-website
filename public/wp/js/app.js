@@ -260,7 +260,7 @@
       '.elementor-widget-heading', '.elementor-widget-text-editor', '.elementor-widget-button', '.elementor-widget-icon-box',
       '.elementor-widget-image', '.elementor-widget-icon-list', '.imk-intro__copy > *', '.imk-intro__photo',
       '.model-card', '.project-item', '.imk-faq__head > *', '.imk-faq__item', '.imk-oh__inner > *', '.imk-int__inner > *',
-      '.imk-calc', '.imk-rev > *', '.imk-tile', '.e-n-tabs-heading', '.post-card', '.blog-card'
+      '.imk-rev > *', '.imk-tile', '.e-n-tabs-heading', '.post-card', '.blog-card'
     ].join(',');
     var els = [];
     Array.prototype.forEach.call(root.querySelectorAll(sel), function (el) {
@@ -856,68 +856,6 @@
   }
 
   /* ------------------------------------------------------------------ cost calculator */
-  function initCalculator() {
-    var root = document.querySelector('.adu_custom_slider') || document.getElementById('adu_size_val');
-    if (!root) return;
-    var BASE = { 328: 101305, 462: 115055, 500: 119100, 588: 128115, 692: 135820, 704: 137642, 736: 140925, 738: 153390, 748: 159560, 1035: 193980, 1183: 203750 };
-    var KEYS = Object.keys(BASE).map(Number);
-    var minSize = 300, maxSize = 1200, stepSize = 50, size = 600;
-    var setText = function (sel, v) { $all(sel).forEach(function (el) { el.textContent = v; }); };
-    var county = function () { var s = document.querySelector('.adu_county_check'); return s ? parseFloat(s.value) || 0 : 0; };
-    var price = function (sz, markup) {
-      var best = KEYS[0];
-      KEYS.forEach(function (k) { if (Math.abs(sz - k) < Math.abs(sz - best)) best = k; });
-      return Math.round(BASE[best] * 1.4 * (1 + markup / 100));
-    };
-    var update = function () {
-      var total = price(size, county());
-      setText('.adu_total_price_text, #total-price', total.toLocaleString());
-      setText('.adu_range_low_text, #range-low', Math.round(total * 0.92).toLocaleString());
-      setText('.adu_range_high_text, #range-high', Math.round(total * 1.08).toLocaleString());
-      setText('.adu_monthly_price_text, #monthly-price', Math.round(total * 0.007).toLocaleString());
-    };
-    var setSize = function (raw) {
-      var v = parseFloat(raw); if (isNaN(v)) v = 600;
-      v = Math.round((v - minSize) / stepSize) * stepSize + minSize;
-      size = Math.max(minSize, Math.min(maxSize, v));
-      setText('.adu_size_val_text, #adu_size_val', size);
-      var first = document.querySelector('.calculate_input_show p'); if (first) first.textContent = size;
-      var pct = ((size - minSize) / (maxSize - minSize)) * 100;
-      $all('.adu_slider_fill, #adu_slider_fill').forEach(function (el) { el.style.width = pct + '%'; });
-      $all('.adu_slider_thumb, #adu_slider_thumb').forEach(function (el) { el.style.left = pct + '%'; });
-      $all('.adu_pill').forEach(function (p) {
-        var ps = parseInt(p.getAttribute('data-size'), 10);
-        if (!ps) { var m = p.textContent.replace(/,/g, '').match(/(\d+)\s*SF/i); if (m) ps = parseInt(m[1], 10); }
-        p.classList.toggle('active', ps === size);
-      });
-      update();
-    };
-    document.addEventListener('click', function (e) {
-      if (e.target.closest('.adu_btn_more, #more')) { e.preventDefault(); if (size < maxSize) setSize(size + stepSize); }
-      else if (e.target.closest('.adu_btn_less, #less')) { e.preventDefault(); if (size > minSize) setSize(size - stepSize); }
-      else {
-        var pill = e.target.closest('.adu_pill');
-        if (pill) {
-          e.preventDefault();
-          var ps = parseInt(pill.getAttribute('data-size'), 10);
-          if (!ps) { var m = pill.textContent.replace(/,/g, '').match(/(\d+)\s*SF/i); if (m) ps = parseInt(m[1], 10); }
-          if (ps) setSize(ps);
-        }
-      }
-    });
-    var slider = document.querySelector('.adu_custom_slider');
-    if (slider) {
-      var dragging = false;
-      var fromX = function (x) { var r = slider.getBoundingClientRect(); if (r.width <= 0) return; var p = Math.max(0, Math.min(1, (x - r.left) / r.width)); setSize(minSize + p * (maxSize - minSize)); };
-      slider.addEventListener('pointerdown', function (e) { dragging = true; slider.setPointerCapture && slider.setPointerCapture(e.pointerId); fromX(e.clientX); });
-      slider.addEventListener('pointermove', function (e) { if (dragging) fromX(e.clientX); });
-      slider.addEventListener('pointerup', function () { dragging = false; });
-      slider.addEventListener('pointercancel', function () { dragging = false; });
-    }
-    $all('.adu_county_check').forEach(function (s) { s.addEventListener('change', update); });
-    setSize(600);
-  }
-
   /* ------------------------------------------------------------------ jQuery parts (model grids + sliders) */
   function whenJQ(fn, tries) {
     tries = tries || 0;
@@ -1301,37 +1239,6 @@
     });
   }
 
-  // Compact cost calculator (tools/clean_calc.py) — same pricing as the original WordPress calculator
-  function initImkCalc() {
-    var BASE = { 328: 101305, 462: 115055, 500: 119100, 588: 128115, 692: 135820, 704: 137642, 736: 140925, 738: 153390, 748: 159560, 1035: 193980, 1183: 203750 };
-    var KEYS = Object.keys(BASE).map(Number);
-    var k = function (n) { return n >= 1000000 ? '$' + (n / 1000000).toFixed(2) + 'M' : '$' + Math.round(n / 1000) + 'K'; };
-    $all('[data-imk-calc]').forEach(function (root) {
-      var size = 600;
-      var county = root.querySelector('[data-county]');
-      var render = function () {
-        var best = KEYS[0];
-        KEYS.forEach(function (x) { if (Math.abs(size - x) < Math.abs(size - best)) best = x; });
-        var markup = county ? parseFloat(county.value) || 0 : 0;
-        var total = Math.round(BASE[best] * 1.4 * (1 + markup / 100));
-        root.querySelector('[data-low]').textContent = k(total * 0.92);
-        root.querySelector('[data-high]').textContent = k(total * 1.08);
-        root.querySelector('[data-monthly]').textContent = '$' + Math.round(total * 0.007).toLocaleString();
-        root.querySelector('[data-size-out]').textContent = size.toLocaleString() + ' sq ft';
-        $all('.imk-calc__size', root).forEach(function (b) { b.setAttribute('aria-checked', String(+b.getAttribute('data-size') === size)); });
-      };
-      root.addEventListener('click', function (e) {
-        var b = e.target.closest('.imk-calc__size, [data-step]');
-        if (!b) return;
-        if (b.hasAttribute('data-step')) size = Math.max(300, Math.min(1200, size + parseInt(b.getAttribute('data-step'), 10)));
-        else size = parseInt(b.getAttribute('data-size'), 10);
-        render();
-      });
-      if (county) county.addEventListener('change', render);
-      render();
-    });
-  }
-
   // Home "Open houses" ticket: show the next upcoming event from the events page
   function initNextEvent() {
     $all('[data-imk-next-event]').forEach(function (t) {
@@ -1347,6 +1254,8 @@
       }).catch(function () {});
     });
   }
+
+  // the cost calculator runs in components/calculator/CalculatorRuntime.tsx
 
   /* ------------------------------------------------------------------ boot */
   ready(function () {
@@ -1370,14 +1279,12 @@
     try { initCounters(); } catch (e) { console.error(e); }
     try { initNavToggle(); } catch (e) { console.error(e); }
     try { initSixWays(); } catch (e) { console.error(e); }
-    try { initCalculator(); } catch (e) { console.error(e); }
     try { initSwipers(); } catch (e) { console.error(e); }
     try { initBlogFilter(); } catch (e) { console.error(e); }
     try { initReviewLoops(); } catch (e) { console.error(e); }
     try { initGalleries(); } catch (e) { console.error(e); }
     try { initVideos(); } catch (e) { console.error(e); }
     try { initNextEvent(); } catch (e) { console.error(e); }
-    try { initImkCalc(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
