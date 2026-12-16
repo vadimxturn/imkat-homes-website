@@ -1,0 +1,76 @@
+# E3: City Rules Recheck & Sacramento County Repeal
+
+Date checked: `2026-12-16`. No code or content files were changed. Only official city, county, or state pages that were actually opened and read are cited as confirmed; any page that timed out or could not be opened is marked **`not confirmed`**.
+
+---
+
+## Part 1: Sacramento County ADU Ordinance Repeal (CONFIRMED)
+
+Applies to all **7 unincorporated Sacramento County pages** in `content/extra/city-details.json`:
+- `/cities/antelope-adu-builder/`
+- `/cities/arden-arcade-adu-builder/`
+- `/cities/carmichael-adu-builder/`
+- `/cities/fair-oaks-adu-builder/`
+- `/cities/orangevale-adu-builder/`
+- `/cities/rio-linda-adu-builder/`
+- `/cities/north-highlands-adu-builder/`
+
+### Official sources opened (`2026-12-16`)
+- **User Guide Appendix A — ADU & JADU Guidelines:** https://landuse.saccounty.gov/szc/userguide_apdxa/
+- **Interim State Legislation Guide (Amended Jan 1, 2026):** https://landuse.saccounty.gov/szc/b_legguide/
+- **Shelf Ready ADU Plans:** https://development.saccounty.gov/us/en/building-permits-inspection/news/shelf-ready-adu-plans-now-available.html
+- **Housing & Infill Zoning Code Amendment article (Dec 2, 2026):** https://www.saccounty.gov/us/en/articles/2026-articles/saccounty-updates-housing-rules-and-adopts-long-term-plan-for-no.html
+
+### Key verbatim wording from Appendix A
+- Repeal date & reason (`A.1`):
+  > "Appendix A is not an Ordinance. The ADU Ordinance for Sacramento County was formally repealed on October 22, 2026 as requested by the California Department of Housing and Community Development."
+- Authority & state-law primacy (`A.1.A`):
+  > "Pursuant to Section 6.8.2.F of the Zoning Code, in case of any conflict between this Appendix and State ADU law provisions, State law provisions shall prevail. Where silent, provisions here shall defer to State ADU law codified in CA GOV § 66310-66342, as may be amended from time to time."
+- Ministerial review (`A.2.A`):
+  > "The County has no discretionary process for review of ADU applications and only imposes ministerial review through building permits for ADUs as is required by State law."
+- AR / AG zones excluded (`A.2.B`):
+  > "No, ADUs and JADUs are not permitted in the Agricultural-Residential (AR) or Agricultural (AG) zones as they are not 'single-family residential' or 'mixed-use' zones." *(Footnote notes SB 9 options may apply in AR zones within urban census tracts.)*
+- Short-term rental ban (`A.2.D` & AB 1154 guide):
+  > "An ADU shall not be used for short-term rental/lodging purposes (30 days or less) unless it was legally permitted as an ADU prior to January 1, 2020. JADUs shall not be used for short-term rental/lodging purposes (30 days or less) in any circumstance."
+- JADU owner-occupancy & deed restriction (AB 1154, `A.5.A` & `szc/b_legguide/`):
+  > "JADUs with shared bathroom facilities within the primary dwelling are permitted subject to property owner occupancy on the subject property, a recorded deed restriction, a separate exterior entrance from the primary dwelling, and an interior entry provided to the main living area of the primary dwelling to access the shared bathroom facilities."
+
+### What changes across the 7 unincorporated pages
+
+| Field | What our 7 pages say now (`content/extra/city-details.json`) | What Sacramento County Appendix A says now (`2026-12-16`) | Suggested new text |
+|---|---|---|---|
+| `permit` | "permitted by Sacramento County under state ADU law and the county’s ADU and JADU Guidelines." | The county ADU ordinance was **formally repealed on October 22, 2026** at HCD's request. Appendix A is now administrative guidance; CA Gov. Code `§§ 66310–66342` controls on any conflict or silence. Review is ministerial by building permit only; deviation requests are prohibited. | "A `<Place>` project is permitted by Sacramento County under California state ADU law (Government Code Sections 66310 through 66342) and the county’s administrative Appendix A guidelines. Sacramento County formally repealed its local ADU ordinance on October 22, 2026 at the state’s request, so state law controls. Review is ministerial through a building permit, with no discretionary hearing." *(Keep each community's existing sewer/septic, flood, oak, and airport sentences.)* |
+| `lot` (missing zone exclusion & JADU rule) | Does not mention AR/AG zone exclusion, minimum size, STR ban, or JADU owner-occupancy rule. | ADUs and JADUs are **not permitted in AR (Agricultural-Residential) or AG (Agricultural) zones** (SB 9 footnote for urban-census-tract AR). Minimum size is **150 sq. ft.** STRs (30 days or less) are barred for ADUs permitted on or after Jan 1, 2020 and always barred for JADUs. JADU owner-occupancy and deed restriction apply **only when sharing a bathroom** with the primary dwelling. | Add to `lot`: "ADUs and junior ADUs are allowed in residential and mixed-use zones, not in Agricultural-Residential (AR) or Agricultural (AG) zones. Minimum size is 150 sq. ft. Short-term rentals of 30 days or less are prohibited for ADUs permitted on or after January 1, 2020 and for all junior ADUs. A junior ADU needs owner-occupancy and a recorded deed restriction only when it shares a bathroom with the main house." |
+| `lot` (stock plans) | "The county also publishes stock plans at 460, 870, 1,000, and 1,184 sq. ft." | Matches the Shelf Ready ADU Program: Model A1 Laurel (460 sq. ft., metal roof), Model A2 Willow (460 sq. ft., pitched roof), Model B Redwood (870 sq. ft., 2 BR), Model C Elderberry (1,000 sq. ft., 2 BR), Model D Magnolia (1,184 sq. ft., 3 BR). | Accurate as written; optionally name the five Shelf Ready models and note a Hold Harmless Agreement is required. |
+| `detached` | "A new detached ADU may be up to 1,200 sq. ft., **and it cannot be larger than the main house.**" | **Conflict:** Appendix A (`A.4.A`) caps new detached ADUs at **1,200 sq. ft.** with **no** "cannot be larger than the main house" cap. Setbacks (`A.6.A`), heights (`A.6.B`: 16 ft / 18 ft near transit or matching roof pitch), and parking (`A.5.C`: 1 space over 800 sq. ft. unless exempt) match our pages. | Remove "and it cannot be larger than the main house." Add: "ADUs must stay outside recorded public easements." |
+| `attached` | "The size is the greater of half the house, 850 sq. ft. for a studio or one bedroom, or 1,000 sq. ft. for two or more bedrooms. **It still cannot be larger than the house.**" | **Conflict:** Appendix A (`A.4.C`) sets attached size as the **greater of 50% of habitable primary sq. ft., 850 sq. ft. (studio/1 BR), or 1,000 sq. ft. (2+ BR)** with **no** "cannot be larger than the house" cap. Setbacks (4 ft) and height (25 ft or primary height, whichever is less) match our pages. *(Note: Fair Oaks and Orangevale also include "The exterior materials and roof are drawn to match the house" — not stated as a general requirement in Appendix A; verify whether any design rule remains after repeal.)* | Remove "It still cannot be larger than the house." Clarify "50 percent of the habitable floor area of the main house." On Fair Oaks and Orangevale, confirm or remove the exterior-matching sentence for state-exempt units. |
+| `garage` | "The conversion can expand by up to 150 sq. ft., and only for the entry." | Matches `A.4.C`. Appendix A `A.4.B` also allows up to **150 sq. ft.** for ingress/egress on a JADU converted out of existing space. | Keep existing text; optionally note JADUs converted from existing space also allow up to 150 sq. ft. for ingress/egress. |
+| `fees` | "County permit fees, SMUD work, and water or sewer connection charges are separate. State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less. A larger unit can be charged in proportion to its size." | Matches Appendix A (`"ADUs greater than 750 square feet are subject to impact fees"`). School fee 500 sq. ft. rule is not separately stated in Appendix A. | Keep existing text. County contacts confirmed: Planning `(916) 874-6141` (`SacPlan@saccounty.gov`), Building `(916) 875-5296`, impact fees `dssgeneralinfovm@saccounty.gov`. |
+| `steps` | "...submit it to Sacramento County." | Matches ministerial building permit workflow under Appendix A. | Add the AR/AG zoning check to step 1 (especially helpful on Rio Linda, Orangevale, and North Highlands/Antelope rural parcels). |
+
+---
+
+## Part 2: The 8 "Not confirmed" cities in `docs/city-details-check.md`
+
+On `2026-12-16`, the browser subagent attempted to open the official city, county, and `hcd.ca.gov` pages for the first batch. Navigation to `cityofsacramento.gov` timed out (`10000 ms`), and the browser permission prompts for `hcd.ca.gov`, `roseville.ca.us`, and `placer.ca.gov` timed out after 60 seconds waiting for user approval. Per E3 rules, **no rule is marked confirmed from memory or search summaries**. All 8 cities below are recorded as **`not confirmed`** pending direct opening with browser approval (or manual review by Session B).
+
+| # | City / County | Page(s) in `content/extra/city-details.json` | Item to verify (from `docs/city-details-check.md`) | Status | Official URLs to open next |
+|---|---|---|---|---|---|
+| 1 | **Sacramento** | `/cities/sacramento-adu-builder/` | Ordinance No. `2026-0001` (Jan 13, 2026), Resolution `2026-0074` (Mar 24, 2026), and HCD review letter of Aug 18, 2026 | **`not confirmed`** (`cityofsacramento.gov` navigation timeout; `hcd.ca.gov` permission prompt timed out) | `https://www.cityofsacramento.gov/` (ADU page & code), `https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units` (Aug 18, 2026 letter) |
+| 2 | **Roseville** | `/cities/roseville-adu-builder/` | HCD review letter of Jan 6, 2026 and whether May 2026 council ordinance amendment to Chapter 19.60 was adopted | **`not confirmed`** (`roseville.ca.us` and `hcd.ca.gov` permission prompts timed out) | `https://www.roseville.ca.us/` (ADU page & Ch. 19.60), `https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units` (Jan 6, 2026 letter) |
+| 3 | **Placer County** (Granite Bay, Penryn) | `/cities/granite-bay-adu-builder/`, `/cities/penryn-adu-builder/` | Board of Supervisors vote on Aug 25, 2026 for Zoning Text Amendment `PLN26-00038` (County Code `§ 17.56.200`) | **`not confirmed`** (`placer.ca.gov` permission prompt timed out) | `https://www.placer.ca.gov/` (Aug 25, 2026 BOS minutes / adopted ordinance) |
+| 4 | **Los Gatos** | `/cities/los-gatos-adu-builder/` | Town Council vote on Aug 4, 2026 for draft ADU ordinance (Ch. 29, Div. 7). Current page still states `"A 2026 draft update has not been adopted."` | **`not confirmed`** (not yet opened after permission prompt timeout) | `https://www.losgatosca.gov/` (Aug 4, 2026 Council minutes / Ch. 29 Div. 7) |
+| 5 | **Alameda** | `/cities/alameda-adu-builder/` | October 2026 ordinance amendment to `§ 30-5.18` (e.g., AB 1033 condo conversions / STR ordinance) | **`not confirmed`** (not yet opened after permission prompt timeout) | `https://www.alamedaca.gov/` (City Council Oct 2026 minutes / `§ 30-5.18`) |
+| 6 | **West Sacramento** | `/cities/west-sacramento-adu-builder/` | HCD review letter of April 7, 2026 (`§ 17.30.040`) | **`not confirmed`** (`hcd.ca.gov` permission prompt timed out) | `https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units` (Apr 7, 2026 letter), `https://www.cityofwestsacramento.org/` |
+| 7 | **Vacaville** | `/cities/vacaville-adu-builder/` | HCD review letter of Feb 18, 2026 (`Ord. No. 2001` / `Ord. No. 2013`, `§ 14.09.270.040`) | **`not confirmed`** (`hcd.ca.gov` permission prompt timed out) | `https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units` (Feb 18, 2026 letter), `https://www.cityofvacaville.gov/` |
+| 8 | **Berkeley** | `/cities/berkeley-adu-builder/` | HCD review letter of June 16, 2026 asking for changes to `Ch. 23.306` | **`not confirmed`** (`hcd.ca.gov` permission prompt timed out) | `https://www.hcd.ca.gov/policy-and-research/accessory-dwelling-units` (June 16, 2026 letter), `https://berkeleyca.gov/` |
+
+### Snapshot of current text to compare once those 8 pages are approved/opened
+- **Sacramento:** Says `"Under the city’s local ordinance, a lot can have up to two ADUs"` + `§ 66323` sentence; detached combined max `1,200 sq. ft.`; attached greater of half / `850` / `1,000 sq. ft.`. Does not mention `Ord. 2026-0001` or `Res. 2026-0074` historic rules.
+- **Roseville:** Cites `Chapter 19.60`, `850 / 1,000 sq. ft.` livable cap, `4 ft` setbacks, `16 / 18 + 2 ft` height, April 21, 2021 fee policy.
+- **Placer County (Granite Bay, Penryn):** Cites `§ 17.56.200`, `850 / 1,200 sq. ft.` cap, `§ 66323` combo, `4 ft` setbacks, `16 / 18 / 20 ft` height. If `PLN26-00038` was adopted on Aug 25, 2026, update the code reference and any changed unit-count/design/fee text.
+- **Los Gatos:** Cites `Ord. 2351` (`Nov 21, 2023`) and explicitly says `"A 2026 draft update has not been adopted."` Must be updated if the Aug 4, 2026 council meeting adopted it.
+- **Alameda:** Cites `§ 30-5.18`, `1,200 sq. ft.`, `18 + 2 ft` height, `4 ft` side/rear, `5 ft` street-side, no impact fee, no mention of AB 1033 condo sale or Oct 2026 STR ordinance.
+- **West Sacramento:** Cites `§ 17.30.040`, `850 / 1,000 sq. ft.` (`1,200 sq. ft.` over 1 acre), `4 ft` setbacks, state-law height defaults.
+- **Vacaville:** Already cites `Ord. No. 2013` (`Feb 10, 2026`), `§ 14.09.270.040`, `1,200 sq. ft.` detached, `31`-day minimum rental; `fees` is only one placeholder sentence (`"Permit fees and utility work are separate from our build price."`).
+- **Berkeley:** Cites `Ch. 23.306`, `1,200 / 25 ft` outside Hillside Overlay, `850/1,000 / 20 ft` inside Hillside Overlay, `$250` zoning plan check, `$500` neighbor notice, BUSD fee over `500 sq. ft.`.
