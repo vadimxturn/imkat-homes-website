@@ -1,11 +1,14 @@
 // The check that keeps captured HTML and data in step while pages move to data: markup built from the data must equal
 // the captured markup, apart from what does not change the page: comments, the spacing around tags, the order of a
-// tag's attributes and the "/" that closes an empty tag.
+// tag's attributes, how an attribute's value is quoted and escaped, and the "/" that closes an empty tag.
+import { decode } from '@/lib/html/elements';
+
+const value = (v: string) => decode(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 function tag(open: string): string {
   const m = open.match(/^<([a-zA-Z][\w-]*)([\s\S]*?)\/?>$/);
   if (!m) return open;
   const attrs = [...m[2]!.matchAll(/([^\s=/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'))?/g)]
-    .map(([, name, dq, sq]) => (dq ?? sq) === undefined ? name! : `${name}="${dq ?? sq}"`)
+    .map(([, name, dq, sq]) => (dq ?? sq) === undefined ? name! : `${name}="${value((dq ?? sq)!)}"`)
     .sort();
   return `<${m[1]}${attrs.map((a) => ` ${a}`).join('')}>`;
 }
