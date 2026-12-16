@@ -106,3 +106,13 @@ export interface Header {
     menu: HeaderButton;
   };
 }
+
+/** The phone menu (a popup): logo, close button, links and groups of links, the two buttons at the foot */
+export interface PhoneMenu {
+  /** WordPress's id of the popup: "128" */
+  popupId: string;
+  logo: { href: string; svg: string };
+  close: { href: string; label: string; icon: string };
+  nav: ({ label: string; href: string } | { label: string; chevron: string; links: { label: string; href: string }[] })[];
+  ctas: { label: string; href: string; dark: boolean; icon?: string }[];
+}
