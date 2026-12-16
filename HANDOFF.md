@@ -174,6 +174,8 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | E4 | Finish E3: the places still "not confirmed" (Sacramento ordinance 2026-0001 and resolution 2026-0074, Roseville, Placer County, Los Gatos council vote of August 4, Alameda, West Sacramento, Vacaville, the Berkeley state letter). Try `hcd.ca.gov` again; if a city page will not open, say so | `antigravity/city-rules-2` | `docs/city-rules-recheck-2.md` (new) | Open |
 | E5 | California text on Reno pages, everywhere on `/reno/`: home, about, process, the 26 `/reno/cities/` pages, the 4 service pages, events, blog, footer, header, popups. Look for "California", "CA", California cities given as Reno's area, CA phone numbers, links that leave `/reno/` (E2 found the footer text and the logo link) | `antigravity/reno-text` | `docs/reno-california-text.md` (new) | Open |
 | E6 | Pictures on the 30 model pages: every style button (Classic, Spanish, Modern, Farmhouse), the floor plan and the gallery show this plan and not another (E2 found L-1 and B2 wrong). And the 49 event pages (main and Reno): typos, dates, city and size against the page text | `antigravity/images-events` | `docs/model-images-events.md` (new) | Open |
+| E7 | Every popup and form on the main site, Reno and one office site (San Jose), at 375px and 1400px: phone menu, Get an Estimate quiz, finance quiz, both brochures, referral, job application, event sign-up, video. Each one opens and closes, every quiz step and card works, Back works, labels and required marks are right, the phone number and links belong to that site. **Do not press the final send button**: stop at the last step | `antigravity/popups-check` | `docs/popups-check.md` (new) | Open |
+| E8 | Header, mega menu and footer links on the main site, Reno and the five office sites: every link opens a real page (no 404), stays on its own site (Reno and office links keep their `/reno/` or `/san-jose/` ...), the phone number is the site's own, and the Services menu shows both Detached and Attached ADUs | `antigravity/menu-links` | `docs/menu-links-check.md` (new) | Open |
 
 > **Note from session B on E1 (2026-12-16):** task 10 was already done on `main` (commit 5ab70d0): the 8 indexable
 > pages that shared a title got their own titles, and `scripts/seo-check.mjs compare` now stops on any new shared title.
@@ -202,9 +204,11 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
   these: Martinez 750 sq ft (1 bed in text, 2 in table), "Auburn ADU" (Citrus Heights, 1 bed), Model B2 Sacramento
   (2 baths in text, 1 in table), Model C2 home (1,176 vs 1,035 sq ft), Model A1 home (400 vs 462 sq ft), U Street (no size).
 
-**E4 to E6**
+**E4 to E8**
 - Same rules as E1 to E3: report only, one new file per task, official sources for rules. In E5 and E6 give the
   exact text or file name you saw, and the page address, so session B can fix it without searching.
+- E7 and E8: test with `npm run build` then `npm start` in your copy, or on the live site for reading only. Table:
+  site, page, width, what is wrong, how to see it, how bad it is. Write "all fine" for what you checked and found fine.
 
 **E3**
 - Use only official city, county or state pages, and give the exact link and the date you read it. If a page refuses to
