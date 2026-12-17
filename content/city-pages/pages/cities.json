@@ -1,0 +1,1035 @@
+{
+ "path": "/cities/",
+ "id": "cities",
+ "layout": "29183",
+ "root": {
+  "type": "archive",
+  "post": ""
+ },
+ "copiedFrom": "https://imkatconstruction.com/cities/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "heading1": {
+    "tag": "h1",
+    "html": "ADU Builder Serving Northern California"
+   },
+   "text2": "<p>We IMKAT is one of the leading <b>california adu builders</b>, with <b>250+ ADUs built</b> from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof — one team, one contract, one accountable timeline.</p>",
+   "text3": "<p>We design and build high-quality ADUs in <span class=\"city-title\">San Jose</span> with a streamlined, end-to-end process that covers plans, permits, engineering, and construction.</p>",
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.0026 1.45831C10.2618 1.45831 10.4942 1.61832 10.5866 1.8605L12.5515 7.01026L17.9498 7.27426C18.2041 7.2867 18.4255 7.45217 18.5094 7.69257C18.5933 7.93298 18.523 8.20024 18.3316 8.36822L14.2233 11.9745L15.7333 17.7588C15.7992 18.0113 15.7013 18.2781 15.4877 18.4281C15.2742 18.5781 14.99 18.5796 14.7748 18.4319L10.0026 15.1562L5.23045 18.4319C5.01531 18.5796 4.73107 18.5781 4.51753 18.4281C4.30399 18.2781 4.2061 18.0113 4.27201 17.7588L5.78197 11.9745L1.67365 8.36822C1.4823 8.20024 1.41197 7.93298 1.49587 7.69257C1.57977 7.45217 1.80112 7.2867 2.05544 7.27426L7.45371 7.01026L9.4187 1.8605C9.5111 1.61832 9.74342 1.45831 10.0026 1.45831Z\" fill=\"#FFD016\"></path></svg>",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "heading2": {
+    "tag": "h2",
+    "html": "ADU Builders Across California"
+   },
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.0026 1.45831C10.2618 1.45831 10.4942 1.61832 10.5866 1.8605L12.5515 7.01026L17.9498 7.27426C18.2041 7.2867 18.4255 7.45217 18.5094 7.69257C18.5933 7.93298 18.523 8.20024 18.3316 8.36822L14.2233 11.9745L15.7333 17.7588C15.7992 18.0113 15.7013 18.2781 15.4877 18.4281C15.2742 18.5781 14.99 18.5796 14.7748 18.4319L10.0026 15.1562L5.23045 18.4319C5.01531 18.5796 4.73107 18.5781 4.51753 18.4281C4.30399 18.2781 4.2061 18.0113 4.27201 17.7588L5.78197 11.9745L1.67365 8.36822C1.4823 8.20024 1.41197 7.93298 1.49587 7.69257C1.57977 7.45217 1.80112 7.2867 2.05544 7.27426L7.45371 7.01026L9.4187 1.8605C9.5111 1.61832 9.74342 1.45831 10.0026 1.45831Z\" fill=\"#FFD016\"></path></svg>",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "coverage": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Where We Build ADUs Across California"
+   },
+   "text2": "<p>Our <b>adu construction california</b> service footprint covers two core regions and 70+ cities — the Greater Sacramento Area and the San Francisco Bay Area. Below, find your city and jump straight to a local page with permit timelines, allowed sizes, and recent builds nearby.</p>",
+   "heading2": {
+    "tag": "h3",
+    "html": "ADU Builders in the Greater Sacramento Area"
+   },
+   "text3": "<p>As trusted <b>adu builders sacramento</b> homeowners rely on, we serve the whole region: Sacramento, Elk Grove, Roseville, Folsom, Rocklin, Citrus Heights, and Carmichael. Local sacramento adu builders who know each city’s setback rules — and reliable <b>adu builders roseville</b> permitting timelines.</p>",
+   "heading3": {
+    "tag": "h3",
+    "html": "ADU Builders in the San Francisco Bay Area"
+   },
+   "text4": "<p>Our <b>adu builders bay area</b> team covers San Jose, Oakland, Fremont, Walnut Creek, Pleasanton, San Mateo, and Santa Clara — plus dozens more cities across the East Bay, Peninsula, and South Bay. City-specific expertise for each jurisdiction we work in.</p>"
+  },
+  "directory": {
+   "text2": "<p>Looking for <b>adu builders near you</b>? Click your city to learn more — each page covers local permit timelines, lot rules, and recent projects. If you searched adu builder near me, adu contractors near me, or adu contractor near me, chances are we’re already building nearby.</p>",
+   "cities": {
+    "search": {
+     "label": "Search your city",
+     "placeholder": "Search your city (e.g. Roseville, San Jose)"
+    },
+    "region": "all",
+    "cards": [
+     {
+      "city": "sacramento",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075559/Frame-1171276110-1024x427.webp",
+       "alt": "Sacramento"
+      },
+      "title": "Sacramento, CA",
+      "href": "https://imkatconstruction.com/cities/sacramento-adu-builder/",
+      "label": "Sacramento"
+     },
+     {
+      "city": "san jose",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061612/City-Card-9-1024x439.png",
+       "alt": "San Jose"
+      },
+      "title": "San Jose, CA",
+      "href": "https://imkatconstruction.com/cities/san-jose-adu-builder/",
+      "label": "San Jose",
+      "description": "<p>Leading ADU builder serving Silicon Valley with end-to-end project delivery.</p>"
+     },
+     {
+      "city": "elk grove",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074823/DJI_0196-scaled-2-1024x575.webp",
+       "alt": "Elk Grove"
+      },
+      "title": "Elk Grove, CA",
+      "href": "https://imkatconstruction.com/cities/elk-grove-adu-builder/",
+      "label": "Elk Grove",
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "oakland",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061542/City-Card-14-1024x683.png",
+       "alt": "Oakland"
+      },
+      "title": "Oakland, CA",
+      "href": "https://imkatconstruction.com/cities/oakland-adu-builder/",
+      "label": "Oakland",
+      "description": "<p>Full-service ADU solutions — from design to city permit approval.</p>"
+     },
+     {
+      "city": "roseville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1-1024x767.webp",
+       "alt": "Roseville"
+      },
+      "title": "Roseville, CA",
+      "href": "https://imkatconstruction.com/cities/roseville-adu-builder/",
+      "label": "Roseville",
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "fremont",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074559/Fremont-California-1-1024x684.webp",
+       "alt": "Fremont"
+      },
+      "title": "Fremont, CA",
+      "href": "https://imkatconstruction.com/cities/fremont/",
+      "label": "Fremont"
+     },
+     {
+      "city": "alameda",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061332/City-Card-31-1024x683.png",
+       "alt": "Alameda"
+      },
+      "title": "Alameda, CA",
+      "href": "https://imkatconstruction.com/cities/alameda-adu-builder/",
+      "label": "Alameda",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "american canyon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061351/City-Card-29-1024x683.png",
+       "alt": "American Canyon"
+      },
+      "title": "American Canyon, CA",
+      "href": "https://imkatconstruction.com/cities/american-canyon-adu-builder/",
+      "label": "American Canyon",
+      "extra": true,
+      "description": "<p>Turn your unused space into a rental-ready ADU with IMKAT’s expert builders.</p>"
+     },
+     {
+      "city": "antelope",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074642/DSC5798-scaled-1-1024x683.webp",
+       "alt": "Antelope"
+      },
+      "title": "Antelope, CA",
+      "href": "https://imkatconstruction.com/cities/antelope-adu-builder/",
+      "label": "Antelope",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "antioch",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061342/City-Card-30-1024x486.png",
+       "alt": "Antioch"
+      },
+      "title": "Antioch, CA",
+      "href": "https://imkatconstruction.com/cities/antioch-adu-builder/",
+      "label": "Antioch",
+      "extra": true,
+      "description": "<p>Expand your property with modern, code-compliant ADUs in Antioch.</p>"
+     },
+     {
+      "city": "arden arcade",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044213/Arden-Arcade.jpg",
+       "alt": "Arden Arcade"
+      },
+      "title": "Arden Arcade, CA",
+      "href": "https://imkatconstruction.com/cities/arden-arcade-adu-builder/",
+      "label": "Arden Arcade",
+      "extra": true
+     },
+     {
+      "city": "auburn",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074629/Dec-05-2024-6611-Benham-Way-28-scaled-1-1024x683.webp",
+       "alt": "Auburn"
+      },
+      "title": "Auburn, CA",
+      "href": "https://imkatconstruction.com/cities/auburn-adu-builder/",
+      "label": "Auburn",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "benicia",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061358/City-Card-28-1024x512.png",
+       "alt": "Benicia"
+      },
+      "title": "Benicia, CA",
+      "href": "https://imkatconstruction.com/cities/benicia-adu-builder/",
+      "label": "Benicia",
+      "extra": true,
+      "description": "<p>Seamless ADU design and construction tailored for waterfront properties.</p>"
+     },
+     {
+      "city": "berkeley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061405/City-Card-27-1024x649.png",
+       "alt": "Berkeley"
+      },
+      "title": "Berkeley, CA",
+      "href": "https://imkatconstruction.com/cities/berkeley-adu-builder/",
+      "label": "Berkeley",
+      "extra": true,
+      "description": "<p>Smart, sustainable ADUs that match Berkeley’s modern architectural vibe.</p>"
+     },
+     {
+      "city": "brentwood",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061410/City-Card-26-1024x680.png",
+       "alt": "Brentwood"
+      },
+      "title": "Brentwood, CA",
+      "href": "https://imkatconstruction.com/cities/brentwood-adu-builder/",
+      "label": "Brentwood",
+      "extra": true,
+      "description": "<p>From detached ADUs to home extensions — we help you build more space.</p>"
+     },
+     {
+      "city": "campbell",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074557/Campbell-CA.avif",
+       "alt": "Campbell"
+      },
+      "title": "Campbell, CA",
+      "href": "https://imkatconstruction.com/cities/campbell-adu-builder/",
+      "label": "Campbell",
+      "extra": true
+     },
+     {
+      "city": "carmichael",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1-1024x767.webp",
+       "alt": "Carmichael"
+      },
+      "title": "Carmichael, CA",
+      "href": "https://imkatconstruction.com/cities/carmichael-adu-builder/",
+      "label": "Carmichael",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "castro valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/20211518/beautiful-scenery-canyon-landscape-kodachrome-basin-state-park-utah-usa-1024x683.webp",
+       "alt": "Castro Valley"
+      },
+      "title": "Castro Valley, CA",
+      "href": "https://imkatconstruction.com/cities/castro-valley-adu-builder/",
+      "label": "Castro Valley",
+      "extra": true
+     },
+     {
+      "city": "citrus heights",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044141/Citrus-Heights-Image.jpeg",
+       "alt": "Citrus Heights"
+      },
+      "title": "Citrus Heights, CA",
+      "href": "https://imkatconstruction.com/cities/citrus-heights-adu-builder/",
+      "label": "Citrus Heights",
+      "extra": true
+     },
+     {
+      "city": "concord",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061416/City-Card-25.png",
+       "alt": "Concord"
+      },
+      "title": "Concord, CA",
+      "href": "https://imkatconstruction.com/cities/concord-adu-builder/",
+      "label": "Concord",
+      "extra": true,
+      "description": "<p>Affordable, fast-permit ADU builds for growing families in Concord.</p>"
+     },
+     {
+      "city": "cupertino",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044254/Curpertino-CA-1024x449.jpg",
+       "alt": "Cupertino"
+      },
+      "title": "Cupertino, CA",
+      "href": "https://imkatconstruction.com/cities/cupertino-adu-builder/",
+      "label": "Cupertino",
+      "extra": true
+     },
+     {
+      "city": "daly city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061420/City-Card-24-1024x576.png",
+       "alt": "Daly City"
+      },
+      "title": "Daly City, CA",
+      "href": "https://imkatconstruction.com/cities/daly-city-adu-builder/",
+      "label": "Daly City",
+      "extra": true,
+      "description": "<p>Optimize your property value with an energy-efficient ADU or garage conversion.</p>"
+     },
+     {
+      "city": "danville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061431/City-Card-23-1024x558.png",
+       "alt": "Danville"
+      },
+      "title": "Danville, CA",
+      "href": "https://imkatconstruction.com/cities/danville-adu-builder/",
+      "label": "Danville",
+      "extra": true,
+      "description": "<p>High-end ADUs with finishes that match Danville’s premium lifestyle.</p>"
+     },
+     {
+      "city": "davis",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229-1024x767.webp",
+       "alt": "Davis"
+      },
+      "title": "Davis, CA",
+      "href": "https://imkatconstruction.com/cities/davis-adu-builder/",
+      "label": "Davis",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "dixon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044203/Dixon-CA-1024x683.jpg",
+       "alt": "Dixon"
+      },
+      "title": "Dixon, CA",
+      "href": "https://imkatconstruction.com/cities/dixon-adu-builder/",
+      "label": "Dixon",
+      "extra": true
+     },
+     {
+      "city": "dublin",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061441/City-Card-22-1024x486.png",
+       "alt": "Dublin"
+      },
+      "title": "Dublin, CA",
+      "href": "https://imkatconstruction.com/cities/dublin-adu-builder/",
+      "label": "Dublin",
+      "extra": true,
+      "description": "<p>Modern backyard units built with precision, comfort, and style.</p>"
+     },
+     {
+      "city": "el dorado hills",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229-1024x767.webp",
+       "alt": "El Dorado Hills"
+      },
+      "title": "El Dorado Hills, CA",
+      "href": "https://imkatconstruction.com/cities/el-dorado-hills-adu-builder/",
+      "label": "El Dorado Hills",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "fair oaks",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074630/DJI_0910-min-scaled-1-1024x767.webp",
+       "alt": "Fair Oaks"
+      },
+      "title": "Fair Oaks, CA",
+      "href": "https://imkatconstruction.com/cities/fair-oaks-adu-builder/",
+      "label": "Fair Oaks",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "fairfield",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061448/City-Card-21-1024x649.png",
+       "alt": "Fairfield"
+      },
+      "title": "Fairfield, CA",
+      "href": "https://imkatconstruction.com/cities/fairfield-adu-builder/",
+      "label": "Fairfield",
+      "extra": true,
+      "description": "<p>Functional and elegant ADUs for families, rentals, or guest living.</p>"
+     },
+     {
+      "city": "folsom",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044344/Folsom-CA-Image-1024x682.jpeg",
+       "alt": "Folsom"
+      },
+      "title": "Folsom, CA",
+      "href": "https://imkatconstruction.com/cities/folsom-adu-builder/",
+      "label": "Folsom",
+      "extra": true
+     },
+     {
+      "city": "gilroy",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061453/City-Card-20-1024x683.png",
+       "alt": "Gilroy"
+      },
+      "title": "Gilroy, CA",
+      "href": "https://imkatconstruction.com/cities/gilroy-adu-builder/",
+      "label": "Gilroy",
+      "extra": true,
+      "description": "<p>Expand your home with a secondary unit designed for flexibility and privacy.</p>"
+     },
+     {
+      "city": "gold river",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/30042914/Gold-River-Sacramento.jpeg",
+       "alt": "Gold River"
+      },
+      "title": "Gold River, CA",
+      "href": "https://imkatconstruction.com/cities/gold-river-adu-builder/",
+      "label": "Gold River",
+      "extra": true
+     },
+     {
+      "city": "granite bay",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074558/Granite-Bay.avif",
+       "alt": "Granite Bay"
+      },
+      "title": "Granite Bay, CA",
+      "href": "https://imkatconstruction.com/cities/granite-bay-adu-builder/",
+      "label": "Granite Bay",
+      "extra": true
+     },
+     {
+      "city": "grass valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0507-1-1024x767.webp",
+       "alt": "Grass valley"
+      },
+      "title": "Grass valley, CA",
+      "href": "https://imkatconstruction.com/cities/grass-valley-adu-builder/",
+      "label": "Grass valley",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "hayward",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074559/Hayward-CA.avif",
+       "alt": "Hayward"
+      },
+      "title": "Hayward, CA",
+      "href": "https://imkatconstruction.com/cities/hayward-adu-builder/",
+      "label": "Hayward",
+      "extra": true
+     },
+     {
+      "city": "lafayette",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044336/Lafayette-CA-Image.jpeg",
+       "alt": "Lafayette"
+      },
+      "title": "Lafayette, CA",
+      "href": "https://imkatconstruction.com/cities/lafayette-adu-builder/",
+      "label": "Lafayette",
+      "extra": true
+     },
+     {
+      "city": "land park",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045107/Land-Park-Sacramento-1024x640.jpg",
+       "alt": "Land Park"
+      },
+      "title": "Land Park, CA",
+      "href": "https://imkatconstruction.com/cities/land-park-adu-builder/",
+      "label": "Land Park",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "lincoln",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044137/Lincoln-CA-Apr-11-2023-1024x610.jpeg",
+       "alt": "Lincoln"
+      },
+      "title": "Lincoln, CA",
+      "href": "https://imkatconstruction.com/cities/lincoln-adu-builder/",
+      "label": "Lincoln",
+      "extra": true
+     },
+     {
+      "city": "livermore",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044230/Concannon-Estate-Aerials-1024x683.jpg",
+       "alt": "Livermore"
+      },
+      "title": "Livermore, CA",
+      "href": "https://imkatconstruction.com/cities/livermore-adu-builder/",
+      "label": "Livermore",
+      "extra": true
+     },
+     {
+      "city": "loomis",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074558/Loomis-CA.avif",
+       "alt": "Loomis"
+      },
+      "title": "Loomis, CA",
+      "href": "https://imkatconstruction.com/cities/loomis-adu-builder/",
+      "label": "Loomis",
+      "extra": true
+     },
+     {
+      "city": "los altos",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061458/City-Card-19.png",
+       "alt": "Los Altos"
+      },
+      "title": "Los Altos, CA",
+      "href": "https://imkatconstruction.com/cities/los-altos-adu-builder/",
+      "label": "Los Altos",
+      "extra": true,
+      "description": "<p>Luxury ADUs with smart layouts built for Silicon Valley homeowners.</p>"
+     },
+     {
+      "city": "los gatos",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074628/DJI_0829-scaled-2-1024x575.webp",
+       "alt": "Los Gatos"
+      },
+      "title": "Los Gatos, CA",
+      "href": "https://imkatconstruction.com/cities/los-gatos-adu-builder/",
+      "label": "Los Gatos",
+      "extra": true
+     },
+     {
+      "city": "martinez",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061514/City-Card-18-1024x683.png",
+       "alt": "Martinez"
+      },
+      "title": "Martinez, CA",
+      "href": "https://imkatconstruction.com/cities/martinez-adu-builder/",
+      "label": "Martinez",
+      "extra": true,
+      "description": "<p>Cost-effective and durable ADU designs perfect for small lots.</p>"
+     },
+     {
+      "city": "mill valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044332/Mill-Valley-CA-1024x652.jpg",
+       "alt": "Mill Valley"
+      },
+      "title": "Mill Valley, CA",
+      "href": "https://imkatconstruction.com/cities/mill-valley-adu-builder/",
+      "label": "Mill Valley",
+      "extra": true
+     },
+     {
+      "city": "milpitas",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061521/City-Card-17-1024x486.png",
+       "alt": "Milpitas"
+      },
+      "title": "Milpitas, CA",
+      "href": "https://imkatconstruction.com/cities/milpitas-adu-builder/",
+      "label": "Milpitas",
+      "extra": true,
+      "description": "<p>Add modern living space with fast-track ADU construction.</p>"
+     },
+     {
+      "city": "morgan hill",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074603/Morgan-Hill-Influencer-Tour-92.webp",
+       "alt": "Morgan Hill"
+      },
+      "title": "Morgan Hill, CA",
+      "href": "https://imkatconstruction.com/cities/morgan-hill-adu-builder/",
+      "label": "Morgan Hill",
+      "extra": true
+     },
+     {
+      "city": "mountain view",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061529/City-Card-16-1024x437.png",
+       "alt": "Mountain View"
+      },
+      "title": "Mountain View, CA",
+      "href": "https://imkatconstruction.com/cities/mountain-view-adu-builder/",
+      "label": "Mountain View",
+      "extra": true,
+      "description": "<p>Smart, energy-efficient ADUs ideal for tech professionals and investors.</p>"
+     },
+     {
+      "city": "napa",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/21062132/Napa-Image-1024x768.jpeg",
+       "alt": "Napa"
+      },
+      "title": "Napa, CA",
+      "href": "https://imkatconstruction.com/cities/napa-adu-builder/",
+      "label": "Napa",
+      "extra": true,
+      "description": "<p>Custom-built ADUs to complement Napa’s scenic, relaxed lifestyle.</p>"
+     },
+     {
+      "city": "natomas",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074610/Natomas-Creek-Sacramento.avif",
+       "alt": "Natomas"
+      },
+      "title": "Natomas, CA",
+      "href": "https://imkatconstruction.com/cities/natomas-adu-builder/",
+      "label": "Natomas",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "north highlands",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074558/North-Highlands-CA.avif",
+       "alt": "North Highlands"
+      },
+      "title": "North Highlands, CA",
+      "href": "https://imkatconstruction.com/cities/north-highlands-adu-builder/",
+      "label": "North Highlands",
+      "extra": true
+     },
+     {
+      "city": "novato",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074601/Novato-CA-0069-1024x683.webp",
+       "alt": "Novato"
+      },
+      "title": "Novato, CA",
+      "href": "https://imkatconstruction.com/cities/novato-adu-builder/",
+      "label": "Novato",
+      "extra": true
+     },
+     {
+      "city": "orangevale",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074602/Orangevale-CA.avif",
+       "alt": "Orangevale"
+      },
+      "title": "Orangevale, CA",
+      "href": "https://imkatconstruction.com/cities/orangevale-adu-builder/",
+      "label": "Orangevale",
+      "extra": true
+     },
+     {
+      "city": "pacifica",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044317/Pacifica-CA-1024x640.jpeg",
+       "alt": "Pacifica"
+      },
+      "title": "Pacifica, CA",
+      "href": "https://imkatconstruction.com/cities/pacifica-adu-builder/",
+      "label": "Pacifica",
+      "extra": true
+     },
+     {
+      "city": "palo alto",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061548/City-Card-13-1024x512.png",
+       "alt": "Palo Alto"
+      },
+      "title": "Palo Alto, CA",
+      "href": "https://imkatconstruction.com/cities/palo-alto-adu-builder/",
+      "label": "Palo Alto",
+      "extra": true,
+      "description": "<p>Premium ADUs designed to meet Palo Alto zoning and design standards.</p>"
+     },
+     {
+      "city": "penryn",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044409/Inez-exterior-edit-1024x683.png",
+       "alt": "Penryn"
+      },
+      "title": "Penryn, CA",
+      "href": "https://imkatconstruction.com/cities/penryn-adu-builder/",
+      "label": "Penryn",
+      "extra": true
+     },
+     {
+      "city": "placerville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044131/Placerville-CA-1024x666.png",
+       "alt": "Placerville"
+      },
+      "title": "Placerville, CA",
+      "href": "https://imkatconstruction.com/cities/placerville-adu-builder/",
+      "label": "Placerville",
+      "extra": true
+     },
+     {
+      "city": "pleasant hill",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main-1024x683.webp",
+       "alt": "Pleasant Hill"
+      },
+      "title": "Pleasant Hill, CA",
+      "href": "https://imkatconstruction.com/cities/pleasant-hill-adu-builder/",
+      "label": "Pleasant Hill",
+      "extra": true,
+      "description": "<p>Full-service ADU design, permitting and construction in Pleasant Hill and across Contra Costa County.</p>"
+     },
+     {
+      "city": "pleasanton",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044155/Pleasanton-1-1024x396.jpg",
+       "alt": "Pleasanton"
+      },
+      "title": "Pleasanton, CA",
+      "href": "https://imkatconstruction.com/cities/pleasanton-adu-builder/",
+      "label": "Pleasanton",
+      "extra": true
+     },
+     {
+      "city": "rancho cordova",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DJI_0204-scaled-1-1024x683.webp",
+       "alt": "Rancho Cordova"
+      },
+      "title": "Rancho Cordova, CA",
+      "href": "https://imkatconstruction.com/cities/rancho-cordova-adu-builder/",
+      "label": "Rancho Cordova",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "redwood city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061555/City-Card-12-1024x683.png",
+       "alt": "Redwood City"
+      },
+      "title": "Redwood City, CA",
+      "href": "https://imkatconstruction.com/cities/redwood-city-adu-builder/",
+      "label": "Redwood City",
+      "extra": true,
+      "description": "<p>Premium ADUs designed to meet Palo Alto zoning and design standards.</p>"
+     },
+     {
+      "city": "richmond",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061600/City-Card-11.png",
+       "alt": "Richmond"
+      },
+      "title": "Richmond, CA",
+      "href": "https://imkatconstruction.com/cities/richmond-adu-builder/",
+      "label": "Richmond",
+      "extra": true,
+      "description": "<p>Build affordable housing or rental units tailored for Richmond’s needs.</p>"
+     },
+     {
+      "city": "rio linda",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045101/Rio-Linda-CA-1024x559.jpeg",
+       "alt": "Rio Linda"
+      },
+      "title": "Rio Linda, CA",
+      "href": "https://imkatconstruction.com/cities/rio-linda-adu-builder/",
+      "label": "Rio Linda",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "rocklin",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075108/DJI_0242-scaled-1-1024x767.webp",
+       "alt": "Rocklin"
+      },
+      "title": "Rocklin, CA",
+      "href": "https://imkatconstruction.com/cities/rocklin/",
+      "label": "Rocklin",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "san francisco",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061606/City-Card-10-1024x538.png",
+       "alt": "San Francisco"
+      },
+      "title": "San Francisco, CA",
+      "href": "https://imkatconstruction.com/cities/san-francisco-adu-builder/",
+      "label": "San Francisco",
+      "extra": true,
+      "description": "<p>Compact, stylish ADUs built to maximize urban space and ROI.</p>"
+     },
+     {
+      "city": "san leandro",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044144/San-Leandro-Image.jpeg",
+       "alt": "San Leandro"
+      },
+      "title": "San Leandro, CA",
+      "href": "https://imkatconstruction.com/cities/san-leandro-adu-builder/",
+      "label": "San Leandro",
+      "extra": true
+     },
+     {
+      "city": "san mateo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061625/City-Card-8-1024x682.png",
+       "alt": "San Mateo"
+      },
+      "title": "San Mateo, CA",
+      "href": "https://imkatconstruction.com/cities/san-mateo-adu-builder/",
+      "label": "San Mateo",
+      "extra": true,
+      "description": "<p>Beautifully crafted ADUs designed to fit your existing home’s architecture.</p>"
+     },
+     {
+      "city": "san rafael",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061628/City-Card-7.png",
+       "alt": "San Rafael"
+      },
+      "title": "San Rafael, CA",
+      "href": "https://imkatconstruction.com/cities/san-rafael-adu-builder/",
+      "label": "San Rafael",
+      "extra": true,
+      "description": "<p>Transform underused land into a livable, profitable ADU.</p>"
+     },
+     {
+      "city": "san ramon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044149/Getting-Around-San-Ramon.jpg",
+       "alt": "San Ramon"
+      },
+      "title": "San Ramon, CA",
+      "href": "https://imkatconstruction.com/cities/san-ramon-adu-builder/",
+      "label": "San Ramon",
+      "extra": true
+     },
+     {
+      "city": "santa clara",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061634/City-Card-6-1024x768.png",
+       "alt": "Santa Clara"
+      },
+      "title": "Santa Clara, CA",
+      "href": "https://imkatconstruction.com/cities/santa-clara-adu-builder/",
+      "label": "Santa Clara",
+      "extra": true,
+      "description": "<p>Smart ADUs with modern designs for homeowners in the heart of the Valley.</p>"
+     },
+     {
+      "city": "santa rosa",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061638/City-Card-5-1024x538.png",
+       "alt": "Santa Rosa"
+      },
+      "title": "Santa Rosa, CA",
+      "href": "https://imkatconstruction.com/cities/santa-rosa-adu-builder/",
+      "label": "Santa Rosa",
+      "extra": true,
+      "description": "<p>Eco-friendly ADUs crafted for comfort and California weather.</p>"
+     },
+     {
+      "city": "saratoga",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044240/Saratoga-CA-Intro-2.jpg",
+       "alt": "Saratoga"
+      },
+      "title": "Saratoga, CA",
+      "href": "https://imkatconstruction.com/cities/saratoga/",
+      "label": "Saratoga",
+      "extra": true
+     },
+     {
+      "city": "sebastopol",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074601/Sebastopol-CA-1024x574.jpg",
+       "alt": "Sebastopol"
+      },
+      "title": "Sebastopol, CA",
+      "href": "https://imkatconstruction.com/cities/sebastopol-adu-builder/",
+      "label": "Sebastopol",
+      "extra": true
+     },
+     {
+      "city": "sonoma",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044224/Hot-Air-Balloon-Ride-Sonoma-1024x640.jpg",
+       "alt": "Sonoma"
+      },
+      "title": "Sonoma, CA",
+      "href": "https://imkatconstruction.com/cities/sonoma-adu-builder/",
+      "label": "Sonoma",
+      "extra": true
+     },
+     {
+      "city": "sunnyvale",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061651/City-Card-4-1024x523.png",
+       "alt": "Sunnyvale"
+      },
+      "title": "Sunnyvale, CA",
+      "href": "https://imkatconstruction.com/cities/sunnyvale-adu-builder/",
+      "label": "Sunnyvale",
+      "extra": true,
+      "description": "<p>Sleek and efficient ADUs ideal for tech families and investors alike.</p>"
+     },
+     {
+      "city": "vacaville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061700/City-Card-3-1024x682.png",
+       "alt": "Vacaville"
+      },
+      "title": "Vacaville, CA",
+      "href": "https://imkatconstruction.com/cities/vacaville-adu-builder/",
+      "label": "Vacaville",
+      "extra": true,
+      "description": "<p>Family-friendly ADUs with open layouts and practical finishes.</p>"
+     },
+     {
+      "city": "vallejo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061715/City-Card-2-1024x654.png",
+       "alt": "Vallejo"
+      },
+      "title": "Vallejo, CA",
+      "href": "https://imkatconstruction.com/cities/vallejo-adu-builder/",
+      "label": "Vallejo",
+      "extra": true,
+      "description": "<p>Affordable ADUs and garage conversions customized for your property.</p>"
+     },
+     {
+      "city": "vineyard",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074625/01-1-1-scaled-1-1024x555.jpg",
+       "alt": "Vineyard"
+      },
+      "title": "Vineyard, CA",
+      "href": "https://imkatconstruction.com/cities/vineyard-adu-builder/",
+      "label": "Vineyard",
+      "extra": true
+     },
+     {
+      "city": "walnut creek",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061722/City-Card-1024x682.png",
+       "alt": "Walnut Creek"
+      },
+      "title": "Walnut Creek, CA",
+      "href": "https://imkatconstruction.com/cities/walnut-creek-adu-builder/",
+      "label": "Walnut Creek",
+      "extra": true,
+      "description": "<p>Spacious ADUs built for families, guests, or home offices.</p>"
+     },
+     {
+      "city": "west sacramento",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044206/West-Sacramento.jpg",
+       "alt": "West Sacramento"
+      },
+      "title": "West Sacramento, CA",
+      "href": "https://imkatconstruction.com/cities/west-sacramento-adu-builder/",
+      "label": "West Sacramento",
+      "extra": true
+     },
+     {
+      "city": "woodland",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044325/Woodland-Historic-Mansion-1024x512.jpg",
+       "alt": "Woodland"
+      },
+      "title": "Woodland, CA",
+      "href": "https://imkatconstruction.com/cities/woodland-adu-builder/",
+      "label": "Woodland",
+      "extra": true
+     }
+    ],
+    "more": {
+     "label": "Show 74 more",
+     "more": "Show 74 more",
+     "less": "Show less"
+    },
+    "empty": "No cities match your search. Try a different spelling, or <a href=\"/contact/\">contact us</a>: we build across all of California.",
+    "icons": {
+     "search": "<svg aria-hidden=\"true\" fill=\"none\" viewbox=\"0 0 20 20\"><path d=\"M17.5 17.5l-3.62-3.62m0 0A6.67 6.67 0 1 0 4.45 4.45a6.67 6.67 0 0 0 9.43 9.43Z\" stroke=\"#C4A279\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path></svg>",
+     "arrow": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M15.4143 5.76188L5.34257 15.8337L4.16406 14.6552L14.2358 4.58337L15.4143 5.76188Z\" fill=\"white\" fill-rule=\"evenodd\"></path><path clip-rule=\"evenodd\" d=\"M5.83594 4.16663H15.8359V14.1666H14.1693V5.83329H5.83594V4.16663Z\" fill=\"white\" fill-rule=\"evenodd\"></path></svg>",
+     "more": "<svg aria-hidden=\"true\" fill=\"none\" viewbox=\"0 0 16 16\"><path d=\"m4 6 4 4 4-4\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.33\"></path></svg>"
+    },
+    "script": "\n    (function () {\n        var dir = document.currentScript.previousElementSibling;\n        if (!dir || !dir.classList.contains('adu-cities-dir')) return;\n        var ITEM = '.adu-cities-dir__chip, .adu-cities-dir__card';\n        dir.querySelectorAll('.adu-cities-dir__more').forEach(function (btn) {\n            btn.addEventListener('click', function () {\n                var region = btn.closest('.adu-cities-dir__region');\n                var open = region.classList.toggle('is-open');\n                btn.querySelector('span').textContent = open ? btn.dataset.less : btn.dataset.more;\n                btn.classList.toggle('is-open', open);\n            });\n        });\n        var input = dir.querySelector('.adu-cities-dir__search input');\n        var empty = dir.querySelector('.adu-cities-dir__empty');\n        input.addEventListener('input', function () {\n            var q = input.value.trim().toLowerCase();\n            var total = 0;\n            dir.classList.toggle('is-searching', q !== '');\n            dir.querySelectorAll('.adu-cities-dir__region').forEach(function (region) {\n                var any = false;\n                region.querySelectorAll(ITEM).forEach(function (item) {\n                    var hit = q === '' || item.dataset.city.indexOf(q) !== -1;\n                    item.classList.toggle('is-match', q !== '' && hit);\n                    item.classList.toggle('is-nomatch', q !== '' && !hit);\n                    if (hit) { any = true; total++; }\n                });\n                region.classList.toggle('is-empty', q !== '' && !any);\n            });\n            empty.hidden = !(q !== '' && total === 0);\n        });\n    })();\n    "
+   }
+  },
+  "why": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Why California Homeowners Build With IMKAT"
+   },
+   "text2": "<p>We’re <b>custom adu builders</b> — licensed (CSLB #1094866), rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We’re also <b>affordable adu builders</b>: no vague allowances, no surprise change orders.</p>",
+   "text3": "<p>We evaluate your Milpitas lot, utility access, and goals to create a clear project roadmap.</p>",
+   "text4": "<p>100+ verified reviews from California homeowners we’ve built with.</p>",
+   "text5": "<p>Fixed-price contracts. No surprise change orders, no vague allowances.</p>",
+   "text6": "<p>Sign this quarter and take $5,000 off your ADU — applied at contract.</p>"
+  },
+  "oneTeam": {
+   "heading1": {
+    "tag": "h3",
+    "html": "Design, Permits &amp; Construction — One Team"
+   },
+   "text1": "<p>We’re a single <b>adu construction company</b> handling every stage from concept to keys. No juggling separate designers, engineers, and general contractors — one coordinated team, one point of contact, one accountable timeline.</p>",
+   "text2": "<p>City-specific code knowledge, Title-24 energy compliance, and relationships with local plan-check desks mean faster approvals when you search <b>adu construction near me</b>. As experienced <b>adu contractors california</b>-wide, we know each jurisdiction’s quirks.</p>"
+  },
+  "estimate": {
+   "text2": "<p>Free, no-obligation quote — usually back to you within 24 hours. As the <b>adu company near me</b> California homeowners trust, we’ll price your project honestly and clearly, before you ever sign a thing.</p>"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "path": "/cities/travis-afb-adu-builder/",
+ "id": "cities-travis-afb-adu-builder",
+ "layout": "29170",
+ "root": {
+  "type": "single-post",
+  "post": "post-31791 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/bay-area/cities/travis-afb-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "text1": "Travis AFB, CA",
+   "title": {
+    "tag": "h1",
+    "html": "Travis AFB Is Not a City ADU Permit"
+   },
+   "text2": "<p>IMKAT checks whether the house is on the base, in a city, or in the Travis Reserve Area before any plans are drawn. Call (916) 702-7802.</p>"
+  },
+  "trusted": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Where a Travis-area house is actually permitted"
+   },
+   "text1": "<p>A house on Travis Air Force Base is not permitted by Fairfield or by Solano County. On-base family housing is managed by Travis Family Homes. The Military Housing Office is the Air Force contact. A house inside Fairfield uses Section 25.20.4.11. A house in Vacaville or Suisun City uses that city. A house in unincorporated Solano County, outside the Travis Reserve Area, uses Section 28.72.10(B)(2). Zone Text Amendment ZT-26-02 is not confirmed as adopted. Where the county’s 2020 text is stricter than state law, state law controls. Section 28.65 does not permit a new residential use in the Travis Reserve Area. This page does not publish a flood elevation.</p>"
+  },
+  "regulations": {
+   "heading1": {
+    "tag": "h3",
+    "html": "The base and the city line"
+   },
+   "text1": "<p>We do not build a California ADU on a leased house inside the fence. Fairfield is the city to the west. Vacaville is north. Suisun City is southwest. The Travis Reserve Area is unincorporated land around the base, and Section 28.65 does not permit a new residential use there. ZIP code 94535 is the base. A Fairfield mailing address is checked against the city limit. A lot on a well, a septic system, in a floodplain, or in a fire hazard severity zone is checked with the jurisdiction that covers it. This page does not publish a flood elevation or a clearance distance.</p>"
+  },
+  "types": {
+   "heading1": {
+    "tag": "h2",
+    "html": "No city ADU types on the base"
+   },
+   "text2": "<p>Travis Air Force Base is federal land. It has no city ADU chapter. A house on the base is not a Fairfield or Solano County permit. An off-base house is checked against the city line and the Travis Reserve Area before it is filed.</p>",
+   "text3": "<p>A detached cottage is not a base permit. On-base family housing is a lease with Travis Family Homes. The Air Force does not issue a California ADU building permit for that house.</p>",
+   "text4": "<p>An addition on a base house is housing-company work, not a city ADU. A house in Fairfield uses that city. A house in Vacaville or Suisun City uses that city.</p>",
+   "text5": "<p>A garage on the base is not converted through a city ADU permit. In the Travis Reserve Area, Section 28.65 does not permit a new residential use. A legal house there is checked with the county.</p>"
+  },
+  "cost": {
+   "heading1": {
+    "tag": "h2",
+    "html": "What an off-base ADU costs near Travis"
+   },
+   "text1": "<p>IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes, on a house we permit with a city or with Solano County. A base address is not that permit. Permit fees and utility work are separate from the build range. You get a written estimate after we see the lot and confirm who issues the permit. This page does not publish a fee dollar or a monthly rent figure. Financing for an off-base project is available through RenoFi.</p>"
+  },
+  "projects": {
+   "projects": {
+    "initial": "3",
+    "title": "ADU projects near Travis AFB",
+    "description": "No finished IMKAT unit on the site is tagged Travis AFB. A base house is not a city project. A Fairfield, Vacaville, or Suisun City unit stays on that city’s page.",
+    "viewAll": {
+     "href": "/adu-projects/",
+     "label": "View All Projects"
+    },
+    "cards": [
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/custom-750-sqft-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/pool-house-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/749-sqft-adu/"
+     }
+    ],
+    "icons": {
+     "arrow": "<svg fill=\"none\" height=\"28\" viewbox=\"0 0 28 28\" width=\"28\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M21.5837 8.0669L7.48329 22.1675L5.83337 20.5176L19.9338 6.41699L21.5837 8.0669Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n<path clip-rule=\"evenodd\" d=\"M8.16663 5.83301H22.1666V19.833H19.8333V8.16634H8.16663V5.83301Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n</svg>",
+     "location": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.9166 9.16667C12.9166 10.7775 11.6108 12.0833 9.99998 12.0833C8.38915 12.0833 7.08331 10.7775 7.08331 9.16667C7.08331 7.55583 8.38915 6.25 9.99998 6.25C11.6108 6.25 12.9166 7.55583 12.9166 9.16667Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M17.5 9.16699C17.5 15.0003 10 18.3337 10 18.3337C10 18.3337 2.5 15.0003 2.5 9.16699C2.5 5.02486 5.85787 1.66699 10 1.66699C14.1422 1.66699 17.5 5.02486 17.5 9.16699Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "project-area": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.5 2.5V17.5H2.5V2.5H17.5Z\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\"></path>\n<path d=\"M15 10.8333V15H10.8334M5.00005 9.16667L5 5H9.16672\" stroke=\"#0F0F0F\"></path>\n</svg>",
+     "bedroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.3307 14.165H1.66406\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M18.3307 17.4996V9.99707H1.66406V17.4996\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M12.5 9.99785V7.49707H7.5V9.99785\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 10.0136V5.09177C3.33594 5.04574 3.37325 5.00842 3.41927 5.00842H5.86833C6.38865 4.01385 7.67643 2.61545 9.99935 2.5C12.3082 2.60237 13.6195 4.01385 14.1398 5.00842H16.5888C16.6349 5.00842 16.6723 5.04574 16.6723 5.09177L16.6722 10.0136\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "bathroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.9974 15.833L4.16406 17.4997M14.9974 15.833L15.8307 17.4997\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16699V12.5003C3.33594 14.3412 4.82832 15.8337 6.66927 15.8337H13.3359C15.1769 15.8337 16.6693 14.3412 16.6693 12.5003V9.16699\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M1.66406 9.16699H18.3307\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16667V4.60283C3.33594 3.44147 4.27741 2.5 5.43877 2.5C6.37065 2.5 7.19139 3.11332 7.45543 4.00701L7.5026 4.16667\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M6.66406 4.99967L8.7474 3.33301\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "viewAll": "<svg aria-hidden=\"true\" fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M15.4169 5.76207L5.34521 15.8339L4.16669 14.6554L14.2384 4.58356L15.4169 5.76207Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path><path clip-rule=\"evenodd\" d=\"M5.83331 4.16644H15.8333V14.1664H14.1666V5.8331H5.83331V4.16644Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path></svg>"
+    }
+   }
+  },
+  "process": {
+   "heading1": {
+    "tag": "h2",
+    "html": "How a Travis-area address is sorted"
+   },
+   "text2": "<p>We start with the street and confirm whether it is inside the fence. A base address goes to the Military Housing Office at 344 Hangar Avenue, Building 576, or to Travis Family Homes at 1000 First Street. It does not go to a city building counter. A Fairfield address uses that city. A Vacaville or Suisun City address uses that city. An unincorporated address outside the Travis Reserve Area goes to Solano County at 675 Texas Street, Suite 5500, Fairfield. An address in the Travis Reserve Area is read against Section 28.65 before any design starts. After the jurisdiction is confirmed, our crew builds only a unit that jurisdiction has permitted, and walks it with you at handover.</p>"
+  },
+  "reasons": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Why the fence line comes first"
+   },
+   "text2": "<p>One licensed team checks the base boundary, the city line, and the Travis Reserve Area before it draws a plan. A base house is not filed as a city ADU. California license #1094866.</p>"
+  },
+  "estimate": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Get a free estimate off the base"
+   },
+   "text2": "<p>Tell us the street and whether the house is inside the fence, in Fairfield, in Vacaville, in Suisun City, or on county land. We will check the line and, if a city or the county issues the permit, send a price range. Call (916) 702-7802. The Sacramento office is at 1300 National Dr #120. The Pleasanton office is at 415 Boulder Ct, Suite 200, Pleasanton, CA 94566.</p>"
+  }
+ }
+}

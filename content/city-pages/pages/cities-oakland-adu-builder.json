@@ -1,0 +1,171 @@
+{
+ "path": "/cities/oakland-adu-builder/",
+ "id": "cities-oakland-adu-builder",
+ "layout": "29170",
+ "root": {
+  "type": "single-post",
+  "post": "post-7621 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/cities/oakland-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "title": {
+    "tag": "h1",
+    "html": "Custom ADU Builders in Oakland, California"
+   },
+   "text2": "<p>Looking for a reliable ADU builder in Oakland? IMKAT handles custom design, engineering, permitting, and construction for backyard homes across the East Bay, start to finish. Building since 1981, we’ve completed 4,500+ projects — including 250+ ADUs. Call (916) 702-7802 for a free estimate.</p>",
+   "list1": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured - CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 100+ reviews"
+     }
+    ]
+   },
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free ADU Estimate"
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured - CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 100+ reviews"
+     }
+    ]
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "trusted": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Trusted ADU Builders for Oakland Homeowners"
+   },
+   "text1": "<p>IMKAT has been building homes since 1981, with more than 4,500 projects completed — including 200-plus ADUs — all designed and built in-house. Oakland homeowners choose us for three reasons: we know the city’s ADU rules and hillside overlays inside and out, so your project clears plan check without delays; we handle full design and construction under one roof, with no outside subcontractors to coordinate; and our timelines stay fast and predictable, with most builds finishing in about eight months. We also offer financing and back every project with a solid warranty.</p>",
+   "counter1": {
+    "title": "ADUs Designed<br/>&amp; Built",
+    "prefix": "",
+    "from": "0",
+    "to": "200+",
+    "duration": "2000",
+    "delimiter": ",",
+    "shown": "0",
+    "suffix": "+"
+   },
+   "counter2": {
+    "title": "Projects Completed<br/>Since 1981",
+    "prefix": "",
+    "from": "0",
+    "to": "4500+",
+    "duration": "2000",
+    "delimiter": ",",
+    "shown": "0",
+    "suffix": "+"
+   }
+  },
+  "regulations": {
+   "heading1": {
+    "tag": "h3",
+    "html": "Oakland ADU Regulations Made Simple"
+   },
+   "text1": "<p>Oakland adds its own rules on top of state law. A new detached unit is generally capped at 850 sq ft for a studio or one bedroom and 1,000 sq ft for two or more, with 4-foot side and rear setbacks and a 16- to 20-foot height limit depending on placement. Parking is waived in mapped transit areas, while hillside parcels in the fire zone face tighter limits and some allow a conversion only. We check current Oakland ADU requirements before drawing anything, pull the permit, and respond to plan check for you.</p>"
+  },
+  "types": {
+   "text1": "buildings",
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU Options That Fit Oakland Homes"
+   },
+   "text2": "<p>The right unit depends on your lot, your budget, and how you plan to use the space. Here’s how the three main options fit an Oakland property.</p>",
+   "text3": "<p>A standalone unit that stands fully separate from your main house — the strongest rent and the most privacy, with about 8 to 10 months from design to keys. On a typical narrow Oakland lot it usually fits behind the house.</p>",
+   "text4": "<p>An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down — a strong fit for the shallow backyards common in Oakland’s flatlands.</p>",
+   "heading4": {
+    "tag": "h3",
+    "html": "Garage Conversions"
+   },
+   "text5": "<p>A garage conversion in Oakland reuses your existing foundation, walls, and roof, which often means a faster build and a smaller budget than starting from scratch. The investment goes into insulation, layout, plumbing, and finishes.</p>"
+  },
+  "cost": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Estimate Your Oakland ADU Cost"
+   },
+   "text1": "<p>Most Oakland projects land in these ranges: garage conversions around $110,000 to $170,000, attached units $180,000 to $280,000, and detached units $250,000 to $400,000. Sloped hillside sites add roughly 15% to 30%, and city fees and utility hookups are quoted separately. We also make projects easier to fund: loans, HELOC options, and in-house financing plans. Use our cost calculator with Alameda County selected to get a real estimate before you commit to anything.</p>",
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Book a Free Consultation"
+   }
+  },
+  "process": {
+   "text1": "Process",
+   "text2": "<p>We keep the process moving in four clear stages. First, we plan strategically around your lot, budget, and goals — including the site work Oakland parcels often need. Then we handle design and permitting to secure city approval: architectural drawings, engineering, and Oakland submissions, all in-house. Next, our own crews build the unit. Finally, we hand over a finished ADU that’s ready to rent and earn. One team owns every stage, so nothing gets lost between separate vendors.</p>"
+  },
+  "reasons": {
+   "text1": "why choose us",
+   "heading1": {
+    "tag": "h2",
+    "html": "Smart Reasons to Build an ADU on Your Oakland Property"
+   },
+   "text2": "<p>A one-bedroom ADU on your Oakland lot typically rents for about $2,000 to $2,700 a month, and rents here sit near the top of the East Bay with demand staying tight. A permitted unit also raises resale value, since buyers pay more for a lot that already earns income. Family is the other big driver: aging parents or grown kids get their own door and kitchen a few steps from the main house, and the property stays flexible if those needs change later.</p>",
+   "heading2": {
+    "tag": "h3",
+    "html": "45+"
+   },
+   "text3": "Years building homes",
+   "text4": "Licensed in-house team",
+   "heading5": {
+    "tag": "h3",
+    "html": "100+"
+   }
+  },
+  "estimate": {
+   "text1": "Free Feasibility Review",
+   "heading1": {
+    "tag": "h2",
+    "html": "Request a Free Oakland ADU Estimate"
+   },
+   "text2": "<p>Ready to turn your backyard into rental income? Every Oakland lot has its own layout, slope, utility picture, and numbers — the estimate that matters is the one based on your actual property, not a citywide average. We’ll walk your lot, run your rental projections, and give you an honest picture of what’s possible and what it’ll cost. The first conversation is always free — fill out our booking form or call (916) 702-7802 to get started.</p>",
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free Estimate"
+   }
+  }
+ }
+}

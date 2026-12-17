@@ -1,0 +1,354 @@
+{
+ "path": "/reno/cities/gerlach-adu-builder/",
+ "id": "reno-cities-gerlach-adu-builder",
+ "layout": "29170",
+ "root": {
+  "type": "single-post",
+  "post": "post-30748 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/reno/cities/gerlach-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "text1": "Gerlach, NV",
+   "title": {
+    "tag": "h1",
+    "html": "Gerlach ADU Builder for High Desert Lots"
+   },
+   "text2": "<p>IMKAT designs, permits, and builds ADUs in Gerlach. Washoe County reviews the plans. One team handles the design, the submittal, and the construction. Call (916) 702-7802 for a free estimate.</p>",
+   "list1": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured, CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 68 reviews"
+     }
+    ]
+   },
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a free estimate."
+   },
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured, CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 68 reviews"
+     }
+    ]
+   }
+  },
+  "trusted": {
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU design and construction for Gerlach"
+   },
+   "text1": "<p>A house in Gerlach is permitted by Washoe County under Development Code Sections 110.306.20 and 110.306.25. Article 206 is the High Desert modifier. It does not add a separate ADU size cap. IMKAT prepares the design, structural engineering, and the energy report, then submits the building permit. A detached unit in Medium Density Suburban needs an administrative review, and so does any detached unit on a lot of half an acre or less. A lot under 12,000 sq. ft. cannot take a detached unit. The Gerlach General Improvement District provides water and sewer where a connection is available. The district office is at 410 Cottonwood Street, 775-557-2601. A lot the district cannot serve is checked for a well and a septic system. Northern Nevada Public Health reviews septic capacity. The county says parcels of about an acre or larger generally meet that threshold, and the master plan describes most Gerlach house lots as under half an acre. The master plan also says water in the Honey Lake Basin is fully appropriated, so a new well is not assumed. A mapped flood hazard is checked under Article 416. The county’s planning desk is 775-328-6100. Empire, south on Highway 447, is a separate town. Nixon, farther south, is on the Pyramid Lake Indian Reservation.</p>",
+   "counter1": {
+    "title": "Years of Combined Building Experience",
+    "prefix": "",
+    "from": "0",
+    "to": "10",
+    "duration": "2000",
+    "delimiter": ",",
+    "shown": "0",
+    "suffix": "+"
+   }
+  },
+  "regulations": {
+   "heading1": {
+    "tag": "h3",
+    "html": "Main Street, Diablo Drive, and Cottonwood Street"
+   },
+   "text1": "<p>We build on house lots in Gerlach: Main Street, which is Highway 447 through town, Diablo Drive, and Cottonwood Street. The county master plan describes most of these residential lots as under half an acre, with some larger lots and commercial parcels mixed in. A vacant commercial lot, the school, and the transfer station are not house lots. State Route 34 runs north toward the Black Rock Desert. The playa, and the temporary city built for Burning Man, are not parcels for an ADU. Black Rock Station, on Jackson Lane, has its own specific plan. Empire is the next town south. We check the zone, the lot size, whether the Gerlach General Improvement District can serve the lot, and any mapped flood hazard before design.</p>"
+  },
+  "types": {
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU options for Gerlach houses"
+   },
+   "text2": "<p>Washoe County allows one ADU or one set of guest quarters on a parcel, not both. An ADU has a kitchen and a bathroom. Guest quarters do not have a kitchen. The county does not limit the unit to family members, and a long-term rental is allowed. A recreational vehicle cannot be used as the ADU. The right size depends on the zone, the house, and whether the lot is on the district system or on a well and septic. A lot under 12,000 sq. ft. uses an attached unit.</p>",
+   "text3": "<p>A standalone home with its own kitchen and bath. The lot has to be at least 12,000 sq. ft. A lot under half an acre can still clear that line. On Medium Density Suburban and High Density Suburban the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. On the other residential zones, and on General Rural, the cap is 1,500 sq. ft. or half the house. Medium Density Suburban needs an administrative review for a detached unit, and so does any detached unit on half an acre or less. Garages, attics, and basements that are not legal living space are left out of the house size. A unit 12 feet tall or less that qualifies as a minor ADU can sit 5 feet from the side and rear lines. A taller unit uses the setbacks for the main house. A manufactured or modular home can be the ADU only when it was built within six years of placement, is permanently affixed, and is converted to real property. Article 206 lets a manufactured home be the primary house in this planning area. That rule does not turn an older mobile home, or an RV, into the ADU. The area plan does not publish one town-wide floor height.</p>",
+   "text4": "<p>Living space that shares a wall or ceiling with the habitable part of the house, or that sits over an attached garage. A breezeway or a deck does not make it attached. The lot needs at least 5,000 sq. ft. In Medium Density Suburban and High Density Suburban the cap is 1,200 sq. ft. or half the habitable area of the house, whichever is less. The exterior door cannot be on the same wall as the main front door. This is the path for a town lot under 12,000 sq. ft. In the mapped Downtown Gerlach area, a General Commercial parcel may have a house without a special use permit. An attached unit is still accessory to that house. A shop with no house is not an ADU lot. The unit still has to clear the district water and sewer, or the well and septic, and any mapped flood hazard.</p>",
+   "heading4": {
+    "tag": "h3",
+    "html": "Garage Conversions"
+   },
+   "text5": "<p>An existing garage or accessory building turned into the ADU. If the building is detached, the lot still has to meet the 12,000 sq. ft. rule and the detached size cap. A structure that was connected to water or sewer under a recorded “not a dwelling” restriction has to have that restriction released before it can become an ADU. A manufactured or modular home built within six years of placement can be used as a detached ADU when it is permanently affixed and converted to real property. An older mobile home, and an RV, cannot. In the mapped downtown, new work should use materials that blend with the desert, with wood, stone, stucco, or a related material called out in Section 110.206.25. That is a character guideline. It is not a second size cap.</p>"
+  },
+  "cost": {
+   "heading1": {
+    "tag": "h2",
+    "html": "What an ADU costs in Gerlach"
+   },
+   "text1": "<p>IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A conversion inside the existing house is usually the lower end. A new detached home costs more. County building fees, a regional road impact fee, and a park construction tax are separate, and a district connection, a well meter, a septic upgrade, or power work can add to the site work. The county does not publish one flat fee for those items. You get a written estimate after we see the lot. Financing is available through RenoFi.</p>"
+  },
+  "projects": {
+   "projects": {
+    "initial": "3",
+    "title": "ADU projects near Gerlach",
+    "description": "IMKAT has not published a finished project inside Gerlach. The work below is from the same team. A plan is drawn to the county cap for that zone, and a detached unit is drawn only when the lot is at least 12,000 sq. ft.",
+    "viewAll": {
+     "href": "/adu-projects/",
+     "label": "View All Projects"
+    },
+    "cards": [
+     {
+      "project": "https://imkatconstruction.com/reno/project/model-a3-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/falcon-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/office-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/624-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/studio-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/997-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/duplex-adu-3/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/393-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/carr-hall-ad/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/crested-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/auburn-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/747-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/ottoman-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/attached-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/490-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/model-b1-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/model-b2-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/c1-model-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/farmhouse-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/duplex-adu-5/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/custom-750-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/duplex-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/urban-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/benham-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/duplex-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/610-sqft-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/loft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/spanish-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/600-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/model-a1-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/montril-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/750-sqft-country-home/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/c2-model-ad/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/farmhouse-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/676-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/model-b1-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/750-sqft-adu-el-dorado-hills/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/duplex-adu-6/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/duplex-adu-4/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/ascolano-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/auburn-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/943-sqft-spanish-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/l-shaped-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/larch-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/pool-house-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/3-story-duplex/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/749-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/462-sqft-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/spanish-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/spanish-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/davis-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/u-st-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/reno/project/larch-adu/",
+      "hidden": true
+     }
+    ],
+    "icons": {
+     "arrow": "<svg fill=\"none\" height=\"28\" viewbox=\"0 0 28 28\" width=\"28\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M21.5837 8.0669L7.48329 22.1675L5.83337 20.5176L19.9338 6.41699L21.5837 8.0669Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n<path clip-rule=\"evenodd\" d=\"M8.16663 5.83301H22.1666V19.833H19.8333V8.16634H8.16663V5.83301Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n</svg>",
+     "location": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.9166 9.16667C12.9166 10.7775 11.6108 12.0833 9.99998 12.0833C8.38915 12.0833 7.08331 10.7775 7.08331 9.16667C7.08331 7.55583 8.38915 6.25 9.99998 6.25C11.6108 6.25 12.9166 7.55583 12.9166 9.16667Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M17.5 9.16699C17.5 15.0003 10 18.3337 10 18.3337C10 18.3337 2.5 15.0003 2.5 9.16699C2.5 5.02486 5.85787 1.66699 10 1.66699C14.1422 1.66699 17.5 5.02486 17.5 9.16699Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "project-area": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.5 2.5V17.5H2.5V2.5H17.5Z\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\"></path>\n<path d=\"M15 10.8333V15H10.8334M5.00005 9.16667L5 5H9.16672\" stroke=\"#0F0F0F\"></path>\n</svg>",
+     "bedroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.3307 14.165H1.66406\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M18.3307 17.4996V9.99707H1.66406V17.4996\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M12.5 9.99785V7.49707H7.5V9.99785\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 10.0136V5.09177C3.33594 5.04574 3.37325 5.00842 3.41927 5.00842H5.86833C6.38865 4.01385 7.67643 2.61545 9.99935 2.5C12.3082 2.60237 13.6195 4.01385 14.1398 5.00842H16.5888C16.6349 5.00842 16.6723 5.04574 16.6723 5.09177L16.6722 10.0136\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "bathroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.9974 15.833L4.16406 17.4997M14.9974 15.833L15.8307 17.4997\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16699V12.5003C3.33594 14.3412 4.82832 15.8337 6.66927 15.8337H13.3359C15.1769 15.8337 16.6693 14.3412 16.6693 12.5003V9.16699\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M1.66406 9.16699H18.3307\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16667V4.60283C3.33594 3.44147 4.27741 2.5 5.43877 2.5C6.37065 2.5 7.19139 3.11332 7.45543 4.00701L7.5026 4.16667\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M6.66406 4.99967L8.7474 3.33301\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "viewAll": "<svg aria-hidden=\"true\" fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M15.4169 5.76207L5.34521 15.8339L4.16669 14.6554L14.2384 4.58356L15.4169 5.76207Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path><path clip-rule=\"evenodd\" d=\"M5.83331 4.16644H15.8333V14.1664H14.1666V5.8331H5.83331V4.16644Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path></svg>",
+     "more": "<svg aria-hidden=\"true\" fill=\"none\" height=\"16\" viewbox=\"0 0 15.9949 15.9949\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3.99872 5.99809L7.99745 9.99681L11.9962 5.99809\" stroke=\"#5A4B38\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.33291\"></path></svg>"
+    },
+    "more": {
+     "remaining": "50",
+     "label": "Show 50 more"
+    }
+   }
+  },
+  "process": {
+   "heading1": {
+    "tag": "h2",
+    "html": "How a Gerlach ADU gets built"
+   },
+   "text2": "<p>We start with the parcel: the zoning district, the lot size, whether the Gerlach General Improvement District can serve it, and whether a mapped flood hazard crosses the yard. Then we design to that zone’s size cap, complete engineering and the energy report, and submit to Washoe County. A detached unit in Medium Density Suburban, and any detached unit on half an acre or less, goes through administrative review. After approval, our crew builds the unit and walks it with you at handover.</p>"
+  },
+  "reasons": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Why Gerlach homeowners build with IMKAT"
+   },
+   "text2": "<p>One licensed team designs the unit to Washoe County’s lot-size and zone cap, matches it to the house, files the county permit, and builds it. The price is in the proposal before construction starts. California license #1094866.</p>"
+  },
+  "estimate": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Get a free ADU estimate in Gerlach"
+   },
+   "text2": "<p>Tell us the lot size, the street, and whether the lot is on the Gerlach General Improvement District system. Tell us if you want a detached unit, an addition, or a garage conversion. We will check the county cap and whether the lot is large enough for a detached unit, then send a price range. Call (916) 702-7802.</p>"
+  }
+ }
+}

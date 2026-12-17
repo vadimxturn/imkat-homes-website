@@ -1,0 +1,103 @@
+{
+ "path": "/cities/cotati-adu-builder/",
+ "id": "cities-cotati-adu-builder",
+ "layout": "29170",
+ "root": {
+  "type": "single-post",
+  "post": "post-31717 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/bay-area/cities/cotati-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "text1": "Cotati, CA",
+   "title": {
+    "tag": "h1",
+    "html": "Cotati ADU Builder for City Lots"
+   },
+   "text2": "<p>IMKAT designs, permits, and builds ADUs in Cotati. One team handles the plans, the city submittal, and the construction. Call (916) 702-7802 for a free estimate.</p>"
+  },
+  "trusted": {
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU design and construction for Cotati"
+   },
+   "text1": "<p>A project in Cotati is permitted by the city under Municipal Code Section 17.42.170. IMKAT prepares the design, structural engineering, and Title 24 report, submits the permit, and builds the unit. On a lot under one-half acre, a unit with less than two bedrooms may be 850 sq. ft., and a unit with two or more bedrooms may be 1,000 sq. ft. A detached unit on a lot of one-half acre or more may be 1,200 sq. ft. The permit is ministerial when it meets the section and state ADU law. The city’s guide says a complete application is reviewed, with comments, within 30 days. State law requires a decision within 60 days of a complete application. If the city misses that deadline, the application is deemed approved. The city supplies water and collects the sewer. Rancho Adobe Fire Protection District covers the houses. A lot in a floodplain is checked. This page does not publish a flood elevation.</p>"
+  },
+  "regulations": {
+   "heading1": {
+    "tag": "h3",
+    "html": "Around the hexagonal plaza"
+   },
+   "text1": "<p>We build on houses inside Cotati, around the plaza, along Old Redwood Highway, and on the east side. A shop with no house is not an ADU site. Rohnert Park and Petaluma are separate cities. Penngrove is unincorporated Sonoma County. ZIP code 94931 is not, by itself, proof of the city line. A lot on city water and city sewer is the usual case. A lot on a septic system, a well, in a floodplain, or in a fire hazard severity zone is checked before design. This page does not publish a flood elevation or a clearance distance.</p>"
+  },
+  "types": {
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU options for houses in Cotati"
+   },
+   "text2": "<p>Cotati follows Section 17.42.170. On a lot under one-half acre, a studio or one bedroom may be 850 sq. ft. and a larger unit may be 1,000 sq. ft. A detached unit on a half-acre lot or larger may be 1,200 sq. ft.</p>",
+   "text3": "<p>A standalone home in the yard. On a lot under one-half acre it may be 850 sq. ft. for one bedroom or less, or 1,000 sq. ft. with more bedrooms. A half-acre lot or larger may take 1,200 sq. ft. Side and rear setbacks are 4 ft.</p>",
+   "text4": "<p>An addition that shares a wall with the house. It may not exceed half the existing house, and that limit cannot cut the unit below 800 sq. ft. Side and rear setbacks are 4 ft. Height in a reduced setback is 25 ft. It needs its own entrance.</p>",
+   "text5": "<p>An existing garage or house space turned into living space. The converted walls take no new setback. The structure may add up to 150 sq. ft. for the entry. Removing the garage does not require replacement parking.</p>"
+  },
+  "cost": {
+   "heading1": {
+    "tag": "h2",
+    "html": "What an ADU costs in Cotati"
+   },
+   "text1": "<p>IMKAT builds range from $125,000 to $300,000 or more, depending on size and finishes. A garage conversion is usually the lower end. A new detached home costs more. City permit fees and utility work are separate. An ADU of 750 sq. ft. or less, and a junior unit, are exempt from city impact fees. An ADU larger than 750 sq. ft. may be charged an impact fee in proportion to the main house. A conversion of existing space does not need a new water or sewer connection or a connection fee unless the unit is built with a new house. A unit under 500 sq. ft. is not charged a school fee. A unit of 500 sq. ft. or more may be charged a school fee by the Cotati-Rohnert Park Unified School District. You get a written estimate after we see the lot. Financing is available through RenoFi.</p>"
+  },
+  "projects": {
+   "projects": {
+    "initial": "3",
+    "title": "ADU projects in Cotati",
+    "description": "No finished IMKAT unit on the site is tagged Cotati. A city project is designed, permitted with the city, and built by this team. A Rohnert Park, Petaluma, or Penngrove unit stays on that page.",
+    "viewAll": {
+     "href": "/adu-projects/",
+     "label": "View All Projects"
+    },
+    "cards": [
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/custom-750-sqft-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/pool-house-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/749-sqft-adu/"
+     }
+    ],
+    "icons": {
+     "arrow": "<svg fill=\"none\" height=\"28\" viewbox=\"0 0 28 28\" width=\"28\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M21.5837 8.0669L7.48329 22.1675L5.83337 20.5176L19.9338 6.41699L21.5837 8.0669Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n<path clip-rule=\"evenodd\" d=\"M8.16663 5.83301H22.1666V19.833H19.8333V8.16634H8.16663V5.83301Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n</svg>",
+     "location": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.9166 9.16667C12.9166 10.7775 11.6108 12.0833 9.99998 12.0833C8.38915 12.0833 7.08331 10.7775 7.08331 9.16667C7.08331 7.55583 8.38915 6.25 9.99998 6.25C11.6108 6.25 12.9166 7.55583 12.9166 9.16667Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M17.5 9.16699C17.5 15.0003 10 18.3337 10 18.3337C10 18.3337 2.5 15.0003 2.5 9.16699C2.5 5.02486 5.85787 1.66699 10 1.66699C14.1422 1.66699 17.5 5.02486 17.5 9.16699Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "project-area": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.5 2.5V17.5H2.5V2.5H17.5Z\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\"></path>\n<path d=\"M15 10.8333V15H10.8334M5.00005 9.16667L5 5H9.16672\" stroke=\"#0F0F0F\"></path>\n</svg>",
+     "bedroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.3307 14.165H1.66406\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M18.3307 17.4996V9.99707H1.66406V17.4996\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M12.5 9.99785V7.49707H7.5V9.99785\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 10.0136V5.09177C3.33594 5.04574 3.37325 5.00842 3.41927 5.00842H5.86833C6.38865 4.01385 7.67643 2.61545 9.99935 2.5C12.3082 2.60237 13.6195 4.01385 14.1398 5.00842H16.5888C16.6349 5.00842 16.6723 5.04574 16.6723 5.09177L16.6722 10.0136\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "bathroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.9974 15.833L4.16406 17.4997M14.9974 15.833L15.8307 17.4997\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16699V12.5003C3.33594 14.3412 4.82832 15.8337 6.66927 15.8337H13.3359C15.1769 15.8337 16.6693 14.3412 16.6693 12.5003V9.16699\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M1.66406 9.16699H18.3307\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16667V4.60283C3.33594 3.44147 4.27741 2.5 5.43877 2.5C6.37065 2.5 7.19139 3.11332 7.45543 4.00701L7.5026 4.16667\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M6.66406 4.99967L8.7474 3.33301\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "viewAll": "<svg aria-hidden=\"true\" fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M15.4169 5.76207L5.34521 15.8339L4.16669 14.6554L14.2384 4.58356L15.4169 5.76207Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path><path clip-rule=\"evenodd\" d=\"M5.83331 4.16644H15.8333V14.1664H14.1666V5.8331H5.83331V4.16644Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path></svg>"
+    }
+   }
+  },
+  "process": {
+   "heading1": {
+    "tag": "h2",
+    "html": "How a Cotati ADU gets built"
+   },
+   "text2": "<p>We start with the address and confirm it is inside Cotati, not in Rohnert Park, Petaluma, or unincorporated Penngrove. Then we read the zone, the lot, the water and sewer, and the setbacks, complete engineering and Title 24, and submit to Community Development at 201 West Sierra Avenue. The city uses Cloudpermit. A separate fire application goes to the Rancho Adobe Fire Protection District. The city’s guide says a complete application is reviewed, with comments, within 30 days, and a resubmittal takes about two to four weeks. A unit that meets Section 17.42.170 is ministerial. State law requires a decision within 60 days of a complete application. If the city misses that deadline, the application is deemed approved. An address for the unit is requested from the Building Department. After approval, our crew builds the unit and walks it with you at handover.</p>"
+  },
+  "reasons": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Why homeowners in Cotati build with IMKAT"
+   },
+   "text2": "<p>One licensed team designs the unit to the city’s size cap for that lot, files it with Community Development, and builds it. The price is in the proposal before construction starts. California license #1094866.</p>"
+  },
+  "estimate": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Get a free ADU estimate in Cotati"
+   },
+   "text2": "<p>Tell us the street and whether you want a detached unit, an addition, or a garage conversion. We will check the lot, the city line, the water and sewer, and the setbacks, and send a price range. Call (916) 702-7802. The Sacramento office is at 1300 National Dr #120. The Pleasanton office is at 415 Boulder Ct, Suite 200, Pleasanton, CA 94566.</p>"
+  }
+ }
+}

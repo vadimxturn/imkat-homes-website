@@ -1,0 +1,77 @@
+{
+ "path": "/cities/sunnyvale-adu-builder/",
+ "id": "cities-sunnyvale-adu-builder",
+ "layout": "7699",
+ "root": {
+  "type": "single-post",
+  "post": "post-7611 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/cities/sunnyvale-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "title": {
+    "tag": "h1",
+    "html": "Custom ADU builders in <br/>Sunnyvale, California"
+   }
+  },
+  "calculator": {
+   "calculator": {
+    "size": 600,
+    "presets": [
+     {
+      "label": "Studio",
+      "size": 350
+     },
+     {
+      "label": "1 Bed",
+      "size": 600
+     },
+     {
+      "label": "2 Bed",
+      "size": 750
+     },
+     {
+      "label": "3 Bed",
+      "size": 1200
+     }
+    ],
+    "counties": [
+     "Alameda",
+     "Amador",
+     "Butte",
+     "Calaveras",
+     "Colusa",
+     "Contra Costa",
+     "Jackson",
+     "El Dorado",
+     "Glenn",
+     "Marin",
+     "Napa",
+     "Nevada County",
+     "Placer",
+     "Sacramento",
+     "San Francisco",
+     "San Joaquin",
+     "San Mateo",
+     "Santa Clara",
+     "Solano",
+     "Sonoma",
+     "Stanislaus",
+     "Sutter",
+     "Yolo",
+     "Washoe",
+     "Carson City",
+     "Storey",
+     "Douglas",
+     "Lyon"
+    ],
+    "head": {
+     "eyebrow": "Cost Calculator",
+     "title": "Estimate your ADU cost in Sunnyvale",
+     "text": "Use our quick ADU calculator to get an estimated build cost based on your preferred size, layout, and finishes. Designed for Sunnyvale homeowners, this tool gives you a fast, realistic price range before scheduling a consultation."
+    }
+   }
+  }
+ }
+}

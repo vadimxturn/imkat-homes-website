@@ -1,0 +1,199 @@
+{
+ "path": "/cities/concord-adu-builder/",
+ "id": "cities-concord-adu-builder",
+ "layout": "29170",
+ "root": {
+  "type": "single-post",
+  "post": "post-7632 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/cities/concord-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "title": {
+    "tag": "h1",
+    "html": "Concord ADU Builder - Custom Backyard Homes in Contra Costa County"
+   },
+   "text2": "<p>Looking for a reliable team to build a Concord, CA ADU on your property? We handle custom design, local permits, and complete construction of your backyard home from start to finish. Reach out to our local team today for a free estimate. Call (916) 702-7802.</p>",
+   "list1": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured - CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 100+ reviews"
+     }
+    ]
+   },
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free ADU Estimate"
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured - CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 100+ reviews"
+     }
+    ]
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "trusted": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Full-Service ADU Builders in Concord, CA"
+   },
+   "text1": "<p>As one of the ADU builders Concord residents trust for straightforward, no-surprises projects, we make expanding your property genuinely easy. Our team manages pre-construction planning, architectural blueprints, structural engineering, and the physical build. You won’t need to juggle multiple contractors on your own, since we handle every step in-house.</p>",
+   "counter1": {
+    "title": "Years of Combined Building Experience",
+    "prefix": "",
+    "from": "0",
+    "to": "10",
+    "duration": "2000",
+    "delimiter": ",",
+    "shown": "0",
+    "suffix": "+"
+   }
+  },
+  "regulations": {
+   "heading1": {
+    "tag": "h3",
+    "html": "Serving Concord &amp; Surrounding East Bay Cities"
+   },
+   "text1": "<p>We enjoy building near Todos Santos Plaza and the neighborhoods surrounding downtown Concord. If you’re looking for an ADU contractor Concord families actually recommend to their neighbors, we’re a strong local choice. We also serve nearby communities, including Pleasant Hill and Walnut Creek.</p>"
+  },
+  "types": {
+   "text1": "buildings",
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU Types We Build in Concord"
+   },
+   "text2": "<p>Every lot in Contra Costa County has its own dimensions and quirks. Our ADU contractors’ Concord team offers flexible ADU models tailored to your yard, budget, and style.</p>",
+   "text3": "<p>A standalone unit offers real privacy and is well-suited for housing aging parents, giving adult kids their own space, or setting up a quiet home office away from the main house.</p>",
+   "text4": "<p>Our ADU construction team in Concord, CA, also builds attached units connected directly to your existing home. This route adds comfortable square footage while keeping loved ones close under one shared roofline and preserving more of your yard.</p>",
+   "heading4": {
+    "tag": "h3",
+    "html": "Garage Conversions"
+   },
+   "text5": "<p>Turning a dusty garage into a bright, modern apartment uses your existing foundation and framing, which makes it one of the faster, more budget-friendly paths to extra living space.</p>"
+  },
+  "cost": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Concord ADU Cost &amp; Financing"
+   },
+   "text1": "<p>Your final price depends on size and the finishes you choose. A basic garage conversion runs less than a large detached custom build. We provide clear, upfront pricing for your ADU project in Concord, CA, with no hidden fees, and we offer ADU financing options through RenoFi to help make the build more comfortable on your budget.</p>",
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Book a Free Consultation"
+   }
+  },
+  "projects": {
+   "projects": {
+    "initial": "3",
+    "title": "Our ADU Projects",
+    "description": "Our ADU construction California service footprint covers two core regions and 70+ cities — the Greater Sacramento Area and the San Francisco Bay Area.",
+    "viewAll": {
+     "href": "/adu-projects/",
+     "label": "View All Projects"
+    },
+    "cards": [
+     {
+      "project": "https://imkatconstruction.com/project/orchard-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/project/749-sqft-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/project/pool-house-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/project/custom-750-sqft-adu/",
+      "hidden": true
+     }
+    ],
+    "icons": {
+     "arrow": "<svg fill=\"none\" height=\"28\" viewbox=\"0 0 28 28\" width=\"28\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M21.5837 8.0669L7.48329 22.1675L5.83337 20.5176L19.9338 6.41699L21.5837 8.0669Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n<path clip-rule=\"evenodd\" d=\"M8.16663 5.83301H22.1666V19.833H19.8333V8.16634H8.16663V5.83301Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n</svg>",
+     "location": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.9166 9.16667C12.9166 10.7775 11.6108 12.0833 9.99998 12.0833C8.38915 12.0833 7.08331 10.7775 7.08331 9.16667C7.08331 7.55583 8.38915 6.25 9.99998 6.25C11.6108 6.25 12.9166 7.55583 12.9166 9.16667Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M17.5 9.16699C17.5 15.0003 10 18.3337 10 18.3337C10 18.3337 2.5 15.0003 2.5 9.16699C2.5 5.02486 5.85787 1.66699 10 1.66699C14.1422 1.66699 17.5 5.02486 17.5 9.16699Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "project-area": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.5 2.5V17.5H2.5V2.5H17.5Z\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\"></path>\n<path d=\"M15 10.8333V15H10.8334M5.00005 9.16667L5 5H9.16672\" stroke=\"#0F0F0F\"></path>\n</svg>",
+     "bedroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.3307 14.165H1.66406\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M18.3307 17.4996V9.99707H1.66406V17.4996\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M12.5 9.99785V7.49707H7.5V9.99785\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 10.0136V5.09177C3.33594 5.04574 3.37325 5.00842 3.41927 5.00842H5.86833C6.38865 4.01385 7.67643 2.61545 9.99935 2.5C12.3082 2.60237 13.6195 4.01385 14.1398 5.00842H16.5888C16.6349 5.00842 16.6723 5.04574 16.6723 5.09177L16.6722 10.0136\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "bathroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.9974 15.833L4.16406 17.4997M14.9974 15.833L15.8307 17.4997\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16699V12.5003C3.33594 14.3412 4.82832 15.8337 6.66927 15.8337H13.3359C15.1769 15.8337 16.6693 14.3412 16.6693 12.5003V9.16699\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M1.66406 9.16699H18.3307\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16667V4.60283C3.33594 3.44147 4.27741 2.5 5.43877 2.5C6.37065 2.5 7.19139 3.11332 7.45543 4.00701L7.5026 4.16667\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M6.66406 4.99967L8.7474 3.33301\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "viewAll": "<svg aria-hidden=\"true\" fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M15.4169 5.76207L5.34521 15.8339L4.16669 14.6554L14.2384 4.58356L15.4169 5.76207Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path><path clip-rule=\"evenodd\" d=\"M5.83331 4.16644H15.8333V14.1664H14.1666V5.8331H5.83331V4.16644Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path></svg>",
+     "more": "<svg aria-hidden=\"true\" fill=\"none\" height=\"16\" viewbox=\"0 0 15.9949 15.9949\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3.99872 5.99809L7.99745 9.99681L11.9962 5.99809\" stroke=\"#5A4B38\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.33291\"></path></svg>"
+    },
+    "more": {
+     "remaining": "1",
+     "label": "Show 1 more"
+    }
+   }
+  },
+  "process": {
+   "text1": "Process",
+   "heading1": {
+    "tag": "h2",
+    "html": "Our ADU Construction Process in Concord"
+   },
+   "text2": "<p>Our organized ADU process keeps your project moving without unnecessary delays. We start with a thorough lot evaluation, then finalize your architectural design. From there, our crews build your new home cleanly and efficiently. Local property rules can get confusing fast — every project must comply with current City of Concord ADU regulations covering setbacks, lot coverage, and building height. Our team draws up the plans and secures all required city permits directly, so your new unit is fully legal and safe to occupy.</p>"
+  },
+  "reasons": {
+   "text1": "why choose us",
+   "heading1": {
+    "tag": "h2",
+    "html": "Why Choose IMKAT as Your Concord ADU Builder"
+   },
+   "text2": "<p>A project this size deserves a builder with a real track record. IMKAT is a highly rated ADU builder that Concord homeowners trust, holding a 4.9★ rating. We carry CA license #1094866 and have completed over 150 successful backyard builds across the region. We manage the entire process from start to finish, so you can stay focused on everything else in your life.</p>",
+   "text4": "Licensed in-house team",
+   "heading5": {
+    "tag": "h3",
+    "html": "100+"
+   }
+  },
+  "estimate": {
+   "text1": "Free Feasibility Review",
+   "heading1": {
+    "tag": "h2",
+    "html": "Get a Free Concord ADU Estimate"
+   },
+   "text2": "<p>Ready to build the extra living space your property’s been missing? We’re here to help you get real value out of your East Bay home. Get a free ADU estimate in Concord, CA today. Call our local team at (916) 702-7802 to talk through your backyard project.</p>",
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free Estimate"
+   }
+  }
+ }
+}
