@@ -85,3 +85,8 @@ body main .imk-reno-more a:hover { background: #D7B285; }
 
 /* Home page slideshow: the hidden slides wait until the first photo and the rest of the page are there (class set in WpPage.jsx) */
 html:not(.imk-loaded) #hero-slideshow .slide:not(.active) { background-image: none !important; }
+
+/* /cities/: left-align wrapped checklist lines next to their icon on phones */
+@media (max-width: 767px) {
+  body main [data-id="68ef8a01"] .elementor-icon-list-item { text-align: left !important; align-items: flex-start !important; }
+}
