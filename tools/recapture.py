@@ -50,6 +50,7 @@ def elementor_root(html):
     return (kind[1], num[1]) if kind and num else None
 
 
+EXTRA = json.loads((ROOT / 'content/extra/pages.json').read_text())  # pages added later, with their own file
 OFFICE_CITIES = json.loads((ROOT / 'content/extra/cities.json').read_text())
 OFFICES = ['bay-area', 'sacramento', 'san-jose', 'walnut-creek']
 
@@ -73,6 +74,9 @@ def recapture(path):
     source = path
     if page:
         out = ROOT / 'content/wp/html' / f"{page['id']}.html"
+        root = elementor_root(out.read_text())
+    elif path in EXTRA:
+        out = ROOT / 'content/extra' / EXTRA[path]['file']
         root = elementor_root(out.read_text())
     elif path in OFFICE_CITIES:  # drawn by the city template until now (lib/moreCities.ts)
         source = office_source(path)
