@@ -1,0 +1,38 @@
+{
+  "name": "imkat-cms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/sync-schema.mjs && next dev -p 3100",
+    "build": "node scripts/sync-schema.mjs --check && payload generate:importmap && next build",
+    "start": "next start -p 3100",
+    "payload": "payload",
+    "typecheck": "tsc --noEmit",
+    "import": "payload run scripts/import.ts",
+    "roundtrip": "tsx scripts/roundtrip.ts",
+    "migrate": "payload migrate"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "3.97.0",
+    "@payloadcms/next": "3.97.0",
+    "@payloadcms/richtext-lexical": "3.97.0",
+    "@payloadcms/ui": "3.97.0",
+    "graphql": "16.11.0",
+    "next": "16.5.3",
+    "payload": "3.97.0",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "sharp": "0.34.3"
+  }
+}

@@ -1,0 +1,109 @@
+// Where the site's content files are read and written.
+//   GitHub (deployed): GITHUB_TOKEN, GITHUB_REPO ("owner/name"), GITHUB_BRANCH (default main). Each Publish is one
+//     commit; Vercel then rebuilds the site with all its checks.
+//   Local (development, when GITHUB_TOKEN is not set): the repository this app sits in (CONTENT_ROOT, default ..),
+//     written to disk, not committed.
+// Every file carries its git blob id (`sha`): a write names the id it was based on and is refused when the file has
+// changed since (someone re-copied the page from live, or another session edited it).
+import crypto from 'node:crypto';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+
+export interface StoredFile { path: string; text: string; sha: string }
+export interface ContentStore {
+  name: string;
+  read(file: string): Promise<StoredFile | null>;
+  list(dir: string): Promise<string[]>;
+  write(file: string, text: string, baseSha: string, message: string): Promise<string>;
+}
+
+export class ConflictError extends Error {}
+
+/** The id git (and GitHub) gives a file's content */
+export const blobSha = (text: string) => {
+  const buf = Buffer.from(text, 'utf8');
+  return crypto.createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
+};
+
+function localStore(root: string): ContentStore {
+  const abs = (f: string) => {
+    const p = path.resolve(root, f);
+    if (!p.startsWith(path.resolve(root) + path.sep)) throw new Error(`outside the content root: ${f}`);
+    return p;
+  };
+  return {
+    name: `local files (${path.resolve(root)})`,
+    async read(file) {
+      try {
+        const text = await fs.readFile(abs(file), 'utf8');
+        return { path: file, text, sha: blobSha(text) };
+      } catch (e: any) {
+        if (e.code === 'ENOENT') return null;
+        throw e;
+      }
+    },
+    async list(dir) {
+      return (await fs.readdir(abs(dir))).sort().map((f) => `${dir}/${f}`);
+    },
+    async write(file, text, baseSha) {
+      const now = await this.read(file);
+      if (now && now.sha !== baseSha) throw new ConflictError(`${file} changed on disk since it was imported`);
+      await fs.writeFile(abs(file), text);
+      return blobSha(text);
+    },
+  };
+}
+
+function githubStore(token: string, repo: string, branch: string): ContentStore {
+  const api = async (url: string, init: RequestInit = {}) => {
+    const res = await fetch(`https://api.github.com/repos/${repo}/contents/${url}`, {
+      ...init,
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...init.headers },
+      cache: 'no-store',
+    });
+    return res;
+  };
+  const enc = (f: string) => f.split('/').map(encodeURIComponent).join('/');
+  return {
+    name: `GitHub ${repo}@${branch}`,
+    async read(file) {
+      const res = await api(`${enc(file)}?ref=${encodeURIComponent(branch)}`);
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error(`GitHub read ${file}: ${res.status} ${await res.text()}`);
+      const j = await res.json();
+      let text: string;
+      if (j.content && j.encoding === 'base64') text = Buffer.from(j.content, 'base64').toString('utf8');
+      else {
+        // files over 1 MB come without content
+        const raw = await api(`${enc(file)}?ref=${encodeURIComponent(branch)}`, { headers: { Accept: 'application/vnd.github.raw' } });
+        text = await raw.text();
+      }
+      return { path: file, text, sha: j.sha };
+    },
+    async list(dir) {
+      const res = await api(`${enc(dir)}?ref=${encodeURIComponent(branch)}`);
+      if (!res.ok) throw new Error(`GitHub list ${dir}: ${res.status} ${await res.text()}`);
+      return ((await res.json()) as { path: string }[]).map((f) => f.path).sort();
+    },
+    async write(file, text, baseSha, message) {
+      const res = await api(enc(file), {
+        method: 'PUT',
+        body: JSON.stringify({ message, content: Buffer.from(text, 'utf8').toString('base64'), sha: baseSha, branch }),
+      });
+      if (res.status === 409 || res.status === 422) throw new ConflictError(`${file} changed on GitHub since it was imported`);
+      if (!res.ok) throw new Error(`GitHub write ${file}: ${res.status} ${await res.text()}`);
+      return (await res.json()).content.sha as string;
+    },
+  };
+}
+
+let store: ContentStore | undefined;
+export function contentStore(): ContentStore {
+  if (store) return store;
+  const { GITHUB_TOKEN, GITHUB_REPO, GITHUB_BRANCH, CONTENT_ROOT } = process.env;
+  if (GITHUB_TOKEN) {
+    if (!GITHUB_REPO) throw new Error('GITHUB_REPO ("owner/name") is needed with GITHUB_TOKEN');
+    return (store = githubStore(GITHUB_TOKEN, GITHUB_REPO, GITHUB_BRANCH || 'main'));
+  }
+  return (store = localStore(CONTENT_ROOT || path.resolve(process.cwd(), '..')));
+}
