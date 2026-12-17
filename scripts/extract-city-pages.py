@@ -39,7 +39,7 @@ def main():
         page = read_page(ROOT / rec['file'])
         spec = FIELDS.get(page['layout'])
         if not spec:
-            sys.exit(f'{path}: live layout {page["layout"]} has no components (components/sections/city-live/)')
+            sys.exit(f'{path}: live layout {page["layout"]} has no components: add it to scripts/generate-city-components.py')
         order = [s['id'] for s in spec['sections']]
         if [s['id'] for s in page['sections']] != order:
             sys.exit(f'{path}: its sections are not those of layout {page["layout"]}: {[s["id"] for s in page["sections"]]}')
@@ -48,7 +48,7 @@ def main():
         for sec, known in zip(page['sections'], spec['sections']):
             if sec['fingerprint'] not in known['structures']:
                 sys.exit(f'{path}: section {known["name"]} ({sec["id"]}) has a structure the components do not draw; '
-                         'compare it with the live page and change components/sections/city-live/ first')
+                         'compare it with the live page, then run scripts/generate-city-components.py first')
             for wid, (kind, data) in sec['widgets'].items():
                 f = spec['widgets'].get(wid)
                 if not f or f['kind'] != kind or f['section'] != known['name']:
