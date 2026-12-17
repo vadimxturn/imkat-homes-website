@@ -57,7 +57,10 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
    `npm run migrate` checks this first (`scripts/check-db-url.mjs`) and says so.
 2. **GitHub token:** create a fine-grained Personal Access Token with **Contents: Read and write** on `vadimxturn/imkat-homes-website` (`GITHUB_TOKEN`).
 3. **Vercel project:** create a **second Vercel project** linked to `vadimxturn/imkat-homes-website` with:
-   - **Root Directory:** `cms`
+   - **Root Directory:** `cms` (framework, install and build commands come from `cms/vercel.json`; without
+     `"framework": "nextjs"` Vercel treats it as a static site and fails with "No Output Directory named public")
+   - **Git:** connected to the same repository the team pushes to (`vadimxturn/imkat-homes-website`). A project made
+     with "Clone" on vercel.com/new builds from its own one-commit copy and never gets later changes.
    - **Build Command:** `npm run migrate && npm run build` (runs `payload migrate` against `DATABASE_URL` before `next build --webpack`)
    - **Install Command:** `npm install`
 4. **Environment variables** (from `cms/.env.example` — select **All Environments: Production, Preview, and Development** in Vercel so `npm run migrate && npm run build` can read them during builds):
@@ -67,6 +70,8 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
    - `GITHUB_REPO` — `vadimxturn/imkat-homes-website`
    - `GITHUB_BRANCH` — `main`
    - `SITE_URL` — `https://imkatconstruction.com`
+   - `BLOB_READ_WRITE_TOKEN` — from a Vercel Blob store connected to this project (Storage tab): photo uploads; without it
+     uploads are lost on Vercel
 5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import` once against the production `DATABASE_URL` to load the 249 city pages.
 
 ## Review notes (session CMS, 2026-12-17)
