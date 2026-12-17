@@ -163,14 +163,6 @@
    "9 Essential Steps to Building an ADU in California"
   ]
  },
- "/contact-us/": {
-  "removed": [
-   "contact@imkatconstruction.com",
-   "(916) 702-7802",
-   "1300 National Dr #120, Sacramento, CA"
-  ],
-  "added": []
- },
  "/detached-adu/": {
   "removed": [
    "Build the Space You’ve Been Dreaming Of",
@@ -280,23 +272,6 @@
   "added": [
    "Pick a finish package. We handle the rest."
   ]
- },
- "/our-offices/": {
-  "removed": [
-   "Monday – Friday",
-   "Saturday – Sunday",
-   "1300 National Dr #120, Sacramento, CA",
-   "415 Boulder Ct STE N, Pleasanton, CA 94566",
-   "Reno Nevada"
-  ],
-  "added": []
- },
- "/privacy-policy/": {
-  "removed": [
-   "Information Collection and Use",
-   "Discover Our Latest Pool House ADU Builds"
-  ],
-  "added": []
  },
  "/reno/1-bedroom-adu-model/": {
   "removed": [
@@ -444,14 +419,6 @@
    "Your Local ADU Builders Serving Northern Nevada"
   ]
  },
- "/reno/contact-us/": {
-  "removed": [
-   "contact@imkatconstruction.com",
-   "(775) 525-9346",
-   "1300 National Dr #120, Sacramento, CA"
-  ],
-  "added": []
- },
  "/reno/detached-adu/": {
   "removed": [
    "Ready to Build Your Attached ADU in Sacramento?",
@@ -486,12 +453,13 @@
  "/reno/our-offices/": {
   "removed": [
    "Monday to Friday",
-   "Saturday to Sunday",
-   "1300 National Dr #120, Sacramento, CA",
-   "415 Boulder Ct STE N, Pleasanton, CA 94566"
+   "Saturday to Sunday"
   ],
   "added": [
-   "Reno Office"
+   "Monday – Friday",
+   "Saturday – Sunday",
+   "Reno Office",
+   "Reno Nevada"
   ]
  },
  "/reno/permits/": {
@@ -571,13 +539,6 @@
    "4 reasons South San Francisco homeowners build an ADU.",
    "Serving South San Francisco homeowners."
   ]
- },
- "/terms-and-conditions/": {
-  "removed": [
-   "Privacy Policy for imkatconstruction.com",
-   "Discover Our Latest Pool House ADU Builds"
-  ],
-  "added": []
  },
  "/thank-you/": {
   "removed": [

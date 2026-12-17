@@ -1,6 +1,6 @@
 {
- "base": "http://localhost:3025",
- "taken": "2026-12-17T10:20:24.292Z",
+ "base": "http://localhost:3026",
+ "taken": "2026-12-17T10:25:46.519Z",
  "sitemapCount": 679,
  "pages": {
   "/": {
@@ -35483,10 +35483,10 @@
    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060313/Dec-05-2024-6611-Benham-Way-8-scaled-1.jpg",
    "lang": "en-US",
    "h1": [
-    "Contact IMKAT Homes"
+    "Contact IMKAT Homes-"
    ],
    "h2": [
-    "Let us know how we can help",
+    "Let Us Know How We Can Help",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
     "See What We’re Building on Instagram",
@@ -35505,8 +35505,8 @@
     "WebPage",
     "WebSite"
    ],
-   "words": 3282,
-   "textHash": "6316e79e33cb",
+   "words": 1562,
+   "textHash": "517b21e04e0f",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -35543,7 +35543,7 @@
     "/terms-and-conditions/",
     "/tiny-home-builder/"
    ],
-   "images": 59,
+   "images": 29,
    "imagesNoAlt": 0
   },
   "/convert-shed-barn-workshop-into-adu/": {
@@ -44365,8 +44365,9 @@
     "Bay Area Office",
     "Reno Office",
     "Homeowners Love Building With IMKAT.",
-    "Frequently Asked Questions About ADUs",
     "Let’s Build Your Dream ADU Together",
+    "Let’s Build Your Dream ADU Together",
+    "Frequently Asked Questions About ADUs",
     "See What We’re Building on Instagram",
     "Company",
     "ADU Services",
@@ -44384,8 +44385,8 @@
     "WebPage",
     "WebSite"
    ],
-   "words": 3469,
-   "textHash": "742e93cdf185",
+   "words": 1791,
+   "textHash": "403b336e0426",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -44400,7 +44401,7 @@
     "/adu-retirement/",
     "/adus-for-investors/",
     "/attached-adu/",
-    "/bay-area/",
+    "/bay-area",
     "/blog/",
     "/career/",
     "/cities/",
@@ -44419,15 +44420,13 @@
     "/pre-construction/",
     "/privacy-policy/",
     "/refer-a-client/",
-    "/reno/",
-    "/sacramento/",
-    "/san-jose/",
+    "/reno",
+    "/sacramento",
     "/sitemap.xml",
     "/terms-and-conditions/",
-    "/tiny-home-builder/",
-    "/walnut-creek/"
+    "/tiny-home-builder/"
    ],
-   "images": 60,
+   "images": 29,
    "imagesNoAlt": 0
   },
   "/owner-builder-adu-california/": {
@@ -45629,6 +45628,8 @@
    ],
    "h2": [
     "Privacy Policy for imkatconstruction.com",
+    "Privacy Policy for imkatconstruction.com",
+    "Information Collection and Use",
     "Automatically Collected Information",
     "How We Use Your Information",
     "SMS, Text Messaging, and A2P Compliance",
@@ -45644,6 +45645,17 @@
     "Children's Privacy",
     "Changes to This Policy",
     "Contact Information",
+    "Discover Our Latest Pool House ADU Builds",
+    "Attached ADU",
+    "736 SQFT ADU",
+    "Burnett Duplex ADU",
+    "Orchard ADU",
+    "943 SQFT Spanish ADU",
+    "Auburn ADU",
+    "Homeowners Love Building With IMKAT.",
+    "Let’s Build Your Dream ADU Together",
+    "Let’s Build Your Dream ADU Together",
+    "Frequently Asked Questions About ADUs",
     "See What We’re Building on Instagram",
     "Company",
     "ADU Services",
@@ -45661,8 +45673,8 @@
     "WebPage",
     "WebSite"
    ],
-   "words": 1608,
-   "textHash": "36b3821a846f",
+   "words": 2330,
+   "textHash": "33c7b9ade8b2",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -45694,12 +45706,18 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/736-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
+    "/project/auburn-adu-2/",
+    "/project/burnett-duplex-adu/",
+    "/project/orchard-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
     "/tiny-home-builder/"
    ],
-   "images": 29,
+   "images": 47,
    "imagesNoAlt": 0
   },
   "/project/": {
@@ -61687,10 +61705,10 @@
    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060313/Dec-05-2024-6611-Benham-Way-8-scaled-1.jpg",
    "lang": "en-US",
    "h1": [
-    "Contact IMKAT Homes"
+    "Contact IMKAT Homes-"
    ],
    "h2": [
-    "Let us know how we can help",
+    "Let Us Know How We Can Help",
     "Homeowners Love Building With IMKAT.",
     "Frequently Asked Questions About ADUs",
     "See What We’re Building on Instagram",
@@ -61709,8 +61727,8 @@
     "WebPage",
     "WebSite"
    ],
-   "words": 3502,
-   "textHash": "af36fd2473e8",
+   "words": 3480,
+   "textHash": "85e7f221b789",
    "links": [
     "/reno",
     "/reno/",
@@ -68348,8 +68366,9 @@
     "Bay Area Office",
     "Reno Office",
     "Homeowners Love Building With IMKAT.",
-    "Frequently Asked Questions About ADUs",
     "Let’s Build Your Dream ADU Together",
+    "Let’s Build Your Dream ADU Together",
+    "Frequently Asked Questions About ADUs",
     "See What We’re Building on Instagram",
     "Company",
     "ADU Services",
@@ -68367,10 +68386,12 @@
     "WebPage",
     "WebSite"
    ],
-   "words": 3679,
-   "textHash": "e0c044af60eb",
+   "words": 3491,
+   "textHash": "96ce80159f83",
    "links": [
-    "/bay-area/",
+    "/adu-finance/",
+    "/bay-area",
+    "/contact-us/",
     "/reno",
     "/reno/",
     "/reno/1-bedroom-adu-model/",
@@ -68405,12 +68426,10 @@
     "/reno/refer-a-client/",
     "/reno/terms-and-conditions/",
     "/reno/tiny-home-builder/",
-    "/sacramento/",
-    "/san-jose/",
-    "/sitemap.xml",
-    "/walnut-creek/"
+    "/sacramento",
+    "/sitemap.xml"
    ],
-   "images": 58,
+   "images": 57,
    "imagesNoAlt": 0
   },
   "/reno/packages/package-1/": {
@@ -80390,6 +80409,7 @@
     "Terms and Conditions"
    ],
    "h2": [
+    "Privacy Policy for imkatconstruction.com",
     "Terms and Conditions for imkatconstruction.com",
     "Use of Our Website",
     "Services Disclaimer",
@@ -80398,6 +80418,17 @@
     "Limitation of Liability",
     "No Professional Advice",
     "Privacy Policy",
+    "Discover Our Latest Pool House ADU Builds",
+    "Attached ADU",
+    "736 SQFT ADU",
+    "Burnett Duplex ADU",
+    "Orchard ADU",
+    "943 SQFT Spanish ADU",
+    "Auburn ADU",
+    "Homeowners Love Building With IMKAT.",
+    "Let’s Build Your Dream ADU Together",
+    "Let’s Build Your Dream ADU Together",
+    "Frequently Asked Questions About ADUs",
     "See What We’re Building on Instagram",
     "Company",
     "ADU Services",
@@ -80415,8 +80446,8 @@
     "WebPage",
     "WebSite"
    ],
-   "words": 1337,
-   "textHash": "e28c23d36fce",
+   "words": 2085,
+   "textHash": "5b67e194329d",
    "links": [
     "/",
     "/1-bedroom-adu-model/",
@@ -80448,12 +80479,18 @@
     "/pool-house-adu-builder-sacramento/",
     "/pre-construction/",
     "/privacy-policy/",
+    "/project/736-sqft-adu/",
+    "/project/943-sqft-spanish-adu/",
+    "/project/attached-adu-2/",
+    "/project/auburn-adu-2/",
+    "/project/burnett-duplex-adu/",
+    "/project/orchard-adu/",
     "/refer-a-client/",
     "/sitemap.xml",
     "/terms-and-conditions/",
     "/tiny-home-builder/"
    ],
-   "images": 29,
+   "images": 47,
    "imagesNoAlt": 0
   },
   "/thank-you/": {
