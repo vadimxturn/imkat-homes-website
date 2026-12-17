@@ -10,6 +10,10 @@ tools/fix_adu_count.py runs (agreed count "250+"). Links, uploads and the calcul
 time (lib/seo.js, lib/calculator/fromCompact.ts), as for every stored page. The page's CSS files are not touched.
 content/wp/recaptured.json lists the pages copied again; lib/content.js draws them from the copy, not a template.
 
+Live's page-specific style block (<style id="elementor-frontend-inline-css">, e.g. a template page's hero photo) is
+kept in front of the body. Note: the city pages are drawn by components from data extracted from their copies
+(scripts/extract-city-pages.py, F3b); re-run that script after copying a city page again.
+
 Do NOT run tools/build_all.sh afterwards to "clean" these pages: some of its steps are not repeatable (project cards).
 
 City pages that are on live only under an office site (content/extra/cities.json, e.g. /cities/alamo-adu-builder/ is
@@ -44,13 +48,15 @@ PAGES = {**json.loads((ROOT / 'content/wp/pages.json').read_text()),
 
 def elementor_root(html):
     """(type, id) of the Elementor root that opens the page body, whatever the attribute order."""
-    tag = re.match(r'\s*<div\b[^>]*>', html)
+    tag = re.match(r'\s*(?:<style\b[^>]*>.*?</style>\s*)?(<div\b[^>]*>)', html, re.S)
+    tag = tag and [tag[1]]
     kind = tag and re.search(r'data-elementor-type="([a-z-]+)"', tag[0])
     num = tag and re.search(r'data-elementor-id="(\d+)"', tag[0])
     return (kind[1], num[1]) if kind and num else None
 
 
 EXTRA = json.loads((ROOT / 'content/extra/pages.json').read_text())  # pages added later, with their own file
+PACKAGES = json.loads((ROOT / 'content/extra/packages.json').read_text())  # drawn from data until now (lib/packages)
 OFFICE_CITIES = json.loads((ROOT / 'content/extra/cities.json').read_text())
 OFFICES = ['bay-area', 'sacramento', 'san-jose', 'walnut-creek']
 
@@ -75,6 +81,10 @@ def recapture(path):
     if page:
         out = ROOT / 'content/wp/html' / f"{page['id']}.html"
         root = elementor_root(out.read_text())
+    elif path in PACKAGES:  # live template 25011; lib/extra.js draws the copy with that template's CSS
+        out = ROOT / 'content/extra/packages' / (path.strip('/').replace('/', '-') + '.html')
+        out.parent.mkdir(exist_ok=True)
+        root = ('single-post', '25011')
     elif path in EXTRA:
         out = ROOT / 'content/extra' / EXTRA[path]['file']
         root = elementor_root(out.read_text())
@@ -103,6 +113,10 @@ def recapture(path):
         raise ValueError(f'{path}: live has no single {root[0]} root ({len(found)})')
     i = (same or found)[0].start()
     body = inline_scripts(element(html, i))
+    # the page's own styles that Elementor puts in the head (e.g. the hero photo of a template page)
+    own = re.search(r'<style id="elementor-frontend-inline-css"[^>]*>.*?</style>', html, re.S)
+    if own:
+        body = own[0] + '\n' + body
     # the cache plugin's marker (WP Rocket), not part of the page
     out.write_text(re.sub(r' data-rocket-location-hash="[^"]*"', '', body) + '\n')
     return out.relative_to(ROOT), source

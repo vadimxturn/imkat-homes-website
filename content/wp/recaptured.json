@@ -1269,6 +1269,101 @@
   "from": "https://imkatconstruction.com/events/san-jose-open-house/",
   "file": "content/wp/html/events-san-jose-open-house.html"
  },
+ "/models/b-3-model/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/b-3-model/",
+  "file": "content/wp/html/models-b-3-model.html"
+ },
+ "/models/l-1-model/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/l-1-model/",
+  "file": "content/wp/html/models-l-1-model.html"
+ },
+ "/models/model-a1/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-a1/",
+  "file": "content/wp/html/models-model-a1.html"
+ },
+ "/models/model-a2-494-sqft-adu-1br-1ba/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-a2-494-sqft-adu-1br-1ba/",
+  "file": "content/wp/html/models-model-a2-494-sqft-adu-1br-1ba.html"
+ },
+ "/models/model-a3/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-a3/",
+  "file": "content/wp/html/models-model-a3.html"
+ },
+ "/models/model-a4/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-a4/",
+  "file": "content/wp/html/models-model-a4.html"
+ },
+ "/models/model-b1/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-b1/",
+  "file": "content/wp/html/models-model-b1.html"
+ },
+ "/models/model-b2/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-b2/",
+  "file": "content/wp/html/models-model-b2.html"
+ },
+ "/models/model-c1/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-c1/",
+  "file": "content/wp/html/models-model-c1.html"
+ },
+ "/models/model-c2/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-c2/",
+  "file": "content/wp/html/models-model-c2.html"
+ },
+ "/models/model-r1/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-r1/",
+  "file": "content/wp/html/models-model-r1.html"
+ },
+ "/models/model-r2/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-r2/",
+  "file": "content/wp/html/models-model-r2.html"
+ },
+ "/models/model-r3/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-r3/",
+  "file": "content/wp/html/models-model-r3.html"
+ },
+ "/models/model-s1/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/model-s1/",
+  "file": "content/wp/html/models-model-s1.html"
+ },
+ "/models/y-1-model/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/models/y-1-model/",
+  "file": "content/wp/html/models-y-1-model.html"
+ },
+ "/packages/package-1/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/packages/package-1/",
+  "file": "content/extra/packages/packages-package-1.html"
+ },
+ "/packages/package-2/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/packages/package-2/",
+  "file": "content/extra/packages/packages-package-2.html"
+ },
+ "/packages/package-3/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/packages/package-3/",
+  "file": "content/extra/packages/packages-package-3.html"
+ },
+ "/packages/package-4/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/packages/package-4/",
+  "file": "content/extra/packages/packages-package-4.html"
+ },
  "/reno/cities/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/cities/",
@@ -1503,5 +1598,25 @@
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/events/san-jose-open-house/",
   "file": "content/wp/html/reno/reno-events-san-jose-open-house.html"
+ },
+ "/reno/packages/package-1/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/packages/package-1/",
+  "file": "content/extra/packages/reno-packages-package-1.html"
+ },
+ "/reno/packages/package-2/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/packages/package-2/",
+  "file": "content/extra/packages/reno-packages-package-2.html"
+ },
+ "/reno/packages/package-3/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/packages/package-3/",
+  "file": "content/extra/packages/reno-packages-package-3.html"
+ },
+ "/reno/packages/package-4/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/packages/package-4/",
+  "file": "content/extra/packages/reno-packages-package-4.html"
  }
 }
