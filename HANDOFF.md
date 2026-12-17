@@ -274,9 +274,18 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | F5 | **Model pages** (`/models/*`): remove the sections added on December 16 (row 28, `lib/buyerPages.js`: "What … costs to build", "… next to the closest plans", "Questions about …") and bring back the live "similar models" row. **Interior packages** (`/packages/*`, both sites): the live layout, not the new finish lists | 15 + 8 | **Done 2026-12-17** (session F). 15 model pages and 8 package pages (main and Reno) copied from live with `tools/recapture.py` and drawn from the copy: no buyer sections (`lib/buyerPages.js` skips copies, FAQ data from the page's own questions), `ModelTemplate` and `lib/data/models.ts` skip them; packages (live template 25011, styles fetched into `public/wp/css/f` and `public/wp/reno/css/f`) are stored in `content/extra/packages/` and drawn by `lib/extra.js`. The tool now keeps live's page-specific head styles (`elementor-frontend-inline-css`: hero photos) in front of the copied body. All 23 match live, heroes as live at 1280 and 375 px, all links work. Search titles of model pages kept as they were (`buyerMeta`). `ModelTemplate`, `lib/packages` and the buyer sections now draw no page: convert models/packages to components like F3b, or remove them |
 | F6 | **The rest** in `qa/live-sections-known.json`: About Us blocks ("Building Together", stats), retirement, finance and other pages. Then the restyled-but-same-heading sections, starting with the FAQ (8d3d1c7). Also site-wide: project and model cards were restyled as photo cards with the title on the photo (5b416e2, `custom.css`); live has the title and icons under the photo
 
-## Later: the CMS (do not start yet)
+## Session CMS: the CMS on the typed data (started 2026-12-17 by the owner, while F6 runs)
 
-Turned on just before launch, when the design is approved. Still missing on `cms`: the 156 city pages that are not in the collection, the Reno design, the `/cities/` list and the sitemap. Then import everything once and test.
+> The owner asked to start the CMS now. **Design (owner's choice):** Payload with Postgres, as its **own small Next.js
+> app in `cms/`** (own `package.json`, deployed as a second Vercel project). It edits the same typed data the pages
+> already read (`content/city-pages/`, later the other `content/` data) and **Publish writes the change into those JSON
+> files on GitHub**, so the site rebuilds and every build check still runs. The public site does not read a database
+> and its code is not changed by this work (no Next.js upgrade for the site). The old `cms` branch (Mongo, rendering on
+> captured HTML) is not used; its collections are only a reference.
+
+| # | Task | Locked files | Status |
+|---|------|--------------|--------|
+| CMS1 | Payload app in `cms/`, Postgres, users and roles, **City pages** collection generated from `content/city-pages/layouts/`, import from the JSON files, Publish writes the page file back (locally to disk, deployed to GitHub). Round trip check: import then export of all 249 pages gives the same files | `cms/` (new), `tsconfig.json` (exclude `cms`), `docs/cms.md` (new) | In progress |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
