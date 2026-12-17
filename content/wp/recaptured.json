@@ -1,4 +1,19 @@
 {
+ "/about-us/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/about-us/",
+  "file": "content/wp/html/about-us.html"
+ },
+ "/adu-retirement/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/adu-retirement/",
+  "file": "content/wp/html/adu-retirement.html"
+ },
+ "/adus-for-investors/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/adus-for-investors/",
+  "file": "content/wp/html/adus-for-investors.html"
+ },
  "/cities/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/cities/",
@@ -1649,6 +1664,16 @@
   "from": "https://imkatconstruction.com/project/urban-adu/",
   "file": "content/wp/html/project-urban-adu.html"
  },
+ "/reno/adu-retirement/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/adu-retirement/",
+  "file": "content/wp/html/reno/reno-adu-retirement.html"
+ },
+ "/reno/adus-for-investors/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/adus-for-investors/",
+  "file": "content/wp/html/reno/reno-adus-for-investors.html"
+ },
  "/reno/cities/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/cities/",
@@ -1913,5 +1938,10 @@
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/project/crested-adu/",
   "file": "content/wp/html/reno/reno-project-crested-adu.html"
+ },
+ "/reno/what-is-a-casita/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/what-is-a-casita/",
+  "file": "content/wp/html/reno/reno-what-is-a-casita.html"
  }
 }
