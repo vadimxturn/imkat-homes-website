@@ -186,6 +186,10 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | E10 | **Blog posts against live**: the 215 posts (main and Reno) next to live at 375px and 1280px. Title, headings, text, pictures, tables, the boxes at the end of the post. `scripts/live-check.py` compares only headings, so look for what it misses | `antigravity/blog-vs-live` | `docs/blog-vs-live.md` (new) | Open |
 | E11 | **Project and service pages against live**: the 110 project pages (main and Reno) and the service pages (detached, attached, garage conversion, design, permits, finance, retirement, investors, tiny homes, about, process, contact) next to live at 375px and 1280px | `antigravity/pages-vs-live` | `docs/pages-vs-live.md` (new) | Open |
 | E12 | **Shared blocks against live**: FAQ, reviews, Areas We Serve, the estimate box and the stats row, wherever they appear. They keep their headings but were restyled on December 10-14 (see F6): for each block, one line per page type saying "same as live" or what differs, with a live and an our-site screenshot description | `antigravity/blocks-vs-live` | `docs/blocks-vs-live.md` (new) | Open |
+| E13 | **SEO tags against live**, every page: title, meta description, canonical, robots (index/noindex), Open Graph title/image, the JSON-LD types (LocalBusiness, FAQ, Article ...). One line per page that differs from live: address, tag, live value, our value | `antigravity/seo-vs-live` | `docs/seo-vs-live.md` (new) | Open |
+| E14 | **No missing pages**: every address in the live sitemap (https://imkatconstruction.com/sitemap_index.xml and the sitemaps it lists) opens on our site with 200 or a redirect to the same page; and every page in our sitemap exists on live. List the ones that 404, redirect somewhere else, or exist only on one side | `antigravity/missing-pages` | `docs/missing-pages.md` (new) | Open |
+| E15 | **Pictures and links inside pages**: on every page, images that do not load (404, empty), and links inside the page text (not the menu or footer) that 404 or go to a different page than on live. Give page, link or image address, and what live has | `antigravity/broken-media` | `docs/broken-media.md` (new) | Open |
+| E16 | **Speed, ours against live**: PageSpeed (mobile) or Lighthouse for 12 pages: `/`, `/reno/`, `/san-jose/`, `/about-us/`, `/adu-models/`, `/models/model-a1/`, `/adu-projects/`, one project, one blog post, `/cities/sacramento-adu-builder/`, `/contact-us/`, `/adu-finance/`. Score, LCP, CLS, TBT, page weight for both, and the three biggest causes on ours. Report only | `antigravity/speed` | `docs/speed-vs-live.md` (new) | Open |
 
 > **Note from session B on E1 (2026-12-16):** task 10 was already done on `main` (commit 5ab70d0): the 8 indexable
 > pages that shared a title got their own titles, and `scripts/seo-check.mjs compare` now stops on any new shared title.
@@ -221,9 +225,11 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
   these: Martinez 750 sq ft (1 bed in text, 2 in table), "Auburn ADU" (Citrus Heights, 1 bed), Model B2 Sacramento
   (2 baths in text, 1 in table), Model C2 home (1,176 vs 1,035 sq ft), Model A1 home (400 vs 462 sq ft), U Street (no size).
 
-**E4 to E12**
+**E4 to E16**
 - Same rules as E1 to E3: report only, one new file per task, official sources for rules. In E5 and E6 give the
   exact text or file name you saw, and the page address, so session B can fix it without searching.
+- E13 to E16: same table style; for E14 and E15 a script that fetches the pages is fine, but only read pages, never
+  send a form. E16: run each test three times and give the middle result.
 - E9 to E12: report only what differs from live, page by page (address, width, live shows, we show). Skip city, event
   and model pages: session F is rebuilding them (F3 to F5).
 - E7 and E8: test with `npm run build` then `npm start` in your copy, or on the live site for reading only. Table:
