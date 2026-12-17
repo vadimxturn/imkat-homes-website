@@ -1,10 +1,4 @@
 {
- "/1-bedroom-adu-model/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space — custom-designed and f"
-  ],
-  "added": []
- },
  "/adu-builder-bay-area/": {
   "removed": [],
   "added": [
@@ -265,34 +259,13 @@
   ],
   "added": []
  },
- "/open-event/": {
-  "removed": [
-   "Explore Our Interior Design Packages"
-  ],
-  "added": [
-   "Pick a finish package. We handle the rest."
-  ]
- },
- "/reno/1-bedroom-adu-model/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu"
-  ],
-  "added": []
- },
  "/reno/2-bedroom-adu-models/": {
   "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu",
    "Title 24 energy compliance."
   ],
   "added": [
    "Energy code compliance."
   ]
- },
- "/reno/3-bedroom-adu-models/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu"
-  ],
-  "added": []
  },
  "/reno/adu-retirement/": {
   "removed": [],
@@ -428,26 +401,12 @@
    "Ready to Build Your Attached ADU in Reno?"
   ]
  },
- "/reno/duplex-adu-models/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu"
-  ],
-  "added": []
- },
  "/reno/engineering/": {
   "removed": [
    "Structural & Title 24 Engineering You Can Trust"
   ],
   "added": [
    "Structural & Energy Code Engineering You Can Trust"
-  ]
- },
- "/reno/open-event/": {
-  "removed": [
-   "Explore Our Interior Design Packages"
-  ],
-  "added": [
-   "Pick a finish package. We handle the rest."
   ]
  },
  "/reno/our-offices/": {
@@ -509,11 +468,19 @@
    "Licensed & Insured Team",
    "City of Reno",
    "City of Sparks",
+   "Storey County",
+   "Washoe County",
+   "Douglas County",
+   "Lyon County",
    "Don't see your city? Ask. We likely build in your area too."
   ],
   "added": [
    "Experienced Team",
-   "Carson City"
+   "Sacramento Area",
+   "Placer County",
+   "Yolo County",
+   "Surrounding Cities",
+   "If you don’t see your city listed, just ask we likely build in your area too."
   ]
  },
  "/san-jose/contact-us/": {
@@ -543,12 +510,6 @@
  "/thank-you/": {
   "removed": [
    "Thank You for Reaching Out to IMKAT Homes"
-  ],
-  "added": []
- },
- "/tiny-home-builder/": {
-  "removed": [
-   "If you don’t see your city listed, just ask we likely build in your area too."
   ],
   "added": []
  },
