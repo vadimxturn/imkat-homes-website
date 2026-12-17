@@ -59,15 +59,19 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 3. **Vercel project:** create a **second Vercel project** linked to `vadimxturn/imkat-homes-website` with:
    - **Root Directory:** `cms` (framework, install and build commands come from `cms/vercel.json`; without
      `"framework": "nextjs"` Vercel treats it as a static site and fails with "No Output Directory named public")
-   - **Git:** connected to the same repository the team pushes to (`vadimxturn/imkat-homes-website`). A project made
-     with "Clone" on vercel.com/new builds from its own one-commit copy and never gets later changes.
+   - **Git:** the CMS project is on Harshik's Vercel (Pro), connected to `harry-turnxmedia/imkat-homes-website`, which
+     cannot connect the client's repo. That repo keeps a branch **`upstream`** equal to this repo's `main`: its workflow
+     `.github/workflows/sync-upstream.yml` copies it every 10 minutes (no force-push) and then calls the CMS project's
+     Deploy Hook (secret `VERCEL_DEPLOY_HOOK`). In Vercel: Settings > Environments > Production > Branch Tracking =
+     `upstream`; Settings > Git > Deploy Hooks: a hook for `upstream`, saved as that secret.
    - **Build Command:** `npm run migrate && npm run build` (runs `payload migrate` against `DATABASE_URL` before `next build --webpack`)
    - **Install Command:** `npm install`
 4. **Environment variables** (from `cms/.env.example` — select **All Environments: Production, Preview, and Development** in Vercel so `npm run migrate && npm run build` can read them during builds):
    - `DATABASE_URL` — Postgres connection string
    - `PAYLOAD_SECRET` — random 32+ char hex secret (`openssl rand -hex 32`)
-   - `GITHUB_TOKEN` — fine-grained GitHub token (enables GitHub commits on Publish and GitHub reads on `npm run import`)
-   - `GITHUB_REPO` — `vadimxturn/imkat-homes-website`
+   - `GITHUB_TOKEN` — a **classic** token (scope `repo`) of an account with write access to `vadimxturn/imkat-homes-website`
+     (a collaborator works). Fine-grained tokens cannot reach a repo owned by another personal account.
+   - `GITHUB_REPO` — `vadimxturn/imkat-homes-website` (where the site deploys from; never the `harry-turnxmedia` copy)
    - `GITHUB_BRANCH` — `main`
    - `SITE_URL` — `https://imkatconstruction.com`
    - `BLOB_READ_WRITE_TOKEN` — from a Vercel Blob store connected to this project (Storage tab): photo uploads; without it
