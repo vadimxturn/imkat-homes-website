@@ -237,14 +237,10 @@
  },
  "/imkhome/": {
   "removed": [
-   "Join Our Open House",
-   "Over 150 ADUs Built for Families Like Yours",
-   "Explore Our Interior Design Packages"
+   "Over 150 ADUs Built for Families Like Yours"
   ],
   "added": [
-   "Walk through a finished ADU before you build yours.",
-   "Over N ADUs Built for Families Like Yours",
-   "Pick a finish package. We handle the rest."
+   "Over N ADUs Built for Families Like Yours"
   ]
  },
  "/investment-landing/": {
