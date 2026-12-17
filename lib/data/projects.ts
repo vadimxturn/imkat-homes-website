@@ -14,6 +14,7 @@ import { fixProjectCopy } from '@/lib/buyerPages';
 import { nevadaText } from '@/lib/text/nevada';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
 import type { PlanCard, Project, ProjectFact, ProjectVideo, RelatedCard } from '@/types/project';
+import recaptured from '@/content/wp/recaptured.json';
 
 // Elementor ids of the parts of the project layout (WordPress template 7233)
 const PART = {
@@ -159,7 +160,8 @@ function projects() {
   ];
   for (const [pages, site] of captured) {
     for (const [p, page] of Object.entries(pages)) {
-      if (!IS_PROJECT.test(p)) continue;
+      // a project page copied again from live (content/wp/recaptured.json) is drawn from that copy, not the template
+      if (!IS_PROJECT.test(p) || p in recaptured) continue;
       const project = fromCaptured(pagePath(p, `content/wp/pages ${p}`), page, site);
       if (project) cache.set(project.path, project);
     }
