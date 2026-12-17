@@ -39,19 +39,33 @@ npm run roundtrip         # the file round trip check
 
 ## Next steps, in order
 
-1. `npm run build` in `cms/` has not been run yet: run it, fix what fails (`next.config.mjs` has `agentRules: false`
-   and `experimental.agentUpgrade: false` to stop Next writing an `AGENTS.md`; drop them if Next rejects them).
-   `npm run typecheck` passes.
-2. Deploy: a second Vercel project with Root Directory `cms`, a Postgres database (Neon or Supabase), env vars from
-   `.env.example` (`DATABASE_URL`, `PAYLOAD_SECRET`, `GITHUB_TOKEN` fine-grained with Contents read/write on this repo,
-   `GITHUB_REPO`, `GITHUB_BRANCH=main`, `SITE_URL`). Run migrations on deploy (e.g. build = `payload migrate && ...`).
-   The import must read from GitHub there (it does when `GITHUB_TOKEN` is set). These need the owner's accounts.
+1. ~~`npm run build` in `cms/`~~ — **Done:** `npm run typecheck`, `npm run roundtrip` (`249/249`), `npm run build` (`next build --webpack`), `npm run migrate`, `npm run import` (`249` pages), `npx payload run scripts/check-db.ts` (`0 would change`), and end-to-end Publish (`cities-alameda-adu-builder.json` single-line diff) all pass locally.
+2. **Deploy (owner action required — see Deployment section below):** set up the second Vercel project (`Root Directory: cms`), Postgres database, and env vars.
 3. Media: an upload collection (S3 or Vercel Blob) so photos can be chosen instead of typed as addresses.
 4. Next content types, the same way (a collection generated from the typed data, convert + round trip check, publish to
    the file): projects, events, models, posts, office settings (`content/settings/sites.json`). Do not take files that
-   a LOCKED task on the board is changing (F6 was on project pages when this was written).
+   a LOCKED task on the board is changing.
 5. Editing a layout's shared defaults (one change for all pages of a layout) as a Payload global.
 6. SEO role (titles, descriptions) once the SEO data has a file per page.
+
+## Deployment (Vercel + Postgres)
+
+Owner checklist to deploy `cms/` (do not run or commit secrets):
+
+1. **Postgres database:** create a managed Postgres instance (e.g., Neon or Supabase) and copy the connection string (`DATABASE_URL`).
+2. **GitHub token:** create a fine-grained Personal Access Token with **Contents: Read and write** on `vadimxturn/imkat-homes-website` (`GITHUB_TOKEN`).
+3. **Vercel project:** create a **second Vercel project** linked to `vadimxturn/imkat-homes-website` with:
+   - **Root Directory:** `cms`
+   - **Build Command:** `npm run migrate && npm run build` (runs `payload migrate` against `DATABASE_URL` before `next build --webpack`)
+   - **Install Command:** `npm install`
+4. **Environment variables** (from `cms/.env.example`):
+   - `DATABASE_URL` — Postgres connection string
+   - `PAYLOAD_SECRET` — random 32+ char hex secret (`openssl rand -hex 32`)
+   - `GITHUB_TOKEN` — fine-grained GitHub token (enables GitHub commits on Publish and GitHub reads on `npm run import`)
+   - `GITHUB_REPO` — `vadimxturn/imkat-homes-website`
+   - `GITHUB_BRANCH` — `main`
+   - `SITE_URL` — `https://imkatconstruction.com`
+5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import` once against the production `DATABASE_URL` to load the 249 city pages.
 
 ## Rules that still apply
 

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/sync-schema.mjs && next dev -p 3100",
-    "build": "node scripts/sync-schema.mjs --check && payload generate:importmap && next build",
+    "build": "node scripts/sync-schema.mjs --check && payload generate:importmap && next build --webpack",
     "start": "next start -p 3100",
     "payload": "payload",
     "typecheck": "tsc --noEmit",
