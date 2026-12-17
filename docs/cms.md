@@ -56,7 +56,7 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
    - **Root Directory:** `cms`
    - **Build Command:** `npm run migrate && npm run build` (runs `payload migrate` against `DATABASE_URL` before `next build --webpack`)
    - **Install Command:** `npm install`
-4. **Environment variables** (from `cms/.env.example`):
+4. **Environment variables** (from `cms/.env.example` — select **All Environments: Production, Preview, and Development** in Vercel so `npm run migrate && npm run build` can read them during builds):
    - `DATABASE_URL` — Postgres connection string
    - `PAYLOAD_SECRET` — random 32+ char hex secret (`openssl rand -hex 32`)
    - `GITHUB_TOKEN` — fine-grained GitHub token (enables GitHub commits on Publish and GitHub reads on `npm run import`)
