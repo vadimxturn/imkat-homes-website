@@ -9,6 +9,11 @@ import sharp from 'sharp';
 import { Users } from './collections/Users';
 import { CityPages } from './collections/CityPages';
 import { Media } from './collections/Media';
+import { Posts } from './collections/Posts';
+import { Projects } from './collections/Projects';
+import { Events } from './collections/Events';
+import { Models } from './collections/Models';
+import { SiteSettings } from './globals/SiteSettings';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -43,7 +48,8 @@ export default buildConfig({
     meta: { titleSuffix: ' | IMKAT CMS' },
     importMap: { baseDir: path.resolve(dirname) },
   },
-  collections: [CityPages, Media, Users],
+  collections: [CityPages, Projects, Events, Models, Posts, Media, Users],
+  globals: [SiteSettings],
   plugins,
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',

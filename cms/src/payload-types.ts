@@ -68,6 +68,10 @@ export interface Config {
   blocks: {};
   collections: {
     'city-pages': CityPage;
+    projects: Project;
+    events: Event;
+    models: Model;
+    posts: Post;
     media: Media;
     users: User;
     'payload-kv': PayloadKv;
@@ -78,6 +82,10 @@ export interface Config {
   collectionsJoins: {};
   collectionsSelect: {
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
+    projects: ProjectsSelect<false> | ProjectsSelect<true>;
+    events: EventsSelect<false> | EventsSelect<true>;
+    models: ModelsSelect<false> | ModelsSelect<true>;
+    posts: PostsSelect<false> | PostsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
@@ -89,8 +97,12 @@ export interface Config {
     defaultIDType: number;
   };
   fallbackLocale: null;
-  globals: {};
-  globalsSelect: {};
+  globals: {
+    'site-settings': SiteSetting;
+  };
+  globalsSelect: {
+    'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+  };
   locale: null;
   widgets: {
     collections: CollectionsWidget;
@@ -1788,6 +1800,135 @@ export interface Media {
   focalY?: number | null;
 }
 /**
+ * Completed ADU projects (content/cms/import-projects-*.json). Publish writes back to the file.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "projects".
+ */
+export interface Project {
+  id: number;
+  key: string;
+  site: 'main' | 'reno';
+  slug: string;
+  wpPath?: string | null;
+  fileSha: string;
+  title: string;
+  location?: string | null;
+  area?: string | null;
+  bedrooms?: string | null;
+  bathrooms?: string | null;
+  yearBuilt?: string | null;
+  style?: string | null;
+  descriptionHtml?: string | null;
+  highlightsHtml?: string | null;
+  videoUrl?: string | null;
+  videoCover?: string | null;
+  tour3dUrl?: string | null;
+  featuredPhotos?:
+    | {
+        url?: string | null;
+        alt?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  gallery?:
+    | {
+        url?: string | null;
+        alt?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * Open house & seminar events (content/cms/import-events-*.json). Publish writes back to the file.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "events".
+ */
+export interface Event {
+  id: number;
+  key: string;
+  site: 'main' | 'reno';
+  slug: string;
+  wpPath?: string | null;
+  fileSha: string;
+  title: string;
+  date?: string | null;
+  startTime?: string | null;
+  endTime?: string | null;
+  locationName?: string | null;
+  address?: string | null;
+  heroMedia?: (number | null) | Media;
+  heroImageUrl?: string | null;
+  heroImageAlt?: string | null;
+  introHtml?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * Model style image rules (content/extra/model-styles.json). Publish writes back to the file.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "models".
+ */
+export interface Model {
+  id: number;
+  slug: string;
+  fileSha: string;
+  mode: 'keep' | 'swap';
+  styles?:
+    | {
+        style?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * Reno guide posts (content/extra/reno-posts.json & content/extra/reno-posts/*.html). Publish writes back to the files.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "posts".
+ */
+export interface Post {
+  id: number;
+  slug: string;
+  path: string;
+  fileSha: string;
+  htmlSha: string;
+  htmlSource: string;
+  category?: string | null;
+  date?: string | null;
+  isoDate?: string | null;
+  approved?: boolean | null;
+  title: string;
+  h1?: string | null;
+  description?: string | null;
+  media?: (number | null) | Media;
+  photo?: string | null;
+  photoAlt?: string | null;
+  sections?:
+    | {
+        sectionId?: string | null;
+        title?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Article HTML body (content/extra/reno-posts/<slug>.html)
+   */
+  articleHtml?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -1845,6 +1986,22 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'city-pages';
         value: number | CityPage;
+      } | null)
+    | ({
+        relationTo: 'projects';
+        value: number | Project;
+      } | null)
+    | ({
+        relationTo: 'events';
+        value: number | Event;
+      } | null)
+    | ({
+        relationTo: 'models';
+        value: number | Model;
+      } | null)
+    | ({
+        relationTo: 'posts';
+        value: number | Post;
       } | null)
     | ({
         relationTo: 'media';
@@ -3210,6 +3367,120 @@ export interface CityPagesSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "projects_select".
+ */
+export interface ProjectsSelect<T extends boolean = true> {
+  key?: T;
+  site?: T;
+  slug?: T;
+  wpPath?: T;
+  fileSha?: T;
+  title?: T;
+  location?: T;
+  area?: T;
+  bedrooms?: T;
+  bathrooms?: T;
+  yearBuilt?: T;
+  style?: T;
+  descriptionHtml?: T;
+  highlightsHtml?: T;
+  videoUrl?: T;
+  videoCover?: T;
+  tour3dUrl?: T;
+  featuredPhotos?:
+    | T
+    | {
+        url?: T;
+        alt?: T;
+        id?: T;
+      };
+  gallery?:
+    | T
+    | {
+        url?: T;
+        alt?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "events_select".
+ */
+export interface EventsSelect<T extends boolean = true> {
+  key?: T;
+  site?: T;
+  slug?: T;
+  wpPath?: T;
+  fileSha?: T;
+  title?: T;
+  date?: T;
+  startTime?: T;
+  endTime?: T;
+  locationName?: T;
+  address?: T;
+  heroMedia?: T;
+  heroImageUrl?: T;
+  heroImageAlt?: T;
+  introHtml?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "models_select".
+ */
+export interface ModelsSelect<T extends boolean = true> {
+  slug?: T;
+  fileSha?: T;
+  mode?: T;
+  styles?:
+    | T
+    | {
+        style?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "posts_select".
+ */
+export interface PostsSelect<T extends boolean = true> {
+  slug?: T;
+  path?: T;
+  fileSha?: T;
+  htmlSha?: T;
+  htmlSource?: T;
+  category?: T;
+  date?: T;
+  isoDate?: T;
+  approved?: T;
+  title?: T;
+  h1?: T;
+  description?: T;
+  media?: T;
+  photo?: T;
+  photoAlt?: T;
+  sections?:
+    | T
+    | {
+        sectionId?: T;
+        title?: T;
+        id?: T;
+      };
+  articleHtml?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "media_select".
  */
 export interface MediaSelect<T extends boolean = true> {
@@ -3290,6 +3561,150 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   batch?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * Edits content/settings/sites.json (Main & Reno phone numbers, license, trust stats). Publish writes the file.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-settings".
+ */
+export interface SiteSetting {
+  id: number;
+  fileSha?: string | null;
+  source?: string | null;
+  main?: {
+    name?: string | null;
+    origin?: string | null;
+    basePath?: string | null;
+    stateCode?: string | null;
+    stateName?: string | null;
+    phoneDisplay?: string | null;
+    phoneE164?: string | null;
+    phoneSchema?: string | null;
+    licenseState?: string | null;
+    licenseNumber?: string | null;
+    useSiteRating?: boolean | null;
+    quoteHref?: string | null;
+    projectsText?: string | null;
+    trustChecks?:
+      | {
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+    trustStats?:
+      | {
+          value?: string | null;
+          label?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  reno?: {
+    name?: string | null;
+    origin?: string | null;
+    basePath?: string | null;
+    stateCode?: string | null;
+    stateName?: string | null;
+    region?: string | null;
+    phoneDisplay?: string | null;
+    phoneE164?: string | null;
+    phoneSchema?: string | null;
+    licenseState?: string | null;
+    licenseNumber?: string | null;
+    useSiteRating?: boolean | null;
+    quoteHref?: string | null;
+    projectsText?: string | null;
+    trustChecks?:
+      | {
+          text?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+    trustStats?:
+      | {
+          value?: string | null;
+          label?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-settings_select".
+ */
+export interface SiteSettingsSelect<T extends boolean = true> {
+  fileSha?: T;
+  source?: T;
+  main?:
+    | T
+    | {
+        name?: T;
+        origin?: T;
+        basePath?: T;
+        stateCode?: T;
+        stateName?: T;
+        phoneDisplay?: T;
+        phoneE164?: T;
+        phoneSchema?: T;
+        licenseState?: T;
+        licenseNumber?: T;
+        useSiteRating?: T;
+        quoteHref?: T;
+        projectsText?: T;
+        trustChecks?:
+          | T
+          | {
+              text?: T;
+              id?: T;
+            };
+        trustStats?:
+          | T
+          | {
+              value?: T;
+              label?: T;
+              id?: T;
+            };
+      };
+  reno?:
+    | T
+    | {
+        name?: T;
+        origin?: T;
+        basePath?: T;
+        stateCode?: T;
+        stateName?: T;
+        region?: T;
+        phoneDisplay?: T;
+        phoneE164?: T;
+        phoneSchema?: T;
+        licenseState?: T;
+        licenseNumber?: T;
+        useSiteRating?: T;
+        quoteHref?: T;
+        projectsText?: T;
+        trustChecks?:
+          | T
+          | {
+              text?: T;
+              id?: T;
+            };
+        trustStats?:
+          | T
+          | {
+              value?: T;
+              label?: T;
+              id?: T;
+            };
+      };
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

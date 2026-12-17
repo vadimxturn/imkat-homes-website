@@ -285,7 +285,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
-| CMS1 | Payload app in `cms/`, Postgres, users and roles, **City pages** collection generated from `content/city-pages/layouts/`, import from the JSON files, Publish writes the page file back (locally to disk, deployed to GitHub). Round trip check: import then export of all 249 pages gives the same files | `cms/` (new), `tsconfig.json` (exclude `cms`), `docs/cms.md` (new) | **Steps 1–4 done** (`Media` upload collection with Vercel Blob / S3 / local storage + city photo upload picker; `typecheck`, `roundtrip` 249/249, `check-db.ts` 0 would change, `build --webpack`, and `add_media` migration all pass). Next: step 5 (projects, events, models, posts, site settings) |
+| CMS1 | Payload app in `cms/`, Postgres, users and roles, **City pages** collection generated from `content/city-pages/layouts/`, import from the JSON files, Publish writes the page file back (locally to disk, deployed to GitHub). Round trip check: import then export of all 249 pages gives the same files | `cms/` (new), `tsconfig.json` (exclude `cms`), `docs/cms.md` (new) | **Steps 1–5 done** (`SiteSettings` global + `Projects` 110, `Events` 49, `Models` 3, `Posts` 20, `Media` upload collection; `roundtrip` + `roundtrip:all` byte-for-byte unchanged, `check-db.ts` + `check-all.ts` 0 would change, `build --webpack`, and migrations all pass). Ready for Vercel deployment (see `docs/cms.md`) |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 

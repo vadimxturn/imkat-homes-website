@@ -10,7 +10,9 @@
     "payload": "payload",
     "typecheck": "tsc --noEmit",
     "import": "payload run scripts/import.ts",
+    "import:all": "payload run scripts/import-all.ts",
     "roundtrip": "tsx scripts/roundtrip.ts",
+    "roundtrip:all": "tsx scripts/roundtrip-all.ts",
     "migrate": "payload migrate"
   },
   "engines": {

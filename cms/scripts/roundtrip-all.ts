@@ -1,0 +1,75 @@
+// Byte-for-byte round-trip check (no database) for SiteSettings, Posts, Projects, Events, and Models.
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
+import { POSTS_FILE, postFromEntry, postHtmlFile, postsJsonFromEdit } from '../src/contentTypes/posts';
+import {
+  EVENT_FILES,
+  MODEL_STYLES_FILE,
+  PROJECT_FILES,
+  listItemFromEdit,
+  modelStyleFromEntry,
+  modelStylesJsonFromEdit,
+  updateListJson,
+} from '../src/contentTypes/cmsLists';
+
+const ROOT = path.resolve(process.cwd(), '..');
+const read = (f: string) => fs.readFile(path.join(ROOT, f), 'utf8');
+
+// 1. SiteSettings
+const sitesRaw = await read(SITES_FILE);
+const sitesForm = sitesFromJson(sitesRaw);
+const sitesOut = sitesToJson(sitesRaw, sitesForm);
+assert.equal(sitesOut.text, sitesRaw, 'sites.json roundtrip mismatch');
+console.log('sites.json: written back unchanged');
+
+// 2. Posts (20 Reno guides)
+const postsRaw = await read(POSTS_FILE);
+const postsArr = JSON.parse(postsRaw) as Array<Record<string, any>>;
+for (const entry of postsArr) {
+  const html = await read(postHtmlFile(entry.id));
+  const form = postFromEntry(entry, html);
+  const out = postsJsonFromEdit(postsRaw, entry.id, form);
+  assert.equal(out.text, postsRaw, `posts roundtrip mismatch on ${entry.id}`);
+}
+console.log(`${postsArr.length} posts: written back unchanged`);
+
+// 3. Projects (main + reno)
+let projCount = 0;
+for (const site of ['main', 'reno'] as const) {
+  const raw = await read(PROJECT_FILES[site]);
+  const arr = JSON.parse(raw) as Array<Record<string, any>>;
+  for (const item of arr) {
+    const out = updateListJson(raw, item.slug, (o) => listItemFromEdit(o, item, Object.keys(item)));
+    assert.equal(out.text, raw, `project roundtrip mismatch on ${site}/${item.slug}`);
+    projCount++;
+  }
+}
+console.log(`${projCount} projects: written back unchanged`);
+
+// 4. Events (main + reno)
+let evCount = 0;
+for (const site of ['main', 'reno'] as const) {
+  const raw = await read(EVENT_FILES[site]);
+  const arr = JSON.parse(raw) as Array<Record<string, any>>;
+  for (const item of arr) {
+    const out = updateListJson(raw, item.slug, (o) => listItemFromEdit(o, item, Object.keys(item)));
+    assert.equal(out.text, raw, `event roundtrip mismatch on ${site}/${item.slug}`);
+    evCount++;
+  }
+}
+console.log(`${evCount} events: written back unchanged`);
+
+// 5. Models (model-styles.json)
+const modRaw = await read(MODEL_STYLES_FILE);
+const modObj = JSON.parse(modRaw) as Record<string, any>;
+let modCount = 0;
+for (const [slug, val] of Object.entries(modObj)) {
+  if (slug.startsWith('_')) continue;
+  const f = modelStyleFromEntry(slug, val);
+  const out = modelStylesJsonFromEdit(modRaw, f.slug, f.mode as 'keep' | 'swap', f.styles);
+  assert.equal(out.text, modRaw, `model roundtrip mismatch on ${slug}`);
+  modCount++;
+}
+console.log(`${modCount} model style rules: written back unchanged`);
