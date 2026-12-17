@@ -41,7 +41,7 @@ npm run roundtrip         # the file round trip check
 
 1. ~~`npm run build` in `cms/`~~ — **Done:** `npm run typecheck`, `npm run roundtrip` (`249/249`), `npm run build` (`next build --webpack`), `npm run migrate`, `npm run import` (`249` pages), `npx payload run scripts/check-db.ts` (`0 would change`), and end-to-end Publish (`cities-alameda-adu-builder.json` single-line diff) all pass locally.
 2. **Deploy (owner action required — see Deployment section below):** set up the second Vercel project (`Root Directory: cms`), Postgres database, and env vars.
-3. Media: an upload collection (S3 or Vercel Blob) so photos can be chosen instead of typed as addresses.
+3. ~~Media: an upload collection (S3 or Vercel Blob)~~ — **Done:** `Media` collection (`src/collections/Media.ts`) with optional Vercel Blob (`BLOB_READ_WRITE_TOKEN`) and S3 (`S3_BUCKET`) storage in `payload.config.ts` (falls back to local `cms/media/` in dev), wired into city-page photo fields (`media` upload picker + `src` URL).
 4. Next content types, the same way (a collection generated from the typed data, convert + round trip check, publish to
    the file): projects, events, models, posts, office settings (`content/settings/sites.json`). Do not take files that
    a LOCKED task on the board is changing.

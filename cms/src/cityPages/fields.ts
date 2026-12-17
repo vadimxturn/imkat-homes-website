@@ -33,8 +33,11 @@ function widgetField(f: FieldDef, at: string): Field {
     image: {
       ...base,
       type: 'group',
-      admin: { description: 'Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.' },
-      fields: [{ type: 'row', fields: [{ name: 'src', label: 'Photo', type: 'text' }, { name: 'alt', label: 'Alt text', type: 'text' }] }],
+      admin: { description: 'Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.' },
+      fields: [
+        { name: 'media', label: 'Upload (optional)', type: 'upload', relationTo: 'media' },
+        { type: 'row', fields: [{ name: 'src', label: 'Photo URL', type: 'text' }, { name: 'alt', label: 'Alt text', type: 'text' }] },
+      ],
     },
     iconList: {
       ...base,

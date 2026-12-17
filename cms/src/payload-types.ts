@@ -68,6 +68,7 @@ export interface Config {
   blocks: {};
   collections: {
     'city-pages': CityPage;
+    media: Media;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -77,6 +78,7 @@ export interface Config {
   collectionsJoins: {};
   collectionsSelect: {
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
+    media: MediaSelect<false> | MediaSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -169,9 +171,10 @@ export interface CityPage {
           href?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -249,30 +252,34 @@ export interface CityPage {
           tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo3?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo4?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -388,16 +395,18 @@ export interface CityPage {
          */
         text4?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -485,9 +494,10 @@ export interface CityPage {
          */
         text2?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -642,9 +652,10 @@ export interface CityPage {
          */
         text2?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -660,9 +671,10 @@ export interface CityPage {
          */
         text3?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -678,9 +690,10 @@ export interface CityPage {
          */
         text4?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo3?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -696,9 +709,10 @@ export interface CityPage {
          */
         text5?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo4?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -825,9 +839,10 @@ export interface CityPage {
           | boolean
           | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -886,9 +901,10 @@ export interface CityPage {
           href?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -943,9 +959,10 @@ export interface CityPage {
       };
       dream?: {
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1060,9 +1077,10 @@ export interface CityPage {
           href?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1111,30 +1129,34 @@ export interface CityPage {
          */
         text1?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo3?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo4?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1161,9 +1183,10 @@ export interface CityPage {
       };
       regulations?: {
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1280,9 +1303,10 @@ export interface CityPage {
          */
         text2?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1300,23 +1324,26 @@ export interface CityPage {
           tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo3?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1325,9 +1352,10 @@ export interface CityPage {
          */
         text2?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo4?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1343,9 +1371,10 @@ export interface CityPage {
          */
         text3?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo5?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1361,9 +1390,10 @@ export interface CityPage {
          */
         text4?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo6?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1379,9 +1409,10 @@ export interface CityPage {
          */
         text5?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo7?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1459,9 +1490,10 @@ export interface CityPage {
           href?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1574,9 +1606,10 @@ export interface CityPage {
          */
         text2?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1592,9 +1625,10 @@ export interface CityPage {
          */
         text3?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1610,9 +1644,10 @@ export interface CityPage {
          */
         text4?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo3?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1628,9 +1663,10 @@ export interface CityPage {
          */
         text5?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo4?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1648,16 +1684,18 @@ export interface CityPage {
       };
       oneTeam?: {
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo1?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo2?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1673,16 +1711,18 @@ export interface CityPage {
          */
         text1?: string | null;
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo3?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
         /**
-         * Photo address (from /wp/… or the media library) and its description. Logos drawn in the page are not edited here.
+         * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
          */
         photo4?: {
+          media?: (number | null) | Media;
           src?: string | null;
           alt?: string | null;
         };
@@ -1727,6 +1767,25 @@ export interface CityPage {
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media".
+ */
+export interface Media {
+  id: number;
+  alt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1786,6 +1845,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'city-pages';
         value: number | CityPage;
+      } | null)
+    | ({
+        relationTo: 'media';
+        value: number | Media;
       } | null)
     | ({
         relationTo: 'users';
@@ -1881,6 +1944,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -1958,24 +2022,28 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo3?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo4?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2060,12 +2128,14 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2126,6 +2196,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2241,6 +2312,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2254,6 +2326,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2267,6 +2340,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo3?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2280,6 +2354,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo4?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2367,6 +2442,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2435,6 +2511,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2484,6 +2561,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2584,6 +2662,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2637,24 +2716,28 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo3?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo4?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2689,6 +2772,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2769,6 +2853,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2786,18 +2871,21 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo3?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2805,6 +2893,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo4?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2818,6 +2907,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo5?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2831,6 +2921,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo6?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2844,6 +2935,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo7?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2908,6 +3000,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -2991,6 +3084,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -3004,6 +3098,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -3017,6 +3112,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo3?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -3030,6 +3126,7 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo4?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -3047,12 +3144,14 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo1?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo2?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -3066,12 +3165,14 @@ export interface CityPagesSelect<T extends boolean = true> {
                     photo3?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
                     photo4?:
                       | T
                       | {
+                          media?: T;
                           src?: T;
                           alt?: T;
                         };
@@ -3106,6 +3207,24 @@ export interface CityPagesSelect<T extends boolean = true> {
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media_select".
+ */
+export interface MediaSelect<T extends boolean = true> {
+  alt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

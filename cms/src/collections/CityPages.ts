@@ -1,11 +1,36 @@
 // The city pages and city lists of the live site (content/city-pages/). Pages come from the files (npm run import);
 // Publish writes the edited page back into its file (src/cityPages/store.ts), and the site rebuilds from it.
-import { APIError, type CollectionConfig } from 'payload';
+import { APIError, type CollectionConfig, type PayloadRequest } from 'payload';
 import { canPublish, loggedIn } from '../access/roles';
 import { cityContentField } from '../cityPages/fields';
 import { LAYOUT_LABEL, LAYOUTS, pageName } from '../cityPages/convert';
 import { fileFromDoc, readLayout } from '../cityPages/files';
 import { ConflictError, contentStore } from '../cityPages/store';
+
+async function resolveMediaUrls(node: unknown, req: PayloadRequest): Promise<void> {
+  if (!node || typeof node !== 'object') return;
+  if (Array.isArray(node)) {
+    for (const item of node) await resolveMediaUrls(item, req);
+    return;
+  }
+  const obj = node as Record<string, unknown>;
+  if ('media' in obj && obj.media && typeof obj.media !== 'object') {
+    const doc = await req.payload.findByID({ collection: 'media', id: obj.media as number | string, req });
+    if (doc?.url) {
+      obj.src = doc.url;
+      if (!obj.alt && doc.alt) obj.alt = doc.alt;
+    }
+  } else if ('media' in obj && obj.media && typeof obj.media === 'object') {
+    const m = obj.media as { url?: string; alt?: string };
+    if (m.url) {
+      obj.src = m.url;
+      if (!obj.alt && m.alt) obj.alt = m.alt;
+    }
+  }
+  for (const v of Object.values(obj)) {
+    if (v && typeof v === 'object') await resolveMediaUrls(v, req);
+  }
+}
 
 export const CityPages: CollectionConfig = {
   slug: 'city-pages',
@@ -28,7 +53,9 @@ export const CityPages: CollectionConfig = {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
         if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
         const source = (data.source ?? originalDoc.source) as string;
-        const { text, changed } = await fileFromDoc({ source, layout: originalDoc.layout, content: data.content ?? originalDoc.content });
+        const content = data.content ?? originalDoc.content;
+        await resolveMediaUrls(content, req);
+        const { text, changed } = await fileFromDoc({ source, layout: originalDoc.layout, content });
         if (!changed.length) return data;
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';
         try {
