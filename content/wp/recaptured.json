@@ -1,4 +1,29 @@
 {
+ "/1-bedroom-adu-model/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/1-bedroom-adu-model/",
+  "file": "content/wp/html/1-bedroom-adu-model.html"
+ },
+ "/about-us/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/about-us/",
+  "file": "content/wp/html/about-us.html"
+ },
+ "/adu-builder-bay-area/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/adu-builder-bay-area/",
+  "file": "content/wp/html/adu-builder-bay-area.html"
+ },
+ "/adu-retirement/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/adu-retirement/",
+  "file": "content/wp/html/adu-retirement.html"
+ },
+ "/adus-for-investors/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/adus-for-investors/",
+  "file": "content/wp/html/adus-for-investors.html"
+ },
  "/cities/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/cities/",
@@ -1109,6 +1134,11 @@
   "from": "https://imkatconstruction.com/bay-area/cities/yountville-adu-builder/",
   "file": "content/wp/html/cities-yountville-adu-builder.html"
  },
+ "/contact-us/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/contact-us/",
+  "file": "content/wp/html/contact-us.html"
+ },
  "/events/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/events/",
@@ -1269,6 +1299,11 @@
   "from": "https://imkatconstruction.com/events/san-jose-open-house/",
   "file": "content/wp/html/events-san-jose-open-house.html"
  },
+ "/imkhome/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/imkhome/",
+  "file": "content/wp/html/imkhome.html"
+ },
  "/models/b-3-model/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/models/b-3-model/",
@@ -1344,6 +1379,16 @@
   "from": "https://imkatconstruction.com/models/y-1-model/",
   "file": "content/wp/html/models-y-1-model.html"
  },
+ "/open-event/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/open-event/",
+  "file": "content/wp/html/open-event.html"
+ },
+ "/our-offices/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/our-offices/",
+  "file": "content/wp/html/our-offices.html"
+ },
  "/packages/package-1/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/packages/package-1/",
@@ -1363,6 +1408,11 @@
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/packages/package-4/",
   "file": "content/extra/packages/packages-package-4.html"
+ },
+ "/privacy-policy/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/privacy-policy/",
+  "file": "content/wp/html/privacy-policy.html"
  },
  "/project/3-story-duplex/": {
   "captured": "2026-12-17",
@@ -1649,6 +1699,31 @@
   "from": "https://imkatconstruction.com/project/urban-adu/",
   "file": "content/wp/html/project-urban-adu.html"
  },
+ "/reno/1-bedroom-adu-model/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/1-bedroom-adu-model/",
+  "file": "content/wp/html/reno/reno-1-bedroom-adu-model.html"
+ },
+ "/reno/2-bedroom-adu-models/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/2-bedroom-adu-models/",
+  "file": "content/wp/html/reno/reno-2-bedroom-adu-models.html"
+ },
+ "/reno/3-bedroom-adu-models/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/3-bedroom-adu-models/",
+  "file": "content/wp/html/reno/reno-3-bedroom-adu-models.html"
+ },
+ "/reno/adu-retirement/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/adu-retirement/",
+  "file": "content/wp/html/reno/reno-adu-retirement.html"
+ },
+ "/reno/adus-for-investors/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/adus-for-investors/",
+  "file": "content/wp/html/reno/reno-adus-for-investors.html"
+ },
  "/reno/cities/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/cities/",
@@ -1784,6 +1859,21 @@
   "from": "https://imkatconstruction.com/reno/cities/washoe-valley-adu-builder/",
   "file": "content/wp/html/reno/reno-cities-washoe-valley-adu-builder.html"
  },
+ "/reno/contact-us/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/contact-us/",
+  "file": "content/wp/html/reno/reno-contact-us.html"
+ },
+ "/reno/detached-adu/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/detached-adu/",
+  "file": "content/wp/html/reno/reno-detached-adu.html"
+ },
+ "/reno/duplex-adu-models/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/duplex-adu-models/",
+  "file": "content/wp/html/reno/reno-duplex-adu-models.html"
+ },
  "/reno/events/1100-sqft-adu-open-house/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/events/1100-sqft-adu-open-house/",
@@ -1884,6 +1974,16 @@
   "from": "https://imkatconstruction.com/reno/events/san-jose-open-house/",
   "file": "content/wp/html/reno/reno-events-san-jose-open-house.html"
  },
+ "/reno/open-event/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/open-event/",
+  "file": "content/wp/html/reno/reno-open-event.html"
+ },
+ "/reno/our-offices/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/our-offices/",
+  "file": "content/wp/html/reno/reno-our-offices.html"
+ },
  "/reno/packages/package-1/": {
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/packages/package-1/",
@@ -1913,5 +2013,25 @@
   "captured": "2026-12-17",
   "from": "https://imkatconstruction.com/reno/project/crested-adu/",
   "file": "content/wp/html/reno/reno-project-crested-adu.html"
+ },
+ "/reno/tiny-home-builder/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/tiny-home-builder/",
+  "file": "content/wp/html/reno/reno-tiny-home-builder.html"
+ },
+ "/reno/what-is-a-casita/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/reno/what-is-a-casita/",
+  "file": "content/wp/html/reno/reno-what-is-a-casita.html"
+ },
+ "/terms-and-conditions/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/terms-and-conditions/",
+  "file": "content/wp/html/terms-and-conditions.html"
+ },
+ "/tiny-home-builder/": {
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/tiny-home-builder/",
+  "file": "content/wp/html/tiny-home-builder.html"
  }
 }
