@@ -1,5 +1,9 @@
 # E8: Header, Mega Menu & Footer Links Check
 
+> **Review (2026-12-17), checked against https://imkatconstruction.com:** nothing to change. The Reno Services links are
+> the same as live (Detached ADUs is there; Reno has no attached ADU page on live). `href="/reno"` without the slash is
+> on live too and only redirects.
+
 Date checked: `2026-12-16`. Branch: `antigravity/menu-links`.
 Tested against production build (`npm run build` + `npx next start -p 3014`) across **Main (`/`)**, **Reno (`/reno/`)**, and the **4 active office sites** (`/sacramento/`, `/bay-area/`, `/walnut-creek/`, `/san-jose/` — `/our-offices/` lists these 4 CA office sites plus Reno).
 

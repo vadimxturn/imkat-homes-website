@@ -1,5 +1,11 @@
 # E7: Popups & Forms Check
 
+> **Review (2026-12-17), checked against https://imkatconstruction.com (rule 0, live wins):** nothing to change. The
+> finance quiz and the event sign-up popup fit at 375px on our deployed site (phone emulation; nothing cut off). The
+> missing `*` on finance steps 2-4, the California placeholders on Reno and San Jose forms, the Sacramento office on the
+> San Jose contact page and the Reno About "Play Video" (no video on live either) all match live. The Reno past-event
+> links to `/events/` belong to our event layout: F4.
+
 Date checked: `2026-12-16`. Branch: `antigravity/popups-check`.
 Tested against production build (`npm run build` + `npx next start -p 3015`) at `375px` and `1400px` across **Main (`/`)**, **Reno (`/reno/`)**, and **San Jose (`/san-jose/`)**.
 All final Send / Submit buttons were **not** clicked (stopped at the last step after checking labels and `*` required marks).

@@ -1,5 +1,10 @@
 # E6: Model Page Images & Event Pages Audit
 
+> **Review (2026-12-17), checked against https://imkatconstruction.com (rule 0, live wins):** nothing to change. The B3
+> "Modern" button loads the R-3 render on live too: the owner must supply a B3 Modern render. The "Heighrs" typo and
+> the event titles ending "ADU Builder in Sacramento" are on live too. The pre-rendered "Past event" text is our event
+> layout, which F4 replaces with the live one.
+
 Date checked: `2026-12-16`. Branch: `antigravity/images-events`.
 Audited all **30 model pages** (15 main + 15 Reno) and **50 event pages** (29 main + 20 Reno + `/events/duplex-adu-open-house/`) rendered on `npm run dev` (`http://localhost:3012`). No code or content files were changed.
 
