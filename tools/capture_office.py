@@ -55,8 +55,11 @@ def capture(site, path):
     url, html = get(LIVE + path)
     if not url.rstrip('/').endswith(path.rstrip('/')):
         raise SystemExit(f'{path}: live redirects to {url}')
-    i = html.index('data-elementor-type="wp-page"')
-    start = html.rfind('<div', 0, i)
+    # a page, or the city list (an "archive" template, e.g. /bay-area/cities/)
+    m = re.search(r'<div\b[^>]*data-elementor-type="(?:wp-page|archive)"', html)
+    if not m:
+        raise ValueError(f'{path}: no page body')
+    start = m.start()
     body = inline_scripts(element(html, start))
     page_id = re.search(r'data-elementor-id="(\d+)"', body[:400]).group(1)
     css_url = re.search(rf"""href=['"]([^'"]*/elementor/css/post-{page_id}\.css)""", html)
@@ -84,8 +87,8 @@ def main():
     for p in paths:
         try:
             index[p] = capture(site, p)
-        except ValueError:  # an archive or theme template (e.g. the city list): no "wp-page" body to copy
-            print(p, 'SKIPPED: not an Elementor page on live (archive/template), copy it another way')
+        except ValueError as e:
+            print('SKIPPED', e)
             continue
         print(p, '->', index[p]['file'], index[p]['css'])
     INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=1) + '\n')

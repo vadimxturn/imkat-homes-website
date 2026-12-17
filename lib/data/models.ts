@@ -17,6 +17,7 @@ import { sameMarkup } from '@/lib/html/sameMarkup';
 import { floorPlanImg, modelRowInner } from '@/lib/render/modelParts';
 import type { Model, ModelStyle } from '@/types/model';
 import styleFixes from '@/content/extra/model-styles.json';
+import recaptured from '@/content/wp/recaptured.json';
 
 // Elementor ids of the model layout (WordPress template 2347). The hero is drawn twice: wide screens and phones.
 const PART = {
@@ -124,7 +125,8 @@ function models() {
   ];
   for (const [pages, site] of captured) {
     for (const [p, page] of Object.entries(pages)) {
-      if (!IS_MODEL.test(p)) continue;
+      // a model page copied again from live (content/wp/recaptured.json) is drawn from that copy, not the template
+      if (!IS_MODEL.test(p) || p in recaptured) continue;
       const model = fromCaptured(pagePath(p, `content/wp/pages ${p}`), page, site);
       if (model) cache.set(model.path, model);
     }

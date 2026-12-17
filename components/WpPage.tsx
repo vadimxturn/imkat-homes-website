@@ -20,6 +20,7 @@ import { officeHeroSource } from '@/lib/data/officeHomes';
 import { getLanding } from '@/lib/data/landings';
 import { landingHeroSource } from '@/lib/data/landingFragments';
 import { getSite } from '@/lib/data/sites';
+import { getCityPage } from '@/lib/data/cityPages';
 import { phoneDashed, phonePatterns } from '@/lib/text/phone';
 import type { PageTemplateRef } from '@/types/content';
 
@@ -82,8 +83,12 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const Template = template && TEMPLATES[template.type];
   const html = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
   const globalCss = page.globalCss || '/wp/css/global.css';
-  // most templates' hero is a real <img> that the browser finds by itself
-  const heroSource = template ? HERO_SOURCE[template.type]?.(template.path) : html;
+  // most templates' hero is a real <img> that the browser finds by itself. A live city page's hero is a background
+  // in its post styles: found in its copy from live, the source of its data (content/city-pages/)
+  const cityCopy = template?.type === 'city' && getCityPage(template.path);
+  const heroSource = cityCopy
+    ? polishHtml(pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno })
+    : template ? HERO_SOURCE[template.type]?.(template.path) : html;
   const [heroPhone, heroDesktop] = heroSource ? heroPhotos([globalCss, ...page.css, '/wp/css/custom.css', '/wp/css/site-extra.css'], heroSource, page.bodyClass) : [];
   // app.js adds this class to the header after load; having it from the start stops the page from jumping
   const header = named(responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU)).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');

@@ -1,0 +1,406 @@
+{
+ "path": "/cities/arden-arcade-adu-builder/",
+ "id": "cities-arden-arcade-adu-builder",
+ "layout": "29170",
+ "root": {
+  "type": "single-post",
+  "post": "post-27699 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/cities/arden-arcade-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "title": {
+    "tag": "h1",
+    "html": "Custom ADU Builders in Arden Arcade, California"
+   },
+   "text2": "<p>Looking to add a backyard unit to your Arden Arcade property? IMKAT covers custom design, engineering, permitting, and construction across central Sacramento County, all managed in-house from start to finish. Building since 1981, we’ve completed 4,500+ projects — including 250+ ADUs. Call (916) 702-7802 for a free estimate.</p>",
+   "list1": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured - CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 100+ reviews"
+     }
+    ]
+   },
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free ADU Estimate"
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "html": "250+ ADUs built across California"
+     },
+     {
+      "html": "Licensed, bonded &amp; insured - CA #1094866"
+     },
+     {
+      "html": "4.9★ rating from 100+ reviews"
+     }
+    ]
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "trusted": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Trusted ADU Builders for Arden Arcade Homeowners"
+   },
+   "text1": "<p>IMKAT has built homes since 1981, completing more than 4,500 projects — including over 250 ADUs — all designed and built in-house. Local owners work with us for a few clear reasons: our team stays sharp on Sacramento County zoning rules, so permitting moves without unnecessary delays; we handle design and construction under one roof, so you skip coordinating separate architects or subcontractors; and timelines stay predictable, with most builds wrapping in about eight months. We also back every project with financing options and a solid warranty.</p>",
+   "counter1": {
+    "title": "ADUs Designed<br/>&amp; Built",
+    "prefix": "",
+    "from": "0",
+    "to": "200+",
+    "duration": "2000",
+    "delimiter": ",",
+    "shown": "0",
+    "suffix": "+"
+   },
+   "counter2": {
+    "title": "Projects Completed<br/>Since 1981",
+    "prefix": "",
+    "from": "0",
+    "to": "4500+",
+    "duration": "2000",
+    "delimiter": ",",
+    "shown": "0",
+    "suffix": "+"
+   }
+  },
+  "regulations": {
+   "heading1": {
+    "tag": "h3",
+    "html": "Arden Arcade ADU Regulations Made Simple"
+   },
+   "text1": "<p>Sacramento County governs maximum unit size, setback distances, parking, utility hookups, height limits, and zoning — and the specifics shift depending on your lot. Getting them wrong early can delay a project by months. Our team stays current on everything tied to local ADU construction in Sacramento, so your plans clear review without surprises.</p>"
+  },
+  "types": {
+   "text1": "buildings",
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU Options That Fit Arden Arcade Homes"
+   },
+   "text2": "<p>The right unit depends on your lot, your budget, and how you plan to use the space. Here’s how the three main options fit an Arden Arcade property.</p>",
+   "text3": "<p>A detached ADU stands entirely on its own — a solid fit for renters or relatives who want a private entrance and full separation from the main house. Best when your lot has the room for it.</p>",
+   "text4": "<p>An attached unit shares a wall with your main house, adding square footage without eating into much of your yard. Sharing one wall and utilities keeps the build cost down.</p>",
+   "heading4": {
+    "tag": "h3",
+    "html": "Garage Conversions"
+   },
+   "text5": "<p>A garage conversion ADU uses the foundation you already have, usually meaning a quicker build and a smaller budget than starting fresh. The investment goes into insulation, layout, plumbing, and finishes.</p>"
+  },
+  "cost": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Estimate Your Arden Arcade ADU Cost"
+   },
+   "text1": "<p>Curious what a project like this would run you? We build the ultimate ADUs shaped around your budget and yard — costs vary by size, unit type, and finish level. Funding is easier too: traditional loans, HELOCs, and in-house financing plans, structured to keep monthly payments manageable within your existing budget. Run your numbers through our calculator to get a real ADU cost figure before committing to anything.</p>",
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Book a Free Consultation"
+   }
+  },
+  "projects": {
+   "projects": {
+    "initial": "3",
+    "title": "Our ADU Projects",
+    "description": "Our ADU construction California service footprint covers two core regions and 70+ cities: the Greater Sacramento Area and the San Francisco Bay Area.",
+    "viewAll": {
+     "href": "/adu-projects/",
+     "label": "View All Projects"
+    },
+    "cards": [
+     {
+      "project": "https://imkatconstruction.com/project/attached-adu-2/"
+     },
+     {
+      "project": "https://imkatconstruction.com/project/736-sqft-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/project/burnett-duplex-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/project/943-sqft-spanish-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/auburn-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/ascolano-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/duplex-adu-6/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/l-shaped-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/larch-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/larch-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/spanish-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/spanish-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/davis-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/462-sqft-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/3-story-duplex/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/duplex-adu-4/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/u-st-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/spanish-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/duplex-adu-5/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/benham-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/auburn-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/750-sqft-country-home/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/ottoman-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/747-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/600-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/falcon-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/farmhouse-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/montril-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/676-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/office-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/urban-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/610-sqft-adu-project/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/624-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/duplex-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/model-b1-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/studio-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/490-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/750-sqft-adu-el-dorado-hills/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/997-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/model-b1-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/duplex-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/duplex-adu-3/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/model-b2-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/c2-model-ad/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/393-sqft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/model-a1-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/c1-model-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/carr-hall-ad/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/loft-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/attached-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/crested-adu/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/farmhouse-adu-2/",
+      "hidden": true
+     },
+     {
+      "project": "https://imkatconstruction.com/project/model-a3-adu/",
+      "hidden": true
+     }
+    ],
+    "icons": {
+     "arrow": "<svg fill=\"none\" height=\"28\" viewbox=\"0 0 28 28\" width=\"28\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M21.5837 8.0669L7.48329 22.1675L5.83337 20.5176L19.9338 6.41699L21.5837 8.0669Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n<path clip-rule=\"evenodd\" d=\"M8.16663 5.83301H22.1666V19.833H19.8333V8.16634H8.16663V5.83301Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n</svg>",
+     "location": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.9166 9.16667C12.9166 10.7775 11.6108 12.0833 9.99998 12.0833C8.38915 12.0833 7.08331 10.7775 7.08331 9.16667C7.08331 7.55583 8.38915 6.25 9.99998 6.25C11.6108 6.25 12.9166 7.55583 12.9166 9.16667Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M17.5 9.16699C17.5 15.0003 10 18.3337 10 18.3337C10 18.3337 2.5 15.0003 2.5 9.16699C2.5 5.02486 5.85787 1.66699 10 1.66699C14.1422 1.66699 17.5 5.02486 17.5 9.16699Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "project-area": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.5 2.5V17.5H2.5V2.5H17.5Z\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\"></path>\n<path d=\"M15 10.8333V15H10.8334M5.00005 9.16667L5 5H9.16672\" stroke=\"#0F0F0F\"></path>\n</svg>",
+     "bedroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.3307 14.165H1.66406\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M18.3307 17.4996V9.99707H1.66406V17.4996\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M12.5 9.99785V7.49707H7.5V9.99785\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 10.0136V5.09177C3.33594 5.04574 3.37325 5.00842 3.41927 5.00842H5.86833C6.38865 4.01385 7.67643 2.61545 9.99935 2.5C12.3082 2.60237 13.6195 4.01385 14.1398 5.00842H16.5888C16.6349 5.00842 16.6723 5.04574 16.6723 5.09177L16.6722 10.0136\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "bathroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.9974 15.833L4.16406 17.4997M14.9974 15.833L15.8307 17.4997\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16699V12.5003C3.33594 14.3412 4.82832 15.8337 6.66927 15.8337H13.3359C15.1769 15.8337 16.6693 14.3412 16.6693 12.5003V9.16699\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M1.66406 9.16699H18.3307\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16667V4.60283C3.33594 3.44147 4.27741 2.5 5.43877 2.5C6.37065 2.5 7.19139 3.11332 7.45543 4.00701L7.5026 4.16667\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M6.66406 4.99967L8.7474 3.33301\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "viewAll": "<svg aria-hidden=\"true\" fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M15.4169 5.76207L5.34521 15.8339L4.16669 14.6554L14.2384 4.58356L15.4169 5.76207Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path><path clip-rule=\"evenodd\" d=\"M5.83331 4.16644H15.8333V14.1664H14.1666V5.8331H5.83331V4.16644Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path></svg>",
+     "more": "<svg aria-hidden=\"true\" fill=\"none\" height=\"16\" viewbox=\"0 0 15.9949 15.9949\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3.99872 5.99809L7.99745 9.99681L11.9962 5.99809\" stroke=\"#5A4B38\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.33291\"></path></svg>"
+    },
+    "more": {
+     "remaining": "50",
+     "label": "Show 50 more"
+    }
+   }
+  },
+  "process": {
+   "text1": "Process",
+   "text2": "<p>The process runs in four clear stages. We start by mapping out a strategy based on your property and goals. From there, design and permitting move forward to secure Sacramento County approval — drawings, engineering, and submissions handled in-house. Our crews then handle construction directly. Once the build wraps, your new unit is ready to rent and start earning. One team owns every stage, so nothing gets lost between separate vendors.</p>"
+  },
+  "reasons": {
+   "text1": "why choose us",
+   "heading1": {
+    "tag": "h2",
+    "html": "Smart Reasons to Build an ADU on Your Arden Arcade Property"
+   },
+   "text2": "<p>An ADU here can bring in $2,500 to $3,500 a month in rental income and add 400 to 1,200 square feet of usable space. Property value climbs too, and for many owners it beats spending $300,000 or more to move to a bigger house. Some families lean on it as a retirement plan, and it keeps the property flexible as needs shift over time — house parents today, rent tomorrow, add to your sale price later.</p>",
+   "heading2": {
+    "tag": "h3",
+    "html": "45+"
+   },
+   "text3": "Years building homes",
+   "text4": "Licensed in-house team",
+   "heading5": {
+    "tag": "h3",
+    "html": "100+"
+   }
+  },
+  "estimate": {
+   "text1": "Free Feasibility Review",
+   "heading1": {
+    "tag": "h2",
+    "html": "Request a Free Arden Arcade ADU Estimate"
+   },
+   "text2": "<p>Thinking about turning your yard into rental income? Every Arden Arcade lot has its own layout, utility picture, and numbers — the estimate that matters is the one based on your actual property, not a statewide average. We’ll walk your lot, run your rental projections, and give you an honest picture of what’s possible and what it’ll cost. The first conversation is always free — submit our booking form or call (916) 702-7802 to get things moving.</p>",
+   "button1": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free Estimate"
+   }
+  }
+ }
+}

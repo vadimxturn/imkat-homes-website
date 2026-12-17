@@ -11,7 +11,8 @@ section headings (h2/h3, in order) of every page with the live page and fails wh
 
 qa/live-sections-known.json lists the pages that differ from live today (the redesigns of December 10-14, to be undone
 by the F tasks in HANDOFF.md). `compare` fails if a page outside that list differs, or a listed page differs more.
-Ignored: the live mega menu, the footer, project/model card names (their order comes from the CMS), "200"/"250".
+Ignored: the live mega menu, the footer, project/model card names (their order comes from the CMS), "200"/"250",
+the Google rating 4.8/4.9 (one rating site-wide from content/reviews.json, lib/seo.js oneRating; live mixes both).
 """
 import concurrent.futures as cf, html, json, re, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -49,8 +50,8 @@ def headings(page):
     return out
 
 
-def key(x):  # spacing, case and punctuation are not a design change
-    return re.sub(r'[^a-z0-9]+', '', x.lower())
+def key(x):  # spacing, case and punctuation are not a design change; nor is the Google rating (4.8/4.9)
+    return re.sub(r'[^a-z0-9]+', '', re.sub(r'\b4\.[89]\b', 'R', x).lower())
 
 
 def card(x):  # names on project/model cards: order comes from the CMS, not a design change

@@ -1,0 +1,100 @@
+{
+ "path": "/cities/montara-adu-builder/",
+ "id": "cities-montara-adu-builder",
+ "layout": "29170",
+ "root": {
+  "type": "single-post",
+  "post": "post-31782 city type-city status-publish has-post-thumbnail hentry"
+ },
+ "copiedFrom": "https://imkatconstruction.com/bay-area/cities/montara-adu-builder/",
+ "captured": "2026-12-17",
+ "sections": {
+  "hero": {
+   "text1": "Montara, CA",
+   "title": {
+    "tag": "h1",
+    "html": "Montara ADU Builder for Custom Backyard Homes"
+   },
+   "text2": "<p>IMKAT designs, permits, and builds ADUs in Montara, California. One team coordinates your plans, engineering, applicable approvals, and construction. Call (916) 702-7802 for a free estimate.</p>"
+  },
+  "trusted": {
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU Design and Construction for Montara Homeowners"
+   },
+   "text1": "<p>Montara is an unincorporated coastal community in San Mateo County. The County oversees ADU permitting, with requirements that may differ between coastal and non-coastal properties. Depending on the location, coastal zoning, site conditions, design standards, and applicable review requirements can affect a project. IMKAT coordinates design, engineering, permit submissions, and construction, helping homeowners evaluate feasibility and manage the process from initial plans through final inspection.</p>"
+  },
+  "regulations": {
+   "heading1": {
+    "tag": "h3",
+    "html": "ADUs for Montara’s Coastal Neighborhoods"
+   },
+   "text1": "<p>We help homeowners explore ADU opportunities throughout Montara’s residential community, where coastal cottages, established homes, and natural open spaces shape the local character. Depending on the property, a detached backyard home, attached addition, or garage conversion may be suitable. Coastal-zone requirements, lot dimensions, setbacks, slopes, drainage, access, utilities, and existing structures can influence what is feasible. We review your property and applicable San Mateo County requirements before preparing plans.</p>"
+  },
+  "types": {
+   "heading1": {
+    "tag": "h2",
+    "html": "ADU Options for Montara Homes"
+   },
+   "text2": "<p>Montara homeowners can explore detached ADUs, attached additions, and garage conversions. The best option depends on the property’s layout, available space, budget, site conditions, and applicable County and coastal requirements. IMKAT helps evaluate the possibilities and coordinates design, permitting, and construction.</p>"
+  },
+  "cost": {
+   "heading1": {
+    "tag": "h2",
+    "html": "What an ADU Costs in Montara"
+   },
+   "text1": "<p>ADU costs in Montara depend on the unit’s size, design, finishes, site conditions, utility connections, and permitting requirements. Coastal properties may require additional consideration of drainage, grading, foundations, or other site-specific conditions. Garage conversions may require less new construction, while detached homes typically involve additional foundation and site work. Engineering, permit fees, and utility upgrades should also be considered. IMKAT prepares an estimate based on your property and proposed design.</p>"
+  },
+  "projects": {
+   "projects": {
+    "initial": "3",
+    "title": "ADU Projects in Montara and the Bay Area",
+    "description": "IMKAT designs and builds accessory dwelling units throughout California, coordinating design, engineering, permitting, and construction under one team. Explore completed projects to see different layouts, architectural styles, and construction approaches. Use these projects for inspiration when planning a detached backyard home, an attached unit, or a garage conversion. Display only verified IMKAT projects and do not label projects from other cities as Montara projects.",
+    "viewAll": {
+     "href": "/adu-projects/",
+     "label": "View All Projects"
+    },
+    "cards": [
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/custom-750-sqft-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/pool-house-adu/"
+     },
+     {
+      "project": "https://imkatconstruction.com/bay-area/project/749-sqft-adu/"
+     }
+    ],
+    "icons": {
+     "arrow": "<svg fill=\"none\" height=\"28\" viewbox=\"0 0 28 28\" width=\"28\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M21.5837 8.0669L7.48329 22.1675L5.83337 20.5176L19.9338 6.41699L21.5837 8.0669Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n<path clip-rule=\"evenodd\" d=\"M8.16663 5.83301H22.1666V19.833H19.8333V8.16634H8.16663V5.83301Z\" fill=\"#0F0F0F\" fill-rule=\"evenodd\"></path>\n</svg>",
+     "location": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.9166 9.16667C12.9166 10.7775 11.6108 12.0833 9.99998 12.0833C8.38915 12.0833 7.08331 10.7775 7.08331 9.16667C7.08331 7.55583 8.38915 6.25 9.99998 6.25C11.6108 6.25 12.9166 7.55583 12.9166 9.16667Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M17.5 9.16699C17.5 15.0003 10 18.3337 10 18.3337C10 18.3337 2.5 15.0003 2.5 9.16699C2.5 5.02486 5.85787 1.66699 10 1.66699C14.1422 1.66699 17.5 5.02486 17.5 9.16699Z\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "project-area": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.5 2.5V17.5H2.5V2.5H17.5Z\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\"></path>\n<path d=\"M15 10.8333V15H10.8334M5.00005 9.16667L5 5H9.16672\" stroke=\"#0F0F0F\"></path>\n</svg>",
+     "bedroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.3307 14.165H1.66406\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M18.3307 17.4996V9.99707H1.66406V17.4996\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M12.5 9.99785V7.49707H7.5V9.99785\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 10.0136V5.09177C3.33594 5.04574 3.37325 5.00842 3.41927 5.00842H5.86833C6.38865 4.01385 7.67643 2.61545 9.99935 2.5C12.3082 2.60237 13.6195 4.01385 14.1398 5.00842H16.5888C16.6349 5.00842 16.6723 5.04574 16.6723 5.09177L16.6722 10.0136\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "bathroom": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.9974 15.833L4.16406 17.4997M14.9974 15.833L15.8307 17.4997\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16699V12.5003C3.33594 14.3412 4.82832 15.8337 6.66927 15.8337H13.3359C15.1769 15.8337 16.6693 14.3412 16.6693 12.5003V9.16699\" stroke=\"#0F0F0F\" stroke-linejoin=\"round\" stroke-width=\"1.25\"></path>\n<path d=\"M1.66406 9.16699H18.3307\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M3.33594 9.16667V4.60283C3.33594 3.44147 4.27741 2.5 5.43877 2.5C6.37065 2.5 7.19139 3.11332 7.45543 4.00701L7.5026 4.16667\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n<path d=\"M6.66406 4.99967L8.7474 3.33301\" stroke=\"#0F0F0F\" stroke-width=\"1.25\"></path>\n</svg>",
+     "viewAll": "<svg aria-hidden=\"true\" fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M15.4169 5.76207L5.34521 15.8339L4.16669 14.6554L14.2384 4.58356L15.4169 5.76207Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path><path clip-rule=\"evenodd\" d=\"M5.83331 4.16644H15.8333V14.1664H14.1666V5.8331H5.83331V4.16644Z\" fill=\"#5A4B38\" fill-rule=\"evenodd\"></path></svg>"
+    }
+   }
+  },
+  "process": {
+   "heading1": {
+    "tag": "h2",
+    "html": "How a Montara ADU Gets Built"
+   },
+   "text2": "<p>We begin by reviewing your property’s jurisdiction, zoning, coastal-zone status, setbacks, access, existing structures, and utilities. San Mateo County’s requirements for Montara properties may include additional coastal planning or design review, depending on the site and proposed work. Our team develops the design, coordinates engineering, and identifies the applicable permit requirements before construction begins. Once the necessary approvals and permits are secured, we build according to the approved plans and applicable codes, followed by final inspections and handover.</p>"
+  },
+  "reasons": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Why Montara Homeowners Choose IMKAT"
+   },
+   "text2": "<p>Building an ADU requires coordination between design, engineering, permits, utilities, and construction. IMKAT brings these stages together under one team, helping homeowners move from an initial idea to a completed living space. We evaluate your property, consider site-specific conditions, develop a design around your needs, coordinate applicable approvals, and build according to the approved plans. California contractor license #1094866.</p>"
+  },
+  "estimate": {
+   "heading1": {
+    "tag": "h2",
+    "html": "Get a Free ADU Estimate in Montara"
+   },
+   "text2": "<p>Tell us where your property is located in Montara and whether you’re considering a detached backyard home, an attached addition, or a garage conversion. We’ll discuss your goals, review potential site conditions and permitting requirements, and help establish an estimated budget. Call (916) 702-7802 to get started.</p>"
+  }
+ }
+}
