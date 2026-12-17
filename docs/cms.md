@@ -51,6 +51,10 @@ npm run roundtrip         # the file round trip check
 Owner checklist to deploy `cms/` (do not run or commit secrets):
 
 1. **Postgres database:** create a managed Postgres instance (e.g., Neon or Supabase) and copy the connection string (`DATABASE_URL`).
+   **Supabase: use the Session pooler address, not the direct one.** The direct address `db.<project>.supabase.co` is
+   IPv6 only and Vercel cannot reach it (`connect ENETUNREACH 2a05:…` in the build). In Supabase: the project >
+   **Connect** > **Session pooler**: `postgresql://postgres.<project>:<password>@aws-<n>-<region>.pooler.supabase.com:5432/postgres`.
+   `npm run migrate` checks this first (`scripts/check-db-url.mjs`) and says so.
 2. **GitHub token:** create a fine-grained Personal Access Token with **Contents: Read and write** on `vadimxturn/imkat-homes-website` (`GITHUB_TOKEN`).
 3. **Vercel project:** create a **second Vercel project** linked to `vadimxturn/imkat-homes-website` with:
    - **Root Directory:** `cms`
@@ -64,6 +68,17 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
    - `GITHUB_BRANCH` — `main`
    - `SITE_URL` — `https://imkatconstruction.com`
 5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import` once against the production `DATABASE_URL` to load the 249 city pages.
+
+## Review notes (session CMS, 2026-12-17)
+
+- **Projects and Events publish to files the site does not read.** They load and write `content/cms/import-projects-*.json`
+  and `content/cms/import-events-*.json` (left over from the old `cms` branch; only `tools/feature_projects.py` reads the
+  project file, for card order). The project and event pages are drawn from the pages copied from live
+  (`content/wp/html/`, F4/F6), so an edit published there changes nothing on the site. Until they are moved onto the
+  data the pages are drawn from, hide them from editors or label them as not live.
+- `GITHUB_REPO` must name the repository the site's Vercel project builds from (the build log clones
+  `harry-turnxmedia/imkat-homes-website`); check it is the same as the one written here.
+- `engines.node` is pinned to `22.x` (Vercel was building with Node 26).
 
 ## Rules that still apply
 

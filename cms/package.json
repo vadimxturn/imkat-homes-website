@@ -13,10 +13,10 @@
     "import:all": "payload run scripts/import-all.ts",
     "roundtrip": "tsx scripts/roundtrip.ts",
     "roundtrip:all": "tsx scripts/roundtrip-all.ts",
-    "migrate": "payload migrate"
+    "migrate": "node scripts/check-db-url.mjs && payload migrate"
   },
   "engines": {
-    "node": ">=20.9"
+    "node": "22.x"
   },
   "devDependencies": {
     "@types/node": "22.20.8",
