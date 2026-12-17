@@ -76,6 +76,13 @@
   "captured": "2026-12-16",
   "from": "https://imkatconstruction.com/bay-area/adus-for-investors/"
  },
+ "/bay-area/cities/": {
+  "file": "content/local/pages/bay-area/cities.html",
+  "css": "/wp/bay-area/css/cities.css",
+  "wpPageId": "29183",
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/bay-area/cities/"
+ },
  "/bay-area/contact-us/": {
   "file": "content/local/pages/bay-area/contact-us.html",
   "css": "/wp/bay-area/css/contact-us.css",
@@ -138,6 +145,13 @@
   "wpPageId": "1080",
   "captured": "2026-12-16",
   "from": "https://imkatconstruction.com/sacramento/adu-process/"
+ },
+ "/sacramento/cities/": {
+  "file": "content/local/pages/sacramento/cities.html",
+  "css": "/wp/sacramento/css/cities.css",
+  "wpPageId": "29183",
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/sacramento/cities/"
  },
  "/sacramento/open-event/": {
   "file": "content/local/pages/sacramento/open-event.html",
@@ -208,6 +222,13 @@
   "wpPageId": "4068",
   "captured": "2026-12-16",
   "from": "https://imkatconstruction.com/san-jose/adus-for-investors/"
+ },
+ "/san-jose/cities/": {
+  "file": "content/local/pages/san-jose/cities.html",
+  "css": "/wp/san-jose/css/cities.css",
+  "wpPageId": "29183",
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/san-jose/cities/"
  },
  "/san-jose/contact-us/": {
   "file": "content/local/pages/san-jose/contact-us.html",
@@ -285,6 +306,13 @@
   "wpPageId": "4068",
   "captured": "2026-12-16",
   "from": "https://imkatconstruction.com/walnut-creek/adus-for-investors/"
+ },
+ "/walnut-creek/cities/": {
+  "file": "content/local/pages/walnut-creek/cities.html",
+  "css": "/wp/walnut-creek/css/cities.css",
+  "wpPageId": "29183",
+  "captured": "2026-12-17",
+  "from": "https://imkatconstruction.com/walnut-creek/cities/"
  },
  "/walnut-creek/detached-adu/": {
   "file": "content/local/pages/walnut-creek/detached-adu.html",
