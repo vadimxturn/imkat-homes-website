@@ -1940,7 +1940,7 @@ export interface User {
    * Shown in the git history of each change you publish
    */
   name?: string | null;
-  role: 'admin' | 'editor' | 'author';
+  role: 'admin' | 'editor' | 'seo' | 'author';
   updatedAt: string;
   createdAt: string;
   email: string;
