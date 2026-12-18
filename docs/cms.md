@@ -89,6 +89,18 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
   `harry-turnxmedia/imkat-homes-website`); check it is the same as the one written here.
 - `engines.node` is pinned to `22.x` (Vercel was building with Node 26).
 
+## SEO Pages: what reaches the site (2026-12-18)
+
+- The site shows the title and description of `content/wp/pages*.json`, the files SEO Pages edits. The overrides in code
+  (`OWN_META`, `buyerMeta`) were moved into those files. The model descriptions name a typical cost taken from the
+  calculator: when the calculator's prices change, edit those descriptions too.
+- A description that is empty or under 50 characters is not used: the site writes one from the page's text.
+- Two records do not reach their page: `/detached-adu/` (its text is in `content/extra/main-copy.json`) and
+  `/reno/project/` (shows the record of `/reno/adu-projects/`). The office sites, landing pages and new Reno articles
+  are not in SEO Pages; the Reno articles are edited under Posts.
+- **After this change, run `npm run import:all` against the CMS database before anyone edits SEO Pages.** A record
+  imported earlier still has the old title, and publishing it would put that title on the site.
+
 ## Rules that still apply
 
 - Rule 0 of `CLAUDE.md`: the site is a copy of the live site. The CMS edits text and photos; it adds no sections.

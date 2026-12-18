@@ -64,7 +64,7 @@ export const SeoPages: CollectionConfig = {
     { name: 'pageId', type: 'text', admin: { readOnly: true, position: 'sidebar' } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'title', label: 'Meta Title', type: 'text' },
-    { name: 'description', label: 'Meta Description', type: 'textarea' },
+    { name: 'description', label: 'Meta Description', type: 'textarea', admin: { description: 'At least 50 characters. If it is empty or shorter, the site writes one from the page text.' } },
     { name: 'ogMedia', label: 'Upload OG Image (optional)', type: 'upload', relationTo: 'media' },
     { name: 'ogImage', label: 'OG Image URL', type: 'text' },
     { name: 'robots', label: 'Robots (e.g. follow, index or noindex)', type: 'text' },

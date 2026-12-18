@@ -285,7 +285,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
-| CMS1 | Payload app in `cms/`, Postgres, users and roles, **City pages** collection generated from `content/city-pages/layouts/`, import from the JSON files, Publish writes the page file back (locally to disk, deployed to GitHub). Round trip check: import then export of all 249 pages gives the same files | `cms/` (new), `tsconfig.json` (exclude `cms`), `docs/cms.md` (new) | **All Steps 1–6 done** (`CityPages` 249, `CityLayouts` 3, `SeoPages` 587, `SiteSettings`, `Posts` 20, `Models` 3, `Media`, `Projects`/`Events` marked `Legacy (Not Live)` & admin-only, `seo` role; `roundtrip` + `roundtrip:all`, `check-db.ts` + `check-all.ts`, `build --webpack`, and all migrations pass). Ready for Vercel deployment (see `docs/cms.md`) |
+| CMS1 | Payload app in `cms/`, Postgres, users and roles, **City pages** collection generated from `content/city-pages/layouts/`, import from the JSON files, Publish writes the page file back (locally to disk, deployed to GitHub). Round trip check: import then export of all 249 pages gives the same files | `cms/` (new), `tsconfig.json` (exclude `cms`), `docs/cms.md` (new) | **All Steps 1–6 done** (`CityPages` 249, `CityLayouts` 3, `SeoPages` 587, `SiteSettings`, `Posts` 20, `Models` 3, `Media`, `Projects`/`Events` marked `Legacy (Not Live)` & admin-only, `seo` role; `roundtrip` + `roundtrip:all`, `check-db.ts` + `check-all.ts`, `build --webpack`, and all migrations pass). Deployed on Vercel. 2026-12-18: the titles and descriptions the code used to override (61 pages) moved into the files the CMS edits, so SEO edits show on the site; metadata of all 873 pages unchanged (`lib/content.js`, `lib/buyerPages.js`, files unlocked) |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
@@ -318,7 +318,7 @@ Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it r
 Merged into `main` by session B on 2026-12-12. These files are unlocked, but please keep the behaviour:
 
 - `public/wp/js/site-extra.js` (2026-12-14): past events disappear by themselves, the home page ticket shows the next one, brochure requests open `/brochure-thank-you/`, job applications send their file. Event dates must stay readable, like "December 18, 2026"
-- Own titles, descriptions and a standard share picture: `OWN_META` and `SHARE_IMAGE` in `lib/content.js`. Names for logo and photo links: `nameLinks()` in `lib/seo.js`
+- Own titles and descriptions: in the page records, `content/wp/pages.json` and `pages-reno.json` (edited in the CMS, SEO Pages). `OWN_META` and `buyerMeta` are gone since 2026-12-18: do not override them in code. Running `tools/build_wp.py` again would put WordPress's titles back, so keep the ones in these files. Standard share picture: `SHARE_IMAGE` in `lib/content.js`. Names for logo and photo links: `nameLinks()` in `lib/seo.js`
 - Redirects for 44 dead links: add new ones to `redirects.mjs`
 - `/api/lead` never reports success when a lead reaches nobody
 - Next.js 15.5.29 security update
