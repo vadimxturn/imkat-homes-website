@@ -1817,6 +1817,9 @@ export interface SeoPage {
   pageId?: string | null;
   fileSha: string;
   title?: string | null;
+  /**
+   * At least 50 characters. If it is empty or shorter, the site writes one from the page text.
+   */
   description?: string | null;
   ogMedia?: (number | null) | Media;
   ogImage?: string | null;

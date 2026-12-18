@@ -19,6 +19,8 @@ import { CityLayouts } from './globals/CityLayouts';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
+const localDb = /@(localhost|127\.0\.0\.1|\[::1\])[:/]|\/\/(localhost|127\.0\.0\.1|\[::1\])[:/]/.test(process.env.DATABASE_URL || '');
+
 const plugins: Plugin[] = [];
 if (process.env.BLOB_READ_WRITE_TOKEN) {
   plugins.push(
@@ -57,8 +59,9 @@ export default buildConfig({
   secret: process.env.PAYLOAD_SECRET || '',
   db: postgresAdapter({
     pool: { connectionString: process.env.DATABASE_URL || '' },
-    // development changes the tables by itself; the deployed database only through migrations (docs/cms.md)
-    push: process.env.NODE_ENV !== 'production',
+    // development changes the tables of a database on this computer by itself; any other database only through
+    // migrations (docs/cms.md), also when a script such as import:all runs against it from here
+    push: process.env.NODE_ENV !== 'production' && localDb,
     migrationDir: path.resolve(dirname, 'migrations'),
   }),
   sharp,

@@ -101,6 +101,17 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 - **After this change, run `npm run import:all` against the CMS database before anyone edits SEO Pages.** A record
   imported earlier still has the old title, and publishing it would put that title on the site.
 
+## Importing into the online database (2026-12-18)
+
+- `npm run import:all` did nothing before 2026-12-18: the script never called its own import (nor did `check-all.ts`).
+  Anything but the city pages has therefore to be imported again, also online.
+- From this computer: set `DATABASE_URL` in `cms/.env` to the online address (Session pooler), run `npm run import:all`
+  and `npm run import`, check with `npx payload run scripts/check-all.ts` and `scripts/check-db.ts` (both: 0 would
+  change), and set the local address back. The log names the database host it writes to.
+- An entry with an unpublished draft is left alone and listed; `npm run import:all -- force` replaces it too.
+- Scripts change the tables only of a database on this computer. An online one gets its tables from the migrations only
+  (`push` in `src/payload.config.ts`); without that, the next `payload migrate` on Vercel would stop with a question.
+
 ## Rules that still apply
 
 - Rule 0 of `CLAUDE.md`: the site is a copy of the live site. The CMS edits text and photos; it adds no sections.

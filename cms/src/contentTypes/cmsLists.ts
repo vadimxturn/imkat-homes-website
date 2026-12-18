@@ -28,7 +28,8 @@ export function pyJsonStringify(val: unknown): string {
 export function listItemFromEdit(orig: Obj, edit: Obj, fields: string[]): Obj {
   const out: Obj = {};
   for (const k of Object.keys(orig)) {
-    if (fields.includes(k) && k in edit && edit[k] !== undefined) {
+    // an empty field is null in some files and '' in the database: not an edit
+    if (fields.includes(k) && k in edit && edit[k] !== undefined && (edit[k] ?? '') !== (orig[k] ?? '')) {
       out[k] = edit[k];
     } else {
       out[k] = orig[k];

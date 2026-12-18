@@ -1,12 +1,12 @@
 // Loads the city page files into the CMS: new pages are added, pages whose file changed since (re-copied from live,
-// edited in git) are refreshed. A page with an unpublished draft is left alone and listed, unless --force.
-// Run: npm run import [-- --force]
+// edited in git) are refreshed. A page with an unpublished draft is left alone and listed, unless `force`.
+// Run: npm run import [-- force]   (payload run drops --flags, so it is a plain word)
 import { getPayload } from 'payload';
 import config from '@payload-config';
 import { DIR, docFromFile } from '../src/cityPages/files';
 import { contentStore } from '../src/cityPages/store';
 
-const force = process.argv.includes('--force');
+const force = process.argv.includes('force');
 const payload = await getPayload({ config });
 const store = contentStore();
 const files = (await store.list(`${DIR}/pages`)).filter((f) => f.endsWith('.json'));
@@ -28,5 +28,5 @@ for (const file of files) {
   }
 }
 payload.logger.info(`added ${count.added}, refreshed ${count.refreshed}, unchanged ${count.same}`);
-if (count.kept.length) payload.logger.warn(`not refreshed, unpublished draft (use --force to drop it): ${count.kept.join(', ')}`);
+if (count.kept.length) payload.logger.warn(`not refreshed, unpublished draft (add "-- force" to drop it): ${count.kept.join(', ')}`);
 process.exit(0);
