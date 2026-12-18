@@ -8,6 +8,8 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { APIError } from 'payload';
+import { isLocalDb } from '../localDb';
 
 export interface StoredFile { path: string; text: string; sha: string }
 export interface ContentStore {
@@ -46,6 +48,10 @@ function localStore(root: string): ContentStore {
       return (await fs.readdir(abs(dir))).sort().map((f) => `${dir}/${f}`);
     },
     async write(file, text, baseSha) {
+      // the online database with files on this computer: the CMS would say "published" and the site would never get it
+      if (!isLocalDb()) {
+        throw new APIError('Not published: this CMS uses the online database but has no GITHUB_TOKEN, so the website would not get the change. Edit in the online CMS instead, or add GITHUB_TOKEN to its settings.', 409, null, true);
+      }
       const now = await this.read(file);
       if (now && now.sha !== baseSha) throw new ConflictError(`${file} changed on disk since it was imported`);
       await fs.writeFile(abs(file), text);

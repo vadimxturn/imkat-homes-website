@@ -16,10 +16,9 @@ import { Models } from './collections/Models';
 import { SeoPages } from './collections/SeoPages';
 import { SiteSettings } from './globals/SiteSettings';
 import { CityLayouts } from './globals/CityLayouts';
+import { isLocalDb } from './localDb';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
-
-const localDb = /@(localhost|127\.0\.0\.1|\[::1\])[:/]|\/\/(localhost|127\.0\.0\.1|\[::1\])[:/]/.test(process.env.DATABASE_URL || '');
 
 const plugins: Plugin[] = [];
 if (process.env.BLOB_READ_WRITE_TOKEN) {
@@ -61,7 +60,7 @@ export default buildConfig({
     pool: { connectionString: process.env.DATABASE_URL || '' },
     // development changes the tables of a database on this computer by itself; any other database only through
     // migrations (docs/cms.md), also when a script such as import:all runs against it from here
-    push: process.env.NODE_ENV !== 'production' && localDb,
+    push: process.env.NODE_ENV !== 'production' && isLocalDb(),
     migrationDir: path.resolve(dirname, 'migrations'),
   }),
   sharp,

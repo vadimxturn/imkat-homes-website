@@ -112,6 +112,12 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 - Scripts change the tables only of a database on this computer. An online one gets its tables from the migrations only
   (`push` in `src/payload.config.ts`); without that, the next `payload migrate` on Vercel would stop with a question.
 
+## Edit in the online CMS, not on localhost
+
+`localhost:3100` saves to the files of this folder, not to the website. With the online `DATABASE_URL` in `cms/.env` and
+no `GITHUB_TOKEN` it now refuses to publish (before 2026-12-18 it said "published" and the site never got the change).
+Set the local address back after an import.
+
 ## Events (2026-12-18)
 
 - **Events are live.** Publish writes `content/event-pages/<main|reno>/<slug>.json` (51 pages: title, date, times, place,
