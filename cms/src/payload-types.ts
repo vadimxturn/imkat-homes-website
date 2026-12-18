@@ -1872,7 +1872,7 @@ export interface Project {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * NOT LIVE: edits content/cms/import-events-*.json (legacy import only; live event pages are drawn from content/wp/html/). Admin-only.
+ * The event pages (content/event-pages/). Publish changes the event page and its card on the events list. The search title and description are under SEO Pages.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "events".
@@ -1885,14 +1885,32 @@ export interface Event {
   wpPath?: string | null;
   fileSha: string;
   title: string;
+  /**
+   * Like "December 18, 2026"
+   */
   date?: string | null;
+  /**
+   * Like "11:00 am"
+   */
   startTime?: string | null;
+  /**
+   * Like "4:00 pm"
+   */
   endTime?: string | null;
+  /**
+   * Shown on the page
+   */
   locationName?: string | null;
+  /**
+   * What the map shows, and the place on the event card
+   */
   address?: string | null;
   heroMedia?: (number | null) | Media;
   heroImageUrl?: string | null;
   heroImageAlt?: string | null;
+  /**
+   * HTML as on the live page: keep the tags
+   */
   introHtml?: string | null;
   updatedAt: string;
   createdAt: string;

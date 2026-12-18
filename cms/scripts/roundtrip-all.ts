@@ -5,7 +5,6 @@ import path from 'node:path';
 import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
 import { POSTS_FILE, postFromEntry, postHtmlFile, postsJsonFromEdit } from '../src/contentTypes/posts';
 import {
-  EVENT_FILES,
   MODEL_STYLES_FILE,
   PROJECT_FILES,
   listItemFromEdit,
@@ -13,6 +12,7 @@ import {
   modelStylesJsonFromEdit,
   updateListJson,
 } from '../src/contentTypes/cmsLists';
+import { EVENTS_DIR, EVENT_SITES, eventFileFromEdit, eventFromFile } from '../src/contentTypes/events';
 import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
@@ -53,12 +53,15 @@ console.log(`${projCount} projects: written back unchanged`);
 
 // 4. Events (main + reno)
 let evCount = 0;
-for (const site of ['main', 'reno'] as const) {
-  const raw = await read(EVENT_FILES[site]);
-  const arr = JSON.parse(raw) as Array<Record<string, any>>;
-  for (const item of arr) {
-    const out = updateListJson(raw, item.slug, (o) => listItemFromEdit(o, item, Object.keys(item)));
-    assert.equal(out.text, raw, `event roundtrip mismatch on ${site}/${item.slug}`);
+for (const site of EVENT_SITES) {
+  for (const name of await fs.readdir(path.join(ROOT, EVENTS_DIR, site))) {
+    const file = `${EVENTS_DIR}/${site}/${name}`;
+    const raw = await read(file);
+    const form = eventFromFile(site, file, raw);
+    assert.equal(eventFileFromEdit(raw, form).text, raw, `event roundtrip mismatch on ${file}`);
+    // an edit changes only its own line
+    const edited = eventFileFromEdit(raw, { ...form, startTime: '9:15 am' }).text.split('\n');
+    assert.equal(raw.split('\n').filter((l, i) => l !== edited[i]).length, 1, `event edit touches more than one line in ${file}`);
     evCount++;
   }
 }

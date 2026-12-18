@@ -1,0 +1,15 @@
+{
+  "path": "/events/adu-webinar/",
+  "file": "content/wp/html/events-adu-webinar.html",
+  "title": "ADU Webinar",
+  "date": "May 6, 2026",
+  "startTime": "5:00 pm",
+  "endTime": "6:00 pm",
+  "locationName": "Online via Zoom",
+  "address": "",
+  "introHtml": "<p data-end=\"128\" data-start=\"22\">Join our free online webinar to learn how you can build an ADU (Accessory Dwelling Unit) on your property.</p>\n<p data-end=\"347\" data-start=\"130\">In this session we will explain:<br data-end=\"165\" data-start=\"162\">• What an ADU is<br data-end=\"184\" data-start=\"181\">• How ADUs work in California<br data-end=\"216\" data-start=\"213\">• Typical costs and timelines<br data-end=\"248\" data-is-only-node=\"\" data-start=\"245\">• How ADUs can create rental income or housing for family<br data-end=\"308\" data-start=\"305\">• The basic steps to start your project</p>\n<p data-end=\"422\" data-start=\"349\">You will also see real ADU examples and have the chance to ask questions.</p>\n<p data-end=\"551\" data-start=\"424\">This webinar is perfect for homeowners who are curious about adding a second home in their backyard or planning for the future.</p>\n<p data-end=\"620\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"553\">Reserve your spot and learn how an ADU could work on your property.</p>",
+  "photo": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1.png",
+    "alt": ""
+  }
+}

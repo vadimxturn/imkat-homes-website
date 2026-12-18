@@ -1,16 +1,10 @@
 // Convert and byte-for-byte round-trip helpers for:
 //   content/cms/import-projects-{main,reno}.json
-//   content/cms/import-events-{main,reno}.json
 //   content/extra/model-styles.json
 
 export const PROJECT_FILES = {
   main: 'content/cms/import-projects-main.json',
   reno: 'content/cms/import-projects-reno.json',
-} as const;
-
-export const EVENT_FILES = {
-  main: 'content/cms/import-events-main.json',
-  reno: 'content/cms/import-events-reno.json',
 } as const;
 
 export const MODEL_STYLES_FILE = 'content/extra/model-styles.json';

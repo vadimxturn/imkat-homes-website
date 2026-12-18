@@ -112,6 +112,24 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 - Scripts change the tables only of a database on this computer. An online one gets its tables from the migrations only
   (`push` in `src/payload.config.ts`); without that, the next `payload migrate` on Vercel would stop with a question.
 
+## Events (2026-12-18)
+
+- **Events are live.** Publish writes `content/event-pages/<main|reno>/<slug>.json` (51 pages: title, date, times, place,
+  map address, text, photo). The site (`lib/data/eventEdits.ts`, `lib/html/eventFields.mjs`) puts a value into the copy
+  of the live page only where it differs: in both layouts, the RSVP forms, the map, and the event's card on `/events/` and
+  `/open-event/`. An unedited page is the copy, unchanged.
+- Refused on Publish: an empty value the page shows, a map address on the pages without a map, a date not written like
+  "December 18, 2026", and a file changed since the import.
+- The search title and description are under SEO Pages. Not for the two events kept in `content/extra/pages.json`
+  (`/events/duplex-adu-open-house/`, `/events/748-sqft-adu-open-house/`): their search texts, which name the date, are
+  edited in that file.
+- A new event is not made in the CMS: copy it from live with `tools/recapture.py`, then run
+  `node scripts/extract-event-pages.mjs` and `npm run import:all -- events`. After copying an existing event again, run the
+  script with `--check`, and with `--reset <path>` where the live text is the one to keep.
+- `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, models,
+  city-layouts, seo-pages).
+- **Projects still publish to a file the site does not read** (see the review notes): next.
+
 ## Rules that still apply
 
 - Rule 0 of `CLAUDE.md`: the site is a copy of the live site. The CMS edits text and photos; it adds no sections.

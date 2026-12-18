@@ -5,7 +5,8 @@ import config from '@payload-config';
 import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesToJson } from '../src/contentTypes/sites';
 import { POSTS_FILE, postsJsonFromEdit } from '../src/contentTypes/posts';
-import { EVENT_FILES, MODEL_STYLES_FILE, PROJECT_FILES, listItemFromEdit, modelStylesJsonFromEdit, updateListJson } from '../src/contentTypes/cmsLists';
+import { eventFile, eventFileFromEdit } from '../src/contentTypes/events';
+import { MODEL_STYLES_FILE, PROJECT_FILES, listItemFromEdit, modelStylesJsonFromEdit, updateListJson } from '../src/contentTypes/cmsLists';
 import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
@@ -34,8 +35,8 @@ for (const d of projRes.docs) {
 
 const evRes = await payload.find({ collection: 'events', limit: 500 });
 for (const d of evRes.docs) {
-  const f = await store.read(EVENT_FILES[d.site]);
-  if (f && updateListJson(f.text, d.slug, (o) => ({ ...listItemFromEdit(o, d as any, ['title', 'date', 'startTime', 'endTime', 'locationName', 'address', 'introHtml']), heroImage: { url: d.heroImageUrl ?? '', alt: d.heroImageAlt ?? '' } })).changed) bad.push(`event ${d.key}`);
+  const f = await store.read(eventFile(d.site, d.slug));
+  if (!f || eventFileFromEdit(f.text, d as any).changed) bad.push(`event ${d.key}`);
 }
 
 const modFile = await store.read(MODEL_STYLES_FILE);
