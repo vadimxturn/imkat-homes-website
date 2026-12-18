@@ -92,6 +92,15 @@ function widgetField(f: FieldDef, at: string): Field {
   );
 }
 
+export const layoutSectionTabs = (layout: (typeof LAYOUTS)[number]): Field => ({
+  type: 'tabs',
+  tabs: sectionsOf(layout).map((s) => ({
+    name: s.name,
+    label: label(s.name),
+    fields: s.fields.map((f) => widgetField(f, `${layout}_${s.name}`)),
+  })),
+});
+
 export const cityContentField: Field = {
   name: 'content',
   type: 'group',
@@ -102,16 +111,7 @@ export const cityContentField: Field = {
       label: LAYOUT_LABEL[layout] ?? layout,
       type: 'group',
       admin: { condition: (data) => data?.layout === layout },
-      fields: [
-        {
-          type: 'tabs',
-          tabs: sectionsOf(layout).map((s) => ({
-            name: s.name,
-            label: label(s.name),
-            fields: s.fields.map((f) => widgetField(f, `${layout}_${s.name}`)),
-          })),
-        },
-      ],
+      fields: [layoutSectionTabs(layout)],
     }),
   ),
 };

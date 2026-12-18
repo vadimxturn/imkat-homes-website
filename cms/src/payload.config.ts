@@ -14,6 +14,7 @@ import { Projects } from './collections/Projects';
 import { Events } from './collections/Events';
 import { Models } from './collections/Models';
 import { SiteSettings } from './globals/SiteSettings';
+import { CityLayouts } from './globals/CityLayouts';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -49,7 +50,7 @@ export default buildConfig({
     importMap: { baseDir: path.resolve(dirname) },
   },
   collections: [CityPages, Projects, Events, Models, Posts, Media, Users],
-  globals: [SiteSettings],
+  globals: [SiteSettings, CityLayouts],
   plugins,
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',

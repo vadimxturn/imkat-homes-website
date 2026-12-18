@@ -1,5 +1,5 @@
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { canPublish, isAdmin } from '../access/roles';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { EVENT_FILES, listItemFromEdit, updateListJson } from '../contentTypes/cmsLists';
 
@@ -7,16 +7,16 @@ const EDITABLE = ['title', 'date', 'startTime', 'endTime', 'locationName', 'addr
 
 export const Events: CollectionConfig = {
   slug: 'events',
-  labels: { singular: 'Event', plural: 'Events' },
+  labels: { singular: 'Event (Not Live)', plural: 'Events (Not Live)' },
   admin: {
     useAsTitle: 'title',
-    group: 'Content',
+    group: 'Legacy (Not Live)',
     defaultColumns: ['title', 'site', 'date', 'locationName', '_status', 'updatedAt'],
     listSearchableFields: ['title', 'slug', 'locationName', 'wpPath'],
-    description: 'Open house & seminar events (content/cms/import-events-*.json). Publish writes back to the file.',
+    description: 'NOT LIVE: edits content/cms/import-events-*.json (legacy import only; live event pages are drawn from content/wp/html/). Admin-only.',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: { read: isAdmin, update: isAdmin, create: () => false, delete: () => false },
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {

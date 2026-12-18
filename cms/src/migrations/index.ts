@@ -1,6 +1,7 @@
 import * as migration_20261217_101033_initial from './20261217_101033_initial';
 import * as migration_20261217_110125_add_media from './20261217_110125_add_media';
 import * as migration_20261217_110634_add_content_types from './20261217_110634_add_content_types';
+import * as migration_20261218_055741_add_city_layouts from './20261218_055741_add_city_layouts';
 
 export const migrations = [
   {
@@ -16,6 +17,11 @@ export const migrations = [
   {
     up: migration_20261217_110634_add_content_types.up,
     down: migration_20261217_110634_add_content_types.down,
-    name: '20261217_110634_add_content_types'
+    name: '20261217_110634_add_content_types',
+  },
+  {
+    up: migration_20261218_055741_add_city_layouts.up,
+    down: migration_20261218_055741_add_city_layouts.down,
+    name: '20261218_055741_add_city_layouts'
   },
 ];

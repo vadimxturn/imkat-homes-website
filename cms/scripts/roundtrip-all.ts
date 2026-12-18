@@ -13,6 +13,8 @@ import {
   modelStylesJsonFromEdit,
   updateListJson,
 } from '../src/contentTypes/cmsLists';
+import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
+import { layoutFile } from '../src/globals/CityLayouts';
 
 const ROOT = path.resolve(process.cwd(), '..');
 const read = (f: string) => fs.readFile(path.join(ROOT, f), 'utf8');
@@ -73,3 +75,14 @@ for (const [slug, val] of Object.entries(modObj)) {
   modCount++;
 }
 console.log(`${modCount} model style rules: written back unchanged`);
+
+// 6. CityLayouts (3 layouts)
+for (const id of LAYOUTS) {
+  const raw = await read(layoutFile(id));
+  const parsed = JSON.parse(raw) as LayoutFile;
+  const edit = layoutToEdit(id, parsed);
+  const { layout: next, changed } = editToLayout(id, parsed, edit);
+  assert.equal(changed.length, 0, `layout ${id} had unexpected changes`);
+  assert.equal(stringify(next), raw, `layout ${id} roundtrip mismatch`);
+}
+console.log(`${LAYOUTS.length} city layouts: written back unchanged`);

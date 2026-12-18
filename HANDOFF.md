@@ -285,7 +285,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 | # | Task | Locked files | Status |
 |---|------|--------------|--------|
-| CMS1 | Payload app in `cms/`, Postgres, users and roles, **City pages** collection generated from `content/city-pages/layouts/`, import from the JSON files, Publish writes the page file back (locally to disk, deployed to GitHub). Round trip check: import then export of all 249 pages gives the same files | `cms/` (new), `tsconfig.json` (exclude `cms`), `docs/cms.md` (new) | **Steps 1–5 done** (`SiteSettings` global + `Projects` 110, `Events` 49, `Models` 3, `Posts` 20, `Media` upload collection; `roundtrip` + `roundtrip:all` byte-for-byte unchanged, `check-db.ts` + `check-all.ts` 0 would change, `build --webpack`, and migrations all pass). Ready for Vercel deployment (see `docs/cms.md`) |
+| CMS1 | Payload app in `cms/`, Postgres, users and roles, **City pages** collection generated from `content/city-pages/layouts/`, import from the JSON files, Publish writes the page file back (locally to disk, deployed to GitHub). Round trip check: import then export of all 249 pages gives the same files | `cms/` (new), `tsconfig.json` (exclude `cms`), `docs/cms.md` (new) | **Steps 1–5 + CityLayouts done** (`CityLayouts` global for shared layout defaults `7699`/`29170`/`29183`, `Projects`/`Events` marked `Legacy (Not Live)` & admin-only per review notes, `SiteSettings`, `Posts`, `Models`, `Media`; `roundtrip` + `roundtrip:all` byte-for-byte unchanged, `check-db.ts` + `check-all.ts` 0 would change, `build --webpack`, and migrations all pass). Next: step 6 (SEO role once SEO data has a file per page) |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 

@@ -99,9 +99,11 @@ export interface Config {
   fallbackLocale: null;
   globals: {
     'site-settings': SiteSetting;
+    'city-layouts': CityLayout;
   };
   globalsSelect: {
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+    'city-layouts': CityLayoutsSelect<false> | CityLayoutsSelect<true>;
   };
   locale: null;
   widgets: {
@@ -1800,7 +1802,7 @@ export interface Media {
   focalY?: number | null;
 }
 /**
- * Completed ADU projects (content/cms/import-projects-*.json). Publish writes back to the file.
+ * NOT LIVE: edits content/cms/import-projects-*.json (legacy card order only; live project pages are drawn from content/wp/html/). Admin-only.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "projects".
@@ -1843,7 +1845,7 @@ export interface Project {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * Open house & seminar events (content/cms/import-events-*.json). Publish writes back to the file.
+ * NOT LIVE: edits content/cms/import-events-*.json (legacy import only; live event pages are drawn from content/wp/html/). Admin-only.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "events".
@@ -3634,6 +3636,1665 @@ export interface SiteSetting {
   createdAt?: string | null;
 }
 /**
+ * Shared defaults for each city page layout (content/city-pages/layouts/*.json). Publish writes the changed layout file(s).
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "city-layouts".
+ */
+export interface CityLayout {
+  id: number;
+  shas?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  sources?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  l7699?: {
+    hero?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      title?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      list1?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      list2?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      button2?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      list3?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+    };
+    trusted?: {
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      box1?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box2?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box3?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+    };
+    stats?: {
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo3?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo4?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      counter1?: {
+        title?: string | null;
+        prefix?: string | null;
+        from?: string | null;
+        to?: string | null;
+        duration?: string | null;
+        delimiter?: string | null;
+        shown?: string | null;
+        suffix?: string | null;
+      };
+      counter2?: {
+        title?: string | null;
+        prefix?: string | null;
+        from?: string | null;
+        to?: string | null;
+        duration?: string | null;
+        delimiter?: string | null;
+        shown?: string | null;
+        suffix?: string | null;
+      };
+    };
+    models?: {
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      /**
+       * models: edited as data. Change only the texts; keep every key.
+       */
+      models?:
+        | {
+            [k: string]: unknown;
+          }
+        | unknown[]
+        | string
+        | number
+        | boolean
+        | null;
+    };
+    calculator?: {
+      /**
+       * calculator: edited as data. Change only the texts; keep every key.
+       */
+      calculator?:
+        | {
+            [k: string]: unknown;
+          }
+        | unknown[]
+        | string
+        | number
+        | boolean
+        | null;
+    };
+    slideshow?: {
+      /**
+       * Markup copied from live. Change with care.
+       */
+      html1?: string | null;
+    };
+    reasons?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      heading3?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text4?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading4?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text5?: string | null;
+      heading5?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text6?: string | null;
+      heading6?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text7?: string | null;
+      heading7?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text8?: string | null;
+      heading8?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text9?: string | null;
+      heading9?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text10?: string | null;
+    };
+    types?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      box1?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box2?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box3?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+    };
+    walkthrough?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+    };
+    regulations?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      box1?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box2?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box3?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box4?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box5?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+      box6?: {
+        title?: string | null;
+        /**
+         * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+         */
+        description?: string | null;
+      };
+    };
+    projects?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * projectGrid: edited as data. Change only the texts; keep every key.
+       */
+      projects?:
+        | {
+            [k: string]: unknown;
+          }
+        | unknown[]
+        | string
+        | number
+        | boolean
+        | null;
+    };
+    process?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading3?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text4?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo3?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading4?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text5?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo4?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading5?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text6?: string | null;
+      heading6?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading7?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+    };
+    compare?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading3?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading4?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading5?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading6?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading7?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      heading8?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * icon: edited as data. Change only the texts; keep every key.
+       */
+      icon1?:
+        | {
+            [k: string]: unknown;
+          }
+        | unknown[]
+        | string
+        | number
+        | boolean
+        | null;
+      heading9?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * icon: edited as data. Change only the texts; keep every key.
+       */
+      icon2?:
+        | {
+            [k: string]: unknown;
+          }
+        | unknown[]
+        | string
+        | number
+        | boolean
+        | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      list1?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      list2?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      list3?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      list4?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      list5?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      heading10?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+    };
+    marquee?: {
+      /**
+       * Markup copied from live. Change with care.
+       */
+      html1?: string | null;
+    };
+    financing?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      list1?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+    };
+    reviews?: {
+      /**
+       * Markup copied from live. Change with care.
+       */
+      html1?: string | null;
+    };
+    dream?: {
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      list1?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+    };
+    faq?: {
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      /**
+       * The FAQ search data for Google is rewritten from these questions on Publish.
+       */
+      questions?: {
+        items?:
+          | {
+              question?: string | null;
+              /**
+               * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+               */
+              answer?: string | null;
+              open?: boolean | null;
+              item?: string | null;
+              container?: string | null;
+              widget?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+    };
+  };
+  l29170?: {
+    hero?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      title?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      list1?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      list2?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      list3?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      button2?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      list4?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+    };
+    trusted?: {
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo3?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo4?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      counter1?: {
+        title?: string | null;
+        prefix?: string | null;
+        from?: string | null;
+        to?: string | null;
+        duration?: string | null;
+        delimiter?: string | null;
+        shown?: string | null;
+        suffix?: string | null;
+      };
+      counter2?: {
+        title?: string | null;
+        prefix?: string | null;
+        from?: string | null;
+        to?: string | null;
+        duration?: string | null;
+        delimiter?: string | null;
+        shown?: string | null;
+        suffix?: string | null;
+      };
+    };
+    regulations?: {
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+    };
+    types?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      heading3?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text4?: string | null;
+      heading4?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text5?: string | null;
+    };
+    cost?: {
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+    };
+    projects?: {
+      /**
+       * cityProjects: edited as data. Change only the texts; keep every key.
+       */
+      projects?:
+        | {
+            [k: string]: unknown;
+          }
+        | unknown[]
+        | string
+        | number
+        | boolean
+        | null;
+    };
+    process?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+    };
+    reasons?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo3?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo4?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo5?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading3?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text4?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo6?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading4?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text5?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo7?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading5?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text6?: string | null;
+    };
+    estimate?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+    };
+  };
+  l29183?: {
+    hero?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      list1?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      list2?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      list3?: {
+        items?:
+          | {
+              html?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+      };
+    };
+    coverage?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      heading3?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text4?: string | null;
+    };
+    directory?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * cityDirectory: edited as data. Change only the texts; keep every key.
+       */
+      cities?:
+        | {
+            [k: string]: unknown;
+          }
+        | unknown[]
+        | string
+        | number
+        | boolean
+        | null;
+    };
+    why?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text3?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading3?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text4?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo3?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading4?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text5?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo4?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading5?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text6?: string | null;
+    };
+    oneTeam?: {
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo1?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo2?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo3?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      /**
+       * Pick an uploaded photo or paste a photo address (from /wp/… or the media library). Logos drawn in the page are not edited here.
+       */
+      photo4?: {
+        media?: (number | null) | Media;
+        src?: string | null;
+        alt?: string | null;
+      };
+      heading2?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+    };
+    estimate?: {
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text1?: string | null;
+      heading1?: {
+        html?: string | null;
+        /**
+         * Only one h1 per page
+         */
+        tag?: ('h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span') | null;
+      };
+      /**
+       * HTML as on the live page: keep the tags (<p>, <strong>, <a>, <span class="city-title">)
+       */
+      text2?: string | null;
+      button1?: {
+        label?: string | null;
+        /**
+         * Empty: the button opens nothing
+         */
+        href?: string | null;
+      };
+    };
+  };
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "site-settings_select".
  */
@@ -3699,6 +5360,1311 @@ export interface SiteSettingsSelect<T extends boolean = true> {
               value?: T;
               label?: T;
               id?: T;
+            };
+      };
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "city-layouts_select".
+ */
+export interface CityLayoutsSelect<T extends boolean = true> {
+  shas?: T;
+  sources?: T;
+  l7699?:
+    | T
+    | {
+        hero?:
+          | T
+          | {
+              text1?: T;
+              title?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              text3?: T;
+              list1?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              list2?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              button2?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              list3?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+            };
+        trusted?:
+          | T
+          | {
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+              box1?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box2?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box3?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+            };
+        stats?:
+          | T
+          | {
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo3?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo4?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              counter1?:
+                | T
+                | {
+                    title?: T;
+                    prefix?: T;
+                    from?: T;
+                    to?: T;
+                    duration?: T;
+                    delimiter?: T;
+                    shown?: T;
+                    suffix?: T;
+                  };
+              counter2?:
+                | T
+                | {
+                    title?: T;
+                    prefix?: T;
+                    from?: T;
+                    to?: T;
+                    duration?: T;
+                    delimiter?: T;
+                    shown?: T;
+                    suffix?: T;
+                  };
+            };
+        models?:
+          | T
+          | {
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+              models?: T;
+            };
+        calculator?:
+          | T
+          | {
+              calculator?: T;
+            };
+        slideshow?:
+          | T
+          | {
+              html1?: T;
+            };
+        reasons?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text3?: T;
+              heading3?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text4?: T;
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading4?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text5?: T;
+              heading5?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text6?: T;
+              heading6?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text7?: T;
+              heading7?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text8?: T;
+              heading8?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text9?: T;
+              heading9?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text10?: T;
+            };
+        types?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              box1?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box2?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box3?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+            };
+        walkthrough?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+            };
+        regulations?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              box1?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box2?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box3?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box4?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box5?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+              box6?:
+                | T
+                | {
+                    title?: T;
+                    description?: T;
+                  };
+            };
+        projects?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              projects?: T;
+            };
+        process?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text3?: T;
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading3?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text4?: T;
+              photo3?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading4?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text5?: T;
+              photo4?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading5?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text6?: T;
+              heading6?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading7?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+            };
+        compare?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading3?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading4?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading5?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading6?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading7?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              heading8?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              icon1?: T;
+              heading9?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              icon2?: T;
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              list1?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              list2?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              list3?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              list4?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              list5?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              heading10?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              text3?: T;
+            };
+        marquee?:
+          | T
+          | {
+              html1?: T;
+            };
+        financing?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              list1?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+            };
+        reviews?:
+          | T
+          | {
+              html1?: T;
+            };
+        dream?:
+          | T
+          | {
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+              list1?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+            };
+        faq?:
+          | T
+          | {
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+              text2?: T;
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              questions?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          question?: T;
+                          answer?: T;
+                          open?: T;
+                          item?: T;
+                          container?: T;
+                          widget?: T;
+                          id?: T;
+                        };
+                  };
+            };
+      };
+  l29170?:
+    | T
+    | {
+        hero?:
+          | T
+          | {
+              text1?: T;
+              title?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              list1?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              list2?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              list3?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              button2?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              list4?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+            };
+        trusted?:
+          | T
+          | {
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo3?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo4?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              counter1?:
+                | T
+                | {
+                    title?: T;
+                    prefix?: T;
+                    from?: T;
+                    to?: T;
+                    duration?: T;
+                    delimiter?: T;
+                    shown?: T;
+                    suffix?: T;
+                  };
+              counter2?:
+                | T
+                | {
+                    title?: T;
+                    prefix?: T;
+                    from?: T;
+                    to?: T;
+                    duration?: T;
+                    delimiter?: T;
+                    shown?: T;
+                    suffix?: T;
+                  };
+            };
+        regulations?:
+          | T
+          | {
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+            };
+        types?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text3?: T;
+              heading3?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text4?: T;
+              heading4?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text5?: T;
+            };
+        cost?:
+          | T
+          | {
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+            };
+        projects?:
+          | T
+          | {
+              projects?: T;
+            };
+        process?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+            };
+        reasons?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo3?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              text2?: T;
+              photo4?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text3?: T;
+              photo5?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading3?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text4?: T;
+              photo6?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading4?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text5?: T;
+              photo7?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading5?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text6?: T;
+            };
+        estimate?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+            };
+      };
+  l29183?:
+    | T
+    | {
+        hero?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              text3?: T;
+              list1?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              list2?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              list3?:
+                | T
+                | {
+                    items?:
+                      | T
+                      | {
+                          html?: T;
+                          id?: T;
+                        };
+                  };
+            };
+        coverage?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text3?: T;
+              heading3?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text4?: T;
+            };
+        directory?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              cities?: T;
+            };
+        why?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text3?: T;
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading3?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text4?: T;
+              photo3?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading4?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text5?: T;
+              photo4?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading5?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text6?: T;
+            };
+        oneTeam?:
+          | T
+          | {
+              photo1?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo2?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text1?: T;
+              photo3?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              photo4?:
+                | T
+                | {
+                    media?: T;
+                    src?: T;
+                    alt?: T;
+                  };
+              heading2?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+            };
+        estimate?:
+          | T
+          | {
+              text1?: T;
+              heading1?:
+                | T
+                | {
+                    html?: T;
+                    tag?: T;
+                  };
+              text2?: T;
+              button1?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
             };
       };
   _status?: T;

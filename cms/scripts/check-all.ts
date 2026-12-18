@@ -4,6 +4,8 @@ import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesToJson } from '../src/contentTypes/sites';
 import { POSTS_FILE, postsJsonFromEdit } from '../src/contentTypes/posts';
 import { EVENT_FILES, MODEL_STYLES_FILE, PROJECT_FILES, listItemFromEdit, modelStylesJsonFromEdit, updateListJson } from '../src/contentTypes/cmsLists';
+import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPages/convert';
+import { layoutFile } from '../src/globals/CityLayouts';
 
 export default async function run(payload: Payload) {
   const store = contentStore();
@@ -41,6 +43,12 @@ export default async function run(payload: Payload) {
     }
   }
 
-  console.log(`Checked: 1 site-settings, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${dirty} would change`);
+  const layoutsDoc = (await payload.findGlobal({ slug: 'city-layouts' })) as Record<string, any>;
+  for (const id of LAYOUTS) {
+    const f = await store.read(layoutFile(id));
+    if (f && editToLayout(id, JSON.parse(f.text) as LayoutFile, layoutsDoc[layoutKey(id)]).changed.length) dirty++;
+  }
+
+  console.log(`Checked: 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${dirty} would change`);
   if (dirty) process.exitCode = 1;
 }

@@ -214,6 +214,44 @@ export function editToPage(page: PageFile, layout: LayoutFile, edit: Record<stri
   return { page: changed.length ? { ...page, sections } : page, changed };
 }
 
+/** The CMS fields of a layout's shared defaults */
+export function layoutToEdit(layoutId: (typeof LAYOUTS)[number], layout: LayoutFile): Record<string, Obj> {
+  const out: Record<string, Obj> = {};
+  for (const section of sectionsOf(layoutId)) {
+    const def = layout.defaults[section.name] ?? {};
+    const sec: Obj = {};
+    for (const f of section.fields) {
+      const v = def[f.name];
+      if (v === null || v === undefined) continue;
+      sec[f.name] = toEdit(f.kind, v);
+    }
+    out[section.name] = sec;
+  }
+  return out;
+}
+
+/** The layout file after the editor's changes */
+export function editToLayout(layoutId: (typeof LAYOUTS)[number], layout: LayoutFile, edit: Record<string, Obj> | undefined): { layout: LayoutFile; changed: string[] } {
+  const changed: string[] = [];
+  const defaults: Record<string, Obj> = { ...layout.defaults };
+  for (const section of sectionsOf(layoutId)) {
+    const def = defaults[section.name] ?? {};
+    let nextSec: Obj = def;
+    for (const f of section.fields) {
+      const v = def[f.name];
+      if (v === null || v === undefined) continue;
+      const e = edit?.[section.name]?.[f.name];
+      if (same(e, toEdit(f.kind, v))) continue;
+      const nv = reorderLike(fromEdit(f.kind, e, v), v);
+      if (exact(nv, v)) continue;
+      changed.push(`${layoutId}.${section.name}.${f.name}`);
+      nextSec = { ...nextSec, [f.name]: nv };
+    }
+    if (nextSec !== def) defaults[section.name] = nextSec;
+  }
+  return { layout: changed.length ? { ...layout, defaults } : layout, changed };
+}
+
 /** A page file as scripts/extract-city-pages.py writes it (Python json.dumps, indent=1, ensure_ascii=False) */
 export const stringify = (v: unknown) => JSON.stringify(v, null, 1) + '\n';
 

@@ -1,5 +1,5 @@
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { canPublish, isAdmin } from '../access/roles';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { PROJECT_FILES, listItemFromEdit, updateListJson } from '../contentTypes/cmsLists';
 
@@ -7,16 +7,16 @@ const EDITABLE = ['title', 'location', 'area', 'bedrooms', 'bathrooms', 'yearBui
 
 export const Projects: CollectionConfig = {
   slug: 'projects',
-  labels: { singular: 'Project', plural: 'Projects' },
+  labels: { singular: 'Project (Not Live)', plural: 'Projects (Not Live)' },
   admin: {
     useAsTitle: 'title',
-    group: 'Content',
+    group: 'Legacy (Not Live)',
     defaultColumns: ['title', 'site', 'location', 'area', '_status', 'updatedAt'],
     listSearchableFields: ['title', 'slug', 'location', 'wpPath'],
-    description: 'Completed ADU projects (content/cms/import-projects-*.json). Publish writes back to the file.',
+    description: 'NOT LIVE: edits content/cms/import-projects-*.json (legacy card order only; live project pages are drawn from content/wp/html/). Admin-only.',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: { read: isAdmin, update: isAdmin, create: () => false, delete: () => false },
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {

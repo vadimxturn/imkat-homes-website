@@ -4,6 +4,8 @@ import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesFromJson } from '../src/contentTypes/sites';
 import { POSTS_FILE, postFromEntry, postHtmlFile } from '../src/contentTypes/posts';
 import { EVENT_FILES, MODEL_STYLES_FILE, PROJECT_FILES, modelStyleFromEntry } from '../src/contentTypes/cmsLists';
+import { LAYOUTS, layoutKey, layoutToEdit, type LayoutFile } from '../src/cityPages/convert';
+import { layoutFile } from '../src/globals/CityLayouts';
 
 export default async function run(payload: Payload) {
   const store = contentStore();
@@ -99,4 +101,22 @@ export default async function run(payload: Payload) {
     }
     payload.logger.info(`imported ${modTotal} model style rules`);
   }
+
+  // 6. CityLayouts global
+  const shas: Record<string, string> = {};
+  const sources: Record<string, string> = {};
+  const layoutFields: Record<string, any> = {};
+  for (const id of LAYOUTS) {
+    const f = await store.read(layoutFile(id));
+    if (!f) continue;
+    shas[id] = f.sha;
+    sources[id] = f.text;
+    layoutFields[layoutKey(id)] = layoutToEdit(id, JSON.parse(f.text) as LayoutFile);
+  }
+  await payload.updateGlobal({
+    slug: 'city-layouts',
+    data: { shas, sources, ...layoutFields, _status: 'published' },
+    context: ctx,
+  });
+  payload.logger.info(`imported ${LAYOUTS.length} city layouts`);
 }
