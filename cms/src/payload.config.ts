@@ -13,6 +13,7 @@ import { Posts } from './collections/Posts';
 import { Projects } from './collections/Projects';
 import { Events } from './collections/Events';
 import { Models } from './collections/Models';
+import { SeoPages } from './collections/SeoPages';
 import { SiteSettings } from './globals/SiteSettings';
 import { CityLayouts } from './globals/CityLayouts';
 
@@ -49,7 +50,7 @@ export default buildConfig({
     meta: { titleSuffix: ' | IMKAT CMS' },
     importMap: { baseDir: path.resolve(dirname) },
   },
-  collections: [CityPages, Projects, Events, Models, Posts, Media, Users],
+  collections: [CityPages, SeoPages, Projects, Events, Models, Posts, Media, Users],
   globals: [SiteSettings, CityLayouts],
   plugins,
   editor: lexicalEditor(),

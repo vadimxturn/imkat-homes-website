@@ -15,6 +15,7 @@ import {
 } from '../src/contentTypes/cmsLists';
 import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
+import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 
 const ROOT = path.resolve(process.cwd(), '..');
 const read = (f: string) => fs.readFile(path.join(ROOT, f), 'utf8');
@@ -86,3 +87,17 @@ for (const id of LAYOUTS) {
   assert.equal(stringify(next), raw, `layout ${id} roundtrip mismatch`);
 }
 console.log(`${LAYOUTS.length} city layouts: written back unchanged`);
+
+// 7. SeoPages (content/wp/pages*.json)
+let seoCount = 0;
+for (const site of ['main', 'reno'] as const) {
+  const raw = await read(SEO_FILES[site]);
+  const obj = JSON.parse(raw) as Record<string, any>;
+  for (const [pathKey, entry] of Object.entries(obj)) {
+    const f = seoPageFromEntry(site, pathKey, entry);
+    const out = seoPagesJsonFromEdit(raw, pathKey, f);
+    assert.equal(out.text, raw, `seo roundtrip mismatch on ${site}:${pathKey}`);
+    seoCount++;
+  }
+}
+console.log(`${seoCount} SEO pages: written back unchanged`);

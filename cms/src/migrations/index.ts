@@ -3,6 +3,7 @@ import * as migration_20261217_110125_add_media from './20261217_110125_add_medi
 import * as migration_20261217_110634_add_content_types from './20261217_110634_add_content_types';
 import * as migration_20261218_055741_add_city_layouts from './20261218_055741_add_city_layouts';
 import * as migration_20261218_060958_add_seo_role from './20261218_060958_add_seo_role';
+import * as migration_20261218_072249_add_seo_pages from './20261218_072249_add_seo_pages';
 
 export const migrations = [
   {
@@ -28,6 +29,11 @@ export const migrations = [
   {
     up: migration_20261218_060958_add_seo_role.up,
     down: migration_20261218_060958_add_seo_role.down,
-    name: '20261218_060958_add_seo_role'
+    name: '20261218_060958_add_seo_role',
+  },
+  {
+    up: migration_20261218_072249_add_seo_pages.up,
+    down: migration_20261218_072249_add_seo_pages.down,
+    name: '20261218_072249_add_seo_pages'
   },
 ];

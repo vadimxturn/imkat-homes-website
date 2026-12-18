@@ -6,6 +6,7 @@ import { POSTS_FILE, postsJsonFromEdit } from '../src/contentTypes/posts';
 import { EVENT_FILES, MODEL_STYLES_FILE, PROJECT_FILES, listItemFromEdit, modelStylesJsonFromEdit, updateListJson } from '../src/contentTypes/cmsLists';
 import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
+import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 
 export default async function run(payload: Payload) {
   const store = contentStore();
@@ -49,6 +50,17 @@ export default async function run(payload: Payload) {
     if (f && editToLayout(id, JSON.parse(f.text) as LayoutFile, layoutsDoc[layoutKey(id)]).changed.length) dirty++;
   }
 
-  console.log(`Checked: 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${dirty} would change`);
+  const seoRes = await payload.find({ collection: 'seo-pages', limit: 1000 });
+  const seoRaw: Record<string, string> = {};
+  for (const site of ['main', 'reno'] as const) {
+    const f = await store.read(SEO_FILES[site]);
+    if (f) seoRaw[site] = f.text;
+  }
+  for (const d of seoRes.docs) {
+    const raw = seoRaw[d.site];
+    if (raw && seoPagesJsonFromEdit(raw, d.path, { title: d.title ?? '', description: d.description ?? '', ogImage: d.ogImage ?? '', robots: d.robots ?? '' }).changed) dirty++;
+  }
+
+  console.log(`Checked: 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${dirty} would change`);
   if (dirty) process.exitCode = 1;
 }

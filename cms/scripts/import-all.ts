@@ -6,6 +6,7 @@ import { POSTS_FILE, postFromEntry, postHtmlFile } from '../src/contentTypes/pos
 import { EVENT_FILES, MODEL_STYLES_FILE, PROJECT_FILES, modelStyleFromEntry } from '../src/contentTypes/cmsLists';
 import { LAYOUTS, layoutKey, layoutToEdit, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
+import { SEO_FILES, seoPageFromEntry } from '../src/contentTypes/seoPages';
 
 export default async function run(payload: Payload) {
   const store = contentStore();
@@ -119,4 +120,21 @@ export default async function run(payload: Payload) {
     context: ctx,
   });
   payload.logger.info(`imported ${LAYOUTS.length} city layouts`);
+
+  // 7. SeoPages (content/wp/pages*.json)
+  let seoTotal = 0;
+  for (const site of ['main', 'reno'] as const) {
+    const file = await store.read(SEO_FILES[site]);
+    if (!file) continue;
+    const obj = JSON.parse(file.text) as Record<string, any>;
+    for (const [pathKey, entry] of Object.entries(obj)) {
+      const f = seoPageFromEntry(site, pathKey, entry);
+      const existing = await payload.find({ collection: 'seo-pages', where: { key: { equals: f.key } }, limit: 1 });
+      const data = { ...f, fileSha: file.sha, _status: 'published' as const };
+      if (existing.docs[0]) await payload.update({ collection: 'seo-pages', id: existing.docs[0].id, data, context: ctx });
+      else await payload.create({ collection: 'seo-pages', data, context: ctx });
+      seoTotal++;
+    }
+  }
+  payload.logger.info(`imported ${seoTotal} SEO pages`);
 }

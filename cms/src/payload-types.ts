@@ -68,6 +68,7 @@ export interface Config {
   blocks: {};
   collections: {
     'city-pages': CityPage;
+    'seo-pages': SeoPage;
     projects: Project;
     events: Event;
     models: Model;
@@ -82,6 +83,7 @@ export interface Config {
   collectionsJoins: {};
   collectionsSelect: {
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
+    'seo-pages': SeoPagesSelect<false> | SeoPagesSelect<true>;
     projects: ProjectsSelect<false> | ProjectsSelect<true>;
     events: EventsSelect<false> | EventsSelect<true>;
     models: ModelsSelect<false> | ModelsSelect<true>;
@@ -1802,6 +1804,28 @@ export interface Media {
   focalY?: number | null;
 }
 /**
+ * Page SEO metadata (title, meta description, ogImage, robots) in content/wp/pages*.json. Editable by Admin, Editor, and SEO roles.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seo-pages".
+ */
+export interface SeoPage {
+  id: number;
+  key: string;
+  site: 'main' | 'reno';
+  path: string;
+  pageId?: string | null;
+  fileSha: string;
+  title?: string | null;
+  description?: string | null;
+  ogMedia?: (number | null) | Media;
+  ogImage?: string | null;
+  robots?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
  * NOT LIVE: edits content/cms/import-projects-*.json (legacy card order only; live project pages are drawn from content/wp/html/). Admin-only.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1988,6 +2012,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'city-pages';
         value: number | CityPage;
+      } | null)
+    | ({
+        relationTo: 'seo-pages';
+        value: number | SeoPage;
       } | null)
     | ({
         relationTo: 'projects';
@@ -3363,6 +3391,25 @@ export interface CityPagesSelect<T extends boolean = true> {
                   };
             };
       };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seo-pages_select".
+ */
+export interface SeoPagesSelect<T extends boolean = true> {
+  key?: T;
+  site?: T;
+  path?: T;
+  pageId?: T;
+  fileSha?: T;
+  title?: T;
+  description?: T;
+  ogMedia?: T;
+  ogImage?: T;
+  robots?: T;
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
