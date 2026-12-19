@@ -1,0 +1,737 @@
+{
+ "hosts": {
+  "ivan-katrenyak": {
+   "name": "Ivan Katrenyak",
+   "role": "IMKAT CEO",
+   "bio": "Ivan Katrenyak is the co-founder and owner of IMKAT Homes, one of California&#8217;s fastest-growing ADU builders. Since founding the company, Ivan has helped lead the design and construction of 250+ completed ADUs, helping homeowners create additional living space, generate rental income, and increase property value. At this exclusive webinar, he&#8217;ll share the strategies, lessons, and real-world experience behind building successful ADU projects, along with practical insights for homeowners looking to build with confidence.",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1.png",
+     "alt": "",
+     "width": 864,
+     "height": 1080,
+     "className": "attachment-full size-full wp-image-25534",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1.png 864w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-240x300.png 240w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-819x1024.png 819w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-768x960.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-1229x1536.png 1229w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-1638x2048.png 1638w",
+     "sizes": "(max-width: 864px) 100vw, 864px"
+    },
+    "link": {
+     "href": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1.png",
+     "title": "Ivan-Katrenyak-3-1-scaled.png",
+     "actionHash": "#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MjU1MzQsInVybCI6Imh0dHBzOlwvXC9pbWthdC1tZWRpYS5zMy5hbWF6b25hd3MuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8wMlwvMDEwNTQ1NTBcL0l2YW4tS2F0cmVueWFrLTMtMS1zY2FsZWQtMS5wbmcifQ%3D%3D"
+    }
+   }
+  }
+ },
+ "pages": {
+  "/events/1100-sqft-adu-open-house/": {
+   "postId": 28444,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026.jpg",
+    "alt": "",
+    "width": 1086,
+    "height": 1449,
+    "className": "attachment-full size-full wp-image-28445",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026.jpg 1086w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026-225x300.jpg 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026-767x1024.jpg 767w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026-768x1025.jpg 768w",
+    "sizes": "(max-width: 1086px) 100vw, 1086px"
+   }
+  },
+  "/events/1197-sqft-adu-open-house/": {
+   "postId": 30464,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/20093801/Polished-House-Exterior-1.webp",
+    "alt": "",
+    "width": 1000,
+    "height": 667,
+    "className": "attachment-full size-full wp-image-30544",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/20093801/Polished-House-Exterior-1.webp 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/20093801/Polished-House-Exterior-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/20093801/Polished-House-Exterior-1-768x512.webp 768w",
+    "sizes": "(max-width: 1000px) 100vw, 1000px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/2-story-adu-open-house/": {
+   "postId": 28068,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-28086",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/370-sqft-adu-open-house/": {
+   "postId": 30585,
+   "pageTitle": "{title} | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27024507/Modern-Beige-Guest-House-Exterior.webp",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-30586",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27024507/Modern-Beige-Guest-House-Exterior.webp 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27024507/Modern-Beige-Guest-House-Exterior-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27024507/Modern-Beige-Guest-House-Exterior-1024x768.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27024507/Modern-Beige-Guest-House-Exterior-768x576.webp 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/500-sqft-adu-in-open-house/": {
+   "postId": 31372,
+   "pageTitle": "500 SQFT ADU Open House - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "500 SQFT ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/30122610/Navy-ADU-in-an-Ordinary-Backyard-1.png",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-31373",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/30122610/Navy-ADU-in-an-Ordinary-Backyard-1.png 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/30122610/Navy-ADU-in-an-Ordinary-Backyard-1-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/30122610/Navy-ADU-in-an-Ordinary-Backyard-1-1024x576.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/30122610/Navy-ADU-in-an-Ordinary-Backyard-1-768x432.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/30122610/Navy-ADU-in-an-Ordinary-Backyard-1-1536x864.png 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/500-sqft-adu-open-house/": {
+   "postId": 28447,
+   "pageTitle": "500 SQFT ADU Open House - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "500 SQFT ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat.jpg",
+    "alt": "",
+    "width": 1194,
+    "height": 1317,
+    "className": "attachment-full size-full wp-image-28448",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat.jpg 1194w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat-272x300.jpg 272w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat-928x1024.jpg 928w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat-768x847.jpg 768w",
+    "sizes": "(max-width: 1194px) 100vw, 1194px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/554-sqft-adu/": {
+   "postId": 27840,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-28089",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px"
+   }
+  },
+  "/events/660-sqft-adu-open-house/": {
+   "postId": 30588,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27032826/Backyard-Cottage-from-Natalie.webp",
+    "alt": "",
+    "width": 1449,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-30589",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27032826/Backyard-Cottage-from-Natalie.webp 1449w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27032826/Backyard-Cottage-from-Natalie-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27032826/Backyard-Cottage-from-Natalie-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/27032826/Backyard-Cottage-from-Natalie-768x576.webp 768w",
+    "sizes": "(max-width: 1449px) 100vw, 1449px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/690-sqft-adu-open-house/": {
+   "postId": 28296,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM.jpeg",
+    "alt": "",
+    "width": 1086,
+    "height": 1448,
+    "className": "attachment-full size-full wp-image-28297",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM.jpeg 1086w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM-225x300.jpeg 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM-768x1024.jpeg 768w",
+    "sizes": "(max-width: 1086px) 100vw, 1086px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/736-sqft-adu-open-house-san-jose/": {
+   "postId": 29564,
+   "pageTitle": "{title} - Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1.png",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29566",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1.png 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1-1024x768.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1-768x576.png 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/742-sqft-adu-open-house/": {
+   "postId": 29411,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement.jpg",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29412",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement.jpg 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement-300x225.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement-1024x768.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement-768x576.jpg 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px"
+   }
+  },
+  "/events/746-sqft-adu-open-house/": {
+   "postId": 31445,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies.png",
+    "alt": "",
+    "width": 1200,
+    "height": 675,
+    "className": "attachment-full size-full wp-image-31446",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies.png 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-1024x576.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-768x432.png 768w",
+    "sizes": "(max-width: 1200px) 100vw, 1200px"
+   }
+  },
+  "/events/748-sqft-adu-open-house/": {
+   "postId": 31547,
+   "pageTitle": "{title} in Santa Clara",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/15170831/Golden-Hour-Modern-Farmhouse-Exterior.png",
+    "alt": "",
+    "width": 1000,
+    "height": 667,
+    "className": "attachment-full size-full wp-image-31548",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/15170831/Golden-Hour-Modern-Farmhouse-Exterior.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/15170831/Golden-Hour-Modern-Farmhouse-Exterior-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/15170831/Golden-Hour-Modern-Farmhouse-Exterior-768x512.png 768w",
+    "sizes": "(max-width: 1000px) 100vw, 1000px"
+   }
+  },
+  "/events/748-sqft-adu/": {
+   "postId": 27844,
+   "pageTitle": "748 SQFT ADU Open House - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "748 SQFT ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1.png",
+    "alt": "",
+    "width": 1792,
+    "height": 2390,
+    "className": "attachment-full size-full wp-image-27842",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1.png 1792w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-225x300.png 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-768x1024.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-1152x1536.png 1152w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-1536x2048.png 1536w",
+    "sizes": "(max-width: 1792px) 100vw, 1792px"
+   }
+  },
+  "/events/748-sqft-citrus-heights-open-house/": {
+   "postId": 30208,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03.webp",
+    "alt": "",
+    "width": 1920,
+    "height": 1440,
+    "className": "attachment-full size-full wp-image-30209",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-1024x768.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-1536x1152.webp 1536w",
+    "sizes": "(max-width: 1920px) 100vw, 1920px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/865-sqft-adu-in-sacramento/": {
+   "postId": 31172,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28025427/Cream-Stucco-Home-with-Turquoise-Door-Enhance.png",
+    "alt": "",
+    "width": 1000,
+    "height": 563,
+    "className": "attachment-full size-full wp-image-31173",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28025427/Cream-Stucco-Home-with-Turquoise-Door-Enhance.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28025427/Cream-Stucco-Home-with-Turquoise-Door-Enhance-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28025427/Cream-Stucco-Home-with-Turquoise-Door-Enhance-768x432.png 768w",
+    "sizes": "(max-width: 1000px) 100vw, 1000px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/adu-webinar/": {
+   "postId": 26682,
+   "pageTitle": "{title}",
+   "introIn": "learn",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1.png",
+    "alt": "",
+    "width": 1920,
+    "height": 1080,
+    "className": "attachment-full size-full wp-image-27502",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1.png 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-1024x576.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-768x432.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-1536x864.png 1536w",
+    "sizes": "(max-width: 1920px) 100vw, 1920px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/ascolano-open-house-2/": {
+   "postId": 29096,
+   "pageTitle": "{title}  - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "{title} ",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
+    "alt": "",
+    "width": 1536,
+    "height": 1024,
+    "className": "attachment-full size-full wp-image-28601",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-768x512.jpg 768w",
+    "sizes": "(max-width: 1536px) 100vw, 1536px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/citrus-height-open-house/": {
+   "postId": 29946,
+   "pageTitle": "Citrus Heights Open House",
+   "formTitle": "748 SQFT Citrus Heights Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement.png",
+    "alt": "",
+    "width": 1086,
+    "height": 1448,
+    "className": "attachment-full size-full wp-image-29947",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement.png 1086w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement-225x300.png 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement-768x1024.png 768w",
+    "sizes": "(max-width: 1086px) 100vw, 1086px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/coffee-and-adus-in-concord/": {
+   "postId": 31448,
+   "pageTitle": "Coffee and ADUs in Concord - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "Coffee and ADUs in Concord",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop.webp",
+    "alt": "",
+    "width": 2500,
+    "height": 1667,
+    "className": "attachment-full size-full wp-image-31449",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop.webp 2500w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-2048x1366.webp 2048w",
+    "sizes": "(max-width: 2500px) 100vw, 2500px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/davis-adu-open-house/": {
+   "postId": 30316,
+   "pageTitle": "{title} - IMKAT Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12072253/Beige-ADU-amid-Trees.webp",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-30317",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12072253/Beige-ADU-amid-Trees.webp 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12072253/Beige-ADU-amid-Trees-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12072253/Beige-ADU-amid-Trees-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12072253/Beige-ADU-amid-Trees-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12072253/Beige-ADU-amid-Trees-1536x864.webp 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/duplex-adu-open-house/": {
+   "postId": 31544,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/12052235/Modern-Cream-Duplex-with-Manicured-Lawn.png",
+    "alt": "",
+    "width": 1000,
+    "height": 563,
+    "className": "attachment-full size-full wp-image-31545",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/12052235/Modern-Cream-Duplex-with-Manicured-Lawn.png 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/12052235/Modern-Cream-Duplex-with-Manicured-Lawn-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/12052235/Modern-Cream-Duplex-with-Manicured-Lawn-767x432.png 767w",
+    "sizes": "(max-width: 1000px) 100vw, 1000px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/duplex-adu/": {
+   "postId": 27845,
+   "pageTitle": "Duplex ADU Open House - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "Duplex ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1.png",
+    "alt": "",
+    "width": 1792,
+    "height": 2390,
+    "className": "attachment-full size-full wp-image-27843",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1.png 1792w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-225x300.png 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-768x1024.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-1152x1536.png 1152w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-1536x2048.png 1536w",
+    "sizes": "(max-width: 1792px) 100vw, 1792px"
+   }
+  },
+  "/events/elk-grove-adu-open-house/": {
+   "postId": 29572,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3.png",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29573",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3.png 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3-1024x768.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3-768x576.png 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/elk-grove-attached-adu-open-house/": {
+   "postId": 29952,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction.png",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29953",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction.png 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction-1024x768.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction-768x576.png 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px"
+   }
+  },
+  "/events/l-shape-adu-open-house/": {
+   "postId": 28066,
+   "pageTitle": "L-Shape ADU Open House - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "L-Shape ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-28087",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/pause-coffee-adu-meet-and-greet/": {
+   "postId": 30848,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM.jpg",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-28233",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM.jpg 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-300x225.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-1024x768.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-768x576.jpg 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/pause-coffee-meet-and-greet/": {
+   "postId": 28232,
+   "pageTitle": "{title} - ADU Builder in Sacramento | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM.jpg",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-28233",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM.jpg 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-300x225.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-1024x768.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-768x576.jpg 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/pause-meet-and-greet/": {
+   "postId": 29101,
+   "pageTitle": "Pause Meet and Greet  - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "Pause Meet and Greet ",
+   "learnHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\" data-is-intersecting=\"true\" data-turn-id-container=\"request-6a5a9b82-c6d8-83e8-bd5d-e17a7804aab9-2\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-testid=\"conversation-turn-8\" data-turn-id-container=\"request-6a5a9b82-c6d8-83e8-bd5d-e17a7804aab9-2\" data-turn-id=\"request-6a5a9b82-c6d8-83e8-bd5d-e17a7804aab9-2\" data-turn=\"assistant\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-15 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" data-conversation-screenshot-content=\"\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"90d0fe74-5bdc-4a11-ab6b-5b5c0dc3c73f\" data-message-model-slug=\"gpt-5-5\" data-turn-start-message=\"true\" dir=\"auto\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling\">\n<p class=\"PDq2pG_selectionAnchorContainer\" data-end=\"472\" data-start=\"460\"><strong data-end=\"472\" data-start=\"460\">Schedule</strong></p>\n<ul data-end=\"571\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"473\">\n<li data-end=\"524\" data-section-id=\"14yyi1o\" data-start=\"473\">☕ <strong data-end=\"494\" data-start=\"477\">Meet &amp; Greet:</strong> 4:00 PM to 6:00 PM</li>\n<li data-end=\"571\" data-is-last-node=\"\" data-section-id=\"p0d3wr\" data-start=\"525\">🏡 <strong data-end=\"552\" data-start=\"530\">Ascolano ADU Tour:</strong> 6:00 PM to 7:00 PM</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"></div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>\n<div aria-hidden=\"true\" class=\"pointer-events-none -mt-px h-px translate-y-(--scroll-root-safe-area-inset-bottom)\"></div>",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-29102",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px"
+   }
+  },
+  "/events/sacramento-adu-seminar/": {
+   "postId": 29097,
+   "pageTitle": "{title}  - ADU Builder in Sacramento | Imkat Homes",
+   "formTitle": "{title} ",
+   "learnHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"38fcd971-765a-47d7-9054-8f454fade5c3\" data-message-model-slug=\"gpt-5-5\" data-turn-start-message=\"true\" dir=\"auto\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling\">\n<h3>What you will learn:</h3>\n<ul data-end=\"583\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"243\">\n<li data-end=\"326\" data-section-id=\"vupq9o\" data-start=\"291\">How much it costs to build an ADU</li>\n<li data-end=\"370\" data-section-id=\"g0cbwq\" data-start=\"327\">Financing options available to homeowners</li>\n<li data-end=\"421\" data-section-id=\"10szco5\" data-start=\"371\">The step-by-step design and construction process</li>\n<li data-end=\"465\" data-section-id=\"bouuie\" data-start=\"422\">How to generate rental income with an ADU</li>\n<li data-end=\"509\" data-section-id=\"1psg2oo\" data-start=\"466\">Common mistakes to avoid before you build</li>\n<li data-end=\"583\" data-is-last-node=\"\" data-section-id=\"71ac6u\" data-start=\"510\">Live Q&amp;A with IMKAT Homes owner Ivan Katrenyak, who has built 250+ ADUs</li>\n<li data-end=\"583\" data-is-last-node=\"\" data-section-id=\"71ac6u\" data-start=\"510\">What an ADU is and if your property qualifies</li>\n</ul>\n</div>\n</div>\n</div>\n</div>",
+   "host": "ivan-katrenyak",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026.jpg",
+    "alt": "",
+    "width": 1568,
+    "height": 1003,
+    "className": "attachment-full size-full wp-image-29104",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026.jpg 1568w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-300x192.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-1024x655.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-768x491.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-1536x983.jpg 1536w",
+    "sizes": "(max-width: 1568px) 100vw, 1568px",
+    "fetchpriority": "high"
+   }
+  },
+  "/events/san-jose-open-house/": {
+   "postId": 28647,
+   "pageTitle": "{title}",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1.jpg",
+    "alt": "",
+    "width": 1649,
+    "height": 954,
+    "className": "attachment-full size-full wp-image-28648",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1.jpg 1649w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-300x174.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-1024x592.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-768x444.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-1536x889.jpg 1536w",
+    "sizes": "(max-width: 1649px) 100vw, 1649px"
+   }
+  },
+  "/reno/events/1100-sqft-adu-open-house/": {
+   "postId": 28444,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026.jpg",
+    "alt": "",
+    "width": 1086,
+    "height": 1449,
+    "className": "attachment-full size-full wp-image-28445",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026.jpg 1086w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026-225x300.jpg 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026-767x1024.jpg 767w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/15200734/Photo-Lighting-Enhancement-Jun-15-2026-768x1025.jpg 768w",
+    "sizes": "(max-width: 1086px) 100vw, 1086px"
+   }
+  },
+  "/reno/events/2-story-adu-open-house/": {
+   "postId": 28068,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-28086",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210340/Photo-Enhancement-Request-for-Roseville-Instagram-Post-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px"
+   }
+  },
+  "/reno/events/500-sqft-adu-open-house/": {
+   "postId": 28447,
+   "pageTitle": "500 SQFT ADU Open House | Reno ADU Builder | Imkat Homes",
+   "formTitle": "500 SQFT ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat.jpg",
+    "alt": "",
+    "width": 1194,
+    "height": 1317,
+    "className": "attachment-full size-full wp-image-28448",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat.jpg 1194w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat-272x300.jpg 272w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat-928x1024.jpg 928w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/20172113/ChatGPT-Image-Jun-20-2026-from-New-Chat-768x847.jpg 768w",
+    "sizes": "(max-width: 1194px) 100vw, 1194px"
+   }
+  },
+  "/reno/events/554-sqft-adu/": {
+   "postId": 27840,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-28089",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/11231049/ChatGPT-Image-May-11-2026-Photo-Enhancement-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px"
+   }
+  },
+  "/reno/events/690-sqft-adu-open-house/": {
+   "postId": 28296,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM.jpeg",
+    "alt": "",
+    "width": 1086,
+    "height": 1448,
+    "className": "attachment-full size-full wp-image-28297",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM.jpeg 1086w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM-225x300.jpeg 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/05222806/ChatGPT-Image-Jun-4-2026-05_41_55-PM-768x1024.jpeg 768w",
+    "sizes": "(max-width: 1086px) 100vw, 1086px"
+   }
+  },
+  "/reno/events/736-sqft-adu-open-house-san-jose/": {
+   "postId": 29564,
+   "pageTitle": "{title} | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1.png",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29566",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1.png 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1-1024x768.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/22034322/Landscaping-Concrete-Image-Aug-21-2026-1-768x576.png 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px"
+   }
+  },
+  "/reno/events/742-sqft-adu-open-house/": {
+   "postId": 29411,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement.jpg",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29412",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement.jpg 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement-300x225.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement-1024x768.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/04075852/ChatGPT-Image-Aug-3-2026-Photo-Enhancement-768x576.jpg 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px"
+   }
+  },
+  "/reno/events/748-sqft-adu/": {
+   "postId": 27844,
+   "pageTitle": "748 SQFT ADU Open House | Reno ADU Builder | Imkat Homes",
+   "formTitle": "748 SQFT ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1.png",
+    "alt": "",
+    "width": 1792,
+    "height": 2390,
+    "className": "attachment-full size-full wp-image-27842",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1.png 1792w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-225x300.png 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-768x1024.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-1152x1536.png 1152w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225658/Gemini-Image-Enhance-Lighting-1-1536x2048.png 1536w",
+    "sizes": "(max-width: 1792px) 100vw, 1792px"
+   }
+  },
+  "/reno/events/748-sqft-citrus-heights-open-house/": {
+   "postId": 30208,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03.webp",
+    "alt": "",
+    "width": 1920,
+    "height": 1440,
+    "className": "attachment-full size-full wp-image-30209",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-1024x768.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/05092718/DJI-Fly-Photo-2026-10-03-1536x1152.webp 1536w",
+    "sizes": "(max-width: 1920px) 100vw, 1920px"
+   }
+  },
+  "/reno/events/adu-webinar/": {
+   "postId": 26682,
+   "pageTitle": "{title}",
+   "introIn": "learn",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1.png",
+    "alt": "",
+    "width": 1920,
+    "height": 1080,
+    "className": "attachment-full size-full wp-image-27502",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1.png 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-1024x576.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-768x432.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01044914/ADU-Webinar-Presentation-1-1-1536x864.png 1536w",
+    "sizes": "(max-width: 1920px) 100vw, 1920px"
+   }
+  },
+  "/reno/events/ascolano-open-house-2/": {
+   "postId": 29096,
+   "pageTitle": "{title}  | Reno ADU Builder | Imkat Homes",
+   "formTitle": "{title} ",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
+    "alt": "",
+    "width": 1536,
+    "height": 1024,
+    "className": "attachment-full size-full wp-image-28601",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-768x512.jpg 768w",
+    "sizes": "(max-width: 1536px) 100vw, 1536px"
+   }
+  },
+  "/reno/events/citrus-height-open-house/": {
+   "postId": 29946,
+   "pageTitle": "Citrus Heights Open House",
+   "formTitle": "748 SQFT Citrus Heights Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement.png",
+    "alt": "",
+    "width": 1086,
+    "height": 1448,
+    "className": "attachment-full size-full wp-image-29947",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement.png 1086w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement-225x300.png 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/06022812/ChatGPT-Image-Sept-5-2026-from-Photo-Enhancement-768x1024.png 768w",
+    "sizes": "(max-width: 1086px) 100vw, 1086px"
+   }
+  },
+  "/reno/events/duplex-adu/": {
+   "postId": 27845,
+   "pageTitle": "Duplex ADU Open House | Reno ADU Builder | Imkat Homes",
+   "formTitle": "Duplex ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1.png",
+    "alt": "",
+    "width": 1792,
+    "height": 2390,
+    "className": "attachment-full size-full wp-image-27843",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1.png 1792w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-225x300.png 225w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-768x1024.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-1152x1536.png 1152w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/30225716/Gemini-Enhanced-Image-1-1536x2048.png 1536w",
+    "sizes": "(max-width: 1792px) 100vw, 1792px"
+   }
+  },
+  "/reno/events/elk-grove-adu-open-house/": {
+   "postId": 29572,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3.png",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29573",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3.png 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3-1024x768.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/25120733/ChatGPT-Image-Aug-24-2026-Enhance-Project-3-768x576.png 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px"
+   }
+  },
+  "/reno/events/elk-grove-attached-adu-open-house/": {
+   "postId": 29952,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction.png",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-29953",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction.png 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction-1024x768.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/13032752/Penion-Drone-2-from-Imkat-Construction-768x576.png 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px"
+   }
+  },
+  "/reno/events/l-shape-adu-open-house/": {
+   "postId": 28066,
+   "pageTitle": "L-Shape ADU Open House | Reno ADU Builder | Imkat Homes",
+   "formTitle": "L-Shape ADU Open House",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-28087",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/11210352/Roseville-Photo-Enhancement-May-29-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px"
+   }
+  },
+  "/reno/events/pause-coffee-meet-and-greet/": {
+   "postId": 28232,
+   "pageTitle": "{title} | Reno ADU Builder | Imkat Homes",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM.jpg",
+    "alt": "",
+    "width": 1448,
+    "height": 1086,
+    "className": "attachment-full size-full wp-image-28233",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM.jpg 1448w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-300x225.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-1024x768.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/29202635/ChatGPT-Image-May-26-2026-01_28_22-PM-768x576.jpg 768w",
+    "sizes": "(max-width: 1448px) 100vw, 1448px"
+   }
+  },
+  "/reno/events/pause-meet-and-greet/": {
+   "postId": 29101,
+   "pageTitle": "Pause Meet and Greet  | Reno ADU Builder | Imkat Homes",
+   "formTitle": "Pause Meet and Greet ",
+   "learnHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\" data-is-intersecting=\"true\" data-turn-id-container=\"request-6a5a9b82-c6d8-83e8-bd5d-e17a7804aab9-2\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-testid=\"conversation-turn-8\" data-turn-id-container=\"request-6a5a9b82-c6d8-83e8-bd5d-e17a7804aab9-2\" data-turn-id=\"request-6a5a9b82-c6d8-83e8-bd5d-e17a7804aab9-2\" data-turn=\"assistant\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-15 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" data-conversation-screenshot-content=\"\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"90d0fe74-5bdc-4a11-ab6b-5b5c0dc3c73f\" data-message-model-slug=\"gpt-5-5\" data-turn-start-message=\"true\" dir=\"auto\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling\">\n<p class=\"PDq2pG_selectionAnchorContainer\" data-end=\"472\" data-start=\"460\"><strong data-end=\"472\" data-start=\"460\">Schedule</strong></p>\n<ul data-end=\"571\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"473\">\n<li data-end=\"524\" data-section-id=\"14yyi1o\" data-start=\"473\">☕ <strong data-end=\"494\" data-start=\"477\">Meet &amp; Greet:</strong> 4:00 PM to 6:00 PM</li>\n<li data-end=\"571\" data-is-last-node=\"\" data-section-id=\"p0d3wr\" data-start=\"525\">🏡 <strong data-end=\"552\" data-start=\"530\">Ascolano ADU Tour:</strong> 6:00 PM to 7:00 PM</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"></div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>\n<div aria-hidden=\"true\" class=\"pointer-events-none -mt-px h-px translate-y-(--scroll-root-safe-area-inset-bottom)\"></div>",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026.jpg",
+    "alt": "",
+    "width": 1672,
+    "height": 941,
+    "className": "attachment-full size-full wp-image-29102",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026.jpg 1672w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18055337/Image-Combination-Request-Jul-17-2026-1536x864.jpg 1536w",
+    "sizes": "(max-width: 1672px) 100vw, 1672px"
+   }
+  },
+  "/reno/events/sacramento-adu-seminar/": {
+   "postId": 29097,
+   "pageTitle": "{title}  | Reno ADU Builder | Imkat Homes",
+   "formTitle": "{title} ",
+   "learnHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"38fcd971-765a-47d7-9054-8f454fade5c3\" data-message-model-slug=\"gpt-5-5\" data-turn-start-message=\"true\" dir=\"auto\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling\">\n<h3>What you will learn:</h3>\n<ul data-end=\"583\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"243\">\n<li data-end=\"326\" data-section-id=\"vupq9o\" data-start=\"291\">How much it costs to build an ADU</li>\n<li data-end=\"370\" data-section-id=\"g0cbwq\" data-start=\"327\">Financing options available to homeowners</li>\n<li data-end=\"421\" data-section-id=\"10szco5\" data-start=\"371\">The step-by-step design and construction process</li>\n<li data-end=\"465\" data-section-id=\"bouuie\" data-start=\"422\">How to generate rental income with an ADU</li>\n<li data-end=\"509\" data-section-id=\"1psg2oo\" data-start=\"466\">Common mistakes to avoid before you build</li>\n<li data-end=\"583\" data-is-last-node=\"\" data-section-id=\"71ac6u\" data-start=\"510\">Live Q&amp;A with IMKAT Homes owner Ivan Katrenyak, who has built 250+ ADUs</li>\n<li data-end=\"583\" data-is-last-node=\"\" data-section-id=\"71ac6u\" data-start=\"510\">What an ADU is and if your property qualifies</li>\n</ul>\n</div>\n</div>\n</div>\n</div>",
+   "host": "ivan-katrenyak",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026.jpg",
+    "alt": "",
+    "width": 1568,
+    "height": 1003,
+    "className": "attachment-full size-full wp-image-29104",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026.jpg 1568w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-300x192.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-1024x655.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-768x491.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/18072409/Photo-Enhancement-Request-Jul-17-2026-1536x983.jpg 1536w",
+    "sizes": "(max-width: 1568px) 100vw, 1568px"
+   }
+  },
+  "/reno/events/san-jose-open-house/": {
+   "postId": 28647,
+   "pageTitle": "{title}",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1.jpg",
+    "alt": "",
+    "width": 1649,
+    "height": 954,
+    "className": "attachment-full size-full wp-image-28648",
+    "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1.jpg 1649w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-300x174.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-1024x592.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-768x444.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/02114759/ADU-Angle-Image-Jul-1-2026-1-1536x889.jpg 1536w",
+    "sizes": "(max-width: 1649px) 100vw, 1649px"
+   }
+  }
+ }
+}

@@ -16,6 +16,7 @@ export interface Photo {
   sizes?: string;
   decoding?: string;
   loading?: string;
+  fetchpriority?: string;
   title?: string;
 }
 
@@ -25,7 +26,21 @@ export interface HeadingData {
 }
 
 /** An image widget holds a photo, or a drawing (a logo) written into the page */
-export type ImageData = { photo: Photo } | { svg: Html };
+export type ImageData = { photo: Photo; link?: LightboxLink } | { svg: Html };
+
+/** A photo that opens large in Elementor's lightbox */
+export interface LightboxLink {
+  href: string;
+  title: string;
+  /** Elementor's own address of the lightbox action */
+  actionHash: string;
+}
+
+/** A Google map showing an address */
+export interface MapData {
+  address: string;
+  zoom: number;
+}
 
 export interface ButtonData {
   label: Html;

@@ -121,9 +121,9 @@ Set the local address back after an import.
 ## Events (2026-12-18)
 
 - **Events are live.** Publish writes `content/event-pages/<main|reno>/<slug>.json` (51 pages: title, date, times, place,
-  map address, text, photo). The site (`lib/data/eventEdits.ts`, `lib/html/eventFields.mjs`) puts a value into the copy
-  of the live page only where it differs: in both layouts, the RSVP forms, the map, and the event's card on `/events/` and
-  `/open-event/`. An unedited page is the copy, unchanged.
+  map address, text, photo). Since 2026-12-19 the event pages are drawn straight from these files
+  (`lib/data/eventPages.ts`, `components/sections/event/`): both reservation cards, the forms, the map. The event's card
+  on `/events/` and `/open-event/` follows too (`lib/data/eventEdits.ts`).
 - Refused on Publish: an empty value the page shows, a map address on the pages without a map, a date not written like
   "December 18, 2026", and a file changed since the import.
 - The search title and description are under SEO Pages. Not for the two events kept in `content/extra/pages.json`

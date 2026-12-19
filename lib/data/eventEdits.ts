@@ -1,4 +1,5 @@
-// The event values edited in the CMS (content/event-pages/<site>/<slug>.json), put into the copies of the live pages.
+// The event values edited in the CMS (content/event-pages/<site>/<slug>.json), put into the event cards of the list
+// pages and into the copies of the live event pages (the event pages themselves are drawn from them: eventPages.ts).
 // A page whose values are those of its copy is not changed at all.
 import fs from 'node:fs';
 import path from 'node:path';

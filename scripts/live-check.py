@@ -109,7 +109,7 @@ def main():
     known = json.loads(KNOWN.read_text()) if KNOWN.exists() else {}
     bad = []
     for p, x in sorted(d.items()):
-        k = known.get(p, {'removed': [], 'added': []})
+        k = {'removed': [], 'added': [], **known.get(p, {})}  # an entry may hold only a note
         more = [('removed', s) for s in x['removed'] if s not in k['removed']] + \
                [('added', s) for s in x['added'] if s not in k['added']]
         if more:

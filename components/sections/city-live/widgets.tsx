@@ -4,6 +4,7 @@
 // gets (links, photo sizes, lazy photos, the site's Google rating, the Nevada copy): CityPageContext.polish.
 import type { ReactNode } from 'react';
 import * as draw from '@/lib/render/cityWidgets';
+import { formHtml } from '@/lib/render/form';
 import type {
   AccordionData,
   ButtonData,
@@ -20,7 +21,9 @@ import type {
   ModelsData,
   ProjectGridData,
   ReviewsData,
+  MapData,
 } from '@/types/cityPageWidgets';
+import type { Form as FormData } from '@/types/form';
 import type { CityPageContext } from './context';
 
 interface BoxProps {
@@ -29,15 +32,32 @@ interface BoxProps {
   cls: string;
   /** Elementor's settings of the container, as on the live page */
   settings?: string;
+  /** The container's id attribute, which links on the page point to (#events) */
+  anchor?: string;
   children?: ReactNode;
 }
 
 /** An Elementor container; a "boxed" one holds its content in an inner box */
-export function Box({ id, cls, settings, children }: BoxProps) {
+export function Box({ id, cls, settings, anchor, children }: BoxProps) {
   const boxed = cls.split(' ').includes('e-con-boxed');
   return (
-    <div className={`elementor-element elementor-element-${id} ${cls}`} data-e-type="container" data-element_type="container" data-id={id} data-settings={settings}>
+    <div className={`elementor-element elementor-element-${id} ${cls}`} data-e-type="container" data-element_type="container" data-id={id} data-settings={settings} id={anchor}>
       {boxed ? <div className="e-con-inner">{children}</div> : children}
+    </div>
+  );
+}
+
+/** A saved Elementor template placed on the page: a widget holding the template's own containers */
+export function SavedTemplate({ id, cls, template, children }: BoxProps & { template: string }) {
+  return (
+    <div className={`elementor-element elementor-element-${id} ${cls}`} data-e-type="widget" data-element_type="widget" data-id={id} data-widget_type="template.default">
+      <div className="elementor-widget-container">
+        <div className="elementor-template">
+          <div className={`elementor elementor-${template}`} data-elementor-id={template} data-elementor-post-type="elementor_library" data-elementor-type="container">
+            {children}
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
@@ -95,3 +115,5 @@ export const CityProjects = (p: WidgetProps<CityProjectsData>) => widget('shortc
 export const Accordion = (p: WidgetProps<AccordionData>) => widget('nested-accordion', draw.accordion(p.d), p);
 export const Calculator = (p: WidgetProps<CalculatorData>) => widget('shortcode', draw.calculator(p.d), p);
 export const CityDirectory = (p: WidgetProps<CityDirectoryData>) => widget('shortcode', draw.cityDirectory(p.d), p);
+export const Form = (p: WidgetProps<FormData>) => widget('form', formHtml(p.d), p);
+export const GoogleMap = (p: WidgetProps<MapData>) => widget('google_maps', draw.map(p.d), p);

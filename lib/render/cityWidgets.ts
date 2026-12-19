@@ -18,6 +18,7 @@ import type {
   IconData,
   IconListData,
   ImageData,
+  MapData,
   ModelsData,
   Photo,
   PhoneProjectGrid,
@@ -40,6 +41,7 @@ export function photo(p: Photo): string {
     ['sizes', p.sizes],
     ['decoding', p.decoding],
     ['loading', p.loading],
+    ['fetchpriority', p.fetchpriority],
     ['title', p.title],
   ])}/>`;
 }
@@ -51,7 +53,22 @@ export const heading = (d: HeadingData, copy = false): string =>
     ? `<div role="heading" aria-level="1" style="text-wrap:balance" class="${HEADING_CLASS}">${d.html}</div>`
     : `<${d.tag} class="${HEADING_CLASS}">${d.html}</${d.tag}>`;
 
-export const image = (d: ImageData): string => ('photo' in d ? photo(d.photo) : d.svg);
+export function image(d: ImageData): string {
+  if (!('photo' in d)) return d.svg;
+  if (!d.link) return photo(d.photo);
+  const a = attrs([
+    ['href', d.link.href],
+    ['data-elementor-open-lightbox', 'yes'],
+    ['data-elementor-lightbox-title', d.link.title],
+    ['data-e-action-hash', d.link.actionHash],
+  ]);
+  return `<a${a}>${photo(d.photo)}</a>`;
+}
+
+export function map({ address, zoom }: MapData): string {
+  const src = `https://maps.google.com/maps?q=${encodeURIComponent(address)}&t=m&z=${zoom}&output=embed&iwloc=near`;
+  return `<div class="elementor-custom-embed"><iframe${attrs([['loading', 'lazy'], ['src', src], ['title', address], ['aria-label', address]])}></iframe></div>`;
+}
 
 export function button(d: ButtonData): string {
   const a = attrs([
