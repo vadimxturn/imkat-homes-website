@@ -12,7 +12,7 @@
   "modelTabs",
   "buildBanner",
   "liveReviews",
-  "latestProjects",
+  "latestCards",
   "faq"
  ],
  "sections": {
@@ -257,7 +257,7 @@
    "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
    "filled": true
   },
-  "latestProjects": {
+  "latestCards": {
    "title": {
     "html": "Explore Our Latest ADU Builds"
    },

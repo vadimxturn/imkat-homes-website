@@ -1,10 +1,9 @@
 {
  "path": "/reno/pool-house-adu-builder-reno/",
+ "like": "/pool-house-adu-builder-sacramento/",
  "root": {
-  "id": "3496",
-  "postType": "page",
-  "type": "wp-page",
-  "cls": "elementor elementor-3496"
+  "cls": "elementor elementor-3496",
+  "custom": null
  },
  "order": [
   "hero",
@@ -16,53 +15,23 @@
   "liveReviews",
   "photoPanel",
   "buildBanner",
-  "latestProjects",
+  "latestCards",
   "faq"
  ],
  "classes": {
-  "c946b2e": "elementor-widget elementor-widget-text-editor",
-  "4f98b6e": "elementor-widget__width-auto elementor-hidden-mobile elementor-widget elementor-widget-text-editor",
-  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
- },
- "settings": {
-  "cb86d5a": "{\"background_background\":\"classic\"}"
- },
- "moved": {
-  "723504c": [
-   "cb86d5a",
-   "abbd805"
-  ]
+  "c946b2e": "elementor-widget elementor-widget-text-editor"
  },
  "parts": [
   "ccf2db4",
   "99e7127"
  ],
  "ids": {
-  "ac808d6": "473bf90",
-  "3289684": "8e980da",
-  "f7a6ccd": "48027d0",
-  "b34f8ee": "39779bf",
-  "75b2a66": "43ab5a6",
-  "8870ea9": "27f7e2b",
-  "658d873": "19f64a0",
-  "48d5ed4": "26cdba0",
-  "852ab35": "c19d23c",
-  "dc9a262": "992edaf",
-  "e6ce0b7": "8f96f5a",
-  "5b6a0ec": "d734218",
-  "d45848d": "38d428e",
-  "fda14ae": "e3d5cb9",
-  "d2d4763": "eec90a9",
-  "19bd047": "c5d6e87",
-  "d23f2e7": "43d1a2d",
-  "bf296ae": "4ed93f9",
-  "f43f253": "328d6a7",
-  "860d679": "fa56330",
-  "a2cae9a": "deea1a2",
-  "f58fcf3": "fe8095b",
-  "c3d2d00": "cb0557a",
-  "b8c3b47": "828a5c3",
-  "7afee5e": "f3488f7"
+  "aad7c7e": "996006b",
+  "67abcd8": "4ac1aa0",
+  "2f892dc": "6d1b037",
+  "00a5f29": "2238ae0",
+  "d11f31f": "8f89cb2",
+  "ea86d82": "0141115"
  },
  "sections": {
   "hero": {
@@ -137,32 +106,8 @@
    }
   },
   "paymentPlans": {
-   "eyebrow": "<p>What Is a Pool House ADU?</p>",
-   "title": {
-    "tag": "h2",
-    "html": "Your Backyard, Reimagined with a Pool House ADU"
-   },
    "text": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">A pool house ADU is a detached living space built near your pool or in your backyard. It can be a guest suite, a home office, a gym or a studio, steps from your main house but entirely its own space. IMKAT designs pool houses that combine modern style with everyday usefulness.</p>",
-   "list": {
-    "inline": false,
-    "items": [
-     {
-      "icon": "@icon/8f65b551",
-      "html": "Private living space with bath &amp; kitchenette"
-     },
-     {
-      "icon": "@icon/3e841509",
-      "html": "Perfect for guest stays or poolside gatherings"
-     },
-     {
-      "icon": "@icon/1ae35603",
-      "html": "Adds comfort and resale value to your property"
-     }
-    ]
-   },
    "button": {
-    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
-    "icon": "@icon/0fbc9784",
     "label": "Start Your Pool House Project"
    }
   },
@@ -265,42 +210,26 @@
   "useCases": {
    "eyebrow": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">Modern ADU &amp; Pool House Specialists</p>",
    "text": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">Modern ADU &amp; Pool House Specialists</p>",
-   "title": {
-    "tag": "h2",
-    "html": "Why Homeowners Choose IMKAT Homes"
-   },
    "text2": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">From design through construction, IMKAT brings clarity, craftsmanship and care to every pool house and ADU project.</p>",
-   "items": [
-    {
-     "title": {
-      "tag": "h3",
-      "html": "ADU Specialists"
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "ADU Specialists"
+      },
+      "text": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">Reno’s ADU ordinance is barely a year old, so nobody here has a long local track record under it. What we bring is 250+ completed ADUs and a process built around exactly this kind of project.</p>"
      },
-     "text": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">Reno’s ADU ordinance is barely a year old, so nobody here has a long local track record under it. What we bring is 250+ completed ADUs and a process built around exactly this kind of project.</p>"
-    },
-    {
-     "title": {
-      "tag": "h3",
-      "html": "Design-to-Build Service"
-     },
-     "text": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">One in-house team from 3D design to final inspection: one process, one point of contact.</p>"
+     "1": {
+      "text": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">One in-house team from 3D design to final inspection: one process, one point of contact.</p>"
+     }
     }
-   ],
-   "title2": {
-    "tag": "h3",
-    "html": "Energy-Efficient Construction"
    },
    "text3": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">Designed for Reno’s temperature swings: proper insulation, modern HVAC, and a building that is comfortable in February as well as August.</p>",
-   "photo": {
-    "svg": "@icon/64f2a2cc"
-   },
    "title3": {
-    "tag": "h3",
     "html": "Experienced Experts"
    },
    "text4": "We hold California license #1094866 and are bonded and insured, giving homeowners complete peace of mind with every project.",
    "title4": {
-    "tag": "h3",
     "html": "Transparent Pricing and Timelines"
    },
    "text5": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">No hidden fees and no last-minute surprises. City permit and impact fees itemized in your estimate, and a schedule we keep you updated against.</p>"
@@ -348,60 +277,28 @@
    }
   },
   "buildBanner": {
-   "photo": {
-    "svg": "@icon/244ed237"
-   },
-   "title": {
-    "tag": "h2",
-    "html": "Let’s Build Your Dream Pool House Together"
-   },
    "text": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">From the first sketch to the final tile, IMKAT builds pool house ADUs around your property, your lifestyle and your timeline.</p>",
    "list": {
-    "inline": false,
-    "items": [
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "Free consultation &amp; on-site assessment"
-     },
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "250+ ADUs built in California"
-     },
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "Flexible financing available"
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
      }
-    ]
-   },
-   "button": {
-    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
-    "icon": "@icon/0fbc9784",
-    "label": "Book a Free Consultation"
-   },
-   "title2": {
-    "tag": "h2",
-    "html": "Let’s Build Your Dream Pool House Together"
+    }
    },
    "text2": "<p data-lfile-container=\"b9d33604-6fa9-4e7c-a4b7-ec976aa1833d\" data-pm-slice=\"1 1 []\">From the first sketch to the final tile, IMKAT builds pool house ADUs around your property, your lifestyle and your timeline.</p>",
    "list2": {
-    "inline": false,
-    "items": [
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "Free consultation &amp; on-site assessment"
-     },
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "250+ ADUs built in California"
-     },
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "Flexible financing available"
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
      }
-    ]
+    }
    }
   },
-  "latestProjects": {
+  "latestCards": {
    "eyebrow": "<p>Our Projects</p>",
    "title": {
     "tag": "h2",
@@ -797,36 +694,24 @@
   },
   "faq": {
    "head": {
-    "eyebrow": "FAQ",
-    "title": "Frequently Asked Questions About ADUs",
-    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
     "help": {
-     "title": "Didn’t find your answer?",
-     "text": "Our team is happy to walk you through it.",
      "link": {
-      "label": "Talk to an ADU Expert",
       "href": "/reno/contact-us/"
      }
     }
    },
-   "items": [
-    {
-     "question": "What is a pool house ADU?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-9a4d165 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a4d165\" data-widget_type=\"text-editor.default\"> A pool house ADU is a fully permitted accessory dwelling unit built near or around a pool area. Unlike a simple pool cabana, a pool house ADU includes a kitchen, bathroom, and living space, allowing it to function as a legal, independent dwelling. </div>"
-    },
-    {
-     "question": "Does a pool house ADU use up my one allowed ADU?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-ff3972b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ff3972b\" data-widget_type=\"text-editor.default\"> <p data-end=\"786\" data-start=\"534\">In most cases, a pool house ADU must be built with required setbacks from the pool and property lines. Structural placement depends on lot layout, safety requirements, and city rules.</p><p data-end=\"1051\" data-start=\"788\"> </p> </div>"
-    },
-    {
-     "question": "Do pool houses require different permits than standard ADUs?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-9ef7972 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9ef7972\" data-widget_type=\"text-editor.default\"> Pool house ADUs generally follow the same permitting process as standard ADUs, but they often require additional review related to pool safety, setbacks, access, and utility routing. Cities may require extra inspections or safety measures due to proximity to the pool, which can add complexity compared to a standard detached ADU. </div>"
-    },
-    {
-     "question": "Can a pool house ADU have a full kitchen or just a kitchenette?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-4a6c540 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"4a6c540\" data-widget_type=\"text-editor.default\"> A pool house ADU can include a full kitchen as long as it meets ADU requirements. To be permitted as a legal ADU, the unit must have permanent cooking facilities, which typically include a stove or cooktop, sink, and food preparation space. A kitchenette may be allowed for non dwelling pool houses, but it would not qualify as a legal ADU without full kitchen components. </div>"
+   "items": {
+    "$items": {
+     "1": {
+      "question": "Does a pool house ADU use up my one allowed ADU?"
+     }
     }
-   ]
-  }
+   }
+  },
+  "client/svcHero": null,
+  "client/photoList": null,
+  "reviewsWall": null,
+  "client/split": null,
+  "client/projectRow": null
  }
 }

@@ -23,7 +23,7 @@ export default function Reasons({ s, c }: SectionProps<ReasonsData>) {
           const id = ITEMS_IDS[i]!;
           return (
             <Box key={id.box} id={id.box} cls="e-con-full adu-cities-why__col e-flex e-con e-child" c={c}>
-              <Image id={id.photo} cls="adu-cities-why__img" d={item.photo} c={c} />
+              <Image id={id.photo} cls="adu-cities-why__img" eager={i < 2 ? 1 : 0} d={item.photo} c={c} />
               <Heading id={id.title} cls="adu-cities-why__col-title" d={item.title} c={c} />
               <Text id={id.text} cls="adu-cities-why__col-text" d={item.text} c={c} />
             </Box>

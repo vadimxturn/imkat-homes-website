@@ -1,0 +1,161 @@
+{
+ "path": "/bay-area/pool-house-adu-builder-sacramento/",
+ "like": "/pool-house-adu-builder-sacramento/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "eyebrow": "Pool House Builder in the Bay Area",
+    "title": "Pool House ADU Builder in the Bay Area"
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/bay-area/adu-projects/"
+     }
+    }
+   },
+   "checks": [
+    "Custom-built designs tailored to your space",
+    "Perfect for guests, recreation or a quiet retreat",
+    "Adds comfort, privacy and long-term property value",
+    "Fully permitted, with your city's approvals handled in-house"
+   ],
+   "chip": {
+    "text": "Fully permitted with your city"
+   }
+  },
+  "paymentPlans": {
+   "text": "<p>A Pool House ADU is a detached living space built near your pool or elsewhere in the backyard. It can serve as a guest suite, home office, fitness studio or entertaining space — all within steps of your main home. IMKAT Homes designs pool houses that combine modern style with year-round practicality for Bay Area homeowners.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Private living space with a full bathroom and kitchen"
+      },
+      "1": {
+       "html": "Ideal for guest stays or poolside gatherings"
+      },
+      "2": {
+       "html": "Adds comfort, usable square footage and resale value"
+      }
+     }
+    }
+   }
+  },
+  "client/photoList": {
+   "head": {
+    "eyebrow": "Pool House ADUs That Earn Their Keep",
+    "text": "A Pool House ADU turns your backyard into a space that blends relaxation, beauty and everyday usefulness. Here is why Bay Area homeowners choose IMKAT for their poolside builds."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "A private guest suite with its own bathroom and entrance — room for visiting family, or a rental unit where your city permits it."
+     },
+     "1": {
+      "text": "Built with eco-friendly materials, energy-efficient systems and full California code compliance, including current Title 24 standards."
+     },
+     "2": {
+      "text": "A gym, a home office, a creative studio, a teenager’s room. The use changes over the years; the building does not have to."
+     },
+     "3": {
+      "text": "A post-swim shower, a shaded lounge and a quiet retreat, a few steps from the water."
+     }
+    }
+   }
+  },
+  "useCases": {
+   "eyebrow": "<p>Bay Area ADU &amp; Pool House Specialists</p>",
+   "text": "<p>Bay Area ADU &amp; Pool House Specialists</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Bay Area Permit Specialists"
+      },
+      "text": "<p>Every Bay Area city runs its own ADU ordinance, fee schedule and plan check process. We know which one you are dealing with, which means fewer corrections and fewer headaches.</p>"
+     },
+     "1": {
+      "text": "<p>Our in-house team manages the full process from 3D design to final inspection — one team, one point of contact, start to finish.</p>"
+     }
+    }
+   },
+   "text3": "<p>Every IMKAT pool house is designed with sustainability in mind — eco-friendly materials, modern HVAC and insulation that keeps it comfortable year-round.</p>",
+   "text4": "<p>Fully licensed, bonded and insured — CSLB #1094866 — giving you complete peace of mind on every project.</p>",
+   "text5": "<p>No hidden fees and no last-minute surprises. City permit and impact fees are itemized in your estimate, with a schedule we keep you updated against.</p>"
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  },
+  "client/split": {
+   "head": {
+    "text": "IMKAT Homes helps you turn your pool house into reality with simple, flexible financing. Whether you are drawing on home equity or starting from scratch, we will help you find the plan that fits your budget."
+   },
+   "cta": {
+    "href": "/bay-area/adu-finance/"
+   }
+  },
+  "buildBanner": {
+   "text": "<p>From the first sketch to the final tile, IMKAT Homes delivers custom Pool House ADUs built around your lifestyle, your property and your timeline.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   },
+   "text2": "<p>From the first sketch to the final tile, IMKAT Homes delivers custom Pool House ADUs built around your lifestyle, your property and your timeline.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "text": "A few of the backyard ADUs we have recently completed across California — from modern retreats to guest-ready spaces.",
+    "link": {
+     "href": "/bay-area/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "text": "Everything you need to know about building, pricing and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build, these answers cover it all.",
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What is a pool house ADU?",
+     "answerHtml": "<p>A pool house ADU is a fully permitted accessory dwelling unit built near or around a pool area. Unlike a simple pool cabana, a pool house ADU includes a kitchen, bathroom and living space, allowing it to function as a legal, independent dwelling.</p>"
+    },
+    {
+     "question": "Can a pool house ADU be built over or around an existing pool?",
+     "answerHtml": "<p>In most cases a pool house ADU must be built with the required setbacks from both the pool and your property lines. Placement depends on your lot layout, pool safety requirements and your city’s rules — we assess all three at the site visit before any design work begins.</p>"
+    },
+    {
+     "question": "Do pool houses require different permits than standard ADUs?",
+     "answerHtml": "<p>Pool house ADUs follow the same permitting process as standard ADUs, but they often attract additional review around pool safety, setbacks, access and utility routing. Some cities require extra inspections or safety measures because of the proximity to the pool, which can add complexity compared with a standard detached ADU.</p>"
+    },
+    {
+     "question": "Can a pool house ADU have a full kitchen or just a kitchenette?",
+     "answerHtml": "<p>A full kitchen is permitted, and it is what makes the unit a legal ADU. To qualify, the unit needs permanent cooking facilities — typically a stove or cooktop, a sink and food preparation space. A kitchenette may be allowed in a non-dwelling pool house, but that structure would not qualify as a legal ADU.</p>"
+    },
+    {
+     "question": "Will a pool house ADU use up the ADU allowance on my property?",
+     "answerHtml": "<p>It depends on your city. California permits more than one accessory unit on a single-family lot in certain circumstances, but local ordinances vary across the Bay Area. If you are planning both a pool house and a separate rental unit, tell us at the consultation and we will confirm what your property allows before you commit to either.</p>"
+    }
+   ]
+  }
+ }
+}

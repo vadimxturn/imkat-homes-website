@@ -1,4 +1,4 @@
-// Elementor section b1ce8d4 (the 1, 2, 3 bedroom and duplex model lists). Written by scripts/live-pages.py; its content: content/live-pages/.
+// Elementor section b1ce8d4 (sections of several page types). Written by scripts/live-pages.py; its content: content/live-pages/.
 import { Box, Heading, Image, Text } from '@/components/sections/live/widgets';
 import type { SectionProps } from '@/components/sections/live/context';
 import type { BenefitsData } from './types';
@@ -34,7 +34,7 @@ export default function Benefits({ s, c }: SectionProps<BenefitsData>) {
               <Heading id="41fc521" d={s.title4} c={c} />
               <Text id="a70add9" d={s.text4} c={c} />
             </Box>
-            <Image id="f305340" eager={1} d={s.photo2} c={c} />
+            {s.photo2 && <Image id="f305340" eager={1} d={s.photo2} c={c} />}
           </Box>
           <Box id="51efe00" settings='{"background_background":"classic"}' c={c}>
             <Box id="6fd14f2" c={c}>

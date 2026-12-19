@@ -5,6 +5,5 @@ import LastSteps from './LastSteps';
 import Heart from './Heart';
 import DidYouKnow from './DidYouKnow';
 import AduKinds from './AduKinds';
-import LatestCards from './LatestCards';
 
-export const SECTIONS = { journey: Journey, firstSteps: FirstSteps, lastSteps: LastSteps, heart: Heart, didYouKnow: DidYouKnow, aduKinds: AduKinds, latestCards: LatestCards };
+export const SECTIONS = { journey: Journey, firstSteps: FirstSteps, lastSteps: LastSteps, heart: Heart, didYouKnow: DidYouKnow, aduKinds: AduKinds };

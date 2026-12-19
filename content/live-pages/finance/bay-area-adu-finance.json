@@ -1,0 +1,235 @@
+{
+ "path": "/bay-area/adu-finance/",
+ "like": "/adu-finance/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "ADU Financing Options for Bay Area Homeowners",
+    "text": "Turn your ADU into reality without the financial stress. IMKAT helps you secure flexible loans based on your home’s value, with support from our partner RenoFi — low monthly payments, transparent terms, and guidance at every step."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "tel:4152334961"
+     }
+    }
+   },
+   "points": {
+    "$items": {
+     "3": {
+      "title": "Built on your equity:",
+      "text": "Bay Area homeowners typically hold more of it than anywhere in the country."
+     }
+    }
+   }
+  },
+  "financialFlexibilityEvery": {
+   "text": "<p>We make ADU financing straightforward. Working with RenoFi and other lending partners, you can choose from flexible, transparent loan options that fit your budget and timeline.</p>",
+   "text2": "<p>Cash-out refinance, HELOC, HELOAN, renovation or construction loans — all structured for accessory dwelling unit projects.</p>",
+   "text3": "<p>Get pre-qualified within days and start building sooner, with guidance from our lending partners.</p>",
+   "title4": {
+    "html": "Built for Bay Area Homeowners"
+   },
+   "text4": "<p>Financing structured around Bay Area property values — where high home values and long-held equity make renovation lending particularly effective.</p>",
+   "title5": {
+    "html": "Built for Bay Area Homeowners"
+   },
+   "text5": "<p>No hidden fees or confusing terms. Clear financing and support from IMKAT and our lending partners.</p>"
+  },
+  "financeCalculator": {
+   "calculator": {
+    "county": "Alameda"
+   }
+  },
+  "sideBySide": {
+   "text": "<p>How a renovation loan based on after-renovation value compares to a standard cash-out refinance, a HELOC and a construction loan — rates, approval times and requirements, so you can choose the right route.</p>"
+  },
+  "findRightFinancing": {
+   "text": "<p>Every homeowner’s situation is different. We work with multiple ADU financing routes — cash-out refinances, HELOCs, home equity loans, renovation and construction loans, and unsecured options. Here is what each suits.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Replace your existing mortgage with a new one and access your home's equity for construction. A good fit for homes owned outright or nearly so."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Replaces your first mortgage"
+         },
+         "1": {
+          "html": "Funds based on existing home equity"
+         },
+         "2": {
+          "html": "Best for homes free or nearly free of debt. Worth weighing carefully if you hold a low rate from an earlier purchase."
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Keep your current mortgage and draw only what you need, when you need it. One of the most popular routes for ADU builds."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Borrow as needed rather than all at once"
+         },
+         "1": {
+          "html": "Interest only on what you draw"
+         },
+         "3": {
+          "html": "Suits phased construction"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "The full amount upfront at a fixed rate — suited to a complete build with a known cost."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "2": {
+          "html": "Principal and interest begin once funds are disbursed"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Borrow against your home's after-renovation value, which usually means access to more funding than current-value lending allows."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "1": {
+          "html": "Flexible loan structure options. Often the best fit for a Bay Area ADU, where the completed value uplift is substantial."
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "card": {
+       "description": "For new builds, with funds released in stages as work progresses."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Draws tied to project milestones"
+         },
+         "1": {
+          "html": "Full oversight, suited to larger projects"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "card": {
+    "description": "All of the above use your home as collateral. If you would rather not secure the loan against your property, the options below do not."
+   },
+   "items3": {
+    "$items": {
+     "1": {
+      "card": {
+       "description": "If you have a retirement account, you may be able to use it to fund the build, as a loan or a withdrawal."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "1": {
+          "html": "Avoid refinancing or taking new loans. Tax treatment and early-withdrawal penalties vary by account type."
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Draw a HELOC on a property you own, build, then sell to repay."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Suits owners of multiple properties"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "client/svcCta": {
+   "head": {
+    "text": "Get pre-approved quickly. Whether it is a backyard home for family or a rental unit, we make ADU financing straightforward — with funding based on what your home will be worth once the ADU is finished."
+   },
+   "checks": [
+    "Fast pre-approval",
+    "Competitive rates",
+    "Trusted RenoFi partnership. Lending partners experienced in ADU projects.",
+    "Up to 90% funding"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(415) 233-4961",
+      "href": "tel:4152334961"
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Recent ADU Builds",
+    "text": "A few of the ADUs we have recently built across California.",
+    "link": {
+     "href": "/bay-area/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Financing is typically finalized before construction begins. Our team helps ensure timelines align so your project is not delayed.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. Many homeowners use home equity loans or HELOCs to finance ADU construction, borrowing against the equity in their primary residence — usually at lower rates than unsecured lending. In the Bay Area this is the most common route, because homeowners here typically hold more equity than anywhere else in the country.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>In some cases, yes. Certain lenders consider projected rental income when assessing eligibility, though this varies by lender and loan type, and those that allow it usually apply a discount to the projected figure. Given Bay Area rents, it is worth asking early — it can change what you qualify for. Our team can connect you with lenders experienced in ADU financing.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>No. Financing does not need to be finalized at the outset, but it must be in place before construction starts. During design and permitting, many homeowners are still comparing options — which is a good use of that time, since Bay Area permitting often runs several months.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Yes. Most ADU financing is structured to cover the full project — design, engineering, city permit and impact fees, and construction — in a single loan, which makes budgeting and payments more manageable. Confirm the scope with your lender, since what counts as an eligible cost varies.</p>"
+     }
+    }
+   }
+  }
+ }
+}

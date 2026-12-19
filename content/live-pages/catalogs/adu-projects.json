@@ -13,6 +13,9 @@
   "buildBanner",
   "faq"
  ],
+ "classes": {
+  "fda14ae": "elementor-align-left elementor-mobile-align-left elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
  "ids": {
   "ac808d6": "e92327c",
   "3289684": "f2e084e",

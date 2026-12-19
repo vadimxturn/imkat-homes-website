@@ -13,6 +13,9 @@
   "reviewsWall",
   "buildBanner"
  ],
+ "classes": {
+  "fda14ae": "elementor-align-left elementor-mobile-align-left elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
  "ids": {
   "ac808d6": "360bc3d",
   "3289684": "672fe5f",

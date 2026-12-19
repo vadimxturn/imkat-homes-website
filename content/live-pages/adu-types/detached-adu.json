@@ -17,12 +17,9 @@
   "modelTabs",
   "buildBanner",
   "reviewsWall",
-  "latestProjects",
+  "latestCards",
   "faq"
  ],
- "classes": {
-  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
- },
  "ids": {
   "ac808d6": "473bf90",
   "3289684": "8e980da",
@@ -43,7 +40,13 @@
   "f43f253": "aec5ca4",
   "860d679": "8a65c7f",
   "a2cae9a": "326f33b",
-  "f58fcf3": "f96d2f5"
+  "f58fcf3": "f96d2f5",
+  "aad7c7e": "996006b",
+  "67abcd8": "4ac1aa0",
+  "2f892dc": "6d1b037",
+  "00a5f29": "2238ae0",
+  "d11f31f": "8f89cb2",
+  "ea86d82": "0141115"
  },
  "sections": {
   "hero": {
@@ -463,7 +466,7 @@
   "reviewsWall": {
    "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
   },
-  "latestProjects": {
+  "latestCards": {
    "eyebrow": "<p>Our Projects</p>",
    "title": {
     "tag": "h2",

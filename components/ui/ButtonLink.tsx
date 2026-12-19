@@ -15,12 +15,13 @@ interface ButtonLinkProps {
   variant?: Variant;
   /** Solid buttons point onward with an arrow; outlined ones do not */
   arrow?: boolean;
+  newTab?: boolean | undefined;
 }
 
 /** A link styled as a button (`.imk-svc__btn` in custom.css) */
-export default function ButtonLink({ href, children, variant = 'solid', arrow = variant === 'solid' || variant === 'light' }: ButtonLinkProps) {
+export default function ButtonLink({ href, children, variant = 'solid', arrow = variant === 'solid' || variant === 'light', newTab }: ButtonLinkProps) {
   return (
-    <a className={CLASS[variant]} href={href}>
+    <a className={CLASS[variant]} href={href} {...(newTab && { rel: 'noopener', target: '_blank' })}>
       {children}
       {arrow && (
         <>

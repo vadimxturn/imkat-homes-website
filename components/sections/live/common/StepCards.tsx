@@ -1,4 +1,4 @@
-// Elementor section 19136b9 (attached, detached and pool house ADUs). Written by scripts/live-pages.py; its content: content/live-pages/.
+// Elementor section 19136b9 (sections of several page types). Written by scripts/live-pages.py; its content: content/live-pages/.
 import { Box, Heading, Image, Text } from '@/components/sections/live/widgets';
 import type { SectionProps } from '@/components/sections/live/context';
 import type { StepCardsData } from './types';
@@ -48,7 +48,7 @@ export default function StepCards({ s, c }: SectionProps<StepCardsData>) {
           const id = ITEMS_2_IDS[i]!;
           return (
             <Box key={id.box} id={id.box} cls="e-con-full elementor-hidden-tablet e-flex e-con e-child" c={c}>
-              <Image id={id.photo} d={item.photo} c={c} />
+              <Image id={id.photo} eager={i < 1 ? 1 : 0} d={item.photo} c={c} />
               <Box id={id.box2} c={c}>
                 <Heading id={id.title} d={item.title} c={c} />
                 <Text id={id.text} d={item.text} c={c} />

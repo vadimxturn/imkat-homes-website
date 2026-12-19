@@ -1,0 +1,244 @@
+{
+ "path": "/our-offices/",
+ "root": {
+  "id": "4374",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-4374 imk-svc",
+  "custom": "1"
+ },
+ "order": [
+  "client/legalHero",
+  "client/officeMap",
+  "client/officeList",
+  "reviewsWall",
+  "faq",
+  "client/svcCta"
+ ],
+ "sections": {
+  "client/legalHero": {
+   "head": {
+    "id": "pg-title",
+    "eyebrow": "Visit Our Locations",
+    "title": "IMKAT Offices Across the United States",
+    "text": "IMKAT Homes proudly serves homeowners and builders nationwide. Visit one of our local offices to explore ADU models, discuss your project in person, or schedule an on-site consultation with our experts."
+   },
+   "offices": true
+  },
+  "client/officeMap": {
+   "label": "Map of IMKAT offices in Sacramento, Walnut Creek, Pleasanton, San Jose and Reno",
+   "offices": [
+    {
+     "name": "Sacramento",
+     "lat": 38.6455,
+     "lng": -121.515,
+     "addr": "1300 National Dr #120, Sacramento, CA",
+     "url": "/sacramento/"
+    },
+    {
+     "name": "Walnut Creek",
+     "lat": 37.9101,
+     "lng": -122.0652,
+     "addr": "Walnut Creek, CA",
+     "url": "/walnut-creek/"
+    },
+    {
+     "name": "Pleasanton",
+     "lat": 37.693,
+     "lng": -121.887,
+     "addr": "415 Boulder Ct STE 200, Pleasanton, CA 94566",
+     "url": "/bay-area/"
+    },
+    {
+     "name": "San Jose",
+     "lat": 37.3382,
+     "lng": -121.8863,
+     "addr": "San Jose, CA",
+     "url": "/san-jose/"
+    },
+    {
+     "name": "Reno",
+     "lat": 39.5296,
+     "lng": -119.8138,
+     "addr": "Reno, NV",
+     "url": "/reno/"
+    }
+   ]
+  },
+  "client/officeList": {
+   "offices": [
+    {
+     "eyebrow": "Find Us",
+     "name": "Sacramento Office",
+     "text": "Our Sacramento headquarters is where every IMKAT project begins. Meet our team, explore model layouts, and see how we bring ADU ideas to life.",
+     "map": "https://maps.google.com/maps?q=1300+National+Dr+%23120%2C+Sacramento%2C+CA&t=m&z=13&output=embed",
+     "address": "1300 National Dr #120, Sacramento, CA",
+     "visit": "Visit our Sacramento office to discuss your ADU project in person.",
+     "hours": [
+      {
+       "days": "Monday – Friday",
+       "time": "7 a.m. – 5 p.m. (scheduled tours only)"
+      },
+      {
+       "days": "Saturday – Sunday",
+       "time": "Closed"
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Visit Website",
+       "href": "/sacramento/"
+      },
+      {
+       "label": "Get Directions",
+       "href": "https://www.google.com/maps/dir/?api=1&destination=1300+National+Dr+%23120%2C+Sacramento%2C+CA",
+       "newTab": true
+      }
+     ]
+    },
+    {
+     "eyebrow": "Find Us",
+     "name": "Bay Area Office",
+     "text": "Our Bay Area branch helps homeowners plan, design, and build premium ADUs that fit seamlessly into urban living spaces.",
+     "map": "https://maps.google.com/maps?q=415+Boulder+Ct+STE+200%2C+Pleasanton%2C+CA+94566&t=m&z=13&output=embed",
+     "address": "415 Boulder Ct STE 200, Pleasanton, CA 94566",
+     "visit": "Visit our Bay Area office to discuss your ADU project in person.",
+     "hours": [
+      {
+       "days": "Monday – Friday",
+       "time": "7 a.m. – 5 p.m. (by appointment only)"
+      },
+      {
+       "days": "Saturday – Sunday",
+       "time": "Closed on weekends"
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Visit Website",
+       "href": "/bay-area/"
+      },
+      {
+       "label": "Get Directions",
+       "href": "https://www.google.com/maps/dir/?api=1&destination=415+Boulder+Ct+STE+200%2C+Pleasanton%2C+CA+94566",
+       "newTab": true
+      }
+     ]
+    },
+    {
+     "eyebrow": "Find Us",
+     "name": "Reno Office",
+     "text": "Our Reno branch helps homeowners plan, design, and build premium ADUs that complement their property and embrace Northern Nevada livin",
+     "map": "https://maps.google.com/maps?q=Reno+Reno+Nevada&t=m&z=13&output=embed",
+     "address": "Reno Nevada",
+     "visit": "Visit our Reno office to discuss your ADU project in person.",
+     "hours": [
+      {
+       "days": "Monday – Friday",
+       "time": "7 a.m. – 5 p.m. (scheduled tours only)"
+      },
+      {
+       "days": "Saturday – Sunday",
+       "time": "Closed"
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Visit Website",
+       "href": "/reno/"
+      },
+      {
+       "label": "Get Directions",
+       "href": "https://www.google.com/maps/dir/?api=1&destination=Reno+Reno+Nevada",
+       "newTab": true
+      }
+     ]
+    }
+   ]
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-90f3e27 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"90f3e27\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ac009c5 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ac009c5\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-cbaa7e8 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cbaa7e8\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-0f29c22 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"0f29c22\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-db97a90 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"db97a90\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-45fe163 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"45fe163\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-1ebbc43 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1ebbc43\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-6dfce4f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"6dfce4f\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-df49aaf elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"df49aaf\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>Ren</strong><strong>o</strong><strong>Fi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  },
+  "client/svcCta": {
+   "head": {
+    "id": "sec-cta",
+    "title": "Let’s Build Your Dream ADU Together",
+    "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners."
+   },
+   "checks": [
+    "Free consultation & on-site assessment",
+    "Licensed & insured Sacramento ADU builders",
+    "Flexible financing available"
+   ],
+   "ctas": [
+    {
+     "label": "Book a Free Consultation",
+     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+    },
+    {
+     "label": "(916) 702-7802",
+     "href": "tel:+19167027802"
+    }
+   ],
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062224/DSC00868-Edit-2.png",
+    "alt": "",
+    "className": "imk-svc-cta__img",
+    "loading": "lazy"
+   }
+  }
+ }
+}

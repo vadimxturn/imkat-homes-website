@@ -1,4 +1,4 @@
-// Elementor section 874c199 (about us). Written by scripts/live-pages.py; its content: content/live-pages/.
+// Elementor section 874c199 (sections of several page types). Written by scripts/live-pages.py; its content: content/live-pages/.
 import { Box, HtmlBlock } from '@/components/sections/live/widgets';
 import type { SectionProps } from '@/components/sections/live/context';
 import type { ScrollStoryData } from './types';

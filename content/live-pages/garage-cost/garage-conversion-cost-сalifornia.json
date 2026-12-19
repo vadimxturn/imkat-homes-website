@@ -9,7 +9,7 @@
  "order": [
   "centeredHero",
   "costTable",
-  "latestProjects",
+  "modelTabs",
   "twoWays",
   "costFactors",
   "cityPrices",
@@ -18,7 +18,7 @@
   "buildBanner"
  ],
  "classes": {
-  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+  "104ac44": "elementor-hidden-mobile elementor-widget elementor-widget-text-editor"
  },
  "ids": {
   "645fd075": "21b6d7b",
@@ -55,11 +55,11 @@
   "e6ce0b7": "05e155e",
   "5b6a0ec": "b424dfe",
   "fda14ae": "f6ca3d9",
-  "996006b": "2e8ccda",
-  "4ac1aa0": "add4256",
-  "6d1b037": "b2d87c3",
-  "2238ae0": "d29e92e",
-  "8f89cb2": "3fd60f8"
+  "5e97c90": "2e8ccda",
+  "c69c450": "add4256",
+  "cc9418a": "b2d87c3",
+  "84dbe51": "d29e92e",
+  "0333ac9": "3fd60f8"
  },
  "sections": {
   "centeredHero": {
@@ -112,12 +112,38 @@
      }
     ]
    },
+   "text3": "<p>CALIFORNIA COST GUIDE</p>",
    "title2": {
     "tag": "h2",
     "html": "Garage Conversion Cost in California (2026 Guide)"
    },
-   "text3": "<div><div>`Most California homeowners pay between $20,000 and $80,000 for a garage conversion, depending on the scope of work. A simple conversion to living space tends to sit toward the lower end. A full garage conversion ADU cost runs higher once you add plumbing and a kitchen. Several factors shape your final number, and the biggest one is what you’re actually converting the space into.</div></div>",
+   "text4": "<div><div>`Most California homeowners pay between $20,000 and $80,000 for a garage conversion, depending on the scope of work. A simple conversion to living space tends to sit toward the lower end. A full garage conversion ADU cost runs higher once you add plumbing and a kitchen. Several factors shape your final number, and the biggest one is what you’re actually converting the space into.</div></div>",
    "list3": {
+    "inline": true,
+    "items": [
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     }
+    ]
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list4": {
     "inline": true,
     "items": [
      {
@@ -139,7 +165,7 @@
    "html": "<div class=\"imkat-cost-table\">\n<div class=\"imkat-cost-table__scroll\">\n<table>\n<thead>\n<tr>\n<th>Conversion Type</th>\n<th>Low</th>\n<th>Typical</th>\n<th>High</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-car garage (living space)</td>\n<td>$15,000</td>\n<td>$30,000</td>\n<td>$45,000</td>\n</tr>\n<tr>\n<td>2-car garage (living space)</td>\n<td>$25,000</td>\n<td>$45,000</td>\n<td>$65,000</td>\n</tr>\n<tr>\n<td>Full ADU conversion</td>\n<td>$60,000</td>\n<td>$90,000</td>\n<td>$150,000</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>",
    "text2": "<div><div>These ranges answer the most common question homeowners ask us: how much does a garage conversion cost before they even request a quote. Your actual number depends on permits, utility work, and the finishes you choose.</div></div>"
   },
-  "latestProjects": {
+  "modelTabs": {
    "eyebrow": "<p>WHERE YOUR MONEY GOES</p>",
    "title": {
     "tag": "h2",

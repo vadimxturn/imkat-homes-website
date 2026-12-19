@@ -1,0 +1,205 @@
+{
+ "path": "/walnut-creek/adu-finance/",
+ "like": "/adu-finance/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "ADU Financing Options for Walnut Creek Homeowners",
+    "text": "Turn your dream ADU into reality without financial stress. IMKAT helps you secure flexible loans based on your home equity and after-renovation value, with support from our trusted partner RenoFi. Enjoy low monthly payments, transparent terms, and expert guidance every step of the way."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "tel:9259403904"
+     }
+    }
+   },
+   "points": {
+    "$items": {
+     "1": {
+      "title": "Fast Pre-Approval:",
+      "text": "Get qualified quickly with dedicated guidance from our ADU financing specialists."
+     }
+    }
+   }
+  },
+  "financialFlexibilityEvery": {
+   "title": {
+    "html": "Financial Flexibility for Every ADU Project in the East Bay"
+   },
+   "text": "<p>At IMKAT Homes, we make ADU financing simple and stress-free. Through our partnership with RenoFi, you can choose from flexible, transparent loan options that fit your budget and construction timeline.</p>",
+   "text2": "<p>Get approved for cash-out refinances, HELOCs, HELOANs, or renovation loans, all customized for Accessory Dwelling Unit projects in California.</p>",
+   "text3": "<p>Get pre-qualified within days and start building your Walnut Creek ADU sooner with expert guidance from our lending partners.</p>",
+   "text4": "<p>Our financing is crafted specifically for homeowners looking to add long-term value, living space, and family independence through ADUs.</p>",
+   "text5": "<p>No hidden fees or confusing terms, just clear financing and support from IMKAT and RenoFi.</p>"
+  },
+  "couldPayFinancing": {
+   "text": "<p>See how IMKAT’s ADU financing plans help you save more each month compared to traditional ADU loans or generic home improvement lenders. With RenoFi-backed low-interest options, you get predictable payments and transparent terms with no upfront surprises.</p>",
+   "text3": "<p>Enjoy affordable ADU financing with low fixed rates, transparent pricing, and no upfront surprises. Perfect for Walnut Creek homeowners ready to build now and pay smart.</p>"
+  },
+  "financeCalculator": {
+   "calculator": {
+    "county": "Contra Costa"
+   }
+  },
+  "sideBySide": {
+   "text": "<p>Explore how IMKAT’s flexible, RenoFi-backed financing compares to standard cash-out refi, HELOC, and construction loans. See the differences in rates, approval timelines, and requirements so you can choose the smartest pathway for your project.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Yes (ideal for ADUs)"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "list5": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "3 to 4 weeks"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "title2": {
+       "html": "Small property upgrades"
+      }
+     }
+    }
+   }
+  },
+  "findRightFinancing": {
+   "text": "<p>Every homeowner’s financial situation is unique. That is why IMKAT offers multiple ADU financing solutions, from cash-out refinances and HELOCs to renovation loans and unsecured personal loans. Explore which loan type best fits your budget and property goals.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Replace your existing mortgage with a new one to access equity for construction. Great for homes free of debt."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Keep your current mortgage and borrow only what you need on an as-needed basis. Ideal for phased builds."
+      }
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Get your full loan amount upfront at a fixed rate with 10 to 20-year terms available."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "1": {
+          "html": "10 to 20 year terms available"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Borrow based on your home's after-renovation value, giving you access to higher funding limits."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Perfect for new detached builds or empty lots where funds are released in project milestone stages."
+      }
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Unsecured loan for smaller projects under $100K or gap funding with quick approval and zero collateral."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Use an existing retirement account (IRA/401k) as a loan or withdrawal to fund construction without new debt."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Use a HELOC on a current property and sell it post-completion to repay construction costs."
+      }
+     }
+    }
+   }
+  },
+  "client/svcCta": {
+   "head": {
+    "title": "Finance Your Walnut Creek ADU With IMKAT",
+    "text": "Get pre-approved fast with RenoFi-powered ADU loans. Whether it is a backyard cottage or rental suite, we make financing simple, flexible, and affordable with up to 90% funding based on your home’s after-renovation value."
+   },
+   "checks": [
+    "Fast pre-approval timeline",
+    "Competitive low-interest rates",
+    "Trusted RenoFi partnership",
+    "Up to 90% funding"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(925) 940-3904",
+      "href": "tel:9259403904"
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "text": "From modern retreats to guest-ready spaces, IMKAT Homes has helped countless Walnut Creek homeowners reimagine their backyards. Explore a few of our most popular ADUs.",
+    "link": {
+     "href": "/walnut-creek/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "text": "Clear answers to common questions about financing options, costs, and payment structures for your Walnut Creek ADU."
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "When do I need financing in place for my Walnut Creek ADU?",
+      "answerHtml": "<p>Financing is typically finalized before physical construction begins. Our team helps ensure your financial pre-approval aligns smoothly with architectural design and city permitting timelines so your project experiences zero delays.</p>"
+     },
+     "1": {
+      "question": "Can I use my home equity to finance an ADU in Contra Costa County?",
+      "answerHtml": "<p>Yes. Many Walnut Creek homeowners use RenoFi-backed home equity loans or HELOCs to finance ADU construction. These options let you borrow against your home’s after-renovation value rather than just its current value, providing access to higher loan amounts at lower interest rates than unsecured personal loans.</p>"
+     },
+     "2": {
+      "question": "Can projected rental income from an ADU help me qualify for financing?",
+      "answerHtml": "<p>In some cases, yes. Certain lenders may consider projected rental income when evaluating loan eligibility. This varies by lender and loan type, and our team can help connect you with lenders experienced in ADU financing.</p>"
+     },
+     "3": {
+      "question": "Do I need financing approved before starting the ADU design process?",
+      "answerHtml": "<p>You do not need financing fully approved at the very beginning, but pre-qualification should be established early so you can design to a comfortable budget. Final loan funding must be in place before construction contracts are executed and building begins.</p>"
+     },
+     "4": {
+      "question": "Can ADU financing cover design, permits, engineering, and construction costs?",
+      "answerHtml": "<p>Yes. RenoFi-backed renovation loans allow you to bundle architectural design, structural engineering, city permit fees, utility hookups, and complete turnkey construction into a single, manageable monthly loan payment.</p>"
+     }
+    }
+   }
+  }
+ }
+}

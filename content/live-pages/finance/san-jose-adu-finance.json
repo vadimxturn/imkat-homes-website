@@ -1,0 +1,383 @@
+{
+ "path": "/san-jose/adu-finance/",
+ "like": "/adu-finance/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "ADU Financing Options for San Jose Homeowners",
+    "text": "Fund your backyard home without giving up your current first mortgage rate. IMKAT pairs you with RenoFi-backed loans based on your property’s future post-build value, delivering predictable monthly payments and clear terms from day one."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "tel:6693483233"
+     }
+    }
+   },
+   "points": {
+    "$items": {
+     "0": {
+      "title": "Tailored Loan Structures:",
+      "text": "Choose from after-renovation HELOCs, fixed home equity loans, cash-out refis, or construction loans."
+     },
+     "1": {
+      "title": "Rapid Pre-Qualification:",
+      "text": "Check your borrowing power in days with dedicated ADU lending specialists."
+     },
+     "2": {
+      "title": "Straightforward Terms:",
+      "text": "Zero hidden markups or surprise draw fees, just clear loan terms."
+     },
+     "3": {
+      "title": "Backed by RenoFi:",
+      "text": "Access up to 90% of your home's future after-renovation value."
+     }
+    }
+   }
+  },
+  "financialFlexibilityEvery": {
+   "title": {
+    "html": "Smarter Funding for Every San Jose ADU"
+   },
+   "text": "<p>At IMKAT Homes, we take the guesswork out of paying for your build. Through our partnership with RenoFi, you can tap both existing and future South Bay home equity.</p>",
+   "title2": {
+    "html": "Multiple ADU Loan Paths"
+   },
+   "text2": "<p>Qualify for fixed home equity loans, flexible HELOCs, cash-out refinances, or construction loans structured specifically for California ADU builds.</p>",
+   "title3": {
+    "html": "Streamlined Pre-Approval Process"
+   },
+   "text3": "<p>Get pre-qualified in just a few days so your permitting and construction schedule moves forward without financing bottlenecks.</p>",
+   "title4": {
+    "html": "Designed for South Bay Homeowners"
+   },
+   "text4": "<p>Unlock your Santa Clara County property equity to build multigenerational living space or a high-yielding backyard rental unit.</p>",
+   "title5": {
+    "html": "Designed for South Bay Homeowners"
+   },
+   "title6": {
+    "html": "Competitive Credit Union Rates"
+   },
+   "text5": "<p>Borrow through RenoFi’s network of partner credit unions and lenders with clear rate sheets and zero hidden broker fees.</p>"
+  },
+  "couldPayFinancing": {
+   "text": "<p>See how RenoFi-backed renovation loans lower your monthly carrying cost compared to short-term improvement loans or high-rate lenders. By stretching repayment over a full 30-year amortization at competitive credit union rates, you keep monthly payments manageable from month one.</p>",
+   "title3": {
+    "html": "Traditional Short-Term ADU Financing"
+   },
+   "text2": "<p>Standard renovation and hard-money loans often carry higher interest rates, shorter payback windows, and inspection draw fees that inflate payments.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "20 year term (or shorter draw schedule)"
+      }
+     }
+    }
+   },
+   "text3": "<p>Lock in a low fixed rate over a 30-year term while keeping your primary mortgage untouched. Ideal for San Jose homeowners building for cash flow.</p>",
+   "title6": {
+    "html": "<span style=\"color:#D7B285\">Longer 30-year repayment terms and lower credit union rates can cut your monthly ADU payment by 25% to 40%+ compared to higher-rate financing alternatives.</span> financing options make it easier than ever to build your ADU without breaking your budget, saving homeowners over 40% in monthly payments."
+   }
+  },
+  "financeCalculator": {
+   "calculator": {
+    "county": "Santa Clara"
+   }
+  },
+  "sideBySide": {
+   "title": {
+    "html": "A Side-by-Side Look at<br/>Your Best ADU Loan Options"
+   },
+   "title2": {
+    "html": "A Side-by-Side Look at Your Best ADU Loan Options"
+   },
+   "text": "<p>Compare how a RenoFi after-renovation loan stacks up against a traditional cash-out refinance, standard bank HELOC, or ground-up construction loan. Review the borrowing limits, rate impacts, and approval timelines to choose the right financing path for your San Jose lot.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Yes, built for ADU projects"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Yes (up to $750K)"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "list2": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "No (typically 80% LTV cap)"
+         }
+        }
+       }
+      },
+      "list5": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "3 to 4 weeks"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "list2": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Limited to current equity"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "findRightFinancing": {
+   "title": {
+    "html": "Find the Right Financing<br/>Structure for Your ADU Project"
+   },
+   "title2": {
+    "html": "Find the Right Financing Structure for Your ADU Project"
+   },
+   "text": "<p>Every San Jose homeowner has a different equity position, first-mortgage rate, and cash-flow target. IMKAT helps you compare equity-backed loans, future-value renovation loans, and non-collateral options so you can fund your build on the strongest possible terms.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Replace your current primary mortgage with a single larger loan to pull cash for construction. Also works well if you own your San Jose home free and clear."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Consolidates into one primary mortgage payment"
+         },
+         "1": {
+          "html": "Taps accumulated South Bay property equity"
+         },
+         "2": {
+          "html": "Best when refinancing lowers your primary rate or on debt-free homes"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Keep your existing low-rate first mortgage intact and draw funds as construction milestones are completed. A RenoFi HELOC also expands your credit limit using future post-ADU home value."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Draw funds on demand as construction progresses"
+         },
+         "1": {
+          "html": "Pay interest only on the balance you draw during the draw period"
+         },
+         "2": {
+          "html": "Much lower rates than unsecured loans or credit cards"
+         },
+         "3": {
+          "html": "Well suited for phased design and permitting"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Receive your full construction budget in one lump sum at a locked fixed interest rate."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "1": {
+          "html": "10 to 30 year terms available"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "card": {
+       "title": "After-Renovation Value Loans (RenoFi)",
+       "description": "Borrow up to 90% of what your San Jose property will appraise for after the ADU is completed."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Underwritten using future post-ADU appraised value"
+         },
+         "1": {
+          "html": "Available as either a fixed home equity loan or revolving HELOC"
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Built for major multi-unit builds or new primary homes where the lender disburses funds across inspected build stages."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Staged disbursements tied to verified construction milestones"
+         },
+         "1": {
+          "html": "Includes lender inspection oversight for complex ground-up projects"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "card": {
+    "description": "The five loan options above use your home as collateral. If you prefer not to pledge home equity, review the funding paths below."
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Fast, non-collateral funding for garage conversions, junior ADUs (JADUs), or bridging a small budget gap."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "No home equity or property lien required"
+         },
+         "1": {
+          "html": "Fast underwriting and funding within days"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "card": {
+       "title": "Retirement Accounts (401(k) or IRA)",
+       "description": "Qualifying homeowners can borrow against a 401(k), use a self-directed IRA structure, or take penalty-free retirement distributions to fund construction."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Deploy existing retirement reserves toward a tangible income asset"
+         },
+         "1": {
+          "html": "Avoid bank underwriting, appraisal delays, and mortgage closing costs"
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Tap a short-term line of credit on a second property to build your ADU, then pay it off upon sale."
+      },
+      "list": {
+       "items": {
+        "$items": {
+         "1": {
+          "html": "Eliminates long-term debt once the secondary property sells"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "client/svcCta": {
+   "head": {
+    "title": "Finance Your San Jose ADU With IMKAT",
+    "text": "Get pre-qualified quickly with RenoFi-backed ADU loan options. Whether you are building a backyard cottage for family or a high-yield South Bay rental, access up to 90% of your home’s future value without refinancing."
+   },
+   "checks": [
+    "Fast online pre-qualification",
+    "Competitive credit union rates",
+    "Backed by RenoFi's after-renovation lending platform",
+    "Up to 90% funding"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(669) 348-3233",
+      "href": "tel:6693483233"
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Explore Our Completed ADU Builds",
+    "text": "From modern backyard cottages to income-producing duplexes, IMKAT Homes helps homeowners across Northern California and the South Bay maximize their property value.",
+    "link": {
+     "href": "/san-jose/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About ADU Financing",
+    "text": "Clear answers to common questions about San Jose ADU loans, equity rules, and timelines.",
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Your loan must be finalized and closed before site trenching and construction begin, though most San Jose homeowners get pre-qualified during our initial feasibility and design phase. Pre-qualifying early locks in your realistic build budget so architectural plans and loan underwriting finish on parallel tracks.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. Tapping home equity through a HELOC or fixed home equity loan is the most common way San Jose homeowners pay for an ADU, since secured equity rates are much lower than unsecured loans. If you bought recently and need more borrowing power, a RenoFi loan lets you borrow up to 90% of your home’s projected after-renovation value.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes, with qualifying loan programs. Under current Fannie Mae and Freddie Mac guidelines as well as select portfolio credit union programs, lenders can count up to 75% of the appraiser’s projected market rent from your future ADU toward your qualifying income (often capped at 30% of total qualifying income). In San Jose’s strong rental market, this boost significantly improves debt-to-income ratios.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>You do not need a closed loan to begin lot feasibility, architectural drafting, or City of San Jose permit submittals. In fact, after-renovation value lenders require your contractor’s signed build agreement and floor plans to complete the post-ADU appraisal. Most homeowners complete pre-qualification first, start design, and close the loan while permits are reviewed.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Yes. Most ADU loan structures allow you to bundle soft costs (architectural design, structural engineering, Title 24 energy calculations, and city permit fees) alongside full turnkey construction into one financing package. If you pay initial design deposits out of pocket, loan proceeds can reimburse or credit those early expenses at closing.</p>"
+     }
+    }
+   }
+  }
+ }
+}

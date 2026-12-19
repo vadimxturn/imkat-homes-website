@@ -16,7 +16,8 @@ stored copies (scripts/livepages/page-html.mjs): main site, Reno and the four of
     A section that pages of two families have is in components/sections/live/common/.
   - Every widget is read into data by scripts/citypages/widgets.py and scripts/livepages/blocks.py.
   - The main page holds its whole content; its Reno and office copies only what they say otherwise ("like").
-  - The questions and reviews blocks use the components of components/sections/shared/.
+  - The questions and reviews blocks use the components of components/sections/shared/; the sections of the client's own
+    design ("imk-…") those of components/sections/client/, read by scripts/livepages/client.py.
 """
 import collections, hashlib, json, re, subprocess, sys
 from pathlib import Path
@@ -25,7 +26,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from citypages import widgets as W  # noqa: E402
-from livepages import blocks  # noqa: E402
+from livepages import blocks, client  # noqa: E402
 
 W.PHOTO_ATTRS.append('fetchpriority')
 FAMILIES = json.loads((ROOT / 'scripts/livepages/families.json').read_text())
@@ -77,6 +78,8 @@ class Node:
         self.anchor = el.get('id') if not self.wt else None
         self.anchors = {page: self.anchor}
         self.attrs = {k: v for k, v in el.attrs.items() if k not in ('class', *(() if self.wt else ('id',)), 'alt', *(('href', 'target', 'rel') if el.name == 'a' else ()), 'data-id', 'data-settings', 'data-widget_type', 'data-e-type', 'data-element_type', 'data-wpr-lazyrender')}
+        if 'style' in self.attrs:
+            raise Unreadable(f'{page}: container {self.id} has a style of its own')
         self.pages = {page}
         self.classes = {page: self.cls}
         self.set = {page: self.settings}
@@ -234,7 +237,7 @@ def live_questions(sec):
 def reviews_block(sec):
     """The reviews: the saved template of the live site, or the site's own design; None when it is neither"""
     if 'imk-rev' in sec.get('class', []):
-        return 'reviewsWall', {'text': W.WS.sub(' ', sec.select_one('.imk-rev__sub').get_text()).strip()}
+        return 'reviewsWall', {'text': W.WS.sub(' ', sec.select_one('.imk-rev__sub').get_text()).strip(), **({} if sec.select_one('.imk-rev__badge') else {'noBadge': True})}
     t = sec.select_one(f'[data-elementor-id="{REVIEWS_TEMPLATE}"]')
     if t is None:
         return None
@@ -280,7 +283,7 @@ def read_pages():
         for w in root.select('[data-widget_type]'):
             w._images = [i._n for i in w.find_all('img')]
         rec = {'family': family, 'slug': slug, 'site': site, 'tree': [],
-               'root': {'id': root['data-elementor-id'], 'postType': root['data-elementor-post-type'], 'type': root['data-elementor-type'], 'cls': ' '.join(root['class'])}}
+               'root': {'id': root['data-elementor-id'], 'postType': root['data-elementor-post-type'], 'type': root['data-elementor-type'], 'cls': ' '.join(root['class']), **({'custom': root['data-imk-custom']} if root.get('data-imk-custom') else {})}}
         try:
             for sec in root.find_all(recursive=False):
                 own = question_block(sec)
@@ -290,6 +293,10 @@ def read_pages():
                 shared = reviews_block(sec)
                 if shared:
                     rec['tree'].append(shared)
+                    continue
+                own = client.read(sec)
+                if own:
+                    rec['tree'].append(own)
                     continue
                 if not sec.get('data-id'):
                     raise Unreadable(f'{path}: a section of its own: <{sec.name} class="{" ".join(sec.get("class", []))}">')
@@ -792,8 +799,13 @@ def write_data(pages, scopes, union, home):
     full = {}
     for path, rec in pages.items():
         sections, classes, settings, moved, anchors, parts = {}, {}, {}, {}, {}, []
+        times = collections.Counter()
         for key, node in rec['tree']:
             name = home[key][1] if isinstance(node, Node) else key
+            if not isinstance(node, Node):
+                # a block a page has twice: "split", "split-2"
+                times[key] += 1
+                name = key if times[key] == 1 else f'{key}-{times[key]}'
             if name in sections:
                 stop(f'{path}: two {name} sections')
             if not isinstance(node, Node):
@@ -810,8 +822,8 @@ def write_data(pages, scopes, union, home):
                         anchors[n.id] = n.anchors[path] or ''
                     if strip_ids(n.set[path]) != strip_ids(n.settings):
                         settings[n.id] = n.set[path]
-                    if n.children and n.order[path] != [c.id for c in n.children if path in c.pages]:
-                        moved[n.id] = n.order[path]
+                    if n.children and n.order.get(path, []) != [c.id for c in n.children if path in c.pages]:
+                        moved[n.id] = n.order.get(path, [])
         doc = {'path': path, 'root': rec['root'], 'order': list(sections)}
         for k, v in (('classes', classes), ('settings', settings), ('moved', moved), ('anchors', anchors), ('parts', parts), ('ids', rec.get('ids'))):
             if v:

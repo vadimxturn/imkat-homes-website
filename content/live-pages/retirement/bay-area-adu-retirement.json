@@ -1,0 +1,264 @@
+{
+ "path": "/bay-area/adu-retirement/",
+ "like": "/adu-retirement/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Living Designed for Aging in Place",
+    "text": "An ADU keeps loved ones nearby, with privacy, comfort and independence built into every design."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/bay-area/adu-models/"
+     }
+    }
+   },
+   "checks": [
+    "Stay close to family, live independently",
+    "Designed for comfort, safety and accessibility",
+    "Built by IMKAT Homes, with 250+ ADUs completed",
+    "Supported by Right at Home for in-home care"
+   ]
+  },
+  "client/photoGrid": {
+   "head": {
+    "text": "In the Bay Area, where buying nearby is out of reach for most families, an ADU is often the only way for two generations to live close."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "Keep family nearby while keeping your own space and your own front door."
+     },
+     "1": {
+      "text": "Build an asset that adds value to the property and can be rented later."
+     },
+     "2": {
+      "text": "Lower maintenance, lower running costs, and none of the monthly fees a care facility charges."
+     }
+    }
+   }
+  },
+  "client/split": {
+   "head": {
+    "text": "IMKAT builds ADUs that make retirement living simpler. Single-level layouts, energy-efficient design and easy mobility access support independent living without giving up comfort or style."
+   },
+   "cta": {
+    "href": "/bay-area/adu-models/"
+   }
+  },
+  "client/modelRow": {
+   "head": {
+    "text": "Thoughtfully designed ADUs built for comfort, safety and ease — each one shaped around your lifestyle and your future needs.",
+    "link": {
+     "href": "/bay-area/adu-models/"
+    }
+   }
+  },
+  "client/stats": {
+   "head": {
+    "text": "An ADU is not just more affordable than a care facility — it builds long-term value, lowers your monthly costs, and lets you live on your own terms."
+   },
+   "stats": {
+    "$items": {
+     "1": {
+      "value": "$0",
+      "label": "Monthly facility fees when you own the ADU"
+     },
+     "2": {
+      "value": "250+",
+      "label": "ADUs designed and built by IMKAT"
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  },
+  "client/care": {
+   "head": {
+    "text": "We have partnered with Right at Home, a national leader in senior in-home care, to make independent living safer and more comfortable."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "title": "3 Months of In-Home Care, Free",
+      "text": "Receive three months of complimentary in-home care services when you move into your IMKAT ADU. Limited-time partnership offer."
+     },
+     "1": {
+      "title": "Nutritious Meals",
+      "text": "Meal preparation and delivery support, so eating well does not depend on a trip to the store."
+     },
+     "2": {
+      "text": "Personal care that supports safety, comfort and dignity every day."
+     },
+     "3": {
+      "text": "Daily medication reminders and wellness check-ins designed around senior health and safety."
+     },
+     "4": {
+      "text": "Trusted in-home care from Right at Home, for peace of mind for you and your family."
+     },
+     "5": {
+      "link": {
+       "href": "/bay-area/adu-finance/"
+      }
+     }
+    }
+   }
+  },
+  "client/split-2": {
+   "head": {
+    "text": "Building an ADU for retirement should not feel out of reach. Through our lending partners you can access ADU loans and home-equity financing based on what your home will be worth once the ADU is finished — flexible payment plans, quick approvals and guidance from start to finish."
+   },
+   "cta": {
+    "href": "/bay-area/adu-finance/"
+   },
+   "points": {
+    "$items": {
+     "2": {
+      "title": "ADU-specific loan programs:",
+      "text": "Structured for backyard units rather than general home improvement."
+     }
+    }
+   }
+  },
+  "client/compare": {
+   "head": {
+    "title": "ADU vs. Traditional Retirement Living in the Bay Area",
+    "text": "Compare the real costs, comfort and long-term value of building an ADU against moving into a retirement home, a 55+ community or assisted living in the Bay Area."
+   },
+   "rows": [
+    [
+     "Cost",
+     "$6,000–$9,000/month",
+     "HOA fees, moving & maintenance costs",
+     "$6,000–$8,000/month",
+     "One-time investment or financing"
+    ],
+    [
+     "Independence",
+     "Limited personal space & daily schedules",
+     "Staff-managed routines",
+     "Partial independence with rules",
+     "Full privacy, freedom & control"
+    ],
+    [
+     "Proximity to family",
+     "Often far from loved ones",
+     "May require relocating away",
+     "Limited visiting hours",
+     "Close to family, with your own space"
+    ],
+    [
+     "Customization",
+     "Standard layouts, no personalization",
+     "Limited modification options",
+     "Some accessibility, shared amenities",
+     "Custom-built for accessibility & future needs"
+    ],
+    [
+     "Long-term value",
+     "No ownership, no equity",
+     "Ownership, but HOA restrictions",
+     "No ownership, recurring costs",
+     "Adds property value & rental income"
+    ],
+    [
+     "Maintenance costs",
+     "High monthly fees",
+     "HOA & upkeep costs",
+     "Included, but expensive",
+     "Low cost, new construction with warranties"
+    ],
+    [
+     "Assisted care",
+     "Extra monthly charges",
+     "Not included",
+     "Included, but limited",
+     "3 months of free in-home care via Right at Home"
+    ],
+    [
+     "Privacy & safety",
+     "Shared rooms, staff supervision",
+     "Community oversight",
+     "Shared facilities",
+     "Private, safe, age-friendly design"
+    ],
+    [
+     "Investment return",
+     "None, recurring expense",
+     "Minimal appreciation",
+     "None",
+     "Appreciates over time, adds resale value"
+    ],
+    [
+     "Lifestyle & comfort",
+     "Institutional environment",
+     "Restricted community lifestyle",
+     "Structured care routines",
+     "Personalized comfort, familiar surroundings"
+    ]
+   ]
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Recently Completed ADUs",
+    "text": "A few of the ADUs we have recently built across California.",
+    "link": {
+     "href": "/bay-area/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "Can I live in the ADU and rent out my main home for income?",
+     "answerHtml": "<p>Yes. Many retirees live in the ADU and rent the primary residence, using that income to cover living expenses or care costs. In the Bay Area, where family homes command some of the highest rents in the country, that income can be substantial.</p>"
+    },
+    {
+     "question": "Is an ADU cheaper than assisted living or adu-retirement communities?",
+     "answerHtml": "<p>Over time, usually. Assisted living in the Bay Area runs roughly $6,000 to $8,000 a month, every month, with no ownership at the end of it. An ADU is a one-time investment, or a financed monthly payment, on property you already own — and the unit keeps its value. It is the difference between renting and owning: instead of paying monthly fees with no return, you are building equity in your own property.</p>"
+    },
+    {
+     "question": "Do you provide assisted living services?",
+     "answerHtml": "<p>No. IMKAT designs and builds the ADU. We have partnered with Right at Home so you can access professional in-home care — personal care, medical support or daily assistance — while living independently in your ADU. Care services are provided by Right at Home as an independent provider; IMKAT does not provide medical or personal care services.</p>"
+    },
+    {
+     "question": "Can my parents live in an ADU on my property?",
+     "answerHtml": "<p>Yes. ADUs are commonly used for parents or aging family members who want privacy while staying close. This arrangement is often called multigenerational living, and in the Bay Area it is frequently the only way for two generations to live near each other.</p>"
+    },
+    {
+     "question": "What happens to the ADU after my parents no longer need it?",
+     "answerHtml": "<p>The ADU can be repurposed as a rental unit, guest house, home office, or housing for a caregiver or another family member. That flexibility makes it a long-term asset rather than a single-use solution.</p>"
+    },
+    {
+     "question": "Is an ADU suitable for someone who needs full-time care?",
+     "answerHtml": "<p>An ADU suits someone who is largely independent and may need some help with daily activities. It is not a substitute for a licensed facility if round-the-clock supervision or skilled nursing is needed. We would rather tell you that now than after you have built.</p>"
+    }
+   ]
+  },
+  "client/svcCta": {
+   "checks": [
+    "Private, accessible living near loved ones",
+    "Custom-built for aging comfort and safety",
+    "Supported by trusted Right at Home caregivers",
+    "Designed and built for Bay Area homes and city requirements"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(415) 233-4961",
+      "href": "tel:4152334961"
+     }
+    }
+   }
+  }
+ }
+}

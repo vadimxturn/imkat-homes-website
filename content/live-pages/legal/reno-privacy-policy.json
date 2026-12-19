@@ -1,21 +1,17 @@
 {
  "path": "/reno/privacy-policy/",
+ "like": "/privacy-policy/",
  "root": {
-  "id": "3",
-  "postType": "page",
-  "type": "wp-page",
-  "cls": "elementor elementor-3"
+  "cls": "elementor elementor-3",
+  "custom": null
  },
  "order": [
   "hero",
   "legalText",
-  "latestProjects",
+  "latestCards",
   "liveReviews",
   "buildBanner"
  ],
- "classes": {
-  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
- },
  "ids": {
   "ac808d6": "3d42669",
   "3289684": "146c9a4",
@@ -31,12 +27,12 @@
   "5b6a0ec": "a5a392d",
   "d45848d": "b3c9975",
   "fda14ae": "0b758e3",
-  "996006b": "71ba930",
-  "4ac1aa0": "8f034ad",
-  "6d1b037": "36ace79",
-  "2238ae0": "97d59e5",
-  "8f89cb2": "2601a10",
-  "0141115": "8644986"
+  "aad7c7e": "71ba930",
+  "67abcd8": "8f034ad",
+  "2f892dc": "36ace79",
+  "00a5f29": "97d59e5",
+  "d11f31f": "2601a10",
+  "ea86d82": "8644986"
  },
  "sections": {
   "hero": {
@@ -178,7 +174,7 @@
     }
    ]
   },
-  "latestProjects": {
+  "latestCards": {
    "eyebrow": "<p>Our Projects</p>",
    "title": {
     "tag": "h2",
@@ -633,6 +629,8 @@
      }
     ]
    }
-  }
+  },
+  "client/legalHero": null,
+  "client/legalText": null
  }
 }

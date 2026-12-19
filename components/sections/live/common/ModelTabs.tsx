@@ -1,4 +1,4 @@
-// Elementor section 5e97c90 (attached, detached and pool house ADUs). Written by scripts/live-pages.py; its content: content/live-pages/.
+// Elementor section 5e97c90 (sections of several page types). Written by scripts/live-pages.py; its content: content/live-pages/.
 import { Box, Heading, Models, Text } from '@/components/sections/live/widgets';
 import type { SectionProps } from '@/components/sections/live/context';
 import type { ModelTabsData } from './types';
@@ -11,7 +11,7 @@ export default function ModelTabs({ s, c }: SectionProps<ModelTabsData>) {
         <Heading id="84dbe51" cls="elementor-widget__width-inherit" d={s.title} c={c} />
         <Text id="0333ac9" cls="elementor-widget__width-inherit" d={s.text} c={c} />
       </Box>
-      <Models id="e4d6f1c" cls="elementor-widget__width-inherit" d={s.models} c={c} />
+      {s.models && <Models id="e4d6f1c" cls="elementor-widget__width-inherit" d={s.models} c={c} />}
     </Box>
   );
 }

@@ -1,6 +1,5 @@
 // What each section holds (the ADU process page). Written by scripts/live-pages.py.
 import type { HeadingData, Html, ImageData } from '@/types/cityPageWidgets';
-import type { PostsData } from '@/types/liveBlocks';
 
 export interface JourneyData {
   title: HeadingData;
@@ -53,11 +52,4 @@ export interface AduKindsData {
   photo: ImageData;
   title: HeadingData;
   text: Html;
-}
-
-export interface LatestCardsData {
-  eyebrow: Html;
-  title: HeadingData;
-  text: Html;
-  posts: PostsData;
 }

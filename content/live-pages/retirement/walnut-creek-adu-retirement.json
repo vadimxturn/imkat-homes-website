@@ -1,0 +1,272 @@
+{
+ "path": "/walnut-creek/adu-retirement/",
+ "like": "/adu-retirement/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Retirement ADUs in Walnut Creek, Designed for Aging in Place",
+    "text": "A backyard ADU can keep an aging parent, or you, close to family with a private, single-level home that is built for easy movement and daily independence."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/walnut-creek/adu-models/"
+     }
+    }
+   },
+   "checks": [
+    "Live independently with family nearby",
+    "Single-level layouts planned for comfort and safety",
+    "Built by IMKAT Homes for East Bay properties",
+    "In-home care available through Right at Home"
+   ]
+  },
+  "client/photoGrid": {
+   "head": {
+    "eyebrow": "Independence, Family, and Peace of Mind",
+    "title": "Aging in Place Close to Family in Walnut Creek",
+    "text": "A retirement ADU puts a private home on the same lot as family, so help is close and privacy stays intact."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "title": "Family Close, Privacy Intact",
+      "text": "Your own front door, kitchen, and schedule, with relatives a short walk away across the yard."
+     },
+     "1": {
+      "title": "A Lasting Asset",
+      "text": "The ADU stays with your property. It can add value, and later it can become a rental or a home for the next generation."
+     },
+     "2": {
+      "title": "Costs You Can Plan For",
+      "text": "A new, small, efficient home usually means lower upkeep and utility bills. You still pay for construction, property tax on the new unit, and insurance, so compare the full picture with other options."
+     }
+    }
+   }
+  },
+  "client/split": {
+   "head": {
+    "title": "Features That Make Daily Life Easier",
+    "text": "Our retirement-ready ADUs are planned around ease of movement. Single-level floors, a step-free entry where the site allows, and efficient materials keep the home comfortable and manageable."
+   },
+   "cta": {
+    "href": "/walnut-creek/adu-models/"
+   },
+   "benefits": {
+    "$items": {
+     "0": {
+      "title": "One level:",
+      "text": "No stairs inside, so getting around stays simple."
+     },
+     "1": {
+      "title": "Light and open:",
+      "text": "Large windows and open layouts make the rooms feel bigger and brighter."
+     },
+     "2": {
+      "title": "Accessible doors and bath:",
+      "text": "Wider doorways and a bathroom planned for easy access, with options for grab bars."
+     },
+     "3": {
+      "title": "Efficient comfort:",
+      "text": "Insulation and efficient systems help keep rooms comfortable and bills lower."
+     }
+    }
+   }
+  },
+  "client/modelRow": {
+   "head": {
+    "text": "Discover thoughtfully designed ADU floor plans made for safety, accessibility, and ease, each crafted to fit your lifestyle and future needs.",
+    "link": {
+     "href": "/walnut-creek/adu-models/"
+    }
+   }
+  },
+  "client/stats": {
+   "head": {
+    "text": "Retirement ADUs aren’t just affordable; they help you build long-term family equity, save thousands each month, and live life strictly on your terms."
+   }
+  },
+  "client/care": {
+   "head": {
+    "text": "We partner with Right at Home, a senior home care provider, so help can come to you in your new ADU. Availability and services depend on your address."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "title": "3 Months of In-Home Care, Free",
+      "text": "Get three months of complimentary in-home care coordination support when you build your IMKAT retirement ADU."
+     },
+     "1": {
+      "title": "Meal Support",
+      "text": "Many retirees downsize into low-maintenance backyard homes. Ask about meal preparation and delivery options near you."
+     },
+     "2": {
+      "text": "Receive personalized bathing and mobility support that ensures safety, physical comfort, and daily dignity."
+     },
+     "4": {
+      "title": "Complimentary Care Coordination",
+      "text": "Ask about three months of complimentary in-home care coordination when you build an IMKAT retirement ADU. Terms apply."
+     },
+     "5": {
+      "link": {
+       "href": "/walnut-creek/adu-finance/"
+      }
+     }
+    }
+   }
+  },
+  "client/split-2": {
+   "head": {
+    "title": "Financing Options for Your Retirement ADU",
+    "text": "Building a retirement ADU does not have to mean draining savings. Through our partnership with RenoFi, Walnut Creek homeowners can explore renovation loans and home equity options. Terms, rates, and approval depend on your lender and your finances."
+   },
+   "cta": {
+    "href": "/walnut-creek/adu-finance/"
+   },
+   "points": {
+    "$items": {
+     "0": {
+      "title": "Use your equity:",
+      "text": "Options based on your home's value, including after-renovation value."
+     },
+     "1": {
+      "title": "Quick pre-qualification:",
+      "text": "Check your options before you commit to a build."
+     },
+     "2": {
+      "title": "Loans for homeowners:",
+      "text": "Compare ADU and home equity loans in one place."
+     }
+    }
+   }
+  },
+  "client/compare": {
+   "head": {
+    "text": "Compare cost, independence, and long-term value for a backyard ADU against a retirement home, a 55+ community, or an assisted living facility. Figures are typical ranges and vary by provider and project."
+   },
+   "rows": [
+    [
+     "Cost",
+     "$4,500 to $10,000/month",
+     "HOA fees, moving & maintenance costs",
+     "$5,500 to $8,000/month",
+     "One-time investment or flexible financing"
+    ],
+    [
+     "Independence",
+     "Limited personal space & daily schedules",
+     "Staff-managed routines",
+     "Partial independence with rules",
+     "Full privacy, freedom & control"
+    ],
+    [
+     "Proximity to family",
+     "Often far from loved ones",
+     "May require relocating away",
+     "Limited visiting hours",
+     "Close to family, with your own space"
+    ],
+    [
+     "Customization",
+     "Standard layouts, no personalization",
+     "Limited modification options",
+     "Some accessibility, shared amenities",
+     "Custom-built for accessibility & future needs"
+    ],
+    [
+     "Long-term value",
+     "No ownership, no equity",
+     "Ownership, but HOA restrictions",
+     "No ownership, recurring costs",
+     "Adds property value & rental income"
+    ],
+    [
+     "Maintenance costs",
+     "High monthly fees",
+     "HOA & upkeep costs",
+     "Included, but expensive",
+     "Low cost, new construction with warranties"
+    ],
+    [
+     "Assisted care",
+     "Extra monthly charges",
+     "Not included",
+     "Included, but limited",
+     "3 months of free in-home care via Right at Home"
+    ],
+    [
+     "Privacy & safety",
+     "Shared rooms, staff supervision",
+     "Community oversight",
+     "Shared facilities",
+     "Private, safe, age-friendly design"
+    ],
+    [
+     "Investment return",
+     "None, recurring expense",
+     "Minimal appreciation",
+     "None",
+     "Appreciates over time, adds resale value"
+    ],
+    [
+     "Lifestyle & comfort",
+     "Institutional environment",
+     "Restricted community lifestyle",
+     "Structured care routines",
+     "Personalized comfort, familiar surroundings"
+    ]
+   ]
+  },
+  "client/projectRow": {
+   "head": {
+    "text": "Explore a few of our recently built ADUs across Northern California, designed to offer comfort, physical accessibility, and lifelong independence for retirees.",
+    "link": {
+     "href": "/walnut-creek/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "text": "Everything you need to know about building, financing, and designing a senior-friendly retirement ADU in Walnut Creek with IMKAT."
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Yes. Many retirees choose to live in the new backyard ADU and rent out the primary residence to generate steady monthly income that helps cover living expenses, property taxes, or project financing costs.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>In most cases, yes. Traditional assisted living and retirement facilities carry steep monthly fees ranging from $4,500 to $10,000+ that increase every year with no financial return. Building an ADU is a one-time property investment that provides permanent housing without recurring facility fees, allowing you to retain 100% of your home equity.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>No. IMKAT does not directly operate as a licensed care facility or provide medical services. However, we have partnered with <strong>Right at Home</strong> to help Walnut Creek homeowners seamlessly access professional in-home care services. This allows seniors to live independently in their custom ADU while receiving personalized daily assistance, medication reminders, or wellness tracking as needed.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Yes. ADUs are frequently built for parents or aging family members who value their privacy and independence while wanting to stay close to family. This setup is widely recognized across California as a practical solution for multigenerational living.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>An ADU is a permanent, flexible property asset. Once no longer needed for retirement housing, the unit can easily be repurposed as a long-term rental property to generate passive income, a private guest house for visiting family, a home office, or independent housing for adult children or future caregivers.</p>"
+     }
+    }
+   }
+  },
+  "client/svcCta": {
+   "head": {
+    "title": "Plan Your Retirement ADU with IMKAT"
+   },
+   "checks": [
+    "Private, accessible living near loved ones",
+    "Single-level design planned for comfort and safety",
+    "In-home care available through Right at Home",
+    "Designed and built by IMKAT Homes"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(925) 940-3904",
+      "href": "tel:9259403904"
+     }
+    }
+   }
+  }
+ }
+}

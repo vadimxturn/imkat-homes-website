@@ -51,26 +51,6 @@ export interface HeroData {
   button4?: ButtonData;
 }
 
-export interface BenefitsData {
-  eyebrow: Html;
-  title: HeadingData;
-  text: Html;
-  title2: HeadingData;
-  text2: Html;
-  title3: HeadingData;
-  text3: Html;
-  photo: ImageData;
-  title4: HeadingData;
-  text4: Html;
-  photo2: ImageData;
-  title5: HeadingData;
-  text5: Html;
-  items: {
-    title: HeadingData;
-    text: Html;
-  }[];
-}
-
 export interface IncludedListData {
   html: Html;
   title: HeadingData;

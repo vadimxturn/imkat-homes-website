@@ -1,0 +1,317 @@
+{
+ "path": "/walnut-creek/adus-for-investors/",
+ "like": "/adus-for-investors/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Turn Your Walnut Creek Backyard Into a High-ROI Rental Property",
+    "text": "Build a profitable, custom ADU on your property and earn consistent rental income while significantly increasing your home equity across Walnut Creek and the East Bay."
+   },
+   "checks": [
+    "Low-risk real estate investment with strong returns",
+    "End-to-end design, permitting, and construction management",
+    "Built specifically for California homeowners and investors",
+    "Proven rental ROI across Walnut Creek and Contra Costa County"
+   ]
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Build Wealth, One Backyard at a Time in Walnut Creek"
+   },
+   "text": "<p>Accessory Dwelling Units are one of California’s fastest-growing real estate investment strategies. Whether you are a homeowner or a seasoned investor, an East Bay ADU delivers long-term rental income, property appreciation, and financial flexibility right from your own land.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Strong ROI: </span> High-demand East Bay ADU builds can increase overall property value by up to 35%."
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Affordable Entry: </span> Lower investment cost compared to purchasing a separate rental property or multi-family parcel."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Sustainable Design: </span> Built with energy-efficient Title 24 materials for long-term utility savings and low maintenance."
+      }
+     }
+    }
+   }
+  },
+  "getBigReturns": {
+   "title": {
+    "html": "Get Big Returns From a Small Backyard in the East Bay"
+   },
+   "text": "<p>ADUs give homeowners and investors one of the highest ROI opportunities in California real estate. With manageable construction costs, flexible financing, and high rental demand in Contra Costa County, your backyard becomes a steady source of income and equity growth.</p>",
+   "text2": "<p>Every new permitted ADU boosts your home appraisal and resale value, making it one of the smartest property upgrades in the East Bay.</p>",
+   "title3": {
+    "html": "Earn $2,200 to $4,500+ Monthly Rent"
+   },
+   "text5": "<p>Generate consistent passive income through long-term tenants in Walnut Creek’s high-demand rental market.</p>",
+   "text6": "<p>Invest for a fraction of the cost of purchasing a second residential property while gaining 100% equity ownership benefits.</p>",
+   "text7": "<p>Most Walnut Creek ADUs cover their construction investment within 5 to 8 years, offering faster ROI than traditional real estate purchases.</p>"
+  },
+  "stepCards": {
+   "text": "<p>IMKAT makes ADU investing effortless. From financial planning to tenant-ready keys, we handle everything so you can watch your investment grow.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Discuss your property, investment goals, and potential East Bay rental returns with our ADU investment specialists.</p>"
+     },
+     "1": {
+      "text": "<p>Our in-house architectural team designs a rental-ready ADU and manages all Walnut Creek or Contra Costa County approvals.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Turnkey Construction"
+      },
+      "text": "<p>We manage every phase-foundation, framing, utility hookups, and interior finishes with our licensed in-house building crews.</p>"
+     },
+     "1": {
+      "text": "<p>Once your ADU is complete, start collecting steady monthly rental income and building long-term family equity.</p>"
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "text": "<p>We manage every phase-foundation, framing, utility hookups, and interior finishes with our licensed in-house building crews.</p>"
+     },
+     "1": {
+      "text": "<p>Once your ADU is complete, start collecting steady monthly rental income and building long-term family equity.</p>"
+     }
+    }
+   }
+  },
+  "client/photoList": {
+   "head": {
+    "title": "ADU Investing Is for Everyone in Walnut Creek",
+    "text": "Whether you are a primary homeowner or an experienced real estate investor, IMKAT makes it easy to build and earn through smart, rental-ready ADUs."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "Build a backyard rental unit that adds substantial property value and reliable monthly income."
+     },
+     "1": {
+      "text": "Diversify your real estate portfolio with high-yield detached ADUs that outperform traditional rental properties in cash flow."
+     },
+     "2": {
+      "text": "Partner with our team to create scalable multi-unit ADU projects and unlock new revenue streams across the East Bay."
+     },
+     "3": {
+      "text": "Build an ADU for family use or create a retirement income plan where your backyard pays for itself."
+     }
+    }
+   }
+  },
+  "client/cases": {
+   "head": {
+    "eyebrow": "Real Projects and",
+    "title": "Proven Rental Income",
+    "text": "At IMKAT Homes, we have helped homeowners and investors across Northern California unlock steady rental income through custom-built ADUs. Each project maximizes space, boosts property value, and delivers reliable long-term returns."
+   },
+   "cases": {
+    "$items": {
+     "0": {
+      "specs": {
+       "$items": {
+        "3": {
+         "value": "$1,400 to $2,000"
+        }
+       }
+      }
+     },
+     "1": {
+      "specs": {
+       "$items": {
+        "3": {
+         "value": "$1,400 to $2,000"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "buildingBeatsBuying": {
+   "text": "<p>See how backyard ADU investments outperform traditional rental property purchases in upfront cost, rental return, and long-term asset value.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$250K to $400K (on land you already own)"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "5 to 8 Years"
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$2,500 to $4,500"
+         }
+        }
+       }
+      }
+     },
+     "6": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "+25 to 35 equity boost"
+         }
+        }
+       }
+      }
+     },
+     "7": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Very high across East Bay suburbs"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$800K to $1.3M+ (new property purchase in Bay Area)"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "10 to 15 Years"
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$3,500 to $5,000 (after high mortgage expenses)"
+         }
+        }
+       }
+      }
+     },
+     "6": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "+5 to 10 standard appreciation"
+         }
+        }
+       }
+      }
+     },
+     "7": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Variable based on local market"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "text": "<p>Explore real ADU floor plans designed specifically for investors: modern, space-efficient, and optimized for maximum rental cash flow. Each model balances style with proven ROI potential.</p>"
+  },
+  "client/svcCta": {
+   "head": {
+    "title": "Start Building Passive Income Today in Walnut Creek",
+    "text": "Your property has untapped potential, and we are here to help you unlock it. Join successful California homeowners earning consistent rental income through custom-built ADUs designed for high ROI, sustainability, and long-term wealth growth."
+   },
+   "checks": [
+    "Earn $2,500 to $4,500+ in monthly rental income",
+    "Increase property value by 25% to 35%.",
+    "Fast 5 to 8-year return on investment",
+    "Sustainable, low-maintenance construction built to last"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(925) 940-3904",
+      "href": "tel:9259403904"
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "text": "From modern backyard retreats to income-producing duplexes, IMKAT Homes has helped countless Walnut Creek and Bay Area homeowners maximize their land.",
+    "link": {
+     "href": "/walnut-creek/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About ADU Investing",
+    "text": "Everything you need to know about cash flow, rental pricing, and building a high-ROI rental ADU in Walnut Creek with IMKAT."
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>On average, you can expect around <strong>35% of the rental income to remain as net cash flow</strong> after covering financing payments, property taxes, insurance, and routine maintenance. For example, if a Walnut Creek ADU rents for $3,500 per month, a 35% margin equals roughly $1,225 per month in passive cash flow. Strong East Bay rental demand and optimized financing can push results even higher.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Investors typically choose from Home Equity Lines of Credit (HELOCs), cash-out refinances on primary homes, construction-to-permanent renovation loans, or portfolio and private loans. A good financing structure allows projected rental income to offset a large portion of your monthly loan payment.</p><p><strong><a href=\"/walnut-creek/adu-finance/\">Learn more about our financing options</a></strong></p>"
+     },
+     "2": {
+      "question": "What rent can I realistically charge for an ADU in Walnut Creek?",
+      "answerHtml": "<p>Walnut Creek and Contra Costa County command some of the strongest rental rates in the Bay Area:</p><ul><li><p><strong>Studio or 1 Bed / 1 Bath (400 to 600 sq ft):</strong> Typically rents for <strong>$2,200 to $2,800 per month</strong>.</p></li><li><p><strong>2 Bed / 1 to 2 Bath (600 to 750 sq ft):</strong> Typically rents for <strong>$2,800 to $3,600 per month</strong>.</p></li><li><p><strong>3 Bed / 2 Bath (1,000 to 1,200 sq ft):</strong> Typically rents for <strong>$3,600 to $4,500+ per month</strong>. Well-designed ADUs with modern interior finishes and private outdoor space consistently rent at the higher end of these ranges.</p></li></ul>"
+     },
+     "3": {
+      "answerHtml": "<p>In most cases, yes. Building an ADU allows you to create a second income-producing unit without purchasing expensive new land or a separate lot. You maximize land you already own, avoid land acquisition costs, and scale your rental income with significantly lower financial risk than purchasing a traditional second home.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Yes. Permitted ADUs add substantial value because they create an additional livable residential unit, generate steady rental income that appraisers factor into property valuation, and increase square footage without expanding your real estate footprint. Homes with permitted ADUs are valued significantly higher in high-demand Bay Area markets.</p>"
+     }
+    }
+   }
+  }
+ }
+}

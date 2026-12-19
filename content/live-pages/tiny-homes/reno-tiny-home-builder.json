@@ -1,0 +1,486 @@
+{
+ "path": "/reno/tiny-home-builder/",
+ "like": "/tiny-home-builder/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Build Your Tiny Home in Reno With a Trusted Builder",
+    "text": "From custom floor plans to final construction, we make the whole process simple, guided and predictable."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/reno/adu-projects/"
+     }
+    }
+   },
+   "checks": [
+    "250+ backyard homes completed",
+    "Permitting handled in-house, start to finish",
+    "California license #1094866, bonded and insured",
+    "Transparent, fixed pricing with no hidden fees"
+   ],
+   "chip": {
+    "text": "Custom layouts designed for your property"
+   }
+  },
+  "photoPanel": {
+   "text": "<p>A tiny home is a compact, well-designed house: bedroom, bathroom, kitchen, living space and privacy, in a smaller footprint. It gives you more room without the cost and disruption of a major addition to your existing house.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "250 to 800 sq ft of well-designed living space"
+      },
+      "4": {
+       "html": "Insulated and detailed for Northern Nevada winters"
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "text": "<p>Every lot and every family is different, so we build in a range of sizes and layouts: a simple studio, a one-bedroom, or something with more room to spread out. We will help you pick a design that suits your needs and your site.</p>"
+  },
+  "client/steps": {
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "We walk your property and confirm what will work: size, placement, setbacks, utilities and where the required parking space goes."
+     },
+     "1": {
+      "text": "You review and approve the plan. In Reno it also has to match your house’s materials, detailing and roof pitch, so we build that in from the first draft."
+     },
+     "2": {
+      "text": "Structural, mechanical, electrical and plumbing drawings, with a foundation design for your soil and site."
+     },
+     "3": {
+      "text": "We submit through the City of Reno’s online portal and manage every review until the permit is issued."
+     },
+     "4": {
+      "text": "Grading, excavation, foundation and utility trenching. Sloped lots are scoped carefully."
+     },
+     "5": {
+      "text": "Framing, roofing, mechanical systems, insulation and finishes, with inspections at each stage."
+     }
+    }
+   }
+  },
+  "scrollStory": {
+   "html": "<div class=\"swiper true-loop-slider\">\n<div class=\"swiper-wrapper\">\n<div class=\"swiper-slide\">\n<img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120034/DSC02697-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120845/DSC02581-scaled-1-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120025/DJI_0377-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120031/DSC02646-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120028/DJI_0381-scaled-1-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120842/DSC02766-scaled-1-1-opt.webp\"/>\n</div>\n</div>\n<div class=\"global-overlay swiper-no-swiping\">\n<div class=\"overlay-primary\">\n<span class=\"overlay-text\">FEATURES &amp; UPGRADES</span>\n<h3 class=\"overlay-heading\">Everything Your Tiny Home Needs</h3>\n<p class=\"overlay-para\">\n        Your tiny home comes move-in ready with essential features included, and optional upgrades to personalize every detail.\n      </p>\n</div>\n<div class=\"overlay-secondary\">\n<div class=\"tabs-wrap\">\n<div class=\"tabs-header\">\n<button class=\"tab-btn active\" data-tab=\"standard\">Standard</button>\n<button class=\"tab-btn\" data-tab=\"upgrades\">Upgrades</button>\n</div>\n<div class=\"tabs-content\">\n<div class=\"tab-panel active\" id=\"standard\">\n<ul>\n<li>Quality framing &amp; insulation</li>\n<li>Kitchen with cabinets + appliances</li>\n<li>Full bathroom with shower</li>\n<li>Heating &amp; cooling</li>\n<li>Electrical + plumbing</li>\n<li>Flooring + interior finishes</li>\n<li>Energy-efficient windows</li>\n</ul>\n</div>\n<div class=\"tab-panel\" id=\"upgrades\">\n<ul>\n<li>Smart home technology</li>\n<li>Solar panels</li>\n<li>Exterior decks</li>\n<li>High end kitchen finish</li>\n<li>Custom windows and skylights</li>\n<li>Built in storage</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<script type=\"text/imkat-inline\">\ndocument.addEventListener('DOMContentLoaded', () => {\n  const wrapper = document.querySelector('.true-loop-slider .swiper-wrapper');\n  const originals = Array.from(wrapper.children);\n\n  const MIN_SLIDES = 7;\n  while (wrapper.children.length < MIN_SLIDES) {\n    originals.forEach(slide => wrapper.appendChild(slide.cloneNode(true)));\n  }\n\n  const swiper = new Swiper('.true-loop-slider', {\n    loop: true,\n    centeredSlides: true,\n    slidesPerView: 'auto',\n    spaceBetween: 12,\n    speed: 900,\n    autoplay: {\n      delay: 3000,\n      disableOnInteraction: false,\n    },\n    noSwiping: true,\n    noSwipingClass: 'swiper-no-swiping',\n    observer: true,\n    observeParents: true,\n  });\n\n  requestAnimationFrame(() => {\n    swiper.update();\n    swiper.slideToLoop(1, 0);\n    swiper.autoplay.start();\n  });\n});\n\n/* Tabs logic */\ndocument.addEventListener('click', (e) => {\n  const btn = e.target.closest('.tab-btn');\n  if (!btn) return;\n\n  const wrap = btn.closest('.tabs-wrap');\n  const tabId = btn.dataset.tab;\n\n  wrap.querySelectorAll('.tab-btn').forEach(b =>\n    b.classList.toggle('active', b === btn)\n  );\n\n  wrap.querySelectorAll('.tab-panel').forEach(panel =>\n    panel.classList.toggle('active', panel.id === tabId)\n  );\n});\n</script>"
+  },
+  "localBuilderCalifornia": {
+   "title": {
+    "html": "A Builder Northern Nevada Families Can Trust"
+   },
+   "text": "<p>We have helped hundreds of homeowners create safe, comfortable, modern backyard homes. Transparent pricing, clear communication and a guided process from first call to handover.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "title": "ADU and Tiny Home Specialists",
+       "description": "Reno’s ADU ordinance is a year old, so no builder here has a long record under it. What we bring is 250+ completed backyard homes and a process built for exactly this kind of project."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Proven experience designing, permitting and building compact homes, now in Reno, Sparks and Washoe County."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Clear, upfront estimates with city permit and impact fees itemized rather than buried. You know the cost before we begin."
+      }
+     },
+     "3": {
+      "card": {
+       "title": "Permitting Handled In-House",
+       "description": "Our team produces the drawings, engineering and energy-code documentation the city requires, and manages every approval so nothing stalls waiting on a third party."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Experienced Team",
+       "description": "California license #1094866, bonded and insured, with years of hands-on construction experience."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "From consultation to final walkthrough we manage everything: one project manager, one point of contact, predictable updates."
+      }
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Backyard Homes We’ve Recently Built",
+    "text": "A few of the backyard homes we have completed. These are California builds. Our Reno projects are underway now.",
+    "link": {
+     "href": "/reno/adu-projects/"
+    }
+   },
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/reno/project/ottoman-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "height": 1280
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "height": 1280
+       },
+       "title": "Ottoman ADU",
+       "location": "Orangevale, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "770"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "460"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/reno/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "450"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "client/split": {
+   "head": {
+    "text": "Flexible financing to get your project started, whether you are drawing on home equity or beginning from scratch."
+   },
+   "cta": {
+    "href": "/reno/adu-finance/"
+   },
+   "points": {
+    "$items": {
+     "3": {
+      "title": "ADU-specific loan programs",
+      "text": "Lending structured around backyard homes"
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.",
+   "noBadge": true
+  },
+  "client/regions": {
+   "head": {
+    "title": "We Build Tiny Homes Across Northern Nevada",
+    "text": "We design and build custom backyard homes across Washoe County, Carson City, and the Carson Valley and Lyon County communities nearby. Each jurisdiction sets its own ADU rules. Tell us your address and we will tell you which apply to your lot."
+   },
+   "regions": [
+    {
+     "title": "Washoe County",
+     "cities": [
+      {
+       "name": "Cold Springs",
+       "href": "/reno/cities/cold-springs-adu-builder/"
+      },
+      {
+       "name": "Crystal Bay",
+       "href": "/reno/cities/crystal-bay-adu-builder/"
+      },
+      {
+       "name": "Gerlach",
+       "href": "/reno/cities/gerlach-adu-builder/"
+      },
+      {
+       "name": "Golden Valley",
+       "href": "/reno/cities/golden-valley-adu-builder/"
+      },
+      {
+       "name": "Incline Village",
+       "href": "/reno/cities/incline-village-adu-builder/"
+      },
+      {
+       "name": "Lemmon Valley",
+       "href": "/reno/cities/lemmon-valley-adu-builder/"
+      },
+      {
+       "name": "Mogul",
+       "href": "/reno/cities/mogul-adu-builder/"
+      },
+      {
+       "name": "New Washoe City",
+       "href": "/reno/cities/new-washoe-city-adu-builder/"
+      },
+      {
+       "name": "Nixon",
+       "href": "/reno/cities/nixon-adu-builder/"
+      },
+      {
+       "name": "Reno",
+       "href": "/reno/cities/reno-adu-builder/"
+      },
+      {
+       "name": "Spanish Springs",
+       "href": "/reno/cities/spanish-springs-adu-builder/"
+      },
+      {
+       "name": "Sparks",
+       "href": "/reno/cities/sparks-adu-builder/"
+      },
+      {
+       "name": "Stead",
+       "href": "/reno/cities/stead-adu-builder/"
+      },
+      {
+       "name": "Sun Valley",
+       "href": "/reno/cities/sun-valley-adu-builder/"
+      },
+      {
+       "name": "Verdi",
+       "href": "/reno/cities/verdi-adu-builder/"
+      },
+      {
+       "name": "Wadsworth",
+       "href": "/reno/cities/wadsworth-adu-builder/"
+      },
+      {
+       "name": "Washoe Valley",
+       "href": "/reno/cities/washoe-valley-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Douglas County",
+     "cities": [
+      {
+       "name": "Gardnerville",
+       "href": "/reno/cities/gardnerville-adu-builder/"
+      },
+      {
+       "name": "Genoa",
+       "href": "/reno/cities/genoa-adu-builder/"
+      },
+      {
+       "name": "Indian Hills",
+       "href": "/reno/cities/indian-hills-adu-builders/"
+      },
+      {
+       "name": "Minden",
+       "href": "/reno/cities/minden-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Lyon County",
+     "cities": [
+      {
+       "name": "Dayton",
+       "href": "/reno/cities/dayton-adu-builder/"
+      },
+      {
+       "name": "Fernley",
+       "href": "/reno/cities/fernley-adu-builder/"
+      },
+      {
+       "name": "Silver Springs",
+       "href": "/reno/cities/silver-springs-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Carson City",
+     "cities": [
+      {
+       "name": "Carson City",
+       "href": "/reno/cities/carson-city-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Storey County",
+     "cities": [
+      {
+       "name": "Virginia City",
+       "href": "/reno/cities/virginia-city-adu-builder/"
+      }
+     ]
+    }
+   ],
+   "note": {
+    "text": "Don’t see your city? Ask. We likely build in your area too.",
+    "link": {
+     "href": "/reno/contact-us/"
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p>You have seen the options. Now let’s see what your lot will take. IMKAT designs and builds permitted backyard homes for Northern Nevada families.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "California license #1094866, bonded and insured"
+      }
+     }
+    }
+   },
+   "text2": "<p>You have seen the options. Now let’s see what your lot will take. IMKAT designs and builds permitted backyard homes for Northern Nevada families.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "California license #1094866, bonded and insured"
+      }
+     }
+    }
+   }
+  }
+ }
+}

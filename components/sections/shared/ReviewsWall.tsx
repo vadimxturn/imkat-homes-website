@@ -3,7 +3,7 @@
 import reviews from '@/content/reviews.json';
 import { reviewsWall } from '@/lib/reviews';
 
-export default function ReviewsWall({ text, polish }: { text: string; polish: (html: string) => string }) {
+export default function ReviewsWall({ text, badge = true, polish }: { text: string; badge?: boolean; polish: (html: string) => string }) {
   return (
     <section aria-labelledby="imk-rev-title" className="imk-rev">
       <div className="imk-rev__intro">
@@ -15,7 +15,7 @@ export default function ReviewsWall({ text, polish }: { text: string; polish: (h
           Homeowners Love Building With IMKAT.
         </h2>
         <p className="imk-rev__sub">{text}</p>
-        <a className="imk-rev__badge" href={reviews.url} rel="noopener" target="_blank">
+        {badge && (<a className="imk-rev__badge" href={reviews.url} rel="noopener" target="_blank">
           <svg aria-label="Google review" className="imk-rev__g" height="20" role="img" viewBox="0 0 48 48" width="20">
             <path d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z" fill="#FFC107" />
             <path d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z" fill="#FF3D00" />
@@ -31,7 +31,7 @@ export default function ReviewsWall({ text, polish }: { text: string; polish: (h
             ))}
           </span>
           <span className="imk-rev__badge-count">{reviews.count} Google reviews</span>
-        </a>
+        </a>)}
       </div>
       <div className="imk-rev__wall" dangerouslySetInnerHTML={{ __html: polish(reviewsWall()) }} />
     </section>

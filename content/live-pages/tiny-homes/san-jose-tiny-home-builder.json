@@ -1,0 +1,343 @@
+{
+ "path": "/san-jose/tiny-home-builder/",
+ "like": "/tiny-home-builder/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Build Your Tiny Home in San Jose With a Trusted Local Builder",
+    "text": "From custom compact floor plans to final inspection, we make building a backyard tiny home simple, guided, and predictable."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/san-jose/adu-projects/"
+     }
+    }
+   },
+   "checks": [
+    "250+ Backyard Homes Completed",
+    "Streamlined San Jose & County Permitting",
+    "Fully licensed, bonded & insured in California",
+    "Upfront Fixed Pricing, Zero Hidden Fees"
+   ],
+   "chip": {
+    "text": "Custom Foundation Layouts for South Bay Lots"
+   }
+  },
+  "photoPanel": {
+   "title": {
+    "html": "A Permanent, Move-In Ready Backyard Mini Home"
+   },
+   "text": "<p>Our tiny homes are permanent, foundation-built mini-houses engineered to give you a private bedroom, full bathroom, kitchen, and living area in a smart, space-efficient footprint. They deliver independent living or Silicon Valley rental income without the cost and disruption of a major main-house remodel.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "300 to 800 sq ft of permanent, code-compliant living space"
+      },
+      "1": {
+       "html": "Built on a real foundation with full plumbing, HVAC, and insulation"
+      },
+      "2": {
+       "html": "Exempt from San Jose school and park fees under 750 sq ft"
+      },
+      "3": {
+       "html": "Custom exterior architecture and interior finishes"
+      },
+      "4": {
+       "html": "Ideal for aging parents, adult children, or monthly rental income"
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "title": {
+    "html": "Choose the Tiny Home Layout That Fits Your Lot<br/>That Fits Your Lifestyle"
+   },
+   "text": "<p>Every San Jose backyard has different setback lines and square-footage goals, which is why we offer compact models alongside full-size ADU layouts. Whether you want a 462 sq ft one-bedroom cottage or a larger multi-bedroom backyard home, we help you match the right plan to your parcel.</p>"
+  },
+  "client/steps": {
+   "head": {
+    "title": "A Simple, Guided Process From Lot Check to Move-In",
+    "text": "Building a backyard tiny home in Santa Clara County should feel organized from day one. Our in-house team manages design, structural engineering, permits, and construction under one contract."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "We inspect your rear yard setbacks, utility access, and confirm which tiny home layouts fit."
+     },
+     "1": {
+      "text": "Our drafters customize your floor plan, window placement, and exterior style for your lot."
+     },
+     "2": {
+      "text": "Licensed engineers complete foundation calculations, structural framing details, and California Title 24 energy reports."
+     },
+     "3": {
+      "text": "We submit your full plan package and manage city or county building permit reviews."
+     },
+     "4": {
+      "text": "Crews grade the build pad, trench water, sewer, and electric lines, and pour foundations."
+     },
+     "5": {
+      "text": "We frame, roof, insulate, and install custom cabinetry, flooring, fixtures, and mini-split HVAC systems."
+     },
+     "6": {
+      "text": "We pass final city inspections, walk every detail with you, and hand over keys."
+     }
+    }
+   }
+  },
+  "localBuilderCalifornia": {
+   "title": {
+    "html": "A Local Builder San Jose Families Trust"
+   },
+   "text": "<p>We have helped hundreds of California homeowners add safe, comfortable, modern backyard homes. With upfront pricing, weekly project manager updates, and turnkey permitting, IMKAT makes building a tiny home in the South Bay straightforward.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "title": "San Jose Code Specialists",
+       "description": "We design to City of San Jose and Santa Clara County zoning, fire access, and Title 24 energy standards."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Proven experience designing, permitting, and constructing compact ADUs and tiny homes across Northern California and the Bay Area."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Detailed line-item scopes with no hidden markups so you know your exact build cost before starting."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Our drafting and permitting team prepares all architectural, structural, and energy documents to keep plan check moving."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Licensed &amp; Insured Crew",
+       "description": "Fully licensed (CSLB #1094866), bonded, and insured residential builders with dedicated on-site project managers."
+      }
+     },
+     "5": {
+      "card": {
+       "title": "One-Team Accountability",
+       "description": "From initial lot feasibility to final occupancy sign-off, one coordinated team handles every step of your build."
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Turn your San Jose backyard into a fully finished tiny home, expertly built, permitted, and tailored to your household's needs."
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Compact Backyard Homes We've Built",
+    "text": "From efficient one-bedroom cottages to two-bedroom backyard suites, browse completed builds across Northern California. Every floor plan is engineered to maximize natural light, storage, and privacy on residential lots.",
+    "link": {
+     "href": "/san-jose/adu-projects/"
+    }
+   }
+  },
+  "client/split": {
+   "head": {
+    "text": "IMKAT Homes connects you with flexible lending partners so you can build your backyard tiny home with manageable monthly payments. Tap your existing South Bay equity or borrow against future post-build value."
+   },
+   "cta": {
+    "href": "/san-jose/adu-finance/"
+   },
+   "points": {
+    "$items": {
+     "0": {
+      "title": "After-Renovation Value Loans:",
+      "text": "Borrow up to 90% of your home's future value through RenoFi without refinancing."
+     },
+     "1": {
+      "title": "Home Equity Lines (HELOC):",
+      "text": "Draw funds as construction milestones finish at competitive credit union interest rates."
+     },
+     "2": {
+      "text": "Consolidate your build budget into a single mortgage when rates align."
+     },
+     "3": {
+      "title": "Rental-Income Qualification: Select lenders count projected tiny home rent toward your loan qualification.",
+      "text": "Select lenders count projected tiny home rent toward your loan qualification."
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+  },
+  "client/regions": {
+   "head": {
+    "title": "We Build Tiny Homes Across San Jose & Santa Clara County",
+    "text": "Our team designs, permits, and builds custom foundation tiny homes and compact ADUs across all 15 incorporated municipalities and unincorporated communities in Santa Clara County. Whether your parcel permits through city hall or the county, we cover your neighborhood."
+   },
+   "regions": {
+    "$items": {
+     "0": {
+      "title": "Central & East Valley Cities",
+      "cities": [
+       {
+        "name": "San Jose",
+        "href": "/cities/san-jose-adu-builder/"
+       },
+       {
+        "name": "Santa Clara",
+        "href": "/cities/santa-clara-adu-builder/"
+       },
+       {
+        "name": "Milpitas",
+        "href": "/cities/milpitas-adu-builder/"
+       },
+       {
+        "name": "Campbell",
+        "href": "/cities/campbell-adu-builder/"
+       },
+       {
+        "name": "Cupertino",
+        "href": "/cities/cupertino-adu-builder/"
+       }
+      ]
+     },
+     "1": {
+      "title": "West Valley & Foothill Towns",
+      "cities": {
+       "$items": {
+        "0": {
+         "name": "Los Gatos",
+         "href": "/cities/los-gatos-adu-builder/"
+        },
+        "1": {
+         "name": "Saratoga",
+         "href": "/cities/saratoga/"
+        },
+        "2": {
+         "name": "Monte Sereno",
+         "href": "/cities/monte-sereno-adu-builder/"
+        },
+        "3": {
+         "name": "Los Altos",
+         "href": "/cities/los-altos-adu-builder/"
+        },
+        "4": {
+         "name": "Los Altos Hills",
+         "href": "/cities/los-altos-hills-adu-builder/"
+        }
+       }
+      }
+     },
+     "2": {
+      "title": "North & South County Cities",
+      "cities": [
+       {
+        "name": "Sunnyvale",
+        "href": "/cities/sunnyvale-adu-builder/"
+       },
+       {
+        "name": "Mountain View",
+        "href": "/cities/mountain-view-adu-builder/"
+       },
+       {
+        "name": "Palo Alto",
+        "href": "/cities/palo-alto-adu-builder/"
+       },
+       {
+        "name": "Morgan Hill",
+        "href": "/cities/morgan-hill-adu-builder/"
+       },
+       {
+        "name": "Gilroy",
+        "href": "/cities/gilroy-adu-builder/"
+       }
+      ]
+     },
+     "3": {
+      "title": "Unincorporated Santa Clara County",
+      "cities": [
+       {
+        "name": "Alum Rock",
+        "href": "/cities/alum-rock-adu-builder/"
+       },
+       {
+        "name": "Burbank",
+        "href": "/cities/burbank-adu-builder/"
+       },
+       {
+        "name": "East Foothills",
+        "href": "/cities/east-foothills-adu-builder/"
+       },
+       {
+        "name": "Fruitdale",
+        "href": "/cities/fruitdale-adu-builder/"
+       },
+       {
+        "name": "Lexington Hills",
+        "href": "/cities/lexington-hills-adu-builder/"
+       },
+       {
+        "name": "San Martin",
+        "href": "/cities/san-martin-adu-builder/"
+       },
+       {
+        "name": "Stanford",
+        "href": "/cities/stanford-adu-builder/"
+       }
+      ]
+     }
+    }
+   },
+   "note": {
+    "text": "If you don't see your neighborhood listed, just ask. We likely build in your area too.",
+    "link": {
+     "href": "/san-jose/contact-us/"
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Let's Build Your San Jose Tiny Home Together"
+   },
+   "text": "<p>You have explored the layouts, so now let’s bring your backyard vision to life. IMKAT Homes designs and builds code-approved tiny homes across Santa Clara County.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible equity &amp; after-renovation financing available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Let's Build Your San Jose Tiny Home Together"
+   },
+   "text2": "<p>You have explored the layouts, so now let’s bring your backyard vision to life. IMKAT Homes designs and builds code-approved tiny homes across Santa Clara County.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible equity &amp; after-renovation financing available"
+      }
+     }
+    }
+   }
+  }
+ }
+}

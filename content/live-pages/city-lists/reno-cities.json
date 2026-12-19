@@ -1,11 +1,6 @@
 {
  "path": "/reno/cities/",
- "root": {
-  "id": "29183",
-  "postType": "elementor_library",
-  "type": "archive",
-  "cls": "elementor elementor-29183 elementor-location-archive"
- },
+ "like": "/cities/",
  "order": [
   "centeredHero",
   "cityCards",
@@ -15,78 +10,59 @@
   "estimateBanner"
  ],
  "classes": {
-  "104ac44": "elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-text-editor"
+  "73c0d5f3": "elementor-widget elementor-widget-text-editor"
  },
  "sections": {
   "centeredHero": {
-   "eyebrow": "<p>statewide since 2017</p>",
    "title": {
-    "tag": "h1",
     "html": "ADU Builder Serving Reno and Northern Nevada"
    },
    "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">We design and build high-quality ADUs across Reno, Sparks and Washoe County with a streamlined, end-to-end process covering plans, permits, engineering and construction.</p>",
    "text2": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">We design and build high-quality ADUs across Reno, Sparks and Washoe County with a streamlined, end-to-end process covering plans, permits, engineering and construction.</p>",
    "list": {
-    "inline": true,
-    "items": [
-     {
-      "icon": "@icon/3b275ae0",
-      "html": "30+ years of combined experience"
-     },
-     {
-      "icon": "@icon/3b275ae0",
-      "html": "California license #1094866"
-     },
-     {
-      "icon": "@icon/3b275ae0",
-      "html": "250+ ADUs designed and built"
+    "items": {
+     "$items": {
+      "1": {
+       "html": "California license #1094866"
+      }
      }
-    ]
-   },
-   "button": {
-    "icon": "@icon/01b46b82",
-    "label": "Get a Free Consultation"
+    }
    },
    "photo": {
     "photo": {
-     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
-     "alt": "Icons Frame",
-     "width": 104,
-     "height": 32,
-     "className": "attachment-large size-large wp-image-7732"
+     "fetchpriority": null
     }
    },
    "list2": {
-    "inline": true,
-    "items": [
-     {
-      "icon": "@icon/94e9b3a5",
-      "html": "4.9 Google"
-     },
-     {
-      "html": "68 Reviews"
-     },
-     {
-      "html": "Trusted by 250+ homeowners"
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
      }
-    ]
+    }
    },
    "title2": {
-    "tag": "h2",
     "html": "ADU Builders Across Northern Nevada"
    },
-   "text3": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">We design and build high-quality ADUs across Reno, Sparks and Washoe County with a streamlined, end-to-end process covering plans, permits, engineering and construction.</p>",
+   "text4": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">We design and build high-quality ADUs across Reno, Sparks and Washoe County with a streamlined, end-to-end process covering plans, permits, engineering and construction.</p>",
    "list3": {
-    "inline": true,
-    "items": [
-     {
-      "icon": "@icon/94e9b3a5",
-      "html": "4.9 Google"
-     },
-     {
-      "html": "68 Reviews"
+    "items": {
+     "$items": {
+      "1": {
+       "html": "California license #1094866"
+      }
      }
-    ]
+    }
+   },
+   "list4": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
    }
   },
   "cityCards": {
@@ -499,136 +475,49 @@
    }
   },
   "reasons": {
-   "eyebrow": "<p>Why imkat</p>",
    "title": {
-    "tag": "h2",
     "html": "Why Northern Nevada Homeowners Build With IMKAT"
    },
    "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">We are custom ADU builders, rated 4.9 on Google, with transparent fixed pricing and $5,000 off this quarter. No vague allowances, no surprise change orders.</p>",
-   "items": [
-    {
-     "photo": {
-      "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150633/cities-why-1-1.webp",
-       "alt": "",
-       "width": 209,
-       "height": 220,
-       "className": "attachment-full size-full wp-image-29175"
-      }
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Experienced Builders"
+      },
+      "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">California license #1094866. We assess your lot, utility access and goals, then give you a clear project roadmap.</p>"
      },
-     "title": {
-      "tag": "h3",
-      "html": "Experienced Builders"
+     "1": {
+      "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Sixty-eight verified reviews from homeowners we have built with.</p>"
      },
-     "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">California license #1094866. We assess your lot, utility access and goals, then give you a clear project roadmap.</p>"
-    },
-    {
-     "photo": {
-      "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150633/cities-why-2-1.webp",
-       "alt": "",
-       "width": 209,
-       "height": 220,
-       "className": "attachment-full size-full wp-image-29176"
-      }
+     "2": {
+      "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Fixed-price contracts with city permit and impact fees itemized, not buried. No surprise change orders.</p>"
      },
-     "title": {
-      "tag": "h3",
-      "html": "4.9 on Google"
-     },
-     "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Sixty-eight verified reviews from homeowners we have built with.</p>"
-    },
-    {
-     "photo": {
-      "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150634/cities-why-3-1.webp",
-       "alt": "",
-       "width": 209,
-       "height": 220,
-       "className": "attachment-full size-full wp-image-29177"
-      }
-     },
-     "title": {
-      "tag": "h3",
-      "html": "Transparent Pricing"
-     },
-     "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Fixed-price contracts with city permit and impact fees itemized, not buried. No surprise change orders.</p>"
-    },
-    {
-     "photo": {
-      "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150634/cities-why-4-1.webp",
-       "alt": "",
-       "width": 209,
-       "height": 220,
-       "className": "attachment-full size-full wp-image-29178"
-      }
-     },
-     "title": {
-      "tag": "h3",
-      "html": "$5,000 Off Offer"
-     },
-     "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Sign this quarter and take $5,000 off your ADU, applied at contract.</p>"
+     "3": {
+      "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Sign this quarter and take $5,000 off your ADU, applied at contract.</p>"
+     }
     }
-   ]
+   }
   },
   "oneTeam": {
-   "items": [
-    {
-     "photo": {
-      "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1.webp",
-       "alt": "",
-       "width": 1200,
-       "height": 800,
-       "className": "attachment-full size-full wp-image-29179",
-       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-768x512.webp 768w",
-       "sizes": "(max-width: 1200px) 100vw, 1200px"
-      }
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Design, Permits &amp; Construction: One Team"
+      },
+      "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">One company handling every stage from concept to keys. No juggling separate designers, engineers and general contractors: one coordinated team, one point of contact, one accountable timeline.</p>"
      },
-     "photo2": {
-      "svg": "@icon/e9736252"
-     },
-     "title": {
-      "tag": "h3",
-      "html": "Design, Permits &amp; Construction: One Team"
-     },
-     "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">One company handling every stage from concept to keys. No juggling separate designers, engineers and general contractors: one coordinated team, one point of contact, one accountable timeline.</p>"
-    },
-    {
-     "photo": {
-      "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1.webp",
-       "alt": "",
-       "width": 1200,
-       "height": 800,
-       "className": "attachment-full size-full wp-image-29181",
-       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-768x512.webp 768w",
-       "sizes": "(max-width: 1200px) 100vw, 1200px"
-      }
-     },
-     "photo2": {
-      "svg": "@icon/a22211ba"
-     },
-     "title": {
-      "tag": "h3",
-      "html": "Local Permit &amp; Code Experts"
-     },
-     "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Reno, Sparks and Washoe County each set their own ADU rules, and Reno’s ordinance is barely a year old. We know which standards apply to your address, what the plan-check desk will ask for, and how to submit a package that does not come back.</p>"
+     "1": {
+      "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Reno, Sparks and Washoe County each set their own ADU rules, and Reno’s ordinance is barely a year old. We know which standards apply to your address, what the plan-check desk will ask for, and how to submit a package that does not come back.</p>"
+     }
     }
-   ]
+   }
   },
   "estimateBanner": {
-   "eyebrow": "<p>Free Feasibility Review</p>",
-   "title": {
-    "tag": "h2",
-    "html": "Get Your Free ADU Estimate Today"
-   },
-   "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Free, no-obligation quote, usually back to you within 24 hours. Tell us your address and we will tell you which jurisdiction you fall under, what size you can build, and what it will cost, honestly and clearly, before you sign anything.</p>",
-   "button": {
-    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
-    "label": "Get a Free Estimate"
-   }
-  }
+   "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Free, no-obligation quote, usually back to you within 24 hours. Tell us your address and we will tell you which jurisdiction you fall under, what size you can build, and what it will cost, honestly and clearly, before you sign anything.</p>"
+  },
+  "client/coverage": null,
+  "client/cityAreas": null
  }
 }

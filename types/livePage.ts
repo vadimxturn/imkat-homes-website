@@ -6,7 +6,7 @@ export interface LivePage {
   path: PagePath;
   family: string;
   /** The Elementor root: its template's number, and the classes of the page */
-  root: { id: string; postType: string; type: string; cls: string };
+  root: { id: string; postType: string; type: string; cls: string; /** Set on the client's own designs */ custom?: string };
   /** The page's own styles (a hero photo) */
   style?: string;
   /** The sections, in page order */

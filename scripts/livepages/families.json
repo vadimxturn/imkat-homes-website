@@ -155,7 +155,10 @@
  "thanks": {
   "about": "thank-you pages",
   "pages": [
-   "brochure-thank-you"
+   "brochure-thank-you",
+   "thank-you",
+   "finance-thank-you",
+   "event-thank-you"
   ]
  },
  "events-list": {
@@ -182,16 +185,54 @@
    "imkat-meta-landing-page"
   ]
  },
- "office-homes": {
-  "about": "the home pages of the offices and Reno",
+ "home": {
+  "about": "the home pages of the main site and Reno",
   "pages": [
    {
-    "reno": "",
-    "walnut-creek": "",
-    "san-jose": "",
-    "sacramento": "",
-    "bay-area": ""
+    "": "",
+    "reno": ""
    }
+  ]
+ },
+ "contact": {
+  "about": "the contact pages",
+  "pages": [
+   "contact-us"
+  ]
+ },
+ "blog": {
+  "about": "the blog lists",
+  "pages": [
+   "blog"
+  ]
+ },
+ "cities-by-region": {
+  "about": "the Bay Area builder page and the old city lists",
+  "pages": [
+   "adu-builder-bay-area",
+   {
+    "reno": "city"
+   },
+   {
+    "reno": "what-is-a-casita"
+   }
+  ]
+ },
+ "landings": {
+  "about": "the ad landing pages",
+  "pages": [
+   "general-landing",
+   "bay-general-landing",
+   "walnut-creek-general-landing",
+   "san-jose-general-landing",
+   "investment-landing",
+   "seminar-landing-page",
+   "landing-new",
+   "google-ads-lp-bay-area",
+   "adu-sacramento-landing-page-2",
+   "adu-builder-sacramento-google",
+   "bay-area-fb",
+   "solar-promo"
   ]
  }
 }

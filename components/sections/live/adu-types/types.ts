@@ -1,5 +1,5 @@
 // What each section holds (attached, detached and pool house ADUs). Written by scripts/live-pages.py.
-import type { ButtonData, HeadingData, Html, IconData, IconListData, ImageData, ModelsData } from '@/types/cityPageWidgets';
+import type { ButtonData, HeadingData, Html, IconData, IconListData, ImageData } from '@/types/cityPageWidgets';
 
 export interface FeaturesData {
   eyebrow: Html;
@@ -22,32 +22,6 @@ export interface FeaturesData {
   }[];
 }
 
-export interface StepCardsData {
-  eyebrow: Html;
-  title: HeadingData;
-  text: Html;
-  items: {
-    photo: ImageData;
-    title: HeadingData;
-    text: Html;
-  }[];
-  items2: {
-    photo: ImageData;
-    title: HeadingData;
-    text: Html;
-  }[];
-  items3?: {
-    photo: ImageData;
-    title: HeadingData;
-    text: Html;
-  }[];
-  items4?: {
-    photo: ImageData;
-    title: HeadingData;
-    text: Html;
-  }[];
-}
-
 export interface PoolHouseUsesData {
   html: Html;
   title: HeadingData;
@@ -61,6 +35,25 @@ export interface PoolHouseUsesData {
     text: Html;
     icon: IconData;
   }[];
+}
+
+export interface UseCasesData {
+  eyebrow: Html;
+  text?: Html;
+  title: HeadingData;
+  text2: Html;
+  items: {
+    title: HeadingData;
+    text: Html;
+  }[];
+  title2: HeadingData;
+  text3: Html;
+  photo?: ImageData;
+  title3: HeadingData;
+  text4: Html;
+  title4?: HeadingData;
+  text5?: Html;
+  title5?: HeadingData;
 }
 
 export interface HeroData {
@@ -83,30 +76,4 @@ export interface HeroData {
   photo4?: ImageData;
   list6?: IconListData;
   list7?: IconListData;
-}
-
-export interface UseCasesData {
-  eyebrow: Html;
-  text?: Html;
-  title: HeadingData;
-  text2: Html;
-  items: {
-    title: HeadingData;
-    text: Html;
-  }[];
-  title2: HeadingData;
-  text3: Html;
-  photo?: ImageData;
-  title3: HeadingData;
-  text4: Html;
-  title4?: HeadingData;
-  text5?: Html;
-  title5?: HeadingData;
-}
-
-export interface ModelTabsData {
-  eyebrow: Html;
-  title: HeadingData;
-  text: Html;
-  models: ModelsData;
 }

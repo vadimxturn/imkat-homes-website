@@ -1,0 +1,778 @@
+{
+ "path": "/adu-retirement/",
+ "root": {
+  "id": "3927",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-3927 imk-svc",
+  "custom": "1"
+ },
+ "order": [
+  "client/svcHero",
+  "client/photoGrid",
+  "client/split",
+  "client/modelRow",
+  "client/stats",
+  "reviewsWall",
+  "client/care",
+  "client/split-2",
+  "client/compare",
+  "client/projectRow",
+  "faq",
+  "client/svcCta"
+ ],
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "id": "rt-title",
+    "eyebrow": "Aging Gracefully, Living Freely",
+    "title": "ADU Retirement Living Designed for Aging in Place",
+    "text": "ADUs make it easy to keep loved ones nearby, with privacy, comfort and independence built into every design."
+   },
+   "ctas": [
+    {
+     "label": "Start Building Your ADU",
+     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+    },
+    {
+     "label": "View Our Models",
+     "href": "/adu-models/"
+    }
+   ],
+   "checks": [
+    "Stay close to family, live independently",
+    "Designed for comfort, safety and accessibility",
+    "Built by IMKAT Homes, trusted ADU experts",
+    "Supported by Right at Home for in-home care"
+   ],
+   "video": {
+    "youtube": "caTtTXsN0tY",
+    "poster": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075725/Rectangle-2361.webp",
+     "alt": "Senior woman at home in her kitchen",
+     "className": "imk-svc-video__poster",
+     "fetchpriority": "high"
+    }
+   }
+  },
+  "client/photoGrid": {
+   "head": {
+    "id": "rt-why",
+    "eyebrow": "Freedom, Family and Financial Peace",
+    "title": "Live Independently. Stay Connected.",
+    "text": "An ADU gives you your own home, steps from the people you love."
+   },
+   "cards": [
+    {
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075725/Scroll-01.webp",
+      "alt": "Grandparents with their grandchildren",
+      "className": "imk-svc-grid__img",
+      "loading": "lazy"
+     },
+     "title": "Stay close to loved ones",
+     "text": "Keep family nearby while maintaining your own space and privacy."
+    },
+    {
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075725/Scroll-02.webp",
+      "alt": "ADU with a rising home value chart",
+      "className": "imk-svc-grid__img",
+      "loading": "lazy"
+     },
+     "title": "Turn property into potential",
+     "text": "Build an asset that increases home value and offers rental opportunities."
+    },
+    {
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075724/Scroll-03.webp",
+      "alt": "Retired couple dancing at home",
+      "className": "imk-svc-grid__img",
+      "loading": "lazy"
+     },
+     "title": "Save more, stress less",
+     "text": "Lower maintenance, reduced costs and no expensive retirement facility fees."
+    }
+   ]
+  },
+  "client/split": {
+   "head": {
+    "id": "rt-senior",
+    "eyebrow": "Why an ADU",
+    "title": "Senior-Friendly ADUs Designed for Peace of Mind",
+    "text": "From single-level layouts to energy-efficient design and easy mobility access, each IMKAT home supports independent living without sacrificing comfort or style."
+   },
+   "tone": "cream",
+   "cta": {
+    "label": "Find Your Perfect Fit",
+    "href": "/adu-models/"
+   },
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075723/DJI_0327-7-scaled.webp",
+    "alt": "Caregiver walking with a senior in a wheelchair outside an ADU",
+    "loading": "lazy"
+   },
+   "benefits": [
+    {
+     "title": "Single-level layouts",
+     "text": "No stairs, no barriers, just seamless movement."
+    },
+    {
+     "title": "Bright, open interiors",
+     "text": "Plenty of natural light and space to breathe."
+    },
+    {
+     "title": "Wide doorways & accessible bathrooms",
+     "text": "Comfort that fits your needs today and later."
+    },
+    {
+     "title": "Energy-efficient features",
+     "text": "Lower bills, better living."
+    }
+   ]
+  },
+  "client/modelRow": {
+   "head": {
+    "id": "rt-models",
+    "eyebrow": "Choose Your Perfect Space",
+    "title": "Find the ADU That Fits Your Next Chapter",
+    "text": "Thoughtfully designed ADUs made for comfort, safety and ease, each one crafted to fit your lifestyle and future needs.",
+    "link": {
+     "label": "See All Models",
+     "href": "/adu-models/"
+    }
+   },
+   "models": {
+    "cards": [
+     {
+      "href": "/models/model-a1/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-1024x683.webp",
+       "alt": "model A1",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp 1536w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp",
+       "alt": "Model image",
+       "className": "hover-image",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Model A1",
+      "location": "Sacramento CA",
+      "facts": [
+       "462 sq",
+       "1 Bedroom",
+       "1 Bathroom"
+      ]
+     },
+     {
+      "href": "/models/model-a2-494-sqft-adu-1br-1ba/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1-1024x683.webp",
+       "alt": "MODEL A2",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp 1536w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp",
+       "alt": "Model image",
+       "className": "hover-image",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Model A2",
+      "location": "Sacramento CA",
+      "facts": [
+       "494 sq",
+       "1 Bedroom",
+       "1 Bathroom"
+      ]
+     },
+     {
+      "href": "/models/model-a3/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-1024x683.webp",
+       "alt": "",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3.webp 1536w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074617/MODEL-A3-1-1.webp",
+       "alt": "Model image",
+       "className": "hover-image",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Model A3",
+      "location": "Sacramento CA",
+      "facts": [
+       "600 sq",
+       "1 Bedroom",
+       "1 Bathroom"
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/4fbfa2ff",
+     "location": "@icon/2853823d",
+     "facts": [
+      "@icon/2676a8c6",
+      "@icon/c4f7250d",
+      "@icon/3812b367"
+     ]
+    }
+   }
+  },
+  "client/stats": {
+   "head": {
+    "id": "rt-stats",
+    "eyebrow": "The Smarter Way to Retire",
+    "title": "Affordable Today. Valuable for Years.",
+    "text": "ADUs help you build long-term value, save more each month and live life on your terms."
+   },
+   "tone": "dark",
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062306/DSC00868-Edit.png",
+    "alt": "Two-story IMKAT ADU",
+    "className": "imk-svc-statwrap__img",
+    "loading": "lazy"
+   },
+   "stats": [
+    {
+     "value": "3x",
+     "label": "More affordable than assisted living"
+    },
+    {
+     "value": "30%",
+     "label": "Increase in home equity"
+    },
+    {
+     "value": "50%",
+     "label": "Lower monthly expenses"
+    },
+    {
+     "value": "1 in 5",
+     "label": "New homes in California is now an ADU"
+    }
+   ]
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "client/care": {
+   "head": {
+    "id": "rt-care",
+    "eyebrow": "Assisted Care",
+    "title": "Care Meets Comfort, in Partnership with Right at Home",
+    "text": "We’ve partnered with Right at Home, a trusted national leader in senior home care, to make independent living safer and more comfortable.",
+    "link": {
+     "label": "About Right at Home",
+     "href": "https://www.rightathome.net/sacramento-davis",
+     "newTab": true
+    }
+   },
+   "tone": "cream",
+   "cards": [
+    {
+     "kind": "offer",
+     "tag": "Limited-Time Offer",
+     "title": "3 Months of Assisted Living, Free",
+     "text": "Get three months of complimentary assisted living services when you move into your IMKAT ADU.",
+     "link": {
+      "label": "Claim the Offer",
+      "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+     },
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05081043/Group-8.svg",
+      "alt": "",
+      "loading": "lazy"
+     }
+    },
+    {
+     "kind": "meals",
+     "tag": "In-home care",
+     "title": "Nutritious meals delivered",
+     "text": "Healthy meals brought to your door, so eating well stays easy.",
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062301/AdobeStock_192647838-1.png",
+      "alt": "Healthy meal",
+      "loading": "lazy"
+     }
+    },
+    {
+     "kind": "bath",
+     "title": "Safe bathing assistance",
+     "text": "Personalized help for safety, comfort and dignity every day.",
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075723/BG-6.webp",
+      "alt": "Accessible ADU bathroom",
+      "loading": "lazy"
+     }
+    },
+    {
+     "kind": "meds",
+     "title": "Medication reminders",
+     "text": "Daily reminders and wellness tracking for senior health.",
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062252/pngimg.com-pills_PNG16511-e1739548350114-1.png",
+      "alt": "Daily medication",
+      "loading": "lazy"
+     }
+    },
+    {
+     "kind": "home",
+     "title": "Powered by Right at Home",
+     "text": "Trusted in-home care for peace of mind for you and your family.",
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062258/Gif.png",
+      "alt": "IMKAT ADU exterior",
+      "loading": "lazy"
+     }
+    },
+    {
+     "kind": "fin",
+     "tag": "With RenoFi",
+     "title": "Flexible ADU financing",
+     "text": "Affordable financing so seniors can build safe, accessible homes faster.",
+     "link": {
+      "label": "Explore financing →",
+      "href": "/adu-finance/"
+     },
+     "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075723/BG-7.webp",
+      "alt": "Phone showing ADU payments",
+      "loading": "lazy"
+     }
+    }
+   ]
+  },
+  "client/split-2": {
+   "head": {
+    "id": "rt-fin",
+    "eyebrow": "ADU Financing",
+    "title": "Flexible Financing to Build Your Retirement ADU",
+    "text": "Through our partnership with RenoFi, California homeowners can access low-interest ADU loans and home-equity financing, with expert guidance from start to finish."
+   },
+   "cta": {
+    "label": "Check Financing Eligibility",
+    "href": "/adu-finance/"
+   },
+   "phone": {
+    "src": "/wp/img/adu-financing-phone.webp",
+    "alt": "Phone showing completed and upcoming ADU payments",
+    "width": 887,
+    "height": 1774,
+    "className": "imk-fin__phone",
+    "srcset": "/wp/img/adu-financing-phone-sm.webp 444w, /wp/img/adu-financing-phone.webp 887w",
+    "sizes": "(max-width: 900px) 60vw, 360px",
+    "loading": "lazy"
+   },
+   "points": [
+    {
+     "icon": "@icon/53b0fd20",
+     "title": "Up to 90% financing",
+     "text": "Build without draining your savings"
+    },
+    {
+     "icon": "@icon/a46d7ae0",
+     "title": "Fast approvals",
+     "text": "Pre-qualified in days, not weeks"
+    },
+    {
+     "icon": "@icon/1c0b9750",
+     "title": "Low-interest ADU loans",
+     "text": "Designed for retirees and CA homeowners"
+    },
+    {
+     "icon": "@icon/ca736511",
+     "title": "Expert guidance",
+     "text": "Help from application to move-in"
+    }
+   ]
+  },
+  "client/compare": {
+   "head": {
+    "id": "rt-compare",
+    "eyebrow": "Comparison",
+    "title": "ADU vs. Traditional Retirement Living",
+    "text": "The real costs, comfort and long-term benefits of building an ADU compared with a retirement home, a 55+ community or assisted living."
+   },
+   "tone": "cream",
+   "label": "ADU compared with retirement options",
+   "columns": [
+    "Feature",
+    "Retirement home",
+    "55+ community",
+    "Assisted living",
+    "IMKAT ADU"
+   ],
+   "rows": [
+    [
+     "Cost",
+     "$4,500–$10,000/month",
+     "HOA fees, moving & maintenance costs",
+     "$5,500–$8,000/month",
+     "One-time investment or flexible financing"
+    ],
+    [
+     "Independence",
+     "Limited personal space & daily schedules",
+     "Staff-managed routines",
+     "Partial independence with rules",
+     "Full privacy, freedom & control"
+    ],
+    [
+     "Proximity to family",
+     "Often far from loved ones",
+     "May require relocating away",
+     "Limited visiting hours",
+     "Close to family, with your own space"
+    ],
+    [
+     "Customization",
+     "Standard layouts, no personalization",
+     "Limited modification options",
+     "Some accessibility, shared amenities",
+     "Custom-built for accessibility & future needs"
+    ],
+    [
+     "Long-term value",
+     "No ownership, no equity",
+     "Ownership, but HOA restrictions",
+     "No ownership, recurring costs",
+     "Adds property value & rental income"
+    ],
+    [
+     "Maintenance costs",
+     "High monthly fees",
+     "HOA & upkeep costs",
+     "Included, but expensive",
+     "Low cost, new construction with warranties"
+    ],
+    [
+     "Assisted care",
+     "Extra monthly charges",
+     "Not included",
+     "Included, but limited",
+     "3 months of free in-home care via Right at Home"
+    ],
+    [
+     "Privacy & safety",
+     "Shared rooms, staff supervision",
+     "Community oversight",
+     "Shared facilities",
+     "Private, safe, age-friendly design"
+    ],
+    [
+     "Investment return",
+     "None, recurring expense",
+     "Minimal appreciation",
+     "None",
+     "Appreciates over time, adds resale value"
+    ],
+    [
+     "Lifestyle & comfort",
+     "Institutional environment",
+     "Restricted community lifestyle",
+     "Structured care routines",
+     "Personalized comfort, familiar surroundings"
+    ]
+   ]
+  },
+  "client/projectRow": {
+   "head": {
+    "id": "rt-projects",
+    "eyebrow": "Our Work",
+    "title": "Recently Completed ADUs Designed for Independent Living",
+    "text": "A few of our recently built ADUs across California, designed for comfort, accessibility and independence.",
+    "link": {
+     "label": "See All Projects",
+     "href": "/adu-projects/"
+    }
+   },
+   "projects": {
+    "cards": [
+     {
+      "href": "/project/spanish-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Spanish ADU",
+      "location": "Sacramento CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "684"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/davis-adu-project/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Davis ADU",
+      "location": "Davis CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/749-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "749 SQFT ADU",
+      "location": "Pleasant Hill CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "749"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "phone": {
+     "initialCount": "3",
+     "page": "1",
+     "perPage": "6",
+     "total": "57",
+     "listId": "projects-mobile-grid-list",
+     "buttonId": "load-more-mg-btn",
+     "button": "Load more",
+     "cards": [
+      {
+       "href": "/project/attached-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "alt": "",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Attached ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "600",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/736-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "736 SQFT ADU",
+       "location": "Rocklin",
+       "facts": [
+        "736",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/burnett-duplex-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Burnett Duplex ADU",
+       "location": "Sacramento",
+       "facts": [
+        "1,150",
+        "2",
+        "2"
+       ]
+      }
+     ],
+     "icons": {
+      "arrow": "@icon/37b39f22",
+      "arrowLabel": "View project",
+      "location": "@icon/c6da0902",
+      "facts": [
+       "@icon/1e72c4fb",
+       "@icon/6d40bc83",
+       "@icon/dbb64322"
+      ]
+     }
+    }
+   },
+   "boxed": true
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "Can I live in the ADU and rent out my main home for income?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-0a9dce0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"0a9dce0\" data-widget_type=\"text-editor.default\"> <p data-end=\"605\" data-start=\"383\">Yes. Many retirees choose to live in the ADU and rent the primary residence to generate monthly income that helps cover living expenses or adu-retirement costs.</p><p data-end=\"835\" data-start=\"607\"> </p> </div>"
+    },
+    {
+     "question": "Is an ADU cheaper than assisted living or adu-retirement communities?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ad73f7a elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ad73f7a\" data-widget_type=\"text-editor.default\"> <div class=\"flex flex-col text-sm pb-25\"><article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-6\" data-turn=\"assistant\" data-turn-id=\"request-WEB:a50157bd-4d33-4efb-9554-f08b1b565ab0-2\" dir=\"auto\" tabindex=\"-1\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"88be9234-efd8-4b5e-8742-ad42ac80dc15\" data-message-model-slug=\"gpt-5-2\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[1px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark markdown-new-styling\"><p data-end=\"445\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"81\">In many cases, yes. Assisted living facilities often come with high monthly fees that add up quickly. An ADU is a one time investment that provides long term housing without ongoing facility costs. It is similar to renting versus owning a home. Instead of paying monthly fees with no return, you are investing in your own property and keeping the equity over time.</p></div></div></div></div><div class=\"z-0 flex min-h-[46px] justify-start\"> </div></div></div></article></div> </div>"
+    },
+    {
+     "question": "Do you provide assisted living services?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-2e728ed elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2e728ed\" data-widget_type=\"text-editor.default\"> <div class=\"flex flex-col text-sm pb-25\"><article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-10\" data-turn=\"assistant\" data-turn-id=\"request-WEB:a50157bd-4d33-4efb-9554-f08b1b565ab0-4\" dir=\"auto\" tabindex=\"-1\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"6ffe63cf-4bbf-4f05-bca0-ee807d6a2421\" data-message-model-slug=\"gpt-5-2\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[1px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark markdown-new-styling\"><p data-end=\"462\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"81\">Yes. While we do not directly provide assisted living, we have partnered with <strong data-end=\"247\" data-start=\"206\"><span class=\"hover:entity-accent entity-underline inline cursor-pointer align-baseline\"><span class=\"whitespace-normal\">Right at Home</span></span></strong> to help homeowners access professional in home care services. This allows you to live independently in your ADU while still receiving the personal care, medical support, or daily assistance you may need as you age.</p></div></div></div></div><div class=\"z-0 flex min-h-[46px] justify-start\"> </div></div></div></article></div> </div>"
+    },
+    {
+     "question": "Can my parents live in an ADU on my property?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f7ba486 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f7ba486\" data-widget_type=\"text-editor.default\"> <p data-end=\"623\" data-start=\"394\">Yes. ADUs are commonly used for parents or aging family members who want privacy while staying close to loved ones. This setup is often referred to as multi generational living.</p><p data-end=\"874\" data-start=\"625\"> </p> </div>"
+    },
+    {
+     "question": "What happens to the ADU after my parents no longer need it?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d50236c elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d50236c\" data-widget_type=\"text-editor.default\"> <p data-end=\"2336\" data-start=\"2071\">The ADU can be repurposed as a rental unit, guest house, home office, or housing for caregivers or other family members. This flexibility makes it a long term asset rather than a single use solution.</p> </div>"
+    }
+   ]
+  },
+  "client/svcCta": {
+   "head": {
+    "id": "rt-cta",
+    "title": "Secure Your Future with an IMKAT Retirement ADU"
+   },
+   "checks": [
+    "Private, accessible living near loved ones",
+    "Custom-built for aging comfort and safety",
+    "Supported by trusted Right at Home caregivers",
+    "Designed and built locally by IMKAT Homes"
+   ],
+   "ctas": [
+    {
+     "label": "Start Building Your ADU",
+     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+    },
+    {
+     "label": "(916) 702-7802",
+     "href": "tel:+19167027802"
+    }
+   ],
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062243/Group-39892-1.png",
+    "alt": "Happy retired couple",
+    "className": "imk-svc-cta__img",
+    "loading": "lazy"
+   }
+  }
+ }
+}

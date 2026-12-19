@@ -1,0 +1,58 @@
+{
+ "path": "/walnut-creek/cities/",
+ "like": "/cities/",
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "<p>Serving Contra Costa and the East Bay</p>",
+   "title": {
+    "html": "ADU Builder Serving Walnut Creek and the East Bay"
+   },
+   "text": "<p>We design and build ADUs for homeowners in Walnut Creek and neighboring communities, with one process that covers plans, permits, engineering, and construction. <b></b><b></b></p>",
+   "text2": "<p>We design and build ADUs for homeowners in Walnut Creek and neighboring communities, with one process that covers plans, permits, engineering, and construction. <span class=\"city-title\">San Jose</span></p>",
+   "title2": {
+    "html": "ADU Builders in Walnut Creek and Nearby East Bay Cities"
+   },
+   "text4": "<p>We design and build ADUs for homeowners in Walnut Creek and neighboring communities, with one process that covers plans, permits, engineering, and construction. <b></b><b></b></p>"
+  },
+  "reasons": {
+   "title": {
+    "html": "Why East Bay Homeowners Build With IMKAT"
+   },
+   "text": "<p>We are a custom ADU builder, licensed and rated 4.9 on Google, with clear fixed-price proposals and no vague allowances <b></b><b></b></p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We review your lot, utility access, and goals to create a clear project roadmap.</p>"
+     },
+     "1": {
+      "text": "<p>Verified Google reviews from homeowners we have built with.</p>"
+     },
+     "2": {
+      "text": "<p>Fixed-price contracts that spell out what is included, so there are fewer surprises along the way.</p>"
+     },
+     "3": {
+      "text": "<p>Ask about our current promotion. Terms and eligibility apply and are confirmed at contract.</p>"
+     }
+    }
+   }
+  },
+  "oneTeam": {
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We handle each stage from concept to completion, so you are not juggling separate designers, engineers, and contractors. One coordinated team, one point of contact, one clear timeline. <b></b></p>"
+     },
+     "1": {
+      "text": "<p>City-specific code knowledge and Title 24 energy compliance help us prepare plans that fit each jurisdiction’s requirements <b></b><b></b></p>"
+     }
+    }
+   }
+  },
+  "estimateBanner": {
+   "title": {
+    "html": "Get Your Free ADU Estimate"
+   },
+   "text": "<p>Request a free, no-obligation quote. We aim to get back to you within one business day. We will price your project clearly before you sign anything. <b></b></p>"
+  }
+ }
+}
