@@ -2,8 +2,8 @@
 // (types/event.ts) for components/templates/EventTemplate.tsx:
 //   content/event-pages/<site>/<slug>.json   the event: title, date, times, place, map, text, photo (edited in the CMS)
 //   content/event-layout/pages.json          the rest of its page: post id, photo sizes, second text, host, form titles
-//   content/event-layout/shared.json         what all events show: form, benefits, reviews, packages, projects,
-//                                            questions; "reno" holds only what differs from "main"
+//   content/event-layout/shared.json         what all events show: form, benefits, packages, projects; "reno"
+//                                            holds only what differs from "main" (questions: content/faq/)
 // scripts/extract-event-pages.mjs writes the first two from the pages copied from live. An event that is not in
 // pages.json yet is drawn from its copy (lib/content.js).
 import fs from 'node:fs';
@@ -19,7 +19,7 @@ import type { Form } from '@/types/form';
 
 const DIR = path.join(process.cwd(), 'content', 'event-pages');
 const LAYOUT = 'content/event-layout/pages.json';
-const SECTIONS: (keyof EventShared)[] = ['details', 'benefits', 'reviews', 'packages', 'projects', 'faq'];
+const SECTIONS: (keyof EventShared)[] = ['details', 'benefits', 'packages', 'projects'];
 const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function sharedOf(site: SiteId): EventShared {

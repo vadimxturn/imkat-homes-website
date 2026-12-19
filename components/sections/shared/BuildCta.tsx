@@ -1,7 +1,8 @@
 // "Let's Build Your Dream ADU Together": the same box on posts and project pages, drawn twice (wide and phone
 // layouts). Only the Elementor ids differ per page type; the page CSS styles each by id.
-import { Container, Heading, Widget } from '@/components/elementor/Elementor';
+import { ButtonLink, Container, Heading, IconListItem, Widget } from '@/components/elementor/Elementor';
 import { CHECK_CIRCLE, DOLLAR_BAG } from '@/components/elementor/icons';
+import { lockup } from '@/lib/data/lockup';
 import type { BuildCtaFields } from '@/types/templates';
 
 interface LayoutIds {
@@ -26,8 +27,6 @@ export interface BuildCtaIds {
 interface Props {
   ids: BuildCtaIds;
   fields: BuildCtaFields;
-  /** The drawing at the top of each layout (captured: an inline picture) */
-  drawing: { wide: string; phone: string };
   t: (text: string) => string;
   href: (href: string) => string;
 }
@@ -35,12 +34,12 @@ interface Props {
 const CLASSIC = '{"background_background":"classic"}';
 const LIST = ['elementor-align-start', 'elementor-icon-list--layout-traditional', 'elementor-list-item-link-full_width'];
 
-function Layout({ which, ids, fields, drawing, t, href }: Props & { which: 'wide' | 'phone' }) {
+function Layout({ which, ids, fields, t, href }: Props & { which: 'wide' | 'phone' }) {
   const id = ids.layouts[which];
   const text = t(which === 'wide' ? fields.text : fields.phoneText);
   return (
     <>
-      <Widget id={id.drawing} type="image" html={drawing[which]} />
+      <Widget id={id.drawing} type="image" html={lockup()} />
       <Heading id={id.title}>{t(fields.title)}</Heading>
       <Widget id={id.text} type="text-editor">
         {which === 'wide' && !fields.wideParagraph ? text : <p>{text}</p>}
@@ -48,20 +47,14 @@ function Layout({ which, ids, fields, drawing, t, href }: Props & { which: 'wide
       <Widget id={id.list} type="icon-list" extra={LIST}>
         <ul className="elementor-icon-list-items">
           {fields.points.map((point) => (
-            <li className="elementor-icon-list-item" key={point}>
-              <span className="elementor-icon-list-icon" dangerouslySetInnerHTML={{ __html: CHECK_CIRCLE }} />
-              <span className="elementor-icon-list-text">{t(point)}</span>
-            </li>
+            <IconListItem icon={CHECK_CIRCLE} key={point}>
+              {t(point)}
+            </IconListItem>
           ))}
         </ul>
       </Widget>
       <Widget id={id.button} type="button" extra={['elementor-align-left', id.buttonAlign, 'elementor-widget__width-inherit']}>
-        <a className="elementor-button elementor-button-link elementor-size-sm" href={href(fields.button.href)}>
-          <span className="elementor-button-content-wrapper">
-            <span className="elementor-button-icon" dangerouslySetInnerHTML={{ __html: DOLLAR_BAG }} />
-            <span className="elementor-button-text">{t(fields.button.label)}</span>
-          </span>
-        </a>
+        <ButtonLink href={href(fields.button.href)} label={t(fields.button.label)} icon={DOLLAR_BAG} />
       </Widget>
     </>
   );

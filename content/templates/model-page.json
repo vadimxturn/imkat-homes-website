@@ -1,7 +1,6 @@
 {
- "_about": "Sections of the model plan pages (/models/…/ and /reno/models/…/), in order, per site. \"sharedFrom\" is the model whose 3D designer, resources, reviews, closing and questions blocks the others show (the designer and closing blocks link to each plan in the 3D tool). Text may use {quote} (the estimate popup), {name} (the plan) and {label} (\"two-bedroom\", \"studio\", \"duplex\"). Main-site cost, closest plans and own questions come from lib/buyerPages.js (modelExtras). Rendered by components/templates/ModelTemplate.tsx.",
+ "_about": "Sections of the model plan pages (/models/…/ and /reno/models/…/), in order, per site. The designer and closing blocks link to each plan in the 3D tool. Text may use {quote} (the estimate popup). Questions: content/faq/. Rendered by components/templates/ModelTemplate.tsx.",
  "main": {
-  "sharedFrom": "/models/model-a1/",
   "sections": [
    {
     "type": "modelHero",
@@ -20,52 +19,218 @@
     "type": "modelStyles"
    },
    {
-    "type": "modelBuy",
-    "cost": {
-     "eyebrow": "Cost",
-     "title": "What {name} costs to build"
-    },
-    "compare": {
-     "eyebrow": "Compare",
-     "title": "{name} next to the closest plans",
-     "text": "A little more space, or a little less? See what changes.",
-     "duplexText": "Two separate homes in one building, next to our largest single homes.",
-     "columns": {
-      "plan": "Plan",
-      "size": "Size",
-      "rooms": "Rooms",
-      "cost": "Typical cost",
-      "fees": "City fees"
+    "type": "modelDesigner",
+    "eyebrow": "Design It. See It. Build It.",
+    "title": "Build & Visualize Your Own ADU",
+    "text": "Turn your ideas into a real 3D model before construction begins. Our ADU configurator lets you explore layouts, finishes, and design options that fit your space, lifestyle, and budget.",
+    "points": [
+     {
+      "title": "Real-Time Visualization:",
+      "text": "Instantly see changes to your ADU design."
      },
-     "current": "This plan",
-     "note": "*Sacramento County, from our cost calculator. It is a starting point, not a quote."
+     {
+      "title": "Personalized Options:",
+      "text": "Choose floor plans, colors, and materials that match your home."
+     },
+     {
+      "title": "Smart Decisions:",
+      "text": "Understand dimensions, flow, and functionality before building."
+     },
+     {
+      "title": "Budget-Friendly:",
+      "text": "Adjust designs based on cost estimates and build confidence in your investment."
+     }
+    ],
+    "button": "Launch 3D Visualizer",
+    "photoLabel": "Design your ADU"
+   },
+   {
+    "type": "modelResources",
+    "eyebrow": "Explore More Resources",
+    "title": "Everything You Need to Plan Your ADU",
+    "text": "From design inspiration to detailed models and live tours — explore tools that help you plan, personalize, and visualize your future ADU with confidence.",
+    "cards": [
+     {
+      "title": "Interior Design Packages",
+      "text": "Download curated interior finish sets designed for modern ADU living.",
+      "button": {
+       "label": "Download Now",
+       "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY4ODAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+      },
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061941/image-42.png",
+       "alt": "Interior Design Packages",
+       "width": 343,
+       "height": 328,
+       "sizes": "(max-width: 343px) 100vw, 343px",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061941/image-42.png 343w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061941/image-42-300x287.png 300w",
+       "mediaId": 6871
+      }
+     },
+     {
+      "title": "Open House",
+      "text": "Tour a real IMKAT-built ADU and see quality up close.",
+      "button": {
+       "label": "Register Now",
+       "href": "/open-event/"
+      }
+     },
+     {
+      "title": "ADU Model Catalog",
+      "text": "Browse layouts, pricing, and model comparisons to find your perfect fit.",
+      "button": {
+       "label": "Download Now",
+       "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY4ODAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+      },
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061936/image-42-1.png",
+       "alt": "ADU Models",
+       "width": 343,
+       "height": 328,
+       "sizes": "(max-width: 343px) 100vw, 343px",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061936/image-42-1.png 343w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061936/image-42-1-300x287.png 300w",
+       "mediaId": 6874
+      }
+     }
+    ]
+   },
+   {
+    "type": "modelReviews"
+   },
+   {
+    "type": "modelCta",
+    "title": "Start Your ADU Journey with IMKAT Homes",
+    "build": "Build This Model",
+    "consult": {
+     "label": "Book Free Consultation",
+     "href": "{quote}"
     }
-   },
-   {
-    "type": "modelShared",
-    "block": "designer"
-   },
-   {
-    "type": "modelShared",
-    "block": "resources"
-   },
-   {
-    "type": "modelShared",
-    "block": "reviews"
-   },
-   {
-    "type": "modelShared",
-    "block": "cta"
    },
    {
     "type": "modelRelated"
    },
    {
     "type": "modelFaq",
-    "own": {
+    "questions": "common"
+   }
+  ]
+ },
+ "reno": {
+  "sections": [
+   {
+    "type": "modelHero",
+    "build": "Build This Model",
+    "consult": {
+     "label": "Book Free Consultation",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "modelOverview",
+    "title": "Floor Plan Overview",
+    "featuresTitle": "Model features"
+   },
+   {
+    "type": "modelStyles"
+   },
+   {
+    "type": "modelDesigner",
+    "eyebrow": "Design It. See It. Build It.",
+    "title": "Build & Visualize Your Own ADU",
+    "text": "Turn your ideas into a real 3D model before construction begins. Our ADU configurator lets you explore layouts, finishes, and design options that fit your space, lifestyle, and budget.",
+    "points": [
+     {
+      "title": "Real-Time Visualization:",
+      "text": "Instantly see changes to your ADU design."
+     },
+     {
+      "title": "Personalized Options:",
+      "text": "Choose floor plans, colors, and materials that match your home."
+     },
+     {
+      "title": "Smart Decisions:",
+      "text": "Understand dimensions, flow, and functionality before building."
+     },
+     {
+      "title": "Budget-Friendly:",
+      "text": "Adjust designs based on cost estimates and build confidence in your investment."
+     }
+    ],
+    "button": "Launch 3D Visualizer",
+    "photoLabel": "Design your ADU"
+   },
+   {
+    "type": "modelResources",
+    "eyebrow": "Explore More Resources",
+    "title": "Everything You Need to Plan Your ADU",
+    "text": "From design inspiration to detailed models and live tours, explore tools that help you plan, personalize, and visualize your future Washoe County ADU with confidence.",
+    "cards": [
+     {
+      "title": "Interior Design Packages",
+      "text": "Download curated interior finish sets designed for modern ADU living.",
+      "button": {
+       "label": "Download Now",
+       "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY4ODAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+      },
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061941/image-42.png",
+       "alt": "Interior Design Packages",
+       "width": 343,
+       "height": 328,
+       "sizes": "(max-width: 343px) 100vw, 343px",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061941/image-42.png 343w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061941/image-42-300x287.png 300w",
+       "mediaId": 6871
+      }
+     },
+     {
+      "title": "Open House",
+      "text": "Tour a real IMKAT-built ADU and see quality up close.",
+      "button": {
+       "label": "Register Now",
+       "href": "/open-event/"
+      }
+     },
+     {
+      "title": "ADU Model Catalog",
+      "text": "Browse layouts, pricing, and model comparisons to find your perfect fit.",
+      "button": {
+       "label": "Download Now",
+       "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY4ODAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+      },
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061936/image-42-1.png",
+       "alt": "ADU Models",
+       "width": 343,
+       "height": 328,
+       "sizes": "(max-width: 343px) 100vw, 343px",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061936/image-42-1.png 343w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061936/image-42-1-300x287.png 300w",
+       "mediaId": 6874
+      }
+     }
+    ]
+   },
+   {
+    "type": "modelReviews"
+   },
+   {
+    "type": "modelCta",
+    "title": "Start Your ADU Journey with IMKAT Homes",
+    "build": "Build This Model",
+    "consult": {
+     "label": "Book Free Consultation",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "modelRelated"
+   },
+   {
+    "type": "modelFaq",
+    "questions": "reno",
+    "head": {
      "eyebrow": "FAQ",
-     "title": "Questions about {name}",
-     "text": "Cost, fees, permits and changes for this {label} plan, and answers about ADUs in general.",
+     "title": "Frequently Asked Questions About ADUs",
+     "text": "Everything you need to know about building, pricing, and permitting your backyard ADU in Reno and Washoe County.",
      "help": {
       "title": "Didn’t find your answer?",
       "text": "Our team is happy to walk you through it.",
@@ -75,49 +240,6 @@
       }
      }
     }
-   }
-  ]
- },
- "reno": {
-  "sharedFrom": "/reno/models/model-a1/",
-  "sections": [
-   {
-    "type": "modelHero",
-    "build": "Build This Model",
-    "consult": {
-     "label": "Book Free Consultation",
-     "href": "{quote}"
-    }
-   },
-   {
-    "type": "modelOverview",
-    "title": "Floor Plan Overview",
-    "featuresTitle": "Model features"
-   },
-   {
-    "type": "modelStyles"
-   },
-   {
-    "type": "modelShared",
-    "block": "designer"
-   },
-   {
-    "type": "modelShared",
-    "block": "resources"
-   },
-   {
-    "type": "modelShared",
-    "block": "reviews"
-   },
-   {
-    "type": "modelShared",
-    "block": "cta"
-   },
-   {
-    "type": "modelRelated"
-   },
-   {
-    "type": "modelFaq"
    }
   ]
  }

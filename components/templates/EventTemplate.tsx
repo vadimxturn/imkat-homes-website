@@ -5,7 +5,6 @@ import { getEventPage } from '@/lib/data/eventPages';
 import { getSite, withSiteRating } from '@/lib/data/sites';
 import { polishHtml } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
-import { homeReviews } from '@/lib/reviews';
 import type { CityPageContext } from '@/components/sections/city-live/context';
 import type { EventSectionProps } from '@/components/sections/event/context';
 import EventPhoto from '@/components/sections/event/Photo';
@@ -27,8 +26,7 @@ export default function EventTemplate({ path, wpBase }: { path: string; wpBase: 
   const c: CityPageContext = {
     polish: (html, eager) => polishHtml(reno ? renoCopy(html) : html, { site: event.site, wpBase, reno, eager }),
     rating: (figure, label) => withSiteRating(site, figure, label),
-    // the Reno pages show our copy of the Google reviews in the live page's empty slot, as everywhere on that site
-    reviews: (slot) => (reno ? slot.replace('></div>', `>${homeReviews()}</div>`) : slot),
+    reviews: (slot) => slot,
     classOf: () => undefined,
   };
   return (

@@ -41,6 +41,10 @@ export type ProjectFact = (typeof PROJECT_FACTS)[number];
 export interface Project {
   path: PagePath;
   site: SiteId;
+  /** Copied again from live (content/wp/recaptured.json): drawn in the live layout to the last block */
+  live: boolean;
+  /** The photo behind the top of the page; the older copies have it in their page styles */
+  heroPhoto?: string;
   /** Classes WordPress put on the page's root (post id, project types) */
   rootClass: string;
   title: string;
@@ -67,6 +71,4 @@ export interface Project {
   /** The three related projects WordPress chose (Reno pages, and main projects the card list lacks; the main site
    *  otherwise chooses them itself) */
   related: RelatedCard[];
-  /** Reno pages: the reviews block as captured */
-  reviewsHtml?: string;
 }

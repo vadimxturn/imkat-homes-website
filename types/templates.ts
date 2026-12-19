@@ -1,5 +1,7 @@
 // Page templates built from sections (content/templates/*.json). A page type lists its sections in order, per site;
 // each section has its own settings and text. The CMS edits the same shape later (Payload "blocks").
+import type { FaqName } from '@/lib/data/faq';
+import type { SizedPhoto } from './photo';
 
 export interface Link {
   label: string;
@@ -235,18 +237,6 @@ export interface ProjectHighlightsSection {
   eyebrow: TemplateText;
 }
 
-export interface BuildLikeSection {
-  type: 'buildLike';
-  eyebrow: TemplateText;
-  title: TemplateText;
-  quote: Link;
-  /** Second button when no plan is close: the plans list */
-  plans: Link;
-  /** "See {plan}" */
-  planLink: TemplateText;
-  note: TemplateText;
-}
-
 export interface ProjectReviewsSection {
   type: 'projectReviews';
 }
@@ -266,8 +256,10 @@ export interface RelatedProjectsSection {
 
 export interface ProjectFaqSection {
   type: 'projectFaq';
-  /** Main site: the project's own questions first, under this heading. Left out: the site's common questions as captured */
-  own?: FaqHead;
+  /** The set of questions (content/faq/) */
+  questions: FaqName;
+  /** Reno pages not copied again from live: the head in the site's own questions design */
+  head?: FaqHead;
 }
 
 export type ProjectSection =
@@ -275,7 +267,6 @@ export type ProjectSection =
   | ProjectPhotosSection
   | ProjectOverviewSection
   | ProjectHighlightsSection
-  | BuildLikeSection
   | ProjectReviewsSection
   | ProjectCtaSection
   | RelatedProjectsSection
@@ -301,25 +292,37 @@ export interface ModelStylesSection {
   type: 'modelStyles';
 }
 
-/** Main site: what the plan costs (with the calculator) and how it compares with the closest plans */
-export interface ModelBuySection {
-  type: 'modelBuy';
-  cost: { eyebrow: TemplateText; title: TemplateText };
-  compare: {
-    eyebrow: TemplateText;
-    title: TemplateText;
-    text: TemplateText;
-    duplexText: TemplateText;
-    columns: { plan: string; size: string; rooms: string; cost: string; fees: string };
-    current: TemplateText;
-    note: TemplateText;
-  };
+/** "Build & Visualize Your Own ADU": the 3D design tool, opened on this plan */
+export interface ModelDesignerSection {
+  type: 'modelDesigner';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+  /** Four points; the title is bold */
+  points: { title: TemplateText; text: TemplateText }[];
+  button: TemplateText;
+  /** On the photo beside it */
+  photoLabel: TemplateText;
 }
 
-/** A block every model page of the site shows as captured; the designer and closing blocks link to this plan */
-export interface ModelSharedSection {
-  type: 'modelShared';
-  block: 'designer' | 'resources' | 'reviews' | 'cta';
+export interface ModelResourcesSection {
+  type: 'modelResources';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+  /** Interior packages, open house (its photo is in the page styles), model catalog */
+  cards: { title: TemplateText; text: TemplateText; button: Link; photo?: SizedPhoto & { mediaId: number } }[];
+}
+
+export interface ModelReviewsSection {
+  type: 'modelReviews';
+}
+
+export interface ModelCtaSection {
+  type: 'modelCta';
+  title: TemplateText;
+  build: TemplateText;
+  consult: Link;
 }
 
 export interface ModelRelatedSection {
@@ -328,11 +331,13 @@ export interface ModelRelatedSection {
 
 export interface ModelFaqSection {
   type: 'modelFaq';
-  /** Main site: the plan's own questions first, under this head. Left out: the site's questions as captured */
-  own?: FaqHead;
+  /** The set of questions (content/faq/) */
+  questions: FaqName;
+  /** Reno pages not copied again from live: the head in the site's own questions design */
+  head?: FaqHead;
 }
 
-export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelBuySection | ModelSharedSection | ModelRelatedSection | ModelFaqSection;
+export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelDesignerSection | ModelResourcesSection | ModelReviewsSection | ModelCtaSection | ModelRelatedSection | ModelFaqSection;
 export type ModelSectionType = ModelSection['type'];
 
 // ---- city ad landing pages (content/templates/landing-page.json)

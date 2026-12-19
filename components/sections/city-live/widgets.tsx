@@ -47,21 +47,6 @@ export function Box({ id, cls, settings, anchor, children }: BoxProps) {
   );
 }
 
-/** A saved Elementor template placed on the page: a widget holding the template's own containers */
-export function SavedTemplate({ id, cls, template, children }: BoxProps & { template: string }) {
-  return (
-    <div className={`elementor-element elementor-element-${id} ${cls}`} data-e-type="widget" data-element_type="widget" data-id={id} data-widget_type="template.default">
-      <div className="elementor-widget-container">
-        <div className="elementor-template">
-          <div className={`elementor elementor-${template}`} data-elementor-id={template} data-elementor-post-type="elementor_library" data-elementor-type="container">
-            {children}
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 interface WidgetProps<D> {
   id: string;
   /** Elementor's classes after "elementor-element elementor-element-<id>", in its order */

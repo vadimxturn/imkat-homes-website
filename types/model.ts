@@ -24,6 +24,10 @@ export interface ModelCard {
 export interface Model {
   path: PagePath;
   site: SiteId;
+  /** Copied again from live (content/wp/recaptured.json): drawn in the live layout to the last block */
+  live: boolean;
+  /** The photo behind the top of the page; the older copies have it in their page styles */
+  heroPhoto?: string;
   /** Classes WordPress put on the page's root (post id) */
   rootClass: string;
   name: string;
@@ -39,6 +43,6 @@ export interface Model {
   introHtml: string;
   /** The same plan in each style, in the order of the tabs */
   styles: ModelStyle[];
-  /** The plans WordPress showed in the related row (Reno; the main site shows the closest plans instead) */
+  /** The plans WordPress showed in the related row */
   related: ModelCard[];
 }

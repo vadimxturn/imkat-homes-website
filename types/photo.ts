@@ -34,6 +34,8 @@ export interface SizedPhoto {
   /** When the browser loads it: "lazy" when it comes near, "eager" at once and first (the first slide); left out, the
    *  browser decides */
   loading?: 'lazy' | 'eager';
+  /** Downloaded before the other photos (fetchpriority="high"); an "eager" one always is */
+  first?: true;
   /** Decoded off the main thread (decoding="async"); left out, the browser decides */
   decoding?: 'async';
 }

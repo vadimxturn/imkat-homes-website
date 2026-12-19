@@ -1,26 +1,10 @@
 import type { Model } from '@/types/model';
 import type { SiteSettings } from '@/types/site';
-import type { ModelShared } from '@/lib/data/modelFragments';
-
-/** Main site: what lib/buyerPages.js works out for the plan (cost, closest plans, questions, related cards) */
-export interface ModelExtras {
-  name: string;
-  duplex: boolean;
-  label: string;
-  cost: string | null;
-  calculatorHtml: string | null;
-  compare: { href: string; name: string; photo: string; size: string; rooms: string; cost: string; fees: string; current: boolean }[];
-  faq: { question: string; answerHtml: string }[];
-  /** Addresses of the closest plans, drawn as cards in the related row */
-  related: string[];
-}
 
 /** What every model section gets besides its own settings */
 export interface ModelContext {
   model: Model;
   site: SiteSettings;
-  shared: ModelShared;
-  extras: ModelExtras | null;
   /** Fills the {tokens} of template text */
   t: (text: string) => string;
   href: (href: string) => string;

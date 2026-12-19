@@ -1,7 +1,7 @@
 // A single event's page (/events/…/ and /reno/events/…/), the same shape for both sites: the live event layout
 // (Elementor 1175). lib/data/eventPages.ts reads and checks it.
 import type { PagePath, SiteId } from './content';
-import type { AccordionData, ButtonData, HeadingData, Html, ImageData, Photo, ProjectGridData } from './cityPageWidgets';
+import type { ButtonData, HeadingData, Html, ImageData, Photo, ProjectGridData } from './cityPageWidgets';
 import type { Form } from './form';
 
 /** The person who leads the event ("Meet the Experts") */
@@ -43,10 +43,8 @@ export interface EventShared {
     valueTitle: HeadingData;
     valueText: Html;
   };
-  reviews: { eyebrow: Html; title: HeadingData; text: Html };
   packages: { title: HeadingData; text: Html; button: ButtonData; photo1: ImageData; photo2: ImageData };
   projects: { eyebrow: Html; title: HeadingData; titlePhone: HeadingData; text: Html; projects: ProjectGridData };
-  faq: { title: HeadingData; text: Html; contact: Html; button: ButtonData; questions: AccordionData };
 }
 
 export interface EventPage {

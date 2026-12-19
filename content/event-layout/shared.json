@@ -142,14 +142,6 @@
    },
    "valueText": "<p>Boost your home’s value by <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\">25%–35%</span> with a quality-built ADU. </p>"
   },
-  "reviews": {
-   "eyebrow": "<p>Testimonials</p>",
-   "title": {
-    "tag": "h2",
-    "html": "Homeowners Love Building With IMKAT."
-   },
-   "text": "<p>With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.</p>"
-  },
   "packages": {
    "title": {
     "tag": "h2",
@@ -404,102 +396,6 @@
      }
     }
    }
-  },
-  "faq": {
-   "title": {
-    "tag": "h2",
-    "html": "Frequently Asked<br/>Questions About ADUs"
-   },
-   "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
-   "contact": "<p>Didn’t find your answer?</p>",
-   "button": {
-    "href": "https://imkatconstruction.com/contact-us/",
-    "target": "_blank",
-    "icon": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7.49933 18.3335L7.50212 13.3335L12.4993 13.3335V18.3335\" stroke=\"#141B34\" stroke-width=\"1.5\"></path><path d=\"M16.2515 18.3332L18.3349 7.49984L10.0015 1.6665L1.66681 7.49984L3.75148 18.3332H16.2515Z\" stroke=\"#141B34\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path></svg>",
-    "label": "Talk to an ADU Expert"
-   },
-   "questions": {
-    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
-    "items": [
-     {
-      "item": "5690",
-      "open": true,
-      "question": "What are the benefits of building an ADU?",
-      "container": "e21f3cf",
-      "widget": "4b9e3d3",
-      "answer": "<p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul>"
-     },
-     {
-      "item": "5691",
-      "open": false,
-      "question": "Do ADUs require separate utility connections?",
-      "container": "2931cd7",
-      "widget": "f01fba2",
-      "answer": "<p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p>"
-     },
-     {
-      "item": "5692",
-      "open": false,
-      "question": "How much does it cost to build an ADU in California?",
-      "container": "9aefb9d",
-      "widget": "05290dc",
-      "answer": "<p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p>"
-     },
-     {
-      "item": "5693",
-      "open": false,
-      "question": "What permits are required for an ADU in California?",
-      "container": "9f12c06",
-      "widget": "87200a2",
-      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div>"
-     },
-     {
-      "item": "5694",
-      "open": false,
-      "question": "Can I rent out my ADU?",
-      "container": "3c17013",
-      "widget": "b9d5ec0",
-      "answer": "<p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p>"
-     },
-     {
-      "item": "5695",
-      "open": false,
-      "question": "What are California’s size limits for ADUs?",
-      "container": "2cce579",
-      "widget": "85e9c5a",
-      "answer": "<ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p>"
-     },
-     {
-      "item": "5696",
-      "open": false,
-      "question": "Can I sell an ADU separately from my home?",
-      "container": "ec0f662",
-      "widget": "94225f6",
-      "answer": "<p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
-     },
-     {
-      "item": "5697",
-      "open": false,
-      "question": "How do ADUs impact property taxes?",
-      "container": "d0e1c05",
-      "widget": "610a854",
-      "answer": "<p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p>"
-     },
-     {
-      "item": "5698",
-      "open": false,
-      "question": "Do you provide financing?",
-      "container": "aa83113",
-      "widget": "80920c4",
-      "answer": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"nofollow\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"https://imkatconstruction.com/adu-finance/\">Learn More Here</a></p>"
-     }
-    ],
-    "icons": {
-     "opened": "<svg fill=\"none\" height=\"32\" viewbox=\"0 0 32 32\" width=\"32\" xmlns=\"http://www.w3.org/2000/svg\"><rect height=\"31\" rx=\"15.5\" stroke=\"#EEEEEE\" width=\"31\" x=\"0.5\" y=\"0.5\"></rect><path d=\"M16 10.6665V21.3332M21.3333 15.9998H10.6666\" stroke=\"#1E1E1E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path></svg>",
-     "closed": "<svg fill=\"none\" height=\"32\" viewbox=\"0 0 32 32\" width=\"32\" xmlns=\"http://www.w3.org/2000/svg\"><rect height=\"31\" rx=\"15.5\" stroke=\"#EEEEEE\" width=\"31\" x=\"0.5\" y=\"0.5\"></rect><path d=\"M16 10.6665V21.3332M21.3333 15.9998H10.6666\" stroke=\"#1E1E1E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path></svg>"
-    },
-    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:Affordable Housing:\\u00a0They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.Additional Income:\\u00a0Homeowners can generate rental income by leasing the ADU.Family Flexibility:\\u00a0ADUs allow extended families to live close together while maintaining privacy.Efficient Use of Space:\\u00a0They make use of underutilized spaces, enhancing property value and utility.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.View some of our models and consult with our ADU specialists for pricing.\\u00a0Our pricing does not include utilities and permits as they vary by property.\"}},{\"@type\":\"Question\",\"name\":\"What permits are required for an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.\\u00a0\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.\"}},{\"@type\":\"Question\",\"name\":\"What are California\\u2019s size limits for ADUs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Detached ADUs:\\u00a0Up to\\u00a01,200 sq. ft.Attached ADUs:\\u00a0Up to\\u00a050% of the primary home&#8217;s size\\u00a0(or 800 sq. ft., whichever is larger).JADUs:\\u00a0Max\\u00a0500 sq. ft.Detached ADUs:\\u00a0Up to\\u00a01,200 sq. ft.Attached ADUs:\\u00a0Up to\\u00a050% of the primary home&#8217;s size\\u00a0(or 800 sq. ft., whichever is larger).JADUs:\\u00a0Max\\u00a0500 sq. ft.Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Generally,\\u00a0no\\u2014ADUs are part of the main property. However, California\\u2019s\\u00a0SB 9 law\\u00a0allows lot splits in certain cases, which may enable separate ADU ownership.For more details, check with your local planning department or contractor.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1\\u20131.5% of the ADU\\u2019s assessed value. For a $200K ADU, expect an annual increase of $2K\\u2013$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
-   }
   }
  },
  "reno": {
@@ -512,9 +408,6 @@
   "benefits": {
    "text": "<p>Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space, all without moving.</p>",
    "valueText": "<p>Boost your home’s value by <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">25% to 35%</span> with a quality-built ADU.</p>"
-  },
-  "reviews": {
-   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>"
   },
   "packages": {
    "text": "<p>Choose from modern, classic, or premium finish packages, curated to make your ADU look stunning inside and out. Download our brochure to explore materials, color palettes, and design styles.</p>"
@@ -729,96 +622,6 @@
       ]
      }
     }
-   }
-  },
-  "faq": {
-   "button": {
-    "href": "https://imkatconstruction.com/reno/contact-us/",
-    "target": "_blank",
-    "icon": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7.49933 18.3335L7.50212 13.3335L12.4993 13.3335V18.3335\" stroke=\"#141B34\" stroke-width=\"1.5\"></path><path d=\"M16.2515 18.3332L18.3349 7.49984L10.0015 1.6665L1.66681 7.49984L3.75148 18.3332H16.2515Z\" stroke=\"#141B34\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path></svg>",
-    "label": "Talk to an ADU Expert"
-   },
-   "questions": {
-    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
-    "items": [
-     {
-      "item": "5690",
-      "open": true,
-      "question": "What are the benefits of building an ADU?",
-      "container": "e21f3cf",
-      "widget": "4b9e3d3",
-      "answer": "<p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul>"
-     },
-     {
-      "item": "5691",
-      "open": false,
-      "question": "Do ADUs require separate utility connections?",
-      "container": "2931cd7",
-      "widget": "f01fba2",
-      "answer": "<p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p>"
-     },
-     {
-      "item": "5692",
-      "open": false,
-      "question": "How much does it cost to build an ADU in California?",
-      "container": "9aefb9d",
-      "widget": "05290dc",
-      "answer": "<p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p>"
-     },
-     {
-      "item": "5693",
-      "open": false,
-      "question": "What permits are required for an ADU in California?",
-      "container": "9f12c06",
-      "widget": "87200a2",
-      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div>"
-     },
-     {
-      "item": "5694",
-      "open": false,
-      "question": "Can I rent out my ADU?",
-      "container": "3c17013",
-      "widget": "b9d5ec0",
-      "answer": "<p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p>"
-     },
-     {
-      "item": "5695",
-      "open": false,
-      "question": "What are California’s size limits for ADUs?",
-      "container": "2cce579",
-      "widget": "85e9c5a",
-      "answer": "<ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p>"
-     },
-     {
-      "item": "5696",
-      "open": false,
-      "question": "Can I sell an ADU separately from my home?",
-      "container": "ec0f662",
-      "widget": "94225f6",
-      "answer": "<p>Generally, <strong>no</strong>. ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
-     },
-     {
-      "item": "5697",
-      "open": false,
-      "question": "How do ADUs impact property taxes?",
-      "container": "d0e1c05",
-      "widget": "610a854",
-      "answer": "<p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1% to 1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K to $3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p>"
-     },
-     {
-      "item": "5698",
-      "open": false,
-      "question": "Do you provide financing?",
-      "container": "aa83113",
-      "widget": "80920c4",
-      "answer": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"nofollow\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"https://imkatconstruction.com/reno/adu-finance/\">Learn More Here</a></p>"
-     }
-    ],
-    "icons": {
-     "opened": "<svg fill=\"none\" height=\"32\" viewbox=\"0 0 32 32\" width=\"32\" xmlns=\"http://www.w3.org/2000/svg\"><rect height=\"31\" rx=\"15.5\" stroke=\"#EEEEEE\" width=\"31\" x=\"0.5\" y=\"0.5\"></rect><path d=\"M16 10.6665V21.3332M21.3333 15.9998H10.6666\" stroke=\"#1E1E1E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path></svg>",
-     "closed": "<svg fill=\"none\" height=\"32\" viewbox=\"0 0 32 32\" width=\"32\" xmlns=\"http://www.w3.org/2000/svg\"><rect height=\"31\" rx=\"15.5\" stroke=\"#EEEEEE\" width=\"31\" x=\"0.5\" y=\"0.5\"></rect><path d=\"M16 10.6665V21.3332M21.3333 15.9998H10.6666\" stroke=\"#1E1E1E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"></path></svg>"
-    },
-    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:Affordable Housing:\\u00a0They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.Additional Income:\\u00a0Homeowners can generate rental income by leasing the ADU.Family Flexibility:\\u00a0ADUs allow extended families to live close together while maintaining privacy.Efficient Use of Space:\\u00a0They make use of underutilized spaces, enhancing property value and utility.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.View some of our models and consult with our ADU specialists for pricing.\\u00a0Our pricing does not include utilities and permits as they vary by property.\"}},{\"@type\":\"Question\",\"name\":\"What permits are required for an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.\\u00a0\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.\"}},{\"@type\":\"Question\",\"name\":\"What are California\\u2019s size limits for ADUs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Detached ADUs:\\u00a0Up to\\u00a01,200 sq. ft.Attached ADUs:\\u00a0Up to\\u00a050% of the primary home&#8217;s size\\u00a0(or 800 sq. ft., whichever is larger).JADUs:\\u00a0Max\\u00a0500 sq. ft.Detached ADUs:\\u00a0Up to\\u00a01,200 sq. ft.Attached ADUs:\\u00a0Up to\\u00a050% of the primary home&#8217;s size\\u00a0(or 800 sq. ft., whichever is larger).JADUs:\\u00a0Max\\u00a0500 sq. ft.Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Generally, no. ADUs are part of the main property. However, California\\u2019s SB 9 law\\u00a0allows lot splits in certain cases, which may enable separate ADU ownership.For more details, check with your local planning department or contractor.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1% to 1.5% of the ADU\\u2019s assessed value. For a $200K ADU, expect an annual increase of $2K to $3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
    }
   }
  }
