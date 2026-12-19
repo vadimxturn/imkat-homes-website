@@ -70,7 +70,7 @@ STEP_PHOTOS = {
     "Site Assessment": "/wp/img/process/site-assessment.webp",  # owner's photo
     "Receive an Estimate": "/wp/img/process/receive-an-estimate.webp",  # owner's photo
     "Showroom Tour": "2025/12/04130730/ADU-Kitchen-Finish-Selection.png",
-    "Sign the Contract": "2026/07/21213858/2-How-Long-Permitting-Takes.jpg",
+    "Sign the Contract": "/wp/img/process/sign-the-contract.webp",  # owner's photo
     "Pay the Deposit": "2026/06/10144832/2-Is-Building-an-ADU-Worth-It_-The-Real-ROI.jpg",
     "Architectural Design Phase": "2025/12/04114443/California-ADU-Plans-Review.png",
     "Permit Process": "2025/12/04133421/ADU-Design-Permits-Engineering.png",
