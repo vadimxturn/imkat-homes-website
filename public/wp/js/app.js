@@ -626,8 +626,12 @@
       ['Napa', 38.297, -122.286, 'napa-adu-builder'], ['Walnut Creek', 37.910, -122.065, 'walnut-creek-adu-builder'], ['Oakland', 37.804, -122.271, 'oakland-adu-builder'],
       ['San Francisco', 37.775, -122.419, 'san-francisco-adu-builder'], ['Pleasanton', 37.662, -121.875, 'pleasanton-adu-builder'], ['San Mateo', 37.563, -122.325, 'san-mateo-adu-builder'],
       ['Fremont', 37.548, -121.989, 'fremont'], ['Palo Alto', 37.442, -122.143, 'palo-alto-adu-builder'], ['San Jose', 37.338, -121.886, 'san-jose-adu-builder'],
-      ['Santa Cruz', 36.974, -122.031, 'santa-cruz-adu-builder'], ['Watsonville', 36.910, -121.757, 'watsonville-adu-builder'], ['Gilroy', 37.006, -121.568, 'gilroy-adu-builder']
+      ['Santa Cruz', 36.974, -122.031, 'santa-cruz-adu-builder'], ['Watsonville', 36.910, -121.757, 'watsonville-adu-builder'], ['Gilroy', 37.006, -121.568, 'gilroy-adu-builder'],
+      ['Sparks', 39.535, -119.753, '/reno/cities/sparks-adu-builder/'], ['Carson City', 39.164, -119.767, '/reno/cities/carson-city-adu-builder/']
     ];
+    // offices (owner, 2026-12-18; tools/cities_list.py writes them on the map element): labelled pins; the cities are plain dots
+    var OFFICES = [];
+    try { OFFICES = JSON.parse(el.getAttribute('data-offices') || '[]'); } catch (e) { OFFICES = []; }
     var MAJOR = ['Yuba City', 'Sacramento', 'Stockton', 'Santa Rosa', 'San Francisco', 'San Jose', 'Santa Cruz', 'Gilroy', 'Walnut Creek'];
     var AREA = [[39.32, -121.78], [39.30, -121.00], [38.95, -120.72], [38.62, -120.62], [38.20, -121.02], [37.85, -121.08], [37.55, -121.38], [37.12, -121.42],
       [36.90, -121.55], [36.88, -121.90], [36.92, -122.12], [37.25, -122.42], [37.60, -122.52], [37.82, -122.56], [38.08, -122.78], [38.42, -122.98],
@@ -645,11 +649,22 @@
       }).addTo(map);
       var bounds = L.latLngBounds(AREA); // frames the service area; no outline drawn
       CITIES.forEach(function (c) {
-        var major = MAJOR.indexOf(c[0]) !== -1;
+        var major = !OFFICES.length && MAJOR.indexOf(c[0]) !== -1;
         var icon = L.divIcon({ className: 'imk-cov__pin' + (major ? ' is-major' : ''), html: '<span></span>' + (major ? '<b class="' + (c[0] === 'Santa Cruz' ? 'is-left' : '') + '">' + c[0] + '</b>' : ''), iconSize: [12, 12], iconAnchor: [6, 6] });
         var m = L.marker([c[1], c[2]], { icon: icon, keyboard: !!c[3], title: c[0] }).addTo(map);
         if (!major) m.bindTooltip(c[0], { direction: 'top', offset: [0, -6], className: 'imk-cov__tip' });
-        if (c[3]) m.on('click', function () { location.href = '/cities/' + c[3] + '/'; });
+        if (c[3]) m.on('click', function () { location.href = c[3].charAt(0) === '/' ? c[3] : '/cities/' + c[3] + '/'; });
+      });
+      OFFICES.forEach(function (o) {
+        var esc = function (t) { return String(t).replace(/[&<>"]/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]; }); };
+        var left = o.name === 'San Jose' || o.name === 'Pleasanton';
+        var m = L.marker([o.lat, o.lng], {
+          icon: L.divIcon({ className: 'imk-cov__pin is-major imk-cov__office-pin', html: '<span></span><b' + (left ? ' class="is-left"' : '') + '>' + esc(o.name) + '</b>', iconSize: [16, 16], iconAnchor: [8, 8] }),
+          title: o.name + ' office', zIndexOffset: 1000
+        }).addTo(map);
+        m.bindPopup('<strong>IMKAT ' + esc(o.name) + ' Office</strong><br>' + esc(o.addr) +
+          '<br><a href="' + esc(o.url) + '">Office page</a> · <a href="https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(o.addr) + '" target="_blank" rel="noopener">Directions</a>', { className: 'imk-off-pop' });
+        bounds.extend([o.lat, o.lng]);
       });
       var wide = el.clientWidth > 900;
       map.fitBounds(bounds, { paddingTopLeft: [wide ? Math.min(520, el.clientWidth * .42) : 10, 10], paddingBottomRight: [10, 10] });

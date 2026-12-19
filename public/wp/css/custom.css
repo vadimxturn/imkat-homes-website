@@ -2226,3 +2226,21 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   .imk-calc__size:hover { border-color: #0F0F0F !important; }
   .imk-calc__stepper { margin-top: 2px; }
 }
+
+/* /cities/ coverage: the five offices (owner, 2026-12-18; tools/cities_list.py) */
+.imk-cov--v2 .imk-cov__office-pin span { width: 14px !important; height: 14px !important; left: 1px !important; top: 1px !important; background: #D7B285 !important; box-shadow: 0 0 0 3px #0F0F0F, 0 0 0 9px rgba(215,178,133,.3) !important; }
+.imk-cov--v2 .imk-cov__office-pin b { left: 22px; top: -4px; padding: 4px 10px; background: #0F0F0F; color: #fff; font-size: 12px; }
+.imk-cov--v2 .imk-cov__office-pin b.is-left { left: auto; right: 22px; }
+.imk-off-pop .leaflet-popup-content { font: 500 13px/1.5 Montserrat, sans-serif; color: #0F0F0F; }
+.imk-off-pop .leaflet-popup-content a { color: #0F0F0F; text-decoration: underline; }
+.imk-cov__offices { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.imk-cov__office { display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 20px; background: #F7F5F0; font-family: Montserrat, sans-serif; }
+.imk-cov__office-tag { align-self: flex-start; margin: 0 0 4px !important; padding: 3px 10px; border-radius: 60px; background: #D7B285; color: #5A4B38; font-size: 11px !important; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.imk-cov__office h3 { margin: 0 !important; font-size: 19px !important; font-weight: 600 !important; color: #0F0F0F; letter-spacing: -.01em; }
+.imk-cov__office-addr { margin: 0 !important; font-size: 13.5px !important; font-weight: 500; color: #0F0F0F; }
+.imk-cov__office-serves { margin: 0 !important; font-size: 13.5px !important; line-height: 1.55 !important; color: #6B6B6B; flex: 1; }
+.imk-cov__office-links { display: flex; gap: 16px; margin: 8px 0 0 !important; font-size: 13.5px !important; font-weight: 600; }
+.imk-cov__office-links a { color: #0F0F0F !important; text-decoration: none; }
+.imk-cov__office-links a + a { color: #6B6B6B !important; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1200px) { .imk-cov__offices { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .imk-cov__offices { grid-template-columns: 1fr; } .imk-cov__office { padding: 18px; } }
