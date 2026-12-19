@@ -13,7 +13,9 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > page `/` is back to the December design (`content/wp/html/home.html` from before F1; `qa/live-sections-known.json`
 > lists its differences); (3) the Get an Estimate form has no budget step and starts with a ZIP code step that only
 > takes a real ZIP (`tools/estimate_form.py`, `initZipSteps` in `app.js`, sent as `form_fields[zip_code]`). Keep the
-> rebuilt code and the new CMS as they are. Please don't undo these three.
+> rebuilt code and the new CMS as they are. (4) `/cities/` is the December design again (coverage map), drawn from
+> `content/wp/html/cities.html` by `WpPage` (`OWNER_DESIGN` in `lib/content.js`), with the home page's city boxes instead
+> of photo cards (`tools/cities_list.py`); its record in the CMS does not change this page. Please don't undo these four.
 
 > **Continuing the rebuild? Read `docs/handover.md` first**: what is done, how a template is built, the checks to run
 > before every push, and the next tasks in order. Session B's rows 30–32 are Done, so their files are unlocked.
