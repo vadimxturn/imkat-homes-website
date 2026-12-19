@@ -254,12 +254,27 @@ export interface RelatedProjectsSection {
   text: TemplateText;
 }
 
+/** The client's design (main site): "A home like this on your lot": cost of a new one this size, the closest plan, fees, local rules */
+export interface BuildLikeSection {
+  type: 'buildLike';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  quote: Link;
+  /** Second button when no plan is close: the plans list */
+  plans: Link;
+  /** "See {plan}" */
+  planLink: TemplateText;
+  note: TemplateText;
+}
+
 export interface ProjectFaqSection {
   type: 'projectFaq';
   /** The set of questions (content/faq/) */
   questions: FaqName;
   /** Reno pages not copied again from live: the head in the site's own questions design */
   head?: FaqHead;
+  /** The client's design (main site): the project's own questions first, under this head, then the common ones */
+  own?: FaqHead;
 }
 
 export type ProjectSection =
@@ -267,6 +282,7 @@ export type ProjectSection =
   | ProjectPhotosSection
   | ProjectOverviewSection
   | ProjectHighlightsSection
+  | BuildLikeSection
   | ProjectReviewsSection
   | ProjectCtaSection
   | RelatedProjectsSection

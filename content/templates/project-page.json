@@ -1,5 +1,5 @@
 {
- "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. Text may use {quote} (the estimate popup) and {count} (photos). Questions: content/faq/. Rendered by components/templates/ProjectTemplate.tsx. \"renoLive\": what differs on the Reno pages copied again from live.",
+ "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. Text may use {quote} (the estimate popup) and {count} (photos). Questions: content/faq/. Rendered by components/templates/ProjectTemplate.tsx. \"renoLive\": what differs on the Reno pages copied again from live. buildLike and the questions' \"own\" head draw only on the client's pages (content/client-design.json).",
  "main": {
   "sections": [
    {
@@ -46,6 +46,21 @@
     "eyebrow": "PROJECT HIGHLIGHTS"
    },
    {
+    "type": "buildLike",
+    "eyebrow": "Build one like it",
+    "title": "A home like this on your lot",
+    "quote": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
+    },
+    "plans": {
+     "label": "See All Plans",
+     "href": "/adu-models/"
+    },
+    "planLink": "See {plan}",
+    "note": "Cost from our calculator: design, engineering and construction of a new detached home. Permits and utility connections are quoted separately."
+   },
+   {
     "type": "projectReviews"
    },
    {
@@ -79,7 +94,20 @@
    },
    {
     "type": "projectFaq",
-    "questions": "common"
+    "questions": "common",
+    "own": {
+     "eyebrow": "FAQ",
+     "title": "Questions about a home like this",
+     "text": "Cost, fees and permits for a home of this size, and answers about ADUs in general.",
+     "help": {
+      "title": "Didn’t find your answer?",
+      "text": "Our team is happy to walk you through it.",
+      "link": {
+       "label": "Talk to an ADU Expert",
+       "href": "/contact-us/"
+      }
+     }
+    }
    }
   ]
  },
