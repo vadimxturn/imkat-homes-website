@@ -1,6 +1,8 @@
 // The common questions: the live block, or on the Reno pages not copied again from live the site's own design
 import CommonFaq from '@/components/sections/shared/CommonFaq';
 import LiveFaq, { type LiveFaqIds } from '@/components/sections/shared/LiveFaq';
+import FaqSection from '@/components/sections/shared/FaqSection';
+import { getFaq } from '@/lib/data/faq';
 import type { ModelSectionProps } from './context';
 import type { ModelFaqSection } from '@/types/templates';
 
@@ -30,6 +32,12 @@ const IDS: LiveFaqIds = {
 const RENO_ANSWERS = ['de0826d', '3c9c8fa', '47f1702', '413fb75', 'faece06', '6667a7a', 'da2cf68', '8feaa0f', '7de058e'];
 
 export default function ModelFaq({ section, ctx }: ModelSectionProps<ModelFaqSection>) {
+  // the client's design: the plan's own questions (cost, lot, fees, permit, changes), then the common ones
+  if (section.own && ctx.extras) {
+    const own = ctx.extras.faq.map((q) => ({ question: q.question, answerHtml: `<p>${q.answerHtml}</p>` }));
+    const common = getFaq(section.questions, ctx.site).questions.map((q) => ({ question: q.question, answerHtml: q.answer }));
+    return <FaqSection head={section.own} items={[...own, ...common]} answer="html" t={ctx.t} href={ctx.href} polish={ctx.polish} />;
+  }
   if (ctx.model.live) return <LiveFaq ids={IDS} questions={section.questions} site={ctx.site} polish={ctx.polish} />;
   return <CommonFaq ids={RENO_ANSWERS} head={section.head!} questions={section.questions} site={ctx.site} t={ctx.t} href={ctx.href} polish={ctx.polish} />;
 }
