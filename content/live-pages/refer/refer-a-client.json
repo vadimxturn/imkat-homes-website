@@ -12,7 +12,7 @@
   "marquee",
   "iconSteps",
   "closingBanner",
-  "latestCards",
+  "latestProjects",
   "faq"
  ],
  "ids": {
@@ -24,12 +24,12 @@
   "a1271fc": "0104076",
   "f935eb4": "aa5cdaf",
   "898911a": "0d37c74",
-  "aad7c7e": "7aa05a7",
-  "67abcd8": "3ff5bd6",
-  "2f892dc": "7d78087",
-  "00a5f29": "c338570",
-  "d11f31f": "c5a3dcf",
-  "ea86d82": "66848ec",
+  "996006b": "7aa05a7",
+  "4ac1aa0": "3ff5bd6",
+  "6d1b037": "7d78087",
+  "2238ae0": "c338570",
+  "8f89cb2": "c5a3dcf",
+  "0141115": "66848ec",
   "c3d2d00": "bad8bac",
   "b8c3b47": "e72d879",
   "7afee5e": "2607b6f"
@@ -174,7 +174,7 @@
     }
    }
   },
-  "latestCards": {
+  "latestProjects": {
    "eyebrow": "<p>Our Projects</p>",
    "title": {
     "tag": "h2",

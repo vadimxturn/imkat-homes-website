@@ -8,7 +8,6 @@
     "html": "Walnut Creek Garage Conversion Cost Guide (2026)"
    },
    "text": "<div><div>Most Walnut Creek homeowners pay between $30,000 and $180,000 for a garage conversion, depending entirely on the scope of work. A simple conversion into a bedroom or office sits toward the lower end, while a fully permitted garage ADU with a kitchen and bathroom requires a larger budget. Several factors shape your final number, but the biggest driver is what you are actually converting the space into.</div></div>",
-   "text3": "<p>EAST BAY COST GUIDE</p>",
    "title2": {
     "html": "Walnut Creek Garage Conversion Cost Guide (2026)"
    }
@@ -21,7 +20,7 @@
    "html": "<div class=\"imkat-cost-table\">\n<div class=\"imkat-cost-table__scroll\">\n<table>\n<thead>\n<tr>\n<th>Conversion Type</th>\n<th>Low</th>\n<th>Typical</th>\n<th>High</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-car garage (living space)</td>\n<td>$15,000</td>\n<td>$30,000</td>\n<td>$45,000</td>\n</tr>\n<tr>\n<td>2-car garage (living space)</td>\n<td>$25,000</td>\n<td>$45,000</td>\n<td>$65,000</td>\n</tr>\n<tr>\n<td>Full ADU conversion (kitchen &amp; bath)</td>\n<td>$60,000</td>\n<td>$90,000</td>\n<td>$150,000</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>",
    "text2": "<div><div>These ranges answer the most common question homeowners ask us before they even request a quote. Your actual number depends on Walnut Creek permits, utility trenching, and the interior finishes you choose.</div></div>"
   },
-  "modelTabs": {
+  "latestProjects": {
    "text": "<div><div>Architectural design and Walnut Creek permit fees come first, followed by structural framing and insulation to bring the old garage up to California residential standards. Drywall, waterproof flooring, and electrical panel upgrades add up next. A dedicated mini-split HVAC system is required to keep the space comfortable year-round. Most older East Bay garages also need upgraded dual-pane windows and weather-sealed doors. If you are converting the space into a legal ADU, new sewer line connections, plumbing, and kitchen cabinetry make up the largest share of your conversion budget.</div></div>"
   },
   "twoWays": {
@@ -81,7 +80,7 @@
     "county": "Contra Costa"
    }
   },
-  "financeBanner": {
+  "worthIt": {
    "title": {
     "html": "Is a Garage Conversion Worth It in Walnut Creek?"
    },

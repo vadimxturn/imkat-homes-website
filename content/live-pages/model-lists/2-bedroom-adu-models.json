@@ -436,7 +436,7 @@
     "html": "Flexible Financing for Your 2-Bedroom ADU"
    },
    "text": "<p>Building your dream 2-bedroom ADU is easier than ever with IMKAT’s simple and affordable payment plans. Whether you’re expanding your family space, creating a rental unit, or planning a guest suite, our financing options help you start now and pay later — without compromising quality.</p>",
-   "list2": {
+   "list": {
     "inline": false,
     "items": [
      {
@@ -783,10 +783,11 @@
     "html": "Maximum size, maximum complexity"
    },
    "text7": "<p>A three-bedroom ADU gives you maximum square footage with maximum complexity — higher costs, longer permitting, and a larger lot footprint than most standard California yards can comfortably absorb.</p>",
+   "text8": "<p>$2,800–$4,000</p>",
    "photo4": {
     "svg": "@icon/bcd1760f"
    },
-   "text8": "<p>Among all the ADU models Sacramento homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.</p>"
+   "text9": "<p>Among all the ADU models Sacramento homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.</p>"
   },
   "includedList": {
    "html": "<span class=\"adu-badge\">Milpitas ADU regulations</span>",

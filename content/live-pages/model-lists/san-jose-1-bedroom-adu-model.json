@@ -6,58 +6,48 @@
    "title": {
     "html": "One-Bedroom ADU Models &amp; Floor Plans in San Jose"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">Explore IMKAT’s most popular one-bedroom ADU layouts, engineered for Title 24 energy efficiency, fast San Jose permitting, and high-yield backyard rental income or family comfort.</p>",
+   "text": "<p>Explore IMKAT’s most popular one-bedroom ADU layouts, engineered for Title 24 energy efficiency, fast San Jose permitting, and high-yield backyard rental income or family comfort.</p>",
    "button2": {
     "href": "/san-jose/adu-projects/"
-   },
-   "list4": {
-    "items": {
-     "$items": {
-      "1": {
-       "html": "68 Reviews"
-      }
-     }
-    }
    }
   },
   "categoryModels": {
    "title": {
-    "html": "Find the Right 1-Bedroom ADU<br/> for Your San Jose Lot"
+    "html": "Find the Right 1-Bedroom ADU<br/>for Your San Jose Lot"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">Browse our permit-ready one-bedroom ADU floor plans, ranging from 462 to 780 sq ft. Models under 750 sq ft (<code>A1</code> through <code>A4</code>) also qualify for full exemptions from San Jose school and parkland impact fees.</p>"
+   "text": "<p>Browse our permit-ready one-bedroom ADU floor plans, ranging from 462 to 780 sq ft. Models under 750 sq ft ( A1 through A4 ) also qualify for full exemptions from San Jose school and parkland impact fees.</p>"
   },
   "benefits": {
-   "text": "<p data-pm-slice=\"1 1 []\">One-bedroom Accessory Dwelling Units hit the sweet spot between backyard footprint and monthly return. Whether you are housing a parent or leasing to a Silicon Valley professional, a 1-bedroom ADU delivers lasting equity.</p>",
-   "text2": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Earn<strong> $2,600 to $3,100+/month</strong> in steady San Jose backyard rental income.</p>",
+   "text": "<p>One-bedroom Accessory Dwelling Units hit the sweet spot between backyard footprint and monthly return. Whether you are housing a parent or leasing to a Silicon Valley professional, a 1-bedroom ADU delivers lasting equity.</p>",
+   "text2": "<p> Earn <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\">$2,600 to $3,100+/month</span> in steady San Jose backyard rental income. </p>",
    "title3": {
-    "html": "Space-Efficient Footprint"
+    "html": "Space-Efficient Footprint<br/>"
    },
-   "text3": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Add 462 to 780 sq ft of private living space with a full kitchen and bath.</p>",
+   "text3": "<p>Add 462 to 780 sq ft of private living space with a full kitchen and bath.</p>",
    "title4": {
     "html": "Space-Efficient Footprint"
    },
-   "text4": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Add 462 to 780 sq ft of private living space with a full kitchen and bath.</p>",
-   "text5": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>IMKAT manages architectural plans, San Jose permits, and turnkey construction start to finish.</p>",
+   "text4": "<p>Add 462 to 780 sq ft of private living space with a full kitchen and bath.</p>",
+   "text5": "<p>IMKAT manages architectural plans, San Jose permits, and turnkey construction start to finish.</p>",
    "items": {
     "$items": {
      "0": {
       "title": {
        "html": "Strengthen Property Equity"
       },
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Add legal, independently rentable square footage that boosts your home’s appraised resale value.</p>"
+      "text": "<p>Add legal, independently rentable square footage that boosts your home’s appraised resale value. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\"></span></p>"
      },
      "1": {
       "title": {
        "html": "Waive City Impact Fees"
       },
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Choose any model under 750 sq ft (<code>A1</code> to <code>A4</code>) to skip school and park fees.</p>"
+      "text": "<p>Choose any model under 750 sq ft ( A1 to A4 ) to skip school and park fees.</p>"
      }
     }
    }
   },
   "cardsAndPhoto": {
-   "eyebrow": "Built with Everything You Need: No Hidden Costs",
-   "text": "<p data-pm-slice=\"1 1 []\">Every IMKAT 1-Bedroom ADU is delivered as a complete, move-in-ready residence built with durable materials, Title 24 energy systems, and modern finishes that last.</p>",
+   "text": "<p>Every IMKAT 1-Bedroom ADU is delivered as a complete, move-in-ready residence built with durable materials, Title 24 energy systems, and modern finishes that last.</p>",
    "items": {
     "$items": {
      "0": {
@@ -92,24 +82,21 @@
       }
      }
     }
-   },
-   "title3": {
-    "html": "Let's turn your San Jose backyard into a private, income-generating one-bedroom home, fully permitted."
    }
   },
   "paymentPlans": {
    "title": {
     "html": "Flexible Payment Plans Designed for Your 1-Bedroom ADU"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">Adding a one-bedroom ADU is one of the highest-yielding upgrades you can make in Santa Clara County, and IMKAT’s lending partners let you build now while paying over time. Keep your primary mortgage untouched and fund your build with confidence.</p>",
-   "list2": {
+   "text": "<p>Adding a one-bedroom ADU is one of the highest-yielding upgrades you can make in Santa Clara County, and IMKAT’s lending partners let you build now while paying over time. Keep your primary mortgage untouched and fund your build with confidence.</p>",
+   "list": {
     "items": {
      "$items": {
       "2": {
-       "html": "<strong style=\"background-color: transparent\">Fast Pre-Qualification:</strong><span style=\"background-color: transparent\"> Check your 1-bedroom ADU borrowing power and rate options in days.</span>"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Pre-Qualification:</span> Check your 1-bedroom ADU borrowing power and rate options in days."
       },
       "3": {
-       "html": "<strong style=\"background-color: transparent\">Qualify With Projected Rent:</strong><span style=\"background-color: transparent\"> Select lenders count future San Jose ADU rent toward loan underwriting.</span>"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Qualify With Projected Rent:</span> Select lenders count future San Jose ADU rent toward loan underwriting."
       }
      }
     }
@@ -118,15 +105,14 @@
     "href": "/san-jose/adu-finance/"
    }
   },
-  "liveReviews": {
-   "text": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical.</p>",
-   "filled": true
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
   },
   "buildBanner": {
    "title": {
     "html": "Let's Build Your San Jose 1-Bedroom ADU Together"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">You have explored our one-bedroom floor plans, so now let’s match the right layout to your San Jose or South Bay lot.</p>",
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for San Jose homeowners.",
    "list": {
     "items": {
      "$items": {
@@ -145,7 +131,7 @@
    "title2": {
     "html": "Let's Build Your San Jose 1-Bedroom ADU Together"
    },
-   "text2": "<p data-pm-slice=\"1 1 []\">You have explored our one-bedroom floor plans, so now let’s match the right layout to your San Jose or South Bay lot.</p>",
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for San Jose homeowners.</p>",
    "list2": {
     "items": {
      "$items": {

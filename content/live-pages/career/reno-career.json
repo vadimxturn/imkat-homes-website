@@ -4,7 +4,7 @@
  "order": [
   "simpleHero",
   "openings",
-  "photoBanner",
+  "joinUs",
   "liveReviews",
   "buildBanner"
  ],
@@ -21,7 +21,7 @@
    },
    "text": "<p data-lfile-container=\"e9cbda18-7d6a-4210-b04f-f73cd39add06\" data-pm-slice=\"1 1 []\">Explore our latest opportunities in design, engineering, project management and construction. Join a team committed to quality, clear communication and making housing more accessible across Northern Nevada.</p>"
   },
-  "photoBanner": {
+  "joinUs": {
    "text": "<p data-lfile-container=\"e9cbda18-7d6a-4210-b04f-f73cd39add06\" data-pm-slice=\"1 1 []\">We are always looking for driven, skilled people who want to build better homes across Northern Nevada. If you do not see a role that fits today, we still want to hear from you, especially if you know this market.</p>",
    "list": {
     "items": [
@@ -43,7 +43,7 @@
      }
     ]
    },
-   "photo2": {
+   "photo": {
     "photo": {
      "loading": null
     }

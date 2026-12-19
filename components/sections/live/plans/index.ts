@@ -3,5 +3,6 @@ import Hero from './Hero';
 import FromPlanToBuild from './FromPlanToBuild';
 import BeforeYouBuild from './BeforeYouBuild';
 import WhatTheyAre from './WhatTheyAre';
+import ListHero from './ListHero';
 
-export const SECTIONS = { hero: Hero, fromPlanToBuild: FromPlanToBuild, beforeYouBuild: BeforeYouBuild, whatTheyAre: WhatTheyAre };
+export const SECTIONS = { hero: Hero, fromPlanToBuild: FromPlanToBuild, beforeYouBuild: BeforeYouBuild, whatTheyAre: WhatTheyAre, listHero: ListHero };

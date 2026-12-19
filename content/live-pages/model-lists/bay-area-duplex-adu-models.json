@@ -93,7 +93,7 @@
   },
   "paymentPlans": {
    "text": "<p>A duplex is the largest ADU project we build and the one most often financed. Whether you are adding two rental units, creating multigenerational living, or building long-term equity, our lending partners help you start sooner while keeping payments manageable.</p>",
-   "list2": {
+   "list": {
     "items": {
      "$items": {
       "1": {

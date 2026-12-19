@@ -9,7 +9,7 @@
  "order": [
   "simpleHero",
   "openings",
-  "photoBanner",
+  "joinUs",
   "reviewsWall",
   "buildBanner"
  ],
@@ -27,17 +27,7 @@
   "e6ce0b7": "c325d11",
   "5b6a0ec": "197d099",
   "d45848d": "983d9e8",
-  "fda14ae": "77a9f9e",
-  "9f98a77": "74fdee3",
-  "946e631": "527cc7d",
-  "6573227": "719634a",
-  "9ec232c": "64cf9c0",
-  "ad838c1": "9e59186",
-  "858a2e3": "174162a",
-  "650a736": "f3a462f",
-  "0431350": "a4098a8",
-  "0b6cd58": "453ab42",
-  "2ca8a39": "f11fee3"
+  "fda14ae": "77a9f9e"
  },
  "sections": {
   "simpleHero": {
@@ -69,7 +59,7 @@
     "text": "No job openings available at the moment."
    }
   },
-  "photoBanner": {
+  "joinUs": {
    "eyebrow": "<p>Always Hiring Great Talent</p>",
    "title": {
     "tag": "h2",
@@ -99,7 +89,7 @@
     "label": "Send Your Resume"
    },
    "text2": "<p>Email us at<br/><a href=\"mailto:vitalyk@imkatconstruction.com\" style=\"color: var(--foundation-shades-white, #fff); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%; text-decoration: none;\"><br/>vitalyk@imkatconstruction.com<br/></a><br/>with your resume and the type of role you’re interested in.</p>",
-   "photo2": {
+   "photo": {
     "photo": {
      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062308/image-20.png",
      "alt": "Careers IMKAT",

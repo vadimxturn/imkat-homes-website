@@ -1,34 +1,14 @@
 // The sections by the names the page data uses (sections of several page types). Written by scripts/live-pages.py.
-import ProcessScroll from './ProcessScroll';
-import ProcessSlider from './ProcessSlider';
-import StepCards from './StepCards';
-import Services from './Services';
-import AudienceScroll from './AudienceScroll';
 import CardsAndPhoto from './CardsAndPhoto';
-import Benefits from './Benefits';
 import PhotoHero from './PhotoHero';
-import IconSteps from './IconSteps';
 import CenteredHero from './CenteredHero';
-import StatsHero from './StatsHero';
 import BuildBanner from './BuildBanner';
-import Differences from './Differences';
-import ListHero from './ListHero';
-import PhotoBanner from './PhotoBanner';
-import PaymentPlans from './PaymentPlans';
+import StatsHero from './StatsHero';
 import RecentProjects from './RecentProjects';
-import OpenHouse from './OpenHouse';
-import FinanceBanner from './FinanceBanner';
-import AduTypes from './AduTypes';
 import SimpleHero from './SimpleHero';
-import LatestCards from './LatestCards';
+import PaymentPlans from './PaymentPlans';
 import PhotoPanel from './PhotoPanel';
-import PackageCards from './PackageCards';
-import FloorPlanSlider from './FloorPlanSlider';
-import ModelTabs from './ModelTabs';
-import ProjectShowcase from './ProjectShowcase';
-import FamilyBanner from './FamilyBanner';
+import LatestProjects from './LatestProjects';
 import Marquee from './Marquee';
-import ScrollStory from './ScrollStory';
-import CostCalculator from './CostCalculator';
 
-export const SECTIONS = { processScroll: ProcessScroll, processSlider: ProcessSlider, stepCards: StepCards, services: Services, audienceScroll: AudienceScroll, cardsAndPhoto: CardsAndPhoto, benefits: Benefits, photoHero: PhotoHero, iconSteps: IconSteps, centeredHero: CenteredHero, statsHero: StatsHero, buildBanner: BuildBanner, differences: Differences, listHero: ListHero, photoBanner: PhotoBanner, paymentPlans: PaymentPlans, recentProjects: RecentProjects, openHouse: OpenHouse, financeBanner: FinanceBanner, aduTypes: AduTypes, simpleHero: SimpleHero, latestCards: LatestCards, photoPanel: PhotoPanel, packageCards: PackageCards, floorPlanSlider: FloorPlanSlider, modelTabs: ModelTabs, projectShowcase: ProjectShowcase, familyBanner: FamilyBanner, marquee: Marquee, scrollStory: ScrollStory, costCalculator: CostCalculator };
+export const SECTIONS = { cardsAndPhoto: CardsAndPhoto, photoHero: PhotoHero, centeredHero: CenteredHero, buildBanner: BuildBanner, statsHero: StatsHero, recentProjects: RecentProjects, simpleHero: SimpleHero, paymentPlans: PaymentPlans, photoPanel: PhotoPanel, latestProjects: LatestProjects, marquee: Marquee };

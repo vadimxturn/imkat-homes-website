@@ -26,6 +26,13 @@ export interface CostTableData {
   text2: Html;
 }
 
+export interface WorthItData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  button: ButtonData;
+}
+
 export interface WaysToSaveData {
   eyebrow: Html;
   title: HeadingData;

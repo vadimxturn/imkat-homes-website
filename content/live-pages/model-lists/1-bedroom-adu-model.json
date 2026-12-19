@@ -9,11 +9,10 @@
  "order": [
   "hero",
   "categoryModels",
-  "featuredPhotos",
   "benefits",
   "cardsAndPhoto",
   "paymentPlans",
-  "liveReviews",
+  "reviewsWall",
   "buildBanner"
  ],
  "classes": {
@@ -42,9 +41,6 @@
   "a190871": "dcda3c8",
   "0129041": "ed01e93",
   "8e637e0": "028e106",
-  "edd8366": "6279611",
-  "c8102b5": "77c6982",
-  "4676a4c": "c661eba",
   "392a496": "746ccd8",
   "afd973a": "58a6d5d",
   "e3d418e": "dbe1d3e"
@@ -63,7 +59,7 @@
     "label": "Book Free Consultation"
    },
    "button2": {
-    "href": "https://imkatconstruction.com/adu-projects/",
+    "href": "/adu-projects/",
     "icon": "@icon/265958b9",
     "label": "View Completed Projects"
    },
@@ -74,7 +70,8 @@
      "width": 104,
      "height": 32,
      "className": "attachment-large size-large wp-image-7732",
-     "decoding": "async"
+     "decoding": "async",
+     "loading": "lazy"
     }
    },
    "list4": {
@@ -137,9 +134,6 @@
     ]
    }
   },
-  "featuredPhotos": {
-   "featured": {}
-  },
   "benefits": {
    "eyebrow": "<p>Practical, Profitable, and Beautifully Built</p>",
    "title": {
@@ -164,7 +158,8 @@
      "width": 160,
      "height": 200,
      "className": "attachment-full size-full wp-image-317",
-     "decoding": "async"
+     "decoding": "async",
+     "loading": "lazy"
     }
    },
    "title4": {
@@ -179,7 +174,8 @@
      "width": 238,
      "height": 298,
      "className": "attachment-large size-large wp-image-5414",
-     "decoding": "async"
+     "decoding": "async",
+     "loading": "lazy"
     }
    },
    "title5": {
@@ -265,15 +261,6 @@
      }
     }
    ],
-   "title3": {
-    "tag": "h2",
-    "html": "Let’s turn your backyard into a beautiful, income-generating space — custom-designed and fully permitted."
-   },
-   "button": {
-    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
-    "icon": "@icon/0fbc9784",
-    "label": "Book Your Free Consultation"
-   },
    "photo": {
     "svg": "@icon/f6caff81"
    },
@@ -286,7 +273,7 @@
     "html": "Affordable Payment Plans Designed for Your 1-Bedroom ADU"
    },
    "text": "<p>Adding a 1-bedroom ADU is one of the smartest ways to boost property value — and with IMKAT’s flexible financing options, you can build now and pay over time. Whether it’s for family, guests, or rental income, we’ll help you find the right plan for your budget.</p>",
-   "list2": {
+   "list": {
     "inline": false,
     "items": [
      {
@@ -308,17 +295,13 @@
     ]
    },
    "button": {
-    "href": "https://imkatconstruction.com/adu-finance/",
+    "href": "/adu-finance/",
     "icon": "@icon/0fbc9784",
     "label": "Explore 1-Bedroom ADU Financing Options"
    }
   },
-  "liveReviews": {
-   "ids": {
-    "section": "dbfd0f0",
-    "widget": "4300de7"
-   },
-   "text": "<p>With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.</p>"
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
   },
   "buildBanner": {
    "photo": {

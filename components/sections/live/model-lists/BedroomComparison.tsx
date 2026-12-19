@@ -74,9 +74,9 @@ export default function BedroomComparison({ s, c }: SectionProps<BedroomComparis
                 <Heading id="66a89ce7" cls="adu-compare-card__title" d={s.title4} c={c} />
                 <Text id="4db1c0bd" cls="adu-compare-card__text" d={s.text7} c={c} />
                 <Box id="737e9375" cls="e-con-full adu-compare-card__stats elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con e-child" c={c}>
-                  {s.text2 && (
+                  {s.text8 && (
                     <Box id="637202b4" cls="e-con-full adu-compare-stat e-flex e-con e-child" c={c}>
-                      <Text id="3e7b0af5" cls="adu-compare-stat__value" d={s.text2} c={c} />
+                      <Text id="3e7b0af5" cls="adu-compare-stat__value" d={s.text8} c={c} />
                       {s.text3 && <Text id="39964851" cls="adu-compare-stat__label" d={s.text3} c={c} />}
                     </Box>
                   )}
@@ -91,7 +91,7 @@ export default function BedroomComparison({ s, c }: SectionProps<BedroomComparis
         </Box>
         <Box id="9c85ede" cls="e-con-full adu-compare-note e-flex e-con e-child" c={c}>
           <Image id="3e7cb58c" cls="adu-compare-note__icon" d={s.photo4} c={c} />
-          <Text id="145578a0" d={s.text8} c={c} />
+          <Text id="145578a0" d={s.text9} c={c} />
         </Box>
       </Box>
     </Box>

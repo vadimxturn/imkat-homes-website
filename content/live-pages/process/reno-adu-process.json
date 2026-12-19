@@ -19,6 +19,9 @@
   "latestCards",
   "faq"
  ],
+ "classes": {
+  "418bc52": "elementor-widget elementor-widget-heading"
+ },
  "ids": {
   "e13a5e4": "df48de8",
   "eb2f49d": "3edcc2b",
@@ -155,8 +158,7 @@
     "tag": "h2",
     "html": "Not All ADUs Look Alike!"
    },
-   "text": "<p>An ADU can be a <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">garage conversion</span>, <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">detached backyard home</span>, or even a cozy basement unit all count as Accessory Dwelling Units.</p>",
-   "text2": "<p>An ADU can be a <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">garage conversion</span>, <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">detached backyard home</span>, or even a cozy basement unit all count as Accessory Dwelling Units.</p>"
+   "text": "<p>An ADU can be a <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">garage conversion</span>, <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">detached backyard home</span>, or even a cozy basement unit all count as Accessory Dwelling Units.</p>"
   },
   "lastSteps": {
    "eyebrow": "<p>Phase 3</p>",

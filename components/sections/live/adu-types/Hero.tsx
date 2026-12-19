@@ -50,14 +50,13 @@ export default function Hero({ s, c }: SectionProps<HeroData>) {
             {s.list6 && <IconList id="8015954" cls="elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width" d={s.list6} c={c} />}
           </Box>
         )}
-        {s.list7 && <IconList id="69de349" cls="elementor-icon-list--layout-traditional elementor-list-item-link-full_width" d={s.list7} c={c} />}
         {s.photo3 && (
           <Box id="2921b7d" c={c}>
             <Image id="78423b7" eager={1} d={s.photo3} c={c} />
-            {s.list8 && <IconList id="8d027b8" cls="elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width" d={s.list8} c={c} />}
+            {s.list7 && <IconList id="8d027b8" cls="elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width" d={s.list7} c={c} />}
           </Box>
         )}
-        {s.list9 && <IconList id="ce49ff6" cls="elementor-icon-list--layout-traditional elementor-list-item-link-full_width" d={s.list9} c={c} />}
+        <IconList id="ce49ff6" cls="elementor-icon-list--layout-traditional elementor-list-item-link-full_width" d={s.list} c={c} />
       </Box>
     </Box>
   );

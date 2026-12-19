@@ -403,6 +403,10 @@ def name_sections(union, users, pages):
     for sid in union:
         families = {pages[p]['family'] for p in users[sid]}
         home[sid] = (families.pop() if len(families) == 1 else 'common', names[sid])
+    # a page finds its sections by name, in its family and in `common`
+    for (folder, name), n in collections.Counter(home.values()).items():
+        if n > 1 or folder != 'common' and ('common', name) in home.values():
+            stop(f'two sections are called {name} ({folder}): give one another name in scripts/livepages/sections.json')
     return home
 
 

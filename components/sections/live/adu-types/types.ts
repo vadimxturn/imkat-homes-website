@@ -1,5 +1,5 @@
 // What each section holds (attached, detached and pool house ADUs). Written by scripts/live-pages.py.
-import type { ButtonData, HeadingData, Html, IconData, IconListData, ImageData } from '@/types/cityPageWidgets';
+import type { ButtonData, HeadingData, Html, IconData, IconListData, ImageData, ModelsData } from '@/types/cityPageWidgets';
 
 export interface FeaturesData {
   eyebrow: Html;
@@ -16,6 +16,47 @@ export interface FeaturesData {
     icon: IconData;
   }[];
   items3?: {
+    title: HeadingData;
+    text: Html;
+    icon: IconData;
+  }[];
+}
+
+export interface StepCardsData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  items: {
+    photo: ImageData;
+    title: HeadingData;
+    text: Html;
+  }[];
+  items2: {
+    photo: ImageData;
+    title: HeadingData;
+    text: Html;
+  }[];
+  items3?: {
+    photo: ImageData;
+    title: HeadingData;
+    text: Html;
+  }[];
+  items4?: {
+    photo: ImageData;
+    title: HeadingData;
+    text: Html;
+  }[];
+}
+
+export interface PoolHouseUsesData {
+  html: Html;
+  title: HeadingData;
+  text: Html;
+  icon: IconData;
+  title2: HeadingData;
+  text2: Html;
+  icon2: IconData;
+  items: {
     title: HeadingData;
     text: Html;
     icon: IconData;
@@ -42,8 +83,6 @@ export interface HeroData {
   photo4?: ImageData;
   list6?: IconListData;
   list7?: IconListData;
-  list8?: IconListData;
-  list9?: IconListData;
 }
 
 export interface UseCasesData {
@@ -63,4 +102,11 @@ export interface UseCasesData {
   title4?: HeadingData;
   text5?: Html;
   title5?: HeadingData;
+}
+
+export interface ModelTabsData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  models: ModelsData;
 }

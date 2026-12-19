@@ -25,13 +25,6 @@ export interface LegalTextData {
     title: HeadingData;
     text: Html;
   }[];
-  title9?: HeadingData;
-  text9?: Html;
-  text10?: Html;
-  items2?: {
-    title: HeadingData;
-    text: Html;
-  }[];
 }
 
 export interface HeroData {

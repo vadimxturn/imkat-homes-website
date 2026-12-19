@@ -19,7 +19,7 @@ export default function Consultation({ s, c }: SectionProps<ConsultationData>) {
           <Heading id="6d374a51" cls="adu-title adu-title--sm" d={s.title} c={c} />
           <Text id="746f1132" d={s.text} c={c} />
           <Box id="76e65294" cls="e-con-full adu-consultation-badges e-flex e-con e-child" c={c}>
-            {s.items?.map((item, i) => {
+            {s.items.map((item, i) => {
               const id = ITEMS_IDS[i]!;
               return (
                 <Box key={id.box} id={id.box} cls="e-con-full adu-consultation-badge e-flex e-con e-child" settings='{"background_background":"classic"}' c={c}>

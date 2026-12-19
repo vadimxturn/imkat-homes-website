@@ -1,5 +1,5 @@
 // What each section holds (the 1, 2, 3 bedroom and duplex model lists). Written by scripts/live-pages.py.
-import type { ButtonData, HeadingData, Html, IconListData, ImageData } from '@/types/cityPageWidgets';
+import type { ButtonData, HeadingData, Html, IconBoxData, IconListData, ImageData } from '@/types/cityPageWidgets';
 import type { FeaturedProjectData, ModelFilterData } from '@/types/liveBlocks';
 
 export interface BedroomComparisonData {
@@ -25,8 +25,9 @@ export interface BedroomComparisonData {
   html4: Html;
   title4: HeadingData;
   text7: Html;
+  text8?: Html;
   photo4: ImageData;
-  text8: Html;
+  text9: Html;
 }
 
 export interface HeroData {
@@ -48,6 +49,26 @@ export interface HeroData {
   text3?: Html;
   button3?: ButtonData;
   button4?: ButtonData;
+}
+
+export interface BenefitsData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  title2: HeadingData;
+  text2: Html;
+  title3: HeadingData;
+  text3: Html;
+  photo: ImageData;
+  title4: HeadingData;
+  text4: Html;
+  photo2: ImageData;
+  title5: HeadingData;
+  text5: Html;
+  items: {
+    title: HeadingData;
+    text: Html;
+  }[];
 }
 
 export interface IncludedListData {
@@ -104,6 +125,17 @@ export interface TwoBathPlansData {
   text3: Html;
 }
 
+export interface IncludedCardsData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  items: {
+    card: IconBoxData;
+  }[];
+  photo: ImageData;
+  text2: Html;
+}
+
 export interface ConsultationData {
   html: Html;
   title: HeadingData;
@@ -152,9 +184,5 @@ export interface CategoryModelsData {
 }
 
 export interface FeaturedHomeData {
-  featured: FeaturedProjectData;
-}
-
-export interface FeaturedPhotosData {
   featured: FeaturedProjectData;
 }

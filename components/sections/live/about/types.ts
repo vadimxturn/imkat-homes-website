@@ -113,6 +113,16 @@ export interface CommunityData {
   button: ButtonData;
 }
 
+export interface DifferencesData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  list: IconListData;
+  button: ButtonData;
+  text2: Html;
+  icon: IconData;
+}
+
 export interface MilestonesData {
   title: HeadingData;
   text: Html;
@@ -126,4 +136,8 @@ export interface PhotoSliderData {
 export interface HeroData {
   title: HeadingData;
   text: Html;
+}
+
+export interface ScrollStoryData {
+  html: Html;
 }

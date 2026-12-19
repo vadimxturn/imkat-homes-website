@@ -3,55 +3,43 @@
  "like": "/1-bedroom-adu-model/",
  "sections": {
   "hero": {
-   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Explore IMKAT’s most-loved one-bedroom ADUs — energy-efficient, permit-ready, and designed for rental income, guest living or family comfort.</p>",
+   "text": "<p>Explore IMKAT’s most-loved one-bedroom ADUs — energy-efficient, permit-ready, and designed for rental income, guest living or family comfort.</p>",
    "button2": {
     "href": "/bay-area/adu-projects/"
-   },
-   "list4": {
-    "items": {
-     "$items": {
-      "1": {
-       "html": "68 Reviews"
-      }
-     }
-    }
    }
   },
   "categoryModels": {
-   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Browse our one-bedroom ADU models — each designed for comfort, energy efficiency and long-term value. Filter by size, bathroom count or budget to find the best fit for your lot.</p>"
+   "text": "<p>Browse our one-bedroom ADU models — each designed for comfort, energy efficiency and long-term value. Filter by size, bathroom count or budget to find the best fit for your lot.</p>"
   },
   "benefits": {
-   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Accessory dwelling units are no longer a trend — they are how Bay Area homeowners add housing without buying land. From rental income to multigenerational living, an ADU adds long-term value, flexibility and financial options.</p>",
+   "text": "<p>Accessory dwelling units are no longer a trend — they are how Bay Area homeowners add housing without buying land. From rental income to multigenerational living, an ADU adds long-term value, flexibility and financial options.</p>",
    "title2": {
     "html": "Earn Rental Income"
    },
-   "text2": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">A one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city — among the highest rents in the country.</p>",
-   "text3": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
-   "text4": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
+   "text2": "<p> A one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city — among the highest rents in the country. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\"></span></p>",
+   "text3": "<p>Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
+   "text4": "<p>Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
    "title5": {
     "html": "Permit-Ready Construction"
    },
-   "text5": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">IMKAT handles design, permits and construction from start to finish, including your city’s specific requirements.</p>",
+   "text5": "<p>IMKAT handles design, permits and construction from start to finish, including your city’s specific requirements.</p>",
    "items": {
     "$items": {
      "0": {
-      "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">A permitted ADU adds finished square footage and a second income stream to one of the most valuable pieces of land in the country.</p>"
+      "text": "<p>A permitted ADU adds finished square footage and a second income stream to one of the most valuable pieces of land in the country. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\"></span></p>"
      },
      "1": {
-      "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Build a flexible space that adapts as your family changes — guest room now, rental later, or the reverse.</p>"
+      "text": "<p>Build a flexible space that adapts as your family changes — guest room now, rental later, or the reverse.</p>"
      }
     }
    }
   },
   "cardsAndPhoto": {
-   "eyebrow": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Built With Everything You Need</p>",
-   "title": {
-    "html": "From Structure to Style — It's All Included"
-   },
+   "eyebrow": "<p>Built With Everything You Need</p>",
    "title2": {
     "html": "From Structure to Style — It's All Included"
    },
-   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Every IMKAT 1-Bedroom ADU is delivered as a complete, move-in-ready space, built with quality materials, energy-efficient systems and finishes that last.</p>",
+   "text": "<p>Every IMKAT 1-Bedroom ADU is delivered as a complete, move-in-ready space, built with quality materials, energy-efficient systems and finishes that last.</p>",
    "items": {
     "$items": {
      "0": {
@@ -88,14 +76,11 @@
       }
      }
     }
-   },
-   "title3": {
-    "html": "Let's turn your backyard into a finished, permitted second home — custom-designed for your lot."
    }
   },
   "paymentPlans": {
-   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Adding a one-bedroom ADU is one of the most effective ways to add value to a Bay Area property — and with flexible financing you can build now and pay over time. Whether it is for family, guests or rental income, we will help you find the right structure for your budget.</p>",
-   "list2": {
+   "text": "<p>Adding a one-bedroom ADU is one of the most effective ways to add value to a Bay Area property — and with flexible financing you can build now and pay over time. Whether it is for family, guests or rental income, we will help you find the right structure for your budget.</p>",
+   "list": {
     "items": {
      "$items": {
       "1": {
@@ -108,27 +93,26 @@
     "href": "/bay-area/adu-finance/"
    }
   },
-  "liveReviews": {
-   "text": "<p data-lfile-container=\"221c47ef-dfeb-4949-9aca-379264d98ee4\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team.</p>",
-   "filled": true
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
   },
   "buildBanner": {
-   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Tell us your address and we will tell you what your city allows — size, setbacks, fees and a realistic cost range for your lot.</p>",
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.",
    "list": {
     "items": {
      "$items": {
       "1": {
-       "html": "Licensed and insured California builders — CSLB #1094866"
+       "html": "Licensed &amp; insured Bay Area ADU builders"
       }
      }
     }
    },
-   "text2": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Tell us your address and we will tell you what your city allows — size, setbacks, fees and a realistic cost range for your lot.</p>",
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.</p>",
    "list2": {
     "items": {
      "$items": {
       "1": {
-       "html": "Licensed and insured California builders — CSLB #1094866"
+       "html": "Licensed &amp; insured Bay Area ADU builders"
       }
      }
     }

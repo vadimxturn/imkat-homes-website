@@ -1,123 +1,81 @@
 {
  "path": "/walnut-creek/duplex-adu-models/",
  "like": "/duplex-adu-models/",
- "order": [
-  "hero",
-  "categoryModels",
-  "featuredHome",
-  "benefits",
-  "cardsAndPhoto",
-  "paymentPlans",
-  "liveReviews",
-  "buildBanner",
-  "liveFaq"
- ],
- "ids": {
-  "89ce5cc": "d1a2640",
-  "96f8a39": "49e0f1f"
- },
  "sections": {
   "hero": {
    "title": {
     "html": "Duplex ADU Models for Walnut Creek Properties"
    },
-   "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">IMKAT’s duplex ADU puts two separate homes in one backyard structure. Rent both, or house family in one unit and a tenant in the other, subject to what your Walnut Creek lot allows.</p>",
+   "text": "<p data-end=\"278\" data-start=\"64\">IMKAT’s duplex ADU puts two separate homes in one backyard structure. Rent both, or house family in one unit and a tenant in the other, subject to what your Walnut Creek lot allows.</p>",
    "button2": {
     "href": "/walnut-creek/adu-projects/"
-   },
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "list": {
-    "items": {
-     "$items": {
-      "1": {
-       "html": "68 Reviews"
-      }
-     }
-    }
    },
    "title2": {
     "html": "Duplex ADU Models for Walnut Creek Properties"
    },
-   "text3": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">IMKAT’s duplex ADU puts two separate homes in one backyard structure. Rent both, or house family in one unit and a tenant in the other, subject to what your Walnut Creek lot allows.</p>",
+   "text3": "<p data-end=\"278\" data-start=\"64\">IMKAT’s duplex ADU puts two separate homes in one backyard structure. Rent both, or house family in one unit and a tenant in the other, subject to what your Walnut Creek lot allows.</p>",
    "button3": {
     "href": "/walnut-creek/adu-projects/"
    }
   },
   "categoryModels": {
-   "eyebrow": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">One Structure, Two Private Homes</p>",
+   "eyebrow": "<p>One Structure, Two Private Homes</p>",
    "title": {
-    "html": "See How a Duplex ADU Is Laid Out"
+    "html": "See How a Duplex ADU Is Laid Out<br/>"
    },
    "title2": {
     "html": "See How a Duplex ADU Is Laid Out"
    },
-   "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Our duplex plan fits two separate living units under one roof, each with its own kitchen and bathroom. Because it is a larger structure with two homes in it, we check your lot, zoning, and utility capacity before design begins.</p>"
-  },
-  "featuredHome": {
-   "featured": {}
+   "text": "<p>Our duplex plan fits two separate living units under one roof, each with its own kitchen and bathroom. Because it is a larger structure with two homes in it, we check your lot, zoning, and utility capacity before design begins.</p>"
   },
   "benefits": {
-   "eyebrow": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Two Homes, One Build</p>",
+   "eyebrow": "<p>Two Homes, One Build</p>",
    "title": {
-    "html": "More Housing From a Single Backyard Build"
+    "html": "More Housing From a Single Backyard Build<br/>"
    },
-   "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">A duplex ADU gives you two independent homes on one foundation. That opens up more ways to use the property: rent both for income, house a relative next to a tenant, or keep one unit for your own family. Returns depend on build cost, rents, and your financing, so run the numbers early.</p>",
+   "text": "<p>A duplex ADU gives you two independent homes on one foundation. That opens up more ways to use the property: rent both for income, house a relative next to a tenant, or keep one unit for your own family. Returns depend on build cost, rents, and your financing, so run the numbers early.</p>",
    "title2": {
     "html": "Flexible Rental Options"
    },
-   "text2": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">With two units you can rent both, rent one and house family in the other, or switch as your needs change. Every lease must run longer than 30 days under California law.</p>",
+   "text2": "With two units you can rent both, rent one and house family in the other, or switch as your needs change. Every lease must run longer than 30 days under California law. <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: normal;\"></span>",
    "title3": {
-    "html": "Independence Without Distance"
+    "html": "Independence Without Distance<br/>"
    },
-   "text3": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Parents, adult children, or guests can have a full home of their own, with a separate kitchen and bathroom, on the same lot.</p>",
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
+   "text3": "<p>Parents, adult children, or guests can have a full home of their own, with a separate kitchen and bathroom, on the same lot.</p>",
    "title4": {
     "html": "Independence Without Distance"
    },
-   "text4": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Parents, adult children, or guests can have a full home of their own, with a separate kitchen and bathroom, on the same lot.</p>",
-   "photo2": {
-    "photo": {
-     "loading": null
-    }
-   },
+   "text4": "<p>Parents, adult children, or guests can have a full home of their own, with a separate kitchen and bathroom, on the same lot.</p>",
    "title5": {
     "html": "One Team for Both Units"
    },
-   "text5": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">IMKAT handles design, permit submittal, and construction for the whole structure. A two-unit building may involve more plan review than a single small ADU, so we prepare the documents carefully.</p>",
+   "text5": "<p>IMKAT handles design, permit submittal, and construction for the whole structure. A two-unit building may involve more plan review than a single small ADU, so we prepare the documents carefully.</p>",
    "items": {
     "$items": {
      "0": {
       "title": {
        "html": "What It May Add to Value"
       },
-      "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">A 2024 study of Los Angeles ADUs found sale prices about 7% to 9% higher with an ADU. That study looked at ADUs in general, not duplex structures, so a local appraiser can estimate what two units could add to your home.</p>"
+      "text": "<p>A 2024 study of Los Angeles ADUs found sale prices about 7% to 9% higher with an ADU. That study looked at ADUs in general, not duplex structures, so a local appraiser can estimate what two units could add to your home.</p>"
      },
      "1": {
       "title": {
        "html": "Ready for Changing Needs"
       },
-      "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Today one unit may house a parent and the other a tenant. Later both could be rented, or one could become a home for an adult child.</p>"
+      "text": "<p>Today one unit may house a parent and the other a tenant. Later both could be rented, or one could become a home for an adult child.</p>"
      }
     }
    }
   },
   "cardsAndPhoto": {
-   "eyebrow": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">What Each Duplex Includes</p>",
+   "eyebrow": "<p>What Each Duplex Includes</p>",
    "title": {
     "html": "Two Complete Homes Under One Roof"
    },
    "title2": {
     "html": "Two Complete Homes Under One Roof"
    },
-   "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Each duplex is planned as two complete homes, with durable construction, modern interiors, and efficient layouts for both units.</p>",
+   "text": "<p>Each duplex is planned as two complete homes, with durable construction, modern interiors, and efficient layouts for both units.</p>",
    "items": {
     "$items": {
      "0": {
@@ -163,25 +121,22 @@
    }
   },
   "paymentPlans": {
-   "eyebrow": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Paying for a Duplex</p>",
-   "title": {
-    "html": "Financing a Two-Unit Build"
-   },
-   "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">A duplex ADU costs more than a single unit and can also bring in more rent, so the numbers deserve a careful look. We can introduce you to ADU-focused lenders, including our partner RenoFi, and help you compare payment options before you commit.</p>",
-   "list2": {
+   "eyebrow": "<p>Paying for a Duplex</p>",
+   "text": "<p>A duplex ADU costs more than a single unit and can also bring in more rent, so the numbers deserve a careful look. We can introduce you to ADU-focused lenders, including our partner RenoFi, and help you compare payment options before you commit.</p>",
+   "list": {
     "items": {
      "$items": {
       "0": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Low-Interest ADU Loans:</span> ADU-focused lenders and renovation loans may fit a two-unit build."
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Low-Interest ADU Loans:</span> ADU-focused lenders and renovation loans may fit a two-unit build."
       },
       "1": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Payment planning: </span> We help you compare monthly payments against expected rent, using realistic figures."
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Payment planning:</span> We help you compare monthly payments against expected rent, using realistic figures."
       },
       "2": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Pre-qualification help: </span> GetWe help you gather what lenders request so you can move forward with confidence."
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Pre-qualification help:</span> GetWe help you gather what lenders request so you can move forward with confidence."
       },
       "3": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Rent and value in context: </span> Weigh the build cost against rent and resale together, and budget for permit, utility, and landscaping costs."
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Rent and value in context:</span> Weigh the build cost against rent and resale together, and budget for permit, utility, and landscaping costs."
       }
      }
     }
@@ -190,19 +145,11 @@
     "href": "/walnut-creek/adu-finance/"
    }
   },
-  "liveReviews": {
-   "ids": {
-    "section": "dbfd0f0",
-    "widget": "4300de7"
-   },
-   "text": "<p>With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.</p>",
-   "filled": true
-  },
   "buildBanner": {
    "title": {
     "html": "Talk Through a Duplex ADU for Your Walnut Creek Lot"
    },
-   "text": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Share your lot details and goals, and we will tell you whether a duplex fits, what to expect on cost, and how the process runs.</p>",
+   "text": "<p>Share your lot details and goals, and we will tell you whether a duplex fits, what to expect on cost, and how the process runs.</p>",
    "list": {
     "items": {
      "$items": {
@@ -210,7 +157,7 @@
        "html": "Free consultation and lot review"
       },
       "1": {
-       "html": "Licensed, bonded, and insured builders"
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
       },
       "2": {
        "html": "Financing guidance available"
@@ -221,7 +168,7 @@
    "title2": {
     "html": "Talk Through a Duplex ADU for Your Walnut Creek Lot"
    },
-   "text2": "<p data-lfile-container=\"bf78066e-0948-47e1-94f0-b3705486d4fb\" data-pm-slice=\"1 1 []\">Share your lot details and goals, and we will tell you whether a duplex fits, what to expect on cost, and how the process runs.</p>",
+   "text2": "<p>Share your lot details and goals, and we will tell you whether a duplex fits, what to expect on cost, and how the process runs.</p>",
    "list2": {
     "items": {
      "$items": {
@@ -229,7 +176,7 @@
        "html": "Free consultation and lot review"
       },
       "1": {
-       "html": "Licensed, bonded, and insured builders"
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
       },
       "2": {
        "html": "Financing guidance available"
@@ -238,114 +185,51 @@
     }
    }
   },
-  "liveFaq": {
-   "ids": {
-    "section": "8a95281",
-    "aside": "a846ce5",
-    "card": "2191854",
-    "title": "a2fbc00",
-    "text": "241933e",
-    "contact": "81f4ca3",
-    "button": "8d06a3b",
-    "list": "1395481",
-    "accordion": "cc34112",
-    "items": [
-     [
-      "2140",
-      "c2c9920",
-      "ed7928e"
-     ],
-     [
-      "2141",
-      "29636af",
-      "168523f"
-     ],
-     [
-      "2142",
-      "72f629b",
-      "569f081"
-     ],
-     [
-      "2143",
-      "45edbe3",
-      "b6251ff"
-     ],
-     [
-      "2144",
-      "4fa1a45",
-      "9dc755d"
-     ],
-     [
-      "2145",
-      "779f38e",
-      "cfd2edc"
-     ],
-     [
-      "2146",
-      "e5e81fa",
-      "e8b94f0"
-     ],
-     [
-      "2147",
-      "dc3bf30",
-      "7702fde"
-     ],
-     [
-      "2148",
-      "15fe37f",
-      "ae255cf"
-     ]
-    ]
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About ADUs in Walnut Creek",
+    "text": "Everything you need to know about building, pricing and designing an ADU in Walnut Creek."
    },
-   "faq": {
-    "title": "Frequently Asked <br/>Questions About ADUs in Walnut Creek",
-    "text": "Everything you need to know about building, pricing and designing an ADU in Walnut Creek. Didn’t find your answer? Talk to an ADU Expert.",
-    "contact": "<p>Didn’t find your answer?</p>",
-    "button": "Talk to an ADU Expert",
-    "questions": [
-     {
+   "items": {
+    "$items": {
+     "0": {
       "question": "Can I build an ADU in Walnut Creek?",
-      "answer": "Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size."
+      "answerHtml": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
      },
-     {
+     "1": {
       "question": "How many ADUs can I build on my lot?",
-      "answer": "On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call."
+      "answerHtml": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
      },
-     {
+     "2": {
       "question": "How large can my ADU be?",
-      "answer": "Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft."
+      "answerHtml": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
      },
-     {
+     "3": {
       "question": "How tall can it be, and how close to the property line?",
-      "answer": "Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft."
+      "answerHtml": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
      },
-     {
+     "4": {
       "question": "Do I need to add parking?",
-      "answer": "Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion."
+      "answerHtml": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
      },
-     {
+     "5": {
       "question": "How long does the permit take?",
-      "answer": "The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions."
+      "answerHtml": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
      },
-     {
+     "6": {
       "question": "What fees will I pay?",
-      "answer": "An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate."
+      "answerHtml": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
      },
-     {
+     "7": {
       "question": "Do I have to live on the property?",
-      "answer": "Not for an ADU. Owner-occupancy can only be required for a Junior ADU."
+      "answerHtml": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
      },
-     {
+     "8": {
       "question": "Can I rent out my ADU?",
-      "answer": "Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays."
+      "answerHtml": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
      }
-    ],
-    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I build an ADU in Walnut Creek?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.\"}},{\"@type\":\"Question\",\"name\":\"How many ADUs can I build on my lot?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.\"}},{\"@type\":\"Question\",\"name\":\"How large can my ADU be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.\"}},{\"@type\":\"Question\",\"name\":\"How tall can it be, and how close to the property line?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to add parking?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.\"}},{\"@type\":\"Question\",\"name\":\"How long does the permit take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.\"}},{\"@type\":\"Question\",\"name\":\"What fees will I pay?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.\"}},{\"@type\":\"Question\",\"name\":\"Do I have to live on the property?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not for an ADU. Owner-occupancy can only be required for a Junior ADU.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.\"}}]}"
-   },
-   "href": "/contact-us/",
-   "newTab": true
-  },
-  "reviewsWall": null,
-  "faq": null
+    }
+   }
+  }
  }
 }

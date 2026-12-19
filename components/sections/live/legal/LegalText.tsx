@@ -17,9 +17,7 @@ const ITEMS_IDS = [
   { box: 'a0c0f5c', title: '3298f01', text: '73dc06c' },
   { box: '24fd86c', title: '11a336e', text: 'd9f6f3e' },
   { box: '115f0fe', title: '0b2ce99', text: '9788071' },
-] as const;
-
-const ITEMS_2_IDS = [
+  { box: '2cf6a3b', title: '66af60f', text: '44c53f3' },
   { box: '21fe4b1', title: '3b085ba', text: 'aed3e0d' },
   { box: '65a9ead', title: 'cec0438', text: '77e2ce1' },
   { box: '8b8db67', title: '05aa450', text: '36ebf29' },
@@ -74,22 +72,6 @@ export default function LegalText({ s, c }: SectionProps<LegalTextData>) {
           </Box>
           {s.items?.map((item, i) => {
             const id = ITEMS_IDS[i]!;
-            return (
-              <Box key={id.box} id={id.box} c={c}>
-                <Heading id={id.title} d={item.title} c={c} />
-                <Text id={id.text} d={item.text} c={c} />
-              </Box>
-            );
-          })}
-          {s.title9 && (
-            <Box id="2cf6a3b" c={c}>
-              <Heading id="66af60f" d={s.title9} c={c} />
-              {s.text9 && <Text id="44c53f3" d={s.text9} c={c} />}
-              {s.text10 && <Text id="f070d77" d={s.text10} c={c} />}
-            </Box>
-          )}
-          {s.items2?.map((item, i) => {
-            const id = ITEMS_2_IDS[i]!;
             return (
               <Box key={id.box} id={id.box} c={c}>
                 <Heading id={id.title} d={item.title} c={c} />

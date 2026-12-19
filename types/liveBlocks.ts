@@ -64,6 +64,8 @@ export interface ProjectListData {
   icons: CardIcons;
   small: (PhoneProjectCard & { id: string; bedrooms: string })[];
   smallIcons: PhoneProjectIcons;
+  /** Shown by the script when all projects are listed */
+  endMessage?: string;
   /** The list's own filter script, as WordPress sent it (run by the site's script loader) */
   script: string;
 }

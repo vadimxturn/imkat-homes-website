@@ -1,11 +1,25 @@
 {
  "path": "/reno/1-bedroom-adu-model/",
  "like": "/1-bedroom-adu-model/",
+ "order": [
+  "hero",
+  "categoryModels",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "liveReviews",
+  "buildBanner"
+ ],
  "sections": {
   "hero": {
    "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Explore IMKAT’s most-loved one-bedroom ADUs: energy-efficient, permit-ready, and designed for rental income, guest living or family comfort. Every model below fits comfortably within Reno’s ADU size standards on a qualifying lot.</p>",
    "button2": {
-    "href": "https://imkatconstruction.com/reno/adu-projects/"
+    "href": "/reno/adu-projects/"
+   },
+   "photo4": {
+    "photo": {
+     "loading": null
+    }
    },
    "list4": {
     "items": {
@@ -33,10 +47,20 @@
     "html": "Expand Your Living Space"
    },
    "text3": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
    "title4": {
     "html": "Expand Your Living Space"
    },
    "text4": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
    "title5": {
     "html": "Permit-Ready Construction"
    },
@@ -95,18 +119,19 @@
       }
      }
     }
-   },
-   "title3": {
-    "html": "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fully permitted."
    }
   },
   "paymentPlans": {
    "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 3 []\">A one-bedroom ADU is one of the most practical ways to add value and income to a Reno property, and our financing partners let you build now and pay over time.</p>",
    "button": {
-    "href": "https://imkatconstruction.com/reno/adu-finance/"
+    "href": "/reno/adu-finance/"
    }
   },
   "liveReviews": {
+   "ids": {
+    "section": "dbfd0f0",
+    "widget": "4300de7"
+   },
    "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
    "filled": true
   },
@@ -131,6 +156,7 @@
      }
     }
    }
-  }
+  },
+  "reviewsWall": null
  }
 }

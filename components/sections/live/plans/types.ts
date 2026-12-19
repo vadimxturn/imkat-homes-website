@@ -1,5 +1,5 @@
 // What each section holds (pre-approved and pre-planned ADUs). Written by scripts/live-pages.py.
-import type { ButtonData, HeadingData, Html, IconData, ImageData } from '@/types/cityPageWidgets';
+import type { ButtonData, HeadingData, Html, IconData, IconListData, ImageData } from '@/types/cityPageWidgets';
 
 export interface HeroData {
   eyebrow: Html;
@@ -62,4 +62,13 @@ export interface WhatTheyAreData {
     title: HeadingData;
     text: Html;
   }[];
+}
+
+export interface ListHeroData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  list: IconListData;
+  button: ButtonData;
+  button2: ButtonData;
 }

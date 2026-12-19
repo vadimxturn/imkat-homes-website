@@ -17,7 +17,7 @@
   "modelTabs",
   "buildBanner",
   "reviewsWall",
-  "latestCards",
+  "latestProjects",
   "faq"
  ],
  "classes": {
@@ -41,15 +41,9 @@
   "d23f2e7": "4138198",
   "bf296ae": "7a6a291",
   "f43f253": "aec5ca4",
-  "352b2af": "8a65c7f",
+  "860d679": "8a65c7f",
   "a2cae9a": "326f33b",
-  "f58fcf3": "f96d2f5",
-  "aad7c7e": "996006b",
-  "67abcd8": "4ac1aa0",
-  "2f892dc": "6d1b037",
-  "00a5f29": "2238ae0",
-  "d11f31f": "8f89cb2",
-  "ea86d82": "0141115"
+  "f58fcf3": "f96d2f5"
  },
  "sections": {
   "hero": {
@@ -133,27 +127,6 @@
      },
      {
       "html": "Trusted by 250+ homeowners"
-     }
-    ]
-   },
-   "list9": {
-    "inline": false,
-    "items": [
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "A separate building with no shared walls"
-     },
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "Design, permits and construction by one team"
-     },
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "Up to 1,200 sq. ft. under California law"
-     },
-     {
-      "icon": "@icon/3c17ca52",
-      "html": "Room for family, guests or a tenant"
      }
     ]
    }
@@ -490,7 +463,7 @@
   "reviewsWall": {
    "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
   },
-  "latestCards": {
+  "latestProjects": {
    "eyebrow": "<p>Our Projects</p>",
    "title": {
     "tag": "h2",

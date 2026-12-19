@@ -22,12 +22,11 @@
      }
     }
    },
-   "text3": "<p data-lfile-container=\"17ca85f7-f644-41ba-81fd-68eb2f4a46b8\" data-pm-slice=\"1 1 []\">NEVADA COST GUIDE</p>",
    "title2": {
     "html": "Garage Conversion Cost in Reno (2026 Guide)"
    },
-   "text4": "<p data-lfile-container=\"17ca85f7-f644-41ba-81fd-68eb2f4a46b8\" data-pm-slice=\"1 1 []\">Most Reno homeowners pay between <strong>$18,000 and $68,000</strong> to convert a garage into living space, and between <strong>$85,000 and $210,000</strong> for a full garage-to-ADU conversion including city fees. What you are converting the space <em>into</em> is the single biggest factor, and in Reno, so is what happens to the parking space you are building over.</p>",
-   "list4": {
+   "text3": "<p data-lfile-container=\"17ca85f7-f644-41ba-81fd-68eb2f4a46b8\" data-pm-slice=\"1 1 []\">Most Reno homeowners pay between <strong>$18,000 and $68,000</strong> to convert a garage into living space, and between <strong>$85,000 and $210,000</strong> for a full garage-to-ADU conversion including city fees. What you are converting the space <em>into</em> is the single biggest factor, and in Reno, so is what happens to the parking space you are building over.</p>",
+   "list3": {
     "items": {
      "$items": {
       "1": {
@@ -45,7 +44,7 @@
    "html": "<div class=\"imkat-cost-table\">\n<div class=\"imkat-cost-table__scroll\">\n<table>\n<thead>\n<tr>\n<th>Conversion Type</th>\n<th>Low</th>\n<th>Typical</th>\n<th>High</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-car garage → living space</td>\n<td>$18,000</td>\n<td>$28,000</td>\n<td>$42,000</td>\n</tr>\n<tr>\n<td>2-car garage → living space</td>\n<td>$28,000</td>\n<td>$45,000</td>\n<td>$68,000</td>\n</tr>\n<tr>\n<td>Garage → full ADU (all-in)</td>\n<td>$85,000</td>\n<td>$135,000</td>\n<td>$210,000</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n<style>\n.imkat-cost-table__scroll {\n  overflow-x: auto;\n  -webkit-overflow-scrolling: touch;\n}\n\n.imkat-cost-table table {\n  width: 100%;\n  table-layout: fixed;\n  border-collapse: collapse;\n  font-family: 'Montserrat', sans-serif;\n  font-size: 15px;\n  color: #0f0f0f;\n}\n\n.imkat-cost-table th,\n.imkat-cost-table td {\n  padding: 12px 10px;\n  text-align: left;\n  border: 1px solid #ece3d6;\n  vertical-align: top;\n  word-break: break-word;\n}\n\n.imkat-cost-table thead th {\n  background: #f3ebdf;\n  font-weight: 600;\n}\n\n.imkat-cost-table thead th:first-child {\n  width: 34%;\n}\n\n.imkat-cost-table tbody tr:nth-child(even) td {\n  background: #faf7f2;\n}\n\n@media (max-width: 767px) {\n  .imkat-cost-table table {\n    font-size: 14px;\n  }\n\n  .imkat-cost-table th,\n  .imkat-cost-table td {\n    padding: 10px 8px;\n  }\n}\n</style>",
    "text2": "<p data-lfile-container=\"17ca85f7-f644-41ba-81fd-68eb2f4a46b8\" data-pm-slice=\"1 1 []\">ADU figures include City of Reno permit and impact fees; living-space figures do not carry those fees. Assumes a sound existing slab and a one-car garage of about 240 to 280 sq. ft., a two-car of about 400 to 480 sq. ft. Your number depends on utility runs, parking, slab condition and finishes.</p>"
   },
-  "modelTabs": {
+  "latestProjects": {
    "title": {
     "html": "What You're Actually Paying For"
    },
@@ -139,7 +138,7 @@
     "county": "Washoe"
    }
   },
-  "financeBanner": {
+  "worthIt": {
    "title": {
     "html": "Is a Garage Conversion Worth It in Reno?"
    },

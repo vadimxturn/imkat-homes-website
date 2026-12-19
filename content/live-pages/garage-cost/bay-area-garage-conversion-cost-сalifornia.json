@@ -8,7 +8,6 @@
     "html": "Garage Conversion Cost in the Bay Area (2026 Guide)"
    },
    "text": "<div><div>Most Bay Area homeowners pay between $25,000 and $250,000 for a garage conversion, and the spread is that wide because two very different projects share the same name. Converting a garage into a bedroom or office sits at the low end. Converting it into a legal ADU, with a kitchen, bathroom and its own utility connections, costs several times more. Bay Area labour rates and permitting push both figures above the California average.</div></div>",
-   "text3": "<p>BAY AREA COST GUIDE</p>",
    "title2": {
     "html": "Garage Conversion Cost in the Bay Area (2026 Guide)"
    }
@@ -21,7 +20,7 @@
    "html": "<div class=\"imkat-cost-table\">\n<div class=\"imkat-cost-table__scroll\">\n<table>\n<thead>\n<tr>\n<th>Conversion Type</th>\n<th>Low</th>\n<th>Typical</th>\n<th>High</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-car garage (living space)</td>\n<td>$15,000</td>\n<td>$30,000</td>\n<td>$45,000</td>\n</tr>\n<tr>\n<td>2-car garage (living space)</td>\n<td>$25,000</td>\n<td>$45,000</td>\n<td>$65,000</td>\n</tr>\n<tr>\n<td>Full garage-to-ADU conversion</td>\n<td>$60,000</td>\n<td>$90,000</td>\n<td>$150,000</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>",
    "text2": "<div><div>These ranges answer the question most homeowners ask before they request a quote. Your actual number depends on your city’s permit and impact fees, how far utilities have to run, the condition of the existing slab and structure, and the finishes you choose.</div></div>"
   },
-  "modelTabs": {
+  "latestProjects": {
    "text": "<div><div>Design and permitting come first, followed by framing, insulation and the structural work needed to bring the space up to habitable standards. Drywall, flooring and electrical add up next. HVAC is required to keep the space comfortable year-round, and most older Bay Area garages need new windows and doors to meet egress and energy requirements.</div></div>"
   },
   "twoWays": {
@@ -51,7 +50,7 @@
     "county": "Alameda"
    }
   },
-  "financeBanner": {
+  "worthIt": {
    "text": "<div><div>A converted garage adds finished square footage to your property, and a legal ADU adds a second income stream. Bay Area rents are among the highest in the country — a one-bedroom unit rents for roughly $2,100 a month in Oakland, $2,770 in San Jose and over $4,000 in San Francisco — which means a garage-to-ADU conversion here recovers its cost faster than almost anywhere else in California.</div></div>",
    "button": {
     "href": "/bay-area/adu-finance/"

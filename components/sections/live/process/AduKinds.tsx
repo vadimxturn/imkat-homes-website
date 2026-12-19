@@ -16,7 +16,7 @@ export default function AduKinds({ s, c }: SectionProps<AduKindsData>) {
       <Box id="4712fcc" cls="e-con-full elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-child" settings='{"background_background":"classic"}' c={c}>
         <Image id="35fced8" d={s.photo} c={c} />
         <Heading id="e958a13" d={s.title} c={c} />
-        <Text id="3faf21c" d={s.text2} c={c} />
+        <Text id="3faf21c" d={s.text} c={c} />
       </Box>
     </Box>
   );

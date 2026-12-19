@@ -47,10 +47,12 @@ export default function CardsAndPhoto({ s, c }: SectionProps<CardsAndPhotoData>)
           </Box>
         )}
         <Box id="8e637e0" settings='{"background_background":"classic"}' c={c}>
-          <Box id="edd8366" c={c}>
-            <Heading id="c8102b5" cls="elementor-widget__width-initial" d={s.title3} c={c} />
-          </Box>
-          <Button id="4676a4c" cls="elementor-align-justify elementor-mobile-align-justify elementor-widget__width-auto" d={s.button} c={c} />
+          {s.title3 && (
+            <Box id="edd8366" c={c}>
+              <Heading id="c8102b5" cls="elementor-widget__width-initial" d={s.title3} c={c} />
+            </Box>
+          )}
+          {s.button && <Button id="4676a4c" cls="elementor-align-justify elementor-mobile-align-justify elementor-widget__width-auto" d={s.button} c={c} />}
           <Box id="392a496" c={c}>
             <Image id="afd973a" cls="elementor-widget-mobile__width-initial" d={s.photo} c={c} />
             <Text id="e3d418e" cls="elementor-widget-mobile__width-initial" d={s.text2} c={c} />

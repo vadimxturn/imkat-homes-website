@@ -1,144 +1,51 @@
 {
  "path": "/san-jose/2-bedroom-adu-models/",
  "like": "/2-bedroom-adu-models/",
- "order": [
-  "hero",
-  "categoryModels",
-  "featuredHome",
-  "benefits",
-  "cardsAndPhoto",
-  "paymentPlans",
-  "liveReviews",
-  "buildBanner",
-  "overview",
-  "planChooser",
-  "oneBathPlans",
-  "twoBathPlans",
-  "bedroomComparison",
-  "includedList",
-  "pricing",
-  "consultation",
-  "liveFaq"
- ],
  "sections": {
   "hero": {
    "title": {
     "html": "Two-Bedroom ADU Models &amp; Floor Plans in San Jose"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">Discover IMKAT’s most popular two-bedroom ADUs, thoughtfully engineered for privacy, comfort, and lasting Silicon Valley value. Ideal for multigenerational families, high-yield rental income, or guest living.</p>",
+   "text": "<p>Discover IMKAT’s most popular two-bedroom ADUs, thoughtfully engineered for privacy, comfort, and lasting Silicon Valley value. Ideal for multigenerational families, high-yield rental income, or guest living.</p>",
    "button2": {
     "href": "/san-jose/adu-projects/"
-   },
-   "photo3": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "list3": {
-    "items": {
-     "$items": {
-      "1": {
-       "html": "68 Reviews"
-      }
-     }
-    }
    },
    "title2": {
     "html": "Two-Bedroom ADU Models &amp; Floor Plans in San Jose"
    },
-   "text3": "<p data-pm-slice=\"1 1 []\">Discover IMKAT’s most popular two-bedroom ADUs, thoughtfully engineered for privacy, comfort, and lasting Silicon Valley value. Ideal for multigenerational families, high-yield rental income, or guest living.</p>"
+   "text3": "<p>Discover IMKAT’s most popular two-bedroom ADUs, thoughtfully engineered for privacy, comfort, and lasting Silicon Valley value. Ideal for multigenerational families, high-yield rental income, or guest living.</p>"
   },
   "categoryModels": {
    "title": {
-    "html": "Find the Perfect 2-Bedroom ADU <br/>for Your San Jose Lot"
+    "html": "Find the Perfect 2-Bedroom ADU for Your San Jose Lot"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">Browse our permit-ready 2-bedroom ADU models built for families, rentals, and multigenerational living. Four models (<code>B1</code>, <code>B2</code>, <code>B3</code>, and <code>L-1</code>) sit under 750 sq ft, waiving all San Jose school and park impact fees.</p>"
-  },
-  "featuredHome": {
-   "featured": {
-    "project": {
-     "photos": {
-      "$items": {
-       "0": {
-        "loading": null
-       },
-       "1": {
-        "loading": null
-       },
-       "2": {
-        "loading": null
-       },
-       "3": {
-        "loading": null
-       },
-       "4": {
-        "loading": null
-       },
-       "5": {
-        "loading": null
-       },
-       "6": {
-        "loading": null
-       },
-       "7": {
-        "loading": null
-       },
-       "8": {
-        "loading": null
-       },
-       "9": {
-        "loading": null
-       },
-       "10": {
-        "loading": null
-       },
-       "11": {
-        "loading": null
-       },
-       "12": {
-        "loading": null
-       }
-      }
-     }
-    }
-   }
+   "text": "<p>Browse our permit-ready 2-bedroom ADU models built for families, rentals, and multigenerational living. Four models ( B1, B2, B3, and L-1 ) sit under 750 sq ft, waiving all San Jose school and park impact fees.</p>"
   },
   "benefits": {
-   "text": "<p data-pm-slice=\"1 1 []\">A two-bedroom ADU is more than extra square footage. It is a flexible housing asset that strengthens property equity, unlocks top-tier rental income, and adapts to your family.</p>",
-   "text2": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Earn <strong>$3,200 to $4,000+/month</strong> in steady long-term or 30+ day corporate rental income.</p>",
-   "text3": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Add two private bedrooms for aging parents, adult children, or a dedicated home office.</p>",
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "text4": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Add two private bedrooms for aging parents, adult children, or a dedicated home office.</p>",
-   "photo2": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "text5": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>IMKAT’s pre-engineered plans and in-house permit specialists move your San Jose build forward faster.</p>",
+   "text": "<p>A two-bedroom ADU is more than extra square footage. It is a flexible housing asset that strengthens property equity, unlocks top-tier rental income, and adapts to your family.</p>",
+   "text2": "Earn <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: bold; line-height: normal;\">$3,200 to $4,000+/month</span> in steady long-term or 30+ day corporate rental income.",
+   "text3": "<p>Add two private bedrooms for aging parents, adult children, or a dedicated home office.</p>",
+   "text4": "<p>Add two private bedrooms for aging parents, adult children, or a dedicated home office.</p>",
+   "text5": "<p>IMKAT’s pre-engineered plans and in-house permit specialists move your San Jose build forward faster.</p>",
    "items": {
     "$items": {
      "0": {
       "title": {
        "html": "Strengthen Property Equity"
       },
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Add permitted, independently rentable square footage that boosts your home’s appraised resale value.</p>"
+      "text": "Add permitted, independently rentable square footage that boosts your home’s appraised resale value. <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\"></span>"
      },
      "1": {
       "title": {
        "html": "Waive City Impact Fees"
       },
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Build a 2-bedroom under 750 sq ft (<code>B1</code>, <code>B2</code>, <code>B3</code>, <code>L-1</code>) to skip impact fees.</p>"
+      "text": "<p>Build a 2-bedroom under 750 sq ft ( B1, B2, B3, L-1 ) to skip impact fees.</p>"
      }
     }
    }
   },
   "cardsAndPhoto": {
-   "eyebrow": "BUILT WITH EVERYTHING YOU NEED: ZERO STRESS",
-   "text": "<p data-pm-slice=\"1 1 []\">Every IMKAT 2-Bedroom ADU arrives as a complete, move-in-ready home built with durable materials, Title 24 energy systems, and modern finishes engineered for long-term comfort.</p>",
+   "text": "<p>Every IMKAT 2-Bedroom ADU arrives as a complete, move-in-ready home built with durable materials, Title 24 energy systems, and modern finishes engineered for long-term comfort.</p>",
    "items": {
     "$items": {
      "0": {
@@ -179,21 +86,21 @@
    }
   },
   "paymentPlans": {
-   "text": "<p data-pm-slice=\"1 1 []\">Building a two-bedroom ADU in Santa Clara County is straightforward with IMKAT’s lending partners. Whether you are housing family or building a high-return rental unit, our financing paths let you build now and pay over time while keeping your first mortgage untouched.</p>",
-   "list2": {
+   "text": "<p>Building a two-bedroom ADU in Santa Clara County is straightforward with IMKAT’s lending partners. Whether you are housing family or building a high-return rental unit, our financing paths let you build now and pay over time while keeping your first mortgage untouched.</p>",
+   "list": {
     "items": {
      "$items": {
       "0": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> </span><strong style=\"background-color: transparent\">After-Renovation Value Loans:</strong><span style=\"background-color: transparent\"> Borrow up to 90% of future post-ADU home value through RenoFi.</span>"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> After-Renovation Value Loans:</span> Borrow up to 90% of future post-ADU home value through RenoFi."
       },
       "1": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> </span><strong style=\"background-color: transparent\">Keep Your First Mortgage:</strong><span style=\"background-color: transparent\"> Use a HELOC or fixed home equity loan with predictable monthly payments.</span><span style=\"background-color: transparent\"></span><br/>"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Keep Your First Mortgage:</span> Use a HELOC or fixed home equity loan with predictable monthly payments."
       },
       "2": {
-       "html": "<strong style=\"background-color: transparent\">Fast Pre-Qualification:</strong><span style=\"background-color: transparent\"> Review loan terms in days and move your 2-bedroom ADU forward.</span>"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Pre-Qualification:</span> Review loan terms in days and move your 2-bedroom ADU forward."
       },
       "3": {
-       "html": "<strong style=\"background-color: transparent\">Qualify With Projected Rent:</strong><span style=\"background-color: transparent\"> Select lenders count future San Jose 2-bedroom rent toward your loan qualification.</span>"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Qualify With Projected Rent:</span> Select lenders count future San Jose 2-bedroom rent toward your loan qualification."
       }
      }
     }
@@ -202,19 +109,14 @@
     "href": "/san-jose/adu-finance/"
    }
   },
-  "liveReviews": {
-   "ids": {
-    "section": "dbfd0f0",
-    "widget": "4300de7"
-   },
-   "text": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical.</p>",
-   "filled": true
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
   },
   "buildBanner": {
    "title": {
     "html": "Let's Build Your San Jose 2-Bedroom ADU Together"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">Compare our two-bedroom layouts with an ADU specialist and see how IMKAT Homes delivers code-approved backyard homes for San Jose homeowners.</p>",
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for San Jose homeowners.",
    "list": {
     "items": {
      "$items": {
@@ -233,7 +135,7 @@
    "title2": {
     "html": "Let's Build Your San Jose 2-Bedroom ADU Together"
    },
-   "text2": "<p data-pm-slice=\"1 1 []\">Compare our two-bedroom layouts with an ADU specialist and see how IMKAT Homes delivers code-approved backyard homes for San Jose homeowners.</p>",
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for San Jose homeowners.</p>",
    "list2": {
     "items": {
      "$items": {
@@ -255,303 +157,190 @@
    "title": {
     "html": "Two-Bedroom ADU Models &amp; Floor Plans Built for San Jose"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">Some homeowners come to us knowing the exact model they want. Others spend weeks comparing square footage and rent projections, yet still land on a two-bedroom unit. Across 250+ ADU builds in California, the pattern holds true: the two-bedroom ADU outperforms every other configuration for long-term versatility. It commands premium rent from tech professionals or small families, comfortably houses aging parents with room for a caregiver or hobby room, and adapts as your household changes in ways a one-bedroom never can.</p>",
-   "text3": "<p data-pm-slice=\"1 1 []\">The 2-bedroom ADU is the most versatile option for the widest range of San Jose homeowners, representing the largest share of our portfolio.</p>",
-   "text4": "<p data-pm-slice=\"1 1 []\">Our 2-bedroom ADU models were not drafted in a vacuum. They were refined through real builds on real California lots, from compact San Jose urban parcels to wider suburban yards across Santa Clara County. Every layout reflects actual city plan-check feedback and the daily experience of the families living in them today. If you want to move forward with a proven 2-bedroom plan, we can guide you.</p>",
-   "photo2": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "photo3": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "photo4": {
-    "photo": {
-     "loading": null
-    }
-   }
+   "text": "<p>Some homeowners come to us knowing the exact model they want. Others spend weeks comparing square footage and rent projections, yet still land on a two-bedroom unit. Across 250+ ADU builds in California, the pattern holds true: the two-bedroom ADU outperforms every other configuration for long-term versatility. It commands premium rent from tech professionals or small families, comfortably houses aging parents with room for a caregiver or hobby room, and adapts as your household changes in ways a one-bedroom never can.</p>",
+   "text3": "<p>The 2-bedroom ADU is the most versatile option for the widest range of San Jose homeowners, representing the largest share of our portfolio.</p>",
+   "text4": "<p>Our 2-bedroom ADU models were not drafted in a vacuum. They were refined through real builds on real California lots, from compact San Jose urban parcels to wider suburban yards across Santa Clara County. Every layout reflects actual city plan-check feedback and the daily experience of the families living in them today. If you want to move forward with a proven 2-bedroom plan, we can guide you.</p>"
   },
   "planChooser": {
-   "text": "<p data-pm-slice=\"1 1 []\">Square footage shapes everything: your build budget, impact-fee exemptions, rear-yard footprint, and monthly rental income.</p>",
+   "text": "<p>Square footage shapes everything: your build budget, impact-fee exemptions, rear-yard footprint, and monthly rental income.</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "692-748",
-      "text2": "Four 2-bedroom models (including 2-bath options) that waive San Jose impact fees."
+      "eyebrow": "<p>692-748</p>",
+      "text2": "<p>Four 2-bedroom models (including 2-bath options) that waive San Jose impact fees.</p>"
      },
      "1": {
-      "eyebrow": "835 to 1,198",
-      "text2": "Full-sized 2-bedroom floor plans (R2, R3, and Spanish ADU) for larger lots."
+      "text2": "<p>Full-sized 2-bedroom floor plans (R2, R3, and Spanish ADU) for larger lots.</p>"
      }
     }
    },
-   "text2": "<p data-pm-slice=\"1 1 []\">Our standard 2-bedroom ADU floor plans run from 692 to 985 square feet, plus our featured 1,198 sq ft Spanish-style model for lots over 9,000 sq ft (where San Jose allows detached ADUs up to 1,200 sq ft). Plans under 750 sq ft (<code>B1</code>, <code>B2</code>, <code>B3</code>, and <code>L-1</code>) save thousands by waiving San Jose school and parkland impact fees, while larger plans maximize living room and bedroom dimensions.</p>",
-   "text3": "<p data-pm-slice=\"1 1 []\">Our team walks through this exact calculation during your free consultation, giving you a clear lot-fit answer in about thirty minutes.</p>"
+   "text2": "<p>Our standard 2-bedroom ADU floor plans run from 692 to 985 square feet, plus our featured 1,198 sq ft Spanish-style model for lots over 9,000 sq ft (where San Jose allows detached ADUs up to 1,200 sq ft). Plans under 750 sq ft ( B1, B2, B3, and L-1 ) save thousands by waiving San Jose school and parkland impact fees, while larger plans maximize living room and bedroom dimensions.</p>",
+   "text3": "<p>Our team walks through this exact calculation during your free consultation, giving you a clear lot-fit answer in about thirty minutes.</p>"
   },
   "oneBathPlans": {
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
    "html": "<span class=\"adu-badge adu-badge--self-start\">One-Bath Plans · 692 to 985 Sq Ft</span>",
-   "title": {
-    "html": "2-Bed, 1-Bath Plans (Models B2, B3, R2, R3)"
-   },
    "texts": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-pm-slice=\"1 1 []\">Our 2-bedroom, 1-bath layouts range from compact impact-fee-exempt models (<code>Model B2</code> at 692 sq ft and <code>Model B3</code> at 702 sq ft) to spacious accessible layouts (<code>Model R2</code> at 835 sq ft and <code>Model R3</code> at 985 sq ft).</p>"
+      "eyebrow": "<p>Our 2-bedroom, 1-bath layouts range from compact impact-fee-exempt models ( Model B2 at 692 sq ft and Model B3 at 702 sq ft) to spacious accessible layouts ( Model R2 at 835 sq ft and Model R3 at 985 sq ft).</p>"
      },
      "1": {
-      "eyebrow": "<p data-pm-slice=\"1 1 []\">Dedicating plumbing to one central full bathroom lowers construction costs and opens up generous square footage in the kitchen and living room. Models <code>B2</code> and <code>B3</code> also stay under 750 sq ft to waive San Jose impact fees.</p>"
+      "eyebrow": "<p>Dedicating plumbing to one central full bathroom lowers construction costs and opens up generous square footage in the kitchen and living room. Models B2 and B3 also stay under 750 sq ft to waive San Jose impact fees.</p>"
      }
     }
    },
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Homeowners who want a lower build cost and maximum living-room space</p>"
+      "eyebrow": "<p>Homeowners who want a lower build cost and maximum living-room space</p>"
      },
      "1": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Families housing aging parents or an adult child (<code>R2</code> and <code>R3</code> offer wider accessible layouts)</p>"
+      "eyebrow": "<p>Families housing aging parents or an adult child ( R2 and R3 offer wider accessible layouts)</p>"
      },
      "2": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>San Jose lots targeting zero school and parkland impact fees under 750 sq ft (<code>B2</code> and <code>B3</code>)</p>"
+      "eyebrow": "<p>San Jose lots targeting zero school and parkland impact fees under 750 sq ft ( B2 and B3 )</p>"
      }
     }
    }
   },
   "twoBathPlans": {
    "title": {
-    "html": "2-Bed, 2-Bath Plans (Models B1, L-1, Spanish)"
+    "html": "2-Bed, 2-Bath Plans (Models B1, L-1, Spanish)<br/>"
    },
-   "text": "<p data-pm-slice=\"1 1 []\">This is our most requested configuration. A 2-bedroom, 2-bathroom ADU changes how the home functions every day by giving each bedroom its own bathroom:</p>",
+   "text": "<p>This is our most requested configuration. A 2-bedroom, 2-bathroom ADU changes how the home functions every day by giving each bedroom its own bathroom:</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Professional roommates on different Silicon Valley work schedules</p>"
+      "eyebrow": "<p>Professional roommates on different Silicon Valley work schedules</p>"
      },
      "1": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Couples or small families who want a private primary suite and guest bath</p>"
+      "eyebrow": "<p>Couples or small families who want a private primary suite and guest bath</p>"
      },
      "2": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>High-yield rentals where two full baths command top monthly rent</p>"
+      "eyebrow": "<p>High-yield rentals where two full baths command top monthly rent</p>"
      }
     }
    },
-   "text2": "<p data-pm-slice=\"1 1 []\">Even better, IMKAT offers two smart 2-bed, 2-bath footprints (<strong>Model L-1 at 738 sq ft</strong> and <strong>Model B1 at 748 sq ft</strong>) engineered specifically to sit just under San Jose’s <strong>750 sq ft impact-fee exemption limit</strong>, saving you thousands in city school and park fees while still delivering two full bathrooms!</p>",
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   }
+   "text2": "<p>Even better, IMKAT offers two smart 2-bed, 2-bath footprints ( Model L-1 at 738 sq ft and Model B1 at 748 sq ft ) engineered specifically to sit just under San Jose’s 750 sq ft impact-fee exemption limit, saving you thousands in city school and park fees while still delivering two full bathrooms!</p>"
   },
   "bedroomComparison": {
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>A one-bedroom ADU costs less to build upfront and fits tight rear yards, but caps your monthly rent at single-tenant or couple rates ($2,600 to $3,100/mo in San Jose) over the life of the property.</p>",
-   "text2": "$2,800 to $4,000",
-   "text4": "+25% to 35%",
-   "photo2": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "text6": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>The two-bedroom ADU hits the sweet spot. Models up to 748 sq ft still waive San Jose impact fees and fit standard lots by right under California’s 800 sq ft rule while unlocking family and roommate rents.</p>",
+   "text": "<p>A one-bedroom ADU costs less to build upfront and fits tight rear yards, but caps your monthly rent at single-tenant or couple rates ($2,600 to $3,100/mo in San Jose) over the life of the property.</p>",
+   "text2": "<p>$2,600–$3,100</p>",
+   "text3": "<p>San Jose monthly rent</p>",
+   "text4": "<p>+25% to 35%</p>",
+   "text6": "<p>The two-bedroom ADU hits the sweet spot. Models up to 748 sq ft still waive San Jose impact fees and fit standard lots by right under California’s 800 sq ft rule while unlocking family and roommate rents.</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "$3,200 to $4,000+",
-      "text": "San Jose monthly rent"
+      "eyebrow": "<p>$3,200–$4,000+</p>",
+      "text": "<p>San Jose monthly rent</p>"
      },
      "1": {
-      "eyebrow": "$0 Impact Fees",
-      "text": "On models under 750 sq ft (B1, B2, B3, L-1)"
+      "eyebrow": "<p>$0 Impact Fees</p>",
+      "text": "<p>On models under 750 sq ft (B1, B2, B3, L-1)</p>"
      }
     }
    },
-   "photo3": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "text7": "A three-bedroom ADU gives you maximum square footage with maximum complexity, higher costs, longer permitting, and a larger lot footprint than most standard California yards can comfortably absorb.",
-   "text8": "<p data-pm-slice=\"1 1 []\">Among all the ADU models South Bay and Northern California homeowners build with IMKAT, two-bedroom units represent the largest share for both family use and rental ROI.</p>"
+   "text8": "<p>From about $4,300</p>",
+   "text9": "<p>Among all the ADU models South Bay and Northern California homeowners build with IMKAT, two-bedroom units represent the largest share for both family use and rental ROI.</p>"
   },
   "includedList": {
-   "text": "<p data-pm-slice=\"1 1 []\">Everything below is included standard on every 2-bedroom ADU we build:</p>",
+   "text": "<p>Everything below is included standard on every 2-bedroom ADU we build:</p>",
    "items": {
     "$items": {
      "0": {
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Architectural drafting, structural calculations, Title 24 energy reports, City of San Jose permit submittals, and plan-check responses managed internally by one team.</p>"
+      "text": "<p>Architectural drafting, structural calculations, Title 24 energy reports, City of San Jose permit submittals, and plan-check responses managed internally by one team.</p>"
      },
      "1": {
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Waterproof plank flooring, painted drywall, modern interior doors, and finished baseboards throughout.</p>"
+      "text": "<p>Waterproof plank flooring, painted drywall, modern interior doors, and finished baseboards throughout.</p>"
      },
      "2": {
       "title": {
        "html": "Fully equipped modern kitchen"
       },
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Custom shaker cabinetry, quartz countertops, deep stainless sink, garbage disposal, and full-size appliance hookups.</p>"
+      "text": "<p>Custom shaker cabinetry, quartz countertops, deep stainless sink, garbage disposal, and full-size appliance hookups.</p>"
      },
      "3": {
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Walk-in tile showers, modern vanities, mirrors, exhaust fans, and water-saving fixtures.</p>"
+      "text": "<p>Walk-in tile showers, modern vanities, mirrors, exhaust fans, and water-saving fixtures.</p>"
      },
      "4": {
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>High-density insulation, dual-pane tempered windows, solar-ready roof framing, and efficient mini-split HVAC systems.</p>"
+      "text": "<p>High-density insulation, dual-pane tempered windows, solar-ready roof framing, and efficient mini-split HVAC systems.</p>"
      },
      "5": {
-      "text": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Comprehensive structural and workmanship warranty coverage on every build, regardless of model size.</p>"
+      "text": "<p>Comprehensive structural and workmanship warranty coverage on every build, regardless of model size.</p>"
      }
     }
    }
   },
   "pricing": {
-   "text": "$220K to $350K+",
-   "text2": "<p data-pm-slice=\"1 1 []\">depending on model size &amp; site conditions</p>",
-   "text3": "<p data-pm-slice=\"1 1 []\">In San Jose and Santa Clara County, turnkey detached 2-bedroom ADU costs typically range from $220,000 to $350,000+, depending on square footage (692 vs. 1,198 sq ft), utility trenching length, and finish selections. Choosing one of our models under 750 sq ft (<code>B1</code>, <code>B2</code>, <code>B3</code>, <code>L-1</code>) also saves thousands in waived city impact fees.</p>",
+   "text": "<p>$220K to $350K+</p>",
+   "text2": "<p>depending on model size &amp; site conditions</p>",
+   "text3": "<p>In San Jose and Santa Clara County, turnkey detached 2-bedroom ADU costs typically range from $220,000 to $350,000+, depending on square footage (692 vs. 1,198 sq ft), utility trenching length, and finish selections. Choosing one of our models under 750 sq ft ( B1, B2, B3, L-1 ) also saves thousands in waived city impact fees.</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>Predictable 10 to 30 year monthly payments</p>"
+      "eyebrow": "<p>Predictable 10 to 30 year monthly payments</p>"
      },
      "2": {
-      "eyebrow": "<p data-pm-slice='1 1 [\"bullet_list\",{},\"list_item\",{}]'>After-renovation home equity options (up to 90% future value)</p>"
+      "eyebrow": "<p>After-renovation home equity options (up to 90% future value)</p>"
      }
     }
    },
-   "text5": "<p data-pm-slice=\"1 1 []\">What we never do is underquote to win a signature and recover margin through surprise change orders. The itemized estimate you receive reflects your actual San Jose build scope, and that transparency is why homeowners refer us to their neighbors.</p>"
+   "text5": "<p>What we never do is underquote to win a signature and recover margin through surprise change orders. The itemized estimate you receive reflects your actual San Jose build scope, and that transparency is why homeowners refer us to their neighbors.</p>"
   },
   "consultation": {
-   "text": "<p data-pm-slice=\"1 1 []\">Schedule a free consultation and our team will review your San Jose parcel, check rear-yard coverage and setbacks, and show you which 2-bedroom model fits best. You will leave with a clear picture of your build timeline, itemized cost, and projected rental return.</p>",
+   "text": "<p>Schedule a free consultation and our team will review your San Jose parcel, check rear-yard coverage and setbacks, and show you which 2-bedroom model fits best. You will leave with a clear picture of your build timeline, itemized cost, and projected rental return.</p>",
    "items": {
     "$items": {
      "3": {
-      "eyebrow": "San Jose &amp; South Bay"
+      "eyebrow": "<p>San Jose &amp; South Bay</p>"
      }
     }
    },
-   "text2": "<p data-pm-slice=\"1 1 []\">We are licensed, bonded, insured, and building across San Jose and all 22 Santa Clara County communities. When you are ready to discuss your backyard, the first conversation is free.</p>",
-   "photo": {
-    "photo": {
-     "loading": null
+   "text2": "<p>We are licensed, bonded, insured, and building across San Jose and all 22 Santa Clara County communities. When you are ready to discuss your backyard, the first conversation is free.</p>"
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> one-bedroom ADUs rent for about $2,770 a month in San Jose.</li><li><strong>Room for family:</strong> a parent or adult child lives on the property with their own kitchen, bath, and entrance.</li><li><strong>Flexibility:</strong> the same building works as an office now and a rental later.</li><li><strong>Property value:</strong> permitted, rentable square footage an appraiser can count.</li></ul>"
+     },
+     "1": {
+      "answerHtml": "<p>An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.</p>"
+     },
+     "2": {
+      "question": "How much does it cost to build an ADU in San Jose?",
+      "answerHtml": "<p>San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.</p>"
+     },
+     "3": {
+      "question": "How long does permitting take?",
+      "answerHtml": "<p>State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.</p>"
+     },
+     "5": {
+      "question": "What are California's size limits for ADUs?",
+      "answerHtml": "<ul><li><strong>Detached ADUs:</strong> up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> up to <strong>50% of the primary home’s floor area</strong>, or 800 sq. ft., whichever is greater.</li><li><strong>JADUs:</strong> max <strong>500 sq. ft.</strong></li></ul>"
+     },
+     "6": {
+      "answerHtml": "<p>Usually no. An ADU is part of your parcel. <strong>AB 1033</strong> lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. <strong>SB 9</strong> is lot splits, a different mechanism.</p>"
+     },
+     "7": {
+      "answerHtml": "<p>Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU’s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.</p>"
+     },
+     "8": {
+      "answerHtml": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/san-jose/adu-finance/\">Learn More Here</a></p>"
+     }
     }
    }
-  },
-  "liveFaq": {
-   "ids": {
-    "section": "66ea52e",
-    "aside": "4d0c565",
-    "card": "e2daae1",
-    "title": "09559f1",
-    "text": "6a584a9",
-    "contact": "00f548c",
-    "button": "8aa3b7e",
-    "list": "86aeea0",
-    "accordion": "cf77850",
-    "items": [
-     [
-      "2170",
-      "15ee8cc",
-      "cd3f06a"
-     ],
-     [
-      "2171",
-      "d205026",
-      "f704ff1"
-     ],
-     [
-      "2172",
-      "dba8f01",
-      "4ef0441"
-     ],
-     [
-      "2173",
-      "880b6d0",
-      "29849ae"
-     ],
-     [
-      "2174",
-      "1d6468a",
-      "8540d55"
-     ],
-     [
-      "2175",
-      "feece94",
-      "cc2e1f6"
-     ],
-     [
-      "2176",
-      "9135ba4",
-      "f26c553"
-     ],
-     [
-      "2177",
-      "4230cd0",
-      "ed8575e"
-     ],
-     [
-      "2178",
-      "25dd6b4",
-      "0577f3d"
-     ]
-    ]
-   },
-   "faq": {
-    "title": "Frequently Asked<br/>Questions About ADUs",
-    "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
-    "contact": "<p>Didn’t find your answer?</p>",
-    "button": "Talk to an ADU Expert",
-    "questions": [
-     {
-      "question": "What are the benefits of building an ADU?",
-      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 3 []\">ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> one-bedroom ADUs rent for about $2,770 a month in San Jose.</li><li><strong>Room for family:</strong> a parent or adult child lives on the property with their own kitchen, bath, and entrance.</li><li><strong>Flexibility:</strong> the same building works as an office now and a rental later.</li><li><strong>Property value:</strong> permitted, rentable square footage an appraiser can count.</li></ul>"
-     },
-     {
-      "question": "Do ADUs require separate utility connections?",
-      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.</p>"
-     },
-     {
-      "question": "How much does it cost to build an ADU in San Jose?",
-      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.</p>"
-     },
-     {
-      "question": "How long does permitting take?",
-      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.</p></div></div></div>"
-     },
-     {
-      "question": "Can I rent out my ADU?",
-      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.</p>"
-     },
-     {
-      "question": "What are California's size limits for ADUs?",
-      "answer": "<ul><li><strong>Detached ADUs:</strong> up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> up to <strong>50% of the primary home’s floor area</strong>, or 800 sq. ft., whichever is greater.</li><li><strong>JADUs:</strong> max <strong>500 sq. ft.</strong></li></ul>"
-     },
-     {
-      "question": "Can I sell an ADU separately from my home?",
-      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Usually no. An ADU is part of your parcel. <strong>AB 1033</strong> lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. <strong>SB 9</strong> is lot splits, a different mechanism.</p>"
-     },
-     {
-      "question": "How do ADUs impact property taxes?",
-      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU’s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.</p>"
-     },
-     {
-      "question": "Do you provide financing?",
-      "answer": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"nofollow noopener\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/san-jose/adu-finance/\">Learn More Here</a></p>"
-     }
-    ],
-    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:Rental income: one-bedroom ADUs rent for about $2,770 a month in San Jose.Room for family: a parent or adult child lives on the property with their own kitchen, bath, and entrance.Flexibility: the same building works as an office now and a rental later.Property value: permitted, rentable square footage an appraiser can count.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in San Jose?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.\"}},{\"@type\":\"Question\",\"name\":\"How long does permitting take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.\"}},{\"@type\":\"Question\",\"name\":\"What are California's size limits for ADUs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Detached ADUs: up to 1,200 sq. ft.Attached ADUs: up to 50% of the primary home&#8217;s floor area, or 800 sq. ft., whichever is greater.JADUs: max 500 sq. ft.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually no. An ADU is part of your parcel. AB 1033 lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. SB 9 is lot splits, a different mechanism.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU&#8217;s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
-   },
-   "href": "/san-jose/contact-us/"
-  },
-  "reviewsWall": null,
-  "faq": null
+  }
  }
 }

@@ -14,6 +14,9 @@
   "oneTeam",
   "estimateBanner"
  ],
+ "classes": {
+  "104ac44": "elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-text-editor"
+ },
  "sections": {
   "centeredHero": {
    "eyebrow": "<p>statewide since 2017</p>",
@@ -68,30 +71,12 @@
      }
     ]
    },
-   "text3": "<p>statewide since 2017</p>",
    "title2": {
     "tag": "h2",
     "html": "ADU Builders Across Northern Nevada"
    },
-   "text4": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">We design and build high-quality ADUs across Reno, Sparks and Washoe County with a streamlined, end-to-end process covering plans, permits, engineering and construction.</p>",
+   "text3": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">We design and build high-quality ADUs across Reno, Sparks and Washoe County with a streamlined, end-to-end process covering plans, permits, engineering and construction.</p>",
    "list3": {
-    "inline": true,
-    "items": [
-     {
-      "icon": "@icon/3b275ae0",
-      "html": "30+ years of combined experience"
-     },
-     {
-      "icon": "@icon/3b275ae0",
-      "html": "California license #1094866"
-     },
-     {
-      "icon": "@icon/3b275ae0",
-      "html": "250+ ADUs designed and built"
-     }
-    ]
-   },
-   "list4": {
     "inline": true,
     "items": [
      {

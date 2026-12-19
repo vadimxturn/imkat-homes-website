@@ -2,7 +2,8 @@
 import TwoWays from './TwoWays';
 import CostFactors from './CostFactors';
 import CostTable from './CostTable';
+import WorthIt from './WorthIt';
 import WaysToSave from './WaysToSave';
 import CityPrices from './CityPrices';
 
-export const SECTIONS = { twoWays: TwoWays, costFactors: CostFactors, costTable: CostTable, waysToSave: WaysToSave, cityPrices: CityPrices };
+export const SECTIONS = { twoWays: TwoWays, costFactors: CostFactors, costTable: CostTable, worthIt: WorthIt, waysToSave: WaysToSave, cityPrices: CityPrices };

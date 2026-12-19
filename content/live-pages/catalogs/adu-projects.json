@@ -50,6 +50,7 @@
   },
   "allProjects": {
    "projects": {
+    "endMessage": "No more projects to load.",
     "filters": [
      {
       "value": "",

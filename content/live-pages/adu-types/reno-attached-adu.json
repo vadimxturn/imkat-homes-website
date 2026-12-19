@@ -12,7 +12,7 @@
   "modelTabs",
   "buildBanner",
   "liveReviews",
-  "latestCards",
+  "latestProjects",
   "faq"
  ],
  "sections": {
@@ -213,7 +213,7 @@
    "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
    "filled": true
   },
-  "latestCards": {
+  "latestProjects": {
    "text": "<p>See how IMKAT Homes designs modern ADUs that seamlessly expand your living space. Each build enhances comfort, functionality, and long-term value. Featured below are completed projects from our California portfolio while our Reno builds are underway.</p>",
    "projects": {
     "cards": {

@@ -1,6 +1,30 @@
 // What each section holds (ADU design, engineering, permits and pre-construction). Written by scripts/live-pages.py.
 import type { ButtonData, HeadingData, Html, IconData, IconListData, ImageData } from '@/types/cityPageWidgets';
 
+export interface ProcessScrollData {
+  html: Html;
+  title: HeadingData;
+  text: Html;
+  text2: Html;
+  items: {
+    title: HeadingData;
+    text: Html;
+    text2: Html;
+  }[];
+}
+
+export interface ProcessSliderData {
+  eyebrow: Html;
+  title: HeadingData;
+  title2: HeadingData;
+  text: Html;
+  items: {
+    title: HeadingData;
+    text: Html;
+    text2: Html;
+  }[];
+}
+
 export interface IntroData {
   eyebrow: Html;
   title: HeadingData;

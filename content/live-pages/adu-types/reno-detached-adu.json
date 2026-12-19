@@ -12,13 +12,13 @@
   "modelTabs",
   "buildBanner",
   "liveReviews",
-  "latestCards",
-  "liveFaq"
+  "latestProjects",
+  "faq"
  ],
  "sections": {
   "hero": {
-   "eyebrow": "<p>Add Space. Add Comfort. Add Value Without Moving</p>",
-   "text": "<p>Add Space. Add Comfort. Add Value Without Moving</p>",
+   "eyebrow": "<p>Add Space Without Moving</p>",
+   "text": "<p>Add Space Without Moving</p>",
    "title2": {
     "html": "Home Addition Contractors in Reno and Sparks"
    },
@@ -59,24 +59,6 @@
    "photo4": {
     "photo": {
      "loading": null
-    }
-   },
-   "list9": {
-    "items": {
-     "$items": {
-      "0": {
-       "html": "Cost-effective alternative to moving"
-      },
-      "1": {
-       "html": "Full-service design &amp; construction team"
-      },
-      "2": {
-       "html": "Permits handled from submission to approval"
-      },
-      "3": {
-       "html": "Adds long-term property appreciation"
-      }
-     }
     }
    }
   },
@@ -248,7 +230,7 @@
     }
    },
    "button": {
-    "href": "https://imkatconstruction.com/reno/adu-finance/"
+    "href": "/reno/adu-finance/"
    }
   },
   "modelTabs": {
@@ -275,7 +257,7 @@
    "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
    "filled": true
   },
-  "latestCards": {
+  "latestProjects": {
    "title": {
     "html": "Explore Our Latest ADU Builds"
    },
@@ -284,7 +266,7 @@
     "cards": {
      "$items": {
       "0": {
-       "href": "https://imkatconstruction.com/reno/project/model-a3-adu/",
+       "href": "/reno/project/model-a3-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
         "alt": "Model A3 ADU",
@@ -316,7 +298,7 @@
        }
       },
       "1": {
-       "href": "https://imkatconstruction.com/reno/project/490-sqft-adu/",
+       "href": "/reno/project/490-sqft-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
         "alt": "490 SQFT ADU",
@@ -352,7 +334,7 @@
        }
       },
       "2": {
-       "href": "https://imkatconstruction.com/reno/project/model-b1-adu/",
+       "href": "/reno/project/model-b1-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
         "alt": "Model B1 ADU",
@@ -382,7 +364,7 @@
        }
       },
       "3": {
-       "href": "https://imkatconstruction.com/reno/project/model-b2-adu/",
+       "href": "/reno/project/model-b2-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
         "alt": "Model B2 ADU",
@@ -415,7 +397,7 @@
        }
       },
       "4": {
-       "href": "https://imkatconstruction.com/reno/project/c1-model-adu/",
+       "href": "/reno/project/c1-model-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
         "alt": "C1 Model ADU",
@@ -449,7 +431,7 @@
        }
       },
       "5": {
-       "href": "https://imkatconstruction.com/reno/project/attached-adu/",
+       "href": "/reno/project/attached-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
         "alt": "Attached ADU",
@@ -492,7 +474,7 @@
      "total": "53",
      "cards": [
       {
-       "href": "https://imkatconstruction.com/reno/project/model-a3-adu/",
+       "href": "/reno/project/model-a3-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
         "alt": "Model A3 ADU",
@@ -512,7 +494,7 @@
        ]
       },
       {
-       "href": "https://imkatconstruction.com/reno/project/490-sqft-adu/",
+       "href": "/reno/project/490-sqft-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
         "alt": "490 SQFT ADU",
@@ -532,7 +514,7 @@
        ]
       },
       {
-       "href": "https://imkatconstruction.com/reno/project/model-b1-adu/",
+       "href": "/reno/project/model-b1-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
         "alt": "Model B1 ADU",
@@ -552,7 +534,7 @@
        ]
       },
       {
-       "href": "https://imkatconstruction.com/reno/project/model-b2-adu/",
+       "href": "/reno/project/model-b2-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
         "alt": "Model B2 ADU",
@@ -572,7 +554,7 @@
        ]
       },
       {
-       "href": "https://imkatconstruction.com/reno/project/c1-model-adu/",
+       "href": "/reno/project/c1-model-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
         "alt": "C1 Model ADU",
@@ -592,7 +574,7 @@
        ]
       },
       {
-       "href": "https://imkatconstruction.com/reno/project/attached-adu/",
+       "href": "/reno/project/attached-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg",
         "alt": "Attached ADU",
@@ -615,95 +597,47 @@
     }
    }
   },
-  "liveFaq": {
-   "ids": {
-    "section": "3f1bd18",
-    "aside": "9a3da9f",
-    "card": "5093a9e",
-    "title": "7146217",
-    "text": "c71f81c",
-    "contact": "567e7fc",
-    "button": "49c807c",
-    "list": "c46e66b",
-    "accordion": "4243909",
-    "items": [
-     [
-      "6940",
-      "f7d1aae",
-      "9a4d165"
-     ],
-     [
-      "6941",
-      "3e25d4a",
-      "ff3972b"
-     ],
-     [
-      "6942",
-      "f6e03c6",
-      "9ef7972"
-     ],
-     [
-      "6943",
-      "e215511",
-      "8fbfdde"
-     ],
-     [
-      "6944",
-      "1e8d4fb",
-      "e48d1ec"
-     ],
-     [
-      "6945",
-      "9360caf",
-      "3ad700d"
-     ],
-     [
-      "6946",
-      "ed9e864",
-      "a4933b1"
-     ]
-    ]
-   },
-   "faq": {
-    "title": "Frequently Asked<br/>Questions About <br/>Attached ADUs",
-    "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
-    "contact": "<p>Didn’t find your answer?</p>",
-    "button": "Talk to an ADU Expert",
-    "questions": [
-     {
-      "question": "What is the difference between a home addition and an attached ADU?",
-      "answer": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">A home addition extends your house: another bedroom, a larger kitchen, a second story. It stays one dwelling. An attached ADU is a separate, self-contained home sharing a wall with yours, with its own kitchen, bathroom and entrance. The difference matters because an attached ADU is governed by Reno’s ADU ordinance and an addition is not.</p>"
-     },
-     {
-      "question": "How big can an attached ADU be in Reno?",
-      "answer": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">It depends on your zoning district, and the ADU must stay subordinate to the main house. In SF-3, for example, an attached ADU is capped at 1,600 sq. ft. or 50% of the principal structure, whichever is less. We check your zoning on the first call.</p>"
-     },
-     {
-      "question": "What are the other requirements for an attached ADU in Reno?",
-      "answer": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">The lot must be at least 5,000 sq. ft. One ADU per lot. One designated on-site parking space. The ADU must meet the same setbacks as the principal structure, comply with single-family residential design standards, and may not exceed the height of the existing home. The front door of an attached ADU may not be visible from the same street the main house’s front door faces.</p>"
-     },
-     {
-      "question": "Can an attached ADU share a wall and still be a separate unit?",
-      "answer": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Yes. Sharing a wall is what makes it attached. It remains an independent dwelling with its own kitchen, bathroom and entrance.</p>"
-     },
-     {
-      "question": "Where are attached ADUs usually built?",
-      "answer": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Most commonly off the rear or side of the house, or converted from an attached garage. In Reno the entrance placement rule often decides which side works, so we plan that early.</p>"
-     },
-     {
-      "question": "Do I need a permit for a home addition?",
-      "answer": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Yes. Any addition needs a building permit from the City of Reno. We prepare and submit the full package and manage the approvals.</p>"
-     },
-     {
-      "question": "Can I rent out an attached ADU?",
-      "answer": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Yes. Reno allows both long-term and short-term rental of ADUs. An ordinary home addition is not a separate dwelling and cannot be rented as one.</p>"
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About Attached ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
      }
-    ],
-    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is the difference between a home addition and an attached ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A home addition extends your house: another bedroom, a larger kitchen, a second story. It stays one dwelling. An attached ADU is a separate, self-contained home sharing a wall with yours, with its own kitchen, bathroom and entrance. The difference matters because an attached ADU is governed by Reno&#8217;s ADU ordinance and an addition is not.\"}},{\"@type\":\"Question\",\"name\":\"How big can an attached ADU be in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on your zoning district, and the ADU must stay subordinate to the main house. In SF-3, for example, an attached ADU is capped at 1,600 sq. ft. or 50% of the principal structure, whichever is less. We check your zoning on the first call.\"}},{\"@type\":\"Question\",\"name\":\"What are the other requirements for an attached ADU in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The lot must be at least 5,000 sq. ft. One ADU per lot. One designated on-site parking space. The ADU must meet the same setbacks as the principal structure, comply with single-family residential design standards, and may not exceed the height of the existing home. The front door of an attached ADU may not be visible from the same street the main house&#8217;s front door faces.\"}},{\"@type\":\"Question\",\"name\":\"Can an attached ADU share a wall and still be a separate unit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Sharing a wall is what makes it attached. It remains an independent dwelling with its own kitchen, bathroom and entrance.\"}},{\"@type\":\"Question\",\"name\":\"Where are attached ADUs usually built?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most commonly off the rear or side of the house, or converted from an attached garage. In Reno the entrance placement rule often decides which side works, so we plan that early.\"}},{\"@type\":\"Question\",\"name\":\"Do I need a permit for a home addition?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Any addition needs a building permit from the City of Reno. We prepare and submit the full package and manage the approvals.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out an attached ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reno allows both long-term and short-term rental of ADUs. An ordinary home addition is not a separate dwelling and cannot be rented as one.\"}}]}"
+    }
    },
-   "href": "https://imkatconstruction.com/reno/contact-us/"
+   "items": [
+    {
+     "question": "What is the difference between a home addition and an attached ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9a4d165 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a4d165\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">A home addition extends your house: another bedroom, a larger kitchen, a second story. It stays one dwelling. An attached ADU is a separate, self-contained home sharing a wall with yours, with its own kitchen, bathroom and entrance. The difference matters because an attached ADU is governed by Reno’s ADU ordinance and an addition is not.</p> </div>"
+    },
+    {
+     "question": "How big can an attached ADU be in Reno?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ff3972b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ff3972b\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">It depends on your zoning district, and the ADU must stay subordinate to the main house. In SF-3, for example, an attached ADU is capped at 1,600 sq. ft. or 50% of the principal structure, whichever is less. We check your zoning on the first call.</p> </div>"
+    },
+    {
+     "question": "What are the other requirements for an attached ADU in Reno?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9ef7972 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9ef7972\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">The lot must be at least 5,000 sq. ft. One ADU per lot. One designated on-site parking space. The ADU must meet the same setbacks as the principal structure, comply with single-family residential design standards, and may not exceed the height of the existing home. The front door of an attached ADU may not be visible from the same street the main house’s front door faces.</p> </div>"
+    },
+    {
+     "question": "Can an attached ADU share a wall and still be a separate unit?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-8fbfdde elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"8fbfdde\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Yes. Sharing a wall is what makes it attached. It remains an independent dwelling with its own kitchen, bathroom and entrance.</p> </div>"
+    },
+    {
+     "question": "Where are attached ADUs usually built?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-e48d1ec elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"e48d1ec\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Most commonly off the rear or side of the house, or converted from an attached garage. In Reno the entrance placement rule often decides which side works, so we plan that early.</p> </div>"
+    },
+    {
+     "question": "Do I need a permit for a home addition?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-3ad700d elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3ad700d\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Yes. Any addition needs a building permit from the City of Reno. We prepare and submit the full package and manage the approvals.</p> </div>"
+    },
+    {
+     "question": "Can I rent out an attached ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-a4933b1 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"a4933b1\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">Yes. Reno allows both long-term and short-term rental of ADUs. An ordinary home addition is not a separate dwelling and cannot be rented as one.</p> </div>"
+    }
+   ]
   },
-  "reviewsWall": null,
-  "faq": null
+  "reviewsWall": null
  }
 }

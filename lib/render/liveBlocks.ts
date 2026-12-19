@@ -101,7 +101,7 @@ export function projectList(d: ProjectListData): string {
       `<div class="projects-wrapper-new layout-mobile-grid" id="projects-wrapper-mobile">${d.small.map((c) => wrap('project-card-wrap-mg', c, phoneCard(c, d.smallIcons))).join('')}</div>` +
       '<div id="projects-sentinel"></div><div class="projects-loader" id="projects-loader" style="display:none;"><span class="loader-spinner"></span></div>' +
       '<div class="load-more-mg-wrap" id="projects-load-more-mobile-wrap"><button class="load-more-mg-btn" id="projects-load-more-mobile-btn" type="button">Load more</button></div>' +
-      `<p class="projects-end-msg" id="projects-end-msg" style="display:none;">No more projects to load.</p></div><script type="text/imkat-inline">${d.script}</script>`,
+      `${d.endMessage === undefined ? '' : `<p class="projects-end-msg" id="projects-end-msg" style="display:none;">${esc(d.endMessage)}</p>`}</div><script type="text/imkat-inline">${d.script}</script>`,
   );
 }
 

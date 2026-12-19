@@ -1,164 +1,76 @@
 {
  "path": "/walnut-creek/2-bedroom-adu-models/",
  "like": "/2-bedroom-adu-models/",
- "order": [
-  "hero",
-  "categoryModels",
-  "featuredHome",
-  "benefits",
-  "cardsAndPhoto",
-  "paymentPlans",
-  "liveReviews",
-  "buildBanner",
-  "overview",
-  "planChooser",
-  "oneBathPlans",
-  "twoBathPlans",
-  "bedroomComparison",
-  "includedList",
-  "pricing",
-  "consultation",
-  "liveFaq"
- ],
  "sections": {
   "hero": {
-   "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Two-Bedroom Backyard Homes</p>",
+   "eyebrow": "<p>Two-Bedroom Backyard Homes</p>",
    "title": {
     "html": "Two-Bedroom ADU Models and Floor Plans in Walnut Creek"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Compare IMKAT’s two-bedroom ADU designs for Walnut Creek lots, from 692 to 985 sq ft. They give you separate bedrooms for a parent, an adult child, roommates, or a long-term tenant, with room to share a kitchen and living area.</p>",
+   "text": "<p>Compare IMKAT’s two-bedroom ADU designs for Walnut Creek lots, from 692 to 985 sq ft. They give you separate bedrooms for a parent, an adult child, roommates, or a long-term tenant, with room to share a kitchen and living area.</p>",
    "button2": {
     "href": "/walnut-creek/adu-projects/"
    },
-   "photo3": {
-    "photo": {
-     "loading": null
-    }
+   "title2": {
+    "html": "Two-Bedroom ADU Models and Floor Plans in Walnut Creek"
    },
-   "list3": {
-    "items": {
-     "$items": {
-      "1": {
-       "html": "68 Reviews"
-      }
-     }
-    }
-   }
+   "text3": "<p>Compare IMKAT’s two-bedroom ADU designs for Walnut Creek lots, from 692 to 985 sq ft. They give you separate bedrooms for a parent, an adult child, roommates, or a long-term tenant, with room to share a kitchen and living area.</p>"
   },
   "categoryModels": {
-   "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Six Floor Plans, Two Bedrooms Each</p>",
+   "eyebrow": "<p>Six Floor Plans, Two Bedrooms Each</p>",
    "title": {
     "html": "Match a Two-Bedroom Plan to Your Lot and Household"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">A second bedroom opens up more ways to use the unit. All six plans below fall under Walnut Creek’s 1,000 sq ft limit for detached ADUs with two or more bedrooms.</p>"
-  },
-  "featuredHome": {
-   "featured": {
-    "project": {
-     "photos": {
-      "$items": {
-       "0": {
-        "loading": null
-       },
-       "1": {
-        "loading": null
-       },
-       "2": {
-        "loading": null
-       },
-       "3": {
-        "loading": null
-       },
-       "4": {
-        "loading": null
-       },
-       "5": {
-        "loading": null
-       },
-       "6": {
-        "loading": null
-       },
-       "7": {
-        "loading": null
-       },
-       "8": {
-        "loading": null
-       },
-       "9": {
-        "loading": null
-       },
-       "10": {
-        "loading": null
-       },
-       "11": {
-        "loading": null
-       },
-       "12": {
-        "loading": null
-       }
-      }
-     }
-    }
-   }
+   "text": "<p>A second bedroom opens up more ways to use the unit. All six plans below fall under Walnut Creek’s 1,000 sq ft limit for detached ADUs with two or more bedrooms.</p>"
   },
   "benefits": {
-   "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Room for Real Households</p>",
+   "eyebrow": "<p>Room for Real Households</p>",
    "title": {
-    "html": "Two Bedrooms, Twice the Ways to Use Your Backyard"
+    "html": "Two Bedrooms, Twice the Ways to Use Your Backyard<br/>"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">With two bedrooms, one backyard home can suit a parent plus a caregiver, two roommates splitting rent, or a small family. It is a layout that tends to stay useful as your household changes.</p>",
+   "text": "<p>With two bedrooms, one backyard home can suit a parent plus a caregiver, two roommates splitting rent, or a small family. It is a layout that tends to stay useful as your household changes.</p>",
    "title2": {
     "html": "Rent Potential"
    },
-   "text2": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Two-bedroom rentals in Walnut Creek run about $3,050 a month at the median, per <a href=\"https://www.renthop.com/average-rent-in/walnut-creek-ca\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">RentHop</a> (October 2026). A second bedroom widens your tenant pool, but your actual rent depends on size, finishes, and demand.</p>",
+   "text2": "Two-bedroom rentals in Walnut Creek run about $3,050 a month at the median, per <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: bold; line-height: normal;\">RentHop</span> (October 2026). A second bedroom widens your tenant pool, but your actual rent depends on size, finishes, and demand.",
    "title3": {
-    "html": "Coordinated From Plans to Handover"
+    "html": "Coordinated From Plans to Handover<br/>"
    },
-   "text3": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">One IMKAT team coordinates design, permit submittal, and construction, so you are not juggling separate firms from first sketch to final walkthrough.</p>",
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
+   "text3": "<p>One IMKAT team coordinates design, permit submittal, and construction, so you are not juggling separate firms from first sketch to final walkthrough.</p>",
    "title4": {
     "html": "Space for Everyone"
    },
-   "text4": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Each bedroom gets its own door, and the kitchen and living area stay shared, so privacy and togetherness both fit in the same home.</p>",
-   "photo2": {
-    "photo": {
-     "loading": null
-    }
-   },
+   "text4": "<p>Each bedroom gets its own door, and the kitchen and living area stay shared, so privacy and togetherness both fit in the same home.</p>",
    "title5": {
     "html": "Coordinated From Plans to Handover"
    },
-   "text5": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">One IMKAT team coordinates design, permit submittal, and construction, so you are not juggling separate firms from first sketch to final walkthrough.</p>",
+   "text5": "<p>One IMKAT team coordinates design, permit submittal, and construction, so you are not juggling separate firms from first sketch to final walkthrough.</p>",
    "items": {
     "$items": {
      "0": {
       "title": {
        "html": "Value Over Time"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">A 2024 study of Los Angeles ADUs found they raised property values by about 7% to 9%. Your result in Walnut Creek will vary with the home, the neighborhood, and the unit, so ask a local agent or appraiser.</p>"
+      "text": "A 2024 study of Los Angeles ADUs found they raised property values by about 7% to 9%. Your result in Walnut Creek will vary with the home, the neighborhood, and the unit, so ask a local agent or appraiser. <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\"></span>"
      },
      "1": {
       "title": {
        "html": "Ready for Whatever Comes Next"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Today it can be a home for a parent. Later it can become a place for an adult child or a rental that brings in income.</p>"
+      "text": "<p>Today it can be a home for a parent. Later it can become a place for an adult child or a rental that brings in income.</p>"
      }
     }
    }
   },
   "cardsAndPhoto": {
-   "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">What Your Build Includes</p>",
+   "eyebrow": "<p>What Your Build Includes</p>",
    "title": {
     "html": "Designed as a Complete Home, Inside and Out"
    },
    "title2": {
     "html": "Designed as a Complete Home, Inside and Out"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Each two-bedroom ADU is planned as a finished home, with layouts, structure, systems, and finishes specified before work begins.</p>",
+   "text": "<p>Each two-bedroom ADU is planned as a finished home, with layouts, structure, systems, and finishes specified before work begins.</p>",
    "items": {
     "$items": {
      "0": {
@@ -204,25 +116,25 @@
    }
   },
   "paymentPlans": {
-   "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Cost and Financing</p>",
+   "eyebrow": "<p>Cost and Financing</p>",
    "title": {
     "html": "Budgeting for a Two-Bedroom ADU"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Your price depends on the floor plan, square footage, site conditions, finishes, utility work, and permit requirements. A short site review lets us turn those variables into a number you can plan around.</p>",
-   "list2": {
+   "text": "<p>Your price depends on the floor plan, square footage, site conditions, finishes, utility work, and permit requirements. A short site review lets us turn those variables into a number you can plan around.</p>",
+   "list": {
     "items": {
      "$items": {
       "0": {
-       "html": "Monthly payment options"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Monthly payment options</span>"
       },
       "1": {
-       "html": "Loan programs for ADU projects"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Loan programs for ADU projects</span>"
       },
       "2": {
-       "html": "Help getting pre-approved"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Help getting pre-approved</span>"
       },
       "3": {
-       "html": "Home equity based borrowing"
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Home equity based borrowing</span>"
       }
      }
     }
@@ -231,19 +143,11 @@
     "href": "/walnut-creek/adu-finance/"
    }
   },
-  "liveReviews": {
-   "ids": {
-    "section": "dbfd0f0",
-    "widget": "4300de7"
-   },
-   "text": "<p>With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team.</p>",
-   "filled": true
-  },
   "buildBanner": {
    "title": {
     "html": "Let's Find the Right Two-Bedroom Plan for Your Lot"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">You have compared the models. A short conversation about your lot, your household, and your budget will show which one fits.</p>",
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Walnut Creek homeowners.",
    "list": {
     "items": {
      "$items": {
@@ -251,7 +155,7 @@
        "html": "Free consultation and lot walk-through"
       },
       "1": {
-       "html": "Design-to-build support from one team"
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
       },
       "2": {
        "html": "Help with permits and project management"
@@ -262,7 +166,7 @@
    "title2": {
     "html": "Let's Find the Right Two-Bedroom Plan for Your Lot"
    },
-   "text2": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">You have compared the models. A short conversation about your lot, your household, and your budget will show which one fits.</p>",
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Walnut Creek homeowners.</p>",
    "list2": {
     "items": {
      "$items": {
@@ -270,7 +174,7 @@
        "html": "Free consultation and lot walk-through"
       },
       "1": {
-       "html": "Design-to-build support from one team"
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
       },
       "2": {
        "html": "Help with permits and project management"
@@ -284,199 +188,159 @@
    "title": {
     "html": "Two-Bedroom ADUs That Suit Walnut Creek Homes and Lots"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">IMKAT has built more than 250 ADUs across California, and two-bedroom plans keep coming up for the same reasons: they can rent to a family or roommates, house an aging parent, give an adult child a place of their own, or simply give you room to grow.</p>",
-   "text2": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">A Balanced Size</p>",
-   "text3": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">At 692 to 985 sq ft, a two-bedroom ADU balances usable space against build cost and lot coverage. That makes it a sound fit for a rental, a multigenerational household, or a homeowner who wants a second home on the property.</p>",
-   "text4": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Our plans come from building on real California lots, from tight city parcels to wide suburban backyards. Each layout is drawn for practical living, efficient use of space, and the requirements California places on new ADUs.</p>",
-   "photo2": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "photo3": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "photo4": {
-    "photo": {
-     "loading": null
-    }
-   }
+   "text": "<p>IMKAT has built more than 250 ADUs across California, and two-bedroom plans keep coming up for the same reasons: they can rent to a family or roommates, house an aging parent, give an adult child a place of their own, or simply give you room to grow.</p>",
+   "text2": "<p>A Balanced Size</p>",
+   "text3": "<p>At 692 to 985 sq ft, a two-bedroom ADU balances usable space against build cost and lot coverage. That makes it a sound fit for a rental, a multigenerational household, or a homeowner who wants a second home on the property.</p>",
+   "text4": "<p>Our plans come from building on real California lots, from tight city parcels to wide suburban backyards. Each layout is drawn for practical living, efficient use of space, and the requirements California places on new ADUs.</p>"
   },
   "planChooser": {
    "html": "<span class=\"adu-badge\">Choose by Size</span>",
    "title": {
     "html": "Let Square Footage Guide Your Choice"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Six two-bedroom plans cover the sizes most homeowners weigh when adding a second home.</p>",
+   "text": "<p>Six two-bedroom plans cover the sizes most homeowners weigh when adding a second home.</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "692 to 985",
-      "text": "<p data-pm-slice=\"1 1 []\">Standard Lineup</p>",
-      "text2": "<p data-pm-slice=\"1 1 []\">Our standard 2-bedroom ADU models cover the everyday range many homeowners consider when planning a new secondary home.</p>"
+      "eyebrow": "<p>692 to 985</p>",
+      "text": "<p>Standard Lineup</p>",
+      "text2": "<p>Our standard 2-bedroom ADU models cover the everyday range many homeowners consider when planning a new secondary home.</p>"
      },
      "1": {
-      "text": "<p data-pm-slice=\"1 1 []\">Spanish-Style Model</p>",
-      "text2": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">A completed larger home, shown for reference. Local size limits decide what fits your lot.</p>"
+      "text": "<p>Spanish-Style Model</p>",
+      "text2": "<p>A completed larger home, shown for reference. Local size limits decide what fits your lot.</p>"
      },
      "2": {
-      "text2": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Walk through your lot and goals with our team and leave with a clearer next step.</p>"
+      "text2": "<p>Walk through your lot and goals with our team and leave with a clearer next step.</p>"
      }
     }
    },
-   "text2": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Our six standard two-bedroom plans run from 692 to 985 sq ft. If you want something larger, the 1,198 sq ft Spanish-style project shows what a bigger home can look like.</p>",
-   "text3": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Go smaller when budget or a tight lot is the priority. Go larger when you need more living space or a roomier layout.</p>"
+   "text2": "<p>Our six standard two-bedroom plans run from 692 to 985 sq ft. If you want something larger, the 1,198 sq ft Spanish-style project shows what a bigger home can look like.</p>",
+   "text3": "<p>Go smaller when budget or a tight lot is the priority. Go larger when you need more living space or a roomier layout.</p>"
   },
   "oneBathPlans": {
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
-   "html": "<span class=\"adu-badge adu-badge--self-start\">Compact Plans · 692 to 748 Sq Ftt</span>",
-   "title": {
-    "html": "Efficient Two-Bedroom Layouts"
-   },
+   "html": "<span class=\"adu-badge adu-badge--self-start\">Compact Plans · 692 to 748 Sq Ft</span>",
    "texts": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">The four smallest plans (B2, B3, L-1, and B1) keep the footprint efficient while still giving you two real bedrooms. They suit lots where coverage and yard space matter.</p>"
+      "eyebrow": "<p>The four smallest plans (B2, B3, L-1, and B1) keep the footprint efficient while still giving you two real bedrooms. They suit lots where coverage and yard space matter.</p>"
      },
      "1": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">A smaller footprint generally means a lower build cost and more yard left over.</p>"
+      "eyebrow": "<p>A smaller footprint generally means a lower build cost and more yard left over.</p>"
      }
     }
    },
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.14811\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.14812\",\"checked\":null}]'>A practical long-term rental</p>"
+      "eyebrow": "<p>A practical long-term rental</p>"
      },
      "1": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.14811\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.14842\",\"checked\":null}]'>A parent or adult child who wants their own space</p>"
+      "eyebrow": "<p>A parent or adult child who wants their own space</p>"
      },
      "2": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.14811\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.14893\",\"checked\":null}]'>Lots with limited coverage or yard space</p>"
+      "eyebrow": "<p>Lots with limited coverage or yard space</p>"
      }
     }
    }
   },
   "twoBathPlans": {
    "title": {
-    "html": "Larger Plans · 835 to 985 Sq Ft"
+    "html": "Larger Plans · 835 to 985 Sq Ft<br/>"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">R2 and R3 trade a bigger footprint for room to spread out: more living space, a roomier kitchen, and space for laundry and dining.</p>",
+   "text": "<p>R2 and R3 trade a bigger footprint for room to spread out: more living space, a roomier kitchen, and space for laundry and dining.</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.15207\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.15208\",\"checked\":null}]'>Roommates who want separate routines</p>"
+      "eyebrow": "<p>Roommates who want separate routines</p>"
      },
      "1": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.15207\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.15246\",\"checked\":null}]'>Couples who value extra privacy</p>"
+      "eyebrow": "<p>Couples who value extra privacy</p>"
      },
      "2": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.15207\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.15279\",\"checked\":null}]'>Multigenerational families</p>"
+      "eyebrow": "<p>Multigenerational families</p>"
      }
     }
    },
-   "text2": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">At 835 to 985 sq ft you are building a complete home, with full-size appliances, a dedicated laundry area, and a proper dining space. Each plan is adapted to your lot and engineered for submittal to the City of Walnut Creek.</p>",
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   }
+   "text2": "<p>At 835 to 985 sq ft you are building a complete home, with full-size appliances, a dedicated laundry area, and a proper dining space. Each plan is adapted to your lot and engineered for submittal to the City of Walnut Creek.</p>"
   },
   "bedroomComparison": {
    "html": "<span class=\"adu-badge\">Compare Your Options</span>",
    "title": {
     "html": "One, Two, or Three Bedrooms: Which Fits You?"
    },
-   "photo": {
-    "photo": {
-     "loading": null
-    }
-   },
    "title2": {
     "html": "Lower cost, smaller footprint"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">A one-bedroom ADU usually costs less to build and uses less of your yard. It suits a single tenant, a couple, or a parent, though a smaller unit may appeal to a narrower group of renters.</p>",
-   "text2": "$2,800 to $4,000",
-   "text4": "+25% to 35%",
-   "photo2": {
-    "photo": {
-     "loading": null
-    }
-   },
+   "text": "<p>A one-bedroom ADU usually costs less to build and uses less of your yard. It suits a single tenant, a couple, or a parent, though a smaller unit may appeal to a narrower group of renters.</p>",
+   "text2": "<p>$2,400–$2,900</p>",
+   "text3": "<p>Walnut Creek monthly rent</p>",
+   "text4": "<p>+25% to 35%</p>",
    "title3": {
     "html": "Two Bedrooms"
    },
-   "text6": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Two bedrooms add flexibility for families, roommates, and multigenerational living while staying within Walnut Creek’s 1,000 sq ft limit. Costs rise with size, but so does the range of people who can comfortably live there</p>",
+   "text6": "<p>Two bedrooms add flexibility for families, roommates, and multigenerational living while staying within Walnut Creek’s 1,000 sq ft limit. Costs rise with size, but so does the range of people who can comfortably live there.</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "$2,800 to $4,000"
+      "eyebrow": "<p>About $3,050</p>",
+      "text": "<p>Walnut Creek monthly rent</p>"
      },
      "1": {
-      "eyebrow": "+25% to 35%"
+      "eyebrow": "<p>+25% to 35%</p>"
      }
-    }
-   },
-   "photo3": {
-    "photo": {
-     "loading": null
     }
    },
    "title4": {
     "html": "Most space, most to plan"
    },
-   "text7": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">A three-bedroom ADU gives you the most room, but it also costs more, takes more design and permit work, and needs a larger part of the lot. In Walnut Creek, units with two or more bedrooms share the same 1,000 sq ft cap, so three bedrooms means smaller rooms.</p>",
-   "text8": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">The right answer depends on your lot, your budget, and who will live in the unit. A consultation can test all three options against your property.</p>"
+   "text7": "<p>A three-bedroom ADU gives you the most room, but it also costs more, takes more design and permit work, and needs a larger part of the lot. In Walnut Creek, units with two or more bedrooms share the same 1,000 sq ft cap, so three bedrooms means smaller rooms.</p>",
+   "text8": "<p>From about $4,300</p>",
+   "text9": "<p>The right answer depends on your lot, your budget, and who will live in the unit. A consultation can test all three options against your property.</p>"
   },
   "includedList": {
    "html": "<span class=\"adu-badge\">Standard Inclusions</span>",
    "title": {
     "html": "Included in Every IMKAT Two-Bedroom ADU"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Each of these comes standard on the two-bedroom plans we build:</p>",
+   "text": "<p>Each of these comes standard on the two-bedroom plans we build:</p>",
    "items": {
     "$items": {
      "0": {
       "title": {
        "html": "Design and Permitting Through One Team"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Architectural design, structural calculations, Title 24 documentation, permit submittals, and city follow-up are handled through IMKAT, with one point of contact for you.</p>"
+      "text": "<p>Architectural design, structural calculations, Title 24 documentation, permit submittals, and city follow-up are handled through IMKAT, with one point of contact for you.</p>"
      },
      "1": {
       "title": {
        "html": "Ready-to-Furnish Finishes"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Durable flooring, painted drywall, modern interior doors, and finished baseboards run throughout.</p>"
+      "text": "<p>Durable flooring, painted drywall, modern interior doors, and finished baseboards run throughout.</p>"
      },
      "2": {
       "title": {
        "html": "Equipped Kitchen"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Cabinetry, countertops, and modern appliances are installed, with a layout planned for everyday cooking.</p>"
+      "text": "<p>Cabinetry, countertops, and modern appliances are installed, with a layout planned for everyday cooking.</p>"
      },
      "3": {
       "title": {
        "html": "Complete Bathrooms"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Quality tile, proper vanities, and efficient fixtures complete each bathroom.</p>"
+      "text": "<p>Quality tile, proper vanities, and efficient fixtures complete each bathroom.</p>"
      },
      "4": {
       "title": {
        "html": "Energy Code Compliance"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">High-performance insulation, double-pane windows, and efficient climate systems are built in to meet Title 24.</p>"
+      "text": "<p>High-performance insulation, double-pane windows, and efficient climate systems are built in to meet Title 24.</p>"
      },
      "5": {
       "title": {
        "html": "Structural Warranty on Every Build"
       },
-      "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Every project carries a structural warranty, whatever its size or price.</p>"
+      "text": "<p>Every project carries a structural warranty, whatever its size or price.</p>"
      }
     }
    }
@@ -486,164 +350,76 @@
    "title": {
     "html": "Two-Bedroom ADU Cost Guide for Walnut Creek"
    },
-   "text": "$150K to $300K+",
-   "text3": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">Across the East Bay, detached ADUs often run $400 to $600 per square foot, which puts the six standard plans in this range. Simple, level lots tend to land at the low end; hillside sites, long utility runs, and premium finishes push toward the high end. The most accurate figure comes from a free estimate on your actual property.</p>",
-   "text4": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">We work with lenders that understand ADU projects:</p>",
+   "text": "<p>$150K to $300K+</p>",
+   "text3": "<p>Across the East Bay, detached ADUs often run $400 to $600 per square foot, which puts the six standard plans in this range. Simple, level lots tend to land at the low end; hillside sites, long utility runs, and premium finishes push toward the high end. The most accurate figure comes from a free estimate on your actual property.</p>",
+   "text4": "<p>We work with lenders that understand ADU projects:</p>",
    "items": {
     "$items": {
      "0": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.21114\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.21115\",\"checked\":null}]'>Predictable monthly payments</p>"
+      "eyebrow": "<p>Predictable monthly payments</p>"
      },
      "1": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.21114\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.21145\",\"checked\":null}]'>Pre-approval guidance</p>"
+      "eyebrow": "<p>Pre-approval guidance</p>"
      },
      "2": {
-      "eyebrow": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice='1 1 [\"list\",{\"bid\":\"m71jbvmbvph.21114\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"m71jbvmbvph.21168\",\"checked\":null}]'>Home equity based loans</p>"
+      "eyebrow": "<p>Home equity based loans</p>"
      }
     }
    },
-   "text5": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">We do not lowball a bid to win the job and make up the difference with change orders. Your estimate reflects the real build, and that predictability is something past clients mention when they refer friends.</p>"
+   "text5": "<p>We do not lowball a bid to win the job and make up the difference with change orders. Your estimate reflects the real build, and that predictability is something past clients mention when they refer friends.</p>"
   },
   "consultation": {
    "html": "<span class=\"adu-badge\">Next Step</span>",
    "title": {
     "html": "Plan Your Two-Bedroom ADU With Our Team"
    },
-   "text": "<p data-lfile-container=\"ba703b09-5812-477b-9856-2e9b0cbd410c\" data-pm-slice=\"1 1 []\">In a free consultation, our team reviews your Walnut Creek lot, listens to your goals, and shows you which two-bedroom plan suits your situation. You leave with a clearer view of the timeline, a realistic cost range, and a layout that works in your backyard.</p>",
-   "items": [
-    {
-     "photo": {
-      "svg": "@icon/b09959e0"
+   "text": "<p>In a free consultation, our team reviews your Walnut Creek lot, listens to your goals, and shows you which two-bedroom plan suits your situation. You leave with a clearer view of the timeline, a realistic cost range, and a layout that works in your backyard.</p>"
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About ADUs in Walnut Creek",
+    "text": "Everything you need to know about building, pricing and designing an ADU in Walnut Creek."
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "Can I build an ADU in Walnut Creek?",
+      "answerHtml": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
      },
-     "eyebrow": "<p>Licensed</p>"
-    },
-    {
-     "photo": {
-      "svg": "@icon/b09959e0"
+     "1": {
+      "question": "How many ADUs can I build on my lot?",
+      "answerHtml": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
      },
-     "eyebrow": "<p>Bonded</p>"
-    },
-    {
-     "photo": {
-      "svg": "@icon/b09959e0"
+     "2": {
+      "question": "How large can my ADU be?",
+      "answerHtml": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
      },
-     "eyebrow": "<p>Insured</p>"
-    }
-   ],
-   "photo": {
-    "photo": {
-     "loading": null
+     "3": {
+      "question": "How tall can it be, and how close to the property line?",
+      "answerHtml": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+     },
+     "4": {
+      "question": "Do I need to add parking?",
+      "answerHtml": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+     },
+     "5": {
+      "question": "How long does the permit take?",
+      "answerHtml": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+     },
+     "6": {
+      "question": "What fees will I pay?",
+      "answerHtml": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+     },
+     "7": {
+      "question": "Do I have to live on the property?",
+      "answerHtml": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+     },
+     "8": {
+      "question": "Can I rent out my ADU?",
+      "answerHtml": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+     }
     }
    }
-  },
-  "liveFaq": {
-   "ids": {
-    "section": "c03aab3",
-    "aside": "e94325a",
-    "card": "c199751",
-    "title": "fe5a3bf",
-    "text": "b05d217",
-    "contact": "9a84bcd",
-    "button": "428cfa7",
-    "list": "3ddf022",
-    "accordion": "39280c0",
-    "items": [
-     [
-      "5990",
-      "132e93e",
-      "de7a50c"
-     ],
-     [
-      "5991",
-      "dc514c7",
-      "5ad5f63"
-     ],
-     [
-      "5992",
-      "b5361bd",
-      "b3062cf"
-     ],
-     [
-      "5993",
-      "088993e",
-      "d41bc1d"
-     ],
-     [
-      "5994",
-      "b46c6d5",
-      "d1ac3ea"
-     ],
-     [
-      "5995",
-      "4dd293e",
-      "cce7267"
-     ],
-     [
-      "5996",
-      "71fed1a",
-      "4f239e7"
-     ],
-     [
-      "5997",
-      "b345059",
-      "abebd59"
-     ],
-     [
-      "5998",
-      "a275c7b",
-      "b23810e"
-     ]
-    ]
-   },
-   "faq": {
-    "title": "Frequently Asked <br/>Questions About ADUs in Walnut Creek",
-    "text": "Everything you need to know about building, pricing and designing an ADU in Walnut Creek. Didn’t find your answer? Talk to an ADU Expert.",
-    "contact": "<p>Didn’t find your answer?</p>",
-    "button": "Talk to an ADU Expert",
-    "questions": [
-     {
-      "question": "Can I build an ADU in Walnut Creek?",
-      "answer": "Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size."
-     },
-     {
-      "question": "How many ADUs can I build on my lot?",
-      "answer": "On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call."
-     },
-     {
-      "question": "How large can my ADU be?",
-      "answer": "Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft."
-     },
-     {
-      "question": "How tall can it be, and how close to the property line?",
-      "answer": "Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft."
-     },
-     {
-      "question": "Do I need to add parking?",
-      "answer": "Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion."
-     },
-     {
-      "question": "How long does the permit take?",
-      "answer": "The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions."
-     },
-     {
-      "question": "What fees will I pay?",
-      "answer": "An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate."
-     },
-     {
-      "question": "Do I have to live on the property?",
-      "answer": "Not for an ADU. Owner-occupancy can only be required for a Junior ADU."
-     },
-     {
-      "question": "Can I rent out my ADU?",
-      "answer": "Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays."
-     }
-    ],
-    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I build an ADU in Walnut Creek?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.\"}},{\"@type\":\"Question\",\"name\":\"How many ADUs can I build on my lot?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.\"}},{\"@type\":\"Question\",\"name\":\"How large can my ADU be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.\"}},{\"@type\":\"Question\",\"name\":\"How tall can it be, and how close to the property line?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to add parking?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.\"}},{\"@type\":\"Question\",\"name\":\"How long does the permit take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.\"}},{\"@type\":\"Question\",\"name\":\"What fees will I pay?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.\"}},{\"@type\":\"Question\",\"name\":\"Do I have to live on the property?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not for an ADU. Owner-occupancy can only be required for a Junior ADU.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.\"}}]}"
-   },
-   "href": "/contact-us/",
-   "newTab": true
-  },
-  "reviewsWall": null,
-  "faq": null
+  }
  }
 }

@@ -142,7 +142,8 @@ def p_project_list(w):
         c, i = W.p_phone_card(only(wrap))
         own = {k: v for k, v in i.items() if small_icons.setdefault(k, v) != v}
         small.append({**c, 'id': wrap['data-project-id'], 'bedrooms': wrap['data-bedroom'], **({'icons': own} if own else {})})
-    return {'filters': [{'value': b['data-bedroom'], 'label': text_of(b)} for b in kids(box.select_one('.projects-filters'))],
+    end = box.select_one('#projects-end-msg')
+    return {**({'endMessage': text_of(end)} if end else {}), 'filters': [{'value': b['data-bedroom'], 'label': text_of(b)} for b in kids(box.select_one('.projects-filters'))],
             'cards': cards, 'icons': icons, 'small': small, 'smallIcons': small_icons, 'script': script.string}
 
 
