@@ -1,0 +1,81 @@
+{
+  "path": "/project/ascolano-adu/",
+  "file": "content/wp/html/project-ascolano-adu.html",
+  "title": "Ascolano ADU",
+  "location": "Fair Oaks",
+  "area": "952",
+  "bedrooms": "2",
+  "bathrooms": "2",
+  "yearBuilt": "2024",
+  "style": "Modern",
+  "details": "The Ascolano ADU is a modern 952 sq. ft. home in Fair Oaks featuring 2 bedrooms, 2 bathrooms, and an open concept layout designed for comfortable, functional living.",
+  "highlightTitle": "Project Gallery",
+  "highlightText": "",
+  "tourUrl": "",
+  "videoUrl": "",
+  "videoCover": "",
+  "topPhotos": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031558/F02A6500.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031611/F02A6502.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031458/F02A6485.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031431/F02A6478.jpg",
+      "alt": ""
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031621/F02A6509.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031558/F02A6500.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031611/F02A6502.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031544/F02A6494.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031532/F02A6493.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031522/F02A6487.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031510/F02A6486.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031458/F02A6485.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031444/F02A6482.jpg",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031431/F02A6478.jpg",
+      "alt": ""
+    }
+  ]
+}

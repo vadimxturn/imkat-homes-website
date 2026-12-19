@@ -1,7 +1,9 @@
 import { APIError, type CollectionConfig } from 'payload';
 import { canPublishSeo, loggedIn } from '../access/roles';
+import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
-import { SEO_FILES, seoPagesJsonFromEdit } from '../contentTypes/seoPages';
+import { mergePublish } from '../contentTypes/mergePublish';
+import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../contentTypes/seoPages';
 
 export const SeoPages: CollectionConfig = {
   slug: 'seo-pages',
@@ -33,17 +35,14 @@ export const SeoPages: CollectionConfig = {
         if (!cur) throw new APIError(`Missing ${file}`, 500, null, true);
 
         let ogImage = (data.ogImage ?? originalDoc.ogImage ?? '') as string;
-        if (data.ogMedia && typeof data.ogMedia !== 'object') {
-          const m = await req.payload.findByID({ collection: 'media', id: data.ogMedia, req });
-          if (m?.url) { ogImage = m.url; data.ogImage = m.url; }
-        }
+        if (data.ogMedia) ogImage = (await mediaPhoto(data.ogMedia, req)).url;
 
-        const { text, changed } = seoPagesJsonFromEdit(cur.text, originalDoc.path, {
-          title: data.title ?? originalDoc.title,
-          description: data.description ?? originalDoc.description,
-          ogImage,
-          robots: data.robots ?? originalDoc.robots,
-        });
+        const entry = JSON.parse(cur.text)[originalDoc.path];
+        if (!entry) throw new APIError(`${originalDoc.path} is no longer in ${file}.`, 409, null, true);
+        // one file holds every page: a value changed on the site since it was loaded here is kept, not overwritten
+        const merged = await mergePublish(req, 'seo-pages', originalDoc.id, { title: 'Meta Title', description: 'Meta Description', ogImage: 'OG Image', robots: 'Robots' }, { ...originalDoc, ...data, ogImage }, seoPageFromEntry(site, originalDoc.path, entry));
+        Object.assign(data, merged);
+        const { text, changed } = seoPagesJsonFromEdit(cur.text, originalDoc.path, merged);
         if (!changed) return data;
 
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';

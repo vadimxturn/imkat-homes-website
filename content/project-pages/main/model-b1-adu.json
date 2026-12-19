@@ -1,0 +1,89 @@
+{
+  "path": "/project/model-b1-adu/",
+  "file": "content/wp/html/project-model-b1-adu.html",
+  "title": "Model B1 ADU",
+  "location": "Citrus Heights, CA",
+  "area": "750",
+  "bedrooms": "2",
+  "bathrooms": "2",
+  "yearBuilt": "2023",
+  "style": "Model B1",
+  "details": "Our 750 SQFT ADU model built in Citrus Heights",
+  "highlightTitle": "Model B1 ADU Tour",
+  "highlightText": "Discover our stunning B1 Model ADU in Citrus Heights, California. This 750 SQFT gem features two bed, two bath, full kitchen and laundry closet. Explore our B2 Model ADU and customize it to fit your style.",
+  "tourUrl": "https://my.matterport.com/show/?m=kkFp7HHNa75",
+  "videoUrl": "https://youtu.be/rmmPlD_VPD4",
+  "videoCover": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075323/DSC2505-1-scaled-1.webp",
+  "topPhotos": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+      "alt": "Model B1 ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075326/DSC2499-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+      "alt": "Model B1 ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075332/DSC2554-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075324/DSC2514-scaled-1.webp",
+      "alt": ""
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075332/DSC2554-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075331/DSC2520-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075330/DSC2524-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075330/DSC2545-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+      "alt": "Model B1 ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075328/DSC2536-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075328/DSC2548-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075327/DSC2493-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075326/DSC2499-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075325/DSC2526-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075325/DSC2511-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075324/DSC2514-scaled-1.webp",
+      "alt": ""
+    }
+  ]
+}

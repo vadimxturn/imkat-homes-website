@@ -7,7 +7,8 @@ import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesFromJson } from '../src/contentTypes/sites';
 import { POSTS_FILE, postFromEntry, postHtmlFile } from '../src/contentTypes/posts';
 import { EVENTS_DIR, EVENT_SITES, eventFromFile } from '../src/contentTypes/events';
-import { MODEL_STYLES_FILE, PROJECT_FILES, modelStyleFromEntry } from '../src/contentTypes/cmsLists';
+import { PROJECTS_DIR, PROJECT_SITES, projectFromFile } from '../src/contentTypes/projects';
+import { MODEL_STYLES_FILE, modelStyleFromEntry } from '../src/contentTypes/cmsLists';
 import { LAYOUTS, layoutKey, layoutToEdit, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry } from '../src/contentTypes/seoPages';
@@ -70,21 +71,10 @@ if (want('posts')) {
 // 3. Projects
 if (want('projects')) {
   let projTotal = 0;
-  for (const site of ['main', 'reno'] as const) {
-    const file = await store.read(PROJECT_FILES[site]);
-    if (!file) continue;
-    const arr = JSON.parse(file.text) as Array<Record<string, any>>;
-    for (const p of arr) {
-      const key = `${site}:${p.slug}`;
-      const data = {
-        key, site, slug: p.slug, wpPath: p.wpPath ?? '', fileSha: file.sha,
-        title: p.title ?? '', location: p.location ?? '', area: p.area ?? '', bedrooms: p.bedrooms ?? '',
-        bathrooms: p.bathrooms ?? '', yearBuilt: p.yearBuilt ?? '', style: p.style ?? '',
-        descriptionHtml: p.descriptionHtml ?? '', highlightsHtml: p.highlightsHtml ?? '',
-        videoUrl: p.videoUrl ?? '', videoCover: p.videoCover ?? '', tour3dUrl: p.tour3dUrl ?? '',
-        featuredPhotos: p.featuredPhotos ?? [], gallery: p.gallery ?? [], _status: 'published' as const,
-      };
-      await save('projects', 'key', data);
+  for (const site of PROJECT_SITES) {
+    for (const file of (await store.list(`${PROJECTS_DIR}/${site}`)).filter((f) => f.endsWith('.json'))) {
+      const f = (await store.read(file))!;
+      await save('projects', 'key', { ...projectFromFile(site, file, f.text), fileSha: f.sha, _status: 'published' as const });
       projTotal++;
     }
   }

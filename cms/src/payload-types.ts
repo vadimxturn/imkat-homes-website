@@ -1791,6 +1791,8 @@ export interface CityPage {
 export interface Media {
   id: number;
   alt?: string | null;
+  prefix?: string | null;
+  _objectKey?: string | null;
   updatedAt: string;
   createdAt: string;
   url?: string | null;
@@ -1829,7 +1831,7 @@ export interface SeoPage {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * NOT LIVE: edits content/cms/import-projects-*.json (legacy card order only; live project pages are drawn from content/wp/html/). Admin-only.
+ * The finished-project pages (content/project-pages/). Publish changes the project page and its cards on the other pages. The search title and description are under SEO Pages.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "projects".
@@ -1849,19 +1851,31 @@ export interface Project {
   yearBuilt?: string | null;
   style?: string | null;
   descriptionHtml?: string | null;
+  highlightTitle?: string | null;
   highlightsHtml?: string | null;
   videoUrl?: string | null;
   videoCover?: string | null;
+  /**
+   * Empty: the button is hidden
+   */
   tour3dUrl?: string | null;
+  /**
+   * The first is the main photo, also on the project cards. Replace or reorder; the number stays the same.
+   */
   featuredPhotos?:
     | {
+        media?: (number | null) | Media;
         url?: string | null;
         alt?: string | null;
         id?: string | null;
       }[]
     | null;
+  /**
+   * The gallery under the highlights: add, remove, reorder.
+   */
   gallery?:
     | {
+        media?: (number | null) | Media;
         url?: string | null;
         alt?: string | null;
         id?: string | null;
@@ -3453,6 +3467,7 @@ export interface ProjectsSelect<T extends boolean = true> {
   yearBuilt?: T;
   style?: T;
   descriptionHtml?: T;
+  highlightTitle?: T;
   highlightsHtml?: T;
   videoUrl?: T;
   videoCover?: T;
@@ -3460,6 +3475,7 @@ export interface ProjectsSelect<T extends boolean = true> {
   featuredPhotos?:
     | T
     | {
+        media?: T;
         url?: T;
         alt?: T;
         id?: T;
@@ -3467,6 +3483,7 @@ export interface ProjectsSelect<T extends boolean = true> {
   gallery?:
     | T
     | {
+        media?: T;
         url?: T;
         alt?: T;
         id?: T;
@@ -3555,6 +3572,8 @@ export interface PostsSelect<T extends boolean = true> {
  */
 export interface MediaSelect<T extends boolean = true> {
   alt?: T;
+  prefix?: T;
+  _objectKey?: T;
   updatedAt?: T;
   createdAt?: T;
   url?: T;

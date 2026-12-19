@@ -46,6 +46,8 @@ export interface Project {
   title: string;
   /** "VIEW ALL 12 PHOTOS" */
   photoCount: number;
+  /** The large photo on computers, when the CMS changed it; otherwise it is in the page's styles */
+  mainPhoto?: string;
   /** The photo grid at the top on computers (four photos), and the slider that replaces it on phones */
   cover: Gallery;
   slider: { slides: SizedPhoto[]; thumbs: SizedPhoto[] };

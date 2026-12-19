@@ -1,7 +1,8 @@
 import { APIError, type CollectionConfig } from 'payload';
 import { canPublish, loggedIn } from '../access/roles';
 import { ConflictError, contentStore } from '../cityPages/store';
-import { MODEL_STYLES_FILE, modelStylesJsonFromEdit } from '../contentTypes/cmsLists';
+import { mergePublish } from '../contentTypes/mergePublish';
+import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from '../contentTypes/cmsLists';
 
 export const Models: CollectionConfig = {
   slug: 'models',
@@ -25,8 +26,12 @@ export const Models: CollectionConfig = {
         const cur = await store.read(MODEL_STYLES_FILE);
         if (!cur) throw new APIError(`Missing ${MODEL_STYLES_FILE}`, 500, null, true);
 
-        const mode = (data.mode ?? originalDoc.mode ?? 'keep') as 'keep' | 'swap';
-        const styles = (data.styles ?? originalDoc.styles ?? []) as Array<{ style?: string | null }>;
+        const entry = JSON.parse(cur.text)[originalDoc.slug];
+        if (!entry) throw new APIError(`${originalDoc.slug} is no longer in ${MODEL_STYLES_FILE}.`, 409, null, true);
+        const merged = await mergePublish(req, 'models', originalDoc.id, { mode: 'Mode', styles: 'Styles' }, { ...originalDoc, ...data }, modelStyleFromEntry(originalDoc.slug, entry));
+        Object.assign(data, merged);
+        const mode = (merged.mode ?? 'keep') as 'keep' | 'swap';
+        const styles = (merged.styles ?? []) as Array<{ style?: string | null }>;
         const { text, changed } = modelStylesJsonFromEdit(cur.text, originalDoc.slug, mode, styles);
         if (!changed) return data;
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';

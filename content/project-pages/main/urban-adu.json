@@ -1,0 +1,89 @@
+{
+  "path": "/project/urban-adu/",
+  "file": "content/wp/html/project-urban-adu.html",
+  "title": "Urban ADU",
+  "location": "Sacramento, CA",
+  "area": "510",
+  "bedrooms": "1",
+  "bathrooms": "1",
+  "yearBuilt": "2023",
+  "style": "Modern",
+  "details": "Our model home with 510 SQFT of living space. Customer choose the french modern design package. Project was complete within 15 weeks",
+  "highlightTitle": "Urban ADU Tour",
+  "highlightText": "Unveiling a stylish 510 sqft ADU in Sacramento, boasting stunning vaulted ceilings that amplify the sense of space and light. This thoughtfully designed dwelling features 1 bed, 1 bath, offering a cozy yet airy ambiance that enhances its charm and comfort.",
+  "tourUrl": "https://my.matterport.com/show/?m=XeJx1ybj68w",
+  "videoUrl": "https://youtu.be/ZaqdFE-vl-8",
+  "videoCover": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0477-qnkt7x6mchpcdn6gwv2qcilp55keqpkkgomv7qfax4.webp",
+  "topPhotos": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075408/DJI_0490.webp",
+      "alt": "Urban ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075408/DJI_0490.webp",
+      "alt": "Urban ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075407/DSC9329.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075407/DSC9321.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075409/DSC9336.webp",
+      "alt": ""
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075412/DSC9297.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075412/DSC9349.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075411/DSC9366.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075411/DSC9389-copy.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075410/DSC9306.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075409/DSC9336.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075409/DSC9342.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075408/DJI_0490.webp",
+      "alt": "Urban ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075407/DSC9321.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075407/DSC9329.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075406/DSC9381-.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075406/DSC9385-copy.webp",
+      "alt": ""
+    }
+  ]
+}

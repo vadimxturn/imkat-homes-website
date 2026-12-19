@@ -20,30 +20,34 @@ import { isLocalDb } from './localDb';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
-const plugins: Plugin[] = [];
-if (process.env.BLOB_READ_WRITE_TOKEN) {
-  plugins.push(
-    vercelBlobStorage({
-      collections: { media: true },
-      token: process.env.BLOB_READ_WRITE_TOKEN,
-    }),
-  );
-} else if (process.env.S3_BUCKET) {
-  plugins.push(
-    s3Storage({
-      collections: { media: true },
-      bucket: process.env.S3_BUCKET,
-      config: {
-        region: process.env.S3_REGION || 'us-west-2',
-        credentials: {
-          accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
-          secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
+// Uploaded photos: Vercel Blob (BLOB_READ_WRITE_TOKEN), or S3 (S3_BUCKET), or cms/media/ on this computer.
+//   disablePayloadAccessControl: a photo's address is its public one, which the website can show; otherwise it would be
+//     /api/media/..., an address only the CMS has
+//   alwaysInsertFields: the same database columns with and without a storage, so the migrations fit both
+const media = { media: { disablePayloadAccessControl: true as const } };
+const useS3 = !process.env.BLOB_READ_WRITE_TOKEN && Boolean(process.env.S3_BUCKET);
+const plugins: Plugin[] = [
+  useS3
+    ? s3Storage({
+        collections: media,
+        alwaysInsertFields: true,
+        bucket: process.env.S3_BUCKET!,
+        config: {
+          region: process.env.S3_REGION || 'us-west-2',
+          credentials: {
+            accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
+            secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
+          },
+          ...(process.env.S3_ENDPOINT ? { endpoint: process.env.S3_ENDPOINT } : {}),
         },
-        ...(process.env.S3_ENDPOINT ? { endpoint: process.env.S3_ENDPOINT } : {}),
-      },
-    }),
-  );
-}
+      })
+    : vercelBlobStorage({
+        collections: media,
+        alwaysInsertFields: true,
+        enabled: Boolean(process.env.BLOB_READ_WRITE_TOKEN),
+        token: process.env.BLOB_READ_WRITE_TOKEN || '',
+      }),
+];
 
 export default buildConfig({
   admin: {
