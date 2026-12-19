@@ -3,6 +3,7 @@
 import type { ComponentType } from 'react';
 import { getCity } from '@/lib/data/cities';
 import { getCityPage } from '@/lib/data/cityPages';
+import { isClientDesign } from '@/lib/clientDesign';
 import CityPage from '@/components/sections/city-live/CityPage';
 import { getSite } from '@/lib/data/sites';
 import { cityPageTemplate } from '@/lib/templates/cityPage';
@@ -46,9 +47,10 @@ const SECTIONS: Record<CitySection['type'], SectionComponent> = {
 
 export default function CityTemplate({ path, wpBase }: { path: string; wpBase: string }) {
   // the city pages and lists of the live site: its layouts, from the data of each page (content/city-pages/)
-  const live = getCityPage(path);
+  // (not for the client's own design, content/client-design.json: his template below)
+  const live = !isClientDesign(path) && getCityPage(path);
   if (live) return <CityPage page={live} wpBase={wpBase} />;
-  // the city pages that are not on the live site (owner to decide): the earlier template
+  // the client's city pages, and those that are not on the live site: the December template
   const city = getCity(path);
   if (!city) throw new Error(`CityTemplate: no city page at ${path}`);
   const site = getSite(city.site);

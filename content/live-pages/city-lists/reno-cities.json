@@ -130,13 +130,13 @@
      {
       "city": "carson city",
       "photo": {
-       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/carson-city-street.webp",
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/carson-city-street-1024x576.webp",
        "alt": "Carson City",
-       "width": 1280,
-       "height": 720
+       "width": 1024,
+       "height": 576
       },
       "title": "Carson City, NV",
-      "href": "https://imkatconstruction.com/reno/cities/carson-city-adu-builder/",
+      "href": "/reno/cities/carson-city-adu-builder/",
       "label": "Carson City",
       "description": "<p>Guest buildings for houses in Carson City. The lot needs 8,000 sq. ft. The cap is 700 sq. ft. on a smaller lot, or 1,000 sq. ft. on a larger single-family lot, and never more than half the house.</p>"
      },
@@ -149,7 +149,7 @@
        "height": 576
       },
       "title": "Cold Springs, NV",
-      "href": "https://imkatconstruction.com/reno/cities/cold-springs-adu-builder/",
+      "href": "/reno/cities/cold-springs-adu-builder/",
       "label": "Cold Springs",
       "description": "<p>ADUs for Cold Springs lots along U.S. 395. Design, Washoe County permits, and construction, with a flood check at White Lake.</p>"
      },
@@ -162,7 +162,7 @@
        "height": 576
       },
       "title": "Crystal Bay, NV",
-      "href": "https://imkatconstruction.com/reno/cities/crystal-bay-adu-builder/",
+      "href": "/reno/cities/crystal-bay-adu-builder/",
       "label": "Crystal Bay",
       "description": "<p>ADUs for Crystal Bay houses inside the Tahoe basin. Design, TRPA and Washoe County permits, and construction. Most lots are under an acre, so the cap is 1,200 sq. ft. when coverage allows it.</p>"
      },
@@ -175,20 +175,20 @@
        "height": 576
       },
       "title": "Dayton, NV",
-      "href": "https://imkatconstruction.com/reno/cities/dayton-adu-builder/",
+      "href": "/reno/cities/dayton-adu-builder/",
       "label": "Dayton",
       "description": "<p>Accessory dwellings for houses in Dayton. Lyon County caps the unit at 1,100 sq. ft. or half the house. The rural and suburban zones that were checked also require 50 feet between dwellings.</p>"
      },
      {
       "city": "fernley",
       "photo": {
-       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/fernley-street.jpg",
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/fernley-street-1024x576.jpg",
        "alt": "Fernley",
-       "width": 1280,
-       "height": 720
+       "width": 1024,
+       "height": 576
       },
       "title": "Fernley, NV",
-      "href": "https://imkatconstruction.com/reno/cities/fernley-adu-builder/",
+      "href": "/reno/cities/fernley-adu-builder/",
       "label": "Fernley",
       "description": "<p>Accessory dwellings for houses in Fernley. The city allows one in GR20, RR5, RR1, RR½, SF20, SF12, and SF9. The cap is 1,000 sq. ft. or half the house, and the owner lives on the property.</p>"
      },
@@ -201,7 +201,7 @@
        "height": 576
       },
       "title": "Gardnerville, NV",
-      "href": "https://imkatconstruction.com/reno/cities/gardnerville-adu-builder/",
+      "href": "/reno/cities/gardnerville-adu-builder/",
       "label": "Gardnerville",
       "description": "<p>Accessory dwellings for houses in Gardnerville. Douglas County allows one in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10, on at least half a net acre. The usual cap is 800 sq. ft.</p>"
      },
@@ -214,7 +214,7 @@
        "height": 576
       },
       "title": "Genoa, NV",
-      "href": "https://imkatconstruction.com/reno/cities/genoa-adu-builder/",
+      "href": "/reno/cities/genoa-adu-builder/",
       "label": "Genoa",
       "extra": true,
       "description": "<p>Accessory dwellings for houses in Genoa. Douglas County allows one in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10, on at least half a net acre. The historic overlay is for non-residential parcels.</p>"
@@ -228,7 +228,7 @@
        "height": 576
       },
       "title": "Gerlach, NV",
-      "href": "https://imkatconstruction.com/reno/cities/gerlach-adu-builder/",
+      "href": "/reno/cities/gerlach-adu-builder/",
       "label": "Gerlach",
       "extra": true,
       "description": "<p>ADUs for houses in Gerlach. Design, Washoe County permits, and construction. A detached unit needs 12,000 sq. ft. of lot. The size cap follows the zone.</p>"
@@ -242,7 +242,7 @@
        "height": 576
       },
       "title": "Golden Valley, NV",
-      "href": "https://imkatconstruction.com/reno/cities/golden-valley-adu-builder/",
+      "href": "/reno/cities/golden-valley-adu-builder/",
       "label": "Golden Valley",
       "extra": true,
       "description": "<p>ADUs for Golden Valley acreage along Golden Valley Road. Design, Washoe County permits, and construction, with a well and septic check.</p>"
@@ -256,7 +256,7 @@
        "height": 576
       },
       "title": "Incline Village, NV",
-      "href": "https://imkatconstruction.com/reno/cities/incline-village-adu-builder/",
+      "href": "/reno/cities/incline-village-adu-builder/",
       "label": "Incline Village",
       "extra": true,
       "description": "<p>ADUs for Incline Village houses inside the Tahoe basin. Design, TRPA and Washoe County permits, and construction. The size follows the acre line, and the lot has to have coverage left.</p>"
@@ -270,7 +270,7 @@
        "height": 576
       },
       "title": "Indian Hills, NV",
-      "href": "https://imkatconstruction.com/reno/cities/indian-hills-adu-builders/",
+      "href": "/reno/cities/indian-hills-adu-builders/",
       "label": "Indian Hills",
       "extra": true,
       "description": "<p>Accessory dwellings for houses in Indian Hills. Douglas County allows one in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10, on at least half a net acre. Many Sunridge lots are smaller.</p>"
@@ -284,7 +284,7 @@
        "height": 576
       },
       "title": "Lemmon Valley, NV",
-      "href": "https://imkatconstruction.com/reno/cities/lemmon-valley-adu-builder/",
+      "href": "/reno/cities/lemmon-valley-adu-builder/",
       "label": "Lemmon Valley",
       "extra": true,
       "description": "<p>ADUs for Lemmon Valley lots in the North Valleys. Design, Washoe County permits, and construction, with a flood check near Swan Lake.</p>"
@@ -298,7 +298,7 @@
        "height": 576
       },
       "title": "Minden, NV",
-      "href": "https://imkatconstruction.com/reno/cities/minden-adu-builder/",
+      "href": "/reno/cities/minden-adu-builder/",
       "label": "Minden",
       "extra": true,
       "description": "<p>Accessory dwellings for houses in Minden. Douglas County allows one in SFR-1/2, SFR-1, SFR-2, RA-5, and RA-10, on at least half a net acre. The usual cap is 800 sq. ft.</p>"
@@ -312,7 +312,7 @@
        "height": 576
       },
       "title": "Mogul, NV",
-      "href": "https://imkatconstruction.com/reno/cities/mogul-adu-builder/",
+      "href": "/reno/cities/mogul-adu-builder/",
       "label": "Mogul",
       "extra": true,
       "description": "<p>ADUs for Mogul lots along Mogul Road. Design, Washoe County permits, and construction, with a flood check on the river side and a slope check on the hill.</p>"
@@ -326,7 +326,7 @@
        "height": 576
       },
       "title": "New Washoe City, NV",
-      "href": "https://imkatconstruction.com/reno/cities/new-washoe-city-adu-builder/",
+      "href": "/reno/cities/new-washoe-city-adu-builder/",
       "label": "New Washoe City",
       "extra": true,
       "description": "<p>ADUs for New Washoe City acre lots on the east side of Washoe Lake. Design, Washoe County permits, and construction, with a well and septic check.</p>"
@@ -340,7 +340,7 @@
        "height": 576
       },
       "title": "Nixon, NV",
-      "href": "https://imkatconstruction.com/reno/cities/nixon-adu-builder/",
+      "href": "/reno/cities/nixon-adu-builder/",
       "label": "Nixon",
       "extra": true,
       "description": "<p>ADUs for houses in Nixon on the Pyramid Lake Indian Reservation. The tribe reviews the land. Design and construction follow that approval. The tribe sets the size.</p>"
@@ -352,7 +352,7 @@
        "alt": "Reno"
       },
       "title": "Reno, NV",
-      "href": "https://imkatconstruction.com/reno/cities/reno-adu-builder/",
+      "href": "/reno/cities/reno-adu-builder/",
       "label": "Reno",
       "extra": true,
       "description": "<p>Custom ADUs for Reno lots, from the older grids to the newer south and northwest tracts. Design, city permits, and construction from one team.</p>"
@@ -366,7 +366,7 @@
        "height": 720
       },
       "title": "Silver Springs, NV",
-      "href": "https://imkatconstruction.com/reno/cities/silver-springs-adu-builder/",
+      "href": "/reno/cities/silver-springs-adu-builder/",
       "label": "Silver Springs",
       "extra": true,
       "description": "<p>Accessory dwellings for houses in Silver Springs. Lyon County allows one per parcel, capped at 1,100 sq. ft. or half the house. The rural and suburban zones that were checked also require 50 feet between dwellings.</p>"
@@ -380,7 +380,7 @@
        "height": 576
       },
       "title": "Spanish Springs, NV",
-      "href": "https://imkatconstruction.com/reno/cities/spanish-springs-adu-builder/",
+      "href": "/reno/cities/spanish-springs-adu-builder/",
       "label": "Spanish Springs",
       "extra": true,
       "description": "<p>ADUs for Spanish Springs acreage and master-planned lots along Pyramid Highway. Design, Washoe County permits, and construction from one team.</p>"
@@ -394,7 +394,7 @@
        "height": 576
       },
       "title": "Sparks, NV",
-      "href": "https://imkatconstruction.com/reno/cities/sparks-adu-builder/",
+      "href": "/reno/cities/sparks-adu-builder/",
       "label": "Sparks",
       "extra": true,
       "description": "<p>Custom ADUs for Sparks lots, from the older grid north of I-80 to the tracts along Vista Boulevard. Design, city permits, and construction from one team.</p>"
@@ -408,7 +408,7 @@
        "height": 576
       },
       "title": "Stead, NV",
-      "href": "https://imkatconstruction.com/reno/cities/stead-adu-builder/",
+      "href": "/reno/cities/stead-adu-builder/",
       "label": "Stead",
       "extra": true,
       "description": "<p>ADUs for Stead houses inside the City of Reno. Design, city permits, and construction. The minimum lot is 5,000 sq. ft.</p>"
@@ -422,7 +422,7 @@
        "height": 576
       },
       "title": "Sun Valley, NV",
-      "href": "https://imkatconstruction.com/reno/cities/sun-valley-adu-builder/",
+      "href": "/reno/cities/sun-valley-adu-builder/",
       "label": "Sun Valley",
       "extra": true,
       "description": "<p>ADUs for Sun Valley lots in unincorporated Washoe County. Design, county permits, and construction, including houses on smaller suburban lots.</p>"
@@ -436,7 +436,7 @@
        "height": 576
       },
       "title": "Verdi, NV",
-      "href": "https://imkatconstruction.com/reno/cities/verdi-adu-builder/",
+      "href": "/reno/cities/verdi-adu-builder/",
       "label": "Verdi",
       "extra": true,
       "description": "<p>ADUs for Verdi lots along old U.S. 40 and the Truckee River. Design, Washoe County permits, and construction, with a flood check on the river.</p>"
@@ -450,7 +450,7 @@
        "height": 576
       },
       "title": "Virginia City, NV",
-      "href": "https://imkatconstruction.com/reno/cities/virginia-city-adu-builder/",
+      "href": "/reno/cities/virginia-city-adu-builder/",
       "label": "Virginia City",
       "extra": true,
       "description": "<p>Accessory dwellings for houses in Virginia City. Storey County requires 10,000 sq. ft. in the R and SPR zones. The owner lives on the property, and the unit is for family.</p>"
@@ -464,7 +464,7 @@
        "height": 576
       },
       "title": "Wadsworth, NV",
-      "href": "https://imkatconstruction.com/reno/cities/wadsworth-adu-builder/",
+      "href": "/reno/cities/wadsworth-adu-builder/",
       "label": "Wadsworth",
       "extra": true,
       "description": "<p>ADUs for fee-land houses in Wadsworth. Design, Washoe County permits, and construction. A detached unit needs 12,000 sq. ft. of lot. Smaller town lots use an attached unit.</p>"
@@ -478,7 +478,7 @@
        "height": 576
       },
       "title": "Washoe Valley, NV",
-      "href": "https://imkatconstruction.com/reno/cities/washoe-valley-adu-builder/",
+      "href": "/reno/cities/washoe-valley-adu-builder/",
       "label": "Washoe Valley",
       "extra": true,
       "description": "<p>ADUs for Washoe Valley houses on county lots around Washoe Lake. Design, Washoe County permits, and construction, with a well and septic check.</p>"
