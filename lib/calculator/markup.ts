@@ -4,6 +4,10 @@
 import { getSite } from '@/lib/data/sites';
 import { COUNTIES, estimate, markupOf, sliderPercent, usd } from '@/lib/calculator/pricing';
 import type { CalculatorOptions, County } from '@/types/calculator';
+import { compactCalculatorHtml } from '@/lib/calculator/compact';
+
+/** HTML of one calculator, as every page draws it: the compact design (owner, 2026-12-18) */
+export const calculatorHtml = (o: CalculatorOptions): string => compactCalculatorHtml(o);
 
 const esc = (s: string): string => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const icon = (d: string, size: number, color: string, joins = false): string =>
@@ -23,8 +27,8 @@ function ordered(first: string[] = []): County[] {
   return [...head, ...COUNTIES.filter((c) => !first.includes(c.name))];
 }
 
-/** HTML of one calculator */
-export function calculatorHtml(o: CalculatorOptions): string {
+/** HTML of one calculator in the original design (not used since 2026-12-18; see lib/calculator/compact.ts) */
+export function originalCalculatorHtml(o: CalculatorOptions): string {
   if (o.county) markupOf(o.county); // a county the list does not have stops the build
   const price = estimate(o.size, o.county ? markupOf(o.county) : 0);
   const at = sliderPercent(o.size);

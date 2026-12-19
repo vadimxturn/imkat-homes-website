@@ -186,6 +186,15 @@
       if (!b) return;
       e.preventDefault();
       if (b.getAttribute('data-direction') === 'next') {
+        var zipEl = steps[idx].querySelector('[data-imk-zip]');
+        if (zipEl && zipEl.getAttribute('data-ok') !== zipEl.value.trim()) {
+          b.disabled = true;
+          checkZip(zipEl).then(function (ok) {
+            b.disabled = false;
+            if (ok) { idx = Math.min(idx + 1, steps.length - 1); render(); }
+          });
+          return;
+        }
         var fields = $all('input, select, textarea', steps[idx]);
         for (var i = 0; i < fields.length; i++) { if (!fields[i].checkValidity()) { fields[i].reportValidity(); return; } }
         idx = Math.min(idx + 1, steps.length - 1);
@@ -195,9 +204,68 @@
       render();
     });
     render();
+    initZipSteps();
     return { reset: function () { idx = 0; render(); } };
   }
 
+
+
+  /* ZIP code step of the Get an Estimate form (tools/estimate_form.py; owner, 2026-12-18): five digits, and a ZIP
+     that exists (looked up on api.zippopotam.us). If the lookup cannot be reached, a well-formed ZIP is let through so
+     no lead is lost. */
+  var zipCache = {};
+  function zipMsg(el, text, ok) {
+    var m = el.parentNode.querySelector('[data-imk-zip-msg]');
+    if (m) { m.textContent = text; m.classList.toggle('is-ok', !!ok); m.classList.toggle('is-bad', !ok && !!text); }
+  }
+  function checkZip(el) {
+    var v = el.value.replace(/\D/g, '').slice(0, 5);
+    el.value = v;
+    var fail = function (text) {
+      el.removeAttribute('data-ok');
+      el.setCustomValidity(text); el.reportValidity(); zipMsg(el, text, false);
+      return false;
+    };
+    if (!/^\d{5}$/.test(v) || v === '00000') return Promise.resolve(fail('Please enter your 5-digit ZIP code.'));
+    var pass = function (place) {
+      el.setCustomValidity(''); el.setAttribute('data-ok', v);
+      zipMsg(el, place ? '\u2713 ' + place : '', true);
+      return true;
+    };
+    if (zipCache[v] !== undefined) return Promise.resolve(zipCache[v] === false ? fail('That ZIP code doesn\u2019t exist. Please check it.') : pass(zipCache[v]));
+    zipMsg(el, 'Checking ZIP code\u2026', true);
+    var ctrl = 'AbortController' in window ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 5000);
+    return fetch('https://api.zippopotam.us/us/' + v, ctrl ? { signal: ctrl.signal } : {})
+      .then(function (r) {
+        clearTimeout(timer);
+        if (r.status === 404) { zipCache[v] = false; return fail('That ZIP code doesn\u2019t exist. Please check it.'); }
+        if (!r.ok) return pass('');
+        return r.json().then(function (d) {
+          var p = d && d.places && d.places[0];
+          zipCache[v] = p ? p['place name'] + ', ' + p['state abbreviation'] : '';
+          return pass(zipCache[v]);
+        });
+      })
+      .catch(function () { clearTimeout(timer); return pass(''); });
+  }
+  function initZipSteps() {
+    $all('[data-imk-zip]').forEach(function (el) {
+      if (el.__imkZip) return; el.__imkZip = true;
+      el.addEventListener('input', function () {
+        el.value = el.value.replace(/\D/g, '').slice(0, 5);
+        el.setCustomValidity(''); el.removeAttribute('data-ok'); zipMsg(el, '', false);
+        if (el.value.length === 5) checkZip(el);
+      });
+      el.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter') return;
+        e.preventDefault();
+        var step = el.closest('.e-form__step');
+        var next = step && step.querySelector('.e-form__buttons__wrapper__button-next');
+        if (next) next.click();
+      });
+    });
+  }
 
   /* ------------------------------------------------------------------ event page sticky RSVP bar (phones) */
   function initEventBar() {
@@ -1255,6 +1323,38 @@
     });
   }
 
+  // Compact cost calculator (lib/calculator/compact.ts; owner, 2026-12-18) — same prices as lib/calculator/pricing.ts
+  function initImkCalc() {
+    var BASE = { 328: 101305, 462: 115055, 500: 119100, 588: 128115, 692: 135820, 704: 137642, 736: 140925, 738: 153390, 748: 159560, 1035: 193980, 1183: 203750 };
+    var KEYS = Object.keys(BASE).map(Number);
+    var k = function (n) { return n >= 1000000 ? '$' + (n / 1000000).toFixed(2) + 'M' : '$' + Math.round(n / 1000) + 'K'; };
+    $all('[data-imk-calc]').forEach(function (root) {
+      if (root.__imkCalc) return; root.__imkCalc = true;
+      var size = parseInt(root.getAttribute('data-imk-start'), 10) || 600;
+      var county = root.querySelector('[data-county]');
+      var render = function () {
+        var best = KEYS[0];
+        KEYS.forEach(function (x) { if (Math.abs(size - x) < Math.abs(size - best)) best = x; });
+        var markup = county ? parseFloat(county.value) || 0 : 0;
+        var total = Math.round(BASE[best] * 1.4 * (1 + markup / 100));
+        root.querySelector('[data-low]').textContent = k(total * 0.92);
+        root.querySelector('[data-high]').textContent = k(total * 1.08);
+        root.querySelector('[data-monthly]').textContent = '$' + Math.round(total * 0.007).toLocaleString();
+        root.querySelector('[data-size-out]').textContent = size.toLocaleString() + ' sq ft';
+        $all('.imk-calc__size', root).forEach(function (b) { b.setAttribute('aria-checked', String(+b.getAttribute('data-size') === size)); });
+      };
+      root.addEventListener('click', function (e) {
+        var b = e.target.closest('.imk-calc__size, [data-step]');
+        if (!b) return;
+        if (b.hasAttribute('data-step')) size = Math.max(300, Math.min(1200, size + parseInt(b.getAttribute('data-step'), 10)));
+        else size = parseInt(b.getAttribute('data-size'), 10);
+        render();
+      });
+      if (county) county.addEventListener('change', render);
+      render();
+    });
+  }
+
   // the cost calculator runs in components/calculator/CalculatorRuntime.tsx
 
   /* ------------------------------------------------------------------ boot */
@@ -1285,6 +1385,8 @@
     try { initGalleries(); } catch (e) { console.error(e); }
     try { initVideos(); } catch (e) { console.error(e); }
     try { initNextEvent(); } catch (e) { console.error(e); }
+    try { initImkCalc(); } catch (e) { console.error(e); }
+    try { initZipSteps(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
