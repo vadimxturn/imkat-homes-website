@@ -74,7 +74,7 @@ STEP_PHOTOS = {
     "Pay the Deposit": "2026/06/10144832/2-Is-Building-an-ADU-Worth-It_-The-Real-ROI.jpg",
     "Architectural Design Phase": "2025/12/04114443/California-ADU-Plans-Review.png",
     "Permit Process": "2025/12/04133421/ADU-Design-Permits-Engineering.png",
-    "Interior Design": "2026/07/21215631/1-ADU-Interior-Design-Ideas-to-Make-a-Small-Space-Feel-Bigger.jpg",
+    "Interior Design": "2026/02/01060539/DSC0177-scaled-1.jpg",  # a real IMKAT kitchen (owner, 2026-12-18)
     "Site Preparation & Construction": "2026/07/21213549/2-Phase-3_-Construction.jpg",
     "Hand-Off": "2026/12/09085221/F02A9093.jpg",
 }
