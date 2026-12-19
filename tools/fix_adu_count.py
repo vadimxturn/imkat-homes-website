@@ -9,7 +9,7 @@ import glob, json, os, re, sys
 
 REPO = sys.argv[1]
 COUNT = "250"
-SKIP = {"content/extra/packages.json"}  # locked by session B
+SKIP = {"content/package-pages.json"}  # locked by session B
 SKIP_PREFIX = ("content/extra/reno-",)    # locked by session B (their values already say 250+)
 
 RULES = [

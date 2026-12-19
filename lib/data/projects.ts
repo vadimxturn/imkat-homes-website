@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
-import { attr, byDataId, inner, plain } from '@/lib/html/elements';
+import { attr, byDataId, decode, inner, plain } from '@/lib/html/elements';
 import { pagePath } from '@/lib/data/validate';
 import { withProjectEdits } from '@/lib/data/projectEdits';
 import { heroPhoto } from '@/lib/html/projectFields.mjs';
@@ -12,7 +12,8 @@ import { readGallery, readImg, readSlider } from '@/lib/data/photos';
 import { sameMarkup } from '@/lib/html/sameMarkup';
 import { planCardHtml, videoWidget } from '@/lib/render/projectParts';
 import { relatedCardsInner, type CardLabels } from '@/lib/render/relatedCards';
-import { fixProjectCopy } from '@/lib/buyerPages';
+import { heroPhotoOf } from '@/lib/data/heroPhoto';
+import { fixProjectCopy } from '@/lib/text/projectCopy';
 import { nevadaText } from '@/lib/text/nevada';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
 import type { PlanCard, Project, ProjectFact, ProjectVideo, RelatedCard } from '@/types/project';
@@ -32,7 +33,7 @@ const PART = {
   video: '0f8b416',
   gallery: '8cf8557',
   related: '45c9319',
-  renoReviews: '1b1e03d',
+  hero: '0d9131e',
 } as const;
 export const FACT_VALUE: Record<ProjectFact, string> = {
   location: '98cd508',
@@ -51,7 +52,7 @@ const textOf = (html: string | undefined) => (html === undefined ? undefined : p
 
 function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & { sourceId: string }) | undefined {
   const html = read(page.id);
-  const rootClass = attr(html.match(/^\s*<div\b[^>]*>/)?.[0] ?? '', 'class');
+  const rootClass = attr(html.match(/<div\b[^>]*>/)?.[0] ?? '', 'class');
   const title = byDataId(html, PART.title)?.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1];
   const cover = byDataId(html, PART.coverGallery);
   const count = textOf(byDataId(html, PART.count))?.match(/VIEW ALL (\d+) PHOTOS/)?.[1];
@@ -62,8 +63,11 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
   const gallery = byDataId(html, PART.gallery);
   const related = byDataId(html, PART.related);
   if (!rootClass?.includes(LAYOUT) || !title || !cover || !count || !slider || modelCard === undefined || !details || !tour || !gallery || !related) return undefined;
-  // the main site fixes slips in the captured copy (lib/buyerPages.js); Reno pages also follow the Nevada rules
-  const fix = site === 'reno' ? (s: string) => nevadaText(fixProjectCopy(s)) : fixProjectCopy;
+  // a page copied again from live (content/wp/recaptured.json) keeps live's text as it is; in the older copies slips are
+  // fixed (lib/text/projectCopy.ts). Reno pages also follow the Nevada rules
+  const live = p in recaptured;
+  const text = live ? (s: string) => s : fixProjectCopy;
+  const fix = site === 'reno' ? (s: string) => nevadaText(text(s)) : text;
   const fixText = (s: string | undefined) => (s === undefined ? undefined : fix(s));
   const facts: Project['facts'] = {};
   for (const [fact, id] of Object.entries(FACT_VALUE) as [ProjectFact, string][]) {
@@ -75,6 +79,8 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
     sourceId: page.id,
     path: p,
     site,
+    live,
+    heroPhoto: heroPhotoOf(html, PART.hero),
     rootClass,
     title: fix(plain(title)),
     photoCount: Number(count),
@@ -92,13 +98,12 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
       gallery: readGallery(gallery, PART.gallery, `${p} gallery`),
     },
     related: readRelated(inner(related).trim(), `${p} related cards`),
-    reviewsHtml: site === 'reno' ? byDataId(html, PART.renoReviews) : undefined,
   };
 }
 
 // The video widget's settings hold the YouTube address and the cover photo
 function readVideo(widget: string, where: string): ProjectVideo {
-  const settings = JSON.parse(attr(widget, 'data-settings') ?? '{}') as { youtube_url?: string; image_overlay?: { id?: number | ''; url?: string } };
+  const settings = JSON.parse(decode(attr(widget, 'data-settings') ?? '{}')) as { youtube_url?: string; image_overlay?: { id?: number | ''; url?: string } };
   const { youtube_url: youtubeUrl, image_overlay: cover } = settings;
   if (!youtubeUrl) throw new Error(`${where}: video without its YouTube address`);
   const video: ProjectVideo = { youtubeUrl, ...(typeof cover?.id === 'number' && cover.url && { cover: { id: cover.id, src: cover.url } }) };
@@ -164,8 +169,7 @@ function projects() {
   ];
   for (const [pages, site] of captured) {
     for (const [p, page] of Object.entries(pages)) {
-      // a project page copied again from live (content/wp/recaptured.json) is drawn from that copy, not the template
-      if (!IS_PROJECT.test(p) || p in recaptured) continue;
+      if (!IS_PROJECT.test(p)) continue;
       const project = fromCaptured(pagePath(p, `content/wp/pages ${p}`), page, site);
       if (project) cache.set(project.path, project);
     }

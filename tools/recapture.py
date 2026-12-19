@@ -56,7 +56,7 @@ def elementor_root(html):
 
 
 EXTRA = json.loads((ROOT / 'content/extra/pages.json').read_text())  # pages added later, with their own file
-PACKAGES = json.loads((ROOT / 'content/extra/packages.json').read_text())  # drawn from data until now (lib/packages)
+PACKAGES = json.loads((ROOT / 'content/package-pages.json').read_text())['pages']  # drawn from this file, not from the copy
 OFFICE_CITIES = json.loads((ROOT / 'content/extra/cities.json').read_text())
 OFFICES = ['bay-area', 'sacramento', 'san-jose', 'walnut-creek']
 

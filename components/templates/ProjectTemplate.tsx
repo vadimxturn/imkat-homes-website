@@ -37,7 +37,7 @@ export default function ProjectTemplate({ path, wpBase }: { path: string; wpBase
   const project = getProject(path);
   if (!project) throw new Error(`ProjectTemplate: no project at ${path}`);
   const site = getSite(project.site);
-  const template = projectPageTemplate(project.site);
+  const template = projectPageTemplate(project.site, project.live);
   const reno = project.site === 'reno';
   const tokens = { quote: site.quoteHref };
   const where = `content/templates/project-page.json (${path})`;

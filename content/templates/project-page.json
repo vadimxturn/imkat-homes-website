@@ -1,5 +1,5 @@
 {
- "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. Text may use {quote} (the estimate popup) and {count} (photos). Questions: content/faq/. Rendered by components/templates/ProjectTemplate.tsx.",
+ "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. Text may use {quote} (the estimate popup) and {count} (photos). Questions: content/faq/. Rendered by components/templates/ProjectTemplate.tsx. \"renoLive\": what differs on the Reno pages copied again from live.",
  "main": {
   "sections": [
    {
@@ -178,5 +178,26 @@
     }
    }
   ]
+ },
+ "renoLive": {
+  "projectOverview": {
+   "factLabels": {
+    "year": "Year Build"
+   }
+  },
+  "projectCta": {
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners.",
+   "phoneText": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners.",
+   "points": [
+    "Free consultation & on-site assessment",
+    "250+ ADUs built in California",
+    "Flexible financing available"
+   ]
+  },
+  "relatedProjects": {
+   "cardLabels": {
+    "bedrooms": "Bedroom"
+   }
+  }
  }
 }

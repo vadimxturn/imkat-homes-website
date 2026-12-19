@@ -14,6 +14,10 @@ export interface Finish {
 
 export interface InteriorPackage {
   site: SiteId;
+  /** Title and description for search engines, and the picture shown when the page is shared */
+  title: string;
+  description: string;
+  shareImage: string;
   /** The post classes of the page's root ("post-24857") */
   post: string;
   number: number;

@@ -15,13 +15,23 @@ const REQUIRED: Record<ProjectSectionType, string[]> = {
   projectFaq: ['questions'],
 };
 
-const cache = new Map<SiteId, LoadedTemplate<ProjectSection>>();
+type Settings = Record<string, unknown>;
+const isSettings = (v: unknown): v is Settings => typeof v === 'object' && v !== null && !Array.isArray(v);
+const merge = (base: Settings, changes: Settings = {}): Settings =>
+  Object.fromEntries(Object.entries({ ...base, ...changes }).map(([k, v]) => [k, isSettings(base[k]) && isSettings(v) ? merge(base[k], v) : v]));
 
-export function projectPageTemplate(site: SiteId): LoadedTemplate<ProjectSection> {
-  let template = cache.get(site);
+// live's own Reno pages say a few things otherwise ("renoLive")
+const renoLive = { sections: config.reno.sections.map((s) => merge(s, (config.renoLive as Record<string, Settings>)[s.type])) };
+
+const cache = new Map<string, LoadedTemplate<ProjectSection>>();
+
+/** The sections of a site's project pages; `live`: of a page copied again from live */
+export function projectPageTemplate(site: SiteId, live: boolean): LoadedTemplate<ProjectSection> {
+  const variant = site === 'reno' && live ? 'renoLive' : site;
+  let template = cache.get(variant);
   if (!template) {
-    template = loadTemplate<ProjectSection>('content/templates/project-page.json', config, site, REQUIRED, { nevada: site === 'reno' });
-    cache.set(site, template);
+    template = loadTemplate<ProjectSection>('content/templates/project-page.json', { ...config, renoLive }, variant, REQUIRED, { nevada: site === 'reno' });
+    cache.set(variant, template);
   }
   return template;
 }

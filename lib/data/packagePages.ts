@@ -5,6 +5,8 @@ import type { Finish, FinishGroup, InteriorPackage } from '@/types/package';
 const finishes = data.finishes as Record<string, Record<FinishGroup, Finish[]>>;
 const pages = data.pages as Record<string, Omit<InteriorPackage, 'site' | 'finishes'>>;
 
+export const packagePaths = Object.keys(pages);
+
 export function getPackagePage(path: string): InteriorPackage | undefined {
   const page = pages[path];
   if (!page) return undefined;
