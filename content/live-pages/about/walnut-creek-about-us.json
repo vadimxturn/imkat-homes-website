@@ -1,0 +1,299 @@
+{
+ "path": "/walnut-creek/about-us/",
+ "like": "/about-us/",
+ "order": [
+  "photoSlider",
+  "milestones",
+  "storyHero",
+  "differences",
+  "people",
+  "scrollStory",
+  "community",
+  "liveReviews",
+  "recentProjects",
+  "liveFaq"
+ ],
+ "sections": {
+  "milestones": {
+   "title": {
+    "html": "<span style=\"color: var(--Foundation-Primary-primary-500, #D7B285);font-family: Montserrat;font-size: 32px;font-style: italic;font-weight: 500;line-height: 132%;letter-spacing: -0.64px\"> 250+ </span> ADUs Completed. Rated 4.9 on Google."
+   },
+   "text": "IMKAT Homes is a full-service ADU builder creating functional, modern spaces that fit your family’s needs and your Walnut Creek property’s potential."
+  },
+  "storyHero": {
+   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019 we had expanded into general contracting, covering home remodels, new construction and commercial projects.<br/>In 2020 we built our first custom accessory dwelling unit in Sacramento. By the end of 2021 ADUs had become our specialty, and every part of the company was built around designing and constructing them well.<br/>Today we bring that same in-house team to Walnut Creek and the surrounding Contra Costa communities. Our Pleasanton office is about 20 minutes away, and our designers, permit coordinators and build crews work alongside each other on every project.</p>",
+   "text3": "At IMKAT Homes, we are built on integrity, craftsmanship and clarity. We do what we promise, build with care and communicate openly. Our goal is a customer-first construction experience grounded in trust, quality and clear communication.",
+   "text4": "Our Mission",
+   "text5": "Our mission is simple: make quality housing accessible and effortless for California homeowners. In Walnut Creek, that means backyard homes that suit established neighborhoods and hillside lots, designed to match your home and built to last.",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "text7": "<p>20+ Counties Served</p>"
+  },
+  "differences": {
+   "title": {
+    "html": "What Makes<br/> IMKAT Homes Different"
+   },
+   "text": "We are more than builders. we are partners in your ADU project. From concept to completion, design, permitting and construction stay in-house, so you always know who is building your home.",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "End-to-end design and build under one roof, one team, one point of contact"
+      },
+      "1": {
+       "html": "Transparent pricing and timelines, a written scope before you commit"
+      },
+      "2": {
+       "html": "Walnut Creek permit experience. we know the city's size caps, design standards and 60-day review"
+      },
+      "3": {
+       "html": "Custom design that matches your home, the siding, roof and window matching Walnut Creek requires for larger ADUs"
+      },
+      "4": {
+       "html": "Licensed and insured: CSLB #1094866"
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "/walnut-creek/adu-models/"
+   }
+  },
+  "people": {
+   "eyebrow": "Our Team",
+   "text": "Our success comes from teamwork, transparency and a shared commitment to quality. Every IMKAT project reflects the people behind it.",
+   "items2": {
+    "$items": {
+     "2": {
+      "eyebrow": "<p>Ruvim Yakimiyuk</p>"
+     }
+    }
+   }
+  },
+  "scrollStory": {
+   "html": "<style>\r\n/* ===== SCROLL SPACE ===== */\r\n.sticky-wrapper {\r\n  height: 400vh;\r\n  position: relative;\r\n}\r\n\r\n/* ===== STICKY SECTION ===== */\r\n.custom-fixed-section {\r\n  position: sticky;\r\n  top: 16px;\r\n  height: 858px;\r\n  width: 100vw;\r\n  max-width: 100%;\r\n  background-image: url('https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075759/3D-4.webp');\r\n  background-size: cover;\r\n  background-position: center;\r\n  border-radius: 20px;\r\n  overflow: hidden;\r\n}\r\n\r\n/* ===== INNER ===== */\r\n.custom-inner {\r\n  display: flex;\r\n  height: 100%;\r\n  padding: 40px;\r\n  box-sizing: border-box;\r\n}\r\n\r\n/* ===== LEFT ===== */\r\n.left-col {\r\n  position: relative;\r\n  max-width: 559px;\r\n  flex: 1 0 auto;\r\n}\r\n\r\n.left-card {\r\n  position: absolute;\r\n  top: 163px;\r\n  background: rgba(15, 15, 15, 0.25);\r\n  backdrop-filter: blur(10px);\r\n  padding: 24px;\r\n  border-radius: 16px;\r\n}\r\n\r\n.left-card span {\r\n  color: #5A4B38;\r\n  font-family: Montserrat;\r\n  font-size: 12px;\r\n  font-weight: 600;\r\n  line-height: 160%;\r\n  letter-spacing: 0.6px;\r\n  text-transform: uppercase;\r\n  padding: 4px 12px;\r\n  background: #D7B285;\r\n  border-radius: 60px;\r\n}\r\n\r\n.left-card h2 {\r\n  color: #FFF;\r\n  font-family: Montserrat;\r\n  font-size: 44px;\r\n  font-weight: 500;\r\n  line-height: 144%;\r\n  letter-spacing: -1.32px;\r\n}\r\n\r\n.left-card p {\r\n  color:#FFF;\r\n  font-family: Montserrat;\r\n  font-size: 16px;\r\n  line-height: 160%;\r\n}\r\n\r\n/* ===== RIGHT ===== */\r\n.right-col {\r\n  position: relative;\r\n  width: 520px;\r\n  margin-left: auto;\r\n  flex: 0 0 auto;\r\n}\r\n\r\n.image-track {\r\n  position: absolute;\r\n  top: 0;\r\n  left: 0;\r\n  right: 0;\r\n  will-change: transform;\r\n}\r\n\r\n.image-block {\r\n  min-height: 100vh;\r\n  display: flex;\r\n  align-items: flex-start;\r\n  margin-top: 163px;\r\n}\r\n\r\n.image-block img {\r\n  width: 520px;\r\n  height: 442px;\r\n  display: block;\r\n}\r\n\r\n.mobile-col{\r\n    display: none;\r\n}\r\n\r\n/* ================= MOBILE ONLY ================= */\r\n\r\n@media (max-width: 768px) {\r\n\r\n  /* section inner spacing + top alignment */\r\n  .custom-inner {\r\n    padding: 14px 7px 38px;\r\n    align-items: flex-start;\r\n  }\r\n  \r\n  .custom-fixed-section {\r\n    background-image: url('https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075757/3D-6.webp');\r\n    background-size: cover;\r\n    background-position: center top; /* or center */\r\n  }\r\n\r\n\r\n  /* hide desktop columns */\r\n  .left-col,\r\n  .right-col {\r\n    display: none;\r\n  }\r\n\r\n  /* mobile column container */\r\n  .mobile-col {\r\n    display: block;\r\n    position: relative;\r\n    width: 100%;\r\n    height: 100%;\r\n    overflow: hidden;\r\n  }\r\n\r\n  /* allow natural top flow (no absolute push) */\r\n  .mobile-track {\r\n    position: relative;\r\n    top: 0;\r\n    transform: translateY(0);\r\n    will-change: transform;\r\n  }\r\n\r\n  /* each step starts from top */\r\n  .mobile-block {\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: flex-start;\r\n    padding-top: 0;        /* remove 163px offset */\r\n    margin-bottom: 120px;  /* spacing between steps */\r\n  }\r\n  \r\n  .mobile-block:first-child { margin-bottom: 24px; }\r\n\r\n  .left-card{\r\n      top: 0;\r\n      padding: 16px 12px;\r\n      gap: 8px\r\n  }\r\n  \r\n  .left-card h2{\r\n      color:  #FFF;\r\n\r\n/* Heading/Mobile-H2 */\r\nfont-family: Montserrat;\r\nfont-size: 28px;\r\nfont-style: normal;\r\nfont-weight: 500;\r\nline-height: 144%; /* 40.32px */\r\nletter-spacing: -0.84px;\r\nmargin-bottom: 0px;\r\n  }\r\n\r\n  /* mobile card */\r\n  .mobile-card {\r\n    position: relative;\r\n    max-width: 100%;\r\n  }\r\n\r\n  /* images — NO stretching */\r\n  .mobile-block img {\r\n    width: auto;\r\n    height: 474px;          /* keep aspect ratio */\r\n  }\r\n}\r\n\r\n@media (max-width: 767px){\r\n    .mobile-block img {\r\n    width: 100%;\r\n    height: 474px;          /* keep aspect ratio */\r\n  }\r\n  .mobile-block img {\r\n    width: 100% !important;\r\n    height: auto;\r\n}\r\n}\r\n\r\n</style>\n<div class=\"sticky-wrapper\" id=\"wrapper\">\n<div class=\"custom-fixed-section\" id=\"section\">\n<div class=\"custom-inner\">\n<!-- DESKTOP LEFT -->\n<div class=\"left-col\">\n<div class=\"left-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small Sacramento team to 250+ ADUs across Northern California, every milestone reflects our commitment to quality and trust.</p>\n</div>\n</div>\n<!-- DESKTOP RIGHT -->\n<div class=\"right-col\">\n<div class=\"image-track\" id=\"track\">\n<div class=\"image-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062553/Group-4-1.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062527/Group-4-2.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062530/Group-4-3.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062532/Group-4-4.png\"/></div>\n</div>\n</div>\n<!-- MOBILE ONLY -->\n<div class=\"mobile-col\">\n<div class=\"mobile-track\" id=\"mobileTrack\">\n<div class=\"mobile-block\">\n<div class=\"left-card mobile-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small Sacramento team to 250+ ADUs across Northern California, every milestone reflects our commitment to quality and trust.</p>\n</div>\n</div>\n<div class=\"mobile-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080514/Group-4-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080508/Group-4-5-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080511/Group-4-3-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080510/Group-4-4-1-1.svg\"/></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<script type=\"text/imkat-inline\">\r\n(() => {\r\n  const wrapper = document.getElementById('wrapper');\r\n  const track = document.getElementById('track');          // desktop\r\n  const mobileTrack = document.getElementById('mobileTrack'); // mobile\r\n\r\n  function getAlignTop(trackEl) {\r\n    // mobile track uses larger offset\r\n    if (trackEl === mobileTrack) return 280;\r\n\r\n    // desktop track\r\n    return 163;\r\n  }\r\n\r\n  function animate(trackEl) {\r\n    if (!trackEl) return;\r\n\r\n    const ALIGN_TOP = getAlignTop(trackEl);\r\n\r\n    const blocks = trackEl.children;\r\n    const rect = wrapper.getBoundingClientRect();\r\n    const viewport = window.innerHeight;\r\n    const totalScroll = wrapper.offsetHeight - viewport;\r\n    const scrolled = Math.min(Math.max(-rect.top, 0), totalScroll);\r\n    const progress = scrolled / totalScroll;\r\n\r\n    const lastBlock = blocks[blocks.length - 1];\r\n    const maxTranslate = lastBlock.offsetTop - ALIGN_TOP;\r\n\r\n    trackEl.style.transform =\r\n      `translateY(${-Math.min(progress * maxTranslate, maxTranslate)}px)`;\r\n  }\r\n\r\n  function update() {\r\n    animate(track);        // desktop\r\n    animate(mobileTrack);  // mobile\r\n  }\r\n\r\n  window.addEventListener('scroll', update);\r\n  window.addEventListener('resize', update);\r\n})();\r\n</script>"
+  },
+  "community": {
+   "text": "Built with Heart. Backed by Skill.",
+   "text2": "ADUs Designed &amp; Built",
+   "text3": "Go beyond the website. See real projects, site updates and design inspiration shared straight from our team."
+  },
+  "liveReviews": {
+   "filled": true
+  },
+  "recentProjects": {
+   "text": "<p>Explore a few of our recently built ADUs across Northern California, designed to offer comfort, physical accessibility, and lifelong independence for retirees.</p>",
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "total": "53",
+     "cards": {
+      "$items": {
+       "0": {
+        "href": "/project/model-a3-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+         "alt": "Model A3 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w"
+        },
+        "title": "Model A3 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "594",
+         "1",
+         "1"
+        ]
+       },
+       "1": {
+        "href": "/project/c1-model-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+         "alt": "C1 Model ADU",
+         "height": 169,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w"
+        },
+        "title": "C1 Model ADU",
+        "location": "Galt",
+        "facts": [
+         "1,195",
+         "3",
+         "2"
+        ]
+       },
+       "2": {
+        "href": "/project/model-b1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+         "alt": "Model B1 ADU",
+         "height": 200,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w"
+        },
+        "title": "Model B1 ADU",
+        "location": "Citrus Heights, CA",
+        "facts": [
+         "750",
+         "2",
+         "2"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "liveFaq": {
+   "ids": {
+    "items": [
+     [
+      "2470",
+      "3bbeead",
+      "aca6a8f"
+     ],
+     [
+      "2471",
+      "5d926f5",
+      "d21a1e6"
+     ],
+     [
+      "2472",
+      "ef98c07",
+      "4c0e171"
+     ],
+     [
+      "2473",
+      "e617390",
+      "7c87bdb"
+     ]
+    ]
+   },
+   "faq": {
+    "title": "Frequently Asked<br/>Questions About IMKAT",
+    "text": "Who we are, how we work, and what it is like to build with us in Walnut Creek. Didn’t find your answer? Talk to an ADU Expert.",
+    "questions": [
+     {
+      "question": "When did IMKAT Homes start?",
+      "answer": "The Katrenyak brothers founded IMKAT in 2016 as a restoration and drywall company. We moved into general contracting in 2019, built our first ADU in 2020, and have specialized in ADUs since 2021."
+     },
+     {
+      "question": "How many ADUs has IMKAT built so far?",
+      "answer": "More than 250, with new projects completed every month. Our in-house design, permitting and construction teams let us run many projects at once without handing work between separate firms."
+     },
+     {
+      "question": "Why do homeowners trust IMKAT with their ADU?",
+      "answer": "<p>Because the whole project stays with one team. Design, engineering, permits and construction are all in-house, so you have one point of contact from start to finish. We have completed 250+ ADUs, hold a 4.9 Google rating, and are fully licensed and insured (CSLB #1094866).</p>"
+     },
+     {
+      "question": "Do you build in Walnut Creek?",
+      "answer": "Yes. We build across Walnut Creek and nearby Contra Costa communities, including Lafayette, Pleasant Hill, Concord, Danville, Alamo and San Ramon. Tell us your address and we will confirm what your city or the county allows on your lot."
+     }
+    ],
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"When did IMKAT Homes start?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The Katrenyak brothers founded IMKAT in 2016 as a restoration and drywall company. We moved into general contracting in 2019, built our first ADU in 2020, and have specialized in ADUs since 2021.\"}},{\"@type\":\"Question\",\"name\":\"How many ADUs has IMKAT built so far?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"More than 250, with new projects completed every month. Our in-house design, permitting and construction teams let us run many projects at once without handing work between separate firms.\"}},{\"@type\":\"Question\",\"name\":\"Why do homeowners trust IMKAT with their ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Because the whole project stays with one team. Design, engineering, permits and construction are all in-house, so you have one point of contact from start to finish. We have completed 250+ ADUs, hold a 4.9 Google rating, and are fully licensed and insured (CSLB #1094866).\"}},{\"@type\":\"Question\",\"name\":\"Do you build in Walnut Creek?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We build across Walnut Creek and nearby Contra Costa communities, including Lafayette, Pleasant Hill, Concord, Danville, Alamo and San Ramon. Tell us your address and we will confirm what your city or the county allows on your lot.\"}}]}"
+   },
+   "href": "/contact-us/"
+  },
+  "hero": null,
+  "mission": null,
+  "numbers": null
+ },
+ "classes": null
+}

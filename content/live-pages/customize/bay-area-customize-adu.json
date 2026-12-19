@@ -1,0 +1,104 @@
+{
+ "path": "/bay-area/customize-adu/",
+ "like": "/customize-adu/",
+ "sections": {
+  "photoHero": {
+   "button": {
+    "href": "/bay-area/customize-adu/#choose-model"
+   }
+  },
+  "chooseModel": {
+   "text": "<p>Browse our ADU floor plans and pick the layout that fits your lot, your lifestyle and your budget. Every model is fully customizable — interiors, exteriors and layout options are all available inside the customizer.</p>"
+  },
+  "fourSteps": {
+   "text": "<p>The customizer lets you visualize your ADU, compare layouts and explore finishes — all before the pre-construction process begins.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Browse the layouts and pick the one that suits your property and your budget.</p><p> </p>"
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  },
+  "buildBanner": {
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing.</p><p>Our pricing does not include utilities and permits as they vary by property.</p>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/bay-area/adu-finance/\">Learn More Here</a></p>"
+    },
+    {
+     "question": "Is the customizer price the final price?",
+     "answerHtml": "<p>No. It gives you a realistic starting figure based on your model and selections. Your written estimate accounts for your actual lot — site conditions, utility runs, grading — plus your city’s permit and impact fees, which we itemize separately.</p>"
+    },
+    {
+     "question": "Can I customize any model?",
+     "answerHtml": "<p>Yes, within what your city allows. Size, height, setbacks and lot coverage are set locally; everything inside that envelope is yours.</p>"
+    }
+   ]
+  }
+ }
+}

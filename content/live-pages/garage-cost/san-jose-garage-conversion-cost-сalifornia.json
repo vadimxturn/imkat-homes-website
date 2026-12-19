@@ -1,0 +1,101 @@
+{
+ "path": "/san-jose/garage-conversion-cost-сalifornia/",
+ "like": "/garage-conversion-cost-сalifornia/",
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "<p>SAN JOSE COST GUIDE</p>",
+   "title": {
+    "html": "Garage Conversion ADU Cost in San Jose (2026 Guide)"
+   },
+   "text": "<div><div>Converting an existing garage is the fastest, most cost-effective way to add a permitted rental ADU or guest suite in San Jose. Because the foundation, walls, and roof framing are already standing, most Santa Clara County homeowners save 30% to 45% compared to a ground-up build. Your exact price depends on whether you build a basic living room, a Junior ADU, or a full one-bedroom ADU.</div></div>",
+   "text3": "<p>SAN JOSE COST GUIDE</p>",
+   "title2": {
+    "html": "Garage Conversion ADU Cost in San Jose (2026 Guide)"
+   }
+  },
+  "costTable": {
+   "title": {
+    "html": "How Much Does a Garage Conversion Cost in San Jose?"
+   },
+   "text": "<div><div>Your budget scales with garage square footage and plumbing scope. Converting a single-car attached garage into a bedroom or office costs far less than turning a two-car detached garage into an independent ADU with a full kitchen, bathroom, and sewer tie-in:</div></div>",
+   "html": "<div class=\"imkat-cost-table\">\n<div class=\"imkat-cost-table__scroll\">\n<table>\n<thead>\n<tr>\n<th>Conversion Type</th>\n<th>Low</th>\n<th>Typical</th>\n<th>High</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-Car Garage (Living Space / Office, No Plumbing)</td>\n<td>$15,000</td>\n<td>$30,000</td>\n<td>$45,000</td>\n</tr>\n<tr>\n<td>Attached Garage to Junior ADU (JADU, Under 500 Sq Ft)</td>\n<td>$25,000</td>\n<td>$45,000</td>\n<td>$65,000</td>\n</tr>\n<tr>\n<td>Full 2-Car Garage ADU Conversion (Kitchen &amp; Bath)</td>\n<td>$60,000</td>\n<td>$90,000</td>\n<td>$150,000</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>",
+   "text2": "<div><div>These San Jose benchmarks show what a fully permitted, code-compliant conversion takes before you request an itemized bid. Your final number depends on slab condition, sewer lateral distance, structural shear-wall upgrades, and the interior finish package you select.</div></div>"
+  },
+  "modelTabs": {
+   "text": "<div><div>Architectural plans, structural engineering, and City of San Jose permit fees come first, followed by seismic wall bracing, floor-slab moisture barriers, and infill framing where the roll-up garage door sits. Next come high-R-value insulation, dual-pane egress windows, drywall, waterproof flooring, a dedicated electrical subpanel, and a ductless mini-split HVAC system to meet California Title 24 energy codes. In a full ADU conversion, trenching water and sewer lines plus installing a custom kitchen and tile bathroom represent the largest share of construction cost.</div></div>"
+  },
+  "twoWays": {
+   "title": {
+    "html": "Two Ways to Convert Your San Jose Garage"
+   },
+   "card": {
+    "description": "A permitted ADU conversion turns a 1-car or 2-car garage into an independent residence with a private entry, full kitchen, bathroom, laundry hookups, and dedicated utilities. In San Jose, full garage-to-ADU conversions typically run $100,000 to $165,000 (or $75,000 to $120,000 for an attached Junior ADU under 500 sq ft). This path delivers the highest ROI, generating $2,400 to $3,000+ per month in Silicon Valley rental income."
+   },
+   "card2": {
+    "description": "Converting an attached garage into a family room, home office, gym, or extra bedroom skips kitchen cabinetry and sewer trenching. In the South Bay, permitted living-space conversions typically range from $45,000 to $75,000. It is a faster, lower-cost option when you want extra conditioned square footage connected directly to your main house."
+   }
+  },
+  "costFactors": {
+   "text": "<div><div>Six site and design variables move your San Jose garage conversion price up or down:</div></div>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Garage Size &amp; Type: Whether you are converting a 200 sq ft 1-car or 480 sq ft 2-car structure"
+      },
+      "1": {
+       "html": "Jurisdiction &amp; Permit Path: Permitting through City of San Jose versus unincorporated Santa Clara County"
+      },
+      "2": {
+       "html": "Fire-Rated Walls &amp; Title 24: 1-hour fire-rated exterior walls when converting a detached garage within 5 feet of a lot line"
+      },
+      "3": {
+       "html": "Interior Finish Tier: Quartz countertops, custom cabinetry, and tile showers versus standard builder-grade rental finishes"
+      },
+      "4": {
+       "html": "Slab &amp; Footing Condition: Adding a vapor barrier, leveling sloped concrete, or underpinning shallow perimeter footings"
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "/san-jose/adu-finance/"
+   }
+  },
+  "cityPrices": {
+   "eyebrow": "REGIONAL ROI COMPARISON",
+   "title": {
+    "html": "Why San Jose Garage Conversions Deliver Faster Payback"
+   },
+   "text": "<div><div>While Bay Area construction labor and Title 24 compliance run higher than in Sacramento or the Central Valley, San Jose homeowners recover their conversion costs much faster thanks to Silicon Valley rent levels. A converted two-car garage (400 to 480 sq ft) in San Jose leases near the city’s $2,713 one-bedroom median (and up to $3,028 on average), compared to $1,500 to $1,800 in inland markets. Plus, because garages sit under 750 sq ft, San Jose waives all school and parkland impact fees.</div></div>"
+  },
+  "waysToSave": {
+   "title": {
+    "html": "Smart Ways to Save on a Garage Conversion"
+   },
+   "text": "<div><div>Placing your new ADU bathroom and kitchen along the wall closest to your main home’s sewer lateral cuts trenching costs by thousands. Keeping the conversion within the existing garage footprint avoids new roof trusses and preserves grandfathered 0-foot property-line setbacks. For attached garages under 500 sq ft, permitting as a Junior ADU (JADU) can also avoid a separate PG&amp;E electric meter upgrade. Finally, hiring an all-in-one design-build contractor like IMKAT eliminates separate architect markups and plan-check redesign fees.</div></div>",
+   "calculator": {
+    "county": "Santa Clara"
+   }
+  },
+  "financeBanner": {
+   "title": {
+    "html": "Is a San Jose Garage Conversion Worth It?"
+   },
+   "text": "<div><div>Turning an underused parking or storage space into a permitted ADU is one of the highest-return upgrades a Santa Clara County homeowner can make. Generating $29,000 to $36,000+ in annual gross rent, most San Jose garage conversion ADUs pay back their entire construction cost in 4 to 6 years. Even if you use the suite for family, adding legal, climate-controlled living space significantly strengthens your property’s resale appraisal.</div></div>",
+   "button": {
+    "href": "/san-jose/adu-finance/"
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Get a Free San Jose Garage Conversion Quote From IMKAT"
+   },
+   "text": "<div><div>IMKAT Homes designs, permits, and builds turnkey garage conversion ADUs across San Jose and all 22 Santa Clara County communities. Our in-house team handles structural engineering, city plan check, and construction from start to finish. Request a free, itemized quote for your garage today.</div></div>",
+   "title2": {
+    "html": "Get a Free San Jose Garage Conversion Quote From IMKAT"
+   },
+   "text2": "<div><div>IMKAT Homes designs, permits, and builds turnkey garage conversion ADUs across San Jose and all 22 Santa Clara County communities. Our in-house team handles structural engineering, city plan check, and construction from start to finish. Request a free, itemized quote for your garage today.</div></div>"
+  }
+ }
+}

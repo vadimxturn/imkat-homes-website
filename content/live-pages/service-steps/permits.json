@@ -1,0 +1,457 @@
+{
+ "path": "/permits/",
+ "root": {
+  "id": "5090",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-5090"
+ },
+ "order": [
+  "hero",
+  "intro",
+  "cardsAndPhoto",
+  "reasons",
+  "nextSteps",
+  "buildBanner",
+  "faq"
+ ],
+ "classes": {
+  "a15fd26": "elementor-hidden-mobile elementor-widget elementor-widget-image",
+  "3dc736b": "elementor-widget__width-inherit elementor-widget elementor-widget-heading",
+  "2ef173d": "elementor-widget__width-inherit elementor-widget elementor-widget-heading",
+  "7df546c": "elementor-widget__width-inherit elementor-widget elementor-widget-heading",
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
+ "moved": {
+  "105ca6f": [
+   "a3fc2ca",
+   "07895a6",
+   "6f54b65"
+  ],
+  "6f54b65": [
+   "70a9bcc",
+   "396172d"
+  ]
+ },
+ "ids": {
+  "ac808d6": "3c79cfa",
+  "3289684": "39e4bfa",
+  "f7a6ccd": "b2b7116",
+  "b34f8ee": "35cce57",
+  "75b2a66": "b2f3ae6",
+  "8870ea9": "6bb183d",
+  "658d873": "0267a1b",
+  "48d5ed4": "499fe84",
+  "852ab35": "ef62094",
+  "dc9a262": "4a1abbd",
+  "e6ce0b7": "a405d40",
+  "5b6a0ec": "b30d60b",
+  "d45848d": "a1771b6",
+  "fda14ae": "af19bd7"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>ADU Permitting Services in California</p>",
+   "title": {
+    "tag": "h1",
+    "html": "ADU Permitting Services From Submission to Approval"
+   },
+   "text": "<p>Permitting is the most time-consuming part of any ADU project — but it doesn’t have to be. Our team prepares complete plan sets, submits everything to your local city, manages revisions, and handles all communication until your permit is fully approved and ready for construction.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "250+ ADU permits submitted across California"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Experienced with Sacramento &amp; Bay Area cities"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Complete plan check management — start to finish"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Fast, accurate documentation that avoids delays"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Start Your Permit Submission"
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "list5": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Structural &amp; Title 24 Engineering You Can Trust"
+   },
+   "photo5": {
+    "svg": "@icon/2c29e806"
+   }
+  },
+  "intro": {
+   "eyebrow": "<p>Why Permitting Is Critical</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Permits Decide Whether Your ADU<br/>Moves Forward or Gets Delayed"
+   },
+   "text": "<p>ADU permitting is more than paperwork — it’s a required approval that determines how long your project takes, how much it costs, and whether construction can even begin. Cities have strict zoning rules, documentation standards, and plan check requirements. One missing detail can cause weeks or months of delays. IMKAT ensures every plan, form, and correction is handled properly the first time.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062119/Group-39883-1.png",
+     "alt": "ADU Permitting",
+     "width": 1075,
+     "height": 375,
+     "className": "attachment-full size-full wp-image-5096",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062119/Group-39883-1.png 1075w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062119/Group-39883-1-300x105.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062119/Group-39883-1-1024x357.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062119/Group-39883-1-768x268.png 768w",
+     "sizes": "(max-width: 1075px) 100vw, 1075px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062054/Group-39883-2.png",
+     "alt": "ADU Permitting",
+     "width": 390,
+     "height": 375,
+     "className": "attachment-full size-full wp-image-6177",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062054/Group-39883-2.png 390w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062054/Group-39883-2-300x288.png 300w",
+     "sizes": "(max-width: 390px) 100vw, 390px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/a799debb"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Avoid Costly Plan Check Delays"
+     },
+     "text": "<p>Incorrect or incomplete submissions can add months to your ADU timeline.</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/bdb0bc55"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Faster Approval With Correct Documentation"
+     },
+     "text": "<p>Accurate plans and engineering reduce revisions and prevent permit rejections.</p>"
+    }
+   ],
+   "items2": [
+    {
+     "icon": {
+      "svg": "@icon/7c1339ca"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "Ensure Full Code Compliance"
+     },
+     "text": "<p>We meet California building codes, Title 24, fire separation, setbacks, and all city requirements.</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/c6dda382"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Stress-Free Communication With the City"
+     },
+     "text": "<p>We handle all emails, calls, comments, and updates so you don’t have to.</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>WHAT’S INCLUDED</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Complete ADU Permitting,<br/>Managed for You From Start to Approval"
+   },
+   "text": "We take care of the entire permitting process — preparing documents, submitting to the city, responding to corrections,<br/>and securing final approval. You get a smooth, guided experience with no guesswork and no back-and-forth with the city.",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/267525a5",
+      "titleTag": "h3",
+      "title": "City Filing &amp; Application Setup",
+      "description": "We prepare and submit all required permit documents to your local building department."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/f12d9258",
+      "titleTag": "h3",
+      "title": "Full Plan Check Management",
+      "description": "We track your application, handle communication, and manage all requests from the city."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/7b379631",
+      "titleTag": "h3",
+      "title": "Corrections &amp; Revisions",
+      "description": "Our team responds to plan check comments and updates drawings until everything meets standards."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/20af713e",
+      "titleTag": "h3",
+      "title": "Resubmittals &amp; Follow-Ups",
+      "description": "Every corrected document is resubmitted, monitored, and pushed forward until approved."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/bdb0bc55",
+      "titleTag": "h3",
+      "title": "Complete Permit Packet",
+      "description": "You receive a finalized, build-ready plan set that includes architecture, engineering, and Title 24."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/7c1339ca",
+      "titleTag": "h3",
+      "title": "Final Approval Secured",
+      "description": "We take your ADU from “submitted” to “approved,” ensuring you're fully cleared for construction."
+     }
+    }
+   ],
+   "title3": {
+    "tag": "h2",
+    "html": "Your ADU permit gets approved faster when one team manages every document, correction, and city communication."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Start Your ADU With Fast, City-Approved Permits</p>"
+  },
+  "reasons": {
+   "eyebrow": "<p>HOMEOWNER BENEFITS</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Benefits of Letting IMKAT Handle<br/>Your ADU Permit"
+   },
+   "text": "Your city approval moves faster, smoother, and with zero stress<br/>when a dedicated permitting team manages the entire process for you.",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Accurate Submittals"
+     },
+     "text": "<p>Plans are submitted complete and code-ready, reducing the chances of instant rejection or delays.</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Faster Approval Times"
+     },
+     "text": "<p>We prepare correct documentation the first time significantly speeding up your ADU’s approval timeline.</p>"
+    }
+   ],
+   "title3": {
+    "tag": "h3",
+    "html": "Built for Long-Term Durability"
+   },
+   "text2": "<p>Your ADU is engineered to last — structurally sound, energy-efficient, and future-proof.</p>",
+   "title4": {
+    "tag": "h3",
+    "html": "Code-Correct &amp; Safe"
+   },
+   "text3": "<p>Every detail meets California building codes, seismic rules, and energy requirements.</p>",
+   "title5": {
+    "tag": "h3",
+    "html": "City Communication Managed for You"
+   },
+   "text4": "<p>No need to call the permit office, chase updates, or deal with confusing requirements we handle everything.</p>",
+   "title6": {
+    "tag": "h3",
+    "html": "Zero Re-Design Surprises"
+   },
+   "text5": "<p>Engineering and design are aligned in-house, so nothing clashes later during construction.</p>"
+  },
+  "nextSteps": {
+   "eyebrow": "<p>EXPLORE PRE-CONSTRUCTION SERVICES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Everything You Need to Start<br/>Your ADU In One Place"
+   },
+   "text": "<p>Engineering is just one part of a successful ADU. Continue your journey with the IMKAT team that handles every phase — from design to permits.</p>",
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/10442b57"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Design"
+     },
+     "text": "<p>Floor plans, layouts, elevations, and 3D visuals tailored to your property and lifestyle.</p>",
+     "button": {
+      "href": "/adu-design/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    },
+    {
+     "icon": {
+      "svg": "@icon/f230b643"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Engineering"
+     },
+     "text": "<p>Structural calculations, framing plans, Title 24 energy reports, and build-ready engineering documents.</p>",
+     "button": {
+      "href": "/engineering/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    }
+   ]
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Get Engineer-Stamped ADU Plans Ready for City Approval"
+   },
+   "text": "<p>Avoid delays, mistakes, and rejected plans. Let our engineering team prepare a complete, permit-ready plan set tailored to your property.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get Engineer-Stamped ADU Plans Ready for City Approval"
+   },
+   "text2": "<p>Avoid delays, mistakes, and rejected plans. Let our engineering team prepare a complete, permit-ready plan set tailored to your property.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the zoning requirements for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-cfe720e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cfe720e\" data-widget_type=\"text-editor.default\"> <p>• City permit and plan check fees for reviewing and approving your ADU plans<br/><br/>• Impact fees, which may apply depending on ADU size and local regulations<br/><br/></p><p>• Utility connection or upgrade fees for water, sewer, electric, or gas</p><p><br/>• School or special district fees, if required by the city</p><p><br/>• Inspection fees tied to required city inspections during construction</p> </div>"
+    },
+    {
+     "question": "Do you handle the ADU permitting process?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d520afa elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d520afa\" data-widget_type=\"text-editor.default\"> Yes. IMKAT Homes has a dedicated in house permitting team that manages the entire ADU approval process. We handle plan preparation, city submissions, plan check responses, and coordination with local departments to keep your project moving efficiently and compliant from start to finish. </div>"
+    },
+    {
+     "question": "What happens after permits are approved?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f4e104e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f4e104e\" data-widget_type=\"text-editor.default\"> <p data-end=\"1403\" data-start=\"1268\">Once approved, your project moves into construction and the build schedule is finalized.</p> </div>"
+    },
+    {
+     "question": "How long does permitting take?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9a0d5c0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a0d5c0\" data-widget_type=\"text-editor.default\"> ADU permitting timelines vary by city, but most approvals take approximately 2 to 4 months. Some projects may take longer due to city review cycles, plan check comments, or site specific conditions. Our in house permitting team works proactively with local jurisdictions to minimize delays and keep the process moving as efficiently as possible. </div>"
+    },
+    {
+     "question": "What are the zoning requirements for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ec2b86e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ec2b86e\" data-widget_type=\"text-editor.default\"> Yes. IMKAT Homes offers pre approved and pre engineered ADU plans in select cities. These plans are designed to meet local requirements upfront, which can significantly reduce permitting time compared to fully custom plans. Availability depends on the city and property conditions, and our team will let you know if a pre approved option is a good fit for your project. </div>"
+    }
+   ]
+  }
+ }
+}

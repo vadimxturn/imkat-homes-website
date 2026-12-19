@@ -1,0 +1,145 @@
+{
+ "path": "/bay-area/pre-approved-plans/",
+ "like": "/pre-approved-plans/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Explore Pre-Approved ADU Plans in the Bay Area"
+   },
+   "text": "<p>Select from our pre-approved ADU floor plans engineered to meet local Bay Area municipal building codes and California Title 24 requirements.</p>",
+   "text2": "<p>A compact, efficient layout ideal for Bay Area rental income, guest space, or a private backyard home office.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>A well-balanced layout offering privacy, comfort, and full living amenities for singles, couples, or aging parents.</p>"
+     },
+     "1": {
+      "text": "<p>A spacious design ideal for extended family living or high-yield, long-term rental opportunities across the Bay Area.</p>"
+     }
+    }
+   }
+  },
+  "whatTheyAre": {
+   "text": "<p>Shelf-Ready ADU Plans are pre-engineered and pre-approved for detached accessory dwelling units across participating Bay Area jurisdictions, including San Jose. These professionally designed plans meet California Residential Building Codes, are all-electric, and streamline the local permitting process, saving homeowners valuable time and money.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Fully compliant with the California Residential Building Code and Title 24 energy standards.</p>"
+     },
+     "1": {
+      "text": "<p>Reduce municipal plan-check timelines and avoid costly custom architectural delays.</p>"
+     },
+     "2": {
+      "text": "<p>Built to meet modern California green building and energy standards.</p>"
+     },
+     "3": {
+      "text": "<p>Designed for maximum functionality, natural light, comfort, and spatial efficiency.</p>"
+     }
+    }
+   }
+  },
+  "fromPlanToBuild": {
+   "text": "<p>Our streamlined process helps you move from selecting a plan to starting construction with clarity and confidence, without unnecessary permitting delays.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Select a pre-approved ADU design that aligns with your Bay Area property dimensions, budget, and lifestyle goals.</p>"
+     },
+     "1": {
+      "text": "<p>Our local team reviews your property to confirm zoning feasibility, lot placement, setbacks, and utility access.</p>"
+     }
+    }
+   },
+   "text2": "<p>We prepare and submit your pre-approved structural plans along with required site-specific details, accelerating city approvals and minimizing revisions.</p>",
+   "text3": "<p>Once permits are issued, construction begins, often moving from submission to breaking ground in as little as 45 days.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>We prepare and submit your pre-approved structural plans along with required site-specific details, accelerating city approvals and minimizing revisions.</p>"
+     },
+     "1": {
+      "text": "<p>Once permits are issued, construction begins, often moving from submission to breaking ground in as little as 45 days.</p>"
+     }
+    }
+   }
+  },
+  "beforeYouBuild": {
+   "text": "<p>Pre-approved ADU plans are designed to simplify and speed up the building process in the Bay Area. To ensure a smooth experience, keep a few important guidelines in mind.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>These structural plans are pre-approved and cannot be modified, helping avoid plan-check delays and keeping approvals fast.</p>"
+     },
+     "1": {
+      "text": "<p>A custom site plan must be submitted to show exact ADU placement, setbacks, and utility routing on your specific lot.</p>"
+     },
+     "2": {
+      "text": "<p>Floor plan layouts may be flipped horizontally to better fit your backyard orientation.</p>"
+     },
+     "3": {
+      "text": "<p>These shelf-ready plans are specifically engineered for standalone, detached accessory dwelling units.</p>"
+     },
+     "4": {
+      "text": "<p>Each plan is built to meet California Title 24 energy standards and local Bay Area reach codes.</p>"
+     },
+     "5": {
+      "text": "<p>Our Pleasanton-based Bay Area team supports you through site engineering, permitting, approvals, and full construction from start to finish.</p>"
+     }
+    }
+   }
+  },
+  "paymentPlans": {
+   "title": {
+    "html": "Explore Pre-Approved ADU Plans Across the Bay Area"
+   },
+   "text": "<p>Participating Bay Area cities like San Jose and East Bay jurisdictions offer city-approved ADU floor plans designed for faster over-the-counter permitting and streamlined construction. Browse available layouts and find the right fit for your property.</p>",
+   "button": {
+    "href": "/bay-area/?page_id=27355",
+    "label": "View Bay Area Plans"
+   }
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About ADUs in the Bay Area",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you are just starting or ready to build, these answers cover it all.",
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> Bay Area rents are among the highest in the country — a one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city.</li><li><strong>Housing without land:</strong> add a home without buying additional land or new infrastructure.</li><li><strong>Family flexibility:</strong> extended family can live close while everyone keeps their privacy.</li><li><strong>Efficient use of space:</strong> turns underused yard or garage into permitted, finished square footage.</li></ul>"
+     },
+     "1": {
+      "answerHtml": "<p>An ADU can share utilities with the main house or have its own meters. Some Bay Area cities require separate sewer and water connections — it varies by jurisdiction.</p><p>The item worth planning for early is electrical. Many Bay Area homes, particularly older housing in Berkeley, Oakland and San Francisco, still run 100-amp service that won’t support an ADU’s load alongside the main house. A panel upgrade is common and PG&amp;E scheduling can add time. Our consultants assess your panel during the site visit so it’s in the estimate rather than a surprise mid-build.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Bay Area ADU costs run higher than California averages, driven by labor rates, seismic and energy requirements, and city-by-city permit fees.</p><p>Typical ranges for a fully permitted detached ADU:</p><ul><li><strong>$250,000 to $450,000</strong> for most projects</li><li><strong>$300 to $500 per square foot</strong>, depending on size, site conditions and finish level</li></ul><p>Garage conversions sit at the lower end, since the shell already exists. Detached new builds sit higher. Hillside lots, difficult access, long utility runs and raised foundations push costs up — site constraints alone can add 10–40% in parts of the East Bay hills, Marin and the Peninsula.</p><p>Costs also vary across the region. San Francisco carries the highest permit fees and labor rates; Solano and parts of the North Bay run lower.</p><p>View our models and speak with an ADU specialist for pricing on your property. Our estimates itemize city permit and impact fees separately rather than folding them into one number.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>You need building, zoning and utility permits, submitted to your city rather than the county — and every Bay Area city runs its own ADU ordinance on top of state law, with its own fees, submission requirements and review queue.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p>"
+     },
+     "5": {
+      "question": "What are the size limits for an ADU in the Bay Area?",
+      "answerHtml": "<p>State law sets the baseline:</p><ul><li><strong>Detached ADUs:</strong> up to 1,200 sq. ft.</li><li><strong>Attached ADUs:</strong> up to 50% of the primary home’s size, or 800 sq. ft., whichever is larger</li><li><strong>JADUs:</strong> up to 500 sq. ft.</li></ul><p>Your city’s ordinance sits on top of those, and Bay Area cities vary — some allow the full state maximum, others apply tighter lot coverage, setback or height rules that limit what actually fits. State law also prevents a city from blocking an ADU of at least 800 sq. ft. that meets basic setback and height requirements.</p><p>For your exact limits, tell us your address and we’ll confirm them against your city’s current ordinance.</p>"
+     },
+     "6": {
+      "answerHtml": "<p>Usually no — an ADU is part of the main property and is sold with it.</p><p>There is one route worth knowing about. State law now allows cities to adopt ordinances permitting an ADU to be sold separately as a condominium, but it only applies where the city has chosen to adopt it, and most have not. Separately, SB 9 allows lot splits in certain circumstances, which is a different mechanism with its own conditions.</p><p>Both are narrow and local. If separate ownership matters to your plans, raise it at the consultation and we’ll tell you whether your city offers a path.</p>"
+     },
+     "7": {
+      "answerHtml": "<p>Adding an ADU triggers a reassessment of the new unit only — your main home keeps its existing Prop 13 basis. The increase is typically 1–1.25% of the ADU’s assessed value.</p><p>On a Bay Area build, that means something like $3,000 to $5,000 a year on a $300,000–$400,000 ADU. Prop 13 then caps future annual increases at 2%.</p>"
+     },
+     "8": {
+      "answerHtml": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/bay-area/adu-finance/\">Learn More Here</a></p>"
+     }
+    }
+   }
+  }
+ }
+}

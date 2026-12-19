@@ -1,0 +1,206 @@
+{
+ "path": "/walnut-creek/engineering/",
+ "like": "/engineering/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Complete ADU Engineering Plans for Walnut Creek Permits and Construction"
+   },
+   "text": "<p>Our engineering team prepares detailed structural and energy-compliance plans so your ADU is safe, efficient, and ready for permit submission.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Experienced engineering team"
+      },
+      "2": {
+       "html": "Smooth handoff to permitting"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p>Every safe, durable ADU rests on precise engineering. This stage protects your investment, helps avoid costly issues, and supports a smoother trip through city review.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>California building code requires ADUs to resist earthquakes and structural loads. Engineering sizes the beams, walls, and foundation to meet those standards.</p>"
+     },
+     "1": {
+      "text": "<p>Plans are prepared to match California ADU rules and Walnut Creek requirements, which helps reduce rejections, redesigns, and costly corrections.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Smoother Permit Reviews"
+      },
+      "text": "<p>Complete, accurate plans that line up with building codes from day one tend to need fewer correction rounds.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Fewer Construction Problems"
+      },
+      "text": "<p>Strong engineering takes the guesswork out of the job site, reducing the chance of delays, structural issues, or unexpected costs.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "title": {
+    "html": "Everything Your ADU Engineering Needs, From One Team<br/>"
+   },
+   "title2": {
+    "html": "Everything Your ADU Engineering Needs, From One Team"
+   },
+   "text": "<p>We deliver an engineering package prepared for permits, construction, and long-term safety, so each piece fits together.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Beams, loads, shear walls, and seismic design: what your ADU needs to stand strong."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Calculations used for foundation sizing, structural design, and city review."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Details for slabs, footings, framing layouts, and roof structures."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Diagrams that show how your ADU resists earthquakes and heavy loads."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "The energy-compliance documents California requires, prepared by qualified specialists."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "A full set of documents, stamped by the engineer of record and prepared for permit submission."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your ADU starts with accurate, engineer-stamped plans, prepared by one expert team."
+   }
+  },
+  "reasons": {
+   "title": {
+    "html": "Engineering That Helps Save Time, Money, and Headaches<br/>"
+   },
+   "title2": {
+    "html": "Engineering That Helps Save Time, Money, and Headaches"
+   },
+   "text": "<p>Engineering is more than calculations. It shapes how smoothly your ADU moves through review, how much it costs to build, and how well it holds up for decades. With IMKAT, you get precise engineering aimed at fewer delays.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Smoother Permits"
+      },
+      "text": "<p>Accurate plans mean fewer corrections and a clearer path through city review.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Fewer Change Orders"
+      },
+      "text": "<p>Sound engineering helps avoid unnecessary materials and costly changes during the build.</p>"
+     }
+    }
+   },
+   "text2": "<p>Your ADU is engineered to be structurally sound and energy efficient for years to come.</p>",
+   "title4": {
+    "html": "Built to Code"
+   },
+   "text3": "<p>Plans follow California building codes, seismic requirements, and energy standards.</p>",
+   "title5": {
+    "html": "Tailored to Your Property"
+   },
+   "text4": "<p>We design around your site, soil conditions, setbacks, utilities, and ADU layout.</p>",
+   "title6": {
+    "html": "Design and Engineering Aligned"
+   },
+   "text5": "<p>Engineering and design are coordinated, so plans are less likely to clash during construction.</p>"
+  },
+  "nextSteps": {
+   "title": {
+    "html": "Engineering Is One Step in Your ADU Journey"
+   },
+   "title2": {
+    "html": "Engineering Is One Step in Your ADU Journey"
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "button": {
+       "href": "/walnut-creek/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p>We submit your ADU plans to the city, respond to corrections, and stay in contact with the city through to approval.</p>",
+      "button": {
+       "href": "/walnut-creek/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Get Engineer-Stamped ADU Plans Ready for Permit Submission"
+   },
+   "text": "<p>Avoid avoidable delays and mistakes. Let our engineering team prepare a complete, permit-ready plan set for your Walnut Creek property.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Get Engineer-Stamped ADU Plans Ready for Permit Submission"
+   },
+   "text2": "<p>Avoid avoidable delays and mistakes. Let our engineering team prepare a complete, permit-ready plan set for your Walnut Creek property.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>ADU engineering involves preparing the technical plans required to safely build your unit. This includes structural calculations, foundation plans, framing details, and ensuring the design meets California building codes.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Engineering is required to ensure your ADU is structurally safe and compliant with local regulations. These plans are also necessary to obtain city permits and move forward with construction.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes. We coordinate the entire engineering process for you. Our team works with licensed engineers to prepare all required documents and ensure everything aligns with your design and city requirements.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Most ADU projects require:</p><p>• Structural engineering plans<br/>• Foundation and framing details<br/>• Roof load calculations<br/>• Seismic compliance documentation</p>"
+     }
+    }
+   }
+  }
+ }
+}

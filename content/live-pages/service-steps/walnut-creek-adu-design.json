@@ -1,0 +1,207 @@
+{
+ "path": "/walnut-creek/adu-design/",
+ "like": "/adu-design/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Professional ADU Design and Floor Plans in Walnut Creek"
+   },
+   "text": "<p>From floor plans to elevations, our in-house team designs practical ADU layouts for comfort and efficiency, prepared to meet California and Walnut Creek requirements.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Planned around Walnut Creek and California ADU rules"
+      },
+      "2": {
+       "html": "Clear communication and timely revisions"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "Design is the foundation of your ADU project. Your layout, elevations, and plans shape the construction cost, the review timeline, how the home feels inside, and how well it works for years.<br/>When the design phase is done well, the steps that follow tend to be easier and more predictable.",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Shapes Total Project Cost"
+      },
+      "text": "<p>Thoughtful design helps avoid expensive change orders later.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Sets Space Flow and Comfort"
+      },
+      "text": "<p>Smart layouts help even compact ADUs feel open and usable.</p>"
+     }
+    }
+   },
+   "title2": {
+    "html": "Supports City Approval"
+   },
+   "text3": "<p>Clear elevations, accurate dimensions, and code-aligned plans can reduce correction requests.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Helps You Visualize the Build"
+      },
+      "text": "<p> Floor plans and layouts take the guesswork out of what you will get.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Sets Up Engineering"
+      },
+      "text": "<p>A strong design makes the structural work more accurate and efficient.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "Your ADU design is more than a drawing. It is a complete visual and functional plan that guides engineering, permits, and construction, so you can move into the next phase with confidence.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Layouts planned for flow, comfort, and California ADU rules."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Front, side, and rear elevations prepared to meet city design guidelines."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Practical placement of the kitchen, bath, bedroom, and storage."
+      }
+     }
+    }
+   },
+   "card": {
+    "description": "Layouts planned for flow, comfort, and California ADU rules."
+   },
+   "card2": {
+    "description": "Front, side, and rear elevations prepared to meet city design guidelines."
+   },
+   "title3": {
+    "html": "Your ADU starts with complete, build-ready plans, with design, engineering, and permitting coordinated by one team."
+   }
+  },
+  "reasons": {
+   "title": {
+    "html": "Why Homeowners Choose Our Pre-Construction Service<br/>"
+   },
+   "title2": {
+    "html": "Why Homeowners Choose Our Pre-Construction Service"
+   },
+   "text": "<p>We take care of the technical details up front so your ADU can move through review and construction with fewer surprises.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Skip the work of coordinating designers, engineers, and permit offices on your own. IMKAT manages the process for you.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Smoother Approvals"
+      },
+      "text": "<p>Accurate plans and complete permit packets help the city review go more smoothly.</p>"
+     }
+    }
+   },
+   "title3": {
+    "html": "Clear, Upfront Pricing"
+   },
+   "text2": "<p>Design and engineering costs are explained at the start, so there are no hidden add-ons.</p>",
+   "title4": {
+    "html": "Designed for Code Compliance"
+   },
+   "text3": "<p>Plans are prepared around California ADU law and local requirements to avoid avoidable resubmittals.</p>",
+   "text6": "<p>Build-ready plans help reduce mistakes, change orders, and mid-project redesigns.</p>"
+  },
+  "nextSteps": {
+   "text": "<p>Explore each part of pre-construction. Whether you are starting from sketches or need full engineering and permit handling, IMKAT has a service for each step.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "button": {
+       "href": "/walnut-creek/engineering/"
+      }
+     },
+     "1": {
+      "text": "<p>We submit your ADU plans to the city, respond to corrections, and stay in contact with the city through to approval.</p>",
+      "button": {
+       "href": "/walnut-creek/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Get a Custom ADU Design for Your Walnut Creek Property"
+   },
+   "text": "<p>See how your future ADU will look and function. From the floor plan to the elevations, our design team plans for space, comfort, and long-term use.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation and site assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      },
+      "2": {
+       "html": "Financing options available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Get a Custom ADU Design for Your Walnut Creek Property"
+   },
+   "text2": "<p>See how your future ADU will look and function. From the floor plan to the elevations, our design team plans for space, comfort, and long-term use.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation and site assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      },
+      "2": {
+       "html": "Financing options available"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Our in house design team handles everything from initial floor plans to elevations. We create layouts that are functional, comfortable, and fully prepared for California approval.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. Every ADU we design can be fully customized to fit your property, local zoning requirements, and your personal goals such as rental income, multigenerational living, or adu-retirement planning.</p><p>We also offer a selection of pre designed ADU models and floor plans that you can choose from. Using one of our proven models can save you time and money, since these layouts are already optimized, code compliant, and faster to move through the design and permitting process</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes. You will always receive detailed floor plans so you can clearly understand your ADU’s layout, room sizes, and overall flow before construction begins.</p><p>For some projects, we may also provide 3D renderings to help visualize the exterior and interior design.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Yes. We offer a wide selection of pre designed ADU models that have been carefully developed based on real homeowner needs, city requirements, and years of building experience.</p><p>Our models include popular layouts such as studios, one bedroom, two bedroom, and two story ADUs. Each plan is designed to maximize space, natural light, storage, and long term livability.</p><p>These proven layouts can save you time and money because they are already optimized, code compliant, and faster to move through the design and permitting process. You can also customize our models by adjusting finishes, layouts, and features to better fit your property and goals.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Design decisions are influenced by:</p><p>• Your lot size and shape<br/>• City zoning and setback requirements<br/>• Budget<br/>• Intended use of the ADU<br/>• Privacy and access considerations</p>"
+     },
+     "5": {
+      "answerHtml": "<p>Yes. We can design your ADU to complement your existing home’s architecture, rooflines, exterior finishes, and overall style.</p>"
+     }
+    }
+   }
+  }
+ }
+}

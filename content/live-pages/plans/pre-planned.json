@@ -1,0 +1,383 @@
+{
+ "path": "/pre-planned/",
+ "root": {
+  "id": "27233",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-27233"
+ },
+ "order": [
+  "listHero",
+  "whatTheyAre",
+  "hero",
+  "fromPlanToBuild",
+  "beforeYouBuild",
+  "paymentPlans",
+  "faq"
+ ],
+ "anchors": {
+  "1ab8ba5": "plans"
+ },
+ "parts": [
+  "dbd7359"
+ ],
+ "ids": {
+  "d2d4763": "c155c75",
+  "19bd047": "3555aea",
+  "d23f2e7": "98df385",
+  "bf296ae": "3f3c364",
+  "f43f253": "f7ce426",
+  "a2cae9a": "f5a7115",
+  "f58fcf3": "c8c0172"
+ },
+ "sections": {
+  "listHero": {
+   "eyebrow": "<p>City of Sacramento–Approved Plans</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Build Your ADU Faster with Pre-Approved Sacramento Plans"
+   },
+   "text": "<p>Skip lengthy design and permitting timelines with Sacramento’s Shelf-Ready ADU Plans. These city-approved designs meet all 2022 Residential Building Code requirements, helping you move from approval to construction in as little as 45 days with IMKAT.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/5e76e908",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Accelerated Permitting: </span> Pre-approved plans reduce review time and eliminate design delays."
+     },
+     {
+      "icon": "@icon/bbf68533",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start Construction Sooner: </span> Move from approval to build in as little as 45 days."
+     },
+     {
+      "icon": "@icon/117fead9",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Code-Compliant Designs: </span> Fully aligned with Sacramento’s 2022 Residential Building Code."
+     },
+     {
+      "icon": "@icon/26e8f904",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Streamlined Process: </span> Fewer revisions. Clear requirements. Faster approvals."
+     }
+    ]
+   },
+   "button": {
+    "href": "#plans",
+    "icon": "@icon/60ab67c4",
+    "label": "Browse Available Plans"
+   },
+   "button2": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Schedule a Consultation"
+   }
+  },
+  "whatTheyAre": {
+   "eyebrow": "<p>Why Shelf-Ready ADU Plans</p>",
+   "title": {
+    "tag": "h2",
+    "html": "What Are Shelf-Ready ADU Plans?"
+   },
+   "text": "<p>Shelf-Ready ADU Plans are pre-approved by the City of Sacramento for detached accessory dwelling units. These professionally designed plans meet local building codes, are all-electric, and streamline the permitting process—saving homeowners time and cost.</p>",
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/ed87c4fd"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "City-Approved Designs"
+     },
+     "text": "<p>Fully compliant with the 2022 Residential Building Code</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/3a385fc6"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "Faster Permitting"
+     },
+     "text": "<p>Reduce approval timelines and avoid design delays</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/a09605ee"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "All-Electric ADUs"
+     },
+     "text": "<p>Built to meet modern energy standards</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/0f44a7f8"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "Proven Layouts"
+     },
+     "text": "<p>Designed for functionality, comfort, and efficiency</p>"
+    }
+   ]
+  },
+  "hero": {
+   "eyebrow": "<p>Available Locations</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Explore Pre-Approved ADU Plans by City"
+   },
+   "text": "<p>Select your city to view available pre-approved ADU floor plans designed to meet local building requirements.</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Sacramento ADU Plans"
+   },
+   "text2": "<p>Browse Sacramento’s city-approved ADU floor plans. Compare layouts, explore designs, and download detailed PDFs to start your project with confidence.</p>",
+   "button2": {
+    "href": "/?page_id=27355",
+    "label": "View Sacramento Plans"
+   },
+   "title4": {
+    "tag": "h2",
+    "html": "San Jose ADU Plans"
+   },
+   "text3": "<p>Explore pre-approved ADU floor plans tailored to San Jose regulations, with layouts designed for efficiency and compliance.</p>",
+   "button3": {
+    "href": "/pre-approved-plans/",
+    "label": "View Plan Download PDF"
+   }
+  },
+  "fromPlanToBuild": {
+   "eyebrow": "<p>How It Works</p>",
+   "title": {
+    "tag": "h2",
+    "html": "From Pre-Approved Plans to Construction"
+   },
+   "text": "<p>Our streamlined process helps you move from selecting a plan to starting construction with clarity and confidence—without unnecessary delays.</p>",
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045056/Image.png",
+       "alt": "Choose Your Plan",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-27301",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Choose Your Plan"
+     },
+     "text": "<p>Select a Sacramento-approved ADU design that aligns with your property, budget, and goals.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045054/Image-1.png",
+       "alt": "Site Evaluation",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-27302",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Site Evaluation"
+     },
+     "text": "<p>Our team reviews your property to confirm feasibility, placement, and compliance with local requirements.</p>"
+    }
+   ],
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045053/Image-2.png",
+     "alt": "Permit Submission",
+     "width": 209,
+     "height": 220,
+     "className": "attachment-full size-full wp-image-27303",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title2": {
+    "tag": "h3",
+    "html": "Permit Submission"
+   },
+   "text2": "<p>We prepare and submit your plans along with required site details, helping accelerate approvals and minimize revisions.</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045051/Image-3.png",
+     "alt": "Start Construction",
+     "width": 209,
+     "height": 220,
+     "className": "attachment-full size-full wp-image-27304",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title3": {
+    "tag": "h3",
+    "html": "Start Construction"
+   },
+   "text3": "<p>Once approved, construction begins—often in as little as 45 days.</p>",
+   "items2": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045053/Image-2.png",
+       "alt": "Permit Submission",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-27303",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Permit Submission"
+     },
+     "text": "<p>We prepare and submit your plans along with required site details, helping accelerate approvals and minimize revisions.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045051/Image-3.png",
+       "alt": "Start Construction",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-27304",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Start Construction"
+     },
+     "text": "<p>Once approved, construction begins—often in as little as 45 days.</p>"
+    }
+   ]
+  },
+  "beforeYouBuild": {
+   "eyebrow": "<p>Things to Know</p>",
+   "title": {
+    "tag": "h2",
+    "html": "What to Know Before You Build"
+   },
+   "text": "<p>Pre-approved ADU plans are designed to simplify and speed up the process. To ensure a smooth experience, there are a few important guidelines to keep in mind.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Fixed Plan Designs"
+     },
+     "text": "<p>These plans are pre-approved and cannot be modified, helping avoid delays and keep approvals fast</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Site Plan Still Required"
+     },
+     "text": "<p>A site plan must be submitted to show ADU placement and ensure compliance with your lot</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Mirroring Is Allowed"
+     },
+     "text": "<p>Layouts may be flipped to better fit your property configuration</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Detached ADUs Only"
+     },
+     "text": "<p>These plans are specifically designed for detached accessory dwelling units</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "All-Electric Design"
+     },
+     "text": "<p>Each plan is built to meet modern energy standards and Sacramento requirements</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Guided by IMKAT"
+     },
+     "text": "<p>Our team supports you through permitting, approvals, and construction from start to finish</p>"
+    }
+   ]
+  },
+  "paymentPlans": {
+   "eyebrow": "<p>Growing Coverage</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Available in Sacramento Expanding to More Cities"
+   },
+   "text": "<p>Our pre-approved ADU program is currently available for Sacramento homeowners, with additional city-specific plans for San Jose and other California markets coming soon. Each city has its own approved designs and requirements—and IMKAT will guide you through the process every step of the way.</p>",
+   "button": {
+    "href": "/?page_id=27355",
+    "icon": "@icon/0fbc9784",
+    "label": "View Sacramento Plans"
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-3b09501 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3b09501\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-a26ca70 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"a26ca70\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-900a08c elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"900a08c\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-52ffbfd elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"52ffbfd\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-47f7076 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"47f7076\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-bc1a106 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"bc1a106\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f03fd46 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f03fd46\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-069f4be elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"069f4be\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-3b104e6 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3b104e6\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

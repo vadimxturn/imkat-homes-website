@@ -1,0 +1,87 @@
+{
+ "path": "/brochure-thank-you/",
+ "root": {
+  "id": "27469",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-27469"
+ },
+ "order": [
+  "thanks",
+  "catalog"
+ ],
+ "sections": {
+  "thanks": {
+   "title": {
+    "tag": "h1",
+    "html": "Thanks for providing your details."
+   },
+   "text": "<p>Download the Imkat Models &amp; Interior Design Packages with the links below.</p>"
+  },
+  "catalog": {
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045047/IMKAT-Construction-Logo.png",
+       "alt": "",
+       "width": 834,
+       "height": 1080,
+       "className": "attachment-full size-full wp-image-27471",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045047/IMKAT-Construction-Logo.png 834w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045047/IMKAT-Construction-Logo-232x300.png 232w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045047/IMKAT-Construction-Logo-791x1024.png 791w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045047/IMKAT-Construction-Logo-768x994.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045047/IMKAT-Construction-Logo-1187x1536.png 1187w",
+       "sizes": "(max-width: 834px) 100vw, 834px",
+       "decoding": "async",
+       "loading": "eager",
+       "fetchpriority": "high"
+      },
+      "to": {
+       "href": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074603/ADU-Models-Package.pdf",
+       "target": "_blank",
+       "rel": "noopener"
+      }
+     },
+     "title": {
+      "tag": "h2",
+      "html": "ADU Models Catalog"
+     },
+     "link": {
+      "href": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074603/ADU-Models-Package.pdf",
+      "target": "_blank",
+      "rel": "noopener"
+     },
+     "text": "<p>Download</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045041/Real-Estate-Flyer-Package-2.png",
+       "alt": "",
+       "width": 834,
+       "height": 1080,
+       "className": "attachment-full size-full wp-image-27472",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045041/Real-Estate-Flyer-Package-2.png 834w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045041/Real-Estate-Flyer-Package-2-232x300.png 232w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045041/Real-Estate-Flyer-Package-2-791x1024.png 791w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045041/Real-Estate-Flyer-Package-2-768x994.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01045041/Real-Estate-Flyer-Package-2-1187x1536.png 1187w",
+       "sizes": "(max-width: 834px) 100vw, 834px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "to": {
+       "href": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074604/Interior-Design-Package.pdf",
+       "target": "_blank",
+       "rel": "noopener"
+      }
+     },
+     "title": {
+      "tag": "h2",
+      "html": "Interior Design Packages"
+     },
+     "link": {
+      "href": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074604/Interior-Design-Package.pdf",
+      "target": "_blank",
+      "rel": "noopener"
+     },
+     "text": "<p>Download</p>"
+    }
+   ]
+  }
+ }
+}

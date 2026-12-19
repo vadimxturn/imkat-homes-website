@@ -23,10 +23,19 @@ export interface Photo {
 export interface HeadingData {
   tag: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'div' | 'p' | 'span';
   html: Html;
+  /** The page title drawn a second time (the phone hero): not a second <h1> */
+  copy?: boolean;
+}
+
+/** Where a photo, a list line or an icon box leads */
+export interface LinkTo {
+  href: string;
+  target?: string;
+  rel?: string;
 }
 
 /** An image widget holds a photo, or a drawing (a logo) written into the page */
-export type ImageData = { photo: Photo; link?: LightboxLink } | { svg: Html };
+export type ImageData = { photo: Photo; link?: LightboxLink; to?: LinkTo } | { svg: Html; to?: LinkTo };
 
 /** A photo that opens large in Elementor's lightbox */
 export interface LightboxLink {
@@ -47,17 +56,21 @@ export interface ButtonData {
   /** No link: the button opens nothing by itself (role="button") */
   href?: string;
   target?: string;
+  rel?: string;
+  /** Elementor's hover movement ("float") */
+  animation?: string;
   /** A drawing before the text */
   icon?: Html;
 }
 
 export interface IconListData {
   inline: boolean;
-  items: { html: Html; icon?: Html }[];
+  items: { html: Html; icon?: Html; to?: LinkTo }[];
 }
 
 export interface CounterData {
-  title: Html;
+  title?: Html;
+  titleTag?: string;
   prefix: string;
   from: string;
   to: string;
@@ -73,6 +86,9 @@ export interface IconBoxData {
   title?: Html;
   titleTag?: string;
   description?: Html;
+  /** The whole box's link; `iconLabel`: what a screen reader calls the linked icon */
+  to?: LinkTo;
+  iconLabel?: string;
 }
 
 export interface IconData {
@@ -98,6 +114,8 @@ export interface ProjectCard {
   location: string;
   /** Size, bedrooms, bathrooms: the class of each line and its text */
   facts: { kind: string; text: string }[];
+  /** Drawings that differ from the other cards' */
+  icons?: CardIcons;
   /** The WordPress id, in the city project list */
   id?: string;
   /** Shown after "Show more" */
@@ -113,6 +131,15 @@ export interface PhoneProjectCard {
   title: string;
   location: string;
   facts: string[];
+  /** Drawings that differ from the other cards' */
+  icons?: Partial<PhoneProjectIcons>;
+}
+
+export interface PhoneProjectIcons {
+  arrow: Html;
+  arrowLabel: string;
+  location: Html;
+  facts: Html[];
 }
 
 /** The phone version of the project grid: small cards and "Load more" */
@@ -125,7 +152,7 @@ export interface PhoneProjectGrid {
   buttonId: string;
   button: string;
   cards: PhoneProjectCard[];
-  icons: { arrow: Html; arrowLabel: string; location: Html; facts: Html[] };
+  icons: PhoneProjectIcons;
 }
 
 export interface ProjectGridData {
@@ -156,7 +183,7 @@ export interface AccordionData {
 
 /** The cost calculator starts as the live one does; the site draws its own (lib/calculator/) */
 export interface CalculatorData {
-  head?: { eyebrow: string; title: string; text: string };
+  head?: { eyebrow: string; title: string; text: string; id?: string };
   /** The size shown first, 0 for the calculator's own default */
   size: number;
   presets: { label: string; size: number }[];
@@ -169,7 +196,7 @@ export interface CalculatorData {
 export interface CityDirectoryData {
   search: { label: string; placeholder: string };
   region: string;
-  cards: { city: string; photo: Photo; title: string; href: string; label: string; description?: Html; extra?: boolean }[];
+  cards: { city: string; photo?: Photo; title: string; href: string; label: string; description?: Html; extra?: boolean }[];
   more: { label: string; more: string; less: string };
   empty: Html;
   icons: { search: Html; arrow: Html; more: Html };

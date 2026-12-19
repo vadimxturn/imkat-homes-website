@@ -1,0 +1,138 @@
+{
+ "path": "/bay-area/1-bedroom-adu-model/",
+ "like": "/1-bedroom-adu-model/",
+ "sections": {
+  "hero": {
+   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Explore IMKAT’s most-loved one-bedroom ADUs — energy-efficient, permit-ready, and designed for rental income, guest living or family comfort.</p>",
+   "button2": {
+    "href": "/bay-area/adu-projects/"
+   },
+   "list4": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   }
+  },
+  "categoryModels": {
+   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Browse our one-bedroom ADU models — each designed for comfort, energy efficiency and long-term value. Filter by size, bathroom count or budget to find the best fit for your lot.</p>"
+  },
+  "benefits": {
+   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Accessory dwelling units are no longer a trend — they are how Bay Area homeowners add housing without buying land. From rental income to multigenerational living, an ADU adds long-term value, flexibility and financial options.</p>",
+   "title2": {
+    "html": "Earn Rental Income"
+   },
+   "text2": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">A one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city — among the highest rents in the country.</p>",
+   "text3": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
+   "text4": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
+   "title5": {
+    "html": "Permit-Ready Construction"
+   },
+   "text5": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">IMKAT handles design, permits and construction from start to finish, including your city’s specific requirements.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">A permitted ADU adds finished square footage and a second income stream to one of the most valuable pieces of land in the country.</p>"
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Build a flexible space that adapts as your family changes — guest room now, rental later, or the reverse.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Built With Everything You Need</p>",
+   "title": {
+    "html": "From Structure to Style — It's All Included"
+   },
+   "title2": {
+    "html": "From Structure to Style — It's All Included"
+   },
+   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Every IMKAT 1-Bedroom ADU is delivered as a complete, move-in-ready space, built with quality materials, energy-efficient systems and finishes that last.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Foundation, framing, roofing, plumbing and electrical — handled by licensed California contractors, CSLB #1094866."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Flooring, paint, lighting and trim included, so the ADU feels finished from day one."
+      }
+     },
+     "2": {
+      "card": {
+       "title": "Modern Kitchen",
+       "description": "Cabinets, energy-efficient appliances and quartz countertops, designed for compact spaces."
+      }
+     },
+     "3": {
+      "card": {
+       "title": "Full Bathroom",
+       "description": "Modern shower systems, water-saving fixtures and quality vanities."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Energy-Efficient Build",
+       "description": "Insulated walls, LED lighting, HVAC and solar-ready options — lower running costs, and full Title 24 compliance."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "We handle city permits, site grading and utility connections, with workmanship and structural warranty coverage."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Let's turn your backyard into a finished, permitted second home — custom-designed for your lot."
+   }
+  },
+  "paymentPlans": {
+   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Adding a one-bedroom ADU is one of the most effective ways to add value to a Bay Area property — and with flexible financing you can build now and pay over time. Whether it is for family, guests or rental income, we will help you find the right structure for your budget.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Use home equity, keep your rate: </span> A HELOC or home equity loan sits alongside your existing mortgage instead of replacing it."
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "/bay-area/adu-finance/"
+   }
+  },
+  "liveReviews": {
+   "text": "<p data-lfile-container=\"221c47ef-dfeb-4949-9aca-379264d98ee4\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Tell us your address and we will tell you what your city allows — size, setbacks, fees and a realistic cost range for your lot.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed and insured California builders — CSLB #1094866"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Tell us your address and we will tell you what your city allows — size, setbacks, fees and a realistic cost range for your lot.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed and insured California builders — CSLB #1094866"
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,679 @@
+{
+ "path": "/walnut-creek/adus-for-investors/",
+ "like": "/adus-for-investors/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Turn Your Walnut Creek Backyard Into a High-ROI Rental Property"
+   },
+   "text": "<p>Build a profitable, custom ADU on your property and earn consistent rental income while significantly increasing your home equity across Walnut Creek and the East Bay.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Low-risk real estate investment with strong returns"
+      },
+      "1": {
+       "html": "End-to-end design, permitting, and construction management"
+      },
+      "2": {
+       "html": "Built specifically for California homeowners and investors"
+      },
+      "3": {
+       "html": "Proven rental ROI across Walnut Creek and Contra Costa County"
+      }
+     }
+    }
+   },
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "list5": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Low-risk real estate investment with strong returns"
+      },
+      "1": {
+       "html": "End-to-end design, permitting, and construction management"
+      },
+      "2": {
+       "html": "Built specifically for California homeowners and investors"
+      },
+      "3": {
+       "html": "Proven rental ROI across Walnut Creek and Contra Costa County"
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Build Wealth, One Backyard at a Time in Walnut Creek"
+   },
+   "text": "<p>Accessory Dwelling Units are one of California’s fastest-growing real estate investment strategies. Whether you are a homeowner or a seasoned investor, an East Bay ADU delivers long-term rental income, property appreciation, and financial flexibility right from your own land.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Strong ROI: </span> High-demand East Bay ADU builds can increase overall property value by up to 35%."
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Affordable Entry: </span> Lower investment cost compared to purchasing a separate rental property or multi-family parcel."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Sustainable Design: </span> Built with energy-efficient Title 24 materials for long-term utility savings and low maintenance."
+      }
+     }
+    }
+   }
+  },
+  "returns": {
+   "title": {
+    "html": "Get Big Returns From a Small Backyard in the East Bay"
+   },
+   "text": "<p>ADUs give homeowners and investors one of the highest ROI opportunities in California real estate. With manageable construction costs, flexible financing, and high rental demand in Contra Costa County, your backyard becomes a steady source of income and equity growth.</p>",
+   "text2": "<p>Every new permitted ADU boosts your home appraisal and resale value, making it one of the smartest property upgrades in the East Bay.</p>",
+   "title3": {
+    "html": "Earn $2,200 to $4,500+ Monthly Rent"
+   },
+   "text5": "<p>Generate consistent passive income through long-term tenants in Walnut Creek’s high-demand rental market.</p>",
+   "text6": "<p>Invest for a fraction of the cost of purchasing a second residential property while gaining 100% equity ownership benefits.</p>",
+   "text7": "<p>Most Walnut Creek ADUs cover their construction investment within 5 to 8 years, offering faster ROI than traditional real estate purchases.</p>"
+  },
+  "stepCards": {
+   "text": "<p>IMKAT makes ADU investing effortless. From financial planning to tenant-ready keys, we handle everything so you can watch your investment grow.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Discuss your property, investment goals, and potential East Bay rental returns with our ADU investment specialists.</p>"
+     },
+     "1": {
+      "text": "<p>Our in-house architectural team designs a rental-ready ADU and manages all Walnut Creek or Contra Costa County approvals.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Turnkey Construction"
+      },
+      "text": "<p>We manage every phase-foundation, framing, utility hookups, and interior finishes with our licensed in-house building crews.</p>"
+     },
+     "1": {
+      "text": "<p>Once your ADU is complete, start collecting steady monthly rental income and building long-term family equity.</p>"
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "text": "<p>We manage every phase-foundation, framing, utility hookups, and interior finishes with our licensed in-house building crews.</p>"
+     },
+     "1": {
+      "text": "<p>Once your ADU is complete, start collecting steady monthly rental income and building long-term family equity.</p>"
+     }
+    }
+   }
+  },
+  "whoInvests": {
+   "title": {
+    "html": "ADU Investing Is for Everyone in Walnut Creek"
+   },
+   "text": "<p>Whether you are a primary homeowner or an experienced real estate investor, IMKAT makes it easy to build and earn through smart, rental-ready ADUs.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Build a backyard rental unit that adds substantial property value and reliable monthly income.</p>"
+     },
+     "1": {
+      "text": "<p>Diversify your real estate portfolio with high-yield detached ADUs that outperform traditional rental properties in cash flow.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>Partner with our team to create scalable multi-unit ADU projects and unlock new revenue streams across the East Bay.</p>"
+     },
+     "1": {
+      "text": "<p>Build an ADU for family use or create a retirement income plan where your backyard pays for itself.</p>"
+     }
+    }
+   }
+  },
+  "audienceScroll": {
+   "text": "<p>Build a backyard rental unit that adds substantial property value and reliable monthly income.</p>",
+   "text2": "<p>Diversify your real estate portfolio with high-yield detached ADUs that outperform traditional rental properties in cash flow.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Partner with our team to create scalable multi-unit ADU projects and unlock new revenue streams across the East Bay.</p>"
+     },
+     "1": {
+      "text": "<p>Build an ADU for family use or create a retirement income plan where your backyard pays for itself.</p>"
+     }
+    }
+   }
+  },
+  "incomeProjects": {
+   "title": {
+    "html": "Real Projects and <br/>Proven Rental Income"
+   },
+   "text": "<p><span class=\"animating\">At IMKAT Homes,</span><span class=\"animating\"> we have helped homeowners and investors across Northern California unlock steady rental income through custom-built ADUs.</span><span class=\"animating\"> Each project maximizes space,</span><span class=\"animating\"> boosts property value,</span><span class=\"animating\"> and delivers reliable long-term returns.</span></p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text4": "$1,400 to $2,000"
+     },
+     "1": {
+      "text4": "$1,400 to $2,000"
+     }
+    }
+   }
+  },
+  "comparison": {
+   "text": "<p>See how backyard ADU investments outperform traditional rental property purchases in upfront cost, rental return, and long-term asset value.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$250K to $400K (on land you already own)"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "5 to 8 Years"
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$2,500 to $4,500"
+         }
+        }
+       }
+      }
+     },
+     "3": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Low, new construction"
+         }
+        }
+       }
+      }
+     },
+     "6": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "+25 to 35 equity boost"
+         }
+        }
+       }
+      }
+     },
+     "7": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Very high across East Bay suburbs"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$800K to $1.3M+ (new property purchase in Bay Area)"
+         }
+        }
+       }
+      }
+     },
+     "1": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "10 to 15 Years"
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$3,500 to $5,000 (after high mortgage expenses)"
+         }
+        }
+       }
+      }
+     },
+     "3": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Medium to High, older properties"
+         }
+        }
+       }
+      }
+     },
+     "6": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "+5 to 10 standard appreciation"
+         }
+        }
+       }
+      }
+     },
+     "7": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Variable based on local market"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "text": "<p>Explore real ADU floor plans designed specifically for investors: modern, space-efficient, and optimized for maximum rental cash flow. Each model balances style with proven ROI potential.</p>"
+  },
+  "photoBanner": {
+   "title": {
+    "html": "Start Building Passive Income Today in Walnut Creek"
+   },
+   "text": "<p>Your property has untapped potential, and we are here to help you unlock it. Join successful California homeowners earning consistent rental income through custom-built ADUs designed for high ROI, sustainability, and long-term wealth growth.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Earn $2,500 to $4,500+ in monthly rental income"
+      },
+      "1": {
+       "html": "Increase property value by 25% to 35%."
+      },
+      "2": {
+       "html": "Fast 5 to 8-year return on investment"
+      },
+      "3": {
+       "html": "Sustainable, low-maintenance construction built to last"
+      }
+     }
+    }
+   }
+  },
+  "latestCards": {
+   "title": {
+    "html": "Discover Our Latest East Bay ADU Builds"
+   },
+   "text": "<p>From modern backyard retreats to income-producing duplexes, IMKAT Homes has helped countless Walnut Creek and Bay Area homeowners maximize their land.</p>",
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px"
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "490"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w"
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/project/model-a1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp",
+        "alt": "Model A1 ADU",
+        "width": 1920,
+        "height": 1896,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1024x1011.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-768x758.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1536x1517.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp",
+        "alt": "Model A1 ADU",
+        "width": 1920,
+        "height": 1896,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1024x1011.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-768x758.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1536x1517.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model A1 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "400"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "total": "53",
+     "cards": {
+      "$items": {
+       "0": {
+        "href": "/project/model-a3-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+         "alt": "Model A3 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w"
+        },
+        "title": "Model A3 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "594",
+         "1",
+         "1"
+        ]
+       },
+       "1": {
+        "href": "/project/c1-model-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+         "alt": "C1 Model ADU",
+         "height": 169,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w"
+        },
+        "title": "C1 Model ADU",
+        "location": "Galt",
+        "facts": [
+         "1,195",
+         "3",
+         "2"
+        ]
+       },
+       "2": {
+        "href": "/project/490-sqft-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+         "alt": "490 SQFT ADU",
+         "height": 225,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w"
+        },
+        "title": "490 SQFT ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "490",
+         "1",
+         "1"
+        ]
+       },
+       "3": {
+        "href": "/project/model-b1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+         "alt": "Model B1 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w"
+        },
+        "title": "Model B1 ADU",
+        "location": "Citrus Heights, CA",
+        "facts": [
+         "750",
+         "2",
+         "2"
+        ]
+       },
+       "4": {
+        "href": "/project/model-b2-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+         "alt": "Model B2 ADU",
+         "height": 225,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w"
+        },
+        "title": "Model B2 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "750",
+         "2",
+         "1"
+        ]
+       },
+       "5": {
+        "href": "/project/model-a1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp",
+         "alt": "Model A1 ADU",
+         "height": 296,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1024x1011.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-768x758.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1536x1517.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp 1920w"
+        },
+        "title": "Model A1 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "400",
+         "1",
+         "1"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "liveFaq": {
+   "faq": {
+    "title": "Frequently Asked Questions About ADU Investing",
+    "text": "<p>Everything you need to know about cash flow, rental pricing, and building a high-ROI rental ADU in Walnut Creek with IMKAT.</p>",
+    "questions": {
+     "$items": {
+      "0": {
+       "answer": "<p data-end=\"311\" data-start=\"140\">On average, you can expect around <b data-index-in-node=\"139\" data-path-to-node=\"56\">35% of the rental income to remain as net cash flow</b> after covering financing payments, property taxes, insurance, and routine maintenance. For example, if a Walnut Creek ADU rents for $3,500 per month, a 35% margin equals roughly $1,225 per month in passive cash flow. Strong East Bay rental demand and optimized financing can push results even higher.</p>"
+      },
+      "1": {
+       "answer": "<p data-end=\"403\" data-start=\"266\">Investors typically choose from Home Equity Lines of Credit (HELOCs), cash-out refinances on primary homes, construction-to-permanent renovation loans, or portfolio and private loans. A good financing structure allows projected rental income to offset a large portion of your monthly loan payment.</p><p><span style=\"text-decoration: underline;\"><strong><a href=\"/walnut-creek/adu-finance/\">Learn more about our financing options</a></strong></span></p>"
+      },
+      "2": {
+       "question": "What rent can I realistically charge for an ADU in Walnut Creek?",
+       "answer": "<p data-path-to-node=\"58\">Walnut Creek and Contra Costa County command some of the strongest rental rates in the Bay Area:</p> <ul data-path-to-node=\"59\"> <li> <p data-path-to-node=\"59,0,0\"><b data-index-in-node=\"0\" data-path-to-node=\"59,0,0\">Studio or 1 Bed / 1 Bath (400 to 600 sq ft):</b> Typically rents for <b data-index-in-node=\"62\" data-path-to-node=\"59,0,0\">$2,200 to $2,800 per month</b>.</p> </li> <li> <p data-path-to-node=\"59,1,0\"><b data-index-in-node=\"0\" data-path-to-node=\"59,1,0\">2 Bed / 1 to 2 Bath (600 to 750 sq ft):</b> Typically rents for <b data-index-in-node=\"54\" data-path-to-node=\"59,1,0\">$2,800 to $3,600 per month</b>.</p> </li> <li> <p data-path-to-node=\"59,2,0\"><b data-index-in-node=\"0\" data-path-to-node=\"59,2,0\">3 Bed / 2 Bath (1,000 to 1,200 sq ft):</b> Typically rents for <b data-index-in-node=\"56\" data-path-to-node=\"59,2,0\">$3,600 to $4,500+ per month</b>. Well-designed ADUs with modern interior finishes and private outdoor space consistently rent at the higher end of these ranges.</p> </li> </ul>"
+      },
+      "3": {
+       "answer": "<p>In most cases, yes. Building an ADU allows you to create a second income-producing unit without purchasing expensive new land or a separate lot. You maximize land you already own, avoid land acquisition costs, and scale your rental income with significantly lower financial risk than purchasing a traditional second home.</p>"
+      },
+      "4": {
+       "answer": "<p data-end=\"203\" data-start=\"174\">Yes. Permitted ADUs add substantial value because they create an additional livable residential unit, generate steady rental income that appraisers factor into property valuation, and increase square footage without expanding your real estate footprint. Homes with permitted ADUs are valued significantly higher in high-demand Bay Area markets.</p>"
+      }
+     }
+    },
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What does cash flow look like after mortgage, taxes, insurance, and maintenance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"On average, you can expect around 35% of the rental income to remain as net cash flow after covering financing payments, property taxes, insurance, and routine maintenance. For example, if a Walnut Creek ADU rents for $3,500 per month, a 35% margin equals roughly $1,225 per month in passive cash flow. Strong East Bay rental demand and optimized financing can push results even higher.\"}},{\"@type\":\"Question\",\"name\":\"What financing options are available for building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Investors typically choose from Home Equity Lines of Credit (HELOCs), cash-out refinances on primary homes, construction-to-permanent renovation loans, or portfolio and private loans. A good financing structure allows projected rental income to offset a large portion of your monthly loan payment.Learn more about our financing options\"}},{\"@type\":\"Question\",\"name\":\"What rent can I realistically charge for an ADU in Walnut Creek?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Walnut Creek and Contra Costa County command some of the strongest rental rates in the Bay Area:\\n\\n\\n \\t\\nStudio or 1 Bed \\/ 1 Bath (400 to 600 sq ft): Typically rents for $2,200 to $2,800 per month.\\n\\n \\t\\n2 Bed \\/ 1 to 2 Bath (600 to 750 sq ft): Typically rents for $2,800 to $3,600 per month.\\n\\n \\t\\n3 Bed \\/ 2 Bath (1,000 to 1,200 sq ft): Typically rents for $3,600 to $4,500+ per month. Well-designed ADUs with modern interior finishes and private outdoor space consistently rent at the higher end of these ranges.\"}},{\"@type\":\"Question\",\"name\":\"Is an ADU better than buying a separate rental property?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In most cases, yes. Building an ADU allows you to create a second income-producing unit without purchasing expensive new land or a separate lot. You maximize land you already own, avoid land acquisition costs, and scale your rental income with significantly lower financial risk than purchasing a traditional second home.\"}},{\"@type\":\"Question\",\"name\":\"Does an ADU increase the overall property value?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Permitted ADUs add substantial value because they create an additional livable residential unit, generate steady rental income that appraisers factor into property valuation, and increase square footage without expanding your real estate footprint. Homes with permitted ADUs are valued significantly higher in high-demand Bay Area markets.\"}}]}"
+   },
+   "href": "/contact-us/"
+  }
+ }
+}

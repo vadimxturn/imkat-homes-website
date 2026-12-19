@@ -1,0 +1,1852 @@
+{
+ "path": "/bay-area/cities/",
+ "root": {
+  "id": "29183",
+  "postType": "elementor_library",
+  "type": "archive",
+  "cls": "elementor elementor-29183 elementor-location-archive"
+ },
+ "order": [
+  "centeredHero",
+  "cityCards",
+  "findCity",
+  "reasons",
+  "oneTeam",
+  "estimateBanner"
+ ],
+ "classes": {
+  "5f4b514c": "adu-city-badge elementor-widget__width-auto elementor-widget elementor-widget-text-editor"
+ },
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "<p>statewide since 2017</p>",
+   "title": {
+    "tag": "h1",
+    "html": "ADU Builder Serving the Bay Area"
+   },
+   "text": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">We design and build ADUs across the Bay Area and Greater Sacramento, with one team handling plans, permits, engineering and construction.</p>",
+   "text2": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">We design and build ADUs across the Bay Area and Greater Sacramento, with one team handling plans, permits, engineering and construction.</p>",
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "30+ years of combined experience"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "Licensed, bonded, and insured"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "250+ ADUs designed and built"
+     }
+    ]
+   },
+   "button": {
+    "icon": "@icon/01b46b82",
+    "label": "Get a Free Consultation"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732"
+    }
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "68 Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "text3": "<p>statewide since 2017</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "ADU Builders Across California"
+   },
+   "text4": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">We design and build ADUs across the Bay Area and Greater Sacramento, with one team handling plans, permits, engineering and construction.</p>",
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "30+ years of combined experience"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "Licensed, bonded, and insured"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "250+ ADUs designed and built"
+     }
+    ]
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "68 Reviews"
+     }
+    ]
+   }
+  },
+  "cityCards": {
+   "eyebrow": "<p>Coverage</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Where We Build ADUs Across California"
+   },
+   "text": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">We build across two regions and more than 150 cities — the San Francisco Bay Area and the Greater Sacramento Area. Find your city below and go straight to a local page with permit timelines, allowed sizes and recent builds nearby.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "The San Francisco Bay Area"
+     },
+     "text": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">We build across all nine Bay Area counties — Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano and Sonoma. That includes Oakland, Fremont, Berkeley, Walnut Creek, Pleasanton and San Mateo, plus more than a hundred smaller cities and communities across the East Bay, Peninsula, North Bay and South Bay. Every city runs its own ADU ordinance on top of state law, and we work to each one.</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "The Greater Sacramento Area"
+     },
+     "text": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">We serve the whole region: Sacramento, Elk Grove, Roseville, Folsom, Rocklin, Citrus Heights and Carmichael, along with the surrounding communities.</p>"
+    }
+   ]
+  },
+  "findCity": {
+   "eyebrow": "<p>why build an ADU in Bay Area</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Find Your City and Start Building"
+   },
+   "text": "<p>Looking for <b>adu builders near you</b>? Click your city to learn more — each page covers local permit timelines, lot rules, and recent projects. If you searched adu builder near me, adu contractors near me, or adu contractor near me, chances are we’re already building nearby.</p>",
+   "cities": {
+    "search": {
+     "label": "Search your city",
+     "placeholder": "Search your city (e.g. Roseville, San Jose)"
+    },
+    "region": "all",
+    "cards": [
+     {
+      "city": "oakland",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/oakland-1024x576.webp",
+       "alt": "Oakland"
+      },
+      "title": "Oakland, CA",
+      "href": "/cities/oakland-adu-builder/",
+      "label": "Oakland",
+      "description": "<p>Custom ADUs for Oakland lots, from Temescal and Fruitvale to East Oakland. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "fremont",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/fermont-1024x576.webp",
+       "alt": "Fremont"
+      },
+      "title": "Fremont, CA",
+      "href": "/cities/fremont/",
+      "label": "Fremont",
+      "description": "<p>Custom ADUs for Fremont lots, from the houses in Niles and Centerville to the blocks in Warm Springs. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "alameda",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/alameda-1024x576.webp",
+       "alt": "Alameda"
+      },
+      "title": "Alameda, CA",
+      "href": "/cities/alameda-adu-builder/",
+      "label": "Alameda",
+      "description": "<p>Custom ADUs for Alameda lots, from the older houses in the West End to the yards on Bay Farm Island. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "alamo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12142507/alamo-1024x576.webp",
+       "alt": "Alamo"
+      },
+      "title": "Alamo, CA",
+      "href": "/cities/alamo-adu-builder/",
+      "label": "Alamo",
+      "description": "<p>Custom ADUs for Alamo properties, from downtown Alamo to Stone Valley and Roundhill. Design, permitting, and construction managed by one team.</p>"
+     },
+     {
+      "city": "albany",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/albany-1024x576.webp",
+       "alt": "Albany"
+      },
+      "title": "Albany, CA",
+      "href": "/cities/albany-adu-builder/",
+      "label": "Albany",
+      "description": "<p>Custom ADUs for Alameda lots, from the older houses in the West End to the yards on Bay Farm Island. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "american canyon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12195713/American-Canyon.webp",
+       "alt": "American Canyon"
+      },
+      "title": "American Canyon, CA",
+      "href": "/cities/american-canyon-adu-builder/",
+      "label": "American Canyon",
+      "description": "<p>Custom ADUs for American Canyon properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "angwin",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12204818/Angwin.webp",
+       "alt": "Angwin"
+      },
+      "title": "Angwin, CA",
+      "href": "/cities/angwin-adu-builder/",
+      "label": "Angwin",
+      "extra": true,
+      "description": "<p>Custom ADUs for Angwin properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "antioch",
+      "photo": {
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/antioch-1024x576.webp",
+       "alt": "Antioch",
+       "width": 1024,
+       "height": 576
+      },
+      "title": "Antioch, CA",
+      "href": "/cities/antioch-adu-builder/",
+      "label": "Antioch",
+      "extra": true,
+      "description": "<p>Custom ADUs for Antioch city lots, from Rivertown to Lone Tree Way and Dallas Ranch. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "ashland",
+      "photo": {
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/unnamed-file-1024x576.webp",
+       "alt": "Ashland",
+       "width": 1024,
+       "height": 576
+      },
+      "title": "Ashland, CA",
+      "href": "/cities/ashland-adu-builder/",
+      "label": "Ashland",
+      "extra": true,
+      "description": "<p>Custom ADUs for unincorporated Ashland, from Lewelling Boulevard to East 14th Street. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "atherton",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12212644/Atherton-.webp",
+       "alt": "Atherton"
+      },
+      "title": "Atherton, CA",
+      "href": "/cities/atherton-adu-builder/",
+      "label": "Atherton",
+      "extra": true,
+      "description": "<p>Custom ADUs for Atherton properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "bay point",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12143459/bay-point.webp",
+       "alt": "Bay Point"
+      },
+      "title": "Bay Point, CA",
+      "href": "/cities/bay-point-adu-builder/",
+      "label": "Bay Point",
+      "extra": true,
+      "description": "<p>Custom ADUs in Bay Point, from backyard cottages to garage conversions. IMKAT manages design, permitting, and construction.</p>"
+     },
+     {
+      "city": "belmont",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13144320/belmont.webp",
+       "alt": "Belmont"
+      },
+      "title": "Belmont, CA",
+      "href": "/cities/belmont-adu-builder/",
+      "label": "Belmont",
+      "extra": true,
+      "description": "<p>Custom ADUs for Belmont properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "belvedere",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12154254/Belvedere.webp",
+       "alt": "Belvedere"
+      },
+      "title": "Belvedere, CA",
+      "href": "/cities/belvedere-adu-builder/",
+      "label": "Belvedere",
+      "extra": true,
+      "description": "<p>Custom ADUs for Belvedere properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "benicia",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13175119/Benicia.webp",
+       "alt": "Benicia"
+      },
+      "title": "Benicia, CA",
+      "href": "/cities/benicia-adu-builder/",
+      "label": "Benicia",
+      "extra": true,
+      "description": "<p>Custom ADUs for Benicia properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "berkeley",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/Berkeley-1-1024x576.webp",
+       "alt": "Berkeley"
+      },
+      "title": "Berkeley, CA",
+      "href": "/cities/berkeley-adu-builder/",
+      "label": "Berkeley",
+      "extra": true,
+      "description": "<p>Custom ADUs for Berkeley lots, from the flat blocks in West Berkeley to the houses in the Berkeley Hills. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "blackhawk",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12144607/blackhawk-1.webp",
+       "alt": "Blackhawk"
+      },
+      "title": "Blackhawk, CA",
+      "href": "/cities/blackhawk-adu-builder/",
+      "label": "Blackhawk",
+      "extra": true,
+      "description": "<p>Custom ADUs for Blackhawk properties, with detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction managed by one team.</p>"
+     },
+     {
+      "city": "boyes hot springs",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13191032/boyes-hot-springs-hero-2-1024x576.png",
+       "alt": "Boyes Hot Springs"
+      },
+      "title": "Boyes Hot Springs, CA",
+      "href": "/cities/boyes-hot-springs-adu-builder/",
+      "label": "Boyes Hot Springs",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Boyes Hot Springs. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "brentwood",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/brentwood-hero-1024x576.png",
+       "alt": "Brentwood"
+      },
+      "title": "Brentwood, CA",
+      "href": "/cities/brentwood-adu-builder/",
+      "label": "Brentwood",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Brentwood. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "brisbane",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13145103/brisbane.webp",
+       "alt": "Brisbane"
+      },
+      "title": "Brisbane, CA",
+      "href": "/cities/brisbane-adu-builder/",
+      "label": "Brisbane",
+      "extra": true,
+      "description": "<p>Custom ADUs for Brisbane properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "burlingame",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13145817/Burlingame.webp",
+       "alt": "Burlingame"
+      },
+      "title": "Burlingame, CA",
+      "href": "/cities/burlingame-adu-builder/",
+      "label": "Burlingame",
+      "extra": true,
+      "description": "<p>Custom ADUs for Burlingame properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "calistoga",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12201032/Calistoga.webp",
+       "alt": "Calistoga"
+      },
+      "title": "Calistoga, CA",
+      "href": "/cities/calistoga-adu-builder/",
+      "label": "Calistoga",
+      "extra": true,
+      "description": "<p>Custom ADUs for Calistoga properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "castro valley",
+      "photo": {
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/castro-valley-1024x576.webp",
+       "alt": "Castro Valley",
+       "width": 1024,
+       "height": 576
+      },
+      "title": "Castro Valley, CA",
+      "href": "/cities/castro-valley-adu-builder/",
+      "label": "Castro Valley",
+      "extra": true,
+      "description": "<p>Custom ADUs for unincorporated Castro Valley, from Castro Valley Boulevard to Lake Chabot and Palomares. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "cherryland",
+      "photo": {
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/cherryland-1024x576.webp",
+       "alt": "Cherryland",
+       "width": 1024,
+       "height": 576
+      },
+      "title": "Cherryland, CA",
+      "href": "/cities/cherryland-adu-builder/",
+      "label": "Cherryland",
+      "extra": true,
+      "description": "<p>Custom ADUs for unincorporated Cherryland, from Hampton Road to Meekland Avenue and Grove Way. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "clayton",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/clayton-hero.png",
+       "alt": "Clayton"
+      },
+      "title": "Clayton, CA",
+      "href": "/cities/clayton-adu-builder/",
+      "label": "Clayton",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Clayton. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "cloverdale",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192338/cloverdale-hero-1-1024x576.png",
+       "alt": "Cloverdale"
+      },
+      "title": "Cloverdale, CA",
+      "href": "/cities/cloverdale-adu-builder/",
+      "label": "Cloverdale",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Cloverdale. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "colma",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13150707/colma.webp",
+       "alt": "Colma"
+      },
+      "title": "Colma, CA",
+      "href": "/cities/colma-adu-builder/",
+      "label": "Colma",
+      "extra": true,
+      "description": "<p>Custom ADUs for Colma properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "concord",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/concord-hero-1024x576.png",
+       "alt": "Concord"
+      },
+      "title": "Concord, CA",
+      "href": "/cities/concord-adu-builder/",
+      "label": "Concord",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Concord. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "cordelia",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192410/cordelia-hero-1-1024x576.png",
+       "alt": "Cordelia"
+      },
+      "title": "Cordelia, CA",
+      "href": "/cities/cordelia-adu-builder/",
+      "label": "Cordelia",
+      "extra": true,
+      "description": "<p>Unincorporated Cordelia is a Solano County permit. A detached unit in the R-R district may be 1,500 sq. ft.</p>"
+     },
+     {
+      "city": "corte madera",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12155759/Corte-Madera.webp",
+       "alt": "Corte Madera"
+      },
+      "title": "Corte Madera, CA",
+      "href": "/cities/corte-madera-adu-builder/",
+      "label": "Corte Madera",
+      "extra": true,
+      "description": "<p>Custom ADUs for Corte Madera properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "cotati",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192326/cotati-hero-1-1024x576.png",
+       "alt": "Cotati"
+      },
+      "title": "Cotati, CA",
+      "href": "/cities/cotati-adu-builder/",
+      "label": "Cotati",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Cotati. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "daly city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13151159/Daly-City.webp",
+       "alt": "Daly City"
+      },
+      "title": "Daly City, CA",
+      "href": "/cities/daly-city-adu-builder/",
+      "label": "Daly City",
+      "extra": true,
+      "description": "<p>Custom ADU solutions for Daly City’s established neighborhoods and hillside residential properties</p>"
+     },
+     {
+      "city": "danville",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/danville-hero.png",
+       "alt": "Danville"
+      },
+      "title": "Danville, CA",
+      "href": "/cities/danville-adu-builder/",
+      "label": "Danville",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Danville. Design, town permits, and construction from one team.</p>"
+     },
+     {
+      "city": "deer park",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12205842/Deer-Park.webp",
+       "alt": "Deer Park"
+      },
+      "title": "Deer Park, CA",
+      "href": "/cities/deer-park-adu-builder/",
+      "label": "Deer Park",
+      "extra": true,
+      "description": "<p>Custom ADUs for Deer Park properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "dixon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13180050/Dixon.webp",
+       "alt": "Dixon"
+      },
+      "title": "Dixon, CA",
+      "href": "/cities/dixon-adu-builder/",
+      "label": "Dixon",
+      "extra": true,
+      "description": "<p>Custom ADUs for Dixon properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "dublin",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/dublin-1024x576.webp",
+       "alt": "Dublin"
+      },
+      "title": "Dublin, CA",
+      "href": "/cities/dublin-adu-builder/",
+      "label": "Dublin",
+      "extra": true,
+      "description": "<p> IMKAT designs, permits, and builds ADUs in Dublin, from Dublin Ranch and Wallis Ranch to West Dublin. City of Dublin permits and construction. Call (415) 233-4961.</p>"
+     },
+     {
+      "city": "east palo alto",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13151854/East-Palo-Alto.webp",
+       "alt": "East Palo Alto"
+      },
+      "title": "East Palo Alto, CA",
+      "href": "/cities/east-palo-alto-adu-builder/",
+      "label": "East Palo Alto",
+      "extra": true,
+      "description": "<p>Custom ADUs for East Palo Alto properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "el cerrito",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/el-cerrito-hero-1024x576.png",
+       "alt": "El Cerrito"
+      },
+      "title": "El Cerrito, CA",
+      "href": "/cities/el-cerrito-adu-builder/",
+      "label": "El Cerrito",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in El Cerrito. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "el granada",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13171010/El-Granada.webp",
+       "alt": "El Granada"
+      },
+      "title": "El Granada, CA",
+      "href": "/cities/el-granada-adu-builder/",
+      "label": "El Granada",
+      "extra": true,
+      "description": "<p>Custom ADUs for El Granada properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "el sobrante",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12145254/el-saborante.webp",
+       "alt": "El Sobrante"
+      },
+      "title": "El Sobrante, CA",
+      "href": "/cities/el-sobrante-adu-builder/",
+      "label": "El Sobrante",
+      "extra": true,
+      "description": "<p>Custom ADUs for El Sobrante properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction managed by one team.</p>"
+     },
+     {
+      "city": "el verano",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192445/el-verano-hero-1-1024x576.png",
+       "alt": "El Verano"
+      },
+      "title": "El Verano, CA",
+      "href": "/cities/el-verano-adu-builder/",
+      "label": "El Verano",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in El Verano. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "emerald lake hills",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13171604/Emerald-Lake-Hills.webp",
+       "alt": "Emerald Lake Hills"
+      },
+      "title": "Emerald Lake Hills, CA",
+      "href": "/cities/emerald-lake-hills-adu-builder/",
+      "label": "Emerald Lake Hills",
+      "extra": true,
+      "description": "<p>Custom ADUs for Emerald Lake Hills properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "emeryville",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/Emeryville-1024x576.webp",
+       "alt": "Emeryville"
+      },
+      "title": "Emeryville, CA",
+      "href": "/cities/emeryville-adu-builder/",
+      "label": "Emeryville",
+      "extra": true,
+      "description": "<p>Custom ADUs for Emeryville lots, from the houses in the Triangle and Park Avenue to the blocks by the Marina. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "fairfax",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12161213/fairfax.webp",
+       "alt": "Fairfax"
+      },
+      "title": "Fairfax, CA",
+      "href": "/cities/fairfax-adu-builder/",
+      "label": "Fairfax",
+      "extra": true,
+      "description": "<p>Custom ADUs for Fairfax properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "fairfield",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13180623/fairfield.webp",
+       "alt": "Fairfield"
+      },
+      "title": "Fairfield, CA",
+      "href": "/cities/fairfield-adu-builder/",
+      "label": "Fairfield",
+      "extra": true,
+      "description": "<p>Custom ADUs for Fairfield properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "fairview",
+      "photo": {
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/fairview-1024x576.webp",
+       "alt": "Fairview",
+       "width": 1024,
+       "height": 576
+      },
+      "title": "Fairview, CA",
+      "href": "/cities/fairview-adu-builder/",
+      "label": "Fairview",
+      "extra": true,
+      "description": "<p>Custom ADUs for unincorporated Fairview, from Fairview Avenue to Kelly Street and East Avenue. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "fetters hot springs-agua caliente",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13200807/fetters-hot-springs-agua-caliente-hero-1-1024x576.png",
+       "alt": "Fetters Hot Springs-Agua Caliente"
+      },
+      "title": "Fetters Hot Springs-Agua Caliente, CA",
+      "href": "/cities/fetters-hot-springs-agua-caliente-adu-builder/",
+      "label": "Fetters Hot Springs-Agua Caliente",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Fetters Hot Springs-Agua Caliente. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "foster city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13152531/Foster-City.webp",
+       "alt": "Foster City"
+      },
+      "title": "Foster City, CA",
+      "href": "/cities/foster-city-adu-builder/",
+      "label": "Foster City",
+      "extra": true,
+      "description": "<p>Custom ADUs for Foster City properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "glen ellen",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13200817/glen-ellen-hero-1024x576.png",
+       "alt": "Glen Ellen"
+      },
+      "title": "Glen Ellen, CA",
+      "href": "/cities/glen-ellen-adu-builder/",
+      "label": "Glen Ellen",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Glen Ellen. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "green valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192352/green-valley-hero-1-1024x576.png",
+       "alt": "Green Valley"
+      },
+      "title": "Green Valley, CA",
+      "href": "/cities/green-valley-adu-builder/",
+      "label": "Green Valley",
+      "extra": true,
+      "description": "<p>Green Valley is unincorporated Solano County. A detached unit in the R-R district may be 1,500 sq. ft.</p>"
+     },
+     {
+      "city": "guerneville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13200830/guerneville-hero-1024x576.png",
+       "alt": "Guerneville"
+      },
+      "title": "Guerneville, CA",
+      "href": "/cities/guerneville-adu-builder/",
+      "label": "Guerneville",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Guerneville. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "half moon bay",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13153500/Half-Moon-Bay.webp",
+       "alt": "Half Moon Bay"
+      },
+      "title": "Half Moon Bay, CA",
+      "href": "/cities/half-moon-bay-adu-builder/",
+      "label": "Half Moon Bay",
+      "extra": true,
+      "description": "<p>Custom ADUs for Half Moon Bay properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "hayward",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/hayward-1024x576.webp",
+       "alt": "Hayward"
+      },
+      "title": "Hayward, CA",
+      "href": "/cities/hayward-adu-builder/",
+      "label": "Hayward",
+      "extra": true,
+      "description": "<p>Custom ADUs for Fremont lots, from the houses in Niles and Centerville to the blocks in Warm Springs. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "healdsburg",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192303/healdsburg-hero-1-1024x576.png",
+       "alt": "Healdsburg"
+      },
+      "title": "Healdsburg, CA",
+      "href": "/cities/healdsburg-adu-builder/",
+      "label": "Healdsburg",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Healdsburg. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "hercules",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/hercules-hero-1024x576.png",
+       "alt": "Hercules"
+      },
+      "title": "Hercules, CA",
+      "href": "/cities/hercules-adu-builder/",
+      "label": "Hercules",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Hercules. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "highlands-baywood park",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13172208/Highlands-Baywood-Park.webp",
+       "alt": "Highlands-Baywood Park"
+      },
+      "title": "Highlands-Baywood Park, CA",
+      "href": "/cities/highlands-baywood-park-adu-builder/",
+      "label": "Highlands-Baywood Park",
+      "extra": true,
+      "description": "<p>Custom ADUs for Highlands - Baywood Park properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "hillsborough",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13154240/Hillsborough.webp",
+       "alt": "Hillsborough"
+      },
+      "title": "Hillsborough, CA",
+      "href": "/cities/hillsborough-adu-builder/",
+      "label": "Hillsborough",
+      "extra": true,
+      "description": "<p>Custom ADUs for Hillsborough properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "kensington",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12145835/Kensington.webp",
+       "alt": "Kensington"
+      },
+      "title": "Kensington, CA",
+      "href": "/cities/kensington-adu-builder/",
+      "label": "Kensington",
+      "extra": true,
+      "description": "<p>Custom ADUs for Kensington properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "kentfield",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12184348/Kentfield.webp",
+       "alt": "Kentfield"
+      },
+      "title": "Kentfield, CA",
+      "href": "/cities/kentfield-adu-builder/",
+      "label": "Kentfield",
+      "extra": true,
+      "description": "<p>Custom ADUs for Kentfield properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "ladera",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13172737/ladera.webp",
+       "alt": "Ladera"
+      },
+      "title": "Ladera, CA",
+      "href": "/cities/ladera-adu-builder/",
+      "label": "Ladera",
+      "extra": true,
+      "description": "<p> Custom ADUs for Ladera properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "lafayette",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/lafayette-hero-1024x576.png",
+       "alt": "Lafayette"
+      },
+      "title": "Lafayette, CA",
+      "href": "/cities/lafayette-adu-builder/",
+      "label": "Lafayette",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Lafayette. Design, city approval, the county building permit, and construction from one team.</p>"
+     },
+     {
+      "city": "larkfield-wikiup",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13200907/larkfield-wikiup-hero-1-1024x576.png",
+       "alt": "Larkfield-Wikiup"
+      },
+      "title": "Larkfield-Wikiup, CA",
+      "href": "/cities/larkfield-wikiup-adu-builder/",
+      "label": "Larkfield-Wikiup",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Larkfield-Wikiup. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "larkspur",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12163436/Larkspur.webp",
+       "alt": "Larkspur"
+      },
+      "title": "Larkspur, CA",
+      "href": "/cities/larkspur-adu-builder/",
+      "label": "Larkspur",
+      "extra": true,
+      "description": "<p>Custom ADUs for Larkspur properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "livermore",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/livermore-1024x576.webp",
+       "alt": "Livermore"
+      },
+      "title": "Livermore, CA",
+      "href": "/cities/livermore-adu-builder/",
+      "label": "Livermore",
+      "extra": true,
+      "description": "<p> Custom ADUs for Livermore lots, from Downtown and Junction Avenue to Springtown. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "marin city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12190239/Marin-City.webp",
+       "alt": "Marin City"
+      },
+      "title": "Marin City, CA",
+      "href": "/cities/marin-city-adu-builder/",
+      "label": "Marin City",
+      "extra": true,
+      "description": "<p>Custom ADUs for Marin City properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "martinez",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/martinez-hero-1024x576.png",
+       "alt": "Martinez"
+      },
+      "title": "Martinez, CA",
+      "href": "/cities/martinez-adu-builder/",
+      "label": "Martinez",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Martinez. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "menlo park",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13154942/menlo-park.webp",
+       "alt": "Menlo Park"
+      },
+      "title": "Menlo Park, CA",
+      "href": "/cities/menlo-park-adu-builder/",
+      "label": "Menlo Park",
+      "extra": true,
+      "description": "<p>Custom ADUs for Menlo Park properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "mill valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12173212/mill-valley.webp",
+       "alt": "Mill Valley"
+      },
+      "title": "Mill Valley, CA",
+      "href": "/cities/mill-valley-adu-builder/",
+      "label": "Mill Valley",
+      "extra": true,
+      "description": "<p>Custom ADUs for Mill Valley properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "millbrae",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13155708/Millbrae.webp",
+       "alt": "Millbrae"
+      },
+      "title": "Millbrae, CA",
+      "href": "/cities/millbrae-adu-builder/",
+      "label": "Millbrae",
+      "extra": true,
+      "description": "<p>s for Millbrae properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "montara",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13173528/Montara.webp",
+       "alt": "Montara"
+      },
+      "title": "Montara, CA",
+      "href": "/cities/montara-adu-builder/",
+      "label": "Montara",
+      "extra": true,
+      "description": "<p>Custom ADUs for Montara properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "moraga",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/moraga-hero-1024x576.png",
+       "alt": "Moraga"
+      },
+      "title": "Moraga, CA",
+      "href": "/cities/moraga-adu-builder/",
+      "label": "Moraga",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Moraga. Design, town approval, the county building permit, and construction from one team.</p>"
+     },
+     {
+      "city": "moss beach",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13174126/moss-beach.webp",
+       "alt": "Moss Beach"
+      },
+      "title": "Moss Beach, CA",
+      "href": "/cities/moss-beach-adu-builder/",
+      "label": "Moss Beach",
+      "extra": true,
+      "description": "<p>Custom ADUs for Moss Beach properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "napa",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12201717/napa.webp",
+       "alt": "Napa"
+      },
+      "title": "Napa, CA",
+      "href": "/cities/napa-adu-builder/",
+      "label": "Napa",
+      "extra": true,
+      "description": "<p>Custom ADUs for Napa properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "newark",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/newark-1024x576.webp",
+       "alt": "Newark"
+      },
+      "title": "Newark, CA",
+      "href": "/cities/newark-adu-builder/",
+      "label": "Newark",
+      "extra": true,
+      "description": "<p>Custom ADUs for Newark lots, from Old Town and Thornton Avenue to Cedar. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "north fair oaks",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13174615/north-fair-oaks.webp",
+       "alt": "North Fair Oaks"
+      },
+      "title": "North Fair Oaks, CA",
+      "href": "/cities/north-fair-oaks-adu-builders/",
+      "label": "North Fair Oaks",
+      "extra": true,
+      "description": "<p>Custom ADUs for North Fair Oaks properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "north richmond",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12150629/north-richmond.webp",
+       "alt": "North Richmond"
+      },
+      "title": "North Richmond, CA",
+      "href": "/cities/north-richmond-adu-builder/",
+      "label": "North Richmond",
+      "extra": true,
+      "description": "<p> Custom ADUs for North Richmond properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "novato",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12174315/novato.webp",
+       "alt": "Novato"
+      },
+      "title": "Novato, CA",
+      "href": "/cities/novato-adu-builder/",
+      "label": "Novato",
+      "extra": true,
+      "description": "<p>Custom ADUs for Novato properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "oakley",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/oakley-hero-1024x576.png",
+       "alt": "Oakley"
+      },
+      "title": "Oakley, CA",
+      "href": "/cities/oakley-adu-builder/",
+      "label": "Oakley",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Oakley. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "oakville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12210557/Oakville.webp",
+       "alt": "Oakville"
+      },
+      "title": "Oakville, CA",
+      "href": "/cities/oakville-adu-builder/",
+      "label": "Oakville",
+      "extra": true,
+      "description": "<p>Custom ADUs for Oakville properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "orinda",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/orinda-hero-1024x576.png",
+       "alt": "Orinda"
+      },
+      "title": "Orinda, CA",
+      "href": "/cities/orinda-adu-builder/",
+      "label": "Orinda",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Orinda. Design, city planning approval, the county building permit, and construction from one team.</p>"
+     },
+     {
+      "city": "pacheco",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12152056/pacheco.webp",
+       "alt": "Pacheco"
+      },
+      "title": "Pacheco, CA",
+      "href": "/cities/pacheco-adu-builder/",
+      "label": "Pacheco",
+      "extra": true,
+      "description": "<p>Custom ADUs for Pacheco properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "pacifica",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13160549/Pacifica.webp",
+       "alt": "Pacifica"
+      },
+      "title": "Pacifica, CA",
+      "href": "/cities/pacifica-adu-builder/",
+      "label": "Pacifica",
+      "extra": true,
+      "description": "<p>Custom ADUs for Pacifica properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "penngrove",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13201013/penngrove-hero-1-1024x576.png",
+       "alt": "Penngrove"
+      },
+      "title": "Penngrove, CA",
+      "href": "/cities/penngrove-adu-builder/",
+      "label": "Penngrove",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Penngrove. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "petaluma",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192624/petaluma-hero-1-1024x576.png",
+       "alt": "Petaluma"
+      },
+      "title": "Petaluma, CA",
+      "href": "/cities/petaluma-adu-builder/",
+      "label": "Petaluma",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Petaluma. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "piedmont",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/peidmont-1024x576.webp",
+       "alt": "Piedmont"
+      },
+      "title": "Piedmont, CA",
+      "href": "/cities/piedmont-adu-builder/",
+      "label": "Piedmont",
+      "extra": true,
+      "description": "<p>Custom ADUs for Piedmont lots, from Piedmont Park and Wildwood to the Civic Center. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "pinole",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/pinole-hero-1024x576.png",
+       "alt": "Pinole"
+      },
+      "title": "Pinole, CA",
+      "href": "/cities/pinole-adu-builder/",
+      "label": "Pinole",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Pinole. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "pittsburg",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/pittsburg-hero-1024x576.png",
+       "alt": "Pittsburg"
+      },
+      "title": "Pittsburg, CA",
+      "href": "/cities/pittsburg-adu-builder/",
+      "label": "Pittsburg",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Pittsburg. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "pleasant hill",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/pleasant-hill-hero-1024x576.png",
+       "alt": "Pleasant Hill"
+      },
+      "title": "Pleasant Hill, CA",
+      "href": "/cities/pleasant-hill-adu-builder/",
+      "label": "Pleasant Hill",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Pleasant Hill. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "pleasanton",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/Pleasanton-1024x576.webp",
+       "alt": "Pleasanton"
+      },
+      "title": "Pleasanton, CA",
+      "href": "/cities/pleasanton-adu-builder/",
+      "label": "Pleasanton",
+      "extra": true,
+      "description": "<p>Custom ADUs for Pleasanton lots, from Downtown and Ruby Hill to Vintage Hills. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "portola valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13161305/Portola.webp",
+       "alt": "Portola Valley"
+      },
+      "title": "Portola Valley, CA",
+      "href": "/cities/portola-valley-adu-builder/",
+      "label": "Portola Valley",
+      "extra": true,
+      "description": "<p>Custom ADUs for Portola Valley properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "redwood city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13162130/Redwood-City.webp",
+       "alt": "Redwood City"
+      },
+      "title": "Redwood City, CA",
+      "href": "/cities/redwood-city-adu-builder/",
+      "label": "Redwood City",
+      "extra": true,
+      "description": "<p>Custom ADUs for Redwood City properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "richmond",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12135113/richmond-1024x576.webp",
+       "alt": "Richmond"
+      },
+      "title": "Richmond, CA",
+      "href": "/cities/richmond-adu-builder/",
+      "label": "Richmond",
+      "extra": true,
+      "description": "<p>Custom ADUs for Richmond city lots, from Point Richmond to Marina Bay and Hilltop. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "rio vista",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/22193436/Waterfront-Cottage-at-Golden-Hour-1024x577.webp",
+       "alt": "Rio Vista"
+      },
+      "title": "Rio Vista, CA",
+      "href": "/cities/rio-vista-adu-builder/",
+      "label": "Rio Vista",
+      "extra": true,
+      "description": "<p>Custom ADUs for Rio Vista properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "rodeo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12151258/rodeo.webp",
+       "alt": "Rodeo"
+      },
+      "title": "Rodeo, CA",
+      "href": "/cities/rodeo-adu-builder/",
+      "label": "Rodeo",
+      "extra": true,
+      "description": "<p>Custom ADUs for Rodeo properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "rohnert park",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192610/rohnert-park-hero-1024x576.png",
+       "alt": "Rohnert Park"
+      },
+      "title": "Rohnert Park, CA",
+      "href": "/cities/rohnert-park-adu-builder/",
+      "label": "Rohnert Park",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Rohnert Park. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "roseland",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13201116/roseland-hero-1-1024x576.png",
+       "alt": "Roseland"
+      },
+      "title": "Roseland, CA",
+      "href": "/cities/roseland-adu-builder/",
+      "label": "Roseland",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Roseland. Design, Santa Rosa permits, and construction from one team.</p>"
+     },
+     {
+      "city": "ross",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12175415/ross.webp",
+       "alt": "Ross"
+      },
+      "title": "Ross, CA",
+      "href": "/cities/ross-adu-builder/",
+      "label": "Ross",
+      "extra": true,
+      "description": "<p>Custom ADUs for Ross properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "rutherford",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12211933/rutherford.webp",
+       "alt": "Rutherford"
+      },
+      "title": "Rutherford, CA",
+      "href": "/cities/rutherford-adu-builder/",
+      "label": "Rutherford",
+      "extra": true,
+      "description": "<p>Custom ADUs for Rutherford properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "san anselmo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12180146/San-Anselmo.webp",
+       "alt": "San Anselmo"
+      },
+      "title": "San Anselmo, CA",
+      "href": "/cities/san-anselmo-adu-builder/",
+      "label": "San Anselmo",
+      "extra": true,
+      "description": "<p> Custom ADUs for San Anselmo properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "san bruno",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13162645/San-Bruno.webp",
+       "alt": "San Bruno"
+      },
+      "title": "San Bruno, CA",
+      "href": "/cities/san-bruno-adu-builder/",
+      "label": "San Bruno",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Bruno properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "san carlos",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13163127/San-Carlos.webp",
+       "alt": "San Carlos"
+      },
+      "title": "San Carlos, CA",
+      "href": "/cities/san-carlos-adu-builder/",
+      "label": "San Carlos",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Carlos properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "san francisco",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/bay-area-1024x576.webp",
+       "alt": "San Francisco"
+      },
+      "title": "San Francisco, CA",
+      "href": "/cities/san-francisco-adu-builder/",
+      "label": "San Francisco",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Francisco lots, from the Richmond and the Sunset to Bernal Heights and the Excelsior. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "san geronimo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12191059/San-Geronimo.webp",
+       "alt": "San Geronimo"
+      },
+      "title": "San Geronimo, CA",
+      "href": "/cities/san-geronimo-adu-builder/",
+      "label": "San Geronimo",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Geronimo properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "san leandro",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13201150/san-leandro-hero-1-1024x576.png",
+       "alt": "San Leandro"
+      },
+      "title": "San Leandro, CA",
+      "href": "/cities/san-leandro-adu-builder/",
+      "label": "San Leandro",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Leandro city lots, from Washington Manor to Broadmoor and Estudillo. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "san lorenzo",
+      "photo": {
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/fairview-1-1-1024x576.webp",
+       "alt": "San Lorenzo",
+       "width": 1024,
+       "height": 576
+      },
+      "title": "San Lorenzo, CA",
+      "href": "/cities/san-lorenzo-adu-builder/",
+      "label": "San Lorenzo",
+      "extra": true,
+      "description": "<p>Custom ADUs for unincorporated San Lorenzo, from Hesperian Boulevard to Grant Avenue and Bockman Road. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "san mateo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13163612/San-Mateo.webp",
+       "alt": "San Mateo"
+      },
+      "title": "San Mateo, CA",
+      "href": "/cities/san-mateo-adu-builder/",
+      "label": "San Mateo",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Mateo properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "san pablo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12140237/san-pablo-1-1024x576.webp",
+       "alt": "San Pablo"
+      },
+      "title": "San Pablo, CA",
+      "href": "/cities/san-pablo-adu-builder/",
+      "label": "San Pablo",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Pablo city lots, from San Pablo Avenue to Rumrill Boulevard and Brookside. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "san rafael",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13185853/San-Rafael.webp",
+       "alt": "San Rafael"
+      },
+      "title": "San Rafael, CA",
+      "href": "/cities/san-rafael-adu-builder/",
+      "label": "San Rafael",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Rafael properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "san ramon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12141116/san-ramon-1-1024x576.webp",
+       "alt": "San Ramon"
+      },
+      "title": "San Ramon, CA",
+      "href": "/cities/san-ramon-adu-builder/",
+      "label": "San Ramon",
+      "extra": true,
+      "description": "<p>Custom ADUs for San Ramon properties, from established neighborhoods to Dougherty Valley and Windemere. Design, permits, engineering, and construction managed by one team.</p>"
+     },
+     {
+      "city": "santa rosa",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192558/santa-rosa-hero-1-1024x576.png",
+       "alt": "Santa Rosa"
+      },
+      "title": "Santa Rosa, CA",
+      "href": "/cities/santa-rosa-adu-builder/",
+      "label": "Santa Rosa",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Santa Rosa. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "saranap",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12153607/saranap.webp",
+       "alt": "Saranap"
+      },
+      "title": "Saranap, CA",
+      "href": "/cities/saranap-adu-builder/",
+      "label": "Saranap",
+      "extra": true,
+      "description": "<p>Custom ADUs for Saranap properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "sausalito",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12181229/Sausalito.webp",
+       "alt": "Sausalito"
+      },
+      "title": "Sausalito, CA",
+      "href": "/cities/sausalito-adu-builder/",
+      "label": "Sausalito",
+      "extra": true,
+      "description": "<p>Custom ADUs for Sausalito properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "sebastopol",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192528/sebastopol-hero-1-1024x576.png",
+       "alt": "Sebastopol"
+      },
+      "title": "Sebastopol, CA",
+      "href": "/cities/sebastopol-adu-builder/",
+      "label": "Sebastopol",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Sebastopol. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "sonoma",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192510/sonoma-hero-1-1024x576.png",
+       "alt": "Sonoma"
+      },
+      "title": "Sonoma, CA",
+      "href": "/cities/sonoma-adu-builder/",
+      "label": "Sonoma",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in the City of Sonoma. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "south san francisco",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13165015/South-San-Francisco.webp",
+       "alt": "South San Francisco"
+      },
+      "title": "South San Francisco, CA",
+      "href": "/cities/south-san-francisco-adu-builder/",
+      "label": "South San Francisco",
+      "extra": true,
+      "description": "<p>Custom ADUs for South San Francisco properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "st. helena",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12202335/St.-Helena-1.webp",
+       "alt": "St. Helena"
+      },
+      "title": "St. Helena, CA",
+      "href": "/cities/st-helena-adu-builder/",
+      "label": "St. Helena",
+      "extra": true,
+      "description": "<p>Custom ADUs for St. Helena properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team</p>"
+     },
+     {
+      "city": "strawberry",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12192015/strawberry.webp",
+       "alt": "Strawberry"
+      },
+      "title": "Strawberry, CA",
+      "href": "/cities/strawberry-adu-builder/",
+      "label": "Strawberry",
+      "extra": true,
+      "description": "<p>Custom ADUs for Strawberry properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "suisun city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192455/suisun-city-hero-1-1024x576.png",
+       "alt": "Suisun City"
+      },
+      "title": "Suisun City, CA",
+      "href": "/cities/suisun-city-adu-builder/",
+      "label": "Suisun City",
+      "extra": true,
+      "description": "<p>Suisun City is an incorporated city. A detached unit that is not state exempt may be 1,000 sq. ft.</p>"
+     },
+     {
+      "city": "sunol",
+      "photo": {
+       "src": "https://imkatconstruction.com/wp-content/uploads/2026/10/sunol-1024x576.webp",
+       "alt": "Sunol",
+       "width": 1024,
+       "height": 576
+      },
+      "title": "Sunol, CA",
+      "href": "/cities/sunol-adu-builder/",
+      "label": "Sunol",
+      "extra": true,
+      "description": "<p>Custom ADUs for unincorporated Sunol, from Main Street to Kilkare Road and Foothill Road. Design, county permits, and construction from one team.</p>"
+     },
+     {
+      "city": "tam valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12192639/Tam-Valley-1.webp",
+       "alt": "Tam Valley"
+      },
+      "title": "Tam Valley, CA",
+      "href": "/cities/tam-valley-adu-builder/",
+      "label": "Tam Valley",
+      "extra": true,
+      "description": "<p>Custom ADUs for Tam Valley properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "tiburon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12182311/Tiburon.webp",
+       "alt": "Tiburon"
+      },
+      "title": "Tiburon, CA",
+      "href": "/cities/tiburon-adu-builder/",
+      "label": "Tiburon",
+      "extra": true,
+      "description": "<p>Custom ADUs for Tiburon properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "travis afb",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/sites/14/2026/10/13173216/travis-afb-hero-1024x576.png",
+       "alt": "Travis AFB"
+      },
+      "title": "Travis AFB, CA",
+      "href": "/cities/travis-afb-adu-builder/",
+      "label": "Travis AFB",
+      "extra": true,
+      "description": "<p>Travis Air Force Base is federal land. A house on the base is not a California ADU permit.</p>"
+     },
+     {
+      "city": "union city",
+      "photo": {
+       "src": "https://imkatconstruction.com/bay-area/wp-content/uploads/sites/14/2026/10/union-city-1024x576.webp",
+       "alt": "Union City"
+      },
+      "title": "Union City, CA",
+      "href": "/cities/union-city-adu-builder/",
+      "label": "Union City",
+      "extra": true,
+      "description": "<p>Custom ADUs for Union City lots, from Decoto and Old Alvarado to the Station District. Design, city permits, and construction from one team.</p>"
+     },
+     {
+      "city": "vacaville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192430/vacaville-hero-1-1024x576.png",
+       "alt": "Vacaville"
+      },
+      "title": "Vacaville, CA",
+      "href": "/cities/vacaville-adu-builder/",
+      "label": "Vacaville",
+      "extra": true,
+      "description": "<p>Vacaville is an incorporated city. A detached accessory dwelling unit may be 1,200 sq. ft.</p>"
+     },
+     {
+      "city": "vallejo",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192420/vallejo-hero-1-1024x576.png",
+       "alt": "Vallejo"
+      },
+      "title": "Vallejo, CA",
+      "href": "/cities/vallejo-adu-builder/",
+      "label": "Vallejo",
+      "extra": true,
+      "description": "<p>Vallejo is an incorporated city. A detached accessory dwelling unit may be 1,200 sq. ft.</p>"
+     },
+     {
+      "city": "walnut creek",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12141904/walnut-creek-1024x576.webp",
+       "alt": "Walnut Creek"
+      },
+      "title": "Walnut Creek, CA",
+      "href": "/cities/walnut-creek-adu-builder/",
+      "label": "Walnut Creek",
+      "extra": true,
+      "description": "<p>Custom ADUs for Walnut Creek properties, from downtown neighborhoods to Northgate and Saranap. Design, permits, and construction managed by one team.</p>"
+     },
+     {
+      "city": "windsor",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13192544/windsor-hero-1-1024x576.png",
+       "alt": "Windsor"
+      },
+      "title": "Windsor, CA",
+      "href": "/cities/windsor-adu-builder/",
+      "label": "Windsor",
+      "extra": true,
+      "description": "<p>Custom ADUs for houses in Windsor. Design, town permits, and construction from one team.</p>"
+     },
+     {
+      "city": "woodacre",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12194049/woodcare.webp",
+       "alt": "Woodacre"
+      },
+      "title": "Woodacre, CA",
+      "href": "/cities/woodacre-adu-builder/",
+      "label": "Woodacre",
+      "extra": true,
+      "description": "<p>Custom ADUs for Woodacre properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "woodside",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/13165939/Woodside.webp",
+       "alt": "Woodside"
+      },
+      "title": "Woodside, CA",
+      "href": "/cities/woodside-adu-builder/",
+      "label": "Woodside",
+      "extra": true,
+      "description": "<p>Custom ADUs for Woodside properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     },
+     {
+      "city": "yountville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/12203300/Yountville.webp",
+       "alt": "Yountville"
+      },
+      "title": "Yountville, CA",
+      "href": "/cities/yountville-adu-builder/",
+      "label": "Yountville",
+      "extra": true,
+      "description": "<p>Custom ADUs for Yountville properties, including detached backyard homes, attached additions, and garage conversions. Design, permitting, and construction coordinated by one team.</p>"
+     }
+    ],
+    "more": {
+     "label": "Show 123 more",
+     "more": "Show 123 more",
+     "less": "Show less"
+    },
+    "empty": "No cities match your search. Try a different spelling, or <a href=\"/contact/\">contact us</a>: we build across all of California.",
+    "icons": {
+     "search": "@icon/f639b042",
+     "arrow": "@icon/27add722",
+     "more": "@icon/ca2e64ff"
+    },
+    "script": "\n    (function () {\n        var dir = document.currentScript.previousElementSibling;\n        if (!dir || !dir.classList.contains('adu-cities-dir')) return;\n        var ITEM = '.adu-cities-dir__chip, .adu-cities-dir__card';\n        dir.querySelectorAll('.adu-cities-dir__more').forEach(function (btn) {\n            btn.addEventListener('click', function () {\n                var region = btn.closest('.adu-cities-dir__region');\n                var open = region.classList.toggle('is-open');\n                btn.querySelector('span').textContent = open ? btn.dataset.less : btn.dataset.more;\n                btn.classList.toggle('is-open', open);\n            });\n        });\n        var input = dir.querySelector('.adu-cities-dir__search input');\n        var empty = dir.querySelector('.adu-cities-dir__empty');\n        input.addEventListener('input', function () {\n            var q = input.value.trim().toLowerCase();\n            var total = 0;\n            dir.classList.toggle('is-searching', q !== '');\n            dir.querySelectorAll('.adu-cities-dir__region').forEach(function (region) {\n                var any = false;\n                region.querySelectorAll(ITEM).forEach(function (item) {\n                    var hit = q === '' || item.dataset.city.indexOf(q) !== -1;\n                    item.classList.toggle('is-match', q !== '' && hit);\n                    item.classList.toggle('is-nomatch', q !== '' && !hit);\n                    if (hit) { any = true; total++; }\n                });\n                region.classList.toggle('is-empty', q !== '' && !any);\n            });\n            empty.hidden = !(q !== '' && total === 0);\n        });\n    })();\n    "
+   }
+  },
+  "reasons": {
+   "eyebrow": "<p>Why imkat</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Why California Homeowners Build With IMKAT"
+   },
+   "text": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">Licensed, rated 4.9 on Google, with fixed-price contracts and no vague allowances and a $5,000 discount on contracts signed this quarter.</p>",
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150633/cities-why-1-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29175"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Licensed &amp; Insured"
+     },
+     "text": "<p>We evaluate your Milpitas lot, utility access, and goals to create a clear project roadmap.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150633/cities-why-2-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29176"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "4.9 on Google"
+     },
+     "text": "<p>Hundreds of verified reviews from California homeowners we’ve built with.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150634/cities-why-3-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29177"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Transparent Pricing"
+     },
+     "text": "<p>Fixed-price contracts. No surprise change orders, no vague allowances.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150634/cities-why-4-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29178"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "$5,000 Off Offer"
+     },
+     "text": "<p>Sign this quarter and take $5,000 off your ADU — applied at contract.</p>"
+    }
+   ]
+  },
+  "oneTeam": {
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-29179",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px"
+      }
+     },
+     "photo2": {
+      "svg": "@icon/e9736252"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Design, Permits &amp; Construction — One Team"
+     },
+     "text": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">One company handling every stage from concept to keys. No juggling separate designers, engineers and general contractors — one coordinated team, one point of contact, one accountable timeline.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-29181",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px"
+      }
+     },
+     "photo2": {
+      "svg": "@icon/a22211ba"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Local Permit &amp; Code Experts"
+     },
+     "text": "<p data-lfile-container=\"7f763257-1bbf-4535-b8d8-842ee21f3aae\" data-pm-slice=\"1 1 []\">City-specific code knowledge and Title 24 energy compliance, across every jurisdiction we build in. We know each city’s requirements because we work in them.</p>"
+    }
+   ]
+  },
+  "estimateBanner": {
+   "eyebrow": "<p>Free Feasibility Review</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Get Your Free ADU Estimate"
+   },
+   "text": "<p>Free, no-obligation quote — usually back to you within 24 hours. As the <b>adu company near me</b> California homeowners trust, we’ll price your project honestly and clearly, before you ever sign a thing.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free Estimate"
+   }
+  }
+ }
+}

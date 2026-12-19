@@ -1,0 +1,197 @@
+{
+ "service-steps": {
+  "about": "ADU design, engineering, permits and pre-construction",
+  "pages": [
+   "adu-design",
+   "engineering",
+   "permits",
+   "pre-construction"
+  ]
+ },
+ "model-lists": {
+  "about": "the 1, 2, 3 bedroom and duplex model lists",
+  "pages": [
+   "1-bedroom-adu-model",
+   "2-bedroom-adu-models",
+   "3-bedroom-adu-models",
+   "duplex-adu-models"
+  ]
+ },
+ "catalogs": {
+  "about": "the model and project lists",
+  "pages": [
+   "adu-models",
+   "models",
+   "adu-projects",
+   "project"
+  ],
+  "copies": {
+   "/models/": "/adu-models/",
+   "/reno/models/": "/reno/adu-models/",
+   "/project/": "/adu-projects/",
+   "/reno/project/": "/reno/adu-projects/"
+  }
+ },
+ "process": {
+  "about": "the ADU process page",
+  "pages": [
+   "adu-process"
+  ]
+ },
+ "customize": {
+  "about": "the custom ADU page",
+  "pages": [
+   "customize-adu"
+  ]
+ },
+ "open-event": {
+  "about": "the events overview",
+  "pages": [
+   "open-event"
+  ]
+ },
+ "adu-types": {
+  "about": "attached, detached and pool house ADUs",
+  "pages": [
+   "attached-adu",
+   "detached-adu",
+   {
+    "": "pool-house-adu-builder-sacramento",
+    "reno": "pool-house-adu-builder-reno",
+    "walnut-creek": "pool-house-adu-builder-walnut-creek",
+    "san-jose": "pool-house-adu-builder-san-jose",
+    "bay-area": "pool-house-adu-builder-sacramento"
+   }
+  ]
+ },
+ "about": {
+  "about": "about us",
+  "pages": [
+   "about-us"
+  ]
+ },
+ "plans": {
+  "about": "pre-approved and pre-planned ADUs",
+  "pages": [
+   "pre-approved-plans",
+   "pre-planned"
+  ]
+ },
+ "finance": {
+  "about": "ADU financing",
+  "pages": [
+   "adu-finance"
+  ]
+ },
+ "retirement": {
+  "about": "ADUs for retirement",
+  "pages": [
+   "adu-retirement"
+  ]
+ },
+ "investors": {
+  "about": "ADUs for investors",
+  "pages": [
+   "adus-for-investors"
+  ]
+ },
+ "city-lists": {
+  "about": "the city lists of the offices",
+  "pages": [
+   "cities"
+  ]
+ },
+ "questions": {
+  "about": "the questions page",
+  "pages": [
+   "faq"
+  ]
+ },
+ "garage-cost": {
+  "about": "what a garage conversion costs",
+  "pages": [
+   {
+    "": "garage-conversion-cost-сalifornia",
+    "reno": "garage-conversion-cost-reno",
+    "walnut-creek": "garage-conversion-cost-сalifornia",
+    "san-jose": "garage-conversion-cost-сalifornia",
+    "sacramento": "garage-conversion-cost-сalifornia",
+    "bay-area": "garage-conversion-cost-сalifornia"
+   }
+  ]
+ },
+ "interior": {
+  "about": "interior packages",
+  "pages": [
+   "interior"
+  ]
+ },
+ "tiny-homes": {
+  "about": "tiny homes",
+  "pages": [
+   "tiny-home-builder"
+  ]
+ },
+ "legal": {
+  "about": "privacy policy and terms",
+  "pages": [
+   "privacy-policy",
+   "terms-and-conditions",
+   "solar-offer-terms-and-conditions"
+  ]
+ },
+ "career": {
+  "about": "careers",
+  "pages": [
+   "career"
+  ]
+ },
+ "refer": {
+  "about": "refer a client",
+  "pages": [
+   "refer-a-client"
+  ]
+ },
+ "thanks": {
+  "about": "thank-you pages",
+  "pages": [
+   "brochure-thank-you"
+  ]
+ },
+ "events-list": {
+  "about": "the events list",
+  "pages": [
+   "events"
+  ]
+ },
+ "offices": {
+  "about": "the offices page",
+  "pages": [
+   "our-offices"
+  ]
+ },
+ "imk-home": {
+  "about": "the second home page",
+  "pages": [
+   "imkhome"
+  ]
+ },
+ "meta-landing": {
+  "about": "the Meta ads landing page",
+  "pages": [
+   "imkat-meta-landing-page"
+  ]
+ },
+ "office-homes": {
+  "about": "the home pages of the offices and Reno",
+  "pages": [
+   {
+    "reno": "",
+    "walnut-creek": "",
+    "san-jose": "",
+    "sacramento": "",
+    "bay-area": ""
+   }
+  ]
+ }
+}

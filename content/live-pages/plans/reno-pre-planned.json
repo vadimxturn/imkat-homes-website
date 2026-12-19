@@ -1,0 +1,195 @@
+{
+ "path": "/reno/pre-planned/",
+ "like": "/pre-planned/",
+ "sections": {
+  "listHero": {
+   "eyebrow": "<p>City of Reno Approved Plans</p>",
+   "title": {
+    "html": "Build Your ADU Faster with Pre-Approved Reno Plans"
+   },
+   "text": "<p>Skip lengthy design and permitting timelines with Reno’s Shelf-Ready ADU Plans. These code-compliant designs meet all local Residential Building Code requirements, helping you move from permit approval to construction in as little as 45 days with IMKAT.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Code-Compliant Designs: </span> Fully aligned with Reno and Washoe County Residential Building Codes."
+      }
+     }
+    }
+   }
+  },
+  "whatTheyAre": {
+   "text": "<p>Shelf-Ready ADU Plans are pre-engineered for detached accessory dwelling units in Reno and Northern Nevada. These professionally designed plans meet local building codes, feature modern energy-efficient systems, and streamline the permitting process, saving homeowners valuable time and money.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Fully compliant with Northern Nevada Residential Building Codes.</p>"
+     },
+     "1": {
+      "text": "<p>Reduce city review timelines and avoid costly architectural delays.</p>"
+     },
+     "2": {
+      "text": "<p>Built to meet modern Nevada climate and energy standards.</p>"
+     },
+     "3": {
+      "text": "<p>Designed for maximum functionality, comfort, and spatial efficiency.</p>"
+     }
+    }
+   }
+  },
+  "hero": {
+   "title": {
+    "html": "Explore Pre-Approved ADU Plans by Jurisdiction"
+   },
+   "text": "<p>Select your jurisdiction to view available pre-approved ADU floor plans engineered to meet local zoning and building requirements.</p>",
+   "title2": {
+    "html": "Reno ADU Plans"
+   },
+   "text2": "<p>Browse city-ready ADU floor plans for Reno properties. Compare layouts, explore architectural styles, and download detailed PDFs to start your project with confidence.</p>",
+   "button2": {
+    "href": "/reno/?page_id=27355",
+    "label": "View Reno Plans"
+   },
+   "title4": {
+    "html": "Sparks &amp; Washoe County ADU Plans"
+   },
+   "text3": "<p>Explore pre-approved ADU floor plans tailored to Sparks and unincorporated Washoe County regulations, with layouts designed for lot efficiency and code compliance.</p>",
+   "button3": {
+    "href": "/reno/pre-approved-plans/"
+   }
+  },
+  "fromPlanToBuild": {
+   "text": "<p>Our streamlined process helps you move from selecting a layout to breaking ground with clarity and confidence, without unnecessary delays.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      },
+      "text": "<p>Select a Reno-ready ADU design that aligns with your property dimensions, budget, and lifestyle goals.</p>"
+     },
+     "1": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      },
+      "text": "<p>Our team reviews your Washoe County property to confirm zoning feasibility, setbacks, placement, and utility access.</p>"
+     }
+    }
+   },
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text2": "<p>We prepare and submit your structural plans along with required site-specific engineering, accelerating approvals and minimizing city revisions.</p>",
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text3": "<p>Once your permit is issued, our local crews begin construction, often moving from submission to build in as little as 45 days.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      },
+      "text": "<p>We prepare and submit your structural plans along with required site-specific engineering, accelerating approvals and minimizing city revisions.</p>"
+     },
+     "1": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      },
+      "text": "<p>Once your permit is issued, our local crews begin construction, often moving from submission to build in as little as 45 days.</p>"
+     }
+    }
+   }
+  },
+  "beforeYouBuild": {
+   "text": "<p>Pre-approved ADU plans are designed to simplify and speed up your backyard build. To ensure a smooth experience, keep these important guidelines in mind.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Structural layouts are pre-engineered and cannot be modified, keeping permitting fast and predictable.</p>"
+     },
+     "1": {
+      "text": "<p>custom site plan must be prepared and submitted to show exact ADU placement, setbacks, and utility routing on your lot.</p>"
+     },
+     "2": {
+      "text": "<p>Floor plan layouts may be flipped horizontally to better fit your backyard orientation and driveway access.</p>"
+     },
+     "3": {
+      "text": "<p>These shelf-ready plans are specifically engineered for standalone, detached accessory dwelling units.</p>"
+     },
+     "4": {
+      "text": "<p>Each plan is designed to meet modern energy codes and Northern Nevada climate requirements.</p>"
+     },
+     "5": {
+      "text": "<p>Our in-house team manages site engineering, permitting, approvals, and full turnkey construction from start to finish.</p>"
+     }
+    }
+   }
+  },
+  "paymentPlans": {
+   "title": {
+    "html": "Available in Reno &amp; Expanding Across Northern Nevada"
+   },
+   "text": "<p data-path-to-node=\"31,2,0\">Our pre-approved ADU program is available for Reno and Washoe County homeowners, with additional jurisdiction-specific plans across Northern Nevada launching soon. Every municipality has its own setback rules and structural requirements, and IMKAT guides you through the local process every step of the way.</p>",
+   "button": {
+    "href": "/reno/?page_id=27355",
+    "label": "View Reno Plans"
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-73f96c0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"73f96c0\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">ADUs offer several advantages:</p> <ul> <li><strong>Affordable housing:</strong> a way to add a home without buying land or new infrastructure.</li> <li><strong>Additional income:</strong> rent the ADU long-term or short-term. Nevada has no state income tax, so rental income is taxed federally only.</li> <li><strong>Family flexibility:</strong> extended family can live close while everyone keeps their privacy.</li> <li><strong>Efficient use of space:</strong> turns underused backyard into permitted, finished square footage.</li> </ul> </div>"
+     },
+     "1": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-1eac1da elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1eac1da\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU can share utilities with the main house or have its own meters, depending on your design and existing service. In Reno, water is coordinated through Truckee Meadows Water Authority and power through NV Energy, and the ADU requires a sewer connection. Our consultants also assess your electrical panel to see whether it can support the ADU or needs upgrading.</p> <p>Budget for the sewer connection fee specifically. It typically runs between $8,744 and $13,235 depending on the ADU’s size, whether it is attached or detached, and your existing sewer fixtures.</p> </div>"
+     },
+     "2": {
+      "question": "How much does it cost to build an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-91ba11b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"91ba11b\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Costs depend on size, site conditions and finishes. Garage conversions are usually the least expensive; detached ADUs the most. View our models and speak with an ADU specialist for pricing on your property.<br/><br/></p><p>Our pricing does not include city permit and impact fees, which vary by property. See the next answer for what those typically are in Reno.<br/><br/></p> </div>"
+     },
+     "3": {
+      "question": "What permits are required for an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-3caf082 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3caf082\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU requires a building permit from the City of Reno, submitted through the city’s online portal. The Building &amp; Safety Division reviews it as a One- or Two-Family Dwelling under the adopted International Residential Code, depending on whether it is detached or attached, alongside planning, utility and sewer review. We prepare and submit the full package and manage every approval.</p><p>Typical city fees, beyond building permit fees based on valuation:</p><table><colgroup><col/><col/></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Fee</p></th><th colspan=\"1\" rowspan=\"1\"><p>Amount</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Regional Road Impact Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>~$3,700</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Park Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>~$800 to $1,000</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Police Impact Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>$100 to $140</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Sewer Connection Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>$8,744 to $13,235</p></td></tr></tbody></table><p>Fees are set by the city and subject to change; they are verified at the time of permit.</p></div></div></div> </div>"
+     },
+     "4": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-d8b500f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d8b500f\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Yes. Reno permits both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed while the ordinance was being drafted but was removed from the final version; the council indicated it would address short-term rentals separately for all structures. Because that rule may still change, confirm current requirements before building a plan around nightly rentals.</p> </div>"
+     },
+     "5": {
+      "question": "What are the size limits for an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-d8d2a50 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d8d2a50\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">There is no single citywide number. The maximum depends on your zoning district, and the ADU must remain subordinate to the main house:</p><ul><li><strong>Size cap:</strong> set by your zoning district. In SF-3, for example, 1,600 sq. ft. or 50% of the principal structure, whichever is less.</li><li><strong>Height:</strong> cannot exceed the height of your existing home.</li><li><strong>Lot:</strong> minimum 5,000 sq. ft.</li><li><strong>Number:</strong> one ADU per lot.</li><li><strong>Setbacks:</strong> the same as the principal structure.</li><li><strong>Design:</strong> a detached ADU must be architecturally compatible with the main house, with matching or similar exterior materials, comparable trim and window detailing, and a roof pitch within the range of the existing building.</li></ul> </div>"
+     },
+     "6": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-f4a8689 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f4a8689\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">No. In Reno an ADU cannot be sold separately from the primary residence. It stays part of the property, adding value and income rather than being a standalone asset.</p> </div>"
+     },
+     "7": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-e02b252 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"e02b252\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Adding an ADU increases your property’s assessed value, so your tax bill will rise. Nevada’s system works differently from California’s: under NRS 361.4722 the annual increase in a tax bill is capped at 3% for an owner-occupied primary residence and up to 8% for property that is not owner-occupied, though new construction does not receive a cap in its first fiscal year.</p> </div>"
+     },
+     "8": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-3c32c36 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3c32c36\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/reno/adu-finance/\">Learn More Here</a></p> </div>"
+     }
+    }
+   }
+  }
+ }
+}

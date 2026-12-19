@@ -1,0 +1,336 @@
+{
+ "path": "/reno/tiny-home-builder/",
+ "like": "/tiny-home-builder/",
+ "sections": {
+  "hero": {
+   "texts": {
+    "$items": {
+     "1": {
+      "eyebrow": "<h1>Build Your Tiny Home in Reno With a Trusted Builder</h1>"
+     }
+    }
+   },
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "California License #1094866"
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "text": "<p>A tiny home is a compact, well-designed house: bedroom, bathroom, kitchen, living space and privacy, in a smaller footprint. It gives you more room without the cost and disruption of a major addition to your existing house.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "250 to 800 sq ft of well-designed living space"
+      },
+      "4": {
+       "html": "Insulated and detailed for Northern Nevada winters"
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "text": "<p>Every lot and every family is different, so we build in a range of sizes and layouts: a simple studio, a one-bedroom, or something with more room to spread out. We will help you pick a design that suits your needs and your site.</p>"
+  },
+  "scrollStory": {
+   "html": "<link href=\"https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css\" rel=\"stylesheet\"/>\n<style>\n/* ===============================\n   SLIDER LAYOUT\n=============================== */\n\n.true-loop-slider {\n  position: relative;\n  width: 100vw;\n  height: 680px;\n  margin-left: calc(-50vw + 50%);\n  overflow: hidden;\n  padding-left: calc((100vw - 1120px) / 2);\n  padding-right: calc((100vw - 1120px) / 2);\n}\n\n.true-loop-slider .swiper-wrapper {\n  align-items: center;\n}\n\n.true-loop-slider .swiper-slide {\n  width: 1120px;\n  height: 680px;\n  flex-shrink: 0;\n}\n\n.true-loop-slider img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  border-radius: 20px;\n  display: block;\n}\n\n/* ===============================\n   GLOBAL OVERLAY\n=============================== */\n\n.global-overlay {\n  position: absolute;\n  top: 20px;\n  bottom: 20px;\n  left: calc((100vw - 1120px) / 2 + 20px);\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  z-index: 10;\n  pointer-events: auto;\n  user-select: none;\n}\n\n/* ===============================\n   PRIMARY OVERLAY\n=============================== */\n\n.overlay-primary {\n  width: 480px;\n  padding: 20px;\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n  border-radius: 12px;\n  background: rgba(15, 15, 15, 0.75);\n  backdrop-filter: blur(10px);\n}\n\n.overlay-text {\n  color: #5A4B38;\n  font-family: Montserrat;\n  font-size: 12px;\n  font-weight: 600;\n  letter-spacing: 0.6px;\n  text-transform: uppercase;\n  padding: 4px 12px;\n  border-radius: 60px;\n  background: #D7B285;\n  width: fit-content;\n}\n\n.overlay-heading {\n  color: #FAF8F3;\n  font-family: Montserrat;\n  font-size: 24px;\n  font-weight: 700;\n  line-height: 160%;\n  margin: 0;\n}\n\n.overlay-para {\n  color: #ffffff;\n  font-family: Montserrat;\n  font-size: 16px;\n  line-height: 160%;\n  margin: 0;\n}\n\n/* ===============================\n   SECONDARY OVERLAY – TABS\n=============================== */\n\n.overlay-secondary {\n  max-width: 482px;\n}\n\n/* Tabs layout */\n.tabs-wrap {\n  display: flex;\n  flex-direction: column;\n  gap: 4px;\n  max-width: 482px;\n}\n\n/* Tabs header */\n.tabs-header {\n  display: flex;\n    height: 48px;\n    padding: 4px 12px 4px 4px;\n    justify-content: space-between;\n    align-items: center;\n    align-self: stretch;\n    border-radius: 8px;\n    background: linear-gradient(0deg, rgba(15, 15, 15, 0.75) 0%, rgba(15, 15, 15, 0.75) 100%), rgba(15, 15, 15, 0.50);\n    gap: 4px;\n}\n\n.tab-btn {\n  flex: 1;\n  border: none;\n  background: transparent;\n  color: #ffffff;\n  font-family: Montserrat;\n  font-size: 14px;\n  font-weight: 400;\n  padding: 0px 12px;\n  height: 40px;\n  border-radius: 8px;\n  cursor: pointer;\n  transition: background 0.25s ease, color 0.25s ease;\n}\n\n.tab-btn.active,\n.tab-btn:hover,\n.tab-btn:focus-visible {\n  background: #D7B285;\n  color: #5A4B38;\n  font-family: Montserrat;\n  font-size: 14px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 160%; /* 22.4px */\n  letter-spacing: -0.14px;\n}\n\n\n/* Tabs content */\n.tabs-content {\n  border-radius: 12px;\nbackground: rgba(15, 15, 15, 0.75);\nbackdrop-filter: blur(10px);\n  padding: 20px;\n}\n\n.tab-panel {\n  display: none;\n}\n\n.tab-panel.active {\n  display: block;\n}\n\n.tab-panel ul {\n  margin: 0;\n  padding-left: 16px;\n}\n\n.tab-panel li {\n  color: #FFF;\n    /* Body/Para: Regular */\n    font-family: Montserrat;\n    font-size: 16px;\n    font-style: normal;\n    font-weight: 400;\n    line-height: 160%; /* 25.6px */\n}\n\n\n/* ===============================\n   TABLET + MOBILE LAYOUT\n=============================== */\n\n@media (max-width: 1023px) {\n\n  /* Slider container */\n  .true-loop-slider {\n    height: auto;\n    padding-left: 0;\n    padding-right: 0;\n    margin-left: 0;\n\n    display: grid;\n    grid-template-areas:\n      \"overlay-primary\"\n      \"slider\"\n      \"overlay-secondary\";\n    row-gap: 20px;\n  }\n\n  /* Slider wrapper */\n  .true-loop-slider .swiper-wrapper {\n    grid-area: slider;\n    width: 80%;\n  }\n\n  /* Slide size for tablet/mobile */\n  .true-loop-slider .swiper-slide {\n    width: 100%;\n    height: 376px;\n  }\n\n  .true-loop-slider img {\n    border-radius: 16px;\n  }\n\n  /* Remove absolute overlay behavior */\n  .global-overlay {\n    position: static;\n    left: auto;\n    top: auto;\n    bottom: auto;\n\n    display: contents; /* KEY */\n  }\n\n  /* Primary card */\n  .overlay-primary {\n    grid-area: overlay-primary;\n    width: auto;\n    max-width: 100%;\n    margin: 0 20px;\n  }\n  \n  /* ===============================\n   PRIMARY OVERLAY\n=============================== */\n\n.overlay-primary {\n  background: #FBF7F3;\n}\n\n.overlay-heading {\n  color: black;\n}\n\n.overlay-para {\n  color: black;\n}\n\n\n  /* Tabs container */\n  .overlay-secondary {\n    grid-area: overlay-secondary;\n    max-width: 100%;\n    margin: 0 20px 24px;\n  }\n\n  .tabs-wrap {\n    max-width: 100%;\n    gap: 8px;\n  }\n\n/* Tabs header */\n.tabs-header {\n    background:#5A4B38;\n}\n\n/* Tabs content */\n.tabs-content {\nbackground: #FBF7F3;\n}\n\n.tab-panel {\n  display: none;\n}\n\n.tab-panel.active {\n  display: block;\n}\n\n.tab-panel ul {\n  margin: 0;\n  padding-left: 16px;\n}\n\n.tab-panel li {\n  color: black;\n    /* Body/Para: Regular */\n    font-family: Montserrat;\n    font-size: 16px;\n    font-style: normal;\n    font-weight: 400;\n    line-height: 160%; /* 25.6px */\n}\n}\n\n</style>\n<div class=\"swiper true-loop-slider\">\n<div class=\"swiper-wrapper\">\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120034/DSC02697-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120845/DSC02581-scaled-1-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120025/DJI_0377-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120031/DSC02646-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120028/DJI_0381-scaled-1-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120842/DSC02766-scaled-1-1-opt.webp\"/>\n</div>\n</div>\n<div class=\"global-overlay swiper-no-swiping\">\n<div class=\"overlay-primary\">\n<span class=\"overlay-text\">FEATURES &amp; UPGRADES</span>\n<h3 class=\"overlay-heading\">Everything Your Tiny Home Needs</h3>\n<p class=\"overlay-para\">\n        Your tiny home comes move-in ready with essential features included, and optional upgrades to personalize every detail.\n      </p>\n</div>\n<!-- ✅ TABS INSIDE SECONDARY OVERLAY -->\n<div class=\"overlay-secondary\">\n<div class=\"tabs-wrap\">\n<div class=\"tabs-header\">\n<button class=\"tab-btn active\" data-tab=\"standard\">Standard</button>\n<button class=\"tab-btn\" data-tab=\"upgrades\">Upgrades</button>\n</div>\n<div class=\"tabs-content\">\n<div class=\"tab-panel active\" id=\"standard\">\n<ul>\n<li>Quality framing &amp; insulation</li>\n<li>Kitchen with cabinets + appliances</li>\n<li>Full bathroom with shower</li>\n<li>Heating &amp; cooling</li>\n<li>Electrical + plumbing</li>\n<li>Flooring + interior finishes</li>\n<li>Energy-efficient windows</li>\n</ul>\n</div>\n<div class=\"tab-panel\" id=\"upgrades\">\n<ul>\n<li>Smart home technology</li>\n<li>Solar panels</li>\n<li>Exterior decks</li>\n<li>High end kitchen finish</li>\n<li>Custom windows and skylights</li>\n<li>Built in storage</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<script src=\"https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js\"></script>\n<script type=\"text/imkat-inline\">\ndocument.addEventListener('DOMContentLoaded', () => {\n  const wrapper = document.querySelector('.true-loop-slider .swiper-wrapper');\n  const originals = Array.from(wrapper.children);\n\n  const MIN_SLIDES = 7;\n  while (wrapper.children.length < MIN_SLIDES) {\n    originals.forEach(slide => wrapper.appendChild(slide.cloneNode(true)));\n  }\n\n  const swiper = new Swiper('.true-loop-slider', {\n    loop: true,\n    centeredSlides: true,\n    slidesPerView: 'auto',\n    spaceBetween: 12,\n    speed: 900,\n    autoplay: {\n      delay: 3000,\n      disableOnInteraction: false,\n    },\n    noSwiping: true,\n    noSwipingClass: 'swiper-no-swiping',\n    observer: true,\n    observeParents: true,\n  });\n\n  requestAnimationFrame(() => {\n    swiper.update();\n    swiper.slideToLoop(1, 0);\n    swiper.autoplay.start();\n  });\n});\n\n/* Tabs logic */\ndocument.addEventListener('click', (e) => {\n  const btn = e.target.closest('.tab-btn');\n  if (!btn) return;\n\n  const wrap = btn.closest('.tabs-wrap');\n  const tabId = btn.dataset.tab;\n\n  wrap.querySelectorAll('.tab-btn').forEach(b =>\n    b.classList.toggle('active', b === btn)\n  );\n\n  wrap.querySelectorAll('.tab-panel').forEach(panel =>\n    panel.classList.toggle('active', panel.id === tabId)\n  );\n});\n</script>"
+  },
+  "localBuilder": {
+   "title": {
+    "html": "A Builder Northern Nevada Families Can Trust"
+   },
+   "text": "<p>We have helped hundreds of homeowners create safe, comfortable, modern backyard homes. Transparent pricing, clear communication and a guided process from first call to handover.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "title": "ADU and Tiny Home Specialists",
+       "description": "Reno’s ADU ordinance is a year old, so no builder here has a long record under it. What we bring is 250+ completed backyard homes and a process built for exactly this kind of project."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Proven experience designing, permitting and building compact homes, now in Reno, Sparks and Washoe County."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Clear, upfront estimates with city permit and impact fees itemized rather than buried. You know the cost before we begin."
+      }
+     },
+     "3": {
+      "card": {
+       "title": "Permitting Handled In-House",
+       "description": "Our team produces the drawings, engineering and energy-code documentation the city requires, and manages every approval so nothing stalls waiting on a third party."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Experienced Team",
+       "description": "California license #1094866, bonded and insured, with years of hands-on construction experience."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "From consultation to final walkthrough we manage everything: one project manager, one point of contact, predictable updates."
+      }
+     }
+    }
+   }
+  },
+  "latestCards": {
+   "title": {
+    "html": "Backyard Homes We’ve Recently Built"
+   },
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/reno/project/ottoman-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Ottoman ADU",
+       "location": "Orangevale, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "770"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "460"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/reno/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "450"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "height": 1079,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "height": 1079,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": null
+   }
+  },
+  "liveReviews": {
+   "text": "<p>With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "serviceAreas": {
+   "title": {
+    "html": "We Build Tiny Homes Across Northern Nevada"
+   }
+  },
+  "buildBanner": {
+   "text": "<p>You have seen the options. Now let’s see what your lot will take. IMKAT designs and builds permitted backyard homes for Northern Nevada families.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "California license #1094866, bonded and insured"
+      }
+     }
+    }
+   },
+   "text2": "<p>You have seen the options. Now let’s see what your lot will take. IMKAT designs and builds permitted backyard homes for Northern Nevada families.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "California license #1094866, bonded and insured"
+      }
+     }
+    }
+   }
+  }
+ }
+}

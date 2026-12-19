@@ -1,0 +1,220 @@
+{
+ "path": "/reno/engineering/",
+ "like": "/engineering/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>Reno ADU Engineering Services</p>",
+   "title": {
+    "html": "Complete ADU Engineering Plans for Reno Permits and Construction"
+   },
+   "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Our engineers produce detailed structural and energy-compliant plans so your ADU is safe, efficient and ready for City of Reno submission.</p>",
+   "photo3": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list6": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "list7": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Structural &amp; Energy Code Engineering You Can Trust"
+   }
+  },
+  "intro": {
+   "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Behind every safe, durable, approved ADU is precise engineering. This stage protects your investment, prevents costly problems, and keeps the project moving through city review.</p>",
+   "photo": {
+    "photo": {
+     "fetchpriority": "high",
+     "loading": null
+    }
+   },
+   "photo3": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Seismic and Snow Loads"
+      },
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Reno sits in Seismic Design Category D2, and Northern Nevada carries real snow loads: 30 psf at valley elevations and considerably more in the foothills. Your ADU has to be engineered to resist both an earthquake and a loaded roof, which is a different structural problem from a mild-climate build.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Complete Permit Packages"
+      },
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Complete, engineering-accurate plans move through review with fewer correction cycles, because everything aligns with the code from the first submission.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Accurate, Code-Ready Plans"
+      },
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Engineered plans drawn to Reno’s standards and the Northern Nevada amendments, reducing the risk of corrections and redesigns.</p>"
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Strong engineering removes guesswork on site, avoiding delays, structural issues and unexpected costs once building starts.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">A complete engineering package prepared for permits, construction and long-term safety. No outsourcing, no delays.</p>",
+   "items": {
+    "$items": {
+     "1": {
+      "card": {
+       "description": "Snow, wind, seismic and gravity load calculations derived for your site elevation."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Slabs, footings to Reno's 24-inch frost depth, framing layouts and roof structures."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Code-accurate engineering for Seismic Design Category D2."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Energy Code Compliance",
+       "description": "Energy documentation prepared to the adopted Nevada code, ready for submission."
+      }
+     },
+     "5": {
+      "card": {
+       "title": "Build-Ready Plan Set",
+       "description": "A full set of city-ready documents, stamped and signed by a Nevada-licensed engineer and prepared for permit submission."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your ADU starts with accurate, engineer-stamped plans prepared for Reno submission, all handled by one team."
+   }
+  },
+  "reasons": {
+   "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Engineering is more than calculations. It determines how cleanly your ADU gets approved, what it costs to build, and how it stands up over decades.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Fewer Correction Cycles"
+      },
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Accurate, complete plans mean fewer comments back from plan check and less time in resubmittal.</p>"
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Proper engineering avoids over-specified materials and prevents change orders mid-build.</p>"
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Engineered to last: structurally sound, efficient, and detailed for a climate with real freeze-thaw cycles.</p>",
+   "text3": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Every detail meets the adopted Nevada building code, the Northern Nevada amendments, and Reno’s seismic, snow and wind requirements.</p>",
+   "text4": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">We engineer to your site, soil, elevation, setbacks, utilities and layout.</p>",
+   "title6": {
+    "html": "Design and Engineering Aligned"
+   },
+   "text5": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Both are done in-house, so the structure matches the drawings rather than clashing with them later.</p>"
+  },
+  "nextSteps": {
+   "title": {
+    "html": "Engineering Is One Part of the Pre-Construction Phase"
+   },
+   "title2": {
+    "html": "Engineering Is One Part of the Pre-Construction Phase"
+   },
+   "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Continue with the team that handles every stage, from design through permits.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Floor plans, layouts, elevations and 3D visuals tailored to your property, and to Reno’s architectural compatibility standards.</p>",
+      "button": {
+       "href": "/reno/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">We submit your plans to the City of Reno, manage corrections and handle every communication through to approval.</p>",
+      "button": {
+       "href": "/reno/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property, stamped by a Nevada-licensed engineer.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property, stamped by a Nevada-licensed engineer.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What does ADU engineering include?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-cfe720e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cfe720e\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">The technical plans required to safely build your unit: structural calculations, foundation plans, framing details, shear wall and lateral design, and the load calculations for snow, wind and seismic forces. For a Reno ADU that means engineering to Seismic Design Category D2, the ground snow load for your site elevation, a 120 mph basic wind speed and a 24-inch frost depth, under the Northern Nevada code amendments.</p> </div>"
+    },
+    {
+     "question": "Why is engineering required for an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d520afa elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d520afa\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">An ADU is a dwelling, and the City of Reno reviews it as a One- or Two-Family Dwelling under the adopted International Residential Code. Design documents have to be stamped and signed by a Nevada-licensed design professional before the city will issue a permit.</p> </div>"
+    },
+    {
+     "question": "Does IMKAT handle the engineering process?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f4e104e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f4e104e\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Yes, in-house. Structural, foundation, framing and energy documentation are produced by our own team and handed straight to permitting, so nothing is lost between firms.</p> </div>"
+    },
+    {
+     "question": "Is engineering included in the ADU process?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9a0d5c0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a0d5c0\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Yes. It sits between design and permitting, and it is included in the price we quote. We itemize it so you can see what you are paying for.</p> </div>"
+    },
+    {
+     "question": "Does my site elevation change the engineering?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f0930af elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f0930af\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"627d5b7f-fb8a-4be0-86e1-2290d319fc2c\" data-pm-slice=\"1 1 []\">Yes, meaningfully. Ground snow load in Washoe County varies by elevation, and above roughly 5,100 feet it rises substantially. A design that works at valley elevation in Reno may need heavier roof framing in Verdi, Caughlin Ranch or Incline Village. We confirm the value for your address before engineering begins.</p> </div>"
+    }
+   ]
+  }
+ }
+}

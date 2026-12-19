@@ -18,6 +18,7 @@ import type {
   IconData,
   IconListData,
   ImageData,
+  LinkTo,
   ModelsData,
   ProjectGridData,
   ReviewsData,
@@ -34,20 +35,32 @@ interface BoxProps {
   settings?: string;
   /** The container's id attribute, which links on the page point to (#events) */
   anchor?: string;
+  to?: LinkTo;
   children?: ReactNode;
 }
 
-/** An Elementor container; a "boxed" one holds its content in an inner box */
-export function Box({ id, cls, settings, anchor, children }: BoxProps) {
+/** An Elementor container; a "boxed" one holds its content in an inner box; with `to` it is a link */
+export function Box({ id, cls, settings, anchor, to, children }: BoxProps) {
   const boxed = cls.split(' ').includes('e-con-boxed');
-  return (
-    <div className={`elementor-element elementor-element-${id} ${cls}`} data-e-type="container" data-element_type="container" data-id={id} data-settings={settings} id={anchor}>
-      {boxed ? <div className="e-con-inner">{children}</div> : children}
-    </div>
+  const attrs = {
+    className: `elementor-element elementor-element-${id} ${cls}`,
+    'data-e-type': 'container',
+    'data-element_type': 'container',
+    'data-id': id,
+    'data-settings': settings,
+    id: anchor,
+  };
+  const inside = boxed ? <div className="e-con-inner">{children}</div> : children;
+  return to ? (
+    <a {...attrs} {...to}>
+      {inside}
+    </a>
+  ) : (
+    <div {...attrs}>{inside}</div>
   );
 }
 
-interface WidgetProps<D> {
+export interface WidgetProps<D> {
   id: string;
   /** Elementor's classes after "elementor-element elementor-element-<id>", in its order */
   cls: string;
@@ -60,7 +73,7 @@ interface WidgetProps<D> {
   c: CityPageContext;
 }
 
-function widget(type: string, inner: string, { id, cls, wt, settings, eager = 0, c }: WidgetProps<unknown>) {
+export function widget(type: string, inner: string, { id, cls, wt, settings, eager = 0, c }: WidgetProps<unknown>) {
   return (
     <div
       className={c.classOf(id) ?? `elementor-element elementor-element-${id} ${cls}`}
@@ -76,14 +89,14 @@ function widget(type: string, inner: string, { id, cls, wt, settings, eager = 0,
 
 export const Text = (p: WidgetProps<Html>) => widget('text-editor', p.d, p);
 
-/** `copyOf`: the page title drawn a second time (the phone hero) is not a second <h1> when it says the same.
+/** `copy`: the page title drawn a second time (the phone hero), not a second <h1>; `copyOf`: the same when it says the same.
  *  `ratingLabel`: a heading holding only the Google rating figure, labelled by the next widget */
-export function Heading(p: WidgetProps<HeadingData> & { copyOf?: HeadingData; ratingLabel?: Html }) {
-  const copy = p.copyOf !== undefined && p.copyOf.tag === 'h1' && plainText(p.copyOf.html) === plainText(p.d.html);
+export function Heading(p: WidgetProps<HeadingData> & { copy?: boolean; copyOf?: HeadingData; ratingLabel?: Html }) {
+  const copy = !!p.copy || !!p.d.copy || (p.copyOf !== undefined && p.copyOf.tag === 'h1' && plainText(p.copyOf.html) === plainText(p.d.html));
   const d = p.ratingLabel === undefined ? p.d : { ...p.d, html: p.c.rating(p.d.html, p.ratingLabel) };
   return widget('heading', draw.heading(d, copy), p);
 }
-const plainText = (html: string) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+export const plainText = (html: string) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 
 export const Image = (p: WidgetProps<ImageData>) => widget('image', draw.image(p.d), p);
 export const Button = (p: WidgetProps<ButtonData>) => widget('button', draw.button(p.d), p);

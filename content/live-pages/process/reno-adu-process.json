@@ -1,0 +1,540 @@
+{
+ "path": "/reno/adu-process/",
+ "root": {
+  "id": "1080",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-1080"
+ },
+ "order": [
+  "statsHero",
+  "journey",
+  "didYouKnow",
+  "firstSteps",
+  "aduKinds",
+  "lastSteps",
+  "heart",
+  "recentProjects",
+  "liveReviews",
+  "latestCards",
+  "faq"
+ ],
+ "ids": {
+  "e13a5e4": "df48de8",
+  "eb2f49d": "3edcc2b",
+  "6569a02": "6569a02",
+  "676c4c7f": "676c4c7f",
+  "68262a26": "68262a26",
+  "2ef80b86": "2ef80b86",
+  "c653c4a": "c653c4a",
+  "401b3781": "401b3781",
+  "2019090c": "2019090c"
+ },
+ "sections": {
+  "statsHero": {
+   "eyebrow": "<p>Explore the Process</p>",
+   "title": {
+    "tag": "h1",
+    "html": "IMKAT ADU PROCESS"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Here’s How Your Reno ADU Comes to Life"
+   },
+   "text2": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">Learn how IMKAT guides Reno homeowners through every stage, from site assessment and City of Reno permits to design and final hand-off.</p>",
+   "button": {
+    "href": "#how-it-works",
+    "icon": "@icon/60ab67c4",
+    "label": "See How It Works"
+   }
+  },
+  "journey": {
+   "title": {
+    "tag": "h2",
+    "html": "The IMKAT ADU Journey"
+   },
+   "text": "<p>Phase 1</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Plan &amp; Prepare"
+   },
+   "text2": "<p>Every great ADU starts with a conversation and a clear plan.</p> <gwmw style=\"display:none;\"></gwmw>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Talk to Us"
+     },
+     "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">It begins with your vision. Our ADU specialists learn about your goals, your property and your timeline, and explain what is possible in Reno, from costs to design options to what the city’s ordinance allows on your lot.</p>",
+     "text2": "<p>01</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Site Assessment"
+     },
+     "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">We visit your property to look at space, access, utilities and zoning. In Reno that means checking the specifics that decide what you can build: whether your lot meets the 5,000 sq. ft. minimum, what your zoning district allows for size, where the setbacks fall, where the required on-site parking space will go, and how the ADU can be designed to sit behind and architecturally match your existing home. You leave knowing what fits your lot.</p>",
+     "text2": "<p>02</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Receive an Estimate"
+     },
+     "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">We prepare a formal, transparent quote covering costs, scope and payment terms, so you know exactly what is included before anything starts. Our Reno estimates itemize city permit and impact fees separately rather than burying them, because those are the costs homeowners are most often surprised by.</p>",
+     "text2": "<p>03</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Showroom Tour"
+     },
+     "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">See materials, finishes and floor plans in person. This is where your ADU stops being a drawing and starts being a place.</p>",
+     "text2": "<p>04</p>"
+    }
+   ]
+  },
+  "didYouKnow": {
+   "photo": {
+    "svg": "@icon/a2736314"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Did You Know?"
+   },
+   "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice='1 1 [\"blockquote\",{\"bid\":\"mdtf51q8k8e.5023\"}]'>Reno only legalized ADUs citywide in October 2025. If your lot is 5,000 sq. ft. or larger, you can almost certainly build one, and most Reno homeowners still do not know that.</p>",
+   "text2": "Homeowners with ADUs in California have seen their property values increase by around <span style=\"color:#000;font-family:'Montserrat',sans-serif;font-size:16px;font-style:normal;font-weight:700;line-height:160%;\">35%</span> compared to homes without them.  "
+  },
+  "firstSteps": {
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Sign the Contract"
+     },
+     "text": "<p>Once you’re ready, we finalize the agreement together, making sure every detail is clear and you feel confident moving forward.</p>",
+     "text2": "<p>05</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Pay the Deposit"
+     },
+     "text": "<p>A small deposit officially reserves your spot on our build schedule your project is now in motion.</p>",
+     "text2": "<p>06</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Architectural Design Phase"
+     },
+     "text": "<p>Our designers create detailed plans customized to your property and needs. You’ll review layouts, make adjustments, and approve the final design.</p>",
+     "text2": "<p>07</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Permit Process"
+     },
+     "text": "We handle the entire permitting process: submitting documents, coordinating with city or county officials, and managing every approval step.",
+     "text2": "<p>08</p>"
+    }
+   ],
+   "eyebrow": "<p>Phase 2</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Design &amp; Approval"
+   },
+   "text": "<p>From blueprint to permits turning ideas into reality.</p>"
+  },
+  "aduKinds": {
+   "photo": {
+    "svg": "@icon/a2736314"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Not All ADUs Look Alike!"
+   },
+   "text": "<p>An ADU can be a <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">garage conversion</span>, <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">detached backyard home</span>, or even a cozy basement unit all count as Accessory Dwelling Units.</p>",
+   "text2": "<p>An ADU can be a <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">garage conversion</span>, <span style=\"color: #000; font-family: 'Montserrat',sans-serif; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">detached backyard home</span>, or even a cozy basement unit all count as Accessory Dwelling Units.</p>"
+  },
+  "lastSteps": {
+   "eyebrow": "<p>Phase 3</p>",
+   "title": {
+    "tag": "h3",
+    "html": "Build &amp; Deliver"
+   },
+   "text": "<p>From foundation to finishes your ADU takes shape.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Interior Design"
+     },
+     "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">Our designers work with you on colors, textures and materials, so the finished ADU reflects what you pictured. You will see and approve your selections before anything is ordered.</p>",
+     "text2": "<p>09</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Site Preparation &amp; Construction"
+     },
+     "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">Our crews handle grading, foundation, framing, utilities and finishes, through to final inspection. Your project manager sends updates at every stage, and you have their direct number throughout.</p>",
+     "text2": "<p>10</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Hand-Off"
+     },
+     "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">We complete the finishing touches, walk the unit with you, and hand over the keys. Whether it is for family, guests or rental income, your ADU is move-in ready.<br/><br/></p><p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">Connecting the ADU to sewer, water and power is the stage most likely to add time, because it involves agencies outside the build. We schedule it early and keep you posted on where it stands.</p>",
+     "text2": "<p>11</p>"
+    }
+   ]
+  },
+  "heart": {
+   "photo": {
+    "svg": "@icon/a2736314"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "The Heart Behind Every Build"
+   },
+   "text": "One of the top reasons homeowners build ADUs is to <span style=\"color:#000;font-family:'Montserrat',sans-serif;font-size:16px;font-style:normal;font-weight:700;line-height:160%;\">keep family close</span>, giving aging parents or adult children their own private space without moving away."
+  },
+  "recentProjects": {
+   "eyebrow": "<p>Our Work</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Recently Completed ADUs<br/>Designed for Independent Living"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Recently Completed ADUs Designed for Independent Living"
+   },
+   "text": "<p data-lfile-container=\"58e71bf2-8e9a-43b3-83d4-b17ecf26a33f\" data-pm-slice=\"1 1 []\">A few of the ADUs we have recently built, designed for comfort, accessibility and independence. These are California builds. Our Reno projects are underway now.</p>",
+   "projects": {
+    "cards": [
+     {
+      "href": "/reno/project/490-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+       "alt": "490 SQFT ADU",
+       "width": 1536,
+       "height": 1150,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+       "sizes": "(max-width: 1536px) 100vw, 1536px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+       "alt": "490 SQFT ADU",
+       "width": 1536,
+       "height": 1150,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+       "sizes": "(max-width: 1536px) 100vw, 1536px",
+       "decoding": "async"
+      },
+      "title": "490 SQFT ADU",
+      "location": "Sacramento, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "490"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/model-b1-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+       "alt": "Model B1 ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+       "alt": "Model B1 ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "Model B1 ADU",
+      "location": "Citrus Heights, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/model-b2-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+       "alt": "Model B2 ADU",
+       "width": 1920,
+       "height": 1438,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+       "alt": "Model B2 ADU",
+       "width": 1920,
+       "height": 1438,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "Model B2 ADU",
+      "location": "Sacramento, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "phone": {
+     "initialCount": "3",
+     "page": "1",
+     "perPage": "6",
+     "total": "53",
+     "listId": "projects-mobile-grid-list",
+     "buttonId": "load-more-mg-btn",
+     "button": "Load more",
+     "cards": [
+      {
+       "href": "/reno/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+        "alt": "490 SQFT ADU",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "490",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/reno/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+        "alt": "Model B1 ADU",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": [
+        "750",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+        "alt": "Model B2 ADU",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "750",
+        "2",
+        "1"
+       ]
+      }
+     ],
+     "icons": {
+      "arrow": "@icon/37b39f22",
+      "arrowLabel": "View project",
+      "location": "@icon/c6da0902",
+      "facts": [
+       "@icon/1e72c4fb",
+       "@icon/6d40bc83",
+       "@icon/dbb64322"
+      ]
+     }
+    }
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "0629675",
+    "widget": "e3b7d3b"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "latestCards": {
+   "eyebrow": "<p>RESOURCES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Smart Building Starts Here"
+   },
+   "text": "<p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">Strategies, inspiration and practical guidance for ADUs, remodeling and property investment in Northern Nevada.</p>",
+   "posts": {
+    "posts": [
+     {
+      "href": "/reno/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1024x576.jpg",
+       "alt": "",
+       "width": 1024,
+       "height": 576,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1536x864.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-2048x1152.jpg 2048w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "category": "Guide",
+      "title": "Tiny Homes vs. ADUs vs. Prefab Homes What’s the Difference?",
+      "date": "October 21, 2026"
+     },
+     {
+      "href": "/reno/best-sacramento-neighborhoods-for-building-an-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw.png",
+       "alt": "",
+       "width": 800,
+       "height": 500,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw-300x188.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw-768x480.png 768w",
+       "sizes": "(max-width: 800px) 100vw, 800px",
+       "decoding": "async"
+      },
+      "category": "Uncategorized",
+      "title": "Best Sacramento Neighborhoods for Building an ADU",
+      "date": "October 21, 2026"
+     },
+     {
+      "href": "/reno/how-to-choose-the-right-adu-builder/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-1024x683.png",
+       "alt": "ADU Builder",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1.png 1536w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "category": "Uncategorized",
+      "title": "How to Choose the Right ADU Builder in Sacramento: A Homeowner’s Guide",
+      "date": "October 21, 2026"
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/5ae78d71",
+     "date": "@icon/95ba4333"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "How long does IMKAT take to build an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-1bba412 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1bba412\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"0e2b8300-8a93-49b1-8a12-62ff60baffaa\" data-pm-slice=\"1 1 []\">Most projects run roughly 6 to 9 months from contract to keys, depending on permit timing and scope. Design and permitting typically take the first 2 to 4 months; construction follows. Because design, engineering and permitting are all in-house, we are not waiting on third parties to hand work between each other.</p> </div>"
+    },
+    {
+     "question": "Is there a deposit to get started?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-842fd34 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"842fd34\" data-widget_type=\"text-editor.default\"> <p>Yes. We require a $1,000 initial deposit to begin design, feasibility review, and move your project into our active pipeline.</p> </div>"
+    },
+    {
+     "question": "What happens after permits are approved?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-5d46202 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"5d46202\" data-widget_type=\"text-editor.default\"> Once permits are approved, construction begins and your project moves through a structured build schedule with regular updates. </div>"
+    },
+    {
+     "question": "Will I have a dedicated point of contact?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-2d61a94 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2d61a94\" data-widget_type=\"text-editor.default\"> <p>Yes. You will have a dedicated team supporting you throughout the entire process, including your consultant, interior designer, pre construction project manager, and construction manager. In addition, our Directors of Sales and Construction remain involved to ensure alignment, quality, and clear communication from start to finish.</p> </div>"
+    },
+    {
+     "question": "Can timelines change once the project starts?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-3334347 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3334347\" data-widget_type=\"text-editor.default\"> <p>While every effort is made to stay on schedule, there are occasional outliers. Timelines can be affected by city approvals, inspections, or unforeseen site conditions, and some projects may be more complex than others. If adjustments are needed, our team communicates proactively so you are always informed.</p> </div>"
+    },
+    {
+     "question": "What happens if I want to make changes during the process?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-08e176e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"08e176e\" data-widget_type=\"text-editor.default\"> If you decide to adjust material selections or design elements, any changes from the original contract will require a formal change order. Depending on the scope, changes may affect the overall cost and project timeline. All change orders are reviewed and approved with you before any work begins, ensuring full clarity and control over cost and scope. </div>"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,750 @@
+{
+ "path": "/adu-projects/",
+ "root": {
+  "id": "1301",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-1301"
+ },
+ "order": [
+  "photoHero",
+  "allProjects",
+  "reviewsWall",
+  "buildBanner",
+  "faq"
+ ],
+ "ids": {
+  "ac808d6": "e92327c",
+  "3289684": "f2e084e",
+  "f7a6ccd": "84f6673",
+  "b34f8ee": "2ec3b4b",
+  "75b2a66": "bb8e322",
+  "8870ea9": "9c3d541",
+  "658d873": "87f20dd",
+  "48d5ed4": "79429f1",
+  "852ab35": "3f8f803",
+  "dc9a262": "2620650",
+  "e6ce0b7": "9fb6c90",
+  "5b6a0ec": "27db533",
+  "d45848d": "2c3a358",
+  "fda14ae": "86adde2"
+ },
+ "sections": {
+  "photoHero": {
+   "text2": "<p>Completed Projects</p>",
+   "title2": {
+    "tag": "h1",
+    "html": "Our Completed ADU <br/> Projects in Sacramento"
+   },
+   "text3": "<p>Explore real ADU projects built by our team — from cozy backyard rentals to two-story duplexes. Every home is designed with precision, functionality, and long-term value in mind.</p>",
+   "button2": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   },
+   "button3": {
+    "href": "/adu-models/",
+    "icon": "@icon/9239e07b",
+    "label": "View Models"
+   }
+  },
+  "allProjects": {
+   "projects": {
+    "filters": [
+     {
+      "value": "",
+      "label": "All Projects"
+     },
+     {
+      "value": "1",
+      "label": "01 Bedroom"
+     },
+     {
+      "value": "2",
+      "label": "02 Bedroom"
+     },
+     {
+      "value": "3",
+      "label": "03 Bedroom"
+     },
+     {
+      "value": "4",
+      "label": "04 Bedroom"
+     }
+    ],
+    "cards": [
+     {
+      "href": "/project/spanish-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Spanish ADU",
+      "location": "Sacramento CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "684"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ],
+      "id": "31523",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/davis-adu-project/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Davis ADU",
+      "location": "Davis CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ],
+      "id": "31498",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/749-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "749 SQFT ADU",
+      "location": "Pleasant Hill CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "749"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ],
+      "id": "31477",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/auburn-adu-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png",
+       "alt": "",
+       "width": 1535,
+       "height": 1024,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png",
+       "alt": "",
+       "width": 1535,
+       "height": 1024,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Auburn ADU",
+      "location": "Citrus Heights",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "700"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ],
+      "id": "31458",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/736-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+       "alt": "",
+       "width": 1299,
+       "height": 866,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+       "alt": "",
+       "width": 1299,
+       "height": 866,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "736 SQFT ADU",
+      "location": "Rocklin",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "736"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ],
+      "id": "29914",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/larch-adu-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+       "alt": "",
+       "width": 1374,
+       "height": 916,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+       "alt": "",
+       "width": 1374,
+       "height": 916,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Larch ADU",
+      "location": "Sacramento CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "795"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ],
+      "id": "29574",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/attached-adu-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+       "alt": "",
+       "width": 800,
+       "height": 600,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+       "alt": "",
+       "width": 800,
+       "height": 600,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Attached ADU",
+      "location": "Elk Grove",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "600"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ],
+      "id": "28600",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/burnett-duplex-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+       "alt": "",
+       "width": 1000,
+       "height": 562,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+       "alt": "",
+       "width": 1000,
+       "height": 562,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Burnett Duplex ADU",
+      "location": "Sacramento",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "1,150"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ],
+      "id": "28173",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/orchard-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Orchard ADU",
+      "location": "Alamo",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "500"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ],
+      "id": "28152",
+      "bedrooms": "2"
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "small": [
+     {
+      "href": "/project/attached-adu-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+       "alt": "",
+       "width": 300,
+       "height": 225,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Attached ADU",
+      "location": "Elk Grove",
+      "facts": [
+       "600",
+       "1",
+       "1"
+      ],
+      "id": "31523",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/736-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+       "alt": "",
+       "width": 300,
+       "height": 200,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "736 SQFT ADU",
+      "location": "Rocklin",
+      "facts": [
+       "736",
+       "1",
+       "1"
+      ],
+      "id": "31498",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/burnett-duplex-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+       "alt": "",
+       "width": 300,
+       "height": 169,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Burnett Duplex ADU",
+      "location": "Sacramento",
+      "facts": [
+       "1,150",
+       "2",
+       "2"
+      ],
+      "id": "31477",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/orchard-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg",
+       "alt": "",
+       "width": 300,
+       "height": 200,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg 1200w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Orchard ADU",
+      "location": "Alamo",
+      "facts": [
+       "500",
+       "1",
+       "1"
+      ],
+      "id": "31458",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/943-sqft-spanish-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg",
+       "alt": "",
+       "width": 300,
+       "height": 157,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "943 SQFT Spanish ADU",
+      "location": "Elk Grove",
+      "facts": [
+       "943",
+       "2",
+       "2"
+      ],
+      "id": "29914",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/auburn-adu-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png",
+       "alt": "",
+       "width": 300,
+       "height": 200,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Auburn ADU",
+      "location": "Citrus Heights",
+      "facts": [
+       "700",
+       "1",
+       "1"
+      ],
+      "id": "29574",
+      "bedrooms": "1"
+     },
+     {
+      "href": "/project/ascolano-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-300x200.jpg",
+       "alt": "",
+       "width": 300,
+       "height": 200,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg 1536w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Ascolano ADU",
+      "location": "Fair Oaks",
+      "facts": [
+       "952",
+       "2",
+       "2"
+      ],
+      "id": "28600",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/duplex-adu-6/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060717/F02A8530-300x200.jpg",
+       "alt": "",
+       "width": 300,
+       "height": 200,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060717/F02A8530-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060717/F02A8530-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060717/F02A8530-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060717/F02A8530-1536x1024.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060717/F02A8530-2048x1366.jpg 2048w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Duplex ADU",
+      "location": "Sacramento CA",
+      "facts": [
+       "1200",
+       "2",
+       "2"
+      ],
+      "id": "28173",
+      "bedrooms": "2"
+     },
+     {
+      "href": "/project/l-shaped-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1-300x200.jpg",
+       "alt": "White farmhouse style ADU",
+       "width": 300,
+       "height": 200,
+       "className": "attachment-medium size-medium wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1-1536x1024.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1-2048x1366.jpg 2048w",
+       "sizes": "(max-width: 300px) 100vw, 300px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "L-Shaped ADU",
+      "location": "Orangevale CA",
+      "facts": [
+       "740",
+       "2",
+       "2"
+      ],
+      "id": "28152",
+      "bedrooms": "2"
+     }
+    ],
+    "smallIcons": {
+     "arrow": "@icon/37b39f22",
+     "arrowLabel": "View project",
+     "location": "@icon/c6da0902",
+     "facts": [
+      "@icon/1e72c4fb",
+      "@icon/6d40bc83",
+      "@icon/dbb64322"
+     ]
+    },
+    "script": "\n        jQuery(function ($) {\n\n            const $wrapper       = $('#projects-wrapper');\n            const $wrapperMobile = $('#projects-wrapper-mobile');\n            const $sentinel      = $('#projects-sentinel');\n            const $loader        = $('#projects-loader');\n            const $endMsg        = $('#projects-end-msg');\n            const $loadMoreBtn   = $('#projects-load-more-mobile-btn');\n            const $loadMoreWrap  = $('#projects-load-more-mobile-wrap');\n\n            let currentPage    = 1;\n            let totalPages     = 7;\n            let isLoading      = false;\n            let activeBedroom  = '';\n\n            const ajaxUrl = 'https://imkatconstruction.com/wp-admin/admin-ajax.php';\n            const MOBILE_BREAKPOINT = 767;\n\n            function isMobile() {\n                return $(window).width() <= MOBILE_BREAKPOINT;\n            }\n\n            function stopObserver() {\n                try { observer.unobserve($sentinel[0]); } catch (e) {}\n            }\n\n            function updateLoadMoreVisibility() {\n    if (currentPage >= totalPages || 57 < 5) {\n        $loadMoreWrap.hide();\n        $endMsg.show();\n    } else {\n        $loadMoreWrap.show();\n        $endMsg.hide();\n    }\n}\n\n            // ── Core AJAX Function ──────────────────────────────────────\n            function loadProjects(page, mode) {\n                if (isLoading) return;\n                isLoading = true;\n                $loader.show();\n\n                if (mode === 'replace') {\n                    $wrapper.html('');\n                    $wrapperMobile.html('');\n                    $endMsg.hide();\n                    stopObserver();\n                }\n\n                $.ajax({\n                    url: ajaxUrl,\n                    type: 'POST',\n                    data: {\n                        action: 'load_more_projects',\n                        page: page,\n                        bedroom: activeBedroom,\n                    },\n                    success: function (response) {\n                        if (!response.success) return;\n\n                        totalPages  = response.data.total_pages;\n                        currentPage = page;\n\n                        // response.data.html_desktop and response.data.html_mobile\n                        // must be returned separately by the AJAX handler\n                        const htmlDesktop = response.data.html_desktop || '';\n                        const htmlMobile  = response.data.html_mobile  || '';\n\n                        if (mode === 'replace') {\n                            $wrapper.html(htmlDesktop || '<p class=\"no-found\">No projects found.</p>');\n                            $wrapperMobile.html(htmlMobile || '<p class=\"no-found\">No projects found.</p>');\n                        } else {\n                            if (htmlDesktop) $wrapper.append(htmlDesktop);\n                            if (htmlMobile)  $wrapperMobile.append(htmlMobile);\n                        }\n\n                        updateLoadMoreVisibility();\n\n                        if (currentPage < totalPages && !isMobile()) {\n                            observer.observe($sentinel[0]);\n                        } else {\n                            stopObserver();\n                        }\n                    },\n                    error: function (xhr, status, error) {\n                        console.error('Projects AJAX error:', error);\n                    },\n                    complete: function () {\n                        isLoading = false;\n                        $loader.hide();\n                    },\n                });\n            }\n\n            // ── Filter Tab Clicks ────────────────────────────────────────\n            $(document).on('click', '.filter-btn', function () {\n                const $btn = $(this);\n                if ($btn.hasClass('active')) return;\n\n                $('.filter-btn').removeClass('active');\n                $btn.addClass('active');\n\n                activeBedroom = $btn.data('bedroom').toString();\n                currentPage = 0;\n                totalPages = 1;\n\n                loadProjects(1, 'replace');\n            });\n\n            // ── Mobile Load More button click ───────────────────────────\n            $loadMoreBtn.on('click', function () {\n                if (currentPage < totalPages) {\n                    loadProjects(currentPage + 1, 'append');\n                }\n            });\n\n            // ── Desktop infinite scroll ──────────────────────────────────\n            const observer = new IntersectionObserver(function (entries) {\n                $.each(entries, function (i, entry) {\n                    if (entry.isIntersecting && !isLoading && currentPage < totalPages && !isMobile()) {\n                        loadProjects(currentPage + 1, 'append');\n                    }\n                });\n            }, { root: null, rootMargin: '0px', threshold: 0.1 });\n\n            if (!isMobile()) {\n                observer.observe($sentinel[0]);\n            }\n\n            updateLoadMoreVisibility();\n\n            $(window).on('resize.projects orientationchange.projects', function () {\n                if (isMobile()) {\n                    stopObserver();\n                } else if (currentPage < totalPages) {\n                    observer.observe($sentinel[0]);\n                }\n            });\n\n        });\n    "
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-4e4acd5 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"4e4acd5\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-c5b88a8 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"c5b88a8\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-25013d2 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"25013d2\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-26df5d5 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"26df5d5\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-5d250ae elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"5d250ae\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-64ef92f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"64ef92f\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-708d8bb elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"708d8bb\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-45463e2 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"45463e2\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f11682b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f11682b\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

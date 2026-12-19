@@ -1,0 +1,600 @@
+{
+ "path": "/reno/adu-projects/",
+ "like": "/adu-projects/",
+ "order": [
+  "photoHero",
+  "allProjects",
+  "liveReviews",
+  "buildBanner",
+  "faq"
+ ],
+ "sections": {
+  "photoHero": {
+   "title2": {
+    "html": "Our Completed ADU <br/> Projects in Reno, Nevada"
+   },
+   "text3": "Explore real ADU projects built by our team, from cozy backyard rentals to two-story duplexes. Every home is designed with precision, functionality, and long-term value in mind.",
+   "button3": {
+    "href": "/reno/adu-models/"
+   }
+  },
+  "allProjects": {
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       },
+       "id": "8716"
+      },
+      "1": {
+       "href": "/reno/project/ottoman-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Ottoman ADU",
+       "location": "Orangevale, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "770"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       },
+       "id": "8756",
+       "bedrooms": "2"
+      },
+      "2": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "460"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       },
+       "id": "8754",
+       "bedrooms": "1"
+      },
+      "3": {
+       "href": "/reno/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "450"
+         }
+        }
+       },
+       "id": "8758"
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       },
+       "id": "8753",
+       "bedrooms": "3"
+      },
+      "5": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       },
+       "id": "8740",
+       "bedrooms": "2"
+      },
+      "6": {
+       "href": "/reno/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       },
+       "id": "8739"
+      },
+      "7": {
+       "href": "/reno/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "490"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       },
+       "id": "8738",
+       "bedrooms": "1"
+      },
+      "8": {
+       "href": "/reno/project/falcon-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1.webp",
+        "alt": "Falcon ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1.webp",
+        "alt": "Falcon ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Falcon ADU",
+       "location": "Fair Oaks, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "650"
+         }
+        }
+       },
+       "id": "8757",
+       "bedrooms": "1"
+      }
+     }
+    },
+    "small": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+        "alt": "Model A3 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "594",
+        "1",
+        "1"
+       ],
+       "id": "8716"
+      },
+      "1": {
+       "href": "/reno/project/ottoman-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-300x200.webp",
+        "alt": "Ottoman ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Ottoman ADU",
+       "location": "Orangevale, CA",
+       "facts": [
+        "770",
+        "2",
+        "1"
+       ],
+       "id": "8756",
+       "bedrooms": "2"
+      },
+      "2": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg",
+        "alt": "Attached ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-2048x1150.jpg 2048w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w",
+        "loading": null
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": [
+        "460",
+        "1",
+        "1"
+       ],
+       "id": "8754",
+       "bedrooms": "1"
+      },
+      "3": {
+       "href": "/reno/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp",
+        "alt": "Office ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": [
+        "450",
+        "1",
+        "1"
+       ],
+       "id": "8758"
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+        "alt": "C1 Model ADU",
+        "height": 169,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": [
+        "1,195",
+        "3",
+        "2"
+       ],
+       "id": "8753",
+       "bedrooms": "3"
+      },
+      "5": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+        "alt": "Model B2 ADU",
+        "height": 225,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "750",
+        "2",
+        "1"
+       ],
+       "id": "8740",
+       "bedrooms": "2"
+      },
+      "6": {
+       "href": "/reno/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+        "alt": "Model B1 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": [
+        "750",
+        "2",
+        "2"
+       ],
+       "id": "8739"
+      },
+      "7": {
+       "href": "/reno/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+        "alt": "490 SQFT ADU",
+        "height": 225,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w",
+        "loading": null
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "490",
+        "1",
+        "1"
+       ],
+       "id": "8738",
+       "bedrooms": "1"
+      },
+      "8": {
+       "href": "/reno/project/falcon-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-300x200.webp",
+        "alt": "Falcon ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075132/DSC9790-1-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Falcon ADU",
+       "location": "Fair Oaks, CA",
+       "facts": [
+        "650",
+        "1",
+        "1"
+       ],
+       "id": "8757",
+       "bedrooms": "1"
+      }
+     }
+    },
+    "script": "\n        jQuery(function ($) {\n\n            const $wrapper       = $('#projects-wrapper');\n            const $wrapperMobile = $('#projects-wrapper-mobile');\n            const $sentinel      = $('#projects-sentinel');\n            const $loader        = $('#projects-loader');\n            const $endMsg        = $('#projects-end-msg');\n            const $loadMoreBtn   = $('#projects-load-more-mobile-btn');\n            const $loadMoreWrap  = $('#projects-load-more-mobile-wrap');\n\n            let currentPage    = 1;\n            let totalPages     = 6;\n            let isLoading      = false;\n            let activeBedroom  = '';\n\n            const ajaxUrl = 'https://imkatconstruction.com/reno/wp-admin/admin-ajax.php';\n            const MOBILE_BREAKPOINT = 767;\n\n            function isMobile() {\n                return $(window).width() <= MOBILE_BREAKPOINT;\n            }\n\n            function stopObserver() {\n                try { observer.unobserve($sentinel[0]); } catch (e) {}\n            }\n\n            function updateLoadMoreVisibility() {\n    if (currentPage >= totalPages || 53 < 5) {\n        $loadMoreWrap.hide();\n        $endMsg.show();\n    } else {\n        $loadMoreWrap.show();\n        $endMsg.hide();\n    }\n}\n\n            // ── Core AJAX Function ──────────────────────────────────────\n            function loadProjects(page, mode) {\n                if (isLoading) return;\n                isLoading = true;\n                $loader.show();\n\n                if (mode === 'replace') {\n                    $wrapper.html('');\n                    $wrapperMobile.html('');\n                    $endMsg.hide();\n                    stopObserver();\n                }\n\n                $.ajax({\n                    url: ajaxUrl,\n                    type: 'POST',\n                    data: {\n                        action: 'load_more_projects',\n                        page: page,\n                        bedroom: activeBedroom,\n                    },\n                    success: function (response) {\n                        if (!response.success) return;\n\n                        totalPages  = response.data.total_pages;\n                        currentPage = page;\n\n                        // response.data.html_desktop and response.data.html_mobile\n                        // must be returned separately by the AJAX handler\n                        const htmlDesktop = response.data.html_desktop || '';\n                        const htmlMobile  = response.data.html_mobile  || '';\n\n                        if (mode === 'replace') {\n                            $wrapper.html(htmlDesktop || '<p class=\"no-found\">No projects found.</p>');\n                            $wrapperMobile.html(htmlMobile || '<p class=\"no-found\">No projects found.</p>');\n                        } else {\n                            if (htmlDesktop) $wrapper.append(htmlDesktop);\n                            if (htmlMobile)  $wrapperMobile.append(htmlMobile);\n                        }\n\n                        updateLoadMoreVisibility();\n\n                        if (currentPage < totalPages && !isMobile()) {\n                            observer.observe($sentinel[0]);\n                        } else {\n                            stopObserver();\n                        }\n                    },\n                    error: function (xhr, status, error) {\n                        console.error('Projects AJAX error:', error);\n                    },\n                    complete: function () {\n                        isLoading = false;\n                        $loader.hide();\n                    },\n                });\n            }\n\n            // ── Filter Tab Clicks ────────────────────────────────────────\n            $(document).on('click', '.filter-btn', function () {\n                const $btn = $(this);\n                if ($btn.hasClass('active')) return;\n\n                $('.filter-btn').removeClass('active');\n                $btn.addClass('active');\n\n                activeBedroom = $btn.data('bedroom').toString();\n                currentPage = 0;\n                totalPages = 1;\n\n                loadProjects(1, 'replace');\n            });\n\n            // ── Mobile Load More button click ───────────────────────────\n            $loadMoreBtn.on('click', function () {\n                if (currentPage < totalPages) {\n                    loadProjects(currentPage + 1, 'append');\n                }\n            });\n\n            // ── Desktop infinite scroll ──────────────────────────────────\n            const observer = new IntersectionObserver(function (entries) {\n                $.each(entries, function (i, entry) {\n                    if (entry.isIntersecting && !isLoading && currentPage < totalPages && !isMobile()) {\n                        loadProjects(currentPage + 1, 'append');\n                    }\n                });\n            }, { root: null, rootMargin: '0px', threshold: 0.1 });\n\n            if (!isMobile()) {\n                observer.observe($sentinel[0]);\n            }\n\n            updateLoadMoreVisibility();\n\n            $(window).on('resize.projects orientationchange.projects', function () {\n                if (isMobile()) {\n                    stopObserver();\n                } else if (currentPage < totalPages) {\n                    observer.observe($sentinel[0]);\n                }\n            });\n\n        });\n    "
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "519785f",
+    "widget": "a9c4ccd"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value, and that satisfy Reno’s compatibility standards.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value, and that satisfy Reno’s compatibility standards.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-53114a3 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"53114a3\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">ADUs offer several advantages:</p> <ul> <li><strong>Affordable housing</strong>: a way to add a home without buying land or new infrastructure.</li> <li><strong>Additional income</strong>: rent the ADU long-term or short-term. Nevada has no state income tax, so rental income is taxed federally only.</li> <li><strong>Family flexibility</strong>: extended family can live close while everyone keeps their privacy.</li> <li><strong>Efficient use of space</strong>: turns underused backyard into permitted, finished square footage.</li> </ul> </div>"
+     },
+     "1": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-c96124b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"c96124b\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU can share utilities with the main house or have its own meters, depending on your design and existing service. In Reno, water is coordinated through Truckee Meadows Water Authority and power through NV Energy, and the ADU requires a sewer connection. Our consultants also assess your electrical panel to see whether it can support the ADU or needs upgrading.</p> Budget for the sewer connection fee specifically. It typically runs between $8,744 and $13,235 depending on the ADU’s size, whether it is attached or detached, and your existing sewer fixtures. </div>"
+     },
+     "2": {
+      "question": "How much does it cost to build an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-abd8e25 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"abd8e25\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Costs depend on size, site conditions and finishes. Garage conversions are usually the least expensive; detached ADUs the most. View our models and speak with an ADU specialist for pricing on your property.</p> Our pricing does not include city permit and impact fees, which vary by property. See the next answer for what those typically are in Reno. </div>"
+     },
+     "3": {
+      "question": "What permits are required for an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-e24a646 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"e24a646\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"> <div class=\"card-expand\" id=\"expand-9e6ad04\"> <div class=\"card-body\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU requires a building permit from the City of Reno, submitted through the city’s online portal. The Building &amp; Safety Division reviews it as a One- or Two-Family Dwelling under the adopted International Residential Code, depending on whether it is detached or attached, alongside planning, utility and sewer review. We prepare and submit the full package and manage every approval.</p> Typical city fees, beyond building permit fees based on valuation: <table><colgroup> <col/> <col/></colgroup> <tbody> <tr> <th colspan=\"1\" rowspan=\"1\">Fee</th> <th colspan=\"1\" rowspan=\"1\">Amount</th> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Regional Road Impact Fee</td> <td colspan=\"1\" rowspan=\"1\">~$3,700</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Park Fee</td> <td colspan=\"1\" rowspan=\"1\">~$800 to $1,000</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Police Impact Fee</td> <td colspan=\"1\" rowspan=\"1\">$100 to $140</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Sewer Connection Fee</td> <td colspan=\"1\" rowspan=\"1\">$8,744 to $13,235</td> </tr> </tbody> </table> Fees are set by the city and subject to change; they are verified at the time of permit. </div> </div> </div> </div>"
+     },
+     "4": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-add1abe elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"add1abe\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Yes. Reno permits both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed while the ordinance was being drafted but was removed from the final version; the council indicated it would address short-term rentals separately for all structures. Because that rule may still change, confirm current requirements before building a plan around nightly rentals.</p> </div>"
+     },
+     "5": {
+      "question": "What are the size limits for an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-757e72b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"757e72b\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">There is no single citywide number. The maximum depends on your zoning district, and the ADU must remain subordinate to the main house:</p> <ul> <li><strong>Size cap</strong>: set by your zoning district. In SF-3, for example, 1,600 sq. ft. or 50% of the principal structure, whichever is less.</li> <li><strong>Height</strong>: cannot exceed the height of your existing home.</li> <li><strong>Lot</strong>: minimum 5,000 sq. ft.</li> <li><strong>Number</strong>: one ADU per lot.</li> <li><strong>Setbacks</strong>: the same as the principal structure.</li> <li><strong>Design</strong>: a detached ADU must be architecturally compatible with the main house, with matching or similar exterior materials, comparable trim and window detailing, and a roof pitch within the range of the existing building.</li> </ul> </div>"
+     },
+     "6": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-348efad elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"348efad\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">No. In Reno an ADU cannot be sold separately from the primary residence. It stays part of the property, adding value and income rather than being a standalone asset.</p> </div>"
+     },
+     "7": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-6a774f3 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"6a774f3\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Adding an ADU increases your property’s assessed value, so your tax bill will rise. Nevada’s system works differently from California’s: under NRS 361.4722 the annual increase in a tax bill is capped at 3% for an owner-occupied primary residence and up to 8% for property that is not owner-occupied, though new construction does not receive a cap in its first fiscal year.</p> </div>"
+     },
+     "8": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-a4317a6 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"a4317a6\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/reno/adu-finance/\">Learn More Here</a></p> </div>"
+     }
+    }
+   }
+  },
+  "reviewsWall": null
+ }
+}

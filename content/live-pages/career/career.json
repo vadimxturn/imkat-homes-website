@@ -1,0 +1,174 @@
+{
+ "path": "/career/",
+ "root": {
+  "id": "4418",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-4418"
+ },
+ "order": [
+  "simpleHero",
+  "openings",
+  "photoBanner",
+  "reviewsWall",
+  "buildBanner"
+ ],
+ "ids": {
+  "ac808d6": "360bc3d",
+  "3289684": "672fe5f",
+  "f7a6ccd": "ca771b3",
+  "b34f8ee": "22a0051",
+  "75b2a66": "bf6700a",
+  "8870ea9": "63c573f",
+  "658d873": "0fa0e7a",
+  "48d5ed4": "5ab3266",
+  "852ab35": "5a87a41",
+  "dc9a262": "14fae22",
+  "e6ce0b7": "c325d11",
+  "5b6a0ec": "197d099",
+  "d45848d": "983d9e8",
+  "fda14ae": "77a9f9e",
+  "9f98a77": "74fdee3",
+  "946e631": "527cc7d",
+  "6573227": "719634a",
+  "9ec232c": "64cf9c0",
+  "ad838c1": "9e59186",
+  "858a2e3": "174162a",
+  "650a736": "f3a462f",
+  "0431350": "a4098a8",
+  "0b6cd58": "453ab42",
+  "2ca8a39": "f11fee3"
+ },
+ "sections": {
+  "simpleHero": {
+   "eyebrow": "<p>Join Our Team</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Careers at IMKAT Homes"
+   },
+   "text": "<p>We’re not just building ADUs — we’re building sustainable communities.  Join a passionate team shaping modern housing solutions for families and homeowners across the United States.</p>",
+   "button": {
+    "href": "#open-positions",
+    "icon": "@icon/f950692f",
+    "label": "View Open Positions"
+   },
+   "button2": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjYzMjMiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/a83f8dda",
+    "label": "Send Your Resume"
+   }
+  },
+  "openings": {
+   "eyebrow": "<p>Open Positions at IMKAT</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Current Openings at IMKAT Homes"
+   },
+   "text": "<p>Explore our latest job opportunities in design, engineering, project management, and construction. Join a team committed to innovation, quality, and making housing more accessible in California.</p>",
+   "note": {
+    "text": "No job openings available at the moment."
+   }
+  },
+  "photoBanner": {
+   "eyebrow": "<p>Always Hiring Great Talent</p>",
+   "title": {
+    "tag": "h2",
+    "html": "No Open Roles? No Problem."
+   },
+   "text": "<p>We’re always looking for driven, skilled, and passionate individuals who share our vision of building better homes across California.  If you don’t see a position that fits right now, we still want to hear from you.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/f7db5e08",
+      "html": "Be the first to know about new roles"
+     },
+     {
+      "icon": "@icon/f7db5e08",
+      "html": "Work with an experienced and supportive team"
+     },
+     {
+      "icon": "@icon/f7db5e08",
+      "html": "Grow your career with a trusted ADU builder"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjYzMjMiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0df179bf",
+    "label": "Send Your Resume"
+   },
+   "text2": "<p>Email us at<br/><a href=\"mailto:vitalyk@imkatconstruction.com\" style=\"color: var(--foundation-shades-white, #fff); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%; text-decoration: none;\"><br/>vitalyk@imkatconstruction.com<br/></a><br/>with your resume and the type of role you’re interested in.</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062308/image-20.png",
+     "alt": "Careers IMKAT",
+     "width": 468,
+     "height": 621,
+     "className": "attachment-full size-full wp-image-3904",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062308/image-20.png 468w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062308/image-20-226x300.png 226w",
+     "sizes": "(max-width: 468px) 100vw, 468px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  }
+ }
+}

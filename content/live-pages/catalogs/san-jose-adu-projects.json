@@ -1,0 +1,682 @@
+{
+ "path": "/san-jose/adu-projects/",
+ "like": "/adu-projects/",
+ "order": [
+  "photoHero",
+  "allProjects",
+  "liveReviews",
+  "buildBanner",
+  "liveFaq"
+ ],
+ "sections": {
+  "photoHero": {
+   "title2": {
+    "html": "Our Completed ADU Portfolio<br/> for San Jose Homeowners"
+   },
+   "text3": "<p>Explore real backyard ADUs built by our team, from compact one-bedroom rentals to two-story multi-unit duplexes. Every structure is built for durability, smart space planning, and lasting property value across Northern California and the South Bay.</p>",
+   "button3": {
+    "href": "/san-jose/adu-models/"
+   }
+  },
+  "allProjects": {
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       },
+       "id": "8716"
+      },
+      "1": {
+       "href": "/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "450"
+         }
+        }
+       },
+       "id": "8758"
+      },
+      "2": {
+       "href": "/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         }
+        }
+       },
+       "id": "8753",
+       "bedrooms": "3"
+      },
+      "3": {
+       "href": "/project/duplex-adu-3/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1.webp",
+        "alt": "Duplex ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1.webp",
+        "alt": "Duplex ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Duplex ADU",
+       "location": "Sacramento CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1194"
+         },
+         "1": {
+          "text": "4 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       },
+       "id": "8762",
+       "bedrooms": "4"
+      },
+      "4": {
+       "href": "/project/studio-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1.webp",
+        "alt": "Studio ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1.webp",
+        "alt": "Studio ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Studio ADU",
+       "location": "Rocklin, CA",
+       "facts": [
+        {
+         "kind": "project-area",
+         "text": "344"
+        },
+        {
+         "kind": "bathroom",
+         "text": "1 Bathroom"
+        }
+       ],
+       "id": "8760",
+       "bedrooms": "0"
+      },
+      "5": {
+       "href": "/project/624-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1.webp",
+        "alt": "624 SQFT ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1.webp",
+        "alt": "624 SQFT ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "624 SQFT ADU",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "624"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       },
+       "id": "8759",
+       "bedrooms": "2"
+      },
+      "6": {
+       "href": "/project/997-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1.webp",
+        "alt": "997 SQFT ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1.webp",
+        "alt": "997 SQFT ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "997 SQFT ADU",
+       "location": "Sacramento",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "997"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       },
+       "id": "8761"
+      },
+      "7": {
+       "href": "/project/393-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560.webp",
+        "alt": "393 SQFT ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560.webp",
+        "alt": "393 SQFT ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "393 SQFT ADU",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "393"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       },
+       "id": "8763",
+       "bedrooms": "1"
+      },
+      "8": {
+       "href": "/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "490"
+         }
+        }
+       },
+       "id": "8738",
+       "bedrooms": "1"
+      }
+     }
+    },
+    "small": {
+     "$items": {
+      "0": {
+       "href": "/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+        "alt": "Model A3 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "594",
+        "1",
+        "1"
+       ],
+       "id": "8716"
+      },
+      "1": {
+       "href": "/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp",
+        "alt": "Office ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": [
+        "450",
+        "1",
+        "1"
+       ],
+       "id": "8758"
+      },
+      "2": {
+       "href": "/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+        "alt": "C1 Model ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": [
+        "1,195",
+        "3",
+        "2"
+       ],
+       "id": "8753",
+       "bedrooms": "3"
+      },
+      "3": {
+       "href": "/project/duplex-adu-3/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-300x225.webp",
+        "alt": "Duplex ADU",
+        "height": 225,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075346/DJI_0539-1-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Duplex ADU",
+       "location": "Sacramento CA",
+       "facts": [
+        "1194",
+        "4",
+        "2"
+       ],
+       "id": "8762",
+       "bedrooms": "4"
+      },
+      "4": {
+       "href": "/project/studio-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-300x225.webp",
+        "alt": "Studio ADU",
+        "height": 225,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075106/DJI_0926-min-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "Studio ADU",
+       "location": "Rocklin, CA",
+       "facts": [
+        "344",
+        "1"
+       ],
+       "id": "8760",
+       "bedrooms": "0",
+       "icons": {
+        "facts": [
+         "@icon/1e72c4fb",
+         "@icon/dbb64322"
+        ]
+       }
+      },
+      "5": {
+       "href": "/project/624-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-300x200.webp",
+        "alt": "624 SQFT ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075115/DSC5801-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "624 SQFT ADU",
+       "location": "Sacramento CA",
+       "facts": [
+        "624",
+        "2",
+        "1"
+       ],
+       "id": "8759",
+       "bedrooms": "2"
+      },
+      "6": {
+       "href": "/project/997-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-300x200.webp",
+        "alt": "997 SQFT ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075056/DSC5739-scaled-1.webp 1920w",
+        "loading": null
+       },
+       "title": "997 SQFT ADU",
+       "location": "Sacramento",
+       "facts": [
+        "997",
+        "2",
+        "2"
+       ],
+       "id": "8761"
+      },
+      "7": {
+       "href": "/project/393-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-300x200.webp",
+        "alt": "393 SQFT ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075045/DSC0560.webp 1920w",
+        "loading": null
+       },
+       "title": "393 SQFT ADU",
+       "location": "Sacramento",
+       "facts": [
+        "393",
+        "1",
+        "1"
+       ],
+       "id": "8763",
+       "bedrooms": "1"
+      },
+      "8": {
+       "href": "/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+        "alt": "490 SQFT ADU",
+        "height": 225,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w",
+        "loading": null
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "490",
+        "1",
+        "1"
+       ],
+       "id": "8738",
+       "bedrooms": "1"
+      }
+     }
+    },
+    "script": "\n        jQuery(function ($) {\n\n            const $wrapper       = $('#projects-wrapper');\n            const $wrapperMobile = $('#projects-wrapper-mobile');\n            const $sentinel      = $('#projects-sentinel');\n            const $loader        = $('#projects-loader');\n            const $endMsg        = $('#projects-end-msg');\n            const $loadMoreBtn   = $('#projects-load-more-mobile-btn');\n            const $loadMoreWrap  = $('#projects-load-more-mobile-wrap');\n\n            let currentPage    = 1;\n            let totalPages     = 6;\n            let isLoading      = false;\n            let activeBedroom  = '';\n\n            const ajaxUrl = 'https://imkatconstruction.com/san-jose/wp-admin/admin-ajax.php';\n            const MOBILE_BREAKPOINT = 767;\n\n            function isMobile() {\n                return $(window).width() <= MOBILE_BREAKPOINT;\n            }\n\n            function stopObserver() {\n                try { observer.unobserve($sentinel[0]); } catch (e) {}\n            }\n\n            function updateLoadMoreVisibility() {\n    if (currentPage >= totalPages || 53 < 5) {\n        $loadMoreWrap.hide();\n        $endMsg.show();\n    } else {\n        $loadMoreWrap.show();\n        $endMsg.hide();\n    }\n}\n\n            // ── Core AJAX Function ──────────────────────────────────────\n            function loadProjects(page, mode) {\n                if (isLoading) return;\n                isLoading = true;\n                $loader.show();\n\n                if (mode === 'replace') {\n                    $wrapper.html('');\n                    $wrapperMobile.html('');\n                    $endMsg.hide();\n                    stopObserver();\n                }\n\n                $.ajax({\n                    url: ajaxUrl,\n                    type: 'POST',\n                    data: {\n                        action: 'load_more_projects',\n                        page: page,\n                        bedroom: activeBedroom,\n                    },\n                    success: function (response) {\n                        if (!response.success) return;\n\n                        totalPages  = response.data.total_pages;\n                        currentPage = page;\n\n                        // response.data.html_desktop and response.data.html_mobile\n                        // must be returned separately by the AJAX handler\n                        const htmlDesktop = response.data.html_desktop || '';\n                        const htmlMobile  = response.data.html_mobile  || '';\n\n                        if (mode === 'replace') {\n                            $wrapper.html(htmlDesktop || '<p class=\"no-found\">No projects found.</p>');\n                            $wrapperMobile.html(htmlMobile || '<p class=\"no-found\">No projects found.</p>');\n                        } else {\n                            if (htmlDesktop) $wrapper.append(htmlDesktop);\n                            if (htmlMobile)  $wrapperMobile.append(htmlMobile);\n                        }\n\n                        updateLoadMoreVisibility();\n\n                        if (currentPage < totalPages && !isMobile()) {\n                            observer.observe($sentinel[0]);\n                        } else {\n                            stopObserver();\n                        }\n                    },\n                    error: function (xhr, status, error) {\n                        console.error('Projects AJAX error:', error);\n                    },\n                    complete: function () {\n                        isLoading = false;\n                        $loader.hide();\n                    },\n                });\n            }\n\n            // ── Filter Tab Clicks ────────────────────────────────────────\n            $(document).on('click', '.filter-btn', function () {\n                const $btn = $(this);\n                if ($btn.hasClass('active')) return;\n\n                $('.filter-btn').removeClass('active');\n                $btn.addClass('active');\n\n                activeBedroom = $btn.data('bedroom').toString();\n                currentPage = 0;\n                totalPages = 1;\n\n                loadProjects(1, 'replace');\n            });\n\n            // ── Mobile Load More button click ───────────────────────────\n            $loadMoreBtn.on('click', function () {\n                if (currentPage < totalPages) {\n                    loadProjects(currentPage + 1, 'append');\n                }\n            });\n\n            // ── Desktop infinite scroll ──────────────────────────────────\n            const observer = new IntersectionObserver(function (entries) {\n                $.each(entries, function (i, entry) {\n                    if (entry.isIntersecting && !isLoading && currentPage < totalPages && !isMobile()) {\n                        loadProjects(currentPage + 1, 'append');\n                    }\n                });\n            }, { root: null, rootMargin: '0px', threshold: 0.1 });\n\n            if (!isMobile()) {\n                observer.observe($sentinel[0]);\n            }\n\n            updateLoadMoreVisibility();\n\n            $(window).on('resize.projects orientationchange.projects', function () {\n                if (isMobile()) {\n                    stopObserver();\n                } else if (currentPage < totalPages) {\n                    observer.observe($sentinel[0]);\n                }\n            });\n\n        });\n    "
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "519785f",
+    "widget": "a9c4ccd"
+   },
+   "text": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Let's Build Your San Jose ADU Together"
+   },
+   "text": "<p>Inspired by our completed builds? See how IMKAT turns backyard potential into custom, permit-approved ADUs for San Jose and Santa Clara County homeowners.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site backyard assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible ADU financing options available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Let's Build Your San Jose ADU Together"
+   },
+   "text2": "<p>Inspired by our completed builds? See how IMKAT turns backyard potential into custom, permit-approved ADUs for San Jose and Santa Clara County homeowners.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site backyard assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible ADU financing options available"
+      }
+     }
+    }
+   }
+  },
+  "liveFaq": {
+   "ids": {
+    "section": "01fb2f8",
+    "aside": "373f6b4",
+    "card": "6c4c9a6",
+    "title": "f7db208",
+    "text": "fc76091",
+    "contact": "43bdd97",
+    "button": "f48c1bb",
+    "list": "941eacc",
+    "accordion": "70e8430",
+    "items": [
+     [
+      "1180",
+      "4b339b9",
+      "5d1c84b"
+     ],
+     [
+      "1181",
+      "bac5d22",
+      "fcf8c71"
+     ],
+     [
+      "1182",
+      "285b035",
+      "389010a"
+     ],
+     [
+      "1183",
+      "de25c71",
+      "8ed2b38"
+     ],
+     [
+      "1184",
+      "fe29199",
+      "aba3dc0"
+     ],
+     [
+      "1185",
+      "76be235",
+      "b6f8487"
+     ],
+     [
+      "1186",
+      "113928b",
+      "fca2d7c"
+     ],
+     [
+      "1187",
+      "94e7e79",
+      "7cf8856"
+     ],
+     [
+      "1188",
+      "17064dc",
+      "c89971d"
+     ]
+    ]
+   },
+   "faq": {
+    "title": "Frequently Asked Questions About San Jose ADUs",
+    "text": "<p>Everything you need to know about designing, permitting, and building your backyard ADU with IMKAT. Whether you are comparing layouts or ready to break ground, these answers cover the essentials.</p>",
+    "contact": "<p>Didn’t find your answer?</p>",
+    "button": "Talk to an ADU Expert",
+    "questions": [
+     {
+      "question": "What are the benefits of building an ADU?",
+      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 3 []\">ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> one-bedroom ADUs rent for about $2,770 a month in San Jose.</li><li><strong>Room for family:</strong> a parent or adult child lives on the property with their own kitchen, bath, and entrance.</li><li><strong>Flexibility:</strong> the same building works as an office now and a rental later.</li><li><strong>Property value:</strong> permitted, rentable square footage an appraiser can count.</li></ul>"
+     },
+     {
+      "question": "Do ADUs require separate utility connections?",
+      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.</p>"
+     },
+     {
+      "question": "How much does it cost to build an ADU in San Jose?",
+      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.</p>"
+     },
+     {
+      "question": "How long does permitting take?",
+      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.</p></div></div></div>"
+     },
+     {
+      "question": "Can I rent out my ADU?",
+      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.</p>"
+     },
+     {
+      "question": "What are California's size limits for ADUs?",
+      "answer": "<ul><li><strong>Detached ADUs:</strong> up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> up to <strong>50% of the primary home’s floor area</strong>, or 800 sq. ft., whichever is greater.</li><li><strong>JADUs:</strong> max <strong>500 sq. ft.</strong></li></ul>"
+     },
+     {
+      "question": "Can I sell an ADU separately from my home?",
+      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Usually no. An ADU is part of your parcel. <strong>AB 1033</strong> lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. <strong>SB 9</strong> is lot splits, a different mechanism.</p>"
+     },
+     {
+      "question": "How do ADUs impact property taxes?",
+      "answer": "<p data-lfile-container=\"6abf1b2b-9062-4a19-b3df-9d7f586ede98\" data-pm-slice=\"1 1 []\">Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU’s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.</p>"
+     },
+     {
+      "question": "Do you provide financing?",
+      "answer": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"nofollow noopener\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/san-jose/adu-finance/\">Learn More Here</a></p>"
+     }
+    ],
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:Rental income: one-bedroom ADUs rent for about $2,770 a month in San Jose.Room for family: a parent or adult child lives on the property with their own kitchen, bath, and entrance.Flexibility: the same building works as an office now and a rental later.Property value: permitted, rentable square footage an appraiser can count.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in San Jose?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.\"}},{\"@type\":\"Question\",\"name\":\"How long does permitting take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.\"}},{\"@type\":\"Question\",\"name\":\"What are California's size limits for ADUs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Detached ADUs: up to 1,200 sq. ft.Attached ADUs: up to 50% of the primary home&#8217;s floor area, or 800 sq. ft., whichever is greater.JADUs: max 500 sq. ft.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually no. An ADU is part of your parcel. AB 1033 lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. SB 9 is lot splits, a different mechanism.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU&#8217;s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
+   },
+   "href": "/san-jose/contact-us/"
+  },
+  "reviewsWall": null,
+  "faq": null
+ }
+}

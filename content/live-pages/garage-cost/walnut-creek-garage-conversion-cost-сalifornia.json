@@ -1,0 +1,98 @@
+{
+ "path": "/walnut-creek/garage-conversion-cost-сalifornia/",
+ "like": "/garage-conversion-cost-сalifornia/",
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "<p>EAST BAY COST GUIDE</p>",
+   "title": {
+    "html": "Walnut Creek Garage Conversion Cost Guide (2026)"
+   },
+   "text": "<div><div>Most Walnut Creek homeowners pay between $30,000 and $180,000 for a garage conversion, depending entirely on the scope of work. A simple conversion into a bedroom or office sits toward the lower end, while a fully permitted garage ADU with a kitchen and bathroom requires a larger budget. Several factors shape your final number, but the biggest driver is what you are actually converting the space into.</div></div>",
+   "text3": "<p>EAST BAY COST GUIDE</p>",
+   "title2": {
+    "html": "Walnut Creek Garage Conversion Cost Guide (2026)"
+   }
+  },
+  "costTable": {
+   "title": {
+    "html": "How Much Does a Garage Conversion Cost in Walnut Creek?"
+   },
+   "text": "<div><div>Pricing scales with square footage and finish quality. A single-car garage costs less to convert than a two-car layout, and turning the structure into a legal ADU costs significantly more than a basic room addition. Here is a quick breakdown of typical 2026 pricing across Contra Costa County:</div></div>",
+   "html": "<div class=\"imkat-cost-table\">\n<div class=\"imkat-cost-table__scroll\">\n<table>\n<thead>\n<tr>\n<th>Conversion Type</th>\n<th>Low</th>\n<th>Typical</th>\n<th>High</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-car garage (living space)</td>\n<td>$15,000</td>\n<td>$30,000</td>\n<td>$45,000</td>\n</tr>\n<tr>\n<td>2-car garage (living space)</td>\n<td>$25,000</td>\n<td>$45,000</td>\n<td>$65,000</td>\n</tr>\n<tr>\n<td>Full ADU conversion (kitchen &amp; bath)</td>\n<td>$60,000</td>\n<td>$90,000</td>\n<td>$150,000</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>",
+   "text2": "<div><div>These ranges answer the most common question homeowners ask us before they even request a quote. Your actual number depends on Walnut Creek permits, utility trenching, and the interior finishes you choose.</div></div>"
+  },
+  "modelTabs": {
+   "text": "<div><div>Architectural design and Walnut Creek permit fees come first, followed by structural framing and insulation to bring the old garage up to California residential standards. Drywall, waterproof flooring, and electrical panel upgrades add up next. A dedicated mini-split HVAC system is required to keep the space comfortable year-round. Most older East Bay garages also need upgraded dual-pane windows and weather-sealed doors. If you are converting the space into a legal ADU, new sewer line connections, plumbing, and kitchen cabinetry make up the largest share of your conversion budget.</div></div>"
+  },
+  "twoWays": {
+   "title": {
+    "html": "Two Ways to Convert Your Walnut Creek Garage"
+   },
+   "card": {
+    "description": "A legal ADU conversion requires a significantly higher investment because it needs a full kitchen, a dedicated bathroom, a separate entrance, and independent utility connections. In the East Bay, converting a garage into an ADU typically costs between $100,000 and $180,000, depending on plumbing complexity and finish quality. This route is the smartest choice if you plan to generate rental income or house aging parents long-term."
+   },
+   "card2": {
+    "description": "Converting your garage into a detached bedroom, home office, or family room skips the kitchen and major plumbing work entirely. The cost to convert a garage into general living space in Walnut Creek usually falls between $30,000 and $85,000. It is a faster, more affordable project for growing families who simply need extra square footage without the full ADU requirements."
+   }
+  },
+  "costFactors": {
+   "title": {
+    "html": "Factors That Change Your Project Cost"
+   },
+   "text": "<div><div>A few key site conditions will drive your garage conversion budget up or down:</div></div>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Size: Larger two-car garages naturally require more framing lumber, insulation, and flooring."
+      },
+      "1": {
+       "html": "Permit Fees: Impact and plan-check fees vary across Walnut Creek and Contra Costa County."
+      },
+      "2": {
+       "html": "Utility Upgrades: Trenching new water and sewer lines for a bathroom heavily impacts the budget"
+      },
+      "3": {
+       "html": "Foundation Repairs: Leveling or replacing cracked concrete slabs is often necessary in older homes."
+      },
+      "4": {
+       "html": "Energy Compliance: Upgraded insulation and Title 24 energy standards are strictly enforced by the state."
+      },
+      "5": {
+       "html": "Finish Level: Custom tile and premium cabinetry can swing your final price by tens of thousands of dollars."
+      }
+     }
+    }
+   },
+   "text2": "<div><div>Finishes and utilities are where your ADU conversion costs climb fastest, making it crucial to price out material choices early in the design phase.</div></div>",
+   "button": {
+    "href": "/walnut-creek/adu-finance/"
+   }
+  },
+  "cityPrices": {
+   "title": {
+    "html": "Garage Conversion Costs Across the East Bay"
+   },
+   "text": "<div><div>Location plays a massive role in your construction budget. Building in Walnut Creek, Lafayette, or Danville typically carries higher structural and labor costs than inland California regions due to premium local labor rates and strict municipal building codes. Working with an experienced local design-build team ensures your budget stays accurate to current Bay Area market conditions rather than generic national averages.</div></div>"
+  },
+  "waysToSave": {
+   "text": "<div><div>Keeping your new bathroom plumbing close to your existing main sewer line reduces expensive trenching costs. Reusing the existing concrete slab instead of pouring a completely new foundation saves thousands. Choosing budget-friendly yet durable finish packages helps control the total material cost. Working with an integrated design-build contractor avoids the bloated fees of hiring a separate architect and independent framing crew. Our cost calculator below gives you a starting estimate based on your specific Walnut Creek property goals.</div></div>",
+   "calculator": {
+    "county": "Contra Costa"
+   }
+  },
+  "financeBanner": {
+   "title": {
+    "html": "Is a Garage Conversion Worth It in Walnut Creek?"
+   },
+   "text": "<div><div>A permitted, converted garage adds substantial long-term value to your property, and a rentable ADU can bring in steady monthly income ranging from $2,200 to over $3,500 in the East Bay. Even without renting it out to tenants, adding legally permitted square footage permanently boosts your home’s resale appraisal. For homeowners weighing the upfront investment, the real estate math heavily works in your favor.</div></div>",
+   "button": {
+    "href": "/walnut-creek/adu-finance/"
+   }
+  },
+  "buildBanner": {
+   "text": "<div><div>IMKAT Homes designs, permits, and builds custom garage conversions across Walnut Creek and Contra Costa County. Our in-house team handles architectural plans and turnkey construction from start to finish. Request a free, itemized quote today and get a clear, accurate number for your project before you commit to anything.</div></div>",
+   "text2": "<div><div>IMKAT Homes designs, permits, and builds custom garage conversions across Walnut Creek and Contra Costa County. Our in-house team handles architectural plans and turnkey construction from start to finish. Request a free, itemized quote today and get a clear, accurate number for your project before you commit to anything.</div></div>"
+  }
+ }
+}

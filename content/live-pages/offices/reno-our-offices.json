@@ -1,0 +1,37 @@
+{
+ "path": "/reno/our-offices/",
+ "like": "/our-offices/",
+ "sections": {
+  "floorPlanSlider": {
+   "title": {
+    "html": "IMKAT Offices in Nevada and California"
+   }
+  },
+  "liveReviews": {
+   "text": "<p>With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "text": "See how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Reno homeowners.",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   },
+   "text2": "<p>See how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Reno homeowners.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -8,7 +8,17 @@ import type { SiteId } from '@/types/content';
 
 const WIDE = ['elementor-widget__width-inherit'];
 
-export default function LiveReviews({ ids, site, polish }: { ids: { section: string; widget: string }; site: SiteId; polish: (html: string) => string }) {
+interface Props {
+  ids: { section: string; widget: string };
+  site: SiteId;
+  /** Instead of the site's own sentence under the title */
+  text?: string;
+  /** Whether the slot shows our copy of the reviews */
+  filled?: boolean;
+  polish: (html: string) => string;
+}
+
+export default function LiveReviews({ ids, site, text = intro[site], filled = site === 'reno', polish }: Props) {
   return (
     <Container id={ids.section} level="parent">
       <SavedTemplate id={ids.widget} template="1442">
@@ -20,9 +30,9 @@ export default function LiveReviews({ ids, site, polish }: { ids: { section: str
             <Heading id="12ce4a04" extra={WIDE}>
               Homeowners Love Building With IMKAT.
             </Heading>
-            <Widget id="b0d96b" type="text-editor" extra={WIDE} html={polish(intro[site])} />
+            <Widget id="b0d96b" type="text-editor" extra={WIDE} html={polish(text)} />
           </Container>
-          <Widget id="f0314dc" type="shortcode" extra={['elementor-widget__width-initial']} html={`<div class="elementor-shortcode">${site === 'reno' ? polish(homeReviews()) : ''}</div>`} />
+          <Widget id="f0314dc" type="shortcode" extra={['elementor-widget__width-initial']} html={`<div class="elementor-shortcode">${filled ? polish(homeReviews()) : ''}</div>`} />
         </Container>
       </SavedTemplate>
     </Container>

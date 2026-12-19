@@ -1,0 +1,278 @@
+{
+ "path": "/faq/",
+ "root": {
+  "id": "26900",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-26900"
+ },
+ "order": [
+  "questionGroups",
+  "reviewsWall"
+ ],
+ "sections": {
+  "questionGroups": {
+   "title": {
+    "tag": "h1",
+    "html": "Your ADU Questions, Answered Clearly"
+   },
+   "text": "<p>From permitting to interior finishes, explore straightforward answers that help you understand the ADU process and make informed decisions every step of the way.</p>",
+   "button": {
+    "href": "#adu-process",
+    "label": "ADU PROCESS"
+   },
+   "button2": {
+    "href": "#cost-financing",
+    "label": "COSTS &amp; FINANCING"
+   },
+   "buttons": [
+    {
+     "button": {
+      "href": "#design-finishes",
+      "label": "DESIGN &amp; FINISHES"
+     }
+    },
+    {
+     "button": {
+      "href": "#property",
+      "label": "PROPERTY REQUIREMENTS"
+     }
+    },
+    {
+     "button": {
+      "href": "#construction-warranty",
+      "label": "CONSTRUCTION &amp; WARRANTY"
+     }
+    }
+   ],
+   "title2": {
+    "tag": "h2",
+    "html": "ADU PROCESS"
+   },
+   "questions": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "1730",
+      "open": true,
+      "question": "How long does IMKAT take to build an ADU?",
+      "container": "25183aa",
+      "widget": "585b2b2",
+      "answer": "<p>Most ADUs take 4–6 months to build after permits are approved. Timelines vary based on city processes, scope, and customization.</p>"
+     },
+     {
+      "item": "1731",
+      "open": false,
+      "question": "Do you handle permits and engineering?",
+      "container": "59316c8",
+      "widget": "6f392d2",
+      "answer": "<p>Yes. We manage design, engineering, and all permit approvals in-house. Our team prepares the plans, submits them to the city, handles revisions, and ensures everything is approved before construction begins.</p>"
+     },
+     {
+      "item": "1732",
+      "open": false,
+      "question": "Can you help me understand what size ADU I can build?",
+      "container": "4ad0159",
+      "widget": "fa3e744",
+      "answer": "<p data-end=\"657\" data-start=\"495\">Yes. We review your lot size, zoning rules, and city requirements to determine the maximum ADU size allowed and guide you through the design and planning process.</p>"
+     },
+     {
+      "item": "1733",
+      "open": false,
+      "question": "Do I need to be present during construction?",
+      "container": "03901d4",
+      "widget": "b78ba49",
+      "answer": "<p>No. We handle the full construction process and keep you updated throughout the project, so you don’t need to be on site.</p>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   },
+   "title3": {
+    "tag": "h2",
+    "html": "COSTS &amp; FINANCING"
+   },
+   "questions2": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "2260",
+      "open": true,
+      "question": "How much does an ADU typically cost?",
+      "container": "7f5c8fc",
+      "widget": "7e9b144",
+      "answer": "<p>Costs depend on size, finishes, and site conditions. We provide a clear, upfront estimate after reviewing your property and design preferences.</p>"
+     },
+     {
+      "item": "2261",
+      "open": false,
+      "question": "Do you offer financing?",
+      "container": "7d5970f",
+      "widget": "6090574",
+      "answer": "<p data-end=\"571\" data-start=\"435\">Yes. We can connect you with financing partners who offer loan options for ADU and construction projects, depending on your eligibility.</p>"
+     },
+     {
+      "item": "2262",
+      "open": false,
+      "question": "Does choosing a finish package affect cost?",
+      "container": "39b6a2d",
+      "widget": "574b3f0",
+      "answer": "<p data-end=\"657\" data-start=\"495\">Yes. Different finish packages include different materials and upgrades, which can change the total project cost. We provide clear pricing so you can choose what fits your budget.</p>"
+     },
+     {
+      "item": "2263",
+      "open": false,
+      "question": "Are there hidden fees?",
+      "container": "ef1c48d",
+      "widget": "0a022f5",
+      "answer": "<p>No. We provide clear, upfront pricing with no hidden fees. Any changes to the project are discussed and approved before additional costs are added.</p>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   },
+   "title4": {
+    "tag": "h2",
+    "html": "DESIGN &amp; FINISHES"
+   },
+   "questions3": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "2010",
+      "open": true,
+      "question": "Can I customize the interior design?",
+      "container": "5f5a6bc",
+      "widget": "9a9c5a0",
+      "answer": "<p>Yes. You can stay with a curated package or mix and match materials. Full custom design is also available.</p>"
+     },
+     {
+      "item": "2011",
+      "open": false,
+      "question": "Do finishes impact permitting?",
+      "container": "3786edf",
+      "widget": "23987d1",
+      "answer": "<p data-end=\"571\" data-start=\"435\">Usually no. Permits are based on the design and structure, not the finish materials, but major changes to the plans may require revisions and city approval.</p>"
+     },
+     {
+      "item": "2012",
+      "open": false,
+      "question": "Can I change my selections after choosing a package?",
+      "container": "4a07cac",
+      "widget": "8e61c43",
+      "answer": "<p data-end=\"577\" data-start=\"431\">Yes. Changes can be made after selecting a package, but they may affect cost or timeline. We always review and approve any updates with you first.</p>"
+     },
+     {
+      "item": "2013",
+      "open": false,
+      "question": "Do you offer 3D renderings or design previews?",
+      "container": "f3f1ead",
+      "widget": "8520de4",
+      "answer": "<p>Yes. We provide design previews and layout drawings, and in many cases 3D renderings, so you can see how your project will look before construction starts.</p>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   },
+   "title5": {
+    "tag": "h2",
+    "html": "PROPERTY REQUIREMENTS"
+   },
+   "questions4": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "2200",
+      "open": true,
+      "question": "How do I know if my property qualifies for an ADU?",
+      "container": "8d28504",
+      "widget": "fdbfa78",
+      "answer": "<p>Most California lots do. We confirm zoning, setbacks, utility access, and available space during your consultation.</p>"
+     },
+     {
+      "item": "2201",
+      "open": false,
+      "question": "Do I need additional parking for an ADU?",
+      "container": "34a9008",
+      "widget": "707adc8",
+      "answer": "<p data-end=\"571\" data-start=\"435\">It depends on local city rules. In many cases parking is not required, but we verify the requirements based on your property and zoning before starting the project.</p>"
+     },
+     {
+      "item": "2202",
+      "open": false,
+      "question": "Can an ADU replace my garage?",
+      "container": "b99a650",
+      "widget": "c482a72",
+      "answer": "<p data-end=\"667\" data-start=\"503\">Yes. A garage can often be converted or replaced with an ADU, depending on local city rules. We check the zoning and permit requirements before starting the design.</p>"
+     },
+     {
+      "item": "2203",
+      "open": false,
+      "question": "Can I rent out my ADU?",
+      "container": "8c305cf",
+      "widget": "65055cb",
+      "answer": "<p>Yes. ADUs can usually be rented out, but rental rules depend on local regulations. We help you understand what is allowed in your area.</p>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   },
+   "title6": {
+    "tag": "h2",
+    "html": "CONSTRUCTION &amp; WARRANTY"
+   },
+   "questions5": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "1130",
+      "open": true,
+      "question": "What’s included in your construction service?",
+      "container": "c6f897b",
+      "widget": "2a536e2",
+      "answer": "<p>Everything—from foundation, framing, roofing, plumbing, electrical, HVAC, insulation, drywall, finishes, and final inspection.</p>"
+     },
+     {
+      "item": "1131",
+      "open": false,
+      "question": "Do you provide a warranty?",
+      "container": "355b247",
+      "widget": "ee4ac64",
+      "answer": "<p data-end=\"571\" data-start=\"435\">Yes. We provide a construction warranty and review the coverage with you before the project begins.</p>"
+     },
+     {
+      "item": "1132",
+      "open": false,
+      "question": "How do inspections work?",
+      "container": "1ccff14",
+      "widget": "9f2fe12",
+      "answer": "<p data-end=\"641\" data-start=\"476\">Inspections are done at different stages of construction. We schedule them, meet with the city inspector, and make sure everything passes before continuing the work.</p>"
+     },
+     {
+      "item": "1133",
+      "open": false,
+      "question": "What if something changes during construction?",
+      "container": "f577df2",
+      "widget": "5eb8920",
+      "answer": "<p data-end=\"546\" data-start=\"414\">If changes come up, we review them with you first. We explain any cost or timeline impact and move forward only after your approval.</p>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  }
+ }
+}

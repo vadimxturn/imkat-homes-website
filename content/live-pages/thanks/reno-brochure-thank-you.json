@@ -1,0 +1,27 @@
+{
+ "path": "/reno/brochure-thank-you/",
+ "like": "/brochure-thank-you/",
+ "sections": {
+  "catalog": {
+   "items": {
+    "$items": {
+     "0": {
+      "photo": {
+       "photo": {
+        "loading": null,
+        "fetchpriority": null
+       }
+      }
+     },
+     "1": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

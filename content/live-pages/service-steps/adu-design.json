@@ -1,0 +1,456 @@
+{
+ "path": "/adu-design/",
+ "root": {
+  "id": "4915",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-4915"
+ },
+ "order": [
+  "hero",
+  "intro",
+  "cardsAndPhoto",
+  "reasons",
+  "nextSteps",
+  "buildBanner",
+  "faq"
+ ],
+ "classes": {
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
+ "ids": {
+  "ac808d6": "3c79cfa",
+  "3289684": "39e4bfa",
+  "f7a6ccd": "b2b7116",
+  "b34f8ee": "35cce57",
+  "75b2a66": "b2f3ae6",
+  "8870ea9": "6bb183d",
+  "658d873": "0267a1b",
+  "48d5ed4": "499fe84",
+  "852ab35": "ef62094",
+  "dc9a262": "4a1abbd",
+  "e6ce0b7": "a405d40",
+  "5b6a0ec": "b30d60b",
+  "d45848d": "a1771b6",
+  "fda14ae": "af19bd7"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>ADU DESIGN SERVICES</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Professional ADU Design and Floor Plans in Sacramento"
+   },
+   "text": "<p>From floor plans and elevations  our in-house team designs smart, code-compliant ADU layouts built for comfort, efficiency, and California approval.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Space-optimized layouts"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Designed for Sacramento &amp; CA ADU codes"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Fast revisions + clear communication"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Design Consultation"
+   },
+   "photo4": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list8": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "list9": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Smart, Functional ADU Designs Built for Real Living"
+   },
+   "photo5": {
+    "svg": "@icon/2c29e806"
+   }
+  },
+  "intro": {
+   "eyebrow": "<p>Why Design Comes First</p>",
+   "title": {
+    "tag": "h2",
+    "html": "A Great ADU Starts With a Great Design"
+   },
+   "text": "Design is the foundation of your entire ADU project. The quality of your layout, elevations, and planning directly affects your construction cost, city approval timeline, interior comfort, and long-term usability.<br/>When the design phase is done right, everything that follows becomes easier, faster, and more predictable.",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062144/image-80.png",
+     "alt": "",
+     "width": 611,
+     "height": 520,
+     "className": "attachment-full size-full wp-image-4928",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062144/image-80.png 611w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062144/image-80-300x255.png 300w",
+     "sizes": "(max-width: 611px) 100vw, 611px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/3d61d903"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "Impacts Total Project Cost"
+     },
+     "text": "<p>Good design prevents expensive change orders later.</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/0af916aa"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "Determines Space Flow &amp; Comfort"
+     },
+     "text": "<p>Smart layouts make even small ADUs feel open and functional.</p>"
+    }
+   ],
+   "icon": {
+    "svg": "@icon/fe3cc372"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Affects City Approval"
+   },
+   "text3": "<p>Clear elevations, accurate dimensions, and code-aligned plans reduce corrections.</p>",
+   "items2": [
+    {
+     "icon": {
+      "svg": "@icon/7d93fe74"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Helps You Visualize the Final Build"
+     },
+     "text": "<p> Layouts and floorplans eliminate guesswork.</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/9b68d704"
+     },
+     "title": {
+      "tag": "h2",
+      "html": "Sets the Foundation for Engineering"
+     },
+     "text": "<p>Strong design ensures structural work is accurate and efficient.</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>Design Deliverables</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Everything Included in<br/>Our ADU Design Service"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Everything Included in Our ADU Design Service"
+   },
+   "text": "Your ADU design isn’t just a drawing it’s a complete visual and functional plan that guides engineering, permits,<br/>and construction. We prepare every design asset you need to move confidently into the next phase.",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/032531c1",
+      "titleTag": "h3",
+      "title": "Floor Plan Creation",
+      "description": "Layouts optimized for flow, comfort, and California ADU rules."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/4d042602",
+      "titleTag": "h3",
+      "title": "Exterior Elevations",
+      "description": "Front, side, and rear elevations designed to meet city guidelines."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/0fd4adfa",
+      "titleTag": "h3",
+      "title": "Interior Space Planning",
+      "description": "Functional placement of kitchen, bath, bedroom, and storage."
+     }
+    }
+   ],
+   "card": {
+    "icon": "@icon/4abe1f94",
+    "titleTag": "h3",
+    "title": "Floor Plan Creation",
+    "description": "Layouts optimized for flow, comfort, and California ADU rules."
+   },
+   "card2": {
+    "icon": "@icon/0fb6ccb4",
+    "titleTag": "h3",
+    "title": "Exterior Elevations",
+    "description": "Front, side, and rear elevations designed to meet city guidelines."
+   },
+   "title3": {
+    "tag": "h2",
+    "html": "Your ADU starts with complete, build-ready plans designed, engineered, and permitted by one team."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Start Your ADU With Accurate, City-Approved Plans</p>"
+  },
+  "reasons": {
+   "eyebrow": "<p>HOMEOWNER BENEFITS</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Why Homeowners Love<br/>Our Pre-Construction Service"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Why Homeowners Love Our Pre-Construction Service"
+   },
+   "text": "<p>We handle every technical detail up front so your ADU is approved faster, built smoother, and delivered without the surprises most homeowners experience.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "One Team, One Process"
+     },
+     "text": "<p>No juggling designers, engineers, or permit offices—IMKAT handles everything in-house.</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Faster Approvals"
+     },
+     "text": "<p>Accurate plans and complete permit packets speed up city review times.</p>"
+    }
+   ],
+   "title3": {
+    "tag": "h3",
+    "html": "Transparent, Predictable Pricing"
+   },
+   "text2": "<p>Clear upfront design + engineering costs with no surprise add-ons.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075727/Group-39884.webp",
+     "alt": "",
+     "width": 327,
+     "height": 283,
+     "className": "attachment-full size-full wp-image-3747",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075727/Group-39884.webp 327w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075727/Group-39884-300x260.webp 300w",
+     "sizes": "(max-width: 327px) 100vw, 327px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062140/Group-39882.png",
+     "alt": "",
+     "width": 240,
+     "height": 203,
+     "className": "attachment-full size-full wp-image-4989",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h3",
+    "html": "Guaranteed Code Compliance"
+   },
+   "text3": "<p>Designed specifically for California ADU laws no failed submissions.</p>",
+   "title7": {
+    "tag": "h3",
+    "html": "Fewer Construction Delays"
+   },
+   "text6": "<p>Build-ready plans reduce mistakes, change orders, and mid-project redesigns.</p>"
+  },
+  "nextSteps": {
+   "eyebrow": "<p>EXPLORE PRE-CONSTRUCTION SERVICES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Everything You Need to<br/>Start Your ADU In One Place"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Everything You Need to Start Your ADU In One Place"
+   },
+   "text": "<p>Dive deeper into each part of the pre-construction phase. Whether you’re starting with sketches or need full engineering and permit handling, IMKAT has a dedicated service for every step.</p>",
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/f230b643"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Engineering"
+     },
+     "text": "<p>Structural calculations, framing plans, Title 24 energy reports, and build-ready engineering documents.</p>",
+     "button": {
+      "href": "/engineering/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    },
+    {
+     "icon": {
+      "svg": "@icon/10442b57"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Permitting"
+     },
+     "text": "<p>We submit your ADU plans to the city, manage corrections, and handle all communication until approval.</p>",
+     "button": {
+      "href": "/permits/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    }
+   ]
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Get a Custom ADU Design Tailored to Your Property"
+   },
+   "text": "<p>See exactly how your future ADU will look and function. From floor to elevations our design team creates layouts that maximize space, comfort, and long-term value.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get a Custom ADU Design Tailored to Your Property"
+   },
+   "text2": "<p>See exactly how your future ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort, and long-term value.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What does IMKAT’s ADU design service include?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-cfe720e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cfe720e\" data-widget_type=\"text-editor.default\"> <p data-end=\"361\" data-start=\"155\">Our in house design team handles everything from initial floor plans to elevations. We create layouts that are functional, comfortable, and fully prepared for California approval.</p> </div>"
+    },
+    {
+     "question": "Do you create custom ADU designs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d520afa elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d520afa\" data-widget_type=\"text-editor.default\"> <p data-end=\"233\" data-start=\"39\">Yes. Every ADU we design can be fully customized to fit your property, local zoning requirements, and your personal goals such as rental income, multigenerational living, or adu-retirement planning.</p><p data-end=\"510\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"235\">We also offer a selection of pre designed ADU models and floor plans that you can choose from. Using one of our proven models can save you time and money, since these layouts are already optimized, code compliant, and faster to move through the design and permitting process</p> </div>"
+    },
+    {
+     "question": "Will I be able to see what my ADU will look like before construction?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f4e104e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f4e104e\" data-widget_type=\"text-editor.default\"> <p data-end=\"230\" data-start=\"75\">Yes. You will always receive detailed floor plans so you can clearly understand your ADU’s layout, room sizes, and overall flow before construction begins.</p><p data-end=\"336\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"232\">For some projects, we may also provide 3D renderings to help visualize the exterior and interior design.</p> </div>"
+    },
+    {
+     "question": "Do you offer pre designed ADU floor plans?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9a0d5c0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a0d5c0\" data-widget_type=\"text-editor.default\"> <p data-end=\"224\" data-start=\"48\">Yes. We offer a wide selection of pre designed ADU models that have been carefully developed based on real homeowner needs, city requirements, and years of building experience.</p><p data-end=\"414\" data-start=\"226\">Our models include popular layouts such as studios, one bedroom, two bedroom, and two story ADUs. Each plan is designed to maximize space, natural light, storage, and long term livability.</p><p data-end=\"696\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"416\">These proven layouts can save you time and money because they are already optimized, code compliant, and faster to move through the design and permitting process. You can also customize our models by adjusting finishes, layouts, and features to better fit your property and goals.</p> </div>"
+    },
+    {
+     "question": "What factors affect ADU design choices?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ec2b86e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ec2b86e\" data-widget_type=\"text-editor.default\"> <p data-end=\"677\" data-start=\"642\">Design decisions are influenced by:</p><p data-end=\"824\" data-start=\"679\">• Your lot size and shape<br data-end=\"707\" data-start=\"704\"/>• City zoning and setback requirements<br data-end=\"748\" data-start=\"745\"/>• Budget<br data-end=\"759\" data-start=\"756\"/>• Intended use of the ADU<br data-end=\"787\" data-start=\"784\"/>• Privacy and access considerations</p> </div>"
+    },
+    {
+     "question": "Can my ADU design match my main house?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-a8a4222 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"a8a4222\" data-widget_type=\"text-editor.default\"> <p data-end=\"1000\" data-start=\"875\">Yes. We can design your ADU to complement your existing home’s architecture, rooflines, exterior finishes, and overall style.</p> </div>"
+    }
+   ]
+  }
+ }
+}

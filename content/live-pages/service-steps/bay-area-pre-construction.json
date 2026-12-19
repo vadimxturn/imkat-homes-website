@@ -1,0 +1,281 @@
+{
+ "path": "/bay-area/pre-construction/",
+ "like": "/pre-construction/",
+ "order": [
+  "hero",
+  "intro",
+  "reasons",
+  "processSlider",
+  "processScroll",
+  "cardsAndPhoto",
+  "photoPanel",
+  "nextSteps",
+  "liveFaq"
+ ],
+ "classes": {
+  "605ddfe": "e-con-full e-flex elementor-invisible e-con e-child"
+ },
+ "sections": {
+  "hero": {
+   "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">From floor plans to stamped drawings and full permit management, we take your ADU from concept to city-approved plans.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "Bay Area ADU code specialists — every city, every ordinance"
+      },
+      "3": {
+       "html": "250+ plan sets completed"
+      },
+      "4": {
+       "html": "Complete packages that keep correction cycles down"
+      }
+     }
+    }
+   },
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "list3": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Pre-construction is the planning and approval phase of your ADU project — the part that determines whether your build goes smoothly or stalls for months.</p><p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\"> </p><p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">At IMKAT we handle every step in-house: design, structural engineering, Title 24, site plans and full permit submission to your city. You get a clear plan, accurate pricing and build-ready documents.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "reasons": {
+   "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Most ADU delays, surprise costs and failed permits happen before construction starts. A strong pre-construction phase removes the guesswork and gives you a clear, build-ready plan.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">When design and engineering are settled, your construction quote becomes exact — including your city’s permit and impact fees, which we itemize separately rather than fold into one number.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Built to Your City's Standards"
+      },
+      "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Everything is designed to meet California ADU law, Title 24, your local zoning and structural requirements — and whatever design standards your particular city applies on top.</p>"
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Build-ready plans eliminate backtracking, change orders and wasted weeks on site.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "title4": {
+    "html": "A Clear Path to Approval"
+   },
+   "text3": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">A clean pre-construction package moves your ADU from idea to ready-to-build without roadblocks.</p>",
+   "title7": {
+    "html": "Avoid Costly Plan Check Delays"
+   },
+   "text6": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Complete, accurate plans drawn to your city’s requirements — fewer corrections, fewer resubmittals, less time waiting.</p>"
+  },
+  "processSlider": {
+   "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">We handle your ADU’s design, engineering and permitting in a guided workflow, so you always know what is happening and what comes next.</p>"
+  },
+  "processScroll": {
+   "html": "<style>\n\n/* Horizontal Scroll */\n\n.mdw-horizontal-scroll{\n    --progress-bar: true;\n    --progress-bar-color: transparent;\n    --progress-bar-height: 0px;\n}\nbody{\n    --disable-movement-desktop: false;\n    --disable-movement-tablet: false;\n    --disable-movement-mobile: true;\n    --hide-default-scrollbar: false;\n    --disable-horizontal-scroll-mobile: false;\n}\nhtml.hide-scrollbar::-webkit-scrollbar{\n    display: none;\n}\nhtml.hide-scrollbar{\n    -ms-overflow-style: none;\n    scrollbar-width: none;\n}\n.mdw-horizontal-scroll{\n    overflow: hidden;\n    --initial-height: var(--min-height,100vh);\n}\n.mdw-horizontal-scroll:after{\n    content: \"\";\n    left: 0;\n    top: calc(100vh - var(--progress-bar-height,2px));\n    width: 100vw;\n    height: var(--progress-bar-height,2px);\n    background: var(--progress-bar-color,FFFF00);\n    transform: scaleX(calc(var(--progress,0)*100%));\n    position: fixed;\n    transform-origin: left;\n    will-change: transform;\n    transition: transform 0.1s linear;\n    opacity: 0;\n}\n.mdw-horizontal-scroll.fixed:after{\n    opacity: 1;\n}\n.mdw-horizontal-scroll.progress-bar-disabled:after{\n    display: none;\n}\n.mdw-horizontal-scroll > .e-con,\n.mdw-horizontal-scroll > .e-container{\n    transition: none;\n    height: var(--initial-height,100vh);\n}\nbody.tiny-scroll .mdw-horizontal-scroll > .e-con,\nbody.tiny-scroll .mdw-horizontal-scroll > .e-container{\n    will-change: transform;\n    transition: transform 1s cubic-bezier(0,.33,.07,1.03);\n}\n.mdw-horizontal-scroll.fixed > .e-con,\n.mdw-horizontal-scroll.fixed > .e-container{\n    position: fixed;\n    top: 0;\n    left: 0;\n}\n.mdw-horizontal-scroll.bottom{\n    justify-content: flex-end;\n}\n.mdw-horizontal-scroll > .e-con > *,\n.mdw-horizontal-scroll > .e-container > *{\n    height: var(--min-height, 100vh);\n}\n.mdw-horizontal-scroll.hs-disabled{\n    height: auto !important;\n}\n.mdw-horizontal-scroll.hs-disabled:after{\n    display: none;\n}\n.mdw-horizontal-scroll.hs-disabled > .e-con,\n.mdw-horizontal-scroll.hs-disabled > .e-container{\n    flex-direction: column;\n    height: auto;\n}\n.mdw-horizontal-scroll.hs-disabled.fixed > .e-con,\n.mdw-horizontal-scroll.hs-disabled.fixed > .e-container{\n    position: relative;\n}\n.mdw-horizontal-scroll.hs-disabled > .e-con > *,\n.mdw-horizontal-scroll.hs-disabled > .e-container > *{\n    height: auto;\n}\n.mdw-horizontal-scroll.hs-disabled > .e-con > .e-con,\n.mdw-horizontal-scroll.hs-disabled > .e-container > .e-container{\n    width: 100%;\n}\n\n/* Scrolling Movement */\n\n.e-con[class^='mdw-hs-movement'],\n.e-con[class*=' mdw-hs-movement'],\n.e-container[class^='mdw-hs-movement'],\n.e-container[class*=' mdw-hs-movement'],\n.elementor-widget[class^='mdw-hs-movement'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement'] .elementor-widget-container{\n    transform: translateX(calc(var(--e-transform-translateX,0px) + var(--translateX,0)*-1px)) translateY(calc(var(--e-transform-translateY,0px) + var(--translateY,0)*1px)) rotate(calc(var(--rotateZ,0deg) + var(--rotate,0)*1deg));\n    transition: none;\n}\nbody.tiny-scroll .e-con[class^='mdw-hs-movement'],\nbody.tiny-scroll .e-con[class*=' mdw-hs-movement'],\nbody.tiny-scroll .e-container[class^='mdw-hs-movement'],\nbody.tiny-scroll .e-container[class*=' mdw-hs-movement'],\nbody.tiny-scroll .elementor-widget[class^='mdw-hs-movement'] .elementor-widget-container,\nbody.tiny-scroll .elementor-widget[class*=' mdw-hs-movement'] .elementor-widget-container{\n    will-change: transform;\n    transition: transform 1s cubic-bezier(0,.33,.07,1.03);\n}\n.e-con[class^='mdw-hs-movement-translate-x'],\n.e-con[class*=' mdw-hs-movement-translate-x'],\n.e-container[class^='mdw-hs-movement-translate-x'],\n.e-container[class*=' mdw-hs-movement-translate-x'],\n.elementor-widget[class^='mdw-hs-movement-translate-x'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement-translate-x'] .elementor-widget-container{\n    --translateX: calc(var(--parallax,0)*var(--speed-x,10)*var(--direction-x,1));\n}\n.e-con[class^='mdw-hs-movement-translate-y'],\n.e-con[class*=' mdw-hs-movement-translate-y'],\n.e-container[class^='mdw-hs-movement-translate-y'],\n.e-container[class*=' mdw-hs-movement-translate-y'],\n.elementor-widget[class^='mdw-hs-movement-translate-y'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement-translate-y'] .elementor-widget-container{\n    --translateY: calc(var(--parallax,0)*var(--speed-y,10)*var(--direction-y,1));\n}\n.e-con[class^='mdw-hs-movement-rotate'],\n.e-con[class*=' mdw-hs-movement-rotate'],\n.e-container[class^='mdw-hs-movement-rotate'],\n.e-container[class*=' mdw-hs-movement-rotate'],\n.elementor-widget[class^='mdw-hs-movement-rotate'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement-rotate'] .elementor-widget-container{\n    --rotate: calc(var(--parallax,0)*var(--speed-r,10)*var(--direction-r,1));\n}\n\n/* Reveal Animtion */\n\n.mdw-reveal-animation,\n.mdw-reveal-animation-left,\n.mdw-reveal-animation-right,\n.mdw-reveal-animation-top,\n.mdw-reveal-animation-bottom{\n    animation: none !important;\n    transition: all 1s ease-in-out !important;\n    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);\n}\n.mdw-reveal-animation:not(.animated),\n.mdw-reveal-animation-left:not(.animated),\n.mdw-reveal-animation-right:not(.animated),\n.mdw-reveal-animation-top:not(.animated),\n.mdw-reveal-animation-bottom:not(.animated){\n    opacity: 0;\n}\n.mdw-reveal-animation:not(.animated),\n.mdw-reveal-animation-bottom:not(.animated){\n    transform: translateY(2em);\n    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);\n}\n.mdw-reveal-animation-left:not(.animated){\n    transform: translateX(-2em);\n    clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%);\n}\n.mdw-reveal-animation-right:not(.animated){\n    transform: translateX(2em);\n    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);\n}\n.mdw-reveal-animation-top:not(.animated){\n    transform: translateY(-2em);\n    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);\n}\n\n/* For Mobile Devices */\n\n@media (max-width: 767px){\n.mdw-horizontal-scroll > .e-con,\n.mdw-horizontal-scroll > .e-container{\n    transition: transform 0.1s linear;\n}\n}\n</style>\n<script src=\"https://code.jquery.com/jquery-3.6.0.min.js\"></script>\n<script type=\"text/imkat-inline\">\nif(!MDWNonce109){\nvar MDWNonce109 = true\n;(function($){\n\nfunction init(){\n$('body').append('<div class=\"mdw-100vh\" style=\"height: 100vh;display: none;\"></div>')\nif($('body').css('--hide-default-scrollbar') && $('body').css('--hide-default-scrollbar').trim() == 'true'){\n    $('html').addClass('hide-scrollbar')   \n}\n}\n\nfunction getValue(text, defaultValue){\n    return (text.match(/\\d+/) ? text.match(/\\d+/)[0] : defaultValue)/100\n}\nfunction getDirection(text){\n    return text.search('reverse') > -1 ? -1 : 1\n}\n\nfunction horizontalScroll(scroll, windowWidth, windowHeight, disableMobile){\n$('.mdw-horizontal-scroll').each(function(){\n    var $this = $(this),\n    container = $this.find('.e-con, .e-container').eq(0),\n    containerTop = $this.offset().top,\n    totalWidth = 0,\n    extraWidth = 0,\n    passed = scroll - containerTop,\n    translate = passed,\n    minHeight = $this.css('--min-height') ? $this.css('--min-height') : '100vh'\n    \n    container.children('.elementor-element').each(function(){\n        totalWidth += $(this).outerWidth() + parseFloat($(this).css('margin-left')) + parseFloat($(this).css('margin-right'))\n    })\n    \n    if( windowWidth < 768 && disableMobile ){\n        totalWidth = windowWidth\n        $this.addClass('hs-disabled')\n    }else{\n        $this.removeClass('hs-disabled')\n    }\n    \n    $this.attr('total-width', totalWidth)\n    \n    if(totalWidth > windowWidth){\n        extraWidth = totalWidth - windowWidth\n    }\n    \n    $this.height('calc(' + minHeight + ' + ' + extraWidth + 'px)')\n    \n    if(passed < 0){ translate = 0 }\n    if(passed > extraWidth){ translate = extraWidth }\n    \n    var progress = translate/extraWidth\n    \n    if(progress <= 0){\n        $this.removeClass('fixed bottom')\n    }\n    if(progress > 0 && progress < 1){\n        $this.addClass('fixed')\n        $this.removeClass('bottom')\n    }\n    if(progress >= 1){\n        $this.removeClass('fixed')\n        $this.addClass('bottom')\n    }\n    \n    container.css('transform', 'translateX(-' + translate + 'px)')\n    $this.css('--progress', progress)\n    \n    if($this.css('--progress-bar') && $this.css('--progress-bar') == 'true'){\n        $this.removeClass('progress-bar-disabled')\n    }else{\n        $this.addClass('progress-bar-disabled')\n    }\n})\n}\n\nvar parallaxUpdate = false\n\nfunction scrollMovement(scroll, windowWidth, windowHeight, disableMobile){\n\nvar enableMovement = false\n\nif(windowWidth > 0){\n    enableMovement = !$('body').css('--disable-movement-mobile') || $('body').css('--disable-movement-mobile').trim() != 'true'\n}\nif(windowWidth > 767){\n    enableMovement = !$('body').css('--disable-movement-tablet') || $('body').css('--disable-movement-tablet').trim() != 'true'\n}\nif(windowWidth > 1024){\n    enableMovement = !$('body').css('--disable-movement-desktop') || $('body').css('--disable-movement-desktop').trim() != 'true'\n}\n\nif(enableMovement){\n$(\"[class^='mdw-hs-movement'], [class*=' mdw-hs-movement']\").each(function(i){\n    var $this = $(this),\n    className = $this.attr('class'),\n    element = $this.hasClass('elementor-widget') ? $this.find('.elementor-widget-container') : $this,\n    parent = element.parent(),\n    elementRect = element.get(0).getBoundingClientRect(),\n    parentRect = parent.get(0).getBoundingClientRect(),\n    isHorizontal = $this.closest('.mdw-horizontal-scroll').length,\n    offset = 100,\n    elementVisible = elementRect.right > -1*offset && elementRect.left - windowWidth < offset && elementRect.top - windowHeight < offset && elementRect.bottom > -1*offset,\n    parentVisible = parentRect.right > -1*offset && parentRect.left - windowWidth < offset && parentRect.top - windowHeight < offset && parentRect.bottom > -1*offset,\n    hasChild = $this.find(\"div[class^='mdw-hs-movement'],div[class*=' mdw-hs-movement']\").length,\n    totalWidth = parseFloat($this.closest('.mdw-horizontal-scroll').attr('total-width')),\n    parallax\n    \n    $this.css({\n        '--speed-x': 0,\n        '--speed-y': 0,\n        '--speed-r': 0\n    })\n    className.split(' ').forEach(function(c){\n        if(c.startsWith('mdw-hs-movement-translate-x')){\n            $this.css('--speed-x', getValue(c, 10))\n            $this.css('--direction-x', getDirection(c))\n        }\n        if(c.startsWith('mdw-hs-movement-translate-y')){\n            $this.css('--speed-y', getValue(c, 10))\n            $this.css('--direction-y', getDirection(c))\n        }\n        if(c.startsWith('mdw-hs-movement-rotate')){\n            $this.css('--speed-r', getValue(c, 10))\n            $this.css('--direction-r', getDirection(c))\n        }\n    })\n    \n    if( windowWidth < 768 && disableMobile ){ isHorizontal = false }\n    \n    if(isHorizontal){\n        var HSRect = $this.closest('.mdw-horizontal-scroll').find('.e-con, .e-container').get(0).getBoundingClientRect(),\n        leftPos = Math.round(elementRect.left + element.outerWidth()/2 - parseFloat(element.css('transform').split(' ')[4]) - HSRect.left)\n        \n        if(leftPos < windowWidth/2 || totalWidth < windowWidth){\n            parallax = - HSRect.top - HSRect.left\n        }else if(leftPos > totalWidth - windowWidth/2){\n            parallax = - HSRect.top - HSRect.left - totalWidth + windowWidth\n        }else{\n            parallax = windowWidth/2 - elementRect.left - element.outerWidth()/2 - HSRect.top\n        }\n    }else{\n        var topPos = Math.round(elementRect.top + scroll + element.outerHeight()/2 - parseFloat(element.css('transform').split(' ')[5]))\n\n        if(topPos < windowHeight/2 || $('body').outerHeight(true) < windowHeight){\n            parallax = scroll\n        }else if(topPos > $('body').outerHeight(true) - windowHeight/2){\n            parallax = scroll - $('body').outerHeight(true) + windowHeight\n        }else{\n            parallax = windowHeight/2 - element.outerHeight()/2 - elementRect.top\n        }\n    }\n\n    if(parentVisible || elementVisible || hasChild || parallaxUpdate){\n        $(this).css('--parallax', parallax)    \n    }\n})\n}else{\n    $(\"[class^='mdw-hs-movement'], [class*=' mdw-hs-movement']\").css('--parallax', 0)\n}\n}\n\nvar currentTime, lastTime\n\nfunction scrollActivity(delayCall=true){\n\nvar scroll = $(window).scrollTop(),\n    windowWidth = $(window).width(),\n    windowHeight = $('.mdw-100vh').height(),\n    disableMobile = $('body').css('--disable-horizontal-scroll-mobile') && $('body').css('--disable-horizontal-scroll-mobile') == 'true'\n\n    lastTime = new Date()\n    setTimeout(function(){\n        currentTime = new Date()\n        if(currentTime - lastTime > 200 && delayCall){\n            scrollActivity(false)\n        }\n    },500)\n\n    horizontalScroll(scroll, windowWidth, windowHeight, disableMobile)\n    scrollMovement(scroll, windowWidth, windowHeight, disableMobile)\n}\n\nfunction scrollToSection(){\n    var link = $(this).attr('href')\n    if( link && link != '#' && link[0] == '#' ){\n        var el = $('.' + link.substr(1)).eq(0),\n        parentHS = el.closest('.mdw-horizontal-scroll'),\n        disableMobile = $('body').css('--disable-horizontal-scroll-mobile') && $('body').css('--disable-horizontal-scroll-mobile') == 'true'\n        \n        if(parentHS.length){\n            var scrollAmount = parentHS.offset().top + el.offset().left - parentHS.find('.e-con, .e-container').eq(0).offset().left\n            if($(window).width() < 768 && disableMobile){\n                scrollAmount = el.offset().top\n            }\n            $('html, body').stop().animate({scrollTop:scrollAmount}, 300, 'linear')\n        }\n    }\n}\n\n$(document).ready(function(){\n    init()\n    scrollActivity()\n    $('body').on('click', 'a', scrollToSection)\n})\n\nfunction runParallax(){\n    if(parallaxUpdate) return\n    parallaxUpdate = true\n    setTimeout(function(){\n        parallaxUpdate = false\n    },1000)\n    var repeatParallax = setInterval(function(){\n        if(parallaxUpdate){\n            scrollActivity()\n        }else{\n            clearInterval(repeatParallax)\n        }\n    },100)\n}\n\nvar currentIsTrackpad,\n    previosIsTrackpad\n\nfunction detectScrollResolution(e){\n    var isSafari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent)\n\n    if(e.wheelDeltaY !== undefined && e.deltaY !== undefined && !isSafari){\n    \n        var del = e.deltaY != 0 ? e.deltaY : 1,\n        delVal = Math.abs(e.wheelDeltaY/del),\n        currentIsTrackpad = delVal > 2.9 && delVal <= 3\n        \n        if(currentIsTrackpad && previosIsTrackpad){\n            $('body').addClass('tiny-scroll')\n        }else{\n            $('body').removeClass('tiny-scroll')\n        }\n        previosIsTrackpad = currentIsTrackpad\n    }else{\n        $('body').removeClass('tiny-scroll')\n    }\n}\n\n$(window).on('load resize', function(){\n    runParallax()\n    setTimeout(runParallax, 1000+100)\n})\n$(window).on('load resize scroll', scrollActivity)\nwindow.addEventListener('mousewheel', detectScrollResolution)\n$('body').on('keydown', function(e) {\n    if (e.key == \" \" || e.code == \"Space\" || e.keyCode == 32){\n        $('body').removeClass('tiny-scroll')\n    }\n})\n$('body').on('click', function(){\n    $('body').removeClass('tiny-scroll')\n})\n})(jQuery)\n}\n</script>"
+  },
+  "cardsAndPhoto": {
+   "title": {
+    "html": "What's Included in IMKAT's Pre-Construction Package"
+   },
+   "title2": {
+    "html": "What's Included in IMKAT's Pre-Construction Package"
+   },
+   "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Your ADU needs a complete set of plans, reports and documents before building can start. We prepare everything in-house so your project moves cleanly from planning to approval.</p>",
+   "items": {
+    "$items": {
+     "1": {
+      "card": {
+       "description": "Visual previews so you can see the finished design before it is built."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Setbacks, lot coverage, utilities and ADU placement, mapped accurately."
+      }
+     },
+     "6": {
+      "card": {
+       "description": "We handle revisions, comments and resubmittals through to approval."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your pre-construction phase begins with accurate design, engineering and permits — all handled by one team."
+   }
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Designed to Make Your ADU Project Faster, Safer and Less Stressful"
+   },
+   "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Strong pre-construction work protects your time, your budget and your peace of mind. We handle the detail up front so you are not facing redesigns, delays or unexpected fees later.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Built to California ADU law and your city's ordinance: </span> Lot coverage, setbacks, height, design standards and Title 24."
+      }
+     }
+    }
+   }
+  },
+  "nextSteps": {
+   "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Each part of the pre-construction phase has its own role. Explore our design, engineering and permitting services to see how we prepare your ADU for approval and construction.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Floor plans, layouts, elevations and 3D visuals tailored to your property and lifestyle.</p>",
+      "button": {
+       "href": "/bay-area/adu-design/"
+      }
+     },
+     "1": {
+      "button": {
+       "href": "/bay-area/engineering/"
+      }
+     },
+     "2": {
+      "button": {
+       "href": "/bay-area/permits/"
+      }
+     }
+    }
+   }
+  },
+  "liveFaq": {
+   "ids": {
+    "section": "22165ea",
+    "aside": "6047398",
+    "card": "088ec26",
+    "title": "fbc8c13",
+    "text": "c5d5ec6",
+    "contact": "eb3ccc3",
+    "button": "6b41451",
+    "list": "03fae30",
+    "accordion": "d5475b9",
+    "items": [
+     [
+      "2230",
+      "be60d3e",
+      "bc029f6"
+     ],
+     [
+      "2231",
+      "b2329ba",
+      "9932873"
+     ],
+     [
+      "2232",
+      "355503a",
+      "461c3a4"
+     ],
+     [
+      "2233",
+      "69b9506",
+      "ccf4d55"
+     ],
+     [
+      "2234",
+      "54aff21",
+      "3a4b7f5"
+     ],
+     [
+      "2235",
+      "1a1b5a9",
+      "1d53fc6"
+     ],
+     [
+      "2236",
+      "1203f5d",
+      "123cbdc"
+     ],
+     [
+      "2237",
+      "575d034",
+      "216dc2c"
+     ],
+     [
+      "2238",
+      "1de834a",
+      "27ecfba"
+     ]
+    ]
+   },
+   "faq": {
+    "title": "Frequently Asked<br/>Questions About ADUs",
+    "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
+    "contact": "<p>Didn’t find your answer?</p>",
+    "button": "Talk to an ADU Expert",
+    "questions": [
+     {
+      "question": "What are the benefits of building an ADU?",
+      "answer": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 3 []\">ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> Bay Area rents are among the highest in the country — a one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city.</li><li><strong>Housing without land:</strong> add a home without buying additional land or new infrastructure.</li><li><strong>Family flexibility:</strong> extended family can live close while everyone keeps their privacy.</li><li><strong>Efficient use of space:</strong> turns underused yard or garage into permitted, finished square footage.</li></ul>"
+     },
+     {
+      "question": "Do ADUs require separate utility connections?",
+      "answer": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">An ADU can share utilities with the main house or have its own meters, and some Bay Area cities require separate sewer and water connections. The item worth planning for early is electrical: many older Bay Area homes still run 100-amp service, which will not support a second dwelling alongside the main house. A panel upgrade is common and PG&amp;E scheduling can add time, so our consultants assess your panel during the site visit.</p>"
+     },
+     {
+      "question": "How much does it cost to build an ADU in the Bay Area?",
+      "answer": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Most fully permitted detached ADUs here run $250,000 to $450,000, at roughly $300 to $500 per square foot. Garage conversions sit lower; detached new builds higher. Site conditions matter — hillside lots, difficult access and long utility runs all push costs up. Our estimates itemize city permit and impact fees separately.</p>"
+     },
+     {
+      "question": "What permits are required for an ADU in the Bay Area?",
+      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Building, zoning and utility permits, submitted to your city rather than the county. California law requires a city to approve or deny a complete ADU application within 60 days, but that clock starts only once your application is complete and each correction cycle restarts it. The full process typically takes 3 to 5 months from first drawing to permit in hand. Actual city performance varies — San Jose’s median runs around 132 days.</p></div></div></div>"
+     },
+     {
+      "question": "Can I rent out my ADU?",
+      "answer": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Yes — long-term rental is permitted and is what most Bay Area ADU owners do. Short-term rental is regulated separately and varies by city; San Francisco, Oakland and San Jose each have their own registration and residency requirements. Some cities also apply tenant-protection or just-cause ordinances to accessory units, so confirm locally before your first tenancy.</p>"
+     },
+     {
+      "question": "What are the size limits for an ADU in the Bay Area?",
+      "answer": "<ul><li><p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">State law sets the baseline: detached ADUs up to 1,200 sq. ft.; attached up to 50% of the primary home or 800 sq. ft., whichever is greater; JADUs up to 500 sq. ft. Your city’s ordinance sits on top, and Bay Area cities vary — some apply tighter lot coverage, setback or height rules that limit what actually fits.</p></li></ul>"
+     },
+     {
+      "question": "Can I sell an ADU separately from my home?",
+      "answer": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Usually no — an ADU is part of the main property and sold with it. State law now allows cities to adopt ordinances permitting separate condominium sale, but it applies only where the city has adopted it, and most have not. SB 9 is a different mechanism — it allows lot splits in certain circumstances, not separate ADU sale.</p>"
+     },
+     {
+      "question": "How do ADUs impact property taxes?",
+      "answer": "<p data-lfile-container=\"6a35e335-964a-42dc-8c67-7a7eee1485ae\" data-pm-slice=\"1 1 []\">Adding an ADU triggers reassessment of the new unit only — your main home keeps its existing Prop 13 basis. The increase is typically 1–1.25% of the ADU’s assessed value, so roughly $3,000 to $5,000 a year on a $300,000–$400,000 Bay Area build. Prop 13 then caps future annual increases at 2%. Your county assessor is the authority.</p>"
+     },
+     {
+      "question": "Do you provide financing?",
+      "answer": "<p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/bay-area/adu-finance/\">Learn More Here</a></p>"
+     }
+    ],
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:Rental income: Bay Area rents are among the highest in the country \\u2014 a one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city.Housing without land: add a home without buying additional land or new infrastructure.Family flexibility: extended family can live close while everyone keeps their privacy.Efficient use of space: turns underused yard or garage into permitted, finished square footage.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU can share utilities with the main house or have its own meters, and some Bay Area cities require separate sewer and water connections. The item worth planning for early is electrical: many older Bay Area homes still run 100-amp service, which will not support a second dwelling alongside the main house. A panel upgrade is common and PG&amp;E scheduling can add time, so our consultants assess your panel during the site visit.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in the Bay Area?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most fully permitted detached ADUs here run $250,000 to $450,000, at roughly $300 to $500 per square foot. Garage conversions sit lower; detached new builds higher. Site conditions matter \\u2014 hillside lots, difficult access and long utility runs all push costs up. Our estimates itemize city permit and impact fees separately.\"}},{\"@type\":\"Question\",\"name\":\"What permits are required for an ADU in the Bay Area?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Building, zoning and utility permits, submitted to your city rather than the county. California law requires a city to approve or deny a complete ADU application within 60 days, but that clock starts only once your application is complete and each correction cycle restarts it. The full process typically takes 3 to 5 months from first drawing to permit in hand. Actual city performance varies \\u2014 San Jose&#8217;s median runs around 132 days.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes \\u2014 long-term rental is permitted and is what most Bay Area ADU owners do. Short-term rental is regulated separately and varies by city; San Francisco, Oakland and San Jose each have their own registration and residency requirements. Some cities also apply tenant-protection or just-cause ordinances to accessory units, so confirm locally before your first tenancy.\"}},{\"@type\":\"Question\",\"name\":\"What are the size limits for an ADU in the Bay Area?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"State law sets the baseline: detached ADUs up to 1,200 sq. ft.; attached up to 50% of the primary home or 800 sq. ft., whichever is greater; JADUs up to 500 sq. ft. Your city&#8217;s ordinance sits on top, and Bay Area cities vary \\u2014 some apply tighter lot coverage, setback or height rules that limit what actually fits.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually no \\u2014 an ADU is part of the main property and sold with it. State law now allows cities to adopt ordinances permitting separate condominium sale, but it applies only where the city has adopted it, and most have not. SB 9 is a different mechanism \\u2014 it allows lot splits in certain circumstances, not separate ADU sale.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Adding an ADU triggers reassessment of the new unit only \\u2014 your main home keeps its existing Prop 13 basis. The increase is typically 1\\u20131.25% of the ADU&#8217;s assessed value, so roughly $3,000 to $5,000 a year on a $300,000\\u2013$400,000 Bay Area build. Prop 13 then caps future annual increases at 2%. Your county assessor is the authority.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
+   },
+   "href": "/bay-area/contact-us/"
+  },
+  "faq": null
+ }
+}

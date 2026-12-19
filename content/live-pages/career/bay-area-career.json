@@ -1,0 +1,73 @@
+{
+ "path": "/bay-area/career/",
+ "like": "/career/",
+ "sections": {
+  "simpleHero": {
+   "title": {
+    "html": "Careers at IMKAT Homes in Bay Area"
+   },
+   "text": "<p>We are not just building ADUs — we are building housing in the region that needs it most. Join a team creating modern homes for Bay Area families on land they already own.</p>"
+  },
+  "openings": {
+   "title": {
+    "html": "Current Openings in the Bay Area"
+   },
+   "text": "<p>Explore our latest opportunities in design, engineering, project management and construction. Join a team committed to quality, clear communication and making housing more accessible across the Bay Area.</p>"
+  },
+  "photoBanner": {
+   "text": "<p>We are always looking for driven, skilled people who want to build better homes across the Bay Area. If you do not see a role that fits today, we still want to hear from you — especially if you know this market.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "Grow your career with a builder of 250+ completed ADUs. Design, engineering, permitting and construction all in-house — see the whole project, not one slice of it."
+      }
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Build With Us in the Bay Area"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Design, engineering, permitting and construction under one roof"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      },
+      "2": {
+       "html": "Work that adds housing where it is hardest to find"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Build With Us in the Bay Area"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Design, engineering, permitting and construction under one roof"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      },
+      "2": {
+       "html": "Work that adds housing where it is hardest to find"
+      }
+     }
+    }
+   }
+  }
+ }
+}

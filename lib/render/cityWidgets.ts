@@ -18,16 +18,19 @@ import type {
   IconData,
   IconListData,
   ImageData,
+  LinkTo,
   MapData,
   ModelsData,
   Photo,
+  PhoneProjectCard,
   PhoneProjectGrid,
+  PhoneProjectIcons,
   ProjectCard,
   ProjectGridData,
 } from '@/types/cityPageWidgets';
 
-const esc = (s: string | number) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const attrs = (pairs: [string, string | number | boolean | undefined][]) =>
+export const esc = (s: string | number) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export const attrs = (pairs: [string, string | number | boolean | undefined][]) =>
   pairs.map(([k, v]) => (v === undefined || v === false ? '' : v === true ? ` ${k}` : ` ${k}="${esc(v)}"`)).join('');
 
 export function photo(p: Photo): string {
@@ -53,7 +56,10 @@ export const heading = (d: HeadingData, copy = false): string =>
     ? `<div role="heading" aria-level="1" style="text-wrap:balance" class="${HEADING_CLASS}">${d.html}</div>`
     : `<${d.tag} class="${HEADING_CLASS}">${d.html}</${d.tag}>`;
 
+const linkAttrs = (to: LinkTo) => attrs([['href', to.href], ['target', to.target], ['rel', to.rel]]);
+
 export function image(d: ImageData): string {
+  if (d.to) return `<a${linkAttrs(d.to)}>${'photo' in d ? photo(d.photo) : d.svg}</a>`;
   if (!('photo' in d)) return d.svg;
   if (!d.link) return photo(d.photo);
   const a = attrs([
@@ -72,9 +78,10 @@ export function map({ address, zoom }: MapData): string {
 
 export function button(d: ButtonData): string {
   const a = attrs([
-    ['class', d.href === undefined ? 'elementor-button elementor-size-sm' : 'elementor-button elementor-button-link elementor-size-sm'],
+    ['class', `elementor-button ${d.href === undefined ? '' : 'elementor-button-link '}elementor-size-sm${d.animation ? ` elementor-animation-${d.animation}` : ''}`],
     ['href', d.href],
     ['target', d.target],
+    ['rel', d.rel],
     ['role', d.href === undefined ? 'button' : undefined],
   ]);
   const icon = d.icon === undefined ? '' : `<span class="elementor-button-icon">${d.icon}</span>`;
@@ -84,7 +91,10 @@ export function button(d: ButtonData): string {
 export function iconList(d: IconListData): string {
   const li = d.inline ? 'elementor-icon-list-item elementor-inline-item' : 'elementor-icon-list-item';
   const rows = d.items
-    .map((i) => `<li class="${li}">${i.icon === undefined ? '' : `<span class="elementor-icon-list-icon">${i.icon}</span>`}<span class="elementor-icon-list-text">${i.html}</span></li>`)
+    .map((i) => {
+      const line = `${i.icon === undefined ? '' : `<span class="elementor-icon-list-icon">${i.icon}</span>`}<span class="elementor-icon-list-text">${i.html}</span>`;
+      return `<li class="${li}">${i.to ? `<a${linkAttrs(i.to)}>${line}</a>` : line}</li>`;
+    })
     .join('');
   return `<ul class="${d.inline ? 'elementor-icon-list-items elementor-inline-items' : 'elementor-icon-list-items'}">${rows}</ul>`;
 }
@@ -97,23 +107,28 @@ export function counter(d: CounterData): string {
     ['data-from-value', d.from],
     ['data-to-value', d.to],
   ]);
+  const tag = d.titleTag ?? 'div';
+  const title = d.title === undefined ? '' : `<${tag} class="elementor-counter-title">${d.title}</${tag}>`;
   return (
-    `<div class="elementor-counter"><div class="elementor-counter-title">${d.title}</div><div class="elementor-counter-number-wrapper">` +
+    `<div class="elementor-counter">${title}<div class="elementor-counter-number-wrapper">` +
     `<span class="elementor-counter-number-prefix">${esc(d.prefix)}</span><span${num}>${esc(d.shown)}</span>` +
     `<span class="elementor-counter-number-suffix">${esc(d.suffix)}</span></div></div>`
   );
 }
 
 export function iconBox(d: IconBoxData): string {
-  const icon = d.icon === undefined ? '' : `<div class="elementor-icon-box-icon"><span class="elementor-icon">${d.icon}</span></div>`;
-  const title = d.title === undefined ? '' : `<${d.titleTag} class="elementor-icon-box-title"><span>${d.title}</span></${d.titleTag}>`;
+  const to = d.to ? linkAttrs(d.to) : '';
+  const tag = d.to ? 'a' : 'span';
+  const iconLink = d.iconLabel === undefined ? '' : `${to}${attrs([['aria-label', d.iconLabel], ['tabindex', -1]])}`;
+  const icon = d.icon === undefined ? '' : `<div class="elementor-icon-box-icon"><${tag} class="elementor-icon"${iconLink}>${d.icon}</${tag}></div>`;
+  const title = d.title === undefined ? '' : `<${d.titleTag} class="elementor-icon-box-title"><${tag}${to}>${d.title}</${tag}></${d.titleTag}>`;
   const text = d.description === undefined ? '' : `<p class="elementor-icon-box-description">${d.description}</p>`;
   return `<div class="elementor-icon-box-wrapper">${icon}<div class="elementor-icon-box-content">${title}${text}</div></div>`;
 }
 
 export const icon = (d: IconData): string => `<div class="elementor-icon-wrapper"><div class="elementor-icon">${d.svg}</div></div>`;
 
-const shortcode = (html: string) => `<div class="elementor-shortcode">${html}</div>`;
+export const shortcode = (html: string) => `<div class="elementor-shortcode">${html}</div>`;
 
 export const reviews = (): string => shortcode('');
 
@@ -122,7 +137,8 @@ export function models(d: ModelsData): string {
   return shortcode(`<div class="models-wrapper" data-count="${esc(d.count)}" id="models-wrapper"><ul id="models-tabs">${tabs}</ul><div class="models-grid" id="models-grid"></div></div>`);
 }
 
-function card(d: ProjectCard, i: CardIcons): string {
+export function card(d: ProjectCard, shared: CardIcons): string {
+  const i = { ...shared, ...d.icons };
   const href = esc(d.href);
   const facts = d.facts.map((f) => `<div class="${esc(f.kind)}">${i[f.kind]}<p>${esc(f.text)}</p></div>`).join('');
   return (
@@ -132,19 +148,20 @@ function card(d: ProjectCard, i: CardIcons): string {
   );
 }
 
+export function phoneCard(c: PhoneProjectCard, shared: PhoneProjectIcons): string {
+  const i = { ...shared, ...c.icons };
+  return (
+    `<div class="project-item-mg"><div class="project-image-mg"><a href="${esc(c.href)}">${photo(c.photo)}</a></div><div class="project-details-mg">` +
+    `<div class="project-title-row-mg"><h3 class="project-title-mg"><a href="${esc(c.href)}">${esc(c.title)}</a></h3>` +
+    `<a aria-label="${esc(i.arrowLabel)}" class="project-arrow-mg" href="${esc(c.href)}">${i.arrow}</a></div>` +
+    `<div class="project-location-mg">${i.location}<p>${esc(c.location)}</p></div><div class="project-meta-mg">` +
+    c.facts.map((t, n) => `<span class="meta-item-mg">${i.facts[n]} ${esc(t)}</span>`).join('') +
+    '</div></div></div>'
+  );
+}
+
 function phoneGrid(d: PhoneProjectGrid): string {
-  const i = d.icons;
-  const cards = d.cards
-    .map(
-      (c) =>
-        `<div class="project-item-mg"><div class="project-image-mg"><a href="${esc(c.href)}">${photo(c.photo)}</a></div><div class="project-details-mg">` +
-        `<div class="project-title-row-mg"><h3 class="project-title-mg"><a href="${esc(c.href)}">${esc(c.title)}</a></h3>` +
-        `<a aria-label="${esc(i.arrowLabel)}" class="project-arrow-mg" href="${esc(c.href)}">${i.arrow}</a></div>` +
-        `<div class="project-location-mg">${i.location}<p>${esc(c.location)}</p></div><div class="project-meta-mg">` +
-        c.facts.map((t, n) => `<span class="meta-item-mg">${i.facts[n]} ${esc(t)}</span>`).join('') +
-        '</div></div></div>',
-    )
-    .join('');
+  const cards = d.cards.map((c) => phoneCard(c, d.icons)).join('');
   return (
     `<div class="projects-mobile-grid-container" data-initial-count="${esc(d.initialCount)}" data-page="${esc(d.page)}" data-per-page="${esc(d.perPage)}" data-total="${esc(d.total)}">` +
     `<div class="projects-wrapper-new layout-mobile-grid" id="${esc(d.listId)}">${cards}</div>` +
@@ -211,7 +228,7 @@ export function cityDirectory(d: CityDirectoryData): string {
   const cards = d.cards
     .map(
       (c) =>
-        `<div class="model-city-item adu-cities-dir__card${c.extra ? ' is-extra' : ''}" data-city="${esc(c.city)}"><div class="model-city-image">${photo(c.photo)}</div>` +
+        `<div class="model-city-item adu-cities-dir__card${c.extra ? ' is-extra' : ''}" data-city="${esc(c.city)}">${c.photo ? `<div class="model-city-image">${photo(c.photo)}</div>` : ''}` +
         `<div class="model-city-meta"><div class="model-city-title-wrapper"><h3 class="model-city-title">${esc(c.title)}</h3>` +
         `<div class="model-city-link-wrapper"><a aria-label="${esc(c.label)}" href="${esc(c.href)}">${i.arrow}</a></div></div>` +
         (c.description === undefined ? '' : `<div class="model-city-description">${c.description}</div>`) +

@@ -1,0 +1,327 @@
+{
+ "path": "/reno/adus-for-investors/",
+ "like": "/adus-for-investors/",
+ "sections": {
+  "hero": {
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "Permitted under Reno’s ADU ordinance, adopted October 2025"
+      }
+     }
+    }
+   },
+   "list5": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "Permitted under Reno’s ADU ordinance, adopted October 2025"
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "text": "<p>Reno legalized accessory dwelling units citywide in October 2025, opening a rental asset class that did not exist here before. For a homeowner or investor, an ADU can deliver rental income, property appreciation and financial flexibility, from a lot you already own.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Monthly Income Stream: </span> Rent an ADU long-term or short-term; Reno allows both."
+      }
+     }
+    }
+   }
+  },
+  "returns": {
+   "text": "<p>With no land to buy, flexible financing and steady rental demand in the Truckee Meadows, your backyard can become a source of income and equity.</p>",
+   "title3": {
+    "html": "Monthly Rental Income"
+   },
+   "text5": "<p>Earn roughly $1,200 to $1,900 a month, depending on size and neighborhood.</p>"
+  },
+  "stepCards": {
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We look at your property and your goals and show you the numbers on your lot, including the Reno permit and impact fees most projections leave out.</p>"
+     },
+     "1": {
+      "text": "<p>Our in-house team designs a rental-ready ADU and handles City of Reno approvals, utility coordination and every plan-check response.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>We manage every phase (foundation, framing, utilities, finishes) with a single project manager.</p>"
+     },
+     "1": {
+      "text": "<p>Once the ADU passes final inspection, you start collecting rent. Reno permits both long-term and short-term rental.</p>"
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "text": "<p>We manage every phase (foundation, framing, utilities, finishes) with a single project manager.</p>"
+     },
+     "1": {
+      "text": "<p>Once the ADU passes final inspection, you start collecting rent. Reno permits both long-term and short-term rental.</p>"
+     }
+    }
+   }
+  },
+  "whoInvests": {
+   "items": {
+    "$items": {
+     "1": {
+      "text": "<p>Add a unit to a property you already hold, without competing for Reno’s tight for-sale inventory.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>Partner with us on repeatable ADU projects across the Truckee Meadows.</p>"
+     }
+    }
+   }
+  },
+  "audienceScroll": {
+   "text2": "<p>Add a unit to a property you already hold, without competing for Reno’s tight for-sale inventory.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Partner with us on repeatable ADU projects across the Truckee Meadows.</p>"
+     }
+    }
+   }
+  },
+  "comparison": {
+   "text": "<p>How an ADU compares to buying a separate rental.</p>"
+  },
+  "liveReviews": {
+   "text": "<p>With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "modelTabs": {
+   "text": "<p>Explore real ADU layouts designed for investors: modern, efficient, and optimized for rental income. Each model balances style with ROI potential.</p>"
+  },
+  "latestCards": {
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/reno/project/ottoman-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Ottoman ADU",
+       "location": "Orangevale, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "770"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "460"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/reno/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "450"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "height": 1079,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "height": 1079,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "loading": "lazy",
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": null
+   }
+  }
+ }
+}

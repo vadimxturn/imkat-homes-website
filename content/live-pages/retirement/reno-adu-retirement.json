@@ -1,0 +1,239 @@
+{
+ "path": "/reno/adu-retirement/",
+ "like": "/adu-retirement/",
+ "sections": {
+  "iconSteps": {
+   "text2": "<p>Keep family nearby while keeping your own space and your own front door.</p>",
+   "text3": "<p>Build an asset that adds value to the property and can be rented later.</p>"
+  },
+  "liveReviews": {
+   "text": "<p>With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "carePartner": {
+   "text": "<p>We have partnered with Right at Home, a national leader in senior in-home care, to make independent living safer and more comfortable.</p>"
+  },
+  "comparison": {
+   "title": {
+    "html": "ADU vs. Traditional Retirement Living in Northern Nevada"
+   }
+  },
+  "recentProjects": {
+   "projects": {
+    "cards": [
+     {
+      "href": "/reno/project/model-a3-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+       "alt": "Model A3 ADU",
+       "width": 1920,
+       "height": 1439,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+       "alt": "Model A3 ADU",
+       "width": 1920,
+       "height": 1439,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Model A3 ADU",
+      "location": "Sacramento, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "594"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/ottoman-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+       "alt": "Ottoman ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+       "alt": "Ottoman ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Ottoman ADU",
+      "location": "Orangevale, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "770"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/attached-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+       "alt": "Attached ADU",
+       "width": 1920,
+       "height": 1080,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+       "alt": "Attached ADU",
+       "width": 1920,
+       "height": 1080,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Attached ADU",
+      "location": "Folsom",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "460"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/office-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+       "alt": "Office ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+       "alt": "Office ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Office ADU",
+      "location": "Roseville CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "450"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/c1-model-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+       "alt": "C1 Model ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+       "alt": "C1 Model ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "C1 Model ADU",
+      "location": "Galt",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "1,195"
+       },
+       {
+        "kind": "bedroom",
+        "text": "3 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/model-b2-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+       "alt": "Model B2 ADU",
+       "width": 1920,
+       "height": 1438,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+       "alt": "Model B2 ADU",
+       "width": 1920,
+       "height": 1438,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Model B2 ADU",
+      "location": "Sacramento, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     }
+    ],
+    "phone": null
+   }
+  }
+ }
+}

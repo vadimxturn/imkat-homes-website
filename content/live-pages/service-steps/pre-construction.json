@@ -1,0 +1,621 @@
+{
+ "path": "/pre-construction/",
+ "root": {
+  "id": "4731",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-4731"
+ },
+ "order": [
+  "hero",
+  "intro",
+  "reasons",
+  "processSlider",
+  "processScroll",
+  "cardsAndPhoto",
+  "photoPanel",
+  "nextSteps",
+  "faq"
+ ],
+ "classes": {
+  "2ef173d": "elementor-widget__width-inherit elementor-widget elementor-widget-heading",
+  "ca2e556": "elementor-widget elementor-widget-image"
+ },
+ "moved": {
+  "105ca6f": [
+   "3eb6b4d",
+   "6f54b65",
+   "a3fc2ca"
+  ]
+ },
+ "ids": {
+  "73e2f09": "77f12ea",
+  "c7c5712": "a39b706",
+  "3896711": "658bb76",
+  "10f893d": "edeeee5",
+  "a43adf1": "b2e5467",
+  "2a09eb3": "0a701ca",
+  "49bb178": "f00a609",
+  "13d1a8e": "a4a03eb",
+  "a61531f": "44fb3e2",
+  "27ee572": "9b350af",
+  "33cf49c": "1b028f8",
+  "012d3ce": "e1d1e2c",
+  "a9af43f": "31df599",
+  "04bf595": "295381f",
+  "b32edf8": "9091f51",
+  "3eafd09": "c763acf",
+  "d45208b": "c8d6eb3",
+  "2d721d8": "3afd8a6",
+  "cbf0326": "236469a",
+  "58f7878": "57a01a9",
+  "fc731ac": "63355c2",
+  "7062cda": "c3862fe",
+  "84f8781": "a812aa1",
+  "eec2de3": "7927d82",
+  "3d2b30a": "d6ea6c0",
+  "6c624b7": "e314ce9",
+  "589fae1": "29a5ae3",
+  "ad3a9da": "29b077c",
+  "2bfdb84": "6b8dccd",
+  "e13db4c": "a82281d",
+  "4e7684b": "07af8d8",
+  "7878f08": "8e43364",
+  "0deabc7": "fb8d12e",
+  "3764328": "a39ea3a",
+  "2a392c2": "eb5a436",
+  "d294343": "89c80b8",
+  "cdf257f": "5f539c0",
+  "4f1be6a": "f0728fa",
+  "8806927": "d71528f",
+  "1588980": "0036104",
+  "85b1bc3": "9c22929",
+  "54725b8": "e7c4c6f",
+  "a6950d9": "7060101",
+  "c49ac17": "01e5a72",
+  "ef24cbc": "06de86e",
+  "8576735": "0e7b161",
+  "be07b7a": "3eeba06",
+  "a21d213": "522914c",
+  "95fe511": "d4bf597",
+  "990ced5": "a869365",
+  "7284acf": "b4b54f9",
+  "0a84780": "d24bdb9",
+  "c96765d": "cec63f5",
+  "ee29245": "b47cb75",
+  "c20503c": "725cfa1",
+  "f627f5b": "905d30a",
+  "e78653a": "db932a7",
+  "08e2cd2": "2a2296c",
+  "eec56e4": "ed89b63",
+  "4bbb71f": "115578d",
+  "32c4fde": "2b040e5",
+  "e0ecbdb": "b312411",
+  "da963ce": "02ab133",
+  "545952d": "f7856c8",
+  "71c1fbf": "d92e9a5",
+  "35fce42": "36bee63"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>Pre-Construction Phase</p>",
+   "title": {
+    "tag": "h1",
+    "html": "ADU Pre Construction Services From Design to Permits and Engineering"
+   },
+   "text": "<p>From floor plans to stamped drawings and full permit management, we take your ADU from concept to city-approved plans without delays or stress.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Complete architectural &amp; structural plan set"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "City submission &amp; all revisions handled"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Sacramento &amp; Bay Area ADU code specialists"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "200+ plans completed across California"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Faster approvals with fewer corrections"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get Complete ADU Plans—Designed, Engineered &amp; Permit-Ready"
+   },
+   "photo5": {
+    "svg": "@icon/2c29e806"
+   }
+  },
+  "intro": {
+   "eyebrow": "<p>START HERE</p>",
+   "title": {
+    "tag": "h2",
+    "html": "What Exactly Is ADU Pre-Construction?"
+   },
+   "text": "<p>Pre-construction is the planning and approval phase of your ADU project — the part that determines whether your build goes smoothly or gets delayed for months.<br/><br/>At IMKAT, we handle every step in-house: design, engineering, Title 24, site plans, and full permit submission to your city. You get a clear plan, accurate pricing, and build-ready documents without stress or guesswork.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062439/Mask-group-1.png",
+     "alt": "",
+     "width": 584,
+     "height": 480,
+     "className": "attachment-full size-full wp-image-3016",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062439/Mask-group-1.png 584w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062439/Mask-group-1-300x247.png 300w",
+     "sizes": "(max-width: 584px) 100vw, 584px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "text2": "<span style=\"color: #fff; font-family: Montserrat; font-size: 14px; font-style: normal; font-weight: 600; line-height: 160%; letter-spacing: -0.14px;\"> You can’t build an ADU yet… </span> <br/>because your plans and permits aren’t ready."
+  },
+  "reasons": {
+   "eyebrow": "<p>Why This Phase Is Essential</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Pre-Construction Sets Your<br/>Entire ADU Up for Success"
+   },
+   "text": "<p>Most ADU delays, surprise costs, and failed permits happen before construction even starts. A strong pre-construction phase removes the guesswork and gives you a clear, build-ready plan.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Accurate &amp; Transparent Pricing"
+     },
+     "text": "<p>When the design and engineering are solid, your construction quote becomes exact — no surprises later.</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Guaranteed Code Compliance"
+     },
+     "text": "<p>Everything is designed to meet California ADU laws, Title 24, zoning, and structural requirements.</p>"
+    }
+   ],
+   "title3": {
+    "tag": "h2",
+    "html": "Prevent Re-Designs During Construction"
+   },
+   "text2": "<p>Build-ready plans eliminate backtracking, change orders, and wasted weeks.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062153/image-5-1.png",
+     "alt": "",
+     "width": 282,
+     "height": 244,
+     "className": "attachment-full size-full wp-image-4784",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h3",
+    "html": "Faster Project Timeline"
+   },
+   "text3": "<p>A clean pre-construction package moves your ADU from “idea” to “ready to build” without roadblocks.</p>",
+   "title7": {
+    "tag": "h2",
+    "html": "Avoid Permit Delays"
+   },
+   "text6": "<p>Complete, accurate plans that get approved faster by Sacramento &amp; CA cities.</p>"
+  },
+  "processSlider": {
+   "eyebrow": "<p>OUR PROCESS</p>",
+   "title": {
+    "tag": "h2",
+    "html": "A Clear, Structured Process From<br/>First Call to Approved Plans"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "A Clear, Structured Process From First Call to Approved Plans"
+   },
+   "text": "We handle your ADU’s design, engineering, and permitting in a simple, guided workflow<br/>so you always know what’s happening and what comes next.",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Property Review"
+     },
+     "text": "<p>We evaluate your lot, setbacks, utilities, and ADU options to determine what’s possible.</p>",
+     "text2": "<p>01</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Design &amp; Layout"
+     },
+     "text": "<p>Our team measures your property and creates the first draft floor plan.</p>",
+     "text2": "<p>02</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "ADU Design"
+     },
+     "text": "<p>We develop your final layout, exterior style, elevations, and interior flow.</p>",
+     "text2": "<p>03</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Engineering &amp; Title 24"
+     },
+     "text": "<p>Engineers complete structural calculations, load plans, and energy compliance documents.</p>",
+     "text2": "<p>04</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Permit Package"
+     },
+     "text": "<p>We assemble all required drawings, notes, forms, and technical documentation.</p>",
+     "text2": "<p>05</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "City Submission"
+     },
+     "text": "<p>IMKAT submits your ADU plans directly to your city and handles all communication.</p>",
+     "text2": "<p>06</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Final Approval"
+     },
+     "text": "<p>We respond to plan check comments, update drawings, and get your ADU plans approved.</p>",
+     "text2": "<p>07</p>"
+    }
+   ]
+  },
+  "processScroll": {
+   "html": "<script type=\"text/imkat-inline\">\nif(!MDWNonce109){\nvar MDWNonce109 = true\n;(function($){\n\nfunction init(){\n$('body').append('<div class=\"mdw-100vh\" style=\"height: 100vh;display: none;\"></div>')\nif($('body').css('--hide-default-scrollbar') && $('body').css('--hide-default-scrollbar').trim() == 'true'){\n    $('html').addClass('hide-scrollbar')   \n}\n}\n\nfunction getValue(text, defaultValue){\n    return (text.match(/\\d+/) ? text.match(/\\d+/)[0] : defaultValue)/100\n}\nfunction getDirection(text){\n    return text.search('reverse') > -1 ? -1 : 1\n}\n\nfunction horizontalScroll(scroll, windowWidth, windowHeight, disableMobile){\n$('.mdw-horizontal-scroll').each(function(){\n    var $this = $(this),\n    container = $this.find('.e-con, .e-container').eq(0),\n    containerTop = $this.offset().top,\n    totalWidth = 0,\n    extraWidth = 0,\n    passed = scroll - containerTop,\n    translate = passed,\n    minHeight = $this.css('--min-height') ? $this.css('--min-height') : '100vh'\n    \n    container.children('.elementor-element').each(function(){\n        totalWidth += $(this).outerWidth() + parseFloat($(this).css('margin-left')) + parseFloat($(this).css('margin-right'))\n    })\n    \n    if( windowWidth < 768 && disableMobile ){\n        totalWidth = windowWidth\n        $this.addClass('hs-disabled')\n    }else{\n        $this.removeClass('hs-disabled')\n    }\n    \n    $this.attr('total-width', totalWidth)\n    \n    if(totalWidth > windowWidth){\n        extraWidth = totalWidth - windowWidth\n    }\n    \n    $this.height('calc(' + minHeight + ' + ' + extraWidth + 'px)')\n    \n    if(passed < 0){ translate = 0 }\n    if(passed > extraWidth){ translate = extraWidth }\n    \n    var progress = translate/extraWidth\n    \n    if(progress <= 0){\n        $this.removeClass('fixed bottom')\n    }\n    if(progress > 0 && progress < 1){\n        $this.addClass('fixed')\n        $this.removeClass('bottom')\n    }\n    if(progress >= 1){\n        $this.removeClass('fixed')\n        $this.addClass('bottom')\n    }\n    \n    container.css('transform', 'translateX(-' + translate + 'px)')\n    $this.css('--progress', progress)\n    \n    if($this.css('--progress-bar') && $this.css('--progress-bar') == 'true'){\n        $this.removeClass('progress-bar-disabled')\n    }else{\n        $this.addClass('progress-bar-disabled')\n    }\n})\n}\n\nvar parallaxUpdate = false\n\nfunction scrollMovement(scroll, windowWidth, windowHeight, disableMobile){\n\nvar enableMovement = false\n\nif(windowWidth > 0){\n    enableMovement = !$('body').css('--disable-movement-mobile') || $('body').css('--disable-movement-mobile').trim() != 'true'\n}\nif(windowWidth > 767){\n    enableMovement = !$('body').css('--disable-movement-tablet') || $('body').css('--disable-movement-tablet').trim() != 'true'\n}\nif(windowWidth > 1024){\n    enableMovement = !$('body').css('--disable-movement-desktop') || $('body').css('--disable-movement-desktop').trim() != 'true'\n}\n\nif(enableMovement){\n$(\"[class^='mdw-hs-movement'], [class*=' mdw-hs-movement']\").each(function(i){\n    var $this = $(this),\n    className = $this.attr('class'),\n    element = $this.hasClass('elementor-widget') ? $this.find('.elementor-widget-container') : $this,\n    parent = element.parent(),\n    elementRect = element.get(0).getBoundingClientRect(),\n    parentRect = parent.get(0).getBoundingClientRect(),\n    isHorizontal = $this.closest('.mdw-horizontal-scroll').length,\n    offset = 100,\n    elementVisible = elementRect.right > -1*offset && elementRect.left - windowWidth < offset && elementRect.top - windowHeight < offset && elementRect.bottom > -1*offset,\n    parentVisible = parentRect.right > -1*offset && parentRect.left - windowWidth < offset && parentRect.top - windowHeight < offset && parentRect.bottom > -1*offset,\n    hasChild = $this.find(\"div[class^='mdw-hs-movement'],div[class*=' mdw-hs-movement']\").length,\n    totalWidth = parseFloat($this.closest('.mdw-horizontal-scroll').attr('total-width')),\n    parallax\n    \n    $this.css({\n        '--speed-x': 0,\n        '--speed-y': 0,\n        '--speed-r': 0\n    })\n    className.split(' ').forEach(function(c){\n        if(c.startsWith('mdw-hs-movement-translate-x')){\n            $this.css('--speed-x', getValue(c, 10))\n            $this.css('--direction-x', getDirection(c))\n        }\n        if(c.startsWith('mdw-hs-movement-translate-y')){\n            $this.css('--speed-y', getValue(c, 10))\n            $this.css('--direction-y', getDirection(c))\n        }\n        if(c.startsWith('mdw-hs-movement-rotate')){\n            $this.css('--speed-r', getValue(c, 10))\n            $this.css('--direction-r', getDirection(c))\n        }\n    })\n    \n    if( windowWidth < 768 && disableMobile ){ isHorizontal = false }\n    \n    if(isHorizontal){\n        var HSRect = $this.closest('.mdw-horizontal-scroll').find('.e-con, .e-container').get(0).getBoundingClientRect(),\n        leftPos = Math.round(elementRect.left + element.outerWidth()/2 - parseFloat(element.css('transform').split(' ')[4]) - HSRect.left)\n        \n        if(leftPos < windowWidth/2 || totalWidth < windowWidth){\n            parallax = - HSRect.top - HSRect.left\n        }else if(leftPos > totalWidth - windowWidth/2){\n            parallax = - HSRect.top - HSRect.left - totalWidth + windowWidth\n        }else{\n            parallax = windowWidth/2 - elementRect.left - element.outerWidth()/2 - HSRect.top\n        }\n    }else{\n        var topPos = Math.round(elementRect.top + scroll + element.outerHeight()/2 - parseFloat(element.css('transform').split(' ')[5]))\n\n        if(topPos < windowHeight/2 || $('body').outerHeight(true) < windowHeight){\n            parallax = scroll\n        }else if(topPos > $('body').outerHeight(true) - windowHeight/2){\n            parallax = scroll - $('body').outerHeight(true) + windowHeight\n        }else{\n            parallax = windowHeight/2 - element.outerHeight()/2 - elementRect.top\n        }\n    }\n\n    if(parentVisible || elementVisible || hasChild || parallaxUpdate){\n        $(this).css('--parallax', parallax)    \n    }\n})\n}else{\n    $(\"[class^='mdw-hs-movement'], [class*=' mdw-hs-movement']\").css('--parallax', 0)\n}\n}\n\nvar currentTime, lastTime\n\nfunction scrollActivity(delayCall=true){\n\nvar scroll = $(window).scrollTop(),\n    windowWidth = $(window).width(),\n    windowHeight = $('.mdw-100vh').height(),\n    disableMobile = $('body').css('--disable-horizontal-scroll-mobile') && $('body').css('--disable-horizontal-scroll-mobile') == 'true'\n\n    lastTime = new Date()\n    setTimeout(function(){\n        currentTime = new Date()\n        if(currentTime - lastTime > 200 && delayCall){\n            scrollActivity(false)\n        }\n    },500)\n\n    horizontalScroll(scroll, windowWidth, windowHeight, disableMobile)\n    scrollMovement(scroll, windowWidth, windowHeight, disableMobile)\n}\n\nfunction scrollToSection(){\n    var link = $(this).attr('href')\n    if( link && link != '#' && link[0] == '#' ){\n        var el = $('.' + link.substr(1)).eq(0),\n        parentHS = el.closest('.mdw-horizontal-scroll'),\n        disableMobile = $('body').css('--disable-horizontal-scroll-mobile') && $('body').css('--disable-horizontal-scroll-mobile') == 'true'\n        \n        if(parentHS.length){\n            var scrollAmount = parentHS.offset().top + el.offset().left - parentHS.find('.e-con, .e-container').eq(0).offset().left\n            if($(window).width() < 768 && disableMobile){\n                scrollAmount = el.offset().top\n            }\n            $('html, body').stop().animate({scrollTop:scrollAmount}, 300, 'linear')\n        }\n    }\n}\n\n$(document).ready(function(){\n    init()\n    scrollActivity()\n    $('body').on('click', 'a', scrollToSection)\n})\n\nfunction runParallax(){\n    if(parallaxUpdate) return\n    parallaxUpdate = true\n    setTimeout(function(){\n        parallaxUpdate = false\n    },1000)\n    var repeatParallax = setInterval(function(){\n        if(parallaxUpdate){\n            scrollActivity()\n        }else{\n            clearInterval(repeatParallax)\n        }\n    },100)\n}\n\nvar currentIsTrackpad,\n    previosIsTrackpad\n\nfunction detectScrollResolution(e){\n    var isSafari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent)\n\n    if(e.wheelDeltaY !== undefined && e.deltaY !== undefined && !isSafari){\n    \n        var del = e.deltaY != 0 ? e.deltaY : 1,\n        delVal = Math.abs(e.wheelDeltaY/del),\n        currentIsTrackpad = delVal > 2.9 && delVal <= 3\n        \n        if(currentIsTrackpad && previosIsTrackpad){\n            $('body').addClass('tiny-scroll')\n        }else{\n            $('body').removeClass('tiny-scroll')\n        }\n        previosIsTrackpad = currentIsTrackpad\n    }else{\n        $('body').removeClass('tiny-scroll')\n    }\n}\n\n$(window).on('load resize', function(){\n    runParallax()\n    setTimeout(runParallax, 1000+100)\n})\n$(window).on('load resize scroll', scrollActivity)\nwindow.addEventListener('mousewheel', detectScrollResolution)\n$('body').on('keydown', function(e) {\n    if (e.key == \" \" || e.code == \"Space\" || e.keyCode == 32){\n        $('body').removeClass('tiny-scroll')\n    }\n})\n$('body').on('click', function(){\n    $('body').removeClass('tiny-scroll')\n})\n})(jQuery)\n}\n</script>",
+   "title": {
+    "tag": "h3",
+    "html": "Property Review"
+   },
+   "text": "<p>We evaluate your lot, setbacks, utilities, and ADU options to determine what’s possible.</p>",
+   "text2": "<p>01</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Design &amp; Layout"
+     },
+     "text": "<p>Our team measures your property and creates the first draft floor plan.</p>",
+     "text2": "<p>02</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "ADU Design"
+     },
+     "text": "<p>We develop your final layout, exterior style, elevations, and interior flow.</p>",
+     "text2": "<p>03</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Engineering &amp; Title 24"
+     },
+     "text": "<p>Engineers complete structural calculations, load plans, and energy compliance documents.</p>",
+     "text2": "<p>04</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Permit Package"
+     },
+     "text": "<p>We assemble all required drawings, notes, forms, and technical documentation.</p>",
+     "text2": "<p>05</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "City Submission"
+     },
+     "text": "<p>IMKAT submits your ADU plans directly to your city and handles all communication.</p>",
+     "text2": "<p>06</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Final Approval"
+     },
+     "text": "<p>We respond to plan check comments, update drawings, and get your ADU plans approved.</p>",
+     "text2": "<p>07</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>Everything You Need Before Construction</p>",
+   "title": {
+    "tag": "h2",
+    "html": "What’s Included in IMKAT’s<br/>Pre-Construction Package"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "What’s Included in IMKAT’s Pre-Construction Package"
+   },
+   "text": "<p>Your ADU needs a complete set of plans, reports, and documents before you can start building. We prepare everything in-house so your project moves smoothly from planning to approval.</p>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/f41b0132",
+      "titleTag": "h3",
+      "title": "Architectural Plans",
+      "description": "Floor plans, elevations, exterior style, and interior layout."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/eb04719f",
+      "titleTag": "h3",
+      "title": "3D Renderings",
+      "description": "Visual previews so you can clearly see the final design."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/fca1c40d",
+      "titleTag": "h3",
+      "title": "Structural Engineering",
+      "description": "Load calculations, framing plans, foundation details."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/1f4999c2",
+      "titleTag": "h3",
+      "title": "Site Plan",
+      "description": "Property setbacks, utilities, and ADU placement mapped accurately."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/f4749db9",
+      "titleTag": "h3",
+      "title": "Title 24 Reports",
+      "description": "Energy compliance calculations required by California law."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/3bdc13ac",
+      "titleTag": "h3",
+      "title": "Permit Submission",
+      "description": "Complete packet prepared and submitted to your city on your behalf."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/7b104561",
+      "titleTag": "h3",
+      "title": "City Corrections",
+      "description": "We handle revisions, comments, and resubmittals until approved."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/87dc50a2",
+      "titleTag": "h3",
+      "title": "Build-Ready Documents",
+      "description": "A finalized, stamped plan set ready for construction."
+     }
+    }
+   ],
+   "title3": {
+    "tag": "h2",
+    "html": "Your pre-construction phase begins with accurate design, engineering, and permits all handled by one team."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Start Your ADU With Complete, Build-Ready Plans</p>"
+  },
+  "photoPanel": {
+   "eyebrow": "<p>HOMEOWNER BENEFITS</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Designed to Make Your ADU Project Faster, Safer, and Stress-Free"
+   },
+   "text": "<p>Before construction ever begins, strong pre-construction work protects your time, budget, and peace of mind. IMKAT handles every detail up front so you never face surprise redesigns, delays, or unexpected fees later.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/6f4b9981",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> One team handles everything:</span> no coordinating architects, engineers, or permit offices."
+     },
+     {
+      "icon": "@icon/0d38f72e",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Faster approvals</span> thanks to complete, code-accurate plan sets."
+     },
+     {
+      "icon": "@icon/37bc8a0a",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Guaranteed compliance</span> with Sacramento &amp; California ADU laws."
+     },
+     {
+      "icon": "@icon/f940bae2",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Transparent pricing</span> based on accurate plans, never guesswork."
+     },
+     {
+      "icon": "@icon/563b4244",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Zero surprises during construction</span> because issues are solved before building starts."
+     }
+    ]
+   }
+  },
+  "nextSteps": {
+   "eyebrow": "<p>Explore Each Service</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Everything You Need for<br/>a Complete ADU Plan Set"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Everything You Need for a Complete ADU Plan Set"
+   },
+   "text": "<p>Each part of the pre-construction phase has its own role. Explore our design, engineering, and permitting services to understand how we prepare your ADU for approval and construction.</p>",
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/fe364784"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Design"
+     },
+     "text": "<p>Floor plans, layouts, elevations, and 3D visuals tailored to your property and lifestyle.</p>",
+     "button": {
+      "href": "/adu-design/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    },
+    {
+     "icon": {
+      "svg": "@icon/a7082d55"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Engineering"
+     },
+     "text": "<p>Structural calculations, framing plans, Title 24 energy reports, and build-ready engineering documents.</p>",
+     "button": {
+      "href": "/engineering/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    },
+    {
+     "icon": {
+      "svg": "@icon/10442b57"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Permitting"
+     },
+     "text": "<p>We submit your ADU plans to the city, manage corrections, and handle all communication until approval.</p>",
+     "button": {
+      "href": "/permits/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    }
+   ]
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-bc029f6 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"bc029f6\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9932873 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9932873\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-461c3a4 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"461c3a4\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ccf4d55 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ccf4d55\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-3a4b7f5 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3a4b7f5\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-1d53fc6 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1d53fc6\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-123cbdc elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"123cbdc\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-216dc2c elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"216dc2c\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-27ecfba elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"27ecfba\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

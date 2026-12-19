@@ -1,0 +1,457 @@
+{
+ "path": "/engineering/",
+ "root": {
+  "id": "5014",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-5014"
+ },
+ "order": [
+  "hero",
+  "intro",
+  "cardsAndPhoto",
+  "reasons",
+  "nextSteps",
+  "buildBanner",
+  "faq"
+ ],
+ "classes": {
+  "a15fd26": "elementor-hidden-mobile elementor-widget elementor-widget-image",
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
+ "moved": {
+  "6f54b65": [
+   "70a9bcc",
+   "396172d"
+  ],
+  "18900c8": [
+   "56a36de",
+   "49a148b"
+  ]
+ },
+ "ids": {
+  "ac808d6": "3c79cfa",
+  "3289684": "39e4bfa",
+  "f7a6ccd": "b2b7116",
+  "b34f8ee": "35cce57",
+  "75b2a66": "b2f3ae6",
+  "8870ea9": "6bb183d",
+  "658d873": "0267a1b",
+  "48d5ed4": "499fe84",
+  "852ab35": "ef62094",
+  "dc9a262": "4a1abbd",
+  "e6ce0b7": "a405d40",
+  "5b6a0ec": "b30d60b",
+  "d45848d": "a1771b6",
+  "fda14ae": "af19bd7"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>California ADU Engineering Services</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Complete ADU Engineering Plans for Permits and Construction"
+   },
+   "text": "<p>Our certified engineers create detailed structural and energy-compliant plans to ensure your ADU is safe, efficient, and permit-ready.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Certified engineering team"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Accurate &amp; detailed plan sets"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Seamless handoff to permitting"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Design Consultation"
+   },
+   "photo3": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list6": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "list7": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Structural &amp; Title 24 Engineering You Can Trust"
+   },
+   "photo5": {
+    "svg": "@icon/2c29e806"
+   }
+  },
+  "intro": {
+   "eyebrow": "<p>Why ADU Engineering</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Why ADU Engineering Matters"
+   },
+   "text": "<p>Behind every safe, durable, and city-approved ADU is precise engineering. This stage protects your investment, prevents costly issues, and keeps your project moving smoothly through city approvals.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062137/Group-39883.png",
+     "alt": "ADU Engineering",
+     "width": 1075,
+     "height": 400,
+     "className": "attachment-full size-full wp-image-5017",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062137/Group-39883.png 1075w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062137/Group-39883-300x112.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062137/Group-39883-1024x381.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062137/Group-39883-768x286.png 768w",
+     "sizes": "(max-width: 1075px) 100vw, 1075px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "photo3": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01061956/Group-39883-3.png",
+     "alt": "ADU Engineering",
+     "width": 390,
+     "height": 400,
+     "className": "attachment-full size-full wp-image-6659",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01061956/Group-39883-3.png 390w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01061956/Group-39883-3-293x300.png 293w",
+     "sizes": "(max-width: 390px) 100vw, 390px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/63752d93"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Seismic Safety &amp; Load Support"
+     },
+     "text": "<p>California requires ADUs to withstand earthquakes and heavy structural loads engineering ensures your ADU is built to those standards.</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/9c097f88"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Accurate, Code-Ready Plans"
+     },
+     "text": "<p>Engineered plans match Sacramento and California ADU regulations, reducing the risk of rejections, redesigns, and costly corrections.</p>"
+    }
+   ],
+   "items2": [
+    {
+     "icon": {
+      "svg": "@icon/7c1339ca"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Efficient Permit Approvals"
+     },
+     "text": "<p>Cities approve complete, engineering-accurate plans faster because everything aligns with building codes from day one.</p>"
+    },
+    {
+     "icon": {
+      "svg": "@icon/c6dda382"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Prevents Construction Problems"
+     },
+     "text": "<p>Strong engineering eliminates guesswork on site — avoiding delays, structural issues, or unexpected costs once building begins.</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>WHAT’S INCLUDED</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Everything Your ADU Engineering<br/>Needs Done In-House"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Everything Your ADU Engineering Needs Done In-House"
+   },
+   "text": "<p>We deliver a complete engineering package prepared for permits, construction, and long-term safety. No outsourcing. No delays.</p>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/10442b57",
+      "titleTag": "h3",
+      "title": "Structural Engineering",
+      "description": "Beams, loads, shear walls, seismic safety everything your ADU needs to stand strong."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/3fe37159",
+      "titleTag": "h3",
+      "title": "Load Calculations",
+      "description": "Precise calculations required for Title 24, foundation sizing, and city approval."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/074101e4",
+      "titleTag": "h3",
+      "title": "Foundation &amp; Framing Plans",
+      "description": "Complete details for slabs, footings, framing layouts, and roof structures."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/fd0513cf",
+      "titleTag": "h3",
+      "title": "Shear Wall &amp; Structural Diagrams",
+      "description": "Code-accurate engineering that protects your ADU during earthquakes and heavy loads."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/bdb0bc55",
+      "titleTag": "h3",
+      "title": "Title 24 Energy Reports",
+      "description": "State-required energy compliance prepared by certified specialists."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/6c614e7d",
+      "titleTag": "h3",
+      "title": "Build-Ready Engineering Plan Set",
+      "description": "A full set of city-ready documents stamped and prepared for permit submission."
+     }
+    }
+   ],
+   "title3": {
+    "tag": "h2",
+    "html": "Your ADU starts with accurate, engineer-stamped plans that cities approve faster all handled by one expert team."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Start Your ADU With Safe, Code-Accurate Engineering Plans</p>"
+  },
+  "reasons": {
+   "eyebrow": "<p>Why Good Engineering Matters</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Engineering That Saves<br/>You Time, Money, and Headaches"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Engineering That Saves You Time, Money, and Headaches"
+   },
+   "text": "<p>Engineering is more than calculations it determines how smoothly your ADU gets approved, how much it costs to build, and how safely it stands for decades. With IMKAT, you get precise engineering that prevents delays and keeps your project on track.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Faster Permits"
+     },
+     "text": "<p>Accurate plans mean fewer corrections, quicker approvals, and a smoother path through the city.</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Lower Construction Costs"
+     },
+     "text": "<p>Proper engineering avoids unnecessary materials and prevents costly change orders during the build.</p>"
+    }
+   ],
+   "title3": {
+    "tag": "h3",
+    "html": "Built for Long-Term Durability"
+   },
+   "text2": "<p>Your ADU is engineered to last — structurally sound, energy-efficient, and future-proof.</p>",
+   "title4": {
+    "tag": "h3",
+    "html": "Code-Correct &amp; Safe"
+   },
+   "text3": "<p>Every detail meets California building codes, seismic rules, and energy requirements.</p>",
+   "title5": {
+    "tag": "h3",
+    "html": "Optimized for Your Property"
+   },
+   "text4": "<p>We tailor engineering to your site, soil, setbacks, utilities, and ADU layout.</p>",
+   "title6": {
+    "tag": "h3",
+    "html": "Zero Re-Design Surprises"
+   },
+   "text5": "<p>Engineering and design are aligned in-house, so nothing clashes later during construction.</p>"
+  },
+  "nextSteps": {
+   "eyebrow": "<p>EXPLORE PRE-CONSTRUCTION SERVICES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Everything Your ADU Engineering Needs Done In-House"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Everything Your ADU Engineering Needs Done In-House"
+   },
+   "text": "<p>Engineering is just one part of a successful ADU. Continue your journey with the IMKAT team that handles every phase — from design to permits.</p>",
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/2bd4569e"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Design"
+     },
+     "text": "<p>Floor plans, layouts, elevations, and 3D visuals tailored to your property and lifestyle.</p>",
+     "button": {
+      "href": "/adu-design/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    },
+    {
+     "icon": {
+      "svg": "@icon/10442b57"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "ADU Permitting"
+     },
+     "text": "<p>We submit your ADU plans to the city, manage corrections, and handle all communication until approval.</p>",
+     "button": {
+      "href": "/permits/",
+      "icon": "@icon/5f52b9f4",
+      "label": "Learn More"
+     }
+    }
+   ]
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Get Engineer-Stamped ADU Plans Ready for City Approval"
+   },
+   "text": "<p>Avoid delays, mistakes, and rejected plans. Let our engineering team prepare a complete, permit-ready plan set tailored to your property.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get Engineer-Stamped ADU Plans Ready for City Approval"
+   },
+   "text2": "<p>Avoid delays, mistakes, and rejected plans. Let our engineering team prepare a complete, permit-ready plan set tailored to your property.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What does ADU engineering include?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-cfe720e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cfe720e\" data-widget_type=\"text-editor.default\"> <p data-end=\"367\" data-start=\"146\">ADU engineering involves preparing the technical plans required to safely build your unit. This includes structural calculations, foundation plans, framing details, and ensuring the design meets California building codes.</p> </div>"
+    },
+    {
+     "question": "Why is engineering required for an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d520afa elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d520afa\" data-widget_type=\"text-editor.default\"> <p data-end=\"610\" data-start=\"419\">Engineering is required to ensure your ADU is structurally safe and compliant with local regulations. These plans are also necessary to obtain city permits and move forward with construction.</p> </div>"
+    },
+    {
+     "question": "Does IMKAT handle the engineering process?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f4e104e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f4e104e\" data-widget_type=\"text-editor.default\"> <p data-end=\"865\" data-start=\"665\">Yes. We coordinate the entire engineering process for you. Our team works with licensed engineers to prepare all required documents and ensure everything aligns with your design and city requirements.</p> </div>"
+    },
+    {
+     "question": "Is engineering included in the ADU process?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9a0d5c0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a0d5c0\" data-widget_type=\"text-editor.default\"> <p data-end=\"947\" data-start=\"921\">Most ADU projects require:</p><p data-end=\"1080\" data-start=\"949\">• Structural engineering plans<br data-end=\"982\" data-start=\"979\"/>• Foundation and framing details<br data-end=\"1017\" data-start=\"1014\"/>• Roof load calculations<br data-end=\"1044\" data-start=\"1041\"/>• Seismic compliance documentation</p> </div>"
+    }
+   ]
+  }
+ }
+}

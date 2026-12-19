@@ -1,0 +1,354 @@
+{
+ "path": "/bay-area/3-bedroom-adu-models/",
+ "like": "/3-bedroom-adu-models/",
+ "order": [
+  "hero",
+  "categoryModels",
+  "featuredHome",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "liveReviews",
+  "buildBanner",
+  "liveFaq"
+ ],
+ "classes": {
+  "3dc736b": "elementor-widget__width-inherit elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading",
+  "5f8e86b": "elementor-widget__width-inherit elementor-hidden-mobile elementor-widget elementor-widget-heading"
+ },
+ "moved": {
+  "e845137": null
+ },
+ "ids": {
+  "c57b103": "f5ea034",
+  "925765d": "dc65785",
+  "e845137": "848256f",
+  "89d877e": "8484526",
+  "3dc736b": "813c875",
+  "5f8e86b": "c96bf48",
+  "d28df4c": "174f77a",
+  "7355bf3": "09f527b",
+  "cf8948d": "45cec90",
+  "4a5fb7e": "d8b4d93",
+  "d424b4a": "38e94b2",
+  "a1155c7": "bc08703",
+  "9f103bd": "f3edd4e",
+  "f8e6a58": "3e30bb6",
+  "31c56aa": "58c5276",
+  "2427f3d": "b63ba71",
+  "81f5512": "c27da26",
+  "ae88ce1": "8127249",
+  "a190871": "88335df",
+  "0129041": "aac3af7",
+  "8e637e0": "29a43b4",
+  "edd8366": "4926735",
+  "c8102b5": "79178ab",
+  "4676a4c": "91722b6",
+  "392a496": "74ad5e7",
+  "afd973a": "0d8f72e",
+  "e3d418e": "5694a5b",
+  "ac808d6": "5c65383",
+  "3289684": "bad41bc",
+  "f7a6ccd": "3e8ce63",
+  "b34f8ee": "220f2ca",
+  "75b2a66": "047457f",
+  "8870ea9": "7b5c43c",
+  "658d873": "7ec5ebb",
+  "48d5ed4": "1f20a66",
+  "852ab35": "8221a7f",
+  "dc9a262": "2bd15cd",
+  "e6ce0b7": "aa953d6",
+  "5b6a0ec": "0e8ffdf",
+  "d45848d": "9317f36",
+  "fda14ae": "a06e534",
+  "d2d4763": "b1488a6",
+  "19bd047": "0b836fe",
+  "d23f2e7": "4a32a29",
+  "bf296ae": "48109ab",
+  "f43f253": "a1ec2ba",
+  "352b2af": "b713292",
+  "a2cae9a": "d46c24e",
+  "f58fcf3": "a09fd36",
+  "89ce5cc": "019c812",
+  "96f8a39": "72bff59"
+ },
+ "sections": {
+  "hero": {
+   "text": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">IMKAT’s most spacious ADUs — designed for growing families, multigenerational living, or a high-value rental. Each model combines generous living space, energy efficiency and timeless architecture to deliver the comfort of a full-sized home.</p>",
+   "button2": {
+    "href": "/bay-area/adu-projects/"
+   },
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "text3": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">IMKAT’s most spacious ADUs — designed for growing families, multigenerational living, or a high-value rental. Each model combines generous living space, energy efficiency and timeless architecture to deliver the comfort of a full-sized home.</p>"
+  },
+  "categoryModels": {
+   "text": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">Explore our three-bedroom ADU models — designed for families, rentals and multigenerational living. Each one features an open-concept plan, modern finishes and energy-efficient construction, creating a full-size living experience in your backyard.</p>"
+  },
+  "featuredHome": {
+   "featured": {}
+  },
+  "benefits": {
+   "text": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">Accessory dwelling units are how Bay Area homeowners add housing without buying land. From rental income to multigenerational living, an ADU adds long-term value, flexibility and financial options — and at three bedrooms, it is a full home rather than an annexe.</p>",
+   "title2": {
+    "html": "Earn More From Your Property"
+   },
+   "text2": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">A three-bedroom ADU is the highest-earning unit we build. In the Bay Area, three-bedroom rents run from around $4,300 in San Jose and Walnut Creek to considerably more on the Peninsula and in San Francisco.</p>",
+   "text3": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">Private quarters for extended family, a home office or a guest suite — with genuine separation rather than a converted spare room.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text4": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">Private quarters for extended family, a home office or a guest suite — with genuine separation rather than a converted spare room.</p>",
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "title5": {
+    "html": "Permit-Ready Construction"
+   },
+   "text5": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">Design, engineering and permitting handled in-house, with all city approvals managed by IMKAT.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">A permitted three-bedroom ADU adds substantial finished square footage and the strongest income stream of any ADU size.</p>"
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">A flexible home that evolves with your family — adding both convenience and long-term financial security.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>BUILT WITH EVERYTHING YOU NEED — ZERO STRESS</p>",
+   "title": {
+    "html": "From Structure to Style Everything’s Included"
+   },
+   "title2": {
+    "html": "From Structure to Style Everything’s Included"
+   },
+   "text": "<p data-lfile-container=\"707258b5-8eb1-4e41-97ec-f98ce2f643ce\" data-pm-slice=\"1 1 []\">Every IMKAT 2-Bedroom ADU arrives as a complete, move-in-ready space — built with quality materials, efficient systems and finishes that last.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Foundation, framing, roofing, plumbing and electrical — handled by licensed California contractors, CSLB #1094866."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Flooring, lighting, trim and paint included, so the ADU is ready for living or letting straight away."
+      }
+     },
+     "2": {
+      "card": {
+       "title": "Modern Kitchen",
+       "description": "Full-sized layouts with energy-efficient appliances, quartz countertops and custom cabinetry."
+      }
+     },
+     "3": {
+      "card": {
+       "title": "Full Bathrooms",
+       "description": "Modern fixtures, full showers and water-saving systems throughout."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Energy-Efficient Build",
+       "description": "Insulated walls, LED lighting and HVAC designed to keep running costs down and meet Title 24 standards."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "We manage grading, permits and utility connections, backed by workmanship and structural warranty coverage."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Turn your backyard into a spacious, income-generating two-bedroom ADU — expertly built, fully permitted and designed to last."
+   },
+   "text2": "<p>Your 2-Bedroom ADU Journey Starts with the Right Estimate</p>"
+  },
+  "paymentPlans": {
+   "text": "<p data-lfile-container=\"93ff75dc-6776-4acd-86a7-4e0f4c61d6c4\" data-pm-slice=\"1 1 []\">A three-bedroom ADU is the largest project we build, and financing is how most homeowners approach it. Whether you are creating a full family home, a long-term rental or a multigenerational suite, our lending partners help you start now and pay over time.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/6cde3a58",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Low-Interest ADU Loans:</span> Special financing programs for 3-bedroom backyard units."
+     },
+     {
+      "icon": "@icon/ad796665",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Use home equity, keep your rate: </span> A HELOC or home equity loan sits alongside your existing mortgage instead of replacing it."
+     },
+     {
+      "icon": "@icon/563b4244",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Approval Process:</span> Get pre-qualified for your 3-bedroom ADU in just a few days."
+     },
+     {
+      "icon": "@icon/f96e0a61",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Add Value Instantly:</span> A 1-bedroom ADU can increase your property’s worth by up to 30%."
+     }
+    ]
+   },
+   "button": {
+    "href": "/bay-area/adu-finance/"
+   },
+   "list2": null
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "dbfd0f0",
+    "widget": "4300de7"
+   },
+   "text": "<p data-lfile-container=\"221c47ef-dfeb-4949-9aca-379264d98ee4\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Tell us your address and we will tell you what your city allows — size, setbacks, fees and a realistic cost range for your lot.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed and insured California builders — CSLB #1094866"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"26150335-7d9e-470a-af7a-444ae12cdba9\" data-pm-slice=\"1 1 []\">Tell us your address and we will tell you what your city allows — size, setbacks, fees and a realistic cost range for your lot.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed and insured California builders — CSLB #1094866"
+      }
+     }
+    }
+   }
+  },
+  "liveFaq": {
+   "ids": {
+    "section": "1383db5",
+    "aside": "9dfccce",
+    "card": "ddb86b1",
+    "title": "c94e174",
+    "text": "72fa165",
+    "contact": "43f049f",
+    "button": "245b0f9",
+    "list": "edd2d33",
+    "accordion": "77801f6",
+    "items": [
+     [
+      "1250",
+      "222e109",
+      "3c16be4"
+     ],
+     [
+      "1251",
+      "4a57b1f",
+      "28806aa"
+     ],
+     [
+      "1252",
+      "d4692e0",
+      "5c0e5a1"
+     ],
+     [
+      "1253",
+      "7cedd3f",
+      "0dd14d6"
+     ],
+     [
+      "1254",
+      "8bc3c94",
+      "e52740a"
+     ],
+     [
+      "1255",
+      "fb0e643",
+      "c6f23bc"
+     ],
+     [
+      "1256",
+      "289f5f0",
+      "2bd7725"
+     ],
+     [
+      "1257",
+      "9e3cdf0",
+      "7d84918"
+     ],
+     [
+      "1258",
+      "5841523",
+      "97f6fb3"
+     ]
+    ]
+   },
+   "faq": {
+    "title": "Frequently Asked<br/>Questions About ADUs",
+    "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
+    "contact": "<p>Didn’t find your answer?</p>",
+    "button": "Talk to an ADU Expert",
+    "questions": [
+     {
+      "question": "What are the benefits of building an ADU?",
+      "answer": "<p dir=\"ltr\">ADUs offer several advantages:</p><ul dir=\"ltr\"><li><strong>Rental income:</strong> Bay Area rents are among the highest in the country — a one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city.</li><li><strong>Housing without land:</strong> add a home without buying additional land or new infrastructure.</li><li><strong>Family flexibility:</strong> extended family can live close while everyone keeps their privacy.</li><li><strong>Efficient use of space:</strong> turns underused yard or garage into permitted, finished square footage.</li></ul>"
+     },
+     {
+      "question": "Do ADUs require separate utility connections?",
+      "answer": "<p dir=\"ltr\">An ADU can share utilities with the main house or have its own meters. Some Bay Area cities require separate sewer and water connections — it varies by jurisdiction.</p><p dir=\"ltr\">The item worth planning for early is electrical. Many Bay Area homes, particularly older housing in Berkeley, Oakland and San Francisco, still run 100-amp service that won’t support an ADU’s load alongside the main house. A panel upgrade is common and PG&amp;E scheduling can add time. Our consultants assess your panel during the site visit so it’s in the estimate rather than a surprise mid-build.</p>"
+     },
+     {
+      "question": "How much does it cost to build an ADU in California?",
+      "answer": "<p dir=\"ltr\">Bay Area ADU costs run higher than California averages, driven by labor rates, seismic and energy requirements, and city-by-city permit fees.</p><p dir=\"ltr\">Typical ranges for a fully permitted detached ADU:</p><ul dir=\"ltr\"><li><strong>$250,000 to $450,000</strong> for most projects</li><li><strong>$300 to $500 per square foot</strong>, depending on size, site conditions and finish level</li></ul><p dir=\"ltr\">Garage conversions sit at the lower end, since the shell already exists. Detached new builds sit higher. Hillside lots, difficult access, long utility runs and raised foundations push costs up — site constraints alone can add 10–40% in parts of the East Bay hills, Marin and the Peninsula.</p><p dir=\"ltr\">Costs also vary across the region. San Francisco carries the highest permit fees and labor rates; Solano and parts of the North Bay run lower.</p><p dir=\"ltr\">View our models and speak with an ADU specialist for pricing on your property. Our estimates itemize city permit and impact fees separately rather than folding them into one number.</p>"
+     },
+     {
+      "question": "What permits are required for an ADU in California?",
+      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>You need building, zoning and utility permits, submitted to your city rather than the county — and every Bay Area city runs its own ADU ordinance on top of state law, with its own fees, submission requirements and review queue.</p></div></div></div>"
+     },
+     {
+      "question": "Can I rent out my ADU?",
+      "answer": "<p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p>"
+     },
+     {
+      "question": "What are the size limits for an ADU in the Bay Area?",
+      "answer": "<p dir=\"ltr\">State law sets the baseline:</p><ul dir=\"ltr\"><li><strong>Detached ADUs:</strong> up to 1,200 sq. ft.</li><li><strong>Attached ADUs:</strong> up to 50% of the primary home’s size, or 800 sq. ft., whichever is larger</li><li><strong>JADUs:</strong> up to 500 sq. ft.</li></ul><p dir=\"ltr\">Your city’s ordinance sits on top of those, and Bay Area cities vary — some allow the full state maximum, others apply tighter lot coverage, setback or height rules that limit what actually fits. State law also prevents a city from blocking an ADU of at least 800 sq. ft. that meets basic setback and height requirements.</p><p dir=\"ltr\">For your exact limits, tell us your address and we’ll confirm them against your city’s current ordinance.</p>"
+     },
+     {
+      "question": "Can I sell an ADU separately from my home?",
+      "answer": "<p dir=\"ltr\">Usually no — an ADU is part of the main property and is sold with it.</p><p dir=\"ltr\">There is one route worth knowing about. State law now allows cities to adopt ordinances permitting an ADU to be sold separately as a condominium, but it only applies where the city has chosen to adopt it, and most have not. Separately, SB 9 allows lot splits in certain circumstances, which is a different mechanism with its own conditions.</p><p dir=\"ltr\">Both are narrow and local. If separate ownership matters to your plans, raise it at the consultation and we’ll tell you whether your city offers a path.</p>"
+     },
+     {
+      "question": "How do ADUs impact property taxes?",
+      "answer": "<p dir=\"ltr\">Adding an ADU triggers a reassessment of the new unit only — your main home keeps its existing Prop 13 basis. The increase is typically 1–1.25% of the ADU’s assessed value.</p><p dir=\"ltr\">On a Bay Area build, that means something like $3,000 to $5,000 a year on a $300,000–$400,000 ADU. Prop 13 then caps future annual increases at 2%.</p>"
+     },
+     {
+      "question": "Do you provide financing?",
+      "answer": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"nofollow noopener\" target=\"_blank\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/bay-area/adu-finance/\">Learn More Here</a></p>"
+     }
+    ],
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:Rental income: Bay Area rents are among the highest in the country \\u2014 a one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city.Housing without land: add a home without buying additional land or new infrastructure.Family flexibility: extended family can live close while everyone keeps their privacy.Efficient use of space: turns underused yard or garage into permitted, finished square footage.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU can share utilities with the main house or have its own meters. Some Bay Area cities require separate sewer and water connections \\u2014 it varies by jurisdiction.The item worth planning for early is electrical. Many Bay Area homes, particularly older housing in Berkeley, Oakland and San Francisco, still run 100-amp service that won\\u2019t support an ADU\\u2019s load alongside the main house. A panel upgrade is common and PG&amp;E scheduling can add time. Our consultants assess your panel during the site visit so it\\u2019s in the estimate rather than a surprise mid-build.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bay Area ADU costs run higher than California averages, driven by labor rates, seismic and energy requirements, and city-by-city permit fees.Typical ranges for a fully permitted detached ADU:$250,000 to $450,000 for most projects$300 to $500 per square foot, depending on size, site conditions and finish levelGarage conversions sit at the lower end, since the shell already exists. Detached new builds sit higher. Hillside lots, difficult access, long utility runs and raised foundations push costs up \\u2014 site constraints alone can add 10\\u201340% in parts of the East Bay hills, Marin and the Peninsula.Costs also vary across the region. San Francisco carries the highest permit fees and labor rates; Solano and parts of the North Bay run lower.View our models and speak with an ADU specialist for pricing on your property. Our estimates itemize city permit and impact fees separately rather than folding them into one number.\"}},{\"@type\":\"Question\",\"name\":\"What permits are required for an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You need building, zoning and utility permits, submitted to your city rather than the county \\u2014 and every Bay Area city runs its own ADU ordinance on top of state law, with its own fees, submission requirements and review queue.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.\"}},{\"@type\":\"Question\",\"name\":\"What are the size limits for an ADU in the Bay Area?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"State law sets the baseline:Detached ADUs: up to 1,200 sq. ft.Attached ADUs: up to 50% of the primary home\\u2019s size, or 800 sq. ft., whichever is largerJADUs: up to 500 sq. ft.Your city\\u2019s ordinance sits on top of those, and Bay Area cities vary \\u2014 some allow the full state maximum, others apply tighter lot coverage, setback or height rules that limit what actually fits. State law also prevents a city from blocking an ADU of at least 800 sq. ft. that meets basic setback and height requirements.For your exact limits, tell us your address and we\\u2019ll confirm them against your city\\u2019s current ordinance.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually no \\u2014 an ADU is part of the main property and is sold with it.There is one route worth knowing about. State law now allows cities to adopt ordinances permitting an ADU to be sold separately as a condominium, but it only applies where the city has chosen to adopt it, and most have not. Separately, SB 9 allows lot splits in certain circumstances, which is a different mechanism with its own conditions.Both are narrow and local. If separate ownership matters to your plans, raise it at the consultation and we\\u2019ll tell you whether your city offers a path.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Adding an ADU triggers a reassessment of the new unit only \\u2014 your main home keeps its existing Prop 13 basis. The increase is typically 1\\u20131.25% of the ADU\\u2019s assessed value.On a Bay Area build, that means something like $3,000 to $5,000 a year on a $300,000\\u2013$400,000 ADU. Prop 13 then caps future annual increases at 2%.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
+   },
+   "href": "/bay-area/contact-us/"
+  },
+  "reviewsWall": null,
+  "faq": null
+ }
+}

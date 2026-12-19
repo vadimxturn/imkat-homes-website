@@ -1,0 +1,93 @@
+{
+ "path": "/reno/career/",
+ "like": "/career/",
+ "order": [
+  "simpleHero",
+  "openings",
+  "photoBanner",
+  "liveReviews",
+  "buildBanner"
+ ],
+ "sections": {
+  "simpleHero": {
+   "title": {
+    "html": "Careers at IMKAT Homes in Northern Nevada"
+   },
+   "text": "<p data-lfile-container=\"e9cbda18-7d6a-4210-b04f-f73cd39add06\" data-pm-slice=\"1 1 []\">We are not just building ADUs. We are building a Northern Nevada division from the ground up, and looking for the people who will shape it. Reno legalized accessory dwelling units in October 2025, and we are here to build them well.</p>"
+  },
+  "openings": {
+   "title": {
+    "html": "Current Openings in Northern Nevada"
+   },
+   "text": "<p data-lfile-container=\"e9cbda18-7d6a-4210-b04f-f73cd39add06\" data-pm-slice=\"1 1 []\">Explore our latest opportunities in design, engineering, project management and construction. Join a team committed to quality, clear communication and making housing more accessible across Northern Nevada.</p>"
+  },
+  "photoBanner": {
+   "text": "<p data-lfile-container=\"e9cbda18-7d6a-4210-b04f-f73cd39add06\" data-pm-slice=\"1 1 []\">We are always looking for driven, skilled people who want to build better homes across Northern Nevada. If you do not see a role that fits today, we still want to hear from you, especially if you know this market.</p>",
+   "list": {
+    "items": [
+     {
+      "icon": "@icon/f7db5e08",
+      "html": "Be the first to know about new roles"
+     },
+     {
+      "icon": "@icon/f7db5e08",
+      "html": "Work with an experienced, supportive team"
+     },
+     {
+      "icon": "@icon/f7db5e08",
+      "html": "Grow your career with a builder of 250+ completed ADUs"
+     },
+     {
+      "icon": "@icon/f7db5e08",
+      "html": "Help shape a division from its first project"
+     }
+    ]
+   },
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "8ee4c7f",
+    "widget": "ac3e92e"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Build With Us in Northern Nevada"
+   },
+   "text": "<p data-lfile-container=\"e9cbda18-7d6a-4210-b04f-f73cd39add06\" data-pm-slice=\"1 1 []\">Join the team bringing 250+ ADUs’ worth of experience to Reno, Sparks and Washoe County.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Design, engineering, permitting and construction under one roof"
+      },
+      "1": {
+       "html": "California license #1094866"
+      },
+      "2": {
+       "html": "A division being built from the ground up"
+      }
+     }
+    }
+   },
+   "text2": "<p>You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  },
+  "reviewsWall": null
+ }
+}

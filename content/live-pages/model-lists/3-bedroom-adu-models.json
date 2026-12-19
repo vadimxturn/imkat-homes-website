@@ -1,0 +1,441 @@
+{
+ "path": "/3-bedroom-adu-models/",
+ "root": {
+  "id": "5490",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-5490"
+ },
+ "order": [
+  "hero",
+  "categoryModels",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "reviewsWall",
+  "buildBanner",
+  "faq"
+ ],
+ "classes": {
+  "392a496": "e-con-full el-floating e-flex e-con e-child"
+ },
+ "moved": {
+  "22bea7f": [
+   "51efe00",
+   "83f701a",
+   "652a413"
+  ],
+  "e845137": [
+   "89d877e",
+   "5f8e86b",
+   "3dc736b",
+   "d28df4c"
+  ]
+ },
+ "ids": {
+  "c57b103": "0f4d5b2",
+  "925765d": "3fac719",
+  "e845137": "89dca17",
+  "89d877e": "64e6d5a",
+  "3dc736b": "01bec1d",
+  "5f8e86b": "f2ced72",
+  "d28df4c": "5656db4",
+  "7355bf3": "76d94fa",
+  "cf8948d": "c7a8e5c",
+  "4a5fb7e": "96d9264",
+  "d424b4a": "cc248e7",
+  "a1155c7": "a656b77",
+  "9f103bd": "1839cce",
+  "f8e6a58": "51e225d",
+  "31c56aa": "7491387",
+  "2427f3d": "613b1c8",
+  "81f5512": "3192a44",
+  "ae88ce1": "aefa3bf",
+  "a190871": "dcda3c8",
+  "0129041": "ed01e93",
+  "8e637e0": "028e106",
+  "edd8366": "6279611",
+  "c8102b5": "77c6982",
+  "4676a4c": "c661eba",
+  "392a496": "746ccd8",
+  "afd973a": "58a6d5d",
+  "e3d418e": "dbe1d3e"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>3-BEDROOM ADU MODELS</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Three Bedroom ADU Models and Floor Plans"
+   },
+   "text": "<p>Discover IMKAT’s most versatile 3-bedroom ADUs — thoughtfully designed for growing families, multi-generational living, or creating a high-value rental home. Each model blends generous living space, energy efficiency, and timeless architecture to deliver the comfort and functionality of a full-sized home.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   },
+   "button2": {
+    "href": "/adu-projects/",
+    "icon": "@icon/265958b9",
+    "label": "View Completed Projects"
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "text2": "<p>3-BEDROOM ADU MODELS</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Three Bedroom ADU Models and Floor Plans"
+   },
+   "text3": "<p>Discover IMKAT’s most versatile 3-bedroom ADUs — thoughtfully designed for growing families, multi-generational living, or creating a high-value rental home. Each model blends generous living space, energy efficiency, and timeless architecture to deliver the comfort and functionality of a full-sized home.</p>",
+   "button3": {
+    "icon": "@icon/0c93114f",
+    "label": "View Completed Projects"
+   },
+   "button4": {
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   }
+  },
+  "categoryModels": {
+   "eyebrow": "<p>Explore Designs That Fit Your Space</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Find the Perfect 3-Bedroom ADU for Your Property"
+   },
+   "text": "<p>Explore our fully permitted 3-bedroom ADU models — designed for families, rentals, and multigenerational living. Each spacious model features an open-concept floor plan, modern finishes, and energy-efficient construction to create a comfortable, full-size living experience in your backyard.</p>",
+   "models": {
+    "category": "3-bedroom-adu-model",
+    "bathrooms": [
+     {
+      "value": "",
+      "label": "Select Bathroom"
+     },
+     {
+      "value": "2",
+      "label": "2 Bathroom"
+     }
+    ],
+    "areas": [
+     {
+      "value": "",
+      "label": "Select Area"
+     },
+     {
+      "value": "1,035",
+      "label": "1,035 sq"
+     },
+     {
+      "value": "1,185",
+      "label": "1,185 sq"
+     }
+    ]
+   }
+  },
+  "benefits": {
+   "eyebrow": "<p>PRACTICAL, SPACIOUS, AND FAMILY-READY</p>",
+   "title": {
+    "tag": "h2",
+    "html": "The Smartest Way to Add<br/>Value to Your Property"
+   },
+   "text": "<p>Accessory Dwelling Units (ADUs) are no longer just a trend they’re a movement. From generating rental income to creating multigenerational living space, ADUs add long-term value, flexibility, and financial freedom for homeowners.</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Earn More from Your Property"
+   },
+   "text2": "Generate up to <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: bold; line-height: normal;\">$4,000–$5,000/month</span> in long-term or short-term rental income from your backyard 3-bedroom ADU.",
+   "title3": {
+    "tag": "h2",
+    "html": "Expand<br/>Living Space"
+   },
+   "text3": "<p>Create private quarters for extended family, a home office, or a guest suite all while maintaining comfort and privacy</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062105/image-5-4.png",
+     "alt": "ADU",
+     "width": 160,
+     "height": 200,
+     "className": "attachment-full size-full wp-image-5590",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h2",
+    "html": "Expand Living Space"
+   },
+   "text4": "<p>Create private quarters for extended family, a home office, or a guest suite all while maintaining comfort and privacy</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062106/image-5-3.png",
+     "alt": "ADU Building",
+     "width": 282,
+     "height": 244,
+     "className": "attachment-large size-large wp-image-5574",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title5": {
+    "tag": "h2",
+    "html": "Fast, Permit-Ready Construction"
+   },
+   "text5": "<p>Our streamlined process helps you move from design to construction faster, with all city approvals handled by IMKAT.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Increase Property Value"
+     },
+     "text": "Boost your home’s resale value by up to <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">40%</span> with a premium, fully permitted 3-bedroom ADU."
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Future-Proof Your Lifestyle"
+     },
+     "text": "<p>Build a flexible home that evolves with your family — adding both convenience and long-term financial security.</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>BUILT WITH EVERYTHING YOU NEED ZERO COMPROMISE</p>",
+   "title": {
+    "tag": "h2",
+    "html": "From Structure to Style, Everything’s Included"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "From Structure to Style, Everything’s Included"
+   },
+   "text": "<p>Every IMKAT 3-Bedroom ADU comes as a complete, move-in-ready home — built with high-quality materials, advanced systems, and stylish finishes that balance comfort, space, and long-term durability.</p>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/72603276",
+      "titleTag": "h3",
+      "title": "Full ADU Construction Package",
+      "description": "Foundation, framing, roofing, plumbing, and electrical — handled by certified California contractors for superior strength and longevity."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/aa9e5253",
+      "titleTag": "h3",
+      "title": "Move-In-Ready Interiors",
+      "description": "Premium flooring, lighting, trim, and paint included — your ADU is fully ready for living, renting, or hosting from day one."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/c7a0d4b7",
+      "titleTag": "h3",
+      "title": "Modern Kitchen Design",
+      "description": "Spacious kitchens with quartz countertops, soft-close cabinetry, and energy-efficient appliances designed for family use and entertaining."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/a6b2ecf3",
+      "titleTag": "h3",
+      "title": "Luxury Bathroom Setup",
+      "description": "Includes full-size showers, soaking tubs, and premium fixtures for a spa-like bathroom experience in your backyard home."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9f096056",
+      "titleTag": "h3",
+      "title": "Energy-Efficient",
+      "description": "Insulated walls, LED lighting, HVAC, and solar-ready options that reduce energy costs and meet the latest Title 24 standards."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9358cd8a",
+      "titleTag": "h3",
+      "title": "Permits, Site Work &amp; Warranty",
+      "description": "We handle all grading, permits, and utility connections — backed by our full workmanship and structural warranty coverage."
+     }
+    }
+   ],
+   "title3": {
+    "tag": "h2",
+    "html": "Turn your backyard into a spacious, full-featured 3-bedroom ADU — expertly built, fully permitted, and designed for modern family living."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Your 3-Bedroom ADU Journey Starts with the Right Estimate</p>"
+  },
+  "paymentPlans": {
+   "eyebrow": "<p>financing option</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Flexible Financing for Your 3-Bedroom ADU"
+   },
+   "text": "<p>Building your dream 3-bedroom ADU is easier than ever with IMKAT’s flexible payment options. Whether you’re creating a full-family home, a long-term rental, or a multigenerational suite, our tailored financing plans help you start now and pay over time — without compromising on quality.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/6cde3a58",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Low-Interest ADU Loans:</span> Special financing programs designed exclusively for 3-bedroom ADU projects."
+     },
+     {
+      "icon": "@icon/ad796665",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start Now, Pay Later:</span> Begin construction with little to no upfront cost and manageable monthly payments."
+     },
+     {
+      "icon": "@icon/563b4244",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Loan Approval:</span> Get pre-qualified quickly and move closer to completing your spacious 3-bedroom ADU."
+     },
+     {
+      "icon": "@icon/f96e0a61",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Boost Property Value Instantly:</span> A 3-bedroom ADU can increase your property’s worth by up to 40% while generating stable rental income."
+     }
+    ]
+   },
+   "button": {
+    "href": "/adu-finance/",
+    "icon": "@icon/0fbc9784",
+    "label": "Explore 3-Bedroom ADU Financing Options"
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-65d2954 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"65d2954\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-2267451 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2267451\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d40fc74 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d40fc74\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-01a6fe9 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"01a6fe9\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-00ccbd8 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"00ccbd8\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-348346c elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"348346c\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-447dd5a elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"447dd5a\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-a0c6951 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"a0c6951\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-6e998c8 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"6e998c8\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

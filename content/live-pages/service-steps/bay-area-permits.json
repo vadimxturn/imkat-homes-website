@@ -1,0 +1,218 @@
+{
+ "path": "/bay-area/permits/",
+ "like": "/permits/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>ADU Permitting Services in Bay Area</p>",
+   "title": {
+    "html": "ADU Permitting in the Bay Area, From Submission to Approval"
+   },
+   "text": "<p>Permitting is the most time-consuming part of an ADU project, and it does not have to be yours. We prepare complete plan sets, submit to your city, manage every revision, and handle all communication until the permit is issued.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "250+ ADU permits prepared and submitted"
+      },
+      "1": {
+       "html": "Experienced across Bay Area cities — every ordinance, every plan check desk"
+      },
+      "3": {
+       "html": "Accurate documentation that keeps corrections down"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "title": {
+    "html": "Permits Decide Whether Your ADU Moves Forward or Stalls<br/>"
+   },
+   "text": "<p>ADU permitting is more than paperwork. It is a required approval that determines how long your project takes, what it costs, and whether construction can begin at all. Every Bay Area city has its own zoning rules, documentation standards and plan check requirements, and one missing detail can add weeks. We handle every plan, form and correction properly the first time.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Incomplete or incorrect submissions can add months to your timeline — and because each Bay Area city runs its own process, what passes in one does not always pass in the next.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Complete Documentation From the Start"
+      },
+      "text": "<p>Accurate plans and engineering reduce revisions and prevent rejections.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Full Code and Ordinance Compliance"
+      },
+      "text": "<p>We meet California building code, Title 24, fire separation, setbacks and your city’s specific requirements.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "We Deal With the City, Not You"
+      },
+      "text": "<p>We handle the emails, calls, comments and updates so you do not have to.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "title": {
+    "html": "Complete ADU Permitting, Managed for You<br/>"
+   },
+   "text": "We prepare the documents, submit to the city, respond to corrections and secure final approval. No guesswork, and no back-and-forth with the building department for you.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "We prepare and submit every required document to your local building department."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "We track the application, handle communication and manage every request from the city."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "We respond to plan check comments and update drawings until everything meets the standard."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Every corrected document is resubmitted, monitored and pushed through to approval."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "A finalized, build-ready plan set including architecture, engineering and Title 24."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "From submitted to approved, cleared for construction."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your permit moves cleanly when one team manages every document, correction and city communication."
+   }
+  },
+  "reasons": {
+   "title": {
+    "html": "Why Let IMKAT Handle Your ADU Permit<br/>"
+   },
+   "text": "The process moves more smoothly when one team owns every document and every city conversation.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Complete Submittals"
+      },
+      "text": "<p>Plans go in complete and code-ready, which is what keeps an application from bouncing on its first review.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "One Package, One Team"
+      },
+      "text": "<p>Design, engineering and permitting are produced in-house, so the drawings, the calculations and the application agree with each other.</p>"
+     }
+    }
+   },
+   "title3": {
+    "html": "One Point of Contact"
+   },
+   "text2": "<p>The same project manager from permit approval through final walkthrough.</p>",
+   "title4": {
+    "html": "Fees Itemized, Not Buried"
+   },
+   "text3": "<p>City permit and impact fees are listed separately in your estimate, so you can see what is the build and what is the city.</p>",
+   "text4": "<p>No calling the permit office, chasing updates or decoding requirements — we handle it.</p>",
+   "title6": {
+    "html": "You Know Where It Stands"
+   },
+   "text5": "<p>We tell you what the city has come back with and what we are doing about it, rather than going quiet between milestones.</p>"
+  },
+  "nextSteps": {
+   "text": "<p>Permitting is one part of a successful ADU. Continue with the team that handles every phase — from design through construction.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "button": {
+       "href": "/bay-area/adu-design/"
+      }
+     },
+     "1": {
+      "button": {
+       "href": "/bay-area/engineering/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Let Us Handle Your Bay Area ADU Permit"
+   },
+   "text": "<p>Avoid delays, incomplete submissions and rejected plans. We prepare the full package, submit it to your city, and manage every correction through to approval.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Let Us Handle Your Bay Area ADU Permit"
+   },
+   "text2": "<p>Avoid delays, incomplete submissions and rejected plans. We prepare the full package, submit it to your city, and manage every correction through to approval.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "What fees will I pay?",
+      "answerHtml": "<ul><li>City permit and plan check fees for reviewing and approving your plans</li><li>Impact fees, which vary considerably between Bay Area cities and depend on ADU size</li><li>Utility connection or upgrade fees for water, sewer, electric or gas</li><li>School or special district fees, where your city charges them</li><li>Inspection fees during construction</li></ul>"
+     },
+     "1": {
+      "question": "What are the zoning requirements for an ADU?",
+      "answerHtml": "<p>State law sets the baseline and your city layers its own ordinance on top — lot coverage, setbacks, height limits, and in some cities design review. Detached ADUs can be up to 1,200 sq. ft.; attached up to 50% of your main home or 800 sq. ft., whichever is greater. State law also prevents a city from blocking an ADU of at least 800 sq. ft. that meets basic setback and height requirements. Tell us your address and we will confirm what applies.</p>"
+     },
+     "2": {
+      "question": "Do you handle the ADU permitting process?",
+      "answerHtml": "<p>Yes. We have a dedicated in-house permitting team that manages the entire approval process — plan preparation, city submission, plan check responses and coordination with local departments, start to finish.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Timelines vary by city. Most Bay Area approvals take roughly 2 to 4 months, though some take longer depending on review cycles, plan check comments or site-specific conditions. San Jose’s median permit timeline runs around 132 days. Our in-house team works proactively with each jurisdiction to keep things moving.</p>"
+     },
+     "4": {
+      "question": "Do you offer pre-approved ADU plans?",
+      "answerHtml": "<p>Yes, in select cities. These plans are designed to meet local requirements upfront, which can meaningfully reduce permitting time compared with a fully custom design. Availability depends on the city and your property, and we will tell you if a pre-approved option fits your project.</p>"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "path": "/bay-area/adu-design/",
+ "like": "/adu-design/",
+ "order": [
+  "hero",
+  "intro",
+  "cardsAndPhoto",
+  "reasons",
+  "nextSteps",
+  "buildBanner",
+  "liveFaq"
+ ],
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Professional ADU Design and Floor Plans in the Bay Area"
+   },
+   "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">From floor plans to elevations, our in-house team designs smart, code-compliant ADU layouts built for comfort, efficiency and city approval.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Designed to California ADU law and your city's own ordinance"
+      }
+     }
+    }
+   },
+   "photo4": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list8": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "list9": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Design is the foundation of the whole project. Your layout, elevations and planning directly affect construction cost, approval timeline, interior comfort and long-term usability. Get the design phase right and everything after it becomes easier and more predictable.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Your ADU design is not just a drawing — it is the complete visual and functional plan that guides engineering, permitting and construction. We prepare every asset you need to move confidently into the next phase.</p>",
+   "title3": {
+    "html": "Your ADU starts with complete, build-ready plans — designed, engineered and permitted by one team."
+   }
+  },
+  "reasons": {
+   "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">We handle the technical detail up front, so your ADU moves through approval cleanly and gets built without the surprises most homeowners run into.</p>",
+   "items": {
+    "$items": {
+     "1": {
+      "title": {
+       "html": "Complete Permit Packages"
+      },
+      "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Accurate plans and complete submissions mean fewer correction cycles and less time waiting on resubmittals.</p>"
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Clear upfront design and engineering costs, with no surprise add-ons.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "title4": {
+    "html": "Built to Your City's Standards"
+   },
+   "text3": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Designed to California ADU law, Title 24, and whatever your specific city layers on top — lot coverage, setbacks, height and design review.</p>",
+   "text6": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Build-ready plans reduce mistakes, change orders and mid-project redesigns.</p>"
+  },
+  "nextSteps": {
+   "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Go deeper into each part of the pre-construction phase. Whether you are starting with a sketch or need full engineering and permit handling, we have a service for every step.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Structural calculations, framing plans, Title 24 energy reports and build-ready engineering documents.</p>",
+      "button": {
+       "href": "/bay-area/engineering/"
+      }
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">We submit your ADU plans to your city, manage corrections and handle all communication through to approval.</p>",
+      "button": {
+       "href": "/bay-area/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value — drawn to what your city actually requires.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed and insured California builders — CSLB #1094866"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value — drawn to what your city actually requires.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed and insured California builders — CSLB #1094866"
+      }
+     }
+    }
+   }
+  },
+  "liveFaq": {
+   "ids": {
+    "section": "f9e80e3",
+    "aside": "b20d7bb",
+    "card": "e629255",
+    "title": "f673174",
+    "text": "d1314d8",
+    "contact": "33d0602",
+    "button": "e1eaa89",
+    "list": "48ac20f",
+    "accordion": "a99141c",
+    "items": [
+     [
+      "1770",
+      "164905e",
+      "cfe720e"
+     ],
+     [
+      "1771",
+      "cb0ef82",
+      "d520afa"
+     ],
+     [
+      "1772",
+      "5776209",
+      "f4e104e"
+     ],
+     [
+      "1773",
+      "682b459",
+      "9a0d5c0"
+     ],
+     [
+      "1774",
+      "06bc43e",
+      "ec2b86e"
+     ],
+     [
+      "1775",
+      "aff76a8",
+      "a8a4222"
+     ]
+    ]
+   },
+   "faq": {
+    "title": "Frequently Asked<br/>Questions About ADUs",
+    "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
+    "contact": "<p>Didn’t find your answer?</p>",
+    "button": "Talk to an ADU Expert",
+    "questions": [
+     {
+      "question": "What does IMKAT’s ADU design service include?",
+      "answer": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Our in-house team handles everything from initial floor plans to elevations and the site plan. We create layouts that are functional, comfortable and fully prepared for city approval — drawn to California ADU law and to your city’s own ordinance.</p>"
+     },
+     {
+      "question": "Do you create custom ADU designs?",
+      "answer": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Yes. Every ADU we design can be customized to fit your property, your city’s zoning requirements and your goals — rental income, multigenerational living or retirement planning. We also offer pre-designed models, which can save time and cost because those layouts are already optimized and faster to move through design and permitting.</p>"
+     },
+     {
+      "question": "Will I be able to see what my ADU will look like before construction?",
+      "answer": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Yes. You always receive detailed floor plans so you understand the layout, room sizes and flow before anything is built. For some projects we also provide 3D renderings of the exterior and interior.</p>"
+     },
+     {
+      "question": "Do you offer pre designed ADU floor plans?",
+      "answer": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Yes — a range of models developed from real homeowner needs, city requirements and years of building experience. Our models include studios, one-bedroom, two-bedroom and two-storey layouts, from 328 to 1,200 sq. ft. Each is designed to maximize space, natural light, storage and long-term livability, and each can be customized to your property.</p>"
+     },
+     {
+      "question": "What factors affect ADU design choices in the Bay Area?",
+      "answer": "<ul data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"3 3 []\"><li>Your lot size, shape and slope</li><li>Your city’s lot coverage and setback requirements</li><li>Height limits and any design review your city applies</li><li>Access for construction equipment, which on narrow lots can decide the approach</li><li>Where your utilities run, and whether your electrical service can carry a second dwelling</li><li>Budget, intended use, privacy and access</li></ul>"
+     },
+     {
+      "question": "Can my ADU design match my main house?",
+      "answer": "<p data-lfile-container=\"6478bedb-0bd7-4372-8d1c-95f3f946825e\" data-pm-slice=\"1 1 []\">Yes. We can design your ADU to complement your home’s architecture, rooflines, exterior finishes and overall style. Some Bay Area cities require a degree of architectural compatibility; others leave it entirely to you. Either way, matching is something we design for from the first draft rather than bolt on later.</p>"
+     }
+    ],
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What does IMKAT\\u2019s ADU design service include?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Our in-house team handles everything from initial floor plans to elevations and the site plan. We create layouts that are functional, comfortable and fully prepared for city approval \\u2014 drawn to California ADU law and to your city&#8217;s own ordinance.\"}},{\"@type\":\"Question\",\"name\":\"Do you create custom ADU designs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every ADU we design can be customized to fit your property, your city&#8217;s zoning requirements and your goals \\u2014 rental income, multigenerational living or retirement planning. We also offer pre-designed models, which can save time and cost because those layouts are already optimized and faster to move through design and permitting.\"}},{\"@type\":\"Question\",\"name\":\"Will I be able to see what my ADU will look like before construction?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. You always receive detailed floor plans so you understand the layout, room sizes and flow before anything is built. For some projects we also provide 3D renderings of the exterior and interior.\"}},{\"@type\":\"Question\",\"name\":\"Do you offer pre designed ADU floor plans?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes \\u2014 a range of models developed from real homeowner needs, city requirements and years of building experience. Our models include studios, one-bedroom, two-bedroom and two-storey layouts, from 328 to 1,200 sq. ft. Each is designed to maximize space, natural light, storage and long-term livability, and each can be customized to your property.\"}},{\"@type\":\"Question\",\"name\":\"What factors affect ADU design choices in the Bay Area?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your lot size, shape and slopeYour city&#8217;s lot coverage and setback requirementsHeight limits and any design review your city appliesAccess for construction equipment, which on narrow lots can decide the approachWhere your utilities run, and whether your electrical service can carry a second dwellingBudget, intended use, privacy and access\"}},{\"@type\":\"Question\",\"name\":\"Can my ADU design match my main house?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We can design your ADU to complement your home&#8217;s architecture, rooflines, exterior finishes and overall style. Some Bay Area cities require a degree of architectural compatibility; others leave it entirely to you. Either way, matching is something we design for from the first draft rather than bolt on later.\"}}]}"
+   },
+   "href": "/bay-area/contact-us/"
+  },
+  "faq": null
+ }
+}

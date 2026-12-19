@@ -7,7 +7,8 @@ nothing is lost on the way into the data. components/sections/city-live/widgets.
 import re
 from bs4 import BeautifulSoup, NavigableString, Comment, Tag
 
-WS = re.compile(r'\s+')
+SPACE = ' \t\r\n\f'  # not the non-breaking space: a browser keeps it
+WS = re.compile(f'[{SPACE}]+')
 
 
 class Mismatch(Exception):
@@ -23,12 +24,12 @@ def html_of(node):
 
 def inner(el):
     """The element's content as HTML, spacing collapsed (as a browser shows it), comments dropped."""
-    return WS.sub(' ', ''.join(html_of(c) for c in el.children if not isinstance(c, Comment))).strip()
+    return WS.sub(' ', ''.join(html_of(c) for c in el.children if not isinstance(c, Comment))).strip(SPACE)
 
 
 def raw_inner(el):
     """The content exactly as captured, for HTML widgets with their own <style> (only the outer spacing goes)."""
-    return ''.join(html_of(c) for c in el.children if not isinstance(c, Comment)).strip()
+    return ''.join(html_of(c) for c in el.children if not isinstance(c, Comment)).strip(SPACE)
 
 
 def kids(el):
@@ -86,6 +87,15 @@ def render_photo(p):
     return '<img' + attrs_html([(a, p.get('className' if a == 'class' else a)) for a in PHOTO_ATTRS]) + '/>'
 
 
+def parse_link(a):
+    """Where a link goes: its address, and target and rel when it has them"""
+    return {k: ' '.join(a[k]) if isinstance(a[k], list) else a[k] for k in ('href', 'target', 'rel') if a.get(k) is not None}
+
+
+def link_attrs(to):
+    return attrs_html([(k, to.get(k)) for k in ('href', 'target', 'rel')])
+
+
 # ---------- one parser and drawer per widget kind ----------
 def p_text(w):
     return inner(w)
@@ -115,20 +125,24 @@ def p_image(w):
         return {'photo': parse_photo(c)}
     if c.name == 'svg':
         return {'svg': str(c)}
+    if c.name == 'a' and not set(c.attrs) - {'href', 'target', 'rel'}:
+        return {**p_image(c), 'to': parse_link(c)}
     raise Mismatch(f'image widget holding <{c.name}>')
 
 
 def r_image(d):
-    return render_photo(d['photo']) if 'photo' in d else d['svg']
+    inside = render_photo(d['photo']) if 'photo' in d else d['svg']
+    return f'<a{link_attrs(d["to"])}>{inside}</a>' if 'to' in d else inside
 
 
 def p_button(w):
     a = only(w, 'a')
     cls = ' '.join(a.get('class', []))
     href = a.get('href')
-    if cls != ('elementor-button elementor-button-link elementor-size-sm' if href is not None else 'elementor-button elementor-size-sm'):
+    usual = 'elementor-button elementor-button-link elementor-size-sm' if href is not None else 'elementor-button elementor-size-sm'
+    if cls != usual and not cls.startswith(usual + ' elementor-animation-'):
         raise Mismatch(f'button class "{cls}"')
-    if set(a.attrs) - {'class', 'href', 'target', 'role'}:
+    if set(a.attrs) - {'class', 'href', 'target', 'role', 'rel'}:
         raise Mismatch(f'button attributes {sorted(a.attrs)}')
     if href is None and a.get('role') != 'button':
         raise Mismatch('button without link or role')
@@ -139,6 +153,10 @@ def p_button(w):
         d['href'] = href
     if a.get('target'):
         d['target'] = a['target']
+    if a.get('rel'):
+        d['rel'] = ' '.join(a['rel'])
+    if cls != usual:
+        d['animation'] = cls[len(usual) + len(' elementor-animation-'):]
     for part in parts:
         c = ' '.join(part.get('class', []))
         if c == 'elementor-button-icon':
@@ -155,8 +173,9 @@ def p_button(w):
 
 
 def r_button(d):
-    a = [('class', 'elementor-button elementor-button-link elementor-size-sm' if 'href' in d else 'elementor-button elementor-size-sm'),
-         ('href', d.get('href')), ('target', d.get('target')), ('role', None if 'href' in d else 'button')]
+    move = f' elementor-animation-{d["animation"]}' if 'animation' in d else ''
+    a = [('class', ('elementor-button elementor-button-link elementor-size-sm' if 'href' in d else 'elementor-button elementor-size-sm') + move),
+         ('href', d.get('href')), ('target', d.get('target')), ('rel', d.get('rel')), ('role', None if 'href' in d else 'button')]
     icon = f'<span class="elementor-button-icon">{d["icon"]}</span>' if 'icon' in d else ''
     return f'<a{attrs_html(a)}><span class="elementor-button-content-wrapper">{icon}<span class="elementor-button-text">{d["label"]}</span></span></a>'
 
@@ -173,7 +192,11 @@ def p_icon_list(w):
         if li.name != 'li' or ' '.join(li.get('class', [])) != want or set(li.attrs) != {'class'}:
             raise Mismatch('icon list item')
         item = {}
-        for part in kids(li):
+        parts = kids(li)
+        if len(parts) == 1 and parts[0].name == 'a' and not set(parts[0].attrs) - {'href', 'target', 'rel'}:
+            item['to'] = parse_link(parts[0])
+            parts = kids(parts[0])
+        for part in parts:
             c = ' '.join(part.get('class', []))
             if part.name == 'span' and c == 'elementor-icon-list-icon' and 'html' not in item:
                 item['icon'] = inner(part)
@@ -190,31 +213,34 @@ def p_icon_list(w):
 def r_icon_list(d):
     li = 'elementor-icon-list-item elementor-inline-item' if d['inline'] else 'elementor-icon-list-item'
     ul = 'elementor-icon-list-items elementor-inline-items' if d['inline'] else 'elementor-icon-list-items'
-    rows = ''.join(f'<li class="{li}">' + (f'<span class="elementor-icon-list-icon">{i["icon"]}</span>' if 'icon' in i else '') +
-                   f'<span class="elementor-icon-list-text">{i["html"]}</span></li>' for i in d['items'])
+    rows = ''.join(f'<li class="{li}">' + (f'<a{link_attrs(i["to"])}>' if 'to' in i else '') + (f'<span class="elementor-icon-list-icon">{i["icon"]}</span>' if 'icon' in i else '') +
+                   f'<span class="elementor-icon-list-text">{i["html"]}</span>' + ('</a>' if 'to' in i else '') + '</li>' for i in d['items'])
     return f'<ul class="{ul}">{rows}</ul>'
 
 
 def p_counter(w):
     box = only(w, 'div', 'elementor-counter')
     parts = kids(box)
-    if [' '.join(p.get('class', [])) for p in parts] != ['elementor-counter-title', 'elementor-counter-number-wrapper']:
+    if [' '.join(p.get('class', [])) for p in parts] not in (['elementor-counter-title', 'elementor-counter-number-wrapper'], ['elementor-counter-number-wrapper']):
         raise Mismatch('counter parts')
-    title, wrap = parts
+    title, wrap = parts if len(parts) == 2 else (None, parts[0])
     spans = kids(wrap)
     if [' '.join(s.get('class', [])) for s in spans] != ['elementor-counter-number-prefix', 'elementor-counter-number', 'elementor-counter-number-suffix']:
         raise Mismatch('counter number parts')
     pre, num, suf = spans
     if set(num.attrs) != {'class', 'data-delimiter', 'data-duration', 'data-from-value', 'data-to-value'}:
         raise Mismatch('counter number attributes')
-    return {'title': inner(title), 'prefix': text_of(pre), 'from': num['data-from-value'], 'to': num['data-to-value'],
+    named = {} if title is None else {'title': inner(title), **({'titleTag': title.name} if title.name != 'div' else {})}
+    return {**named, 'prefix': text_of(pre), 'from': num['data-from-value'], 'to': num['data-to-value'],
             'duration': num['data-duration'], 'delimiter': num['data-delimiter'], 'shown': text_of(num), 'suffix': text_of(suf)}
 
 
 def r_counter(d):
     num = attrs_html([('class', 'elementor-counter-number'), ('data-delimiter', d['delimiter']), ('data-duration', d['duration']),
                       ('data-from-value', d['from']), ('data-to-value', d['to'])])
-    return (f'<div class="elementor-counter"><div class="elementor-counter-title">{d["title"]}</div><div class="elementor-counter-number-wrapper">'
+    tag = d.get('titleTag', 'div')
+    title = f'<{tag} class="elementor-counter-title">{d["title"]}</{tag}>' if 'title' in d else ''
+    return (f'<div class="elementor-counter">{title}<div class="elementor-counter-number-wrapper">'
             f'<span class="elementor-counter-number-prefix">{esc(d["prefix"])}</span><span{num}>{esc(d["shown"])}</span>'
             f'<span class="elementor-counter-number-suffix">{esc(d["suffix"])}</span></div></div>')
 
@@ -225,13 +251,23 @@ def p_icon_box(w):
     for part in kids(wrap):
         c = ' '.join(part.get('class', []))
         if c == 'elementor-icon-box-icon':
-            d['icon'] = inner(only(part, 'span', 'elementor-icon'))
+            icon = only(part)
+            if ' '.join(icon.get('class', [])) != 'elementor-icon':
+                raise Mismatch('icon box icon')
+            d['icon'] = inner(icon)
+            if icon.name == 'a':
+                d['iconLabel'] = icon.get('aria-label', '')
         elif c == 'elementor-icon-box-content':
             for x in kids(part):
                 xc = ' '.join(x.get('class', []))
                 if xc == 'elementor-icon-box-title':
                     d['titleTag'] = x.name
-                    d['title'] = inner(only(x, 'span'))
+                    t = only(x)
+                    if t.name == 'a' and not set(t.attrs) - {'href', 'target', 'rel'}:
+                        d['to'] = parse_link(t)
+                    elif t.name != 'span':
+                        raise Mismatch(f'icon box title <{t.name}>')
+                    d['title'] = inner(t)
                 elif xc == 'elementor-icon-box-description' and x.name == 'p':
                     d['description'] = inner(x)
                 else:
@@ -242,8 +278,11 @@ def p_icon_box(w):
 
 
 def r_icon_box(d):
-    icon = f'<div class="elementor-icon-box-icon"><span class="elementor-icon">{d["icon"]}</span></div>' if 'icon' in d else ''
-    title = f'<{d["titleTag"]} class="elementor-icon-box-title"><span>{d["title"]}</span></{d["titleTag"]}>' if 'title' in d else ''
+    to = link_attrs(d['to']) if 'to' in d else ''
+    tag = 'a' if to else 'span'
+    icon_attrs = f'{to}{attrs_html([("aria-label", d["iconLabel"]), ("tabindex", -1)])}' if 'iconLabel' in d else ''
+    icon = f'<div class="elementor-icon-box-icon"><{tag} class="elementor-icon"{icon_attrs}>{d["icon"]}</{tag}></div>' if 'icon' in d else ''
+    title = f'<{d["titleTag"]} class="elementor-icon-box-title"><{tag}{to}>{d["title"]}</{tag}></{d["titleTag"]}>' if 'title' in d else ''
     desc = f'<p class="elementor-icon-box-description">{d["description"]}</p>' if 'description' in d else ''
     return f'<div class="elementor-icon-box-wrapper">{icon}<div class="elementor-icon-box-content">{title}{desc}</div></div>'
 
@@ -335,6 +374,7 @@ def p_card(item):
 
 
 def r_card(d, icons):
+    icons = {**icons, **d.get('icons', {})}
     facts = ''.join(f'<div class="{f["kind"]}">{icons[f["kind"]]}<p>{esc(f["text"])}</p></div>' for f in d['facts'])
     href = esc(d['href'])
     return (f'<div class="project-item"><div class="project-image"><a href="{href}">{render_photo(d["photo"])}{render_photo(d["hover"])}</a></div>'
@@ -351,8 +391,9 @@ def p_project_grid(w):
     cards, icons = [], {}
     for item in kids(box):
         c, i = p_card(item)
-        cards.append(c)
-        icons.update(i)
+        # a card WordPress drew with another drawing than the cards before it keeps its own
+        own = {k: v for k, v in i.items() if icons.setdefault(k, v) != v}
+        cards.append({**c, 'icons': own} if own else c)
     d = {'cards': cards, 'icons': icons}
     if len(parts) == 2:
         d['phone'] = p_phone_grid(parts[1])
@@ -362,6 +403,27 @@ def p_project_grid(w):
 def r_project_grid(d):
     phone = r_phone_grid(d['phone']) if 'phone' in d else ''
     return '<div class="elementor-shortcode"><div class="projects-wrapper">' + ''.join(r_card(c, d['icons']) for c in d['cards']) + '</div>' + phone + '</div>'
+
+
+def p_phone_card(item):
+    """One small project card (div.project-item-mg) and its drawings"""
+    image, details = kids(item)
+    a = only(image, 'a')
+    row, loc, meta = kids(details)
+    h3, arrow = kids(row)
+    link = only(h3, 'a')
+    if item['class'] != ['project-item-mg'] or image['class'] != ['project-image-mg'] or details['class'] != ['project-details-mg'] \
+            or link['href'] != a['href'] or arrow.get('href') != a['href'] or set(arrow.attrs) != {'aria-label', 'class', 'href'}:
+        raise Mismatch('phone project card')
+    licon, lp = kids(loc)
+    facts = []
+    micons = []
+    for span in kids(meta):
+        svg = only(span, 'svg')
+        micons.append(str(svg))
+        facts.append(WS.sub(' ', span.get_text()).strip())
+    shown = {'arrow': inner(arrow), 'arrowLabel': arrow['aria-label'], 'location': str(licon), 'facts': micons}
+    return {'href': a['href'], 'photo': parse_photo(only(a, 'img')), 'title': text_of(link), 'location': text_of(lp), 'facts': facts}, shown
 
 
 def p_phone_grid(box):
@@ -376,35 +438,21 @@ def p_phone_grid(box):
         raise Mismatch('phone project list button')
     cards, icons = [], {}
     for item in kids(lst):
-        image, details = kids(item)
-        a = only(image, 'a')
-        row, loc, meta = kids(details)
-        h3, arrow = kids(row)
-        link = only(h3, 'a')
-        if item['class'] != ['project-item-mg'] or image['class'] != ['project-image-mg'] or details['class'] != ['project-details-mg'] \
-                or link['href'] != a['href'] or arrow.get('href') != a['href'] or set(arrow.attrs) != {'aria-label', 'class', 'href'}:
-            raise Mismatch('phone project card')
-        licon, lp = kids(loc)
-        facts = []
-        micons = []
-        for span in kids(meta):
-            svg = only(span, 'svg')
-            micons.append(str(svg))
-            facts.append(WS.sub(' ', span.get_text()).strip())
-        icons = {'arrow': inner(arrow), 'arrowLabel': arrow['aria-label'], 'location': str(licon), 'facts': micons}
-        cards.append({'href': a['href'], 'photo': parse_photo(only(a, 'img')), 'title': text_of(link), 'location': text_of(lp), 'facts': facts})
+        c, shown = p_phone_card(item)
+        own = {k: v for k, v in shown.items() if icons.setdefault(k, v) != v}
+        cards.append({**c, 'icons': own} if own else c)
     return {'initialCount': box['data-initial-count'], 'page': box['data-page'], 'perPage': box['data-per-page'], 'total': box['data-total'],
             'listId': lst['id'], 'buttonId': btn['id'], 'button': text_of(btn), 'cards': cards, 'icons': icons}
 
 
 def r_phone_grid(d):
-    i = d['icons']
     cards = ''.join(
         f'<div class="project-item-mg"><div class="project-image-mg"><a href="{esc(c["href"])}">{render_photo(c["photo"])}</a></div><div class="project-details-mg">'
         f'<div class="project-title-row-mg"><h3 class="project-title-mg"><a href="{esc(c["href"])}">{esc(c["title"])}</a></h3>'
         f'<a aria-label="{esc(i["arrowLabel"])}" class="project-arrow-mg" href="{esc(c["href"])}">{i["arrow"]}</a></div>'
         f'<div class="project-location-mg">{i["location"]}<p>{esc(c["location"])}</p></div><div class="project-meta-mg">'
-        + ''.join(f'<span class="meta-item-mg">{svg} {esc(t)}</span>' for svg, t in zip(i['facts'], c['facts'])) + '</div></div></div>' for c in d['cards'])
+        + ''.join(f'<span class="meta-item-mg">{svg} {esc(t)}</span>' for svg, t in zip(i['facts'], c['facts'])) + '</div></div></div>'
+        for c in d['cards'] for i in [{**d['icons'], **c.get('icons', {})}])
     return (f'<div class="projects-mobile-grid-container" data-initial-count="{esc(d["initialCount"])}" data-page="{esc(d["page"])}" data-per-page="{esc(d["perPage"])}" data-total="{esc(d["total"])}">'
             f'<div class="projects-wrapper-new layout-mobile-grid" id="{esc(d["listId"])}">{cards}</div>'
             f'<div class="load-more-mg-wrap"><button class="load-more-mg-btn" id="{esc(d["buttonId"])}" type="button">{esc(d["button"])}</button></div></div>')
@@ -483,7 +531,7 @@ def tree(html):
             if isinstance(c, Comment):
                 continue
             if isinstance(c, NavigableString):
-                t = WS.sub(' ', str(c)).strip()
+                t = WS.sub(' ', str(c)).strip(SPACE)
                 if t:
                     out.append(('T', t))
                 continue
@@ -628,16 +676,15 @@ def p_city_directory(w):
     for item in kids(grid):
         if item['class'] not in (['model-city-item', 'adu-cities-dir__card'], ['model-city-item', 'adu-cities-dir__card', 'is-extra']) or set(item.attrs) != {'class', 'data-city'}:
             raise Mismatch('city card')
-        image, meta = kids(item)
-        img = only(image, 'img')
+        image, meta = kids(item) if len(kids(item)) == 2 else (None, only(item))
         mparts = kids(meta)
         tw = mparts[0]
         h3, lw = kids(tw)
         a = only(lw, 'a')
-        if set(a.attrs) != {'aria-label', 'href'} or image['class'] != ['model-city-image'] or meta['class'] != ['model-city-meta']:
+        if set(a.attrs) != {'aria-label', 'href'} or image is not None and image['class'] != ['model-city-image'] or meta['class'] != ['model-city-meta']:
             raise Mismatch('city card parts')
         arrow = inner(a)
-        card = {'city': item['data-city'], 'photo': parse_photo(img), 'title': text_of(h3), 'href': a['href'], 'label': a['aria-label']}
+        card = {'city': item['data-city'], **({} if image is None else {'photo': parse_photo(only(image, 'img'))}), 'title': text_of(h3), 'href': a['href'], 'label': a['aria-label']}
         if 'is-extra' in item['class']:
             card['extra'] = True
         if len(mparts) == 2:
@@ -657,7 +704,8 @@ def p_city_directory(w):
 def r_city_directory(d):
     i = d['icons']
     cards = ''.join(
-        f'<div class="model-city-item adu-cities-dir__card{" is-extra" if c.get("extra") else ""}" data-city="{esc(c["city"])}"><div class="model-city-image">{render_photo(c["photo"])}</div>'
+        f'<div class="model-city-item adu-cities-dir__card{" is-extra" if c.get("extra") else ""}" data-city="{esc(c["city"])}">'
+        + (f'<div class="model-city-image">{render_photo(c["photo"])}</div>' if 'photo' in c else '') +
         f'<div class="model-city-meta"><div class="model-city-title-wrapper"><h3 class="model-city-title">{esc(c["title"])}</h3>'
         f'<div class="model-city-link-wrapper"><a aria-label="{esc(c["label"])}" href="{esc(c["href"])}">{i["arrow"]}</a></div></div>'
         + (f'<div class="model-city-description">{c["description"]}</div>' if 'description' in c else '') + '</div></div>' for c in d['cards'])

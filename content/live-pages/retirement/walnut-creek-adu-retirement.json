@@ -1,0 +1,403 @@
+{
+ "path": "/walnut-creek/adu-retirement/",
+ "like": "/adu-retirement/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Independent Living, Close to Family</p>",
+   "title": {
+    "html": "Retirement ADUs in Walnut Creek, Designed for Aging in Place"
+   },
+   "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">A backyard ADU can keep an aging parent, or you, close to family with a private, single-level home that is built for easy movement and daily independence.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Live independently with family nearby"
+      },
+      "1": {
+       "html": "Single-level layouts planned for comfort and safety"
+      }
+     }
+    }
+   },
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Built by IMKAT Homes for East Bay properties"
+      },
+      "1": {
+       "html": "In-home care available through Right at Home"
+      }
+     }
+    }
+   }
+  },
+  "iconSteps": {
+   "eyebrow": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Independence, Family, and Peace of Mind</p>",
+   "title": {
+    "html": "Aging in Place Close to Family in Walnut Creek"
+   },
+   "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">A retirement ADU puts a private home on the same lot as family, so help is close and privacy stays intact.</p>",
+   "title2": {
+    "html": "Family Close, Privacy Intact"
+   },
+   "text2": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Your own front door, kitchen, and schedule, with relatives a short walk away across the yard.</p>",
+   "title3": {
+    "html": "A Lasting Asset"
+   },
+   "text3": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">The ADU stays with your property. It can add value, and later it can become a rental or a home for the next generation.</p>",
+   "title4": {
+    "html": "Costs You Can Plan For"
+   },
+   "text4": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">A new, small, efficient home usually means lower upkeep and utility bills. You still pay for construction, property tax on the new unit, and insurance, so compare the full picture with other options.</p>"
+  },
+  "safetyFeatures": {
+   "eyebrow": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Why Build an ADU for Retirement</p>",
+   "title": {
+    "html": "Features That Make Daily Life Easier"
+   },
+   "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Our retirement-ready ADUs are planned around ease of movement. Single-level floors, a step-free entry where the site allows, and efficient materials keep the home comfortable and manageable</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> One level: </span> No stairs inside, so getting around stays simple."
+      },
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Light and open: </span> Large windows and open layouts make the rooms feel bigger and brighter."
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Accessible doors and bath: </span> Wider doorways and a bathroom planned for easy access, with options for grab bars."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> </span><b> Efficient comfort: </b>Insulation and efficient systems help keep rooms comfortable and bills lower"
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "/walnut-creek/adu-models/"
+   }
+  },
+  "modelChoice": {
+   "text": "<p>Discover thoughtfully designed ADU floor plans made for safety, accessibility, and ease, each crafted to fit your lifestyle and future needs.</p>",
+   "models": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/models/model-a1/"
+      },
+      "1": {
+       "href": "/models/model-a2-494-sqft-adu-1br-1ba/"
+      },
+      "2": {
+       "href": "/models/model-a3/"
+      }
+     }
+    }
+   }
+  },
+  "reasons": {
+   "text": "<p>Retirement ADUs aren’t just affordable; they help you build long-term family equity, save thousands each month, and live life strictly on your terms.</p>"
+  },
+  "liveReviews": {
+   "filled": true
+  },
+  "carePartner": {
+   "eyebrow": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">In-Home Care Support</p>",
+   "title": {
+    "html": "Care Meets Comfort, in Partnership with Right at Home"
+   },
+   "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">We partner with Right at Home, a senior home care provider, so help can come to you in your new ADU. Availability and services depend on your address.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Meal Support"
+      },
+      "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Many retirees downsize into low-maintenance backyard homes. Ask about meal preparation and delivery options near you.</p>"
+     },
+     "1": {
+      "text": "<p>Get three months of complimentary in-home care coordination support when you build your IMKAT retirement ADU.</p>"
+     },
+     "2": {
+      "text": "<p>Receive personalized bathing and mobility support that ensures safety, physical comfort, and daily dignity.</p>"
+     }
+    }
+   },
+   "title2": {
+    "html": "Complimentary Care Coordination"
+   },
+   "text2": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Ask about three months of complimentary in-home care coordination when you build an IMKAT retirement ADU. Terms apply.</p>"
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Financing Options for Your Retirement ADU"
+   },
+   "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Building a retirement ADU does not have to mean draining savings. Through our partnership with RenoFi, Walnut Creek homeowners can explore renovation loans and home equity options. Terms, rates, and approval depend on your lender and your finances.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Use your equity: </span> Options based on your home's value, including after-renovation value."
+      },
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Quick pre-qualification: </span> Check your options before you commit to a build."
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Loans for homeowners: </span> Compare ADU and home equity loans in one place."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> </span><b>Guidance throughout: </b>Support through each financial step."
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "/walnut-creek/adu-finance/"
+   }
+  },
+  "comparison": {
+   "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">Compare cost, independence, and long-term value for a backyard ADU against a retirement home, a 55+ community, or an assisted living facility. Figures are typical ranges and vary by provider and project.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$4,500 to $10,000/month"
+         }
+        }
+       }
+      },
+      "list9": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "None, recurring expense"
+         }
+        }
+       }
+      }
+     },
+     "2": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "$5,500 to $8,000/month"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "recentProjects": {
+   "text": "<p>Explore a few of our recently built ADUs across Northern California, designed to offer comfort, physical accessibility, and lifelong independence for retirees.</p>",
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "total": "53",
+     "cards": {
+      "$items": {
+       "0": {
+        "href": "/project/model-a3-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+         "alt": "Model A3 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w"
+        },
+        "title": "Model A3 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "594",
+         "1",
+         "1"
+        ]
+       },
+       "1": {
+        "href": "/project/c1-model-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+         "alt": "C1 Model ADU",
+         "height": 169,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w"
+        },
+        "title": "C1 Model ADU",
+        "location": "Galt",
+        "facts": [
+         "1,195",
+         "3",
+         "2"
+        ]
+       },
+       "2": {
+        "href": "/project/model-b1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+         "alt": "Model B1 ADU",
+         "height": 200,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w"
+        },
+        "title": "Model B1 ADU",
+        "location": "Citrus Heights, CA",
+        "facts": [
+         "750",
+         "2",
+         "2"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "closingBanner": {
+   "title": {
+    "html": "Plan Your Retirement ADU with IMKAT"
+   },
+   "title2": {
+    "html": "Plan Your Retirement ADU with IMKAT"
+   },
+   "text": "<p data-lfile-container=\"eef6db24-100a-441c-835c-52eef03fd4cd\" data-pm-slice=\"1 1 []\">A retirement ADU can keep you close to family, in a home built for easy living, in Walnut Creek. Book a free consultation to talk through your lot, your needs, and your budget.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Single-level design planned for comfort and safety"
+      },
+      "2": {
+       "html": "In-home care available through Right at Home"
+      },
+      "3": {
+       "html": "Designed and built by IMKAT Homes"
+      }
+     }
+    }
+   }
+  },
+  "liveFaq": {
+   "faq": {
+    "text": "<p>Everything you need to know about building, financing, and designing a senior-friendly retirement ADU in Walnut Creek with IMKAT.</p>",
+    "questions": {
+     "$items": {
+      "0": {
+       "answer": "<p data-end=\"605\" data-start=\"383\">Yes. Many retirees choose to live in the new backyard ADU and rent out the primary residence to generate steady monthly income that helps cover living expenses, property taxes, or project financing costs.</p>"
+      },
+      "1": {
+       "answer": "<div class=\"flex flex-col text-sm pb-25\"><article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-6\" data-turn=\"assistant\" data-turn-id=\"request-WEB:a50157bd-4d33-4efb-9554-f08b1b565ab0-2\" dir=\"auto\" tabindex=\"-1\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"88be9234-efd8-4b5e-8742-ad42ac80dc15\" data-message-model-slug=\"gpt-5-2\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[1px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark markdown-new-styling\"><p data-end=\"445\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"81\">In most cases, yes. Traditional assisted living and retirement facilities carry steep monthly fees ranging from $4,500 to $10,000+ that increase every year with no financial return. Building an ADU is a one-time property investment that provides permanent housing without recurring facility fees, allowing you to retain 100% of your home equity.</p></div></div></div></div></div></div></article></div>"
+      },
+      "2": {
+       "answer": "<div class=\"flex flex-col text-sm pb-25\"><article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-10\" data-turn=\"assistant\" data-turn-id=\"request-WEB:a50157bd-4d33-4efb-9554-f08b1b565ab0-4\" dir=\"auto\" tabindex=\"-1\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1\" data-message-author-role=\"assistant\" data-message-id=\"6ffe63cf-4bbf-4f05-bca0-ee807d6a2421\" data-message-model-slug=\"gpt-5-2\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[1px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark markdown-new-styling\"><p data-end=\"462\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"81\">No. IMKAT does not directly operate as a licensed care facility or provide medical services. However, we have partnered with <b data-index-in-node=\"200\" data-path-to-node=\"48\">Right at Home</b> to help Walnut Creek homeowners seamlessly access professional in-home care services. This allows seniors to live independently in their custom ADU while receiving personalized daily assistance, medication reminders, or wellness tracking as needed.</p></div></div></div></div></div></div></article></div>"
+      },
+      "3": {
+       "answer": "<p data-end=\"623\" data-start=\"394\">Yes. ADUs are frequently built for parents or aging family members who value their privacy and independence while wanting to stay close to family. This setup is widely recognized across California as a practical solution for multigenerational living.</p>"
+      },
+      "4": {
+       "answer": "<p data-end=\"2336\" data-start=\"2071\">An ADU is a permanent, flexible property asset. Once no longer needed for retirement housing, the unit can easily be repurposed as a long-term rental property to generate passive income, a private guest house for visiting family, a home office, or independent housing for adult children or future caregivers.</p>"
+      }
+     }
+    },
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I live in the ADU and rent out my main home for income?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Many retirees choose to live in the new backyard ADU and rent out the primary residence to generate steady monthly income that helps cover living expenses, property taxes, or project financing costs.\"}},{\"@type\":\"Question\",\"name\":\"Is an ADU cheaper than assisted living or adu-retirement communities?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In most cases, yes. Traditional assisted living and retirement facilities carry steep monthly fees ranging from $4,500 to $10,000+ that increase every year with no financial return. Building an ADU is a one-time property investment that provides permanent housing without recurring facility fees, allowing you to retain 100% of your home equity.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide assisted living services?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. IMKAT does not directly operate as a licensed care facility or provide medical services. However, we have partnered with Right at Home to help Walnut Creek homeowners seamlessly access professional in-home care services. This allows seniors to live independently in their custom ADU while receiving personalized daily assistance, medication reminders, or wellness tracking as needed.\"}},{\"@type\":\"Question\",\"name\":\"Can my parents live in an ADU on my property?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. ADUs are frequently built for parents or aging family members who value their privacy and independence while wanting to stay close to family. This setup is widely recognized across California as a practical solution for multigenerational living.\"}},{\"@type\":\"Question\",\"name\":\"What happens to the ADU after my parents no longer need it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU is a permanent, flexible property asset. Once no longer needed for retirement housing, the unit can easily be repurposed as a long-term rental property to generate passive income, a private guest house for visiting family, a home office, or independent housing for adult children or future caregivers.\"}}]}"
+   },
+   "href": "/contact-us/"
+  }
+ }
+}

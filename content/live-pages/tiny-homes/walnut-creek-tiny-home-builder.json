@@ -1,0 +1,594 @@
+{
+ "path": "/walnut-creek/tiny-home-builder/",
+ "like": "/tiny-home-builder/",
+ "sections": {
+  "hero": {
+   "texts": {
+    "$items": {
+     "1": {
+      "eyebrow": "<h1>Build Your Tiny Home in Walnut Creek With a Trusted Local Builder</h1>"
+     },
+     "2": {
+      "eyebrow": "<p>From custom floor plans to final construction, we make the entire East Bay building process simple, guided, and completely stress-free.</p>"
+     }
+    }
+   },
+   "button2": {
+    "href": "/walnut-creek/adu-projects/"
+   },
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "text": "<p>Tiny homes are thoughtfully designed mini-houses that give you everything you need in a compact, modern layout. Complete with a bedroom, bathroom, kitchen, and living space, they are perfect when you want more room without the cost or stress of a major home addition.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "250 to 800 sq ft of well-designed living space"
+      },
+      "3": {
+       "html": "Custom exterior and interior finish design"
+      },
+      "4": {
+       "html": "Built directly on your Walnut Creek property"
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "text": "<p>Every property and family is different, which is why we offer tiny home models in multiple sizes and layouts. Whether you want a simple studio, a cozy one-bedroom layout, or a spacious unit with extra room to breathe, we help you choose a design that fits your needs and your space.</p>"
+  },
+  "processSlider": {
+   "text": "<p>Building a tiny home should not feel confusing or stressful. Our team handles every step from design and engineering to permits and construction so you always know what is happening and what comes next.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We walk your property, discuss your goals, and confirm what layouts will work best for your lot.</p>"
+     },
+     "1": {
+      "text": "<p>Our architectural team creates custom floor plans tailored to your East Bay property and lifestyle.</p>"
+     },
+     "2": {
+      "text": "<p>We prepare structural calculations and Title 24 reports for strict California code compliance.</p>"
+     },
+     "3": {
+      "text": "<p>Our permitting experts submit your package to Walnut Creek or your local city and handle all reviewer revisions.</p>"
+     },
+     "4": {
+      "text": "<p>We grade the land, trench utilities, and pour a solid foundation for your tiny home.</p>"
+     },
+     "5": {
+      "text": "<p>Our licensed crews handle framing, electrical, plumbing, and interior finish installation.</p>"
+     },
+     "6": {
+      "text": "<p>We complete the final city inspection and hand over the keys to your new home.</p>"
+     }
+    }
+   }
+  },
+  "processScroll": {
+   "text": "<p>We walk your property, discuss your goals, and confirm what layouts will work best for your lot.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Our architectural team creates custom floor plans tailored to your East Bay property and lifestyle.</p>"
+     },
+     "1": {
+      "text": "<p>We prepare structural calculations and Title 24 reports for strict California code compliance.</p>"
+     },
+     "2": {
+      "text": "<p>Our permitting experts submit your package to Walnut Creek or your local city and handle all reviewer revisions.</p>"
+     },
+     "3": {
+      "text": "<p>We grade the land, trench utilities, and pour a solid foundation for your tiny home.</p>"
+     },
+     "4": {
+      "text": "<p>Our licensed crews handle framing, electrical, plumbing, and interior finish installation.</p>"
+     },
+     "5": {
+      "text": "<p>We complete the final city inspection and hand over the keys to your new home.</p>"
+     }
+    }
+   }
+  },
+  "scrollStory": {
+   "html": "<link href=\"https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css\" rel=\"stylesheet\"/>\n<style>\n/* ===============================\n   SLIDER LAYOUT\n=============================== */\n\n.true-loop-slider {\n  position: relative;\n  width: 100vw;\n  height: 680px;\n  margin-left: calc(-50vw + 50%);\n  overflow: hidden;\n  padding-left: calc((100vw - 1120px) / 2);\n  padding-right: calc((100vw - 1120px) / 2);\n}\n\n.true-loop-slider .swiper-wrapper {\n  align-items: center;\n}\n\n.true-loop-slider .swiper-slide {\n  width: 1120px;\n  height: 680px;\n  flex-shrink: 0;\n}\n\n.true-loop-slider img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  border-radius: 20px;\n  display: block;\n}\n\n/* ===============================\n   GLOBAL OVERLAY\n=============================== */\n\n.global-overlay {\n  position: absolute;\n  top: 20px;\n  bottom: 20px;\n  left: calc((100vw - 1120px) / 2 + 20px);\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  z-index: 10;\n  pointer-events: auto;\n  user-select: none;\n}\n\n/* ===============================\n   PRIMARY OVERLAY\n=============================== */\n\n.overlay-primary {\n  width: 480px;\n  padding: 20px;\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n  border-radius: 12px;\n  background: rgba(15, 15, 15, 0.75);\n  backdrop-filter: blur(10px);\n}\n\n.overlay-text {\n  color: #5A4B38;\n  font-family: Montserrat;\n  font-size: 12px;\n  font-weight: 600;\n  letter-spacing: 0.6px;\n  text-transform: uppercase;\n  padding: 4px 12px;\n  border-radius: 60px;\n  background: #D7B285;\n  width: fit-content;\n}\n\n.overlay-heading {\n  color: #FAF8F3;\n  font-family: Montserrat;\n  font-size: 24px;\n  font-weight: 700;\n  line-height: 160%;\n  margin: 0;\n}\n\n.overlay-para {\n  color: #ffffff;\n  font-family: Montserrat;\n  font-size: 16px;\n  line-height: 160%;\n  margin: 0;\n}\n\n/* ===============================\n   SECONDARY OVERLAY – TABS\n=============================== */\n\n.overlay-secondary {\n  max-width: 482px;\n}\n\n/* Tabs layout */\n.tabs-wrap {\n  display: flex;\n  flex-direction: column;\n  gap: 4px;\n  max-width: 482px;\n}\n\n/* Tabs header */\n.tabs-header {\n  display: flex;\n    height: 48px;\n    padding: 4px 12px 4px 4px;\n    justify-content: space-between;\n    align-items: center;\n    align-self: stretch;\n    border-radius: 8px;\n    background: linear-gradient(0deg, rgba(15, 15, 15, 0.75) 0%, rgba(15, 15, 15, 0.75) 100%), rgba(15, 15, 15, 0.50);\n    gap: 4px;\n}\n\n.tab-btn {\n  flex: 1;\n  border: none;\n  background: transparent;\n  color: #ffffff;\n  font-family: Montserrat;\n  font-size: 14px;\n  font-weight: 400;\n  padding: 0px 12px;\n  height: 40px;\n  border-radius: 8px;\n  cursor: pointer;\n  transition: background 0.25s ease, color 0.25s ease;\n}\n\n.tab-btn.active,\n.tab-btn:hover,\n.tab-btn:focus-visible {\n  background: #D7B285;\n  color: #5A4B38;\n  font-family: Montserrat;\n  font-size: 14px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 160%; /* 22.4px */\n  letter-spacing: -0.14px;\n}\n\n\n/* Tabs content */\n.tabs-content {\n  border-radius: 12px;\nbackground: rgba(15, 15, 15, 0.75);\nbackdrop-filter: blur(10px);\n  padding: 20px;\n}\n\n.tab-panel {\n  display: none;\n}\n\n.tab-panel.active {\n  display: block;\n}\n\n.tab-panel ul {\n  margin: 0;\n  padding-left: 16px;\n}\n\n.tab-panel li {\n  color: #FFF;\n    /* Body/Para: Regular */\n    font-family: Montserrat;\n    font-size: 16px;\n    font-style: normal;\n    font-weight: 400;\n    line-height: 160%; /* 25.6px */\n}\n\n\n/* ===============================\n   TABLET + MOBILE LAYOUT\n=============================== */\n\n@media (max-width: 1023px) {\n\n  /* Slider container */\n  .true-loop-slider {\n    height: auto;\n    padding-left: 0;\n    padding-right: 0;\n    margin-left: 0;\n\n    display: grid;\n    grid-template-areas:\n      \"overlay-primary\"\n      \"slider\"\n      \"overlay-secondary\";\n    row-gap: 20px;\n  }\n\n  /* Slider wrapper */\n  .true-loop-slider .swiper-wrapper {\n    grid-area: slider;\n    width: 80%;\n  }\n\n  /* Slide size for tablet/mobile */\n  .true-loop-slider .swiper-slide {\n    width: 100%;\n    height: 376px;\n  }\n\n  .true-loop-slider img {\n    border-radius: 16px;\n  }\n\n  /* Remove absolute overlay behavior */\n  .global-overlay {\n    position: static;\n    left: auto;\n    top: auto;\n    bottom: auto;\n\n    display: contents; /* KEY */\n  }\n\n  /* Primary card */\n  .overlay-primary {\n    grid-area: overlay-primary;\n    width: auto;\n    max-width: 100%;\n    margin: 0 20px;\n  }\n  \n  /* ===============================\n   PRIMARY OVERLAY\n=============================== */\n\n.overlay-primary {\n  background: #FBF7F3;\n}\n\n.overlay-heading {\n  color: black;\n}\n\n.overlay-para {\n  color: black;\n}\n\n\n  /* Tabs container */\n  .overlay-secondary {\n    grid-area: overlay-secondary;\n    max-width: 100%;\n    margin: 0 20px 24px;\n  }\n\n  .tabs-wrap {\n    max-width: 100%;\n    gap: 8px;\n  }\n\n/* Tabs header */\n.tabs-header {\n    background:#5A4B38;\n}\n\n/* Tabs content */\n.tabs-content {\nbackground: #FBF7F3;\n}\n\n.tab-panel {\n  display: none;\n}\n\n.tab-panel.active {\n  display: block;\n}\n\n.tab-panel ul {\n  margin: 0;\n  padding-left: 16px;\n}\n\n.tab-panel li {\n  color: black;\n    /* Body/Para: Regular */\n    font-family: Montserrat;\n    font-size: 16px;\n    font-style: normal;\n    font-weight: 400;\n    line-height: 160%; /* 25.6px */\n}\n}\n\n</style>\n<div class=\"swiper true-loop-slider\">\n<div class=\"swiper-wrapper\">\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120034/DSC02697-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120845/DSC02581-scaled-1-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120025/DJI_0377-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120031/DSC02646-scaled-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120028/DJI_0381-scaled-1-1-opt.webp\"/>\n</div>\n<div class=\"swiper-slide\">\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09120842/DSC02766-scaled-1-1-opt.webp\"/>\n</div>\n</div>\n<div class=\"global-overlay swiper-no-swiping\">\n<div class=\"overlay-primary\">\n<span class=\"overlay-text\">FEATURES &amp; UPGRADES</span>\n<h3 class=\"overlay-heading\">Everything Your Tiny Home Needs</h3>\n<p class=\"overlay-para\">\n        Your tiny home comes move-in ready with essential features included, and optional upgrades to personalize every detail.\n      </p>\n</div>\n<!-- ✅ TABS INSIDE SECONDARY OVERLAY -->\n<div class=\"overlay-secondary\">\n<div class=\"tabs-wrap\">\n<div class=\"tabs-header\">\n<button class=\"tab-btn active\" data-tab=\"standard\">Standard</button>\n<button class=\"tab-btn\" data-tab=\"upgrades\">Upgrades</button>\n</div>\n<div class=\"tabs-content\">\n<div class=\"tab-panel active\" id=\"standard\">\n<ul>\n<li>Quality framing &amp; insulation</li>\n<li>Kitchen with cabinets + appliances</li>\n<li>Full bathroom with shower</li>\n<li>Heating &amp; cooling</li>\n<li>Electrical + plumbing</li>\n<li>Flooring + interior finishes</li>\n<li>Energy-efficient windows</li>\n</ul>\n</div>\n<div class=\"tab-panel\" id=\"upgrades\">\n<ul>\n<li>Smart home technology</li>\n<li>Solar panels</li>\n<li>Exterior decks</li>\n<li>High end kitchen finish</li>\n<li>Custom windows and skylights</li>\n<li>Built in storage</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<script src=\"https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js\"></script>\n<script type=\"text/imkat-inline\">\ndocument.addEventListener('DOMContentLoaded', () => {\n  const wrapper = document.querySelector('.true-loop-slider .swiper-wrapper');\n  const originals = Array.from(wrapper.children);\n\n  const MIN_SLIDES = 7;\n  while (wrapper.children.length < MIN_SLIDES) {\n    originals.forEach(slide => wrapper.appendChild(slide.cloneNode(true)));\n  }\n\n  const swiper = new Swiper('.true-loop-slider', {\n    loop: true,\n    centeredSlides: true,\n    slidesPerView: 'auto',\n    spaceBetween: 12,\n    speed: 900,\n    autoplay: {\n      delay: 3000,\n      disableOnInteraction: false,\n    },\n    noSwiping: true,\n    noSwipingClass: 'swiper-no-swiping',\n    observer: true,\n    observeParents: true,\n  });\n\n  requestAnimationFrame(() => {\n    swiper.update();\n    swiper.slideToLoop(1, 0);\n    swiper.autoplay.start();\n  });\n});\n\n/* Tabs logic */\ndocument.addEventListener('click', (e) => {\n  const btn = e.target.closest('.tab-btn');\n  if (!btn) return;\n\n  const wrap = btn.closest('.tabs-wrap');\n  const tabId = btn.dataset.tab;\n\n  wrap.querySelectorAll('.tab-btn').forEach(b =>\n    b.classList.toggle('active', b === btn)\n  );\n\n  wrap.querySelectorAll('.tab-panel').forEach(panel =>\n    panel.classList.toggle('active', panel.id === tabId)\n  );\n});\n</script>"
+  },
+  "localBuilder": {
+   "title": {
+    "html": "A Local Builder East Bay Families Trust"
+   },
+   "text": "<p>We have helped hundreds of homeowners create safe, comfortable, modern backyard homes. With transparent pricing, clear communication, and a fully guided process, IMKAT makes building a tiny home simple and stress-free.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "We specialize in California tiny home construction, local zoning, and building codes so your project is always compliant and built the right way."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Proven experience designing, permitting, and building high-quality tiny homes across Walnut Creek, Contra Costa County, and the Bay Area."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Clear, upfront estimates with no hidden fees. You will always know your exact tiny home cost before we begin."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Our in-house team handles all architectural drawings, structural engineering, and Title 24 reports, speeding up approvals and avoiding delays."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "Fully licensed, bonded, and insured tiny home builders with years of hands-on California construction expertise."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "From your first consultation to the final walkthrough, we manage everything so your tiny home build feels predictable, organized, and hassle-free."
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Turn your backyard into a beautiful, fully finished tiny home. Expertly built, fully permitted, and designed for your family's needs."
+   }
+  },
+  "latestCards": {
+   "text": "<p>From modern studios to cozy one-bedroom layouts, here are a few of the tiny homes we have completed for families across California. Every project is designed to fit the homeowner’s space, needs, and lifestyle.</p>",
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px"
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "490"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w"
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/project/model-a1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp",
+        "alt": "Model A1 ADU",
+        "width": 1920,
+        "height": 1896,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1024x1011.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-768x758.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1536x1517.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp",
+        "alt": "Model A1 ADU",
+        "width": 1920,
+        "height": 1896,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1024x1011.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-768x758.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1536x1517.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px"
+       },
+       "title": "Model A1 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "400"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "total": "53",
+     "cards": {
+      "$items": {
+       "0": {
+        "href": "/project/model-a3-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+         "alt": "Model A3 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w"
+        },
+        "title": "Model A3 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "594",
+         "1",
+         "1"
+        ]
+       },
+       "1": {
+        "href": "/project/c1-model-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+         "alt": "C1 Model ADU",
+         "height": 169,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w"
+        },
+        "title": "C1 Model ADU",
+        "location": "Galt",
+        "facts": [
+         "1,195",
+         "3",
+         "2"
+        ]
+       },
+       "2": {
+        "href": "/project/490-sqft-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+         "alt": "490 SQFT ADU",
+         "height": 225,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w"
+        },
+        "title": "490 SQFT ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "490",
+         "1",
+         "1"
+        ]
+       },
+       "3": {
+        "href": "/project/model-b1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+         "alt": "Model B1 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w"
+        },
+        "title": "Model B1 ADU",
+        "location": "Citrus Heights, CA",
+        "facts": [
+         "750",
+         "2",
+         "2"
+        ]
+       },
+       "4": {
+        "href": "/project/model-b2-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+         "alt": "Model B2 ADU",
+         "height": 225,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w"
+        },
+        "title": "Model B2 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "750",
+         "2",
+         "1"
+        ]
+       },
+       "5": {
+        "href": "/project/model-a1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp",
+         "alt": "Model A1 ADU",
+         "height": 296,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-300x296.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1024x1011.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-768x758.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1-1536x1517.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075237/20230517-113456-2-1.webp 1920w"
+        },
+        "title": "Model A1 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "400",
+         "1",
+         "1"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "paymentPlans": {
+   "text": "<p>IMKAT Homes helps you turn your dream tiny home into reality with simple, flexible financing options. Whether you are using home equity or starting from scratch, we will guide you to the plan that fits your budget.</p>",
+   "button": {
+    "href": "/walnut-creek/adu-finance/"
+   }
+  },
+  "liveReviews": {
+   "filled": true
+  },
+  "serviceAreas": {
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19132709/Minimal_USA_Map_with_Walnut_Creek-1.png",
+     "alt": "",
+     "width": 616,
+     "height": 405,
+     "className": "attachment-full size-full wp-image-31437",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19132709/Minimal_USA_Map_with_Walnut_Creek-1.png 616w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/19132709/Minimal_USA_Map_with_Walnut_Creek-1-300x197.png 300w",
+     "sizes": "(max-width: 616px) 100vw, 616px"
+    }
+   },
+   "title": {
+    "html": "We Build Tiny Homes Across the East Bay"
+   },
+   "text": "<p>Our team proudly designs and builds custom tiny homes for homeowners throughout Contra Costa County, Alameda County, and the broader San Francisco Bay Area. If you are in the East Bay, there is a good chance we serve your neighborhood.</p>",
+   "items6": {
+    "$items": {
+     "0": {
+      "list": {
+       "items": [
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Moraga"
+        },
+        {
+         "icon": "@icon/7c41c915",
+         "html": "San Ramon"
+        },
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Alamo"
+        }
+       ]
+      },
+      "title": null
+     },
+     "1": {
+      "list": {
+       "items": [
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Diablo"
+        },
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Clayton"
+        },
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Danville"
+        }
+       ]
+      },
+      "title": null
+     },
+     "2": {
+      "list": {
+       "items": {
+        "$items": {
+         "0": {
+          "html": "Blackhawk"
+         },
+         "1": {
+          "html": "Concord"
+         },
+         "2": {
+          "html": "Orinda"
+         }
+        }
+       }
+      },
+      "title": null
+     },
+     "3": {
+      "list": {
+       "items": [
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Martinez"
+        },
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Pleasant Hill"
+        },
+        {
+         "icon": "@icon/7c41c915",
+         "html": "Lafayette"
+        }
+       ]
+      },
+      "title": null
+     }
+    }
+   },
+   "button": {
+    "href": "/contact-us/"
+   },
+   "items7": null
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Let's Build Your Walnut Creek Tiny Home Together"
+   },
+   "text": "<p>Bring your backyard vision to life. IMKAT Homes designs and builds beautiful, code-approved tiny homes for East Bay families looking to maximize their property.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site backyard assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      },
+      "2": {
+       "html": "Flexible tiny home financing options available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Let's Build Your Walnut Creek Tiny Home Together"
+   },
+   "text2": "<p>Bring your backyard vision to life. IMKAT Homes designs and builds beautiful, code-approved tiny homes for East Bay families looking to maximize their property.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site backyard assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      },
+      "2": {
+       "html": "Flexible tiny home financing options available"
+      }
+     }
+    }
+   }
+  }
+ }
+}

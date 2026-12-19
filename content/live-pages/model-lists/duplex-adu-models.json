@@ -1,0 +1,446 @@
+{
+ "path": "/duplex-adu-models/",
+ "root": {
+  "id": "5546",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-5546"
+ },
+ "order": [
+  "hero",
+  "categoryModels",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "reviewsWall",
+  "buildBanner",
+  "faq"
+ ],
+ "classes": {
+  "a312fcf": "elementor-widget__width-inherit elementor-hidden-mobile elementor-hidden-tablet elementor-widget elementor-widget-heading",
+  "392a496": "e-con-full el-floating e-flex e-con e-child"
+ },
+ "moved": {
+  "22bea7f": [
+   "51efe00",
+   "83f701a",
+   "652a413"
+  ],
+  "e845137": [
+   "89d877e",
+   "5f8e86b",
+   "3dc736b",
+   "d28df4c"
+  ]
+ },
+ "ids": {
+  "c57b103": "0f4d5b2",
+  "925765d": "3fac719",
+  "e845137": "89dca17",
+  "89d877e": "64e6d5a",
+  "3dc736b": "01bec1d",
+  "5f8e86b": "f2ced72",
+  "d28df4c": "5656db4",
+  "7355bf3": "76d94fa",
+  "cf8948d": "c7a8e5c",
+  "4a5fb7e": "96d9264",
+  "d424b4a": "cc248e7",
+  "a1155c7": "a656b77",
+  "9f103bd": "1839cce",
+  "f8e6a58": "51e225d",
+  "31c56aa": "7491387",
+  "2427f3d": "613b1c8",
+  "81f5512": "3192a44",
+  "ae88ce1": "aefa3bf",
+  "a190871": "dcda3c8",
+  "0129041": "ed01e93",
+  "8e637e0": "028e106",
+  "edd8366": "6279611",
+  "c8102b5": "77c6982",
+  "4676a4c": "c661eba",
+  "392a496": "746ccd8",
+  "afd973a": "58a6d5d",
+  "e3d418e": "dbe1d3e"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>DUPLEX ADU MODELS</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Custom Duplex ADU Models for Sacramento Properties"
+   },
+   "text": "<p data-end=\"278\" data-start=\"64\">Explore IMKAT’s duplex ADU models featuring two private, fully functional living units under one thoughtfully designed structure. Ideal for rental income, multigenerational living, and long term property value.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   },
+   "button2": {
+    "href": "/adu-projects/",
+    "icon": "@icon/265958b9",
+    "label": "View Completed Projects"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "text2": "<p>DUPLEX ADU MODELS</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Custom Duplex ADU Models for Sacramento Properties"
+   },
+   "text3": "<p data-end=\"278\" data-start=\"64\">Explore IMKAT’s duplex ADU models featuring two private, fully functional living units under one thoughtfully designed structure. Ideal for rental income, multigenerational living, and long term property value.</p>",
+   "button3": {
+    "href": "/adu-projects/",
+    "icon": "@icon/5d51c996",
+    "label": "View Completed Projects"
+   },
+   "button4": {
+    "href": "/contact-us/",
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   }
+  },
+  "categoryModels": {
+   "eyebrow": "<p>EXPLORE SPACIOUS, FLEXIBLE DUPLEX ADU MODELS</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Find the Perfect Duplex ADU for Your<br/>Property"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Find the Perfect Duplex ADU for Your Property"
+   },
+   "text": "<p>Explore our fully permitted duplex ADU models — ideal for generating dual rental income, housing multigenerational families, or maximizing your property’s long-term value. Each model features two private living units, modern layouts, smart space planning, and premium finishes. Designed for efficiency, comfort, and strong ROI right in your backyard.</p>",
+   "models": {
+    "category": "duplex-adu-model",
+    "bathrooms": [
+     {
+      "value": "",
+      "label": "Select Bathroom"
+     },
+     {
+      "value": "2",
+      "label": "2 Bathroom"
+     }
+    ],
+    "areas": [
+     {
+      "value": "",
+      "label": "Select Area"
+     },
+     {
+      "value": "1,200",
+      "label": "1,200 sq"
+     }
+    ]
+   }
+  },
+  "benefits": {
+   "eyebrow": "<p>MORE INCOME, MORE SPACE, MORE LONG-TERM VALUE</p>",
+   "title": {
+    "tag": "h2",
+    "html": "The Smartest Way to Maximize<br/>Your Property’s ROI"
+   },
+   "text": "<p>A duplex ADU gives you two fully independent living units on one foundation — perfect for rental income, multigenerational living, or creating long-term financial security. It’s one of the strongest investments a homeowner can make, offering higher cash flow, more flexibility, and a major increase in property value.</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Earn Passive Income"
+   },
+   "text2": "Generate <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: normal;\">double the rental income</span> from a single backyard build. A duplex ADU allows you to rent one unit, both units, or keep one for family while still earning passive income.",
+   "title3": {
+    "tag": "h2",
+    "html": "Expand<br/>Living Space"
+   },
+   "text3": "<p>Add private quarters for extended family, adult children, aging parents, or guests — offering independence and privacy while staying connected.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062722/image-5.png",
+     "alt": "ADU map",
+     "width": 160,
+     "height": 200,
+     "className": "attachment-full size-full wp-image-317",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h2",
+    "html": "Expand Living Space"
+   },
+   "text4": "<p>Add private quarters for extended family, adult children, aging parents, or guests — offering independence and privacy while staying connected.</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062112/image-5-2.png",
+     "alt": "",
+     "width": 329,
+     "height": 219,
+     "className": "attachment-full size-full wp-image-5556",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062112/image-5-2.png 329w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062112/image-5-2-300x200.png 300w",
+     "sizes": "(max-width: 329px) 100vw, 329px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title5": {
+    "tag": "h2",
+    "html": "Fast, Permit-Ready Construction"
+   },
+   "text5": "<p>From design to final inspection, IMKAT streamlines every step so your duplex ADU is approved and built without delays — with two fully separate units ready for occupancy.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Increase Property Value"
+     },
+     "text": "<p>Add lasting value with a duplex ADU — two rentable units, higher equity, stronger financial returns.</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Future-Proof Your Lifestyle"
+     },
+     "text": "<p>A duplex ADU increases your property’s value, offering higher appraisals and reliable long-term equity growth.</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>BUILT FOR LUXURY LIVING — ZERO COMPROMISE</p>",
+   "title": {
+    "tag": "h2",
+    "html": "From Structure to Style, Everything’s Included"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "From Structure to Style, Everything’s Included"
+   },
+   "text": "<p>Every IMKAT duplex is designed to deliver maximum value — two complete living spaces built to the highest standards. From engineering to finishes, you get durable construction, modern interiors, and efficient layouts that elevate comfort and rental potential for both units.</p>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/72603276",
+      "titleTag": "h3",
+      "title": "Full Duplex Construction Package",
+      "description": "Two fully independent living units with complete framing, foundations, roofing, insulation, and exterior finishes — built to last."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/aa9e5253",
+      "titleTag": "h3",
+      "title": "Premium Interior Finishes",
+      "description": "Each unit comes with high-quality flooring, cabinetry, countertops, fixtures, and modern appliances for a polished, move-in-ready feel."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/c7a0d4b7",
+      "titleTag": "h3",
+      "title": "Modern Kitchen Design",
+      "description": "Stylish, functional kitchens — thoughtfully designed for comfort, efficiency, and long-term durability."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/a6b2ecf3",
+      "titleTag": "h3",
+      "title": "Luxury Bathroom Upgrades",
+      "description": "Spa-inspired options, tile surrounds, elegant vanities, and premium fixtures that enhance both lifestyle and rental value."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9f096056",
+      "titleTag": "h3",
+      "title": "Energy-Efficient",
+      "description": "Dual HVAC setups, LED lighting, efficient windows, and insulation for lower utility costs in each unit."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9358cd8a",
+      "titleTag": "h3",
+      "title": "Smooth, City-Approved Permitting",
+      "description": "Complete documentation, engineering, plan sets, and handling of comments — permitting support for a faster approval."
+     }
+    }
+   ],
+   "title3": {
+    "tag": "h2",
+    "html": "Turn your property into a high-value duplex — fully permitted, expertly constructed, and optimized for rental income or multigenerational living."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Your Duplex ADU Journey Starts with the Right Estimate</p>"
+  },
+  "paymentPlans": {
+   "eyebrow": "<p>FLEXIBLE FINANCING OPTION</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Smart Financing for Your Duplex ADU"
+   },
+   "text": "<p>Building a duplex ADU is one of the smartest property investments you can make — and IMKAT’s simple, flexible financing options make it even easier. Whether you’re adding dual rental units, creating multigenerational living, or boosting long-term equity, our financing plans help you start sooner while keeping payments manageable.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/6cde3a58",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Low-Interest ADU Loans:</span> Financing programs tailored for two-unit ADUs, offering strong approval potential and competitive monthly payments."
+     },
+     {
+      "icon": "@icon/ad796665",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start Now, Pay Later:</span> Begin construction with minimal upfront costs and spread payments with flexible monthly plans."
+     },
+     {
+      "icon": "@icon/563b4244",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Loan Approval:</span> Get pre-qualified quickly so you can move forward without delays — perfect for homeowners planning a high-ROI duplex."
+     },
+     {
+      "icon": "@icon/f96e0a61",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Maximize Your Returns:</span> A duplex ADU can generate double rental income, strengthening your financial stability while the units appreciate in value."
+     }
+    ]
+   },
+   "button": {
+    "href": "/adu-finance/",
+    "icon": "@icon/0fbc9784",
+    "label": "Explore 4-Bedroom ADU Financing Options"
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream Duplex ADU Together"
+   },
+   "text": "<p>You’re almost there — now see how IMKAT Homes turns your backyard into a fully permitted, income-generating duplex that’s built to last.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream Duplex ADU Together"
+   },
+   "text2": "<p>You’re almost there — now see how IMKAT Homes turns your backyard into a fully permitted, income-generating duplex that’s built to last.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-046ded4 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"046ded4\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-f0ef5fc elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f0ef5fc\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-c8048b9 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"c8048b9\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-349291a elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"349291a\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-103447e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"103447e\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-882f7bd elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"882f7bd\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-435694b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"435694b\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-c9ad0a8 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"c9ad0a8\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-4d8a8b6 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"4d8a8b6\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

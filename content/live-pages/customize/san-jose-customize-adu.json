@@ -1,0 +1,126 @@
+{
+ "path": "/san-jose/customize-adu/",
+ "like": "/customize-adu/",
+ "sections": {
+  "photoHero": {
+   "text": "<p>Customize 15 permit-ready ADU floor plans (328 to 1,200 sq ft) for your San Jose lot with IMKAT’s interactive 3D ADU design tool. Preview finishes and costs.</p>",
+   "button": {
+    "href": "/san-jose/customize-adu/#choose-model"
+   }
+  },
+  "chooseModel": {
+   "title": {
+    "html": "Choose Your San Jose ADU Base Model"
+   },
+   "text": "<p>Browse our 15 permit-ready ADU floor plans and select the layout that fits your San Jose lot, lifestyle, and budget. Every model lets you customize interior finishes, exterior siding, and fixtures in 3D, and nine models under 750 sq ft waive city impact fees.</p>"
+  },
+  "fourSteps": {
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Design Your San Jose ADU in Four Steps</p><p> </p>"
+     },
+     "1": {
+      "text": "<p>Personalize cabinetry, countertops, flooring, exterior siding, and fixture packages to match your style.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>Rotate and inspect your interior and exterior selections in real-time 3D before committing.</p>"
+     },
+     "1": {
+      "text": "<p>Receive an itemized San Jose build estimate based on your model and finish selections.</p>"
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Let's Build Your Custom San Jose ADU Together"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for San Jose homeowners.",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible equity &amp; after-renovation financing available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Let's Build Your Custom San Jose ADU Together"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for San Jose homeowners.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible equity &amp; after-renovation financing available"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> one-bedroom ADUs rent for about $2,770 a month in San Jose.</li><li><strong>Room for family:</strong> a parent or adult child lives on the property with their own kitchen, bath, and entrance.</li><li><strong>Flexibility:</strong> the same building works as an office now and a rental later.</li><li><strong>Property value:</strong> permitted, rentable square footage an appraiser can count.</li></ul>"
+     },
+     "1": {
+      "answerHtml": "<p>An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.</p>"
+     },
+     "2": {
+      "question": "How much does it cost to build an ADU in San Jose?",
+      "answerHtml": "<p>San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.</p>"
+     },
+     "3": {
+      "question": "How long does permitting take?",
+      "answerHtml": "<p>State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.</p>"
+     },
+     "5": {
+      "question": "What are California's size limits for ADUs?",
+      "answerHtml": "<ul><li><strong>Detached ADUs:</strong> up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> up to <strong>50% of the primary home’s floor area</strong>, or 800 sq. ft., whichever is greater.</li><li><strong>JADUs:</strong> max <strong>500 sq. ft.</strong></li></ul>"
+     },
+     "6": {
+      "answerHtml": "<p>Usually no. An ADU is part of your parcel. <strong>AB 1033</strong> lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. <strong>SB 9</strong> is lot splits, a different mechanism.</p>"
+     },
+     "7": {
+      "answerHtml": "<p>Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU’s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.</p>"
+     },
+     "8": {
+      "answerHtml": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/san-jose/adu-finance/\">Learn More Here</a></p>"
+     }
+    }
+   }
+  }
+ }
+}

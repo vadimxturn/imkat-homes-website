@@ -1,0 +1,570 @@
+{
+ "path": "/reno/2-bedroom-adu-models/",
+ "like": "/2-bedroom-adu-models/",
+ "order": [
+  "hero",
+  "categoryModels",
+  "featuredHome",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "liveReviews",
+  "buildBanner",
+  "overview",
+  "planChooser",
+  "oneBathPlans",
+  "twoBathPlans",
+  "bedroomComparison",
+  "includedList",
+  "pricing",
+  "consultation",
+  "liveFaq"
+ ],
+ "ids": {
+  "b1ce8d4": "3acf0b6",
+  "ddb3084": "935c0b2",
+  "d3dee3e": "925e090",
+  "2f522a4": "937be64",
+  "9780b8d": "a89a9f5",
+  "29cfd85": "bc62f42",
+  "bbe113a": "e0fef9b",
+  "abda727": "4ccbfa8",
+  "761f90c": "f80eedb",
+  "22bea7f": "762379b",
+  "83f701a": "9c878b7",
+  "e707548": "037d705",
+  "abc2ab9": "b59544c",
+  "5679343": "e994c79",
+  "a81f3ea": "c157f9e",
+  "652a413": "8b80b49",
+  "2f797dc": "b8b0803",
+  "41fc521": "d4db116",
+  "a70add9": "340c3f3",
+  "f305340": "2ec7f77",
+  "51efe00": "d5b818d",
+  "6fd14f2": "5f75b4c",
+  "bb5e110": "de25ad9",
+  "1620ef8": "dcd200a",
+  "aaa778f": "b6b7fa2",
+  "95b4427": "0f2982c",
+  "16d1532": "5efb665",
+  "fd5b14f": "b03e3ca",
+  "b58760b": "8aeb1f8",
+  "e192dc0": "6ffa57f",
+  "23eb26c": "41befcc",
+  "284ca7d": "d06a50b",
+  "fd7359e": "aad348c",
+  "c57b103": "03fade3",
+  "925765d": "e33ef71",
+  "e845137": "fe96b68",
+  "89d877e": "88f43ae",
+  "3dc736b": "5761a54",
+  "5f8e86b": "4c7ce7e",
+  "d28df4c": "97ce243",
+  "7355bf3": "4843ee7",
+  "cf8948d": "54c59f0",
+  "4a5fb7e": "c6e85e4",
+  "d424b4a": "f1fc02c",
+  "a1155c7": "5209719",
+  "9f103bd": "054068e",
+  "f8e6a58": "dec985e",
+  "31c56aa": "60b5257",
+  "2427f3d": "538193c",
+  "81f5512": "af388c8",
+  "ae88ce1": "5212c68",
+  "a190871": "69224be",
+  "0129041": "aee35cb",
+  "8e637e0": "2ebd297",
+  "edd8366": "0437b2a",
+  "c8102b5": "19c2bf9",
+  "4676a4c": "e7b48aa",
+  "392a496": "9251545",
+  "afd973a": "98e2426",
+  "e3d418e": "d44a358"
+ },
+ "sections": {
+  "hero": {
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">IMKAT’s most popular two-bedroom ADUs, built for comfort, privacy and lasting value. Suited to multigenerational living, rental income, or giving your family room without moving.</p>",
+   "button2": {
+    "href": "https://imkatconstruction.com/reno/adu-projects/"
+   },
+   "photo3": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list3": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "text3": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">IMKAT’s most popular two-bedroom ADUs, built for comfort, privacy and lasting value. Suited to multigenerational living, rental income, or giving your family room without moving.</p>"
+  },
+  "categoryModels": {
+   "title": {
+    "html": "Find the Right 2-Bedroom ADU for Your Property"
+   },
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Browse our two-bedroom models, designed for families, rentals and multigenerational living. Each one balances comfort, efficient use of space and craftsmanship, and each is engineered to permit under Reno’s ADU ordinance.</p>"
+  },
+  "featuredHome": {
+   "featured": {
+    "project": {
+     "photos": {
+      "$items": {
+       "0": {
+        "loading": null
+       },
+       "1": {
+        "loading": null
+       },
+       "2": {
+        "loading": null
+       },
+       "3": {
+        "loading": null
+       },
+       "4": {
+        "loading": null
+       },
+       "5": {
+        "loading": null
+       },
+       "6": {
+        "loading": null
+       },
+       "7": {
+        "loading": null
+       },
+       "8": {
+        "loading": null
+       },
+       "9": {
+        "loading": null
+       },
+       "10": {
+        "loading": null
+       },
+       "11": {
+        "loading": null
+       },
+       "12": {
+        "loading": null
+       }
+      }
+     },
+     "link": {
+      "href": "https://imkatconstruction.com/reno/project/spanish-adu-project/"
+     }
+    }
+   }
+  },
+  "benefits": {
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Reno legalized accessory dwelling units citywide in October 2025. From rental income to multigenerational living, an ADU adds long-term value and flexibility to a lot you already own.</p>",
+   "title2": {
+    "html": "Earn Rental Income"
+   },
+   "text2": "<p>Earn up to <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: bold; line-height: normal;\">$2,500/month</span> in rental income from your backyard.</p>",
+   "title3": {
+    "html": "Expand Your Living Space"
+   },
+   "text3": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062722/image-5.png",
+     "alt": "ADU map",
+     "height": 200,
+     "className": "attachment-full size-full wp-image-317",
+     "loading": null
+    }
+   },
+   "title4": {
+    "html": "Expand Your Living Space"
+   },
+   "text4": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062113/image-5-1-1.png",
+     "width": 238,
+     "height": 298,
+     "className": "attachment-large size-large wp-image-5414",
+     "loading": null
+    }
+   },
+   "title5": {
+    "html": "Permit-Ready Construction"
+   },
+   "text5": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">IMKAT handles design, City of Reno permitting and construction start to finish.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Add Value to Your Property"
+      },
+      "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">A permitted ADU adds usable square footage and a second income stream to your lot.</p>"
+     },
+     "1": {
+      "text": "<p>Build a flexible space that adapts with your family’s changing needs.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "Built with Everything You Need, No Hidden Costs",
+   "title": {
+    "html": "From Structure to Style, It's All Included"
+   },
+   "title2": {
+    "html": "From Structure to Style, It's All Included"
+   },
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Every IMKAT one-bedroom ADU is delivered as a complete, move-in-ready home, with premium materials, efficient systems and finishes built to last.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Foundation, framing, roofing, plumbing and electrical, managed by one project team."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Flooring, paint, lighting and trim included. It feels like a home from day one."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Cabinets, efficient appliances and quartz countertops designed for a compact footprint."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Modern shower systems, water-saving fixtures and quality vanities."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Built for Reno's Climate",
+       "description": "Insulated walls, LED lighting, HVAC sized for hot summers and cold winters, and solar-ready options."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "We handle City of Reno permits, site grading and utility connections, with workmanship and structural warranty coverage."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fully permitted."
+   }
+  },
+  "paymentPlans": {
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Whether you are expanding family space, creating a rental or planning a guest suite, our financing partners help you start now and pay over time.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start Now, Pay Later:</span> Build today with little to no upfront cost and enjoy flexible monthly installments."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> No Nevada state income tax:</span> Rental income from the ADU is taxed federally only"
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "https://imkatconstruction.com/reno/adu-finance/"
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "dbfd0f0",
+    "widget": "4300de7"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "text": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Reno homeowners.",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   },
+   "text2": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Reno homeowners.",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  },
+  "overview": {
+   "html": "<span class=\"adu-badge\">Built for Northern Nevada</span>",
+   "title": {
+    "html": "Two-Bedroom ADU Models and Floor Plans Built for Northern Nevada"
+   },
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Some homeowners arrive already decided. Others spend weeks comparing layouts and running numbers, and still land on a two-bedroom unit. After 250+ ADU builds, the pattern is consistent: the two-bedroom outperforms every other size on long-term versatility. It works as a rental, it works for aging parents, and it works for an adult child who needs their own front door. It adapts as your life changes in ways a one-bedroom never can.</p>",
+   "text3": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">The two-bedroom ADU is the most practical choice for the widest range of homeowners, and it is the most-built category in our portfolio by a significant margin.</p>",
+   "text4": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">These models were not developed in a design studio. They were shaped through real projects on real lots: tight city parcels, open suburban yards, backyards of every shape. Every layout reflects actual permit feedback and the lived experience of the families using them today. We are now bringing those plans to Reno, where the city legalized ADUs in October 2025 and most homeowners are only beginning to work out what they can build.</p>",
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "photo3": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "photo4": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "planChooser": {
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Square footage shapes everything: your budget, your backyard footprint, how the space works day to day, and what it rents for.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "eyebrow": "692 to 985"
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Our two-bedroom plans run from 692 to 985 sq. ft. in the standard lineup, with the featured Spanish-style model at 1,198 sq. ft. Smaller plans make sense when budget is the priority or when your zoning district’s size cap is tight. Larger plans are right when you are targeting the top of the rental market or housing a full household, and when your main house is large enough for the ADU to stay subordinate to it.</p>"
+  },
+  "oneBathPlans": {
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "html": "<span class=\"adu-badge adu-badge--self-start\">One-Bath Plans · 692 to 748 Sq Ft</span>",
+   "texts": {
+    "$items": {
+     "0": {
+      "eyebrow": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Our one-bath models sit at the compact, cost-effective end, designed for tighter lots and projects where keeping the build cost under control is a genuine priority.</p>"
+     },
+     "1": {
+      "eyebrow": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">What makes them work is how the square footage is distributed: a single centrally located bathroom frees up meaningful space in the kitchen and living areas, where daily life actually happens. These layouts feel larger than the number suggests.</p>"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "eyebrow": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice='1 1 [\"list\",{\"bid\":\"mbt6wg84mhm.11826\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"mbt6wg84mhm.11827\",\"checked\":null}]'>Homeowners who need a clean rental unit on a budget</p>"
+     }
+    }
+   }
+  },
+  "twoBathPlans": {
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">This is the most requested category we build. Two private bathrooms change how a unit works in real life:</p>",
+   "text2": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">From an income standpoint, two-bath configurations widen the tenant pool, reduce vacancy and support higher rent. In the Reno market, two-bath units sit at the top of the two-bedroom range.<br/><br/></p><p>At 835 to 985 sq. ft. you are building a complete home: full-sized appliances, dedicated laundry, a proper dining area, finished throughout. Every plan in this category is fully engineered and ready to permit.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text3": "<p>Plans run from 835 to 985 square feet. At that scale, you’re building a complete home: full-sized appliances, a dedicated laundry, a proper dining area, finished throughout. Every plan in this category is fully engineered and city-ready across dozens of Reno, Nevada jurisdictions.</p>"
+  },
+  "bedroomComparison": {
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">A one-bedroom costs less to build but caps rental income and narrows your tenant pool for the life of the property. The construction saving rarely offsets the long-term income difference.</p>",
+   "text4": "+25% to 35%",
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text6": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">The two-bedroom is the practical centre. It costs enough that most homeowners finance it, fits cleanly on a standard Reno lot, and sits comfortably inside the city’s size caps in most zoning districts.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "eyebrow": "$1,445 to $1,887",
+      "text": "<p>Typical Reno monthly rent</p>"
+     },
+     "1": {
+      "eyebrow": "One per lot",
+      "text": "Reno permits a single ADU per property"
+     }
+    }
+   },
+   "photo3": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text7": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">A three-bedroom gives you the most square footage with the most complexity: higher cost, longer permitting, and a footprint that runs up against Reno’s size cap on all but larger lots with larger main houses.</p>",
+   "text8": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Two-bedroom units are the largest share of what we build. After comparing every option, most homeowners reach the same conclusion.</p>",
+   "text2": null,
+   "text3": null
+  },
+  "includedList": {
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Everything below is standard on every two-bedroom ADU we deliver.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice='1 1 [\"list\",{\"bid\":\"mbt6wg84mhm.15935\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"mbt6wg84mhm.15936\",\"checked\":null}]'>Architectural design, structural calculations, energy-code compliance, permit submission and city approvals, managed internally. One point of contact, no separate firms.</p>"
+     },
+     "2": {
+      "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice='1 1 [\"list\",{\"bid\":\"mbt6wg84mhm.15935\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"mbt6wg84mhm.16273\",\"checked\":null}]'>Cabinetry, quartz countertops, full-sized efficient appliances and a dedicated laundry connection.</p>"
+     },
+     "4": {
+      "title": {
+       "html": "Energy code compliance."
+      },
+      "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice='1 1 [\"list\",{\"bid\":\"mbt6wg84mhm.15935\",\"kind\":\"bullet\",\"start\":null,\"numbering\":null},\"listItem\",{\"bid\":\"mbt6wg84mhm.16471\",\"checked\":null}]'>High-performance insulation, double-pane windows and climate systems sized for Reno’s summers and winters.</p>"
+     }
+    }
+   }
+  },
+  "pricing": {
+   "text": "$140K to $290K",
+   "text3": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">A two-bedroom ADU in Reno runs roughly $140,000 to $290,000 depending on size, finishes and site conditions. A detached build on a straightforward lot sits at the lower end; a larger plan on a complex or sloped site sits higher. The most accurate number comes from a free estimate based on your actual property, and our estimates itemize City of Reno permit and impact fees separately rather than burying them.</p>",
+   "text5": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">What we do not do is underquote to win the contract and recover the margin through change orders. The estimate you receive reflects the actual build, and that predictability is what a meaningful share of our referrals mention.</p>"
+  },
+  "consultation": {
+   "text": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Book a free consultation and our team will walk your lot, review your goals, and show you which two-bedroom model makes sense for your property. You will leave with a clear picture: the timeline, a realistic cost, and a layout that fits your backyard and your plans for it.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "eyebrow": "<p>CA licensed</p>"
+     },
+     "3": {
+      "eyebrow": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">Reno, Sparks &amp; Washoe County</p>"
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"e40a497b-8c19-4345-aec6-7722f53f56d0\" data-pm-slice=\"1 1 []\">We hold California license #1094866 and have built 250+ ADUs. The projects page shows the finished work. When you are ready to talk about yours, the first conversation is free.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "liveFaq": {
+   "ids": {
+    "section": "66ea52e",
+    "aside": "4d0c565",
+    "card": "e2daae1",
+    "title": "09559f1",
+    "text": "6a584a9",
+    "contact": "00f548c",
+    "button": "8aa3b7e",
+    "list": "86aeea0",
+    "accordion": "bce6cab",
+    "items": [
+     [
+      "1980",
+      "0c146e2",
+      "d5db83e"
+     ],
+     [
+      "1981",
+      "f679216",
+      "2ab793c"
+     ],
+     [
+      "1982",
+      "e91ed29",
+      "c6a50d3"
+     ],
+     [
+      "1983",
+      "0821fc7",
+      "a78616d"
+     ],
+     [
+      "1984",
+      "e35dd4e",
+      "ccee9ff"
+     ],
+     [
+      "1985",
+      "7c282ef",
+      "a988e5a"
+     ],
+     [
+      "1986",
+      "cc28c5d",
+      "5606900"
+     ],
+     [
+      "1987",
+      "83cb971",
+      "280493f"
+     ],
+     [
+      "1988",
+      "59c73c1",
+      "299b992"
+     ]
+    ]
+   },
+   "faq": {
+    "title": "Frequently Asked<br/>Questions About ADUs",
+    "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
+    "contact": "<p>Didn’t find your answer?</p>",
+    "button": "Talk to an ADU Expert",
+    "questions": [
+     {
+      "question": "What are the benefits of building an ADU?",
+      "answer": "<p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">ADUs offer several advantages:</p> <ul> <li><strong>Affordable housing</strong>: a way to add a home without buying land or new infrastructure.</li> <li><strong>Additional income</strong>: rent the ADU long-term or short-term. Nevada has no state income tax, so rental income is taxed federally only.</li> <li><strong>Family flexibility</strong>: extended family can live close while everyone keeps their privacy.</li> <li><strong>Efficient use of space</strong>: turns underused backyard into permitted, finished square footage.</li> </ul>"
+     },
+     {
+      "question": "Do ADUs require separate utility connections?",
+      "answer": "<p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU can share utilities with the main house or have its own meters, depending on your design and existing service. In Reno, water is coordinated through Truckee Meadows Water Authority and power through NV Energy, and the ADU requires a sewer connection. Our consultants also assess your electrical panel to see whether it can support the ADU or needs upgrading.</p> Budget for the sewer connection fee specifically. It typically runs between $8,744 and $13,235 depending on the ADU’s size, whether it is attached or detached, and your existing sewer fixtures."
+     },
+     {
+      "question": "How much does it cost to build an ADU in Reno?",
+      "answer": "<p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Costs depend on size, site conditions and finishes. Garage conversions are usually the least expensive; detached ADUs the most. View our models and speak with an ADU specialist for pricing on your property.</p> Our pricing does not include city permit and impact fees, which vary by property. See the next answer for what those typically are in Reno."
+     },
+     {
+      "question": "What permits are required for an ADU in Reno?",
+      "answer": "<div class=\"card-wrapper expand\"> <div class=\"card-expand\" id=\"expand-9e6ad04\"> <div class=\"card-body\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU requires a building permit from the City of Reno, submitted through the city’s online portal. The Building &amp; Safety Division reviews it as a One- or Two-Family Dwelling under the adopted International Residential Code, depending on whether it is detached or attached, alongside planning, utility and sewer review. We prepare and submit the full package and manage every approval.</p> Typical city fees, beyond building permit fees based on valuation: <table><colgroup> <col/> <col/></colgroup> <tbody> <tr> <th colspan=\"1\" rowspan=\"1\">Fee</th> <th colspan=\"1\" rowspan=\"1\">Amount</th> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Regional Road Impact Fee</td> <td colspan=\"1\" rowspan=\"1\">~$3,700</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Park Fee</td> <td colspan=\"1\" rowspan=\"1\">~$800 to $1,000</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Police Impact Fee</td> <td colspan=\"1\" rowspan=\"1\">$100 to $140</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Sewer Connection Fee</td> <td colspan=\"1\" rowspan=\"1\">$8,744 to $13,235</td> </tr> </tbody> </table> Fees are set by the city and subject to change; they are verified at the time of permit. </div> </div> </div>"
+     },
+     {
+      "question": "Can I rent out my ADU?",
+      "answer": "<p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Yes. Reno permits both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed while the ordinance was being drafted but was removed from the final version; the council indicated it would address short-term rentals separately for all structures. Because that rule may still change, confirm current requirements before building a plan around nightly rentals.</p>"
+     },
+     {
+      "question": "What are the size limits for an ADU in Reno?",
+      "answer": "<p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">There is no single citywide number. The maximum depends on your zoning district, and the ADU must remain subordinate to the main house:</p> <ul> <li><strong>Size cap</strong>: set by your zoning district. In SF-3, for example, 1,600 sq. ft. or 50% of the principal structure, whichever is less.</li> <li><strong>Height</strong>: cannot exceed the height of your existing home.</li> <li><strong>Lot</strong>: minimum 5,000 sq. ft.</li> <li><strong>Number</strong>: one ADU per lot.</li> <li><strong>Setbacks</strong>: the same as the principal structure.</li> <li><strong>Design</strong>: a detached ADU must be architecturally compatible with the main house, with matching or similar exterior materials, comparable trim and window detailing, and a roof pitch within the range of the existing building.</li> </ul>"
+     },
+     {
+      "question": "Can I sell an ADU separately from my home?",
+      "answer": "<p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">No. In Reno an ADU cannot be sold separately from the primary residence. It stays part of the property, adding value and income rather than being a standalone asset.</p>"
+     },
+     {
+      "question": "How do ADUs impact property taxes?",
+      "answer": "<p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Adding an ADU increases your property’s assessed value, so your tax bill will rise. Nevada’s system works differently from California’s: under NRS 361.4722 the annual increase in a tax bill is capped at 3% for an owner-occupied primary residence and up to 8% for property that is not owner-occupied, though new construction does not receive a cap in its first fiscal year.</p>"
+     },
+     {
+      "question": "Do you provide financing?",
+      "answer": "<p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"https://imkatconstruction.com/reno/adu-finance/\">Learn More Here</a></p>"
+     }
+    ],
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:\\n\\n\\n \\tAffordable housing: a way to add a home without buying land or new infrastructure.\\n \\tAdditional income: rent the ADU long-term or short-term. Nevada has no state income tax, so rental income is taxed federally only.\\n \\tFamily flexibility: extended family can live close while everyone keeps their privacy.\\n \\tEfficient use of space: turns underused backyard into permitted, finished square footage.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU can share utilities with the main house or have its own meters, depending on your design and existing service. In Reno, water is coordinated through Truckee Meadows Water Authority and power through NV Energy, and the ADU requires a sewer connection. Our consultants also assess your electrical panel to see whether it can support the ADU or needs upgrading.\\nBudget for the sewer connection fee specifically. It typically runs between $8,744 and $13,235 depending on the ADU\\u2019s size, whether it is attached or detached, and your existing sewer fixtures.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Costs depend on size, site conditions and finishes. Garage conversions are usually the least expensive; detached ADUs the most. View our models and speak with an ADU specialist for pricing on your property.\\nOur pricing does not include city permit and impact fees, which vary by property. See the next answer for what those typically are in Reno.\"}},{\"@type\":\"Question\",\"name\":\"What permits are required for an ADU in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"An ADU requires a building permit from the City of Reno, submitted through the city\\u2019s online portal. The Building &amp; Safety Division reviews it as a One- or Two-Family Dwelling under the adopted International Residential Code, depending on whether it is detached or attached, alongside planning, utility and sewer review. We prepare and submit the full package and manage every approval.\\nTypical city fees, beyond building permit fees based on valuation:\\n  \\n\\n\\nFee\\nAmount\\n\\n\\nRegional Road Impact Fee\\n~$3,700\\n\\n\\nPark Fee\\n~$800 to $1,000\\n\\n\\nPolice Impact Fee\\n$100 to $140\\n\\n\\nSewer Connection Fee\\n$8,744 to $13,235\\n\\n\\n\\nFees are set by the city and subject to change; they are verified at the time of permit.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reno permits both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed while the ordinance was being drafted but was removed from the final version; the council indicated it would address short-term rentals separately for all structures. Because that rule may still change, confirm current requirements before building a plan around nightly rentals.\"}},{\"@type\":\"Question\",\"name\":\"What are the size limits for an ADU in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There is no single citywide number. The maximum depends on your zoning district, and the ADU must remain subordinate to the main house:\\n\\n\\n \\tSize cap: set by your zoning district. In SF-3, for example, 1,600 sq. ft. or 50% of the principal structure, whichever is less.\\n \\tHeight: cannot exceed the height of your existing home.\\n \\tLot: minimum 5,000 sq. ft.\\n \\tNumber: one ADU per lot.\\n \\tSetbacks: the same as the principal structure.\\n \\tDesign: a detached ADU must be architecturally compatible with the main house, with matching or similar exterior materials, comparable trim and window detailing, and a roof pitch within the range of the existing building.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. In Reno an ADU cannot be sold separately from the primary residence. It stays part of the property, adding value and income rather than being a standalone asset.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Adding an ADU increases your property&#8217;s assessed value, so your tax bill will rise. Nevada&#8217;s system works differently from California&#8217;s: under NRS 361.4722 the annual increase in a tax bill is capped at 3% for an owner-occupied primary residence and up to 8% for property that is not owner-occupied, though new construction does not receive a cap in its first fiscal year.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
+   },
+   "href": "https://imkatconstruction.com/reno/contact-us/"
+  },
+  "reviewsWall": null,
+  "faq": null
+ },
+ "moved": null
+}
