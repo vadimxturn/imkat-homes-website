@@ -2202,3 +2202,27 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 .imk-zip__msg { font-family: Montserrat, sans-serif; min-height: 20px; margin: 8px 0 0 !important; font-size: 13px !important; line-height: 1.4; color: #6B6B6B; text-align: left; }
 .imk-zip__msg.is-ok { color: #2F7A47; }
 .imk-zip__msg.is-bad { color: #B3261E; }
+
+/* Compact calculator, desktop only (owner, 2026-12-18: "keep phone exact, make desktop better"). Phones and tablets
+   are unchanged. Heading on the left, the card on the right with the controls beside the price. */
+@media (min-width: 1025px) {
+  .imk-calc { max-width: 1160px; }
+  .imk-calc:has(> .imk-calc__head) { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 64px; align-items: center; }
+  .imk-calc__head { text-align: left; margin: 0; }
+  .imk-calc__title { font-size: clamp(36px, 3.3vw, 48px); text-wrap: balance; }
+  .imk-calc__sub { display: block; max-width: 420px; font-size: 16px; line-height: 1.6; color: #5A4B38; }
+  .imk-calc__head::after { content: "\2713  Design, engineering & construction included\A\2713  Studio to 3 bedrooms, every county we serve\A\2713  No email needed, free to try"; display: block; margin-top: 26px; white-space: pre-line; font-size: 15px; font-weight: 500; line-height: 2.1; color: #0F0F0F; }
+
+  .imk-calc__card { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); grid-template-areas: "size result" "county result" "note cta"; column-gap: 24px; row-gap: 20px; padding: 28px; border-radius: 28px; align-items: start; }
+  .imk-calc__result { grid-area: result; align-self: stretch; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 32px 24px; border-radius: 22px; }
+  .imk-calc__range { font-size: clamp(28px, 2.5vw, 38px); white-space: nowrap; }
+  .imk-calc__monthly { font-size: 15px; }
+  .imk-calc__card > .imk-calc__field:not(label) { grid-area: size; }
+  .imk-calc__card > label.imk-calc__field { grid-area: county; }
+  .imk-calc__cta { grid-area: cta; height: 56px; font-size: 16px; }
+  .imk-calc__note { grid-area: note; margin: 0; align-self: center; text-align: left; font-size: 12px; }
+  .imk-calc__sizes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .imk-calc__size { padding: 14px 8px !important; }
+  .imk-calc__size:hover { border-color: #0F0F0F !important; }
+  .imk-calc__stepper { margin-top: 2px; }
+}
