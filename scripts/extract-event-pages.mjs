@@ -25,6 +25,9 @@ const pages = [];
 for (const list of ['content/wp/pages.json', 'content/wp/pages-reno.json'])
   for (const [path, { id }] of Object.entries(json(list))) if (EVENT.test(path)) pages.push({ path, file: `content/wp/html/${id}.html` });
 for (const [path, { file }] of Object.entries(json('content/extra/pages.json'))) if (EVENT.test(path)) pages.push({ path, file: `content/extra/${file}` });
+// the client's own design (content/client-design.json, CLAUDE.md): not the live layout; their stored data is kept
+const client = json('content/client-design.json').pages;
+pages.splice(0, pages.length, ...pages.filter((p) => !(p.path in client)));
 
 // --- the rest of the page ---
 /** Everything the event pages of a site have in common, as a number (see the top of this file) */
