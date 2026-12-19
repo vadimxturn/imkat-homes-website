@@ -66,9 +66,9 @@ if not DONE:
 # photos that match each step's title (owner, 2026-12-18), from the site's own library; applied on every run
 B = "https://imkat-media.s3.amazonaws.com/wp-content/uploads/"
 STEP_PHOTOS = {
-    "Talk to Us": "2026/09/02021313/2-Questions-to-Ask-Before-Hiring-an-ADU-Contractor.jpeg",
-    "Site Assessment": "2026/07/14015454/1-How-Much-Does-It-Cost-to-Build-an-ADU-in-California_.jpg",
-    "Receive an Estimate": "2026/06/15063357/2-Let-IMKAT-Handle-Your-Permits.jpg",
+    "Talk to Us": "/wp/img/process/talk-to-us.webp",  # owner's photo, 2026-12-18
+    "Site Assessment": "/wp/img/process/site-assessment.webp",  # owner's photo
+    "Receive an Estimate": "/wp/img/process/receive-an-estimate.webp",  # owner's photo
     "Showroom Tour": "2025/12/04130730/ADU-Kitchen-Finish-Selection.png",
     "Sign the Contract": "2026/07/21213858/2-How-Long-Permitting-Takes.jpg",
     "Pay the Deposit": "2026/06/10144832/2-Is-Building-an-ADU-Worth-It_-The-Real-ROI.jpg",
@@ -83,8 +83,10 @@ changed = 0
 for step in s.select(".imk-jrn__step"):
     title = T(step.find("h3"))
     img = step.find("img")
-    if title in STEP_PHOTOS and img is not None and img.get("src") != B + STEP_PHOTOS[title]:
-        img["src"] = B + STEP_PHOTOS[title]; changed += 1
+    src = STEP_PHOTOS.get(title)
+    src = src if not src or src.startswith("/") else B + src   # site files start with /
+    if src and img is not None and img.get("src") != src:
+        img["src"] = src; changed += 1
 if changed:
     open(fp, "w").write(str(s))
 print("process journey: step photos set", changed)
