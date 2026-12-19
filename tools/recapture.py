@@ -58,6 +58,7 @@ def elementor_root(html):
 EXTRA = json.loads((ROOT / 'content/extra/pages.json').read_text())  # pages added later, with their own file
 PACKAGES = json.loads((ROOT / 'content/package-pages.json').read_text())['pages']  # drawn from this file, not from the copy
 OFFICE_CITIES = json.loads((ROOT / 'content/extra/cities.json').read_text())
+CLIENT_DESIGN = json.loads((ROOT / 'content/client-design.json').read_text())['pages']  # never copied from live
 OFFICES = ['bay-area', 'sacramento', 'san-jose', 'walnut-creek']
 
 
@@ -76,6 +77,8 @@ def office_source(path):
 
 def recapture(path):
     """Copy `path` again from live; returns (stored file, live path it came from)."""
+    if path in CLIENT_DESIGN:
+        raise ValueError(f'{path}: the client keeps his own design here (content/client-design.json), not the live page')
     page = PAGES.get(path)
     source = path
     if page:

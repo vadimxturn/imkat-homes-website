@@ -23,7 +23,9 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > model cards** as he designed them on Dec 11–12 (photo cards with the title on the photo: 5b416e2, 0797566, 758fbf8,
 > 75c2f9a, 6410a5a, 7d85495, fc158f7, all in `public/wp/css/custom.css`). **No session removes or restyles them.** F6a,
 > which was going to bring them back to live, is cancelled and changed nothing. His other Dec 10–14 designs that were
-> removed from Dec 16 on are being listed for him (session cards); none comes back until he names it in chat.
+> removed from Dec 16 on come back group by group (table "Client designs back" below, session cards).
+> **Protected pages: `content/client-design.json`.** `tools/recapture.py` and `tools/capture_office.py` refuse to copy
+> them from live; CLAUDE.md says no session restyles, reorders, removes or un-lists them. Add each page you bring back.
 
 > **Continuing the rebuild? Read `docs/handover.md` first**: what is done, how a template is built, the checks to run
 > before every push, and the next tasks in order. Session B's rows 30–32 are Done, so their files are unlocked.
@@ -294,6 +296,19 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | F5 | **Model pages** (`/models/*`): remove the sections added on December 16 (row 28, `lib/buyerPages.js`: "What … costs to build", "… next to the closest plans", "Questions about …") and bring back the live "similar models" row. **Interior packages** (`/packages/*`, both sites): the live layout, not the new finish lists | 15 + 8 | **Done 2026-12-17** (session F). 15 model pages and 8 package pages (main and Reno) copied from live with `tools/recapture.py` and drawn from the copy: no buyer sections (`lib/buyerPages.js` skips copies, FAQ data from the page's own questions), `ModelTemplate` and `lib/data/models.ts` skip them; packages (live template 25011, styles fetched into `public/wp/css/f` and `public/wp/reno/css/f`) are stored in `content/extra/packages/` and drawn by `lib/extra.js`. The tool now keeps live's page-specific head styles (`elementor-frontend-inline-css`: hero photos) in front of the copied body. All 23 match live, heroes as live at 1280 and 375 px, all links work. Search titles of model pages kept as they were (`buyerMeta`). `ModelTemplate`, `lib/packages` and the buyer sections now draw no page: convert models/packages to components like F3b, or remove them |
 | F6 | **The rest** in `qa/live-sections-known.json`: About Us blocks ("Building Together", stats), retirement, finance and other pages. Then the restyled-but-same-heading sections, starting with the FAQ (8d3d1c7). Also site-wide: project and model cards were restyled as photo cards with the title on the photo (5b416e2, `custom.css`); live has the title and icons under the photo. **Cards: not any more, the client keeps his card design (note at the top, Dec 19)**
 | F6a | ~~Project and model cards back to live~~ (session cards) | site-wide | **Cancelled 2026-12-19 by the client (Vadim): he wants his project and model cards kept** (5b416e2, 0797566, 758fbf8, 75c2f9a, 6410a5a, 7d85495, fc158f7). Nothing was pushed, `custom.css` unchanged, no file locked. **No session removes these card styles** |
+
+## Client designs back (session cards, branch `claude/project-work-4228ff`; the client's request, 2026-12-19)
+
+> Vadim's Dec 10–14 designs that the F tasks replaced with copies of live come back inside today's code (no reverts of
+> old commits), content fixes kept, never a Nevada licence on Reno pages. Each page brought back goes into
+> `content/client-design.json`. Not touched: `cms/`, `content/project-pages/`, `content/event-pages/`, `lib/data/`, `lib/html/`.
+
+| # | Pages | How | Status |
+|---|-------|-----|--------|
+| V1 | The 23 pages `e30d37f` copied from live: `/about-us/`, `/contact-us/`, `/our-offices/`, `/adu-retirement/`, `/adus-for-investors/`, `/open-event/`, `/tiny-home-builder/`, `/privacy-policy/`, `/terms-and-conditions/`, `/1-bedroom-adu-model/`, `/adu-builder-bay-area/`, `/imkhome/`, and Reno: 1/2/3-bedroom, duplex, retirement, investors, contact, detached, open event, offices, tiny home | Each `content/wp/html/` file back to its version before `e30d37f` (no edits after it to lose), taken out of `content/wp/recaptured.json` | Done 2026-12-19: only these 23 of 878 pages changed, SEO criticals 12 → 1 (`/cities/`, as on main), live-check no new drift, Reno pages have no Nevada licence line. `/reno/what-is-a-casita/` stays the live copy: its December version was the `clean_calc.py` bug that emptied the article |
+| V2 | Office sites: the 4 office homes and 42 office pages (F2, `9520980`, `648e6e1`) | `lib/localSites.js` draws the main page with the office's text again instead of `content/local/pages/` | Next, waits for the client's go |
+| V3 | `/reno/` home (F1, `fa7a474`) | `content/wp/html/reno/home.html` before F1 | Waits for the client's go |
+| V4 | City pages (F3/F3b), events (F4/F4b), models and packages (F5/F5b), project pages (F6) | Need `lib/data/` (CMS session's files) or the component sets: ask the user first | Waits for the client's go |
 
 ## Session CMS: the CMS on the typed data (started 2026-12-17 by the owner, while F6 runs)
 
