@@ -2,14 +2,13 @@
 // Their content is drawn by components/templates/CityTemplate.tsx; here they get their page record: title,
 // description, structured data, and the header, footer and styles of the reference city page.
 import moreCities from "@/content/extra/cities.json";
-import recaptured from "@/content/wp/recaptured.json";
+import { liveCopy } from "@/lib/clientDesign";
 import { localBusinessSchema } from "@/lib/schema/business";
 import type { PageRecord } from "@/types/content";
 
 const LIKE = "/cities/auburn-adu-builder/";
 // a city copied from its live office page (tools/recapture.py) is on the city template 29170, like this main city page
 const LIKE_COPY = "/cities/alameda-adu-builder/";
-const COPIES = recaptured as Record<string, { file: string }>;
 const ARROW =
   '<svg fill="none" height="20" viewBox="0 0 20 20" width="20"><path clip-rule="evenodd" d="M15.4143 5.76188L5.34257 15.8337L4.16406 14.6552L14.2358 4.58337L15.4143 5.76188Z" fill="white" fill-rule="evenodd"></path><path clip-rule="evenodd" d="M5.83594 4.16663H15.8359V14.1666H14.1693V5.83329H5.83594V4.16663Z" fill="white" fill-rule="evenodd"></path></svg>';
 
@@ -44,7 +43,7 @@ export function buildMoreCities(
   const faq = like.schema.find((x) => x.includes("FAQPage"));
   return Object.fromEntries(
     Object.entries(CITIES).map(([p, city]) => {
-      const copy = COPIES[p]?.file.match(
+      const copy = (liveCopy(p) as { file: string } | undefined)?.file.match(
         /^content\/wp\/html\/(.+)\.html$/,
       )?.[1];
       if (copy) {
