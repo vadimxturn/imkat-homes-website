@@ -14,13 +14,13 @@ PIN = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 
 ZIP_STEP = f'''<div class="elementor-field-type-step elementor-field-group elementor-column elementor-field-group-ZipCode elementor-col-100">
 <div class="e-field-step elementor-hidden" data-icon="" data-iconlibrary="" data-iconurl="{PIN}" data-label="ZIP Code" data-nextbutton="" data-previousbutton=""></div>
 </div><div class="elementor-field-type-html elementor-field-group elementor-column elementor-field-group-zip_title elementor-col-100">
-<label class="custom-field-label elementor-field-label" for="form-field-zip_code">
+<label class="custom-field-label elementor-field-label">
   Where will your ADU be built?<p class="form-field-instruction">Enter the ZIP code of the property so we can check your city's rules and costs.</p>
 </label>
-</div><div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-zip_code elementor-col-100 elementor-field-required imk-zip">
-<label class="elementor-field-label" for="form-field-zip_code">ZIP Code*</label>
-<input class="elementor-field elementor-size-md elementor-field-textual" id="form-field-zip_code" name="form_fields[zip_code]" placeholder="e.g. 95814" required="required" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{{5}}" data-imk-zip=""/>
-<p class="imk-zip__msg" aria-live="polite" data-imk-zip-msg=""></p>
+</div><div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-zip_code elementor-col-100 elementor-field-required">
+<label class="elementor-field-label" for="form-field-zip_code">
+\t\t\t\t\t\t\t\tZIP Code*\t\t\t\t\t\t\t</label>
+<input class="elementor-field elementor-size-md elementor-field-textual" id="form-field-zip_code" name="form_fields[zip_code]" placeholder="e.g. 95814" required="required" size="1" type="text"/>
 </div>'''
 
 
@@ -39,7 +39,7 @@ def fix(html):
             marker.decompose()
         radio.decompose()
         wrap = form.select_one(".elementor-form-fields-wrapper")
-        if not form.select_one("[data-imk-zip]"):
+        if not form.select_one('[name="form_fields[zip_code]"]'):
             first = wrap.find(class_="elementor-field-type-step", recursive=False)
             first.insert_before(BeautifulSoup(ZIP_STEP, "html.parser"))
         n += 1

@@ -186,7 +186,7 @@
       if (!b) return;
       e.preventDefault();
       if (b.getAttribute('data-direction') === 'next') {
-        var zipEl = steps[idx].querySelector('[data-imk-zip]');
+        var zipEl = steps[idx].querySelector('input[name="form_fields[zip_code]"]');
         if (zipEl && zipEl.getAttribute('data-ok') !== zipEl.value.trim()) {
           b.disabled = true;
           checkZip(zipEl).then(function (ok) {
@@ -216,6 +216,7 @@
   var zipCache = {};
   function zipMsg(el, text, ok) {
     var m = el.parentNode.querySelector('[data-imk-zip-msg]');
+    if (!m) { m = document.createElement('p'); m.className = 'imk-zip__msg'; m.setAttribute('data-imk-zip-msg', ''); m.setAttribute('aria-live', 'polite'); el.parentNode.appendChild(m); }
     if (m) { m.textContent = text; m.classList.toggle('is-ok', !!ok); m.classList.toggle('is-bad', !ok && !!text); }
   }
   function checkZip(el) {
@@ -250,8 +251,11 @@
       .catch(function () { clearTimeout(timer); return pass(''); });
   }
   function initZipSteps() {
-    $all('[data-imk-zip]').forEach(function (el) {
+    $all('input[name="form_fields[zip_code]"]').forEach(function (el) {
       if (el.__imkZip) return; el.__imkZip = true;
+      el.setAttribute('inputmode', 'numeric'); el.setAttribute('autocomplete', 'postal-code');
+      el.setAttribute('maxlength', '5'); el.setAttribute('pattern', '[0-9]{5}');
+      zipMsg(el, '', false);
       el.addEventListener('input', function () {
         el.value = el.value.replace(/\D/g, '').slice(0, 5);
         el.setCustomValidity(''); el.removeAttribute('data-ok'); zipMsg(el, '', false);

@@ -2198,7 +2198,7 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 .imk-calc__sizes:has(> :nth-child(5)) { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
 
 /* Get an Estimate form: ZIP code step (owner, 2026-12-18; tools/estimate_form.py, initZipSteps in app.js) */
-.imk-zip input[data-imk-zip] { letter-spacing: .08em; font-variant-numeric: tabular-nums; }
+.elementor-field-group-zip_code input { letter-spacing: .08em; font-variant-numeric: tabular-nums; }
 .imk-zip__msg { font-family: Montserrat, sans-serif; min-height: 20px; margin: 8px 0 0 !important; font-size: 13px !important; line-height: 1.4; color: #6B6B6B; text-align: left; }
 .imk-zip__msg.is-ok { color: #2F7A47; }
 .imk-zip__msg.is-bad { color: #B3261E; }
