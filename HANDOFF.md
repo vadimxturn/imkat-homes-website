@@ -15,7 +15,9 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > takes a real ZIP (`tools/estimate_form.py`, `initZipSteps` in `app.js`, sent as `form_fields[zip_code]`). Keep the
 > rebuilt code and the new CMS as they are. (4) `/cities/` is the December design again (coverage map), drawn from
 > `content/wp/html/cities.html` by `WpPage` (`OWNER_DESIGN` in `lib/content.js`), with the home page's city boxes instead
-> of photo cards (`tools/cities_list.py`); its record in the CMS does not change this page. Please don't undo these four.
+> of photo cards and the five offices on its map (`tools/cities_list.py`); its record in the CMS does not change this page.
+> (5) `/adu-process/`: the phases are one journey, a curved line through all 11 steps (`tools/process_journey.py`,
+> `initJourney` in `app.js`). (6) The calculator has its own desktop layout (custom.css). Please don't undo these.
 
 > **Continuing the rebuild? Read `docs/handover.md` first**: what is done, how a template is built, the checks to run
 > before every push, and the next tasks in order. Session B's rows 30–32 are Done, so their files are unlocked.

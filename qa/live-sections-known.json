@@ -130,6 +130,9 @@
   ],
   "added": []
  },
+ "/adu-process/": {
+  "note": "Owner, 2026-12-18: the three phases are one journey with a curved line through all 11 steps (tools/process_journey.py)."
+ },
  "/adu-retirement/": {
   "removed": [
    "The Smarter Way to Retire",

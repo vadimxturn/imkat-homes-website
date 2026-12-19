@@ -271,6 +271,58 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------ ADU Process journey: a curved line through every step,
+     drawn as the visitor scrolls (owner, 2026-12-18; tools/process_journey.py) */
+  function initJourney() {
+    $all('[data-imk-journey]').forEach(function (sec) {
+      if (sec.__jrn) return; sec.__jrn = true;
+      var track = sec.querySelector('.imk-jrn__track');
+      var svg = track.querySelector('.imk-jrn__svg');
+      var bg = svg.querySelector('.imk-jrn__line-bg'), line = svg.querySelector('.imk-jrn__line');
+      var nodes = $all('.imk-jrn__node', track), len = 0, pts = [];
+      var draw = function () {
+        var box = track.getBoundingClientRect();
+        var narrow = window.innerWidth <= 900;
+        var nodeX = nodes.length ? nodes[0].getBoundingClientRect().left + nodes[0].offsetWidth / 2 - box.left : 22;
+        pts = $all('[data-jrn-point]', track).map(function (el) {
+          var r = el.getBoundingClientRect();
+          var isNode = el.classList.contains('imk-jrn__node');
+          var x = isNode ? r.left + r.width / 2 - box.left : (narrow ? nodeX : box.width / 2);
+          var y = isNode ? r.top + r.height / 2 - box.top : (narrow ? r.top - box.top + 22 : r.top + r.height / 2 - box.top);
+          var step = isNode && el.closest('.imk-jrn__step');
+          var side = step ? (step.classList.contains('is-left') ? 1 : -1) : 0; // the open side next to the card
+          return [x, y, side];
+        });
+        if (pts.length < 2) return;
+        var bulge = narrow ? 0 : Math.min(110, box.width * .09);
+        var d = 'M' + pts[0][0] + ' ' + pts[0][1];
+        for (var i = 1; i < pts.length; i++) {
+          var a = pts[i - 1], b = pts[i], dy = (b[1] - a[1]) / 2;
+          d += ' C' + (a[0] + a[2] * bulge) + ' ' + (a[1] + dy) + ' ' + (b[0] + b[2] * bulge) + ' ' + (b[1] - dy) + ' ' + b[0] + ' ' + b[1];
+        }
+        svg.setAttribute('viewBox', '0 0 ' + box.width + ' ' + box.height);
+        bg.setAttribute('d', d); line.setAttribute('d', d);
+        len = line.getTotalLength();
+        line.style.strokeDasharray = len + ' ' + len;
+        progress();
+      };
+      var progress = function () {
+        if (!len) return;
+        var box = track.getBoundingClientRect(), mid = window.innerHeight * .6;
+        var p = Math.max(0, Math.min(1, (mid - box.top - (pts[0] ? pts[0][1] : 0)) / Math.max(1, (pts.length ? pts[pts.length - 1][1] : box.height) - (pts[0] ? pts[0][1] : 0))));
+        line.style.strokeDashoffset = String(len * (1 - p));
+        nodes.forEach(function (n) { var r = n.getBoundingClientRect(); n.classList.toggle('is-on', r.top + r.height / 2 < mid); });
+      };
+      draw();
+      var t;
+      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(draw, 120); });
+      window.addEventListener('scroll', progress, { passive: true });
+      $all('img', track).forEach(function (im) { if (!im.complete) im.addEventListener('load', function () { clearTimeout(t); t = setTimeout(draw, 60); }); });
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { line.style.transition = 'none'; }
+    });
+  }
+
   /* ------------------------------------------------------------------ event page sticky RSVP bar (phones) */
   function initEventBar() {
     var bar = document.querySelector('.imk-ev__bar');
@@ -1406,6 +1458,7 @@
     try { initNextEvent(); } catch (e) { console.error(e); }
     try { initImkCalc(); } catch (e) { console.error(e); }
     try { initZipSteps(); } catch (e) { console.error(e); }
+    try { initJourney(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
