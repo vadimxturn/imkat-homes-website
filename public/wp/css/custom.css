@@ -2227,7 +2227,7 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 
   /* price panel: photo + dark wash, figures at the top, the button at the bottom */
   .imk-calc__result { grid-column: 2; grid-row: 1 / 5; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; margin: 0; padding: 56px 48px 140px; border-radius: 0; text-align: left;
-    background: linear-gradient(180deg, rgba(12,11,10,.92) 0%, rgba(12,11,10,.62) 45%, rgba(12,11,10,.35) 70%, rgba(12,11,10,.85) 100%), url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09085607/Triff-Ct-optimized-1.webp") center / cover no-repeat, #0F0F0F; }
+    background: linear-gradient(180deg, rgba(12,11,10,.92) 0%, rgba(12,11,10,.62) 45%, rgba(12,11,10,.35) 70%, rgba(12,11,10,.85) 100%), url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg") center 70% / cover no-repeat, #0F0F0F; }
   .imk-calc__label { font-size: 12px; }
   .imk-calc__range { font-size: clamp(40px, 3.6vw, 54px); line-height: 1.05; white-space: nowrap; }
   .imk-calc__monthly { font-size: 16px; }
