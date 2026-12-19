@@ -52,6 +52,8 @@ def inline_scripts(body):
 
 
 def capture(site, path):
+    if path in json.loads((ROOT / 'content/client-design.json').read_text())['pages']:
+        raise ValueError(f'{path}: the client keeps his own design here (content/client-design.json), not the live page')
     url, html = get(LIVE + path)
     if not url.rstrip('/').endswith(path.rstrip('/')):
         raise SystemExit(f'{path}: live redirects to {url}')

@@ -3,21 +3,18 @@
 // content/local/<site>.json. A block that is not where the list below expects it stops the build, so a new home page
 // block is added here and in content/templates/office-home-page.json.
 // shortcut: the blocks are captured HTML with text swaps; convert them to components with the main home page.
-// TODO (HANDOFF F2): the live office sites have their own home pages ($5,000 offer, six benefits, "Creating Spaces Where
-// Families Grow Closer"); capture them and draw those instead of the main home page's blocks.
 import { officeHome } from '@/lib/localSites';
 import type { OfficeHome } from '@/types/officeHome';
 import type { PagePath } from '@/types/content';
 import type { OfficeBlockSection } from '@/types/templates';
 
-// modelPlans: the main home page's "Explore Our ADU Models" floor plans, not used on the office pages
-type Block = OfficeBlockSection['block'] | 'areas' | 'faq' | 'modelPlans';
+type Block = OfficeBlockSection['block'] | 'areas' | 'faq';
 // each block of home.html in page order, by a mark in its opening tag
 const ORDER: [Block, string][] = [
   ['hero', 'data-id="dc2dd93"'], ['types', 'data-id="77583d7"'], ['backyard', 'data-id="77a1ba6"'], ['models', 'data-id="ed9fcfb"'],
-  ['calculator', 'data-id="12177f9"'], ['reviews', 'data-id="259133f"'], ['benefits', 'data-id="6e2c9c1e"'], ['openHouse', 'data-id="550ce69"'],
-  ['projects', 'data-id="586a366"'], ['interior', 'data-id="93438e0"'], ['process', 'data-id="5efc5b7"'], ['modelPlans', 'data-id="027e595"'],
-  ['financing', 'data-id="5834d77"'], ['areas', 'data-id="394afbf"'], ['blog', 'data-id="644a80e"'], ['faq', 'data-id="c5d51e8"'],
+  ['calculator', 'data-id="12177f9"'], ['reviews', 'class="imk-rev"'], ['benefits', 'data-id="6e2c9c1e"'], ['openHouse', 'class="imk-oh"'],
+  ['projects', 'data-id="586a366"'], ['interior', 'class="imk-int"'], ['process', 'data-id="5efc5b7"'], ['financing', 'class="imk-fin"'],
+  ['areas', 'class="imk-areas"'], ['blog', 'data-id="644a80e"'], ['faq', 'class="imk-faq"'],
 ];
 
 function blocksOf(html: string, where: string): Record<string, string> {
