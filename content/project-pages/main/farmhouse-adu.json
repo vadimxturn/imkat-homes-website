@@ -1,0 +1,89 @@
+{
+  "path": "/project/farmhouse-adu/",
+  "file": "content/wp/html/project-farmhouse-adu.html",
+  "title": "Farmhouse ADU",
+  "location": "Penryn CA",
+  "area": "1200",
+  "bedrooms": "2",
+  "bathrooms": "2",
+  "yearBuilt": "2024",
+  "style": "Farmhouse",
+  "details": "Enjoy the beauty of Penryn with this 1200 square-foot attached ADU. It has 2 bedrooms, 2 bathrooms, a custom kitchen, and a loft space. The best feature is the large balcony that looks out over the forest, providing a peaceful and scenic view.",
+  "highlightTitle": "Farmhouse ADU Tour",
+  "highlightText": "The master bedroom features a spacious walk-in closet with a makeup station. The bathrooms are stylish with picket tiles and two sinks. There’s a big pantry for all your kitchen needs. Enjoy the unique circular stairs leading to the porch, perfect for relaxing and taking in the forest views. This home offers comfort, style, and convenience in every detail.",
+  "tourUrl": "https://my.matterport.com/show/?m=xKbpJG3wPaS",
+  "videoUrl": "https://youtu.be/aHn_tlcmv1k",
+  "videoCover": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075426/DJI_0242.webp",
+  "topPhotos": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075416/DJI_0227.webp",
+      "alt": "Farmhouse ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075425/DSC8220-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075424/DSC8317-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075425/DSC8305-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075421/DSC8326.webp",
+      "alt": ""
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075426/DJI_0242.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075425/DSC8220-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075425/DSC8305-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075424/DSC8317-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075423/DSC8249-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075421/DSC8326.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075420/DSC8224-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075420/DSC8258-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075419/DSC8282-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075418/DSC8296-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075418/DSC8230-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075417/DSC8267-scaled-1.webp",
+      "alt": ""
+    }
+  ]
+}

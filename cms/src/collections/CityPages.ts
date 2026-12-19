@@ -8,6 +8,9 @@ import { fileFromDoc, readLayout } from '../cityPages/files';
 import { resolveMediaUrls } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 
+/** Pages the site draws from something else, by the owner's choice (OWNER_DESIGN in the site's lib/content.js) */
+const NOT_FROM_CMS = ['/cities/'];
+
 export const CityPages: CollectionConfig = {
   slug: 'city-pages',
   dbName: 'city',
@@ -28,6 +31,7 @@ export const CityPages: CollectionConfig = {
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
         if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        if (NOT_FROM_CMS.includes(originalDoc.path as string)) throw new APIError(`The website does not read ${originalDoc.path} from the CMS: it has its own design, so nothing would change. Ask the developers to change this page.`, 400, null, true);
         const source = (data.source ?? originalDoc.source) as string;
         const content = data.content ?? originalDoc.content;
         await resolveMediaUrls(content, req);
@@ -48,6 +52,12 @@ export const CityPages: CollectionConfig = {
     ],
   },
   fields: [
+    {
+      type: 'collapsible',
+      label: 'The website does not read this page from the CMS',
+      admin: { condition: (data) => NOT_FROM_CMS.includes(data?.path), description: 'It has its own design, chosen by the owner. Changes here do not reach the website and cannot be published.' },
+      fields: [],
+    },
     { name: 'name', type: 'text', required: true, admin: { readOnly: true } },
     { name: 'path', type: 'text', required: true, unique: true, index: true, admin: { readOnly: true, position: 'sidebar' } },
     { name: 'layout', type: 'select', required: true, options: LAYOUTS.map((l) => ({ label: LAYOUT_LABEL[l] ?? l, value: l })), admin: { readOnly: true, position: 'sidebar' } },

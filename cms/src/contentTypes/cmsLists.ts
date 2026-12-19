@@ -1,11 +1,5 @@
 // Convert and byte-for-byte round-trip helpers for:
-//   content/cms/import-projects-{main,reno}.json
 //   content/extra/model-styles.json
-
-export const PROJECT_FILES = {
-  main: 'content/cms/import-projects-main.json',
-  reno: 'content/cms/import-projects-reno.json',
-} as const;
 
 export const MODEL_STYLES_FILE = 'content/extra/model-styles.json';
 
@@ -30,21 +24,6 @@ export function listItemFromEdit(orig: Obj, edit: Obj, fields: string[]): Obj {
     }
   }
   return out;
-}
-
-export function updateListJson(
-  source: string,
-  slug: string,
-  updater: (orig: Obj) => Obj,
-): { text: string; changed: boolean } {
-  const arr = JSON.parse(source) as Obj[];
-  const next = arr.map((item) => (item.slug === slug ? updater(item) : item));
-  const eol = source.endsWith('\n') ? '\n' : '';
-  const candidate = (source.includes('\n') ? JSON.stringify(next, null, 2) : pyJsonStringify(next)) + eol;
-  if (JSON.stringify(next) === JSON.stringify(arr)) {
-    return { text: source, changed: false };
-  }
-  return { text: candidate, changed: candidate !== source };
 }
 
 export function modelStyleFromEntry(slug: string, val: Obj) {

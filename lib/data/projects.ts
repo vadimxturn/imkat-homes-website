@@ -6,6 +6,8 @@ import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
 import { attr, byDataId, inner, plain } from '@/lib/html/elements';
 import { pagePath } from '@/lib/data/validate';
+import { withProjectEdits } from '@/lib/data/projectEdits';
+import { heroPhoto } from '@/lib/html/projectFields.mjs';
 import { readGallery, readImg, readSlider } from '@/lib/data/photos';
 import { sameMarkup } from '@/lib/html/sameMarkup';
 import { planCardHtml, videoWidget } from '@/lib/render/projectParts';
@@ -43,7 +45,8 @@ export const FACT_VALUE: Record<ProjectFact, string> = {
 const LAYOUT = 'elementor-7233';
 const IS_PROJECT = /^(\/reno)?\/project\/[a-z0-9-]+\/$/;
 
-const read = (id: string) => fs.readFileSync(path.join(process.cwd(), 'content', 'wp', 'html', `${id}.html`), 'utf8');
+// with the values edited in the CMS
+const read = (id: string) => withProjectEdits(`wp/html/${id}.html`, fs.readFileSync(path.join(process.cwd(), 'content', 'wp', 'html', `${id}.html`), 'utf8'));
 const textOf = (html: string | undefined) => (html === undefined ? undefined : plain(inner(html)) || undefined);
 
 function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & { sourceId: string }) | undefined {
@@ -75,6 +78,7 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Project & {
     rootClass,
     title: fix(plain(title)),
     photoCount: Number(count),
+    mainPhoto: heroPhoto(html),
     cover: readGallery(cover, PART.coverGallery, `${p} cover`),
     slider: readSlider(inner(slider).trim(), `${p} slider`),
     planCard: readPlanCard(modelCard, `${p} plan card`),

@@ -14,6 +14,8 @@ interface ContainerProps {
   extra?: string[];
   /** Elementor's own settings of the container, as captured */
   settings?: string;
+  /** A background photo in place of the one in the page's styles */
+  backgroundPhoto?: string;
   /** Flex box (default) or grid */
   display?: 'flex' | 'grid';
   /** The element: some layouts draw their top containers as <section> */
@@ -21,11 +23,11 @@ interface ContainerProps {
   children?: ReactNode;
 }
 
-export function Container({ id, layout = 'full', level = 'child', extra = [], settings, display = 'flex', as: Tag = 'div', children }: ContainerProps) {
+export function Container({ id, layout = 'full', level = 'child', extra = [], settings, backgroundPhoto, display = 'flex', as: Tag = 'div', children }: ContainerProps) {
   const box = `e-${display}`;
   const classes = ['elementor-element', `elementor-element-${id}`, ...(layout === 'full' ? ['e-con-full', ...extra, box] : [...extra, box, 'e-con-boxed']), 'e-con', `e-${level}`];
   return (
-    <Tag className={classes.join(' ')} data-e-type="container" data-element_type="container" data-id={id} data-settings={settings}>
+    <Tag className={classes.join(' ')} data-e-type="container" data-element_type="container" data-id={id} data-settings={settings} style={backgroundPhoto ? { backgroundImage: `url('${backgroundPhoto}')` } : undefined}>
       {layout === 'boxed' ? <div className="e-con-inner">{children}</div> : children}
     </Tag>
   );

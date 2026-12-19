@@ -1,5 +1,6 @@
 import { APIError, type CollectionConfig } from 'payload';
 import { canPublish, loggedIn } from '../access/roles';
+import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { eventFile, eventFileFromEdit, eventProblem } from '../contentTypes/events';
 
@@ -26,12 +27,10 @@ export const Events: CollectionConfig = {
         const cur = await store.read(file);
         if (!cur) throw new APIError(`Missing ${file}`, 500, null, true);
 
-        if (data.heroMedia && typeof data.heroMedia !== 'object') {
-          const m = await req.payload.findByID({ collection: 'media', id: data.heroMedia, req });
-          if (m?.url) {
-            data.heroImageUrl = m.url;
-            if (!data.heroImageAlt && m.alt) data.heroImageAlt = m.alt;
-          }
+        if (data.heroMedia) {
+          const m = await mediaPhoto(data.heroMedia, req);
+          data.heroImageUrl = m.url;
+          if (!data.heroImageAlt && m.alt) data.heroImageAlt = m.alt;
         }
         const { text, changed } = eventFileFromEdit(cur.text, { ...originalDoc, ...data });
         if (!changed) {

@@ -4,14 +4,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
 import { POSTS_FILE, postFromEntry, postHtmlFile, postsJsonFromEdit } from '../src/contentTypes/posts';
-import {
-  MODEL_STYLES_FILE,
-  PROJECT_FILES,
-  listItemFromEdit,
-  modelStyleFromEntry,
-  modelStylesJsonFromEdit,
-  updateListJson,
-} from '../src/contentTypes/cmsLists';
+import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from '../src/contentTypes/cmsLists';
+import { mergeValues } from '../src/contentTypes/mergePublish';
+import { PROJECTS_DIR, PROJECT_SITES, projectFileFromEdit, projectFromFile } from '../src/contentTypes/projects';
 import { EVENTS_DIR, EVENT_SITES, eventFileFromEdit, eventFromFile } from '../src/contentTypes/events';
 import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
@@ -40,12 +35,14 @@ console.log(`${postsArr.length} posts: written back unchanged`);
 
 // 3. Projects (main + reno)
 let projCount = 0;
-for (const site of ['main', 'reno'] as const) {
-  const raw = await read(PROJECT_FILES[site]);
-  const arr = JSON.parse(raw) as Array<Record<string, any>>;
-  for (const item of arr) {
-    const out = updateListJson(raw, item.slug, (o) => listItemFromEdit(o, item, Object.keys(item)));
-    assert.equal(out.text, raw, `project roundtrip mismatch on ${site}/${item.slug}`);
+for (const site of PROJECT_SITES) {
+  for (const name of await fs.readdir(path.join(ROOT, PROJECTS_DIR, site))) {
+    const file = `${PROJECTS_DIR}/${site}/${name}`;
+    const raw = await read(file);
+    const form = projectFromFile(site, file, raw);
+    assert.equal(projectFileFromEdit(raw, form).text, raw, `project roundtrip mismatch on ${file}`);
+    const edited = projectFileFromEdit(raw, { ...form, location: 'Somewhere' }).text.split('\n');
+    assert.equal(raw.split('\n').filter((l, i) => l !== edited[i]).length, 1, `project edit touches more than one line in ${file}`);
     projCount++;
   }
 }
@@ -104,3 +101,11 @@ for (const site of ['main', 'reno'] as const) {
   }
 }
 console.log(`${seoCount} SEO pages: written back unchanged`);
+
+// 8. A publish never overwrites a value that changed on the site (SEO Pages, Posts, Models)
+const L = { title: 'Title', description: 'Description' };
+const loaded = { title: 'Old', description: 'D' };
+assert.deepEqual(mergeValues(L, loaded, { title: 'Old', description: 'Mine' }, { title: 'Newer', description: 'D' }), { values: { title: 'Newer', description: 'Mine' }, clash: [] });
+assert.deepEqual(mergeValues(L, loaded, { title: 'Mine', description: 'D' }, { title: 'Newer', description: 'D' }).clash, ['title']);
+assert.deepEqual(mergeValues(L, loaded, { title: '', description: 'D' }, loaded).values.title, '');
+console.log('a newer value on the site is kept, or the publish is refused');

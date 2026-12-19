@@ -80,11 +80,7 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 
 ## Review notes (session CMS, 2026-12-17)
 
-- **Projects and Events publish to files the site does not read.** They load and write `content/cms/import-projects-*.json`
-  and `content/cms/import-events-*.json` (left over from the old `cms` branch; only `tools/feature_projects.py` reads the
-  project file, for card order). The project and event pages are drawn from the pages copied from live
-  (`content/wp/html/`, F4/F6), so an edit published there changes nothing on the site. Until they are moved onto the
-  data the pages are drawn from, hide them from editors or label them as not live.
+- Projects and Events used to publish to files the site does not read; fixed on 2026-12-18 (Events) and 2026-12-19 (Projects), see below.
 - `GITHUB_REPO` must name the repository the site's Vercel project builds from (the build log clones
   `harry-turnxmedia/imkat-homes-website`); check it is the same as the one written here.
 - `engines.node` is pinned to `22.x` (Vercel was building with Node 26).
@@ -134,7 +130,40 @@ Set the local address back after an import.
   script with `--check`, and with `--reset <path>` where the live text is the one to keep.
 - `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, models,
   city-layouts, seo-pages).
-- **Projects still publish to a file the site does not read** (see the review notes): next.
+
+## Projects (2026-12-19)
+
+- **Projects are live.** Publish writes `content/project-pages/<main|reno>/<slug>.json` (110 pages: title, location, area,
+  bedrooms, bathrooms, year, style, both texts, video and its cover, 3D tour link, top photos, gallery). The site
+  (`lib/data/projectEdits.ts`, `lib/html/projectFields.mjs`) puts a value into the stored page only where it differs, and
+  into the project's cards on every page. An unedited page is unchanged.
+- The first top photo is the main one: large on computers, first in the phone slider, and on the cards. The number of top
+  photos is fixed; the gallery can grow and shrink, and "VIEW ALL n PHOTOS" follows.
+- The main and the Reno page of one project are two entries: edit both. Not followed: a project's name in running text,
+  and the search title and description (SEO Pages).
+- A new project is not made in the CMS: copy it from live with `tools/recapture.py`, then
+  `node scripts/extract-project-pages.mjs` and `npm run import:all -- projects`. After copying an existing one again: the
+  script with `--check`, and `--reset <path>` where the live text is the one to keep.
+- `content/cms/import-projects-*.json` is no longer in the CMS; `tools/feature_projects.py` still reads it for card order.
+- **After the deploy of this change run `npm run import:all -- projects` once on the online database.** Until then the
+  online entries hold the old data, and publishing one is refused.
+
+## Publishing over a newer value (2026-12-19)
+
+SEO Pages, Posts and Models each share one file, so the file's id cannot tell whether an entry is out of date. Publish now
+compares every value with what was loaded into the CMS and with the site (`src/contentTypes/mergePublish.ts`): a value the
+editor did not touch keeps the site's newer text; a value changed on both sides is refused, and the message shows the
+site's text. To go on, put that text in the field and publish, then make the change.
+
+`/cities/` has the owner's own design and is not drawn from the CMS (`OWNER_DESIGN` in `lib/content.js`): the CMS says so on
+that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPages.ts`; keep the two lists the same).
+
+## Uploaded photos (2026-12-19)
+
+- With Vercel Blob or S3 a photo's address is now its public one. Before, the CMS wrote `/api/media/…` into the page, an
+  address the website does not have. A photo without a public address (no storage set up) is refused on Publish.
+- The storage needs two columns in `media` that the migrations did not have; they are in `…_project_pages` and exist
+  with and without a storage.
 
 ## Rules that still apply
 
