@@ -343,6 +343,33 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------ city rules tabs (components/sections/city/LocalRules.tsx; owner, 2026-12-21) */
+  function initRuleTabs() {
+    $all('[data-imk-tabs]').forEach(function (box) {
+      if (box.__tabs) return; box.__tabs = true;
+      var tabs = $all('[role="tab"]', box);
+      var show = function (tab, focus) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) panel.hidden = !on;
+        });
+        if (focus) tab.focus();
+      };
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { show(t); });
+        t.addEventListener('keydown', function (e) {
+          var k = e.key, n = null;
+          if (k === 'ArrowDown' || k === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+          if (k === 'ArrowUp' || k === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+          if (n) { e.preventDefault(); show(n, true); }
+        });
+      });
+    });
+  }
+
   /* ------------------------------------------------------------------ event page sticky RSVP bar (phones) */
   function initEventBar() {
     var bar = document.querySelector('.imk-ev__bar');
@@ -1480,6 +1507,7 @@
     try { initZipSteps(); } catch (e) { console.error(e); }
     try { initJourney(); } catch (e) { console.error(e); }
     try { initStory(); } catch (e) { console.error(e); }
+    try { initRuleTabs(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
