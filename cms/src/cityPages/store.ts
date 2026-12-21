@@ -45,7 +45,8 @@ function localStore(root: string): ContentStore {
       }
     },
     async list(dir) {
-      return (await fs.readdir(abs(dir))).sort().map((f) => `${dir}/${f}`);
+      const names = await fs.readdir(abs(dir)).catch((e) => (e.code === 'ENOENT' ? [] : Promise.reject(e)));
+      return names.sort().map((f) => `${dir}/${f}`);
     },
     async write(file, text, baseSha) {
       // the online database with files on this computer: the CMS would say "published" and the site would never get it
@@ -54,6 +55,8 @@ function localStore(root: string): ContentStore {
       }
       const now = await this.read(file);
       if (now && now.sha !== baseSha) throw new ConflictError(`${file} changed on disk since it was imported`);
+      // a new file (a new franchise): baseSha is empty
+      await fs.mkdir(path.dirname(abs(file)), { recursive: true });
       await fs.writeFile(abs(file), text);
       return blobSha(text);
     },
@@ -88,13 +91,14 @@ function githubStore(token: string, repo: string, branch: string): ContentStore 
     },
     async list(dir) {
       const res = await api(`${enc(dir)}?ref=${encodeURIComponent(branch)}`);
+      if (res.status === 404) return [];
       if (!res.ok) throw new Error(`GitHub list ${dir}: ${res.status} ${await res.text()}`);
       return ((await res.json()) as { path: string }[]).map((f) => f.path).sort();
     },
     async write(file, text, baseSha, message) {
       const res = await api(enc(file), {
         method: 'PUT',
-        body: JSON.stringify({ message, content: Buffer.from(text, 'utf8').toString('base64'), sha: baseSha, branch }),
+        body: JSON.stringify({ message, content: Buffer.from(text, 'utf8').toString('base64'), sha: baseSha || undefined, branch }),
       });
       if (res.status === 409 || res.status === 422) throw new ConflictError(`${file} changed on GitHub since it was imported`);
       if (!res.ok) throw new Error(`GitHub write ${file}: ${res.status} ${await res.text()}`);

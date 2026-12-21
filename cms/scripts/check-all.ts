@@ -12,6 +12,8 @@ import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPa
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityValues } from '../src/contentTypes/clientCities';
+import { readFranchiseFile } from '../src/collections/Franchises';
+import { fileWithPage, fileWithSettings, pagePartsFromEdit, settingsToFile } from '../src/contentTypes/franchises';
 
 const payload = await getPayload({ config });
 const store = contentStore();
@@ -77,7 +79,20 @@ for (const d of cityRes.docs) {
   if (raw && clientCitiesJsonFromEdit(d.source, raw, d.path, clientCityValues(d)).changed) bad.push(`client city ${d.key}`);
 }
 
-console.log(`Checked: ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${bad.length} would change`);
+const frRes = await payload.find({ collection: 'franchises', limit: 100, depth: 0 });
+for (const d of frRes.docs) {
+  if (d.kind !== 'office') continue;
+  const f = await readFranchiseFile(String(d.id));
+  if (!f || fileWithSettings(f.text, settingsToFile(d)).changed) bad.push(`franchise ${d.id}`);
+}
+const fpRes = await payload.find({ collection: 'franchise-pages', limit: 1000, depth: 0 });
+const frRaw: Record<string, string> = {};
+for (const d of fpRes.docs) {
+  frRaw[d.franchise!] ??= (await readFranchiseFile(d.franchise!))?.text ?? '';
+  if (!frRaw[d.franchise!] || fileWithPage(frRaw[d.franchise!], d.path, pagePartsFromEdit(d)).changed) bad.push(`franchise page ${d.key}`);
+}
+
+console.log(`Checked: ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${bad.length} would change`);
 if (bad.length) console.log(bad.slice(0, 20).join('\n'));
 const empty = [cityRes, seoRes, postsRes, projRes, evRes, modRes].some((r) => !r.docs.length);
 if (empty) console.log('A collection is empty: run npm run import:all first');

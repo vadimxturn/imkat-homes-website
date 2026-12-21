@@ -1,6 +1,5 @@
 import { APIError, type CollectionConfig } from 'payload';
 import { isSuper, ROLES, superOnly } from '../access/roles';
-import { FRANCHISES } from '../access/sites';
 
 const onlySuper = ({ req }: { req: Parameters<typeof isSuper>[0] }) => isSuper(req);
 const supers = async (req: Parameters<typeof isSuper>[0]) =>
@@ -20,7 +19,8 @@ export const Users: CollectionConfig = {
   hooks: {
     beforeChange: [
       async ({ data, operation, originalDoc, req }) => {
-        if (operation === 'create' && !req.user) {
+        // the very first user (the first visit to /admin) is the super admin; scripts that add users set the role
+        if (operation === 'create' && !req.user && (await req.payload.count({ collection: 'users', req, overrideAccess: true })).totalDocs === 0) {
           data.role = 'super_admin';
           data.sites = [];
         }
@@ -51,9 +51,9 @@ export const Users: CollectionConfig = {
     {
       name: 'sites',
       label: 'Franchises',
-      type: 'select',
+      type: 'relationship',
+      relationTo: 'franchises',
       hasMany: true,
-      options: [...FRANCHISES],
       access: { create: onlySuper, update: onlySuper },
       admin: {
         description: 'The franchises this user works on. A super admin works on all of them and on the main site.',

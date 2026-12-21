@@ -15,6 +15,8 @@ import { Projects } from './collections/Projects';
 import { Events } from './collections/Events';
 import { Models } from './collections/Models';
 import { SeoPages } from './collections/SeoPages';
+import { Franchises } from './collections/Franchises';
+import { FranchisePages } from './collections/FranchisePages';
 import { SiteSettings } from './globals/SiteSettings';
 import { CityLayouts } from './globals/CityLayouts';
 import { isLocalDb } from './localDb';
@@ -56,7 +58,7 @@ export default buildConfig({
     meta: { titleSuffix: ' | IMKAT CMS' },
     importMap: { baseDir: path.resolve(dirname) },
   },
-  collections: [ClientCityPages, CityPages, SeoPages, Projects, Events, Models, Posts, Media, Users],
+  collections: [Franchises, FranchisePages, ClientCityPages, CityPages, SeoPages, Projects, Events, Models, Posts, Media, Users],
   globals: [SiteSettings, CityLayouts],
   plugins,
   editor: lexicalEditor(),

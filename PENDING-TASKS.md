@@ -22,16 +22,13 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| C2 | CMS event edits no longer reach the client's event pages (V4b): `lib/html/eventFields.mjs` reads only the live layout. Teach it his event markup | Claude 1 | Next |
-| C3 | Refresh the CMS imports: the casita post has no sections, the webinar event has no intro | Claude 1 | Session A list, "Restored by session B" row |
-| C4 | CMS roles, site-wise admin, franchises, simpler screens: CMS4 to CMS8 in `docs/cms-franchise-plan.md` (roles from the owner, 2026-12-21: super admin, franchise admin, SEO editor) | CMS-A and CMS-B | CMS4 done 2026-12-21. Next: CMS5 (CMS-B); CMS6 (CMS-A) after it; CMS7 (CMS-B) can start |
+| C4 | CMS roles, site-wise admin, franchises, simpler screens: CMS4 to CMS8 in `docs/cms-franchise-plan.md` (roles from the owner, 2026-12-21: super admin, franchise admin, SEO editor) | CMS-A and CMS-B | CMS4 and CMS6 done 2026-12-21. Open: CMS5 (CMS-B; the site builds an added franchise only then), CMS7 (CMS-B) |
 
 ## 3. Database work (online CMS database)
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D1 | After the CMS deploy: `npm run import:all -- projects client-cities` on the online database (the deploy runs the new migration by itself) | Owner (needs the database login) | CMS3 and C1, `docs/cms.md` |
-| D2 | Add the Dec 18 Duplex ADU Open House as an event in the CMS | Owner (needs the admin login) | Session A list |
+| D1 | After the C2 deploy: `npm --prefix cms run import:all -- events`, then `npm --prefix cms run check:all` (should say 0 would change). It loads the client's event intros into the CMS (19 events, the webinar among them) | Owner (needs the database login) | C2, `docs/cms.md` |
 
 ## 4. Re-work and design changes
 
