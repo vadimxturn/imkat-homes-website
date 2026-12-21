@@ -11,8 +11,8 @@ export function getSite(id: SiteId): SiteSettings {
   return site;
 }
 
-/** The site a page address belongs to. Office sites (/sacramento/ …) are part of the main site. */
-export const siteOf = (path: string): SiteId => (path.startsWith('/reno/') || path === '/reno/' ? 'reno' : 'main');
+/** The site a page address belongs to: a site of content/settings/sites.json by its basePath (/reno/). Office sites (/sacramento/ …) are part of the main site. */
+export const siteOf = (path: string): SiteId => Object.values(SITES).find((s) => s.basePath && path.startsWith(`${s.basePath}/`))?.id ?? 'main';
 
 /** The Google rating of content/reviews.json, where the site shows that one (`useSiteRating`). */
 export function withSiteRating(site: SiteSettings, text: string, context = ''): string {

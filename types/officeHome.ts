@@ -1,4 +1,4 @@
-// An office site's home page (/sacramento/, /bay-area/, /walnut-creek/, /san-jose/): its entry in content/local/<site>.json
+// An office site's home page (/sacramento/, /bay-area/, /walnut-creek/, /san-jose/): its entry in content/franchises/<site>.json
 import type { PagePath } from './content';
 
 export interface OfficeOffer {

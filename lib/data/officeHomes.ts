@@ -1,6 +1,6 @@
 // The office-site home pages: the main home page (content/wp/html/home.html, session A's) in each office's words
 // (lib/localSites.js), cut into its top-level blocks, and the office's own offer, areas and questions from
-// content/local/<site>.json. A block that is not where the list below expects it stops the build, so a new home page
+// content/franchises/<site>.json. A block that is not where the list below expects it stops the build, so a new home page
 // block is added here and in content/templates/office-home-page.json.
 // shortcut: the blocks are captured HTML with text swaps; convert them to components with the main home page.
 import { officeHome } from '@/lib/localSites';
@@ -48,7 +48,7 @@ export function getOfficeHome(path: string): OfficeHome | undefined {
     if (!home) cache.set(path, null);
     else {
       const spec = home.spec as unknown as Omit<OfficeHome, 'path' | 'key' | 'blocks' | 'localize'>;
-      const file = `content/local/${home.key}.json ${path}`;
+      const file = `content/franchises/${home.key}.json ${path}`;
       if (!spec.offer?.title || !spec.offer.text || !spec.offer.cta) throw new Error(`${file}: the offer needs a title, text and cta`);
       if (!spec.areasHead?.title || !spec.areasHead.text || !spec.cities?.length) throw new Error(`${file}: needs "areasHead" (title, text) and "cities"`);
       if (!spec.faqHead?.title || !spec.faqHead.text || !spec.faq?.length) throw new Error(`${file}: needs "faqHead" (title, text) and "faq"`);

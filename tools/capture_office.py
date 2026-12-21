@@ -13,7 +13,7 @@ ours at render time (lib/calculator/fromCompact.ts). lib/localSites.js draws a c
 the main page.
 
 usage: python3 tools/capture_office.py SITE [PATH ...]     e.g.  capture_office.py sacramento /sacramento/
-       (no PATH: every page of content/local/<SITE>.json)
+       (no PATH: every page of content/franchises/<SITE>.json)
 """
 import datetime, json, re, subprocess, sys, urllib.request
 from pathlib import Path
@@ -84,7 +84,7 @@ def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     site = sys.argv[1]
-    paths = sys.argv[2:] or list(json.loads((ROOT / f'content/local/{site}.json').read_text())['pages'])
+    paths = sys.argv[2:] or list(json.loads((ROOT / f'content/franchises/{site}.json').read_text())['pages'])
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
     for p in paths:
         try:

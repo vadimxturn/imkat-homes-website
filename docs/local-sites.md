@@ -41,7 +41,7 @@ City pages such as `/walnut-creek/cities/alamo-adu-builder/` redirect to `/citie
 
 Follow the Nevada service pages, which already work this way: read `lib/renoServices.js` and `content/extra/reno-services.json` first.
 
-1. One data file per site, `content/local/<site>.json`: phone, and for each page its title, meta description and a map of main-page line to local line.
+1. One data file per site, `content/franchises/<site>.json`: phone, and for each page its title, meta description and a map of main-page line to local line.
    Take title, description and canonical from the capture's `<head>`.
 2. `lib/localSites.js` renders the **main site's current page** with those lines swapped. Do not copy the old layout or its CSS: the main pages are
    being redesigned right now, and this way the local pages follow automatically.

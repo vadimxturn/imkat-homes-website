@@ -183,6 +183,21 @@ that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPage
 - The storage needs two columns in `media` that the migrations did not have; they are in `…_project_pages` and exist
   with and without a storage.
 
+## Franchises on the website (CMS5, 2026-12-21)
+
+One file per office franchise in `content/franchises/<id>.json` (`bay-area`, `sacramento`, `san-jose`, `walnut-creek`),
+in the format of `docs/cms-franchise-plan.md` (the old `content/local/<id>.json`, moved unchanged). The site reads the
+folder (`lib/franchises.mjs`), so **a new file is a new office site** at `/<id>/`; the CMS (CMS6) only has to write it.
+
+- Drawn with the office template (`lib/localSites.js`): its own name, phone and links, its pages in the sitemap, and
+  its other addresses redirected to the main site (`redirects.mjs`). `"hidden": true` builds none of its pages.
+  Tried 2026-12-21 with a test `fresno.json` in a throwaway copy: 25 pages with its own name, phone, titles and links.
+- Reno has no file: its pages and settings (phone, licence) stay in `content/extra/` and `content/settings/sites.json`.
+- Licence: an office site's pages are the main site's, which show the California licence, so the build stops for a
+  file whose `address.addressRegion` is not `CA`. Never a Nevada licence.
+- Check before a build: `node scripts/check-franchises.mjs` (phone format, tel, home page, page addresses, `mainPath`).
+- Pages copied from the live office sites stay in `content/local/pages/` (`tools/capture_office.py`).
+
 ## Rules that still apply
 
 - Rule 0 of `CLAUDE.md`: the site is a copy of the live site. The CMS edits text and photos; it adds no sections.
