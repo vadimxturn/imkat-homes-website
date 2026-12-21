@@ -818,7 +818,7 @@
     });
 
     // the site's phone number, written on <main> by components/WpPage.tsx from content/settings/sites.json
-    var phone = (document.getElementById('content') || document.body).getAttribute('data-phone') || '(916) 347-5679';
+    var phone = (document.getElementById('content') || document.body).getAttribute('data-phone') || '(916) 702-7802';
     var say = function (form, ok, text) {
       var div = document.createElement('div');
       div.className = 'elementor-message elementor-message-' + (ok ? 'success' : 'danger');

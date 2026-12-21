@@ -38,8 +38,6 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 |---|------|-----|-------|
 | R1 | 12 ad landing pages still differ from live (a hero heading missing): `/general-landing/`, `/bay-general-landing/`, `/walnut-creek-general-landing/`, `/adu-builder-sacramento-google/`, `/adu-sacramento-landing-page-2/`, `/bay-area-fb/`, `/google-ads-lp-bay-area/`, `/investment-landing/`, `/landing-new/`, `/seminar-landing-page/`, `/fairfield-meta/`, `/freemont-lp-v1/`, `/south-san-fransisco-lp-v1/` | Claude 2 | Part of P1. Listed in `qa/live-sections-known.json` |
 | R2 | `/reno/project/` misses 3 live sections ("adu builders in your city", "ADU MODELS", "Popular ADU models…") | Claude 1 | Check against live first |
-| R3 | Branch `fix/phone-375-design`: one CSS rule for the `/cities/` checklist at 375px, never merged | Claude 4 | `/cities/` is now the owner's design: check it is still needed |
-| R4 | Phone fixes at 375px still open: contact page email breaks inside ".com", `/blog/` hero label under the header, filter tabs cut off | Claude 4 | `docs/phone-check.md`; check each one is still there |
 
 ## 5. Waiting for the owner or the client
 
@@ -57,3 +55,4 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 | O10 | `/reno/detached-adu/`: both "Ready to Build…" headings say "Attached ADU in Reno" | `docs/pages-vs-live.md` |
 | O11 | Thank-you pages (`/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`): keep session A's Dec 14 design or go back to live | `qa/live-sections-known.json` |
 | O12 | ADU rules not confirmed in 5 places (state site was down) | `docs/city-details-check.md` |
+| O13 | `/cities/` at 375px: the first checklist line ("30+ years of combined experience") wraps to two centred lines next to a left icon. It is the client's design, so we left it. Fix it (one CSS rule, branch `fix/phone-375-design`) or keep it? | Was R3, checked by Claude 4 on 2026-12-21 |
