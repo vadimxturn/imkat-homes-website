@@ -202,14 +202,14 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | E6 | Pictures on the 30 model pages: every style button (Classic, Spanish, Modern, Farmhouse), the floor plan and the gallery show this plan and not another (E2 found L-1 and B2 wrong). And the 49 event pages (main and Reno): typos, dates, city and size against the page text | `antigravity/images-events` | `docs/model-images-events.md` (new) | Done, reviewed and merged 2026-12-17. Everything checked on live: same as live, nothing to change (B3 Modern render must come from the owner) |
 | E7 | Every popup and form on the main site, Reno and one office site (San Jose), at 375px and 1400px: phone menu, Get an Estimate quiz, finance quiz, both brochures, referral, job application, event sign-up, video. Each one opens and closes, every quiz step and card works, Back works, labels and required marks are right, the phone number and links belong to that site. **Do not press the final send button**: stop at the last step | `antigravity/popups-check` | `docs/popups-check.md` (new) | Done, reviewed 2026-12-17. The two cut-off popups do not happen at 375px on our site; everything else matches live. Nothing to change |
 | E8 | Header, mega menu and footer links on the main site, Reno and the five office sites: every link opens a real page (no 404), stays on its own site (Reno and office links keep their `/reno/` or `/san-jose/` ...), the phone number is the site's own, and the Services menu shows both Detached and Attached ADUs | `antigravity/menu-links` | `docs/menu-links-check.md` (new) | Done, reviewed and merged 2026-12-17. Same links as live, nothing to change |
-| E9 | **Check session F's office pages against live**: the 46 office pages (`/sacramento/`, `/san-jose/`, `/bay-area/`, `/walnut-creek/` and their pages) next to the same page on https://imkatconstruction.com at 375px and 1280px. Sections, order, text, photos, buttons, phone number. Name the one page that does not match yet | `antigravity/office-vs-live` | `docs/office-vs-live.md` (new) | Open |
-| E10 | **Blog posts against live**: the 215 posts (main and Reno) next to live at 375px and 1280px. Title, headings, text, pictures, tables, the boxes at the end of the post. `scripts/live-check.py` compares only headings, so look for what it misses | `antigravity/blog-vs-live` | `docs/blog-vs-live.md` (new) | Open |
-| E11 | **Project and service pages against live**: the 110 project pages (main and Reno) and the service pages (detached, attached, garage conversion, design, permits, finance, retirement, investors, tiny homes, about, process, contact) next to live at 375px and 1280px | `antigravity/pages-vs-live` | `docs/pages-vs-live.md` (new) | Open |
-| E12 | **Shared blocks against live**: FAQ, reviews, Areas We Serve, the estimate box and the stats row, wherever they appear. They keep their headings but were restyled on December 10-14 (see F6): for each block, one line per page type saying "same as live" or what differs, with a live and an our-site screenshot description | `antigravity/blocks-vs-live` | `docs/blocks-vs-live.md` (new) | Open |
-| E13 | **SEO tags against live**, every page: title, meta description, canonical, robots (index/noindex), Open Graph title/image, the JSON-LD types (LocalBusiness, FAQ, Article ...). One line per page that differs from live: address, tag, live value, our value | `antigravity/seo-vs-live` | `docs/seo-vs-live.md` (new) | Open |
-| E14 | **No missing pages**: every address in the live sitemap (https://imkatconstruction.com/sitemap_index.xml and the sitemaps it lists) opens on our site with 200 or a redirect to the same page; and every page in our sitemap exists on live. List the ones that 404, redirect somewhere else, or exist only on one side | `antigravity/missing-pages` | `docs/missing-pages.md` (new) | Open |
-| E15 | **Pictures and links inside pages**: on every page, images that do not load (404, empty), and links inside the page text (not the menu or footer) that 404 or go to a different page than on live. Give page, link or image address, and what live has | `antigravity/broken-media` | `docs/broken-media.md` (new) | Open |
-| E16 | **Speed, ours against live**: PageSpeed (mobile) or Lighthouse for 12 pages: `/`, `/reno/`, `/san-jose/`, `/about-us/`, `/adu-models/`, `/models/model-a1/`, `/adu-projects/`, one project, one blog post, `/cities/sacramento-adu-builder/`, `/contact-us/`, `/adu-finance/`. Score, LCP, CLS, TBT, page weight for both, and the three biggest causes on ours. Report only | `antigravity/speed` | `docs/speed-vs-live.md` (new) | Open |
+| E9 | **Check session F's office pages against live**: the 46 office pages (`/sacramento/`, `/san-jose/`, `/bay-area/`, `/walnut-creek/` and their pages) next to the same page on https://imkatconstruction.com at 375px and 1280px. Sections, order, text, photos, buttons, phone number. Name the one page that does not match yet | `antigravity/office-vs-live` | `docs/office-vs-live.md` (new) | Reviewed and merged 2026-12-21 (`docs/office-vs-live.md`). Overtaken by V2/V2b: the office pages are the client's design again, so the live comparison no longer applies to them |
+| E10 | **Blog posts against live**: the 215 posts (main and Reno) next to live at 375px and 1280px. Title, headings, text, pictures, tables, the boxes at the end of the post. `scripts/live-check.py` compares only headings, so look for what it misses | `antigravity/blog-vs-live` | `docs/blog-vs-live.md` (new) | Reviewed and merged 2026-12-21 (`docs/blog-vs-live.md`). The empty `/reno/what-is-a-casita/` is fixed (article and both tables back, matches live). 200+/250+ is the agreed count. Nothing left |
+| E11 | **Project and service pages against live**: the 110 project pages (main and Reno) and the service pages (detached, attached, garage conversion, design, permits, finance, retirement, investors, tiny homes, about, process, contact) next to live at 375px and 1280px | `antigravity/pages-vs-live` | `docs/pages-vs-live.md` (new) | Reviewed and merged 2026-12-21 (`docs/pages-vs-live.md`). Projects, about, retirement, investors, tiny home, finance, contact are now the client's design (V1, V4d). `/detached-adu/` (row 21) and `/garage-conversion/` (live redirects it to `/`) are owner decisions, see "Pending" below |
+| E12 | **Shared blocks against live**: FAQ, reviews, Areas We Serve, the estimate box and the stats row, wherever they appear. They keep their headings but were restyled on December 10-14 (see F6): for each block, one line per page type saying "same as live" or what differs, with a live and an our-site screenshot description | `antigravity/blocks-vs-live` | `docs/blocks-vs-live.md` (new) | Reviewed and merged 2026-12-21 (`docs/blocks-vs-live.md`). Most blocks named sit on client-design pages now. Its "reviews missing" on `/adu-design/` is wrong: live has no reviews there, the Trustindex script on that page is the footer's Instagram feed. Nothing to change |
+| E13 | **SEO tags against live**, every page: title, meta description, canonical, robots (index/noindex), Open Graph title/image, the JSON-LD types (LocalBusiness, FAQ, Article ...). One line per page that differs from live: address, tag, live value, our value | `antigravity/seo-vs-live` | `docs/seo-vs-live.md` (new) | Reviewed and merged 2026-12-21 (`docs/seo-vs-live.md`). 434 pages differ, mostly on purpose (own titles, canonicals, 250+, LocalBusiness data). Not acted on: SEO is kept as in `qa/seo-baseline.json`; the owner decides if any tag must go back to live |
+| E14 | **No missing pages**: every address in the live sitemap (https://imkatconstruction.com/sitemap_index.xml and the sitemaps it lists) opens on our site with 200 or a redirect to the same page; and every page in our sitemap exists on live. List the ones that 404, redirect somewhere else, or exist only on one side | `antigravity/missing-pages` | `docs/missing-pages.md` (new) | Reviewed and merged 2026-12-21 (`docs/missing-pages.md`). `/events/748-sqft-adu-open-house/` now opens (200). The rest are redirects that land on the right page, and the new city pages live does not have (owner decision, see "Pending") |
+| E15 | **Pictures and links inside pages**: on every page, images that do not load (404, empty), and links inside the page text (not the menu or footer) that 404 or go to a different page than on live. Give page, link or image address, and what live has | `antigravity/broken-media` | `docs/broken-media.md` (new) | Reviewed and merged 2026-12-21 (`docs/broken-media.md`). 0 broken images, 0 broken in-page links. `/open-event/` shows the client's event cards (V4b) |
+| E16 | **Speed, ours against live**: PageSpeed (mobile) or Lighthouse for 12 pages: `/`, `/reno/`, `/san-jose/`, `/about-us/`, `/adu-models/`, `/models/model-a1/`, `/adu-projects/`, one project, one blog post, `/cities/sacramento-adu-builder/`, `/contact-us/`, `/adu-finance/`. Score, LCP, CLS, TBT, page weight for both, and the three biggest causes on ours. Report only | `antigravity/speed` | `docs/speed-vs-live.md` (new) | Done, report on `main` (`docs/speed-vs-live.md`) |
 
 > **Note from session B on E1 (2026-12-16):** task 10 was already done on `main` (commit 5ab70d0): the 8 indexable
 > pages that shared a title got their own titles, and `scripts/seo-check.mjs compare` now stops on any new shared title.
@@ -355,6 +355,49 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | Restored by session B on 2026-12-12: the text of `/what-is-a-casita/` (`tools/clean_calc.py` had cleared the whole article, because the old calculator sat inside it), the description of `/events/adu-webinar/` (main and Reno), and the loan form behind "Get Pre-Approved Today" on `/adu-finance/` (it opened the estimate form). Still needed: stop `clean_calc.py` from clearing an article, and refresh the CMS imports, where the casita post has no sections and the webinar no intro | `tools/clean_calc.py`, `content/cms/import-main.json` (cms branch), `content/cms/import-events-*.json` | Open |
 
 Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
+
+## Pending work, all sessions (list made 2026-12-21)
+
+> One list of what is still open on this board. Checked on a fresh build of `main` (34afa26) on 2026-12-21:
+> `npm run build` passes, `python3 scripts/live-check.py compare` passes (it now skips the 458 pages of
+> `content/client-design.json`, which rule 0 does not cover; 26 other pages still differ from live, listed in
+> `qa/live-sections-known.json`, was 56).
+
+**Waiting for the owner or the client (no session can do these alone)**
+
+| What | Where it is noted |
+|------|-------------------|
+| Main flooring for interior Package 3 | row 11 |
+| Photos for 41 city pages | C4 |
+| Style renders: L-1 Spanish, Modern, Farmhouse; B2 Classic; B3 Modern | row 45, E6 |
+| Approve the 20 new Reno articles (on the site, not on live) | C8, E10 |
+| Keep or drop the ~11 city pages and 151 `/cities/` addresses that live does not have | F3, E14 |
+| `/garage-conversion/`: live redirects it to `/`, we show a page | E11, E14 |
+| `/detached-adu/`: our real detached page vs live's home-addition page (row 21) | E11 |
+| SEO tags that differ from live on 434 pages (`docs/seo-vs-live.md`): keep ours or go back to live | E13 |
+| One Google rating: landing heroes say 4.9, `/reno/` home "4.9 · 68", the rest 4.8 | row 36, V3 |
+| `/reno/detached-adu/`: both "Ready to Build…" headings say "Attached ADU in Reno" (live: Attached and Detached, in Sacramento) | E11 |
+| ADU rules still "not confirmed" in 5 places (state site was down) | E3, E4, `docs/city-details-check.md` |
+| The client's list of CMS user roles | `docs/handover.md` §7 |
+| CMS admin login: add the Dec 18 Duplex open house as a CMS event; after the CMS deploy run `npm run import:all -- projects` on the online database | Session A, CMS3 |
+
+**Work in progress in another session (do not start)**
+
+| What | Who |
+|------|-----|
+| F5c: the last 28 pages as components (open-event x5, `/events/`, FAQ x3, 12 ad landing pages, …) | session event-components (`claude/convert-pages`) |
+| CMS: the City pages editor and event edits no longer reach the client's city and event pages (V4a, V4b) | session CMS |
+| Featured projects first in the project grids | Session A |
+
+**Small, open, anyone may take it (add your name here first)**
+
+| What | Notes |
+|------|-------|
+| 26 non-client pages that still differ from live (`qa/live-sections-known.json`) | 12 are ad landing pages (F5c); the Reno ones are Nevada wording (Title 24, licence) and stay; `/blog/` and `/reno/blog/` list the posts in the page (row 24); the 3 thank-you pages are session A's Dec 14 design |
+| Branch `fix/phone-375-design` (one CSS rule for the `/cities/` checklist at 375px) was never merged | `/cities/` is now the owner's design; check it is still needed before merging |
+| Project grids ask `/cms-feed/…` first and get a 404 (console only, then fall back to `cards.json`) | `public/wp/js/app.js` `feedOk`; harmless, session A's file |
+| Error phone number (916) 347-5679 and the career form résumé in `app.js` | worked around in `site-extra.js` (row 16); fix in `app.js` only together with that workaround |
+| A local edit in `content/city-pages/pages/reno-cities.json` (`"text1": "statewide since 2017 ------"`) on the owner's machine, not committed | looks like a CMS test; the owner decides |
 
 ## Done
 

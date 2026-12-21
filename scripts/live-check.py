@@ -11,6 +11,7 @@ section headings (h2/h3, in order) of every page with the live page and fails wh
 
 qa/live-sections-known.json lists the pages that differ from live today (the redesigns of December 10-14, to be undone
 by the F tasks in HANDOFF.md). `compare` fails if a page outside that list differs, or a listed page differs more.
+Not compared: the pages in content/client-design.json (the client's own designs, CLAUDE.md).
 Ignored: the live mega menu, the footer, project/model card names (their order comes from the CMS), "200"/"250",
 the Google rating 4.8/4.9 (one rating site-wide from content/reviews.json, lib/seo.js oneRating; live mixes both).
 """
@@ -21,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LIVE = 'https://imkatconstruction.com'
 SNAP = ROOT / 'qa/live-sections.json'
 KNOWN = ROOT / 'qa/live-sections-known.json'
+CLIENT = ROOT / 'content/client-design.json'  # the client's own designs: rule 0 does not apply (CLAUDE.md)
 UA = {'User-Agent': 'Mozilla/5.0 (Macintosh) imkat-live-check'}
 FOOTER = {'Company', 'ADU Services', 'Connect With Us', 'Models', 'Resources', 'Legal Pages',
           'Download Your ADU Design Brochure', 'See What We’re Building on Instagram'}
@@ -83,7 +85,9 @@ def snapshot():
 def diff(base):
     snap = json.loads(SNAP.read_text())
     ign = set(snap['ignored'])
-    todo = {p: h for p, h in snap['pages'].items() if h is not None}
+    mine = set(json.loads(CLIENT.read_text())['pages']) if CLIENT.exists() else set()
+    todo = {p: h for p, h in snap['pages'].items() if h is not None and p not in mine}
+    print(f'{len(mine)} pages in {CLIENT.relative_to(ROOT)} are the client\'s design and are not compared with live')
 
     def one(item):
         p, live = item

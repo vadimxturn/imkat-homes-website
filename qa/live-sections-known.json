@@ -1,170 +1,9 @@
 {
- "/": {
-  "removed": [
-   "Join Our Open House",
-   "Explore Our Interior Design Packages",
-   "Explore Our ADU Models",
-   "Alameda",
-   "American Canyon",
-   "Antelope",
-   "Antioch",
-   "Arden Arcade",
-   "Auburn",
-   "Benicia",
-   "Berkeley",
-   "Brentwood",
-   "Campbell",
-   "Carmichael",
-   "Castro Valley",
-   "Citrus Heights",
-   "Concord",
-   "Cupertino",
-   "Daly City",
-   "Danville",
-   "Davis",
-   "Dixon",
-   "Dublin",
-   "El Dorado Hills",
-   "Elk Grove",
-   "Fair Oaks",
-   "Fairfield",
-   "Folsom",
-   "Fremont",
-   "Gilroy",
-   "Gold River",
-   "Granite Bay",
-   "Grass valley",
-   "Hayward",
-   "Lafayette",
-   "Land Park",
-   "Lincoln",
-   "Livermore",
-   "Loomis",
-   "Los Altos",
-   "Los Gatos",
-   "Martinez",
-   "Mill Valley",
-   "Milpitas",
-   "Morgan Hill",
-   "Mountain View",
-   "Napa",
-   "Natomas",
-   "North Highlands",
-   "Novato",
-   "Oakland",
-   "Orangevale",
-   "Pacifica",
-   "Palo Alto",
-   "Penryn",
-   "Placerville",
-   "Pleasant Hill",
-   "Pleasanton",
-   "Rancho Cordova",
-   "Redwood City",
-   "Richmond",
-   "Rio Linda",
-   "Rocklin",
-   "Roseville",
-   "Sacramento",
-   "San Francisco",
-   "San Jose",
-   "San Leandro",
-   "San Mateo",
-   "San Rafael",
-   "San Ramon",
-   "Santa Clara",
-   "Santa Rosa",
-   "Saratoga",
-   "Sebastopol",
-   "Sonoma",
-   "Sunnyvale",
-   "Vacaville",
-   "Vallejo",
-   "Vineyard",
-   "Walnut Creek",
-   "West Sacramento",
-   "Woodland"
-  ],
-  "added": [
-   "Walk through a finished ADU before you build yours.",
-   "Pick a finish package. We handle the rest."
-  ],
-  "note": "Owner, 2026-12-18: keep the home page as redesigned in December (Session A), not the live layout."
- },
- "/1-bedroom-adu-model/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space — custom-designed and f"
-  ],
-  "added": []
- },
- "/about-us/": {
-  "removed": [
-   "We Build Spaces.",
-   "You Build Memories.",
-   "Years Experience",
-   "In-House Team",
-   "Google Rating",
-   "Join the IMKAT community and watch every build take shape."
-  ],
-  "added": []
- },
- "/adu-builder-bay-area/": {
-  "removed": [],
-  "added": [
-   "Stockton, CA",
-   "Lodi, CA",
-   "Tracy, CA",
-   "Manteca, CA",
-   "Galt, CA",
-   "Yuba City, CA",
-   "Marysville, CA",
-   "Santa Cruz, CA",
-   "Scotts Valley, CA",
-   "Watsonville, CA",
-   "Capitola, CA"
-  ]
- },
  "/adu-builder-sacramento-google/": {
   "removed": [
    "Build a Second Home in Your Backyard"
   ],
   "added": []
- },
- "/adu-process/": {
-  "note": "Owner, 2026-12-18: the three phases are one journey with a curved line through all 11 steps (tools/process_journey.py)."
- },
- "/adu-retirement/": {
-  "removed": [
-   "The Smarter Way to Retire",
-   "3x",
-   "30%",
-   "50%",
-   "1/5",
-   "3 Months of Assisted Living Free Offer",
-   "Safe & Comfortable Bathing Assistance",
-   "Flexible ADU Financing Options",
-   "Features",
-   "Cost",
-   "Independence",
-   "Proximity to Family",
-   "Customization",
-   "Long-Term Value",
-   "Maintenance Costs",
-   "Assisted Care",
-   "Privacy & Safety",
-   "Investment Return",
-   "Lifestyle & Comfort",
-   "Retirement Home",
-   "55+ Community",
-   "Assisted Living",
-   "Secure Your Future with IMKAT Retirement ADUs"
-  ],
-  "added": [
-   "Affordable Today. Valuable for Years.",
-   "3 Months of Assisted Living, Free",
-   "Safe bathing assistance",
-   "Flexible ADU financing"
-  ]
  },
  "/adu-sacramento-landing-page-2/": {
   "removed": [
@@ -172,37 +11,11 @@
   ],
   "added": []
  },
- "/adus-for-investors/": {
-  "removed": [
-   "Homeowner 🏡",
-   "Real Projects. Real Income. Built for Investors Like You",
-   "ADU Type:",
-   "Location:",
-   "Total Cost:",
-   "Rental Income:",
-   "Break-Even:",
-   "Discover Our Latest ADU Builds"
-  ],
-  "added": [
-   "Homeowners",
-   "Built for Investors Like You",
-   "Duplex & Rental ADUs We’ve Built",
-   "3 Story ADU Duplex"
-  ]
- },
  "/bay-area-fb/": {
   "removed": [
    "Build a Second Home in Your Backyard"
   ],
   "added": []
- },
- "/bay-area/contact-us/": {
-  "removed": [
-   "(916) 702-7802"
-  ],
-  "added": [
-   "(415) 233-4961"
-  ]
  },
  "/bay-general-landing/": {
   "removed": [
@@ -320,179 +133,6 @@
    "9 Essential Steps to Building an ADU in California"
   ]
  },
- "/cities/": {
-  "removed": [
-   "ADU Builders in the Greater Sacramento Area",
-   "ADU Builders in the San Francisco Bay Area",
-   "4.9 on Google"
-  ],
-  "added": [
-   "Greater Sacramento",
-   "San Francisco Bay Area",
-   "Stockton, CA",
-   "Lodi, CA",
-   "Tracy, CA",
-   "Manteca, CA",
-   "Galt, CA",
-   "Yuba City, CA",
-   "Marysville, CA",
-   "Santa Cruz, CA",
-   "Scotts Valley, CA",
-   "Watsonville, CA",
-   "Capitola, CA",
-   "Alamo, CA",
-   "Albany, CA",
-   "Alum Rock, CA",
-   "Angwin, CA",
-   "Ashland, CA",
-   "Atherton, CA",
-   "Bay Point, CA",
-   "Belmont, CA",
-   "Belvedere, CA",
-   "Blackhawk, CA",
-   "Boyes Hot Springs, CA",
-   "Brisbane, CA",
-   "Burbank, CA",
-   "Burlingame, CA",
-   "Calistoga, CA",
-   "Cameron Park, CA",
-   "Cherryland, CA",
-   "Clarksburg, CA",
-   "Clayton, CA",
-   "Cloverdale, CA",
-   "Colfax, CA",
-   "Colma, CA",
-   "Cordelia, CA",
-   "Corte Madera, CA",
-   "Cotati, CA",
-   "Courtland, CA",
-   "Deer Park, CA",
-   "Diablo, CA",
-   "Diamond Springs, CA",
-   "East Foothills, CA",
-   "East Palo Alto, CA",
-   "El Cerrito, CA",
-   "El Dorado, CA",
-   "El Granada, CA",
-   "El Sobrante, CA",
-   "El Verano, CA",
-   "Elverta, CA",
-   "Emerald Lake Hills, CA",
-   "Emeryville, CA",
-   "Esparto, CA",
-   "Fairfax, CA",
-   "Fairview, CA",
-   "Fetters Hot Springs, CA",
-   "Florin, CA",
-   "Foothill Farms, CA",
-   "Foresthill, CA",
-   "Foster City, CA",
-   "Freeport, CA",
-   "Fruitdale, CA",
-   "Georgetown, CA",
-   "Glen Ellen, CA",
-   "Green Valley, CA",
-   "Guerneville, CA",
-   "Half Moon Bay, CA",
-   "Healdsburg, CA",
-   "Hercules, CA",
-   "Highlands – Baywood Park, CA",
-   "Hillsborough, CA",
-   "Hood, CA",
-   "Isleton, CA",
-   "Kensington, CA",
-   "Kentfield, CA",
-   "Kings Beach, CA",
-   "Knights Landing, CA",
-   "La Riviera, CA",
-   "Ladera, CA",
-   "Larkfield-Wikiup, CA",
-   "Larkspur, CA",
-   "Lexington Hills, CA",
-   "Linda, CA",
-   "Live Oak, CA",
-   "Los Altos Hills, CA",
-   "Marin City, CA",
-   "McClellan Park, CA",
-   "Meadow Vista, CA",
-   "Menlo Park, CA",
-   "Millbrae, CA",
-   "Montara, CA",
-   "Monte Sereno, CA",
-   "Moraga, CA",
-   "Moss Beach, CA",
-   "Newark, CA",
-   "Newcastle, CA",
-   "North Auburn, CA",
-   "North Fair Oaks, CA",
-   "North Richmond, CA",
-   "Oakley, CA",
-   "Oakville, CA",
-   "Olivehurst, CA",
-   "Olympic Valley, CA",
-   "Orinda, CA",
-   "Pacheco, CA",
-   "Penngrove, CA",
-   "Petaluma, CA",
-   "Piedmont, CA",
-   "Pinole, CA",
-   "Pittsburg, CA",
-   "Plumas Lake, CA",
-   "Pollock Pines, CA",
-   "Portola Valley, CA",
-   "Rescue, CA",
-   "Rio Oso, CA",
-   "Rio Vista, CA",
-   "Rodeo, CA",
-   "Rohnert Park, CA",
-   "Roseland, CA",
-   "Rosemont, CA",
-   "Ross, CA",
-   "Rutherford, CA",
-   "San Anselmo, CA",
-   "San Bruno, CA",
-   "San Carlos, CA",
-   "San Geronimo, CA",
-   "San Lorenzo, CA",
-   "San Martin, CA",
-   "San Pablo, CA",
-   "Saranap, CA",
-   "Sausalito, CA",
-   "Shingle Springs, CA",
-   "South Lake Tahoe, CA",
-   "South San Francisco, CA",
-   "St. Helena, CA",
-   "Stanford, CA",
-   "Strawberry, CA",
-   "Suisun City, CA",
-   "Sunol, CA",
-   "Sutter, CA",
-   "Tahoe City, CA",
-   "Tam Valley, CA",
-   "Tiburon, CA",
-   "Travis AFB, CA",
-   "Union City, CA",
-   "Walnut Grove, CA",
-   "West Plainfield, CA",
-   "Wheatland, CA",
-   "Wilton, CA",
-   "Windsor, CA",
-   "Winters, CA",
-   "Woodacre, CA",
-   "Woodside, CA",
-   "Yountville, CA",
-   "4.8 on Google"
-  ],
-  "note": "Owner, 2026-12-18: keep the December design of /cities/ (coverage map), with the home page city boxes."
- },
- "/contact-us/": {
-  "removed": [
-   "contact@imkatconstruction.com",
-   "(916) 702-7802",
-   "1300 National Dr #120, Sacramento, CA"
-  ],
-  "added": []
- },
  "/detached-adu/": {
   "removed": [
    "Build the Space You’ve Been Dreaming Of",
@@ -571,18 +211,6 @@
   ],
   "added": []
  },
- "/imkhome/": {
-  "removed": [
-   "Join Our Open House",
-   "Over 150 ADUs Built for Families Like Yours",
-   "Explore Our Interior Design Packages"
-  ],
-  "added": [
-   "Walk through a finished ADU before you build yours.",
-   "Over N ADUs Built for Families Like Yours",
-   "Pick a finish package. We handle the rest."
-  ]
- },
  "/investment-landing/": {
   "removed": [
    "A rental-ready ADU turns unused space into predictable monthly income."
@@ -594,107 +222,6 @@
    "Win $30K"
   ],
   "added": []
- },
- "/open-event/": {
-  "removed": [
-   "Explore Our Interior Design Packages"
-  ],
-  "added": [
-   "Pick a finish package. We handle the rest."
-  ]
- },
- "/our-offices/": {
-  "removed": [
-   "Monday – Friday",
-   "Saturday – Sunday",
-   "1300 National Dr #120, Sacramento, CA",
-   "415 Boulder Ct STE N, Pleasanton, CA 94566",
-   "Reno Nevada"
-  ],
-  "added": []
- },
- "/privacy-policy/": {
-  "removed": [
-   "Information Collection and Use",
-   "Discover Our Latest Pool House ADU Builds"
-  ],
-  "added": []
- },
- "/reno/1-bedroom-adu-model/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu"
-  ],
-  "added": []
- },
- "/reno/2-bedroom-adu-models/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu",
-   "Title 24 energy compliance."
-  ],
-  "added": [
-   "Energy code compliance."
-  ]
- },
- "/reno/3-bedroom-adu-models/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu"
-  ],
-  "added": []
- },
- "/reno/adu-retirement/": {
-  "removed": [
-   "The Smarter Way to Retire",
-   "3x",
-   "30%",
-   "50%",
-   "3 Months of Assisted Living Free Offer",
-   "Safe & Comfortable Bathing Assistance",
-   "Flexible ADU Financing Options",
-   "Features",
-   "Cost",
-   "Independence",
-   "Proximity to Family",
-   "Customization",
-   "Long-Term Value",
-   "Maintenance Costs",
-   "Assisted Care",
-   "Privacy & Safety",
-   "Investment Return",
-   "Lifestyle & Comfort",
-   "Retirement Home",
-   "55+ Community",
-   "Assisted Living",
-   "Secure Your Future with IMKAT Retirement ADUs"
-  ],
-  "added": [
-   "Affordable Today. Valuable for Years.",
-   "3 Months of Assisted Living, Free",
-   "Safe bathing assistance",
-   "Flexible ADU financing"
-  ]
- },
- "/reno/adus-for-investors/": {
-  "removed": [
-   "Earn $1,500 to $3,000 monthly rent",
-   "Earn $1,500 to $3,000 Monthly Rent",
-   "Homeowner 🏡",
-   "Real Projects. Real Income. Built for Investors Like You",
-   "ADU Type:",
-   "Location:",
-   "Total Cost:",
-   "Rental Income:",
-   "Break-Even:",
-   "Build Rental Income on Land You Already Own",
-   "Discover Our Latest ADU Builds"
-  ],
-  "added": [
-   "Up to 35% Higher Property Value",
-   "Monthly Rental Income",
-   "Homeowners",
-   "Built for Investors Like You",
-   "Start Building Passive Income Today",
-   "Our Latest ADU Builds"
-  ]
  },
  "/reno/blog/": {
   "removed": [],
@@ -787,14 +314,6 @@
    "Building an ADU on a Sloped Lot: Engineering, Grading and Real Costs"
   ]
  },
- "/reno/cities/": {
-  "removed": [
-   "Licensed & Insured"
-  ],
-  "added": [
-   "Experienced Builders"
-  ]
- },
  "/reno/city/": {
   "removed": [
    "Your Local ADU Builders Serving Cities Across California"
@@ -803,54 +322,12 @@
    "Your Local ADU Builders Serving Northern Nevada"
   ]
  },
- "/reno/contact-us/": {
-  "removed": [
-   "contact@imkatconstruction.com",
-   "(775) 525-9346",
-   "1300 National Dr #120, Sacramento, CA"
-  ],
-  "added": []
- },
- "/reno/detached-adu/": {
-  "removed": [
-   "Ready to Build Your Attached ADU in Sacramento?",
-   "Ready to Build Your Detached ADU in Sacramento?"
-  ],
-  "added": [
-   "Ready to Build Your Attached ADU in Reno?"
-  ]
- },
- "/reno/duplex-adu-models/": {
-  "removed": [
-   "Let’s turn your backyard into a beautiful, income-generating space, custom-designed and fu"
-  ],
-  "added": []
- },
  "/reno/engineering/": {
   "removed": [
    "Structural & Title 24 Engineering You Can Trust"
   ],
   "added": [
    "Structural & Energy Code Engineering You Can Trust"
-  ]
- },
- "/reno/open-event/": {
-  "removed": [
-   "Explore Our Interior Design Packages"
-  ],
-  "added": [
-   "Pick a finish package. We handle the rest."
-  ]
- },
- "/reno/our-offices/": {
-  "removed": [
-   "Monday to Friday",
-   "Saturday to Sunday",
-   "1300 National Dr #120, Sacramento, CA",
-   "415 Boulder Ct STE N, Pleasanton, CA 94566"
-  ],
-  "added": [
-   "Reno Office"
   ]
  },
  "/reno/permits/": {
@@ -895,39 +372,6 @@
    "Partner With Experienced ADU Builders"
   ]
  },
- "/reno/tiny-home-builder/": {
-  "removed": [
-   "Licensed & Insured Team",
-   "City of Reno",
-   "City of Sparks",
-   "Don't see your city? Ask. We likely build in your area too."
-  ],
-  "added": [
-   "Experienced Team",
-   "Carson City"
-  ]
- },
- "/reno/what-is-a-casita/": {
-  "removed": [
-   "What Is a Casita? Everything You Need to Know About This Backyard Living Trend",
-   "What Is a Casita?",
-   "Casita vs ADU: Are They the Same?",
-   "Why Homeowners Are Building Casitas",
-   "How Big Is a Casita?",
-   "How Much Does a Casita Cost?",
-   "Can I Build a Casita on My Property?",
-   "Ready to Build a Casita?"
-  ],
-  "added": []
- },
- "/san-jose/contact-us/": {
-  "removed": [
-   "(916) 702-7802"
-  ],
-  "added": [
-   "(669) 348-3233"
-  ]
- },
  "/seminar-landing-page/": {
   "removed": [
    "Learn How to Build an ADU & Boost Your Property Value. Learn Everything for Free."
@@ -944,22 +388,9 @@
    "Serving South San Francisco homeowners."
   ]
  },
- "/terms-and-conditions/": {
-  "removed": [
-   "Privacy Policy for imkatconstruction.com",
-   "Discover Our Latest Pool House ADU Builds"
-  ],
-  "added": []
- },
  "/thank-you/": {
   "removed": [
    "Thank You for Reaching Out to IMKAT Homes"
-  ],
-  "added": []
- },
- "/tiny-home-builder/": {
-  "removed": [
-   "If you don’t see your city listed, just ask we likely build in your area too."
   ],
   "added": []
  },
