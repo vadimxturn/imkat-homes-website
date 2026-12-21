@@ -2440,3 +2440,8 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 #models-area-bath-grid .model-card:hover .model-details-wrapper { display: block !important; }
 #models-area-bath-grid .model-card:hover .model-details-wrapper-hover { display: none !important; }
 #models-area-bath-grid .model-card:hover .model-card-link { background: #D7B285 !important; }
+/* city rules: long tab names wrap inside the list; the help button's arrow sits on the text line (owner screenshot, 2026-12-21) */
+.imk-rules__nav { min-width: 0; }
+.imk-rules__tab { white-space: normal !important; overflow-wrap: anywhere; height: auto !important; min-height: 0 !important; line-height: 1.35 !important; }
+.imk-rules__help .imk-svc__btn { display: inline-flex !important; align-items: center !important; gap: 8px; line-height: 1 !important; }
+.imk-rules__help .imk-svc__btn span { display: inline-block; line-height: 1; transform: none !important; vertical-align: middle; }
