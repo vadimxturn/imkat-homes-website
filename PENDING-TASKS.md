@@ -27,7 +27,7 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D1 | CMS6 franchises: `npm --prefix cms run import:all -- franchises`, then `npm --prefix cms run check:all` (0 would change). Migrations and the events import ran 2026-12-21 | Owner (needs the database login) | `docs/cms.md`, Franchises |
+| | None open | | |
 
 ## 4. Re-work and design changes
 
