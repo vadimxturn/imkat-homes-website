@@ -24,7 +24,7 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 |---|------|-----|-------|
 | C2 | CMS event edits no longer reach the client's event pages (V4b): `lib/html/eventFields.mjs` reads only the live layout. Teach it his event markup | Claude 1 | Next |
 | C3 | Refresh the CMS imports: the casita post has no sections, the webinar event has no intro | Claude 1 | Session A list, "Restored by session B" row |
-| C4 | CMS roles, site-wise admin, franchises, simpler screens: CMS4 to CMS8 in `docs/cms-franchise-plan.md` (roles from the owner, 2026-12-21: super admin, franchise admin, SEO editor) | CMS-A and CMS-B | Phase 1: CMS4 (CMS-A) and CMS5 (CMS-B) in parallel |
+| C4 | CMS roles, site-wise admin, franchises, simpler screens: CMS4 to CMS8 in `docs/cms-franchise-plan.md` (roles from the owner, 2026-12-21: super admin, franchise admin, SEO editor) | CMS-A and CMS-B | CMS4 done 2026-12-21. Next: CMS5 (CMS-B); CMS6 (CMS-A) after it; CMS7 (CMS-B) can start |
 
 ## 3. Database work (online CMS database)
 

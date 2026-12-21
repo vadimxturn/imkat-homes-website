@@ -1,5 +1,6 @@
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublishSeo, loggedIn } from '../access/roles';
+import { assertCanPublish, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
@@ -16,12 +17,12 @@ export const Posts: CollectionConfig = {
     description: 'Reno guide posts (content/extra/reno-posts.json & content/extra/reno-posts/*.html). Publish writes back to the files.',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: siteAccess(),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublishSeo(req)) throw new APIError('Authors save drafts; an editor or SEO user publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc);
 
         const store = contentStore();
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';
@@ -65,6 +66,7 @@ export const Posts: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.byPath),
     { name: 'slug', type: 'text', required: true, unique: true, index: true, admin: { readOnly: true, position: 'sidebar' } },
     { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },

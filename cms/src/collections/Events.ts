@@ -1,5 +1,6 @@
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { assertCanPublish, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { eventFile, eventFileFromEdit, eventProblem } from '../contentTypes/events';
@@ -15,12 +16,12 @@ export const Events: CollectionConfig = {
     description: 'The event pages (content/event-pages/). Publish changes the event page and its card on the events list. The search title and description are under SEO Pages.',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: siteAccess(),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc);
 
         const file = eventFile(originalDoc.site, originalDoc.slug);
         const store = contentStore();
@@ -52,6 +53,7 @@ export const Events: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.bySite),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
     { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
     { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },

@@ -6,6 +6,7 @@ import * as migration_20261218_060958_add_seo_role from './20261218_060958_add_s
 import * as migration_20261218_072249_add_seo_pages from './20261218_072249_add_seo_pages';
 import * as migration_20261219_062106_project_pages from './20261219_062106_project_pages';
 import * as migration_20261221_060445_client_city_pages from './20261221_060445_client_city_pages';
+import * as migration_20261221_100947_roles_sites from './20261221_100947_roles_sites';
 
 export const migrations = [
   {
@@ -46,6 +47,11 @@ export const migrations = [
   {
     up: migration_20261221_060445_client_city_pages.up,
     down: migration_20261221_060445_client_city_pages.down,
-    name: '20261221_060445_client_city_pages'
+    name: '20261221_060445_client_city_pages',
+  },
+  {
+    up: migration_20261221_100947_roles_sites.up,
+    down: migration_20261221_100947_roles_sites.down,
+    name: '20261221_100947_roles_sites'
   },
 ];
