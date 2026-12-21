@@ -1,7 +1,8 @@
 // The city pages and city lists of the live site (content/city-pages/). Pages come from the files (npm run import);
 // Publish writes the edited page back into its file (src/cityPages/store.ts), and the site rebuilds from it.
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { assertCanPublish, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
 import { cityContentField } from '../cityPages/fields';
 import { LAYOUT_LABEL, LAYOUTS, pageName } from '../cityPages/convert';
 import { fileFromDoc, readLayout } from '../cityPages/files';
@@ -25,12 +26,12 @@ export const CityPages: CollectionConfig = {
     preview: (doc) => `${process.env.SITE_URL || 'https://imkat-homes-website.vercel.app'}${doc.path as string}`,
   },
   versions: { drafts: true, maxPerDoc: 50 },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: siteAccess(),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc);
         if (NOT_FROM_CMS.includes(originalDoc.path as string)) throw new APIError(`The website does not read ${originalDoc.path} from the CMS: it has its own design, so nothing would change. Ask the developers to change this page.`, 400, null, true);
         const source = (data.source ?? originalDoc.source) as string;
         const content = data.content ?? originalDoc.content;
@@ -52,6 +53,7 @@ export const CityPages: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.byPath),
     {
       type: 'collapsible',
       label: 'The website does not read this page from the CMS',

@@ -1,5 +1,6 @@
 import { APIError, type CollectionConfig, type Field } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { assertCanPublish, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { projectFile, projectFileFromEdit, projectProblem } from '../contentTypes/projects';
@@ -20,12 +21,12 @@ export const Projects: CollectionConfig = {
     description: 'The finished-project pages (content/project-pages/). Publish changes the project page and its cards on the other pages. The search title and description are under SEO Pages.',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: siteAccess(),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc);
 
         const file = projectFile(originalDoc.site, originalDoc.slug);
         const store = contentStore();
@@ -59,6 +60,7 @@ export const Projects: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.bySite),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
     { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
     { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },

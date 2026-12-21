@@ -1,5 +1,5 @@
 import { APIError, type Field, type GlobalConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { isSuper, loggedIn, superOnly } from '../access/roles';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { SITES_FILE, sitesToJson } from '../contentTypes/sites';
 
@@ -22,12 +22,13 @@ export const SiteSettings: GlobalConfig = {
     description: 'Edits content/settings/sites.json (Main & Reno phone numbers, license, trust stats). Publish writes the file.',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn },
+  // shared by every site: the super admin's
+  access: { read: loggedIn, readVersions: superOnly, update: superOnly },
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published') return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        if (!isSuper(req)) throw new APIError('Only a super admin publishes this.', 403, null, true);
         const source = (data.source ?? originalDoc?.source) as string;
         const fileSha = (data.fileSha ?? originalDoc?.fileSha) as string;
         if (!source || !fileSha) return data;

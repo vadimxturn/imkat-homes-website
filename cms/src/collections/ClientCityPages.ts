@@ -2,7 +2,8 @@
 // them from content/cities/cities.json, content/extra/cities.json and content/extra/reno-cities.json, so Publish writes
 // the city's values back into its entry in that file (src/contentTypes/clientCities.ts). npm run import:all fills it.
 import { APIError, type CollectionConfig, type Field } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { assertCanPublish, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
@@ -45,12 +46,12 @@ export const ClientCityPages: CollectionConfig = {
     preview: (doc) => `${process.env.SITE_URL || 'https://imkat-homes-website.vercel.app'}${doc.path as string}`,
   },
   versions: { drafts: true, maxPerDoc: 50 },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: siteAccess(),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc);
 
         const source = originalDoc.source as ClientCitySource;
         const file = CLIENT_CITY_FILES[source];
@@ -99,6 +100,7 @@ export const ClientCityPages: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.byPath),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'keys', type: 'text', admin: { hidden: true } },

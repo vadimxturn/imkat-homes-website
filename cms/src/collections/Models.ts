@@ -1,5 +1,6 @@
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { assertCanPublish, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
 import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from '../contentTypes/cmsLists';
@@ -15,12 +16,12 @@ export const Models: CollectionConfig = {
     description: 'Model style image rules (content/extra/model-styles.json). Publish writes back to the file.',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: siteAccess(),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc);
 
         const store = contentStore();
         const cur = await store.read(MODEL_STYLES_FILE);
@@ -46,6 +47,7 @@ export const Models: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.main),
     { name: 'slug', type: 'text', required: true, unique: true, index: true, admin: { readOnly: true } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'mode', type: 'select', required: true, options: ['keep', 'swap'] },

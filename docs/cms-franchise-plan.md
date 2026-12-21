@@ -49,6 +49,26 @@ walnut-creek, san-jose**.
   template.
 - Licence on a new franchise: only the California licence can be shown. A franchise outside California shows no licence.
 
+
+## File format shared by CMS5 and CMS6 (fixed 2026-12-21 by CMS-A)
+
+`content/franchises/<id>.json`, one per office franchise, **exactly the shape of `content/local/<id>.json` today**
+(`site`, `name`, `phone`, `tel`, `county`, `areaServed`, `address`, `directions`, `pages` with `mainPath`, `title`,
+`description`, `canonical`, `robots`, `text`, `faq`, `faqHead`, `areasHead`, `offer`, `cities`, `regions`,
+`cityCards`), plus two optional keys:
+
+- `hidden: true`: the site builds no page of this franchise (its data stays). Missing means shown.
+- `copiedFrom: "<id>"`: written by **Add franchise**, the franchise its texts were copied from. Only for information.
+
+- The file name is the id and the address: `content/franchises/fresno.json` is `/fresno/`. Ids: lower case letters,
+  digits and `-`.
+- CMS5 moves the four files from `content/local/` into this folder unchanged (plus nothing else) and builds every file
+  it finds there. A new file has every key the four have, its page addresses start with `/<id>/`, and its `mainPath`
+  values are main-site pages that exist.
+- Reno has no file here: its pages are its own copies, its settings stay in `content/settings/sites.json`.
+- The CMS reads `content/franchises/<id>.json` and, while CMS5 is not merged, falls back to `content/local/<id>.json`,
+  writing back to the file it read. Add franchise always writes into `content/franchises/`.
+
 ## Tasks
 
 Phase 1 runs in parallel. Phase 2 starts when both phase 1 tasks are on `main`.

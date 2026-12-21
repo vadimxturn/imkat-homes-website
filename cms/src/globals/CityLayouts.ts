@@ -1,7 +1,7 @@
 // Shared city-page layout defaults (content/city-pages/layouts/<id>.json).
 // Editing a layout updates every city page using that layout unless overridden on the page.
 import { APIError, type GlobalConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { isSuper, loggedIn, superOnly } from '../access/roles';
 import { LAYOUT_LABEL, LAYOUTS, editToLayout, layoutKey, stringify, type LayoutFile } from '../cityPages/convert';
 import { layoutSectionTabs } from '../cityPages/fields';
 import { resolveMediaUrls } from '../cityPages/media';
@@ -17,12 +17,13 @@ export const CityLayouts: GlobalConfig = {
     description: 'Shared defaults for each city page layout (content/city-pages/layouts/*.json). Publish writes the changed layout file(s).',
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn },
+  // shared by every site: the super admin's
+  access: { read: loggedIn, readVersions: superOnly, update: superOnly },
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published') return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        if (!isSuper(req)) throw new APIError('Only a super admin publishes this.', 403, null, true);
 
         const store = contentStore();
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';

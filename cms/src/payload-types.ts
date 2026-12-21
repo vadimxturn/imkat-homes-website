@@ -145,6 +145,7 @@ export interface UserAuthOperations {
  */
 export interface ClientCityPage {
   id: number;
+  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
   key: string;
   fileSha: string;
   keys?: string | null;
@@ -240,6 +241,7 @@ export interface Media {
  */
 export interface CityPage {
   id: number;
+  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
   name: string;
   path: string;
   layout: '7699' | '29170' | '29183';
@@ -1889,6 +1891,7 @@ export interface CityPage {
  */
 export interface SeoPage {
   id: number;
+  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
   key: string;
   site: 'main' | 'reno';
   path: string;
@@ -1914,6 +1917,7 @@ export interface SeoPage {
  */
 export interface Project {
   id: number;
+  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
   key: string;
   site: 'main' | 'reno';
   slug: string;
@@ -1969,6 +1973,7 @@ export interface Project {
  */
 export interface Event {
   id: number;
+  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
   key: string;
   site: 'main' | 'reno';
   slug: string;
@@ -2014,6 +2019,7 @@ export interface Event {
  */
 export interface Model {
   id: number;
+  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
   slug: string;
   fileSha: string;
   mode: 'keep' | 'swap';
@@ -2035,6 +2041,7 @@ export interface Model {
  */
 export interface Post {
   id: number;
+  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
   slug: string;
   path: string;
   fileSha: string;
@@ -2075,7 +2082,11 @@ export interface User {
    * Shown in the git history of each change you publish
    */
   name?: string | null;
-  role: 'admin' | 'editor' | 'seo' | 'author';
+  role: 'super_admin' | 'franchise_admin' | 'seo_editor';
+  /**
+   * The franchises this user works on. A super admin works on all of them and on the main site.
+   */
+  sites?: ('reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose')[] | null;
   updatedAt: string;
   createdAt: string;
   email: string;
@@ -2203,6 +2214,7 @@ export interface PayloadMigration {
  * via the `definition` "client-city-pages_select".
  */
 export interface ClientCityPagesSelect<T extends boolean = true> {
+  franchise?: T;
   key?: T;
   fileSha?: T;
   keys?: T;
@@ -2274,6 +2286,7 @@ export interface ClientCityPagesSelect<T extends boolean = true> {
  * via the `definition` "city-pages_select".
  */
 export interface CityPagesSelect<T extends boolean = true> {
+  franchise?: T;
   name?: T;
   path?: T;
   layout?: T;
@@ -3586,6 +3599,7 @@ export interface CityPagesSelect<T extends boolean = true> {
  * via the `definition` "seo-pages_select".
  */
 export interface SeoPagesSelect<T extends boolean = true> {
+  franchise?: T;
   key?: T;
   site?: T;
   path?: T;
@@ -3605,6 +3619,7 @@ export interface SeoPagesSelect<T extends boolean = true> {
  * via the `definition` "projects_select".
  */
 export interface ProjectsSelect<T extends boolean = true> {
+  franchise?: T;
   key?: T;
   site?: T;
   slug?: T;
@@ -3648,6 +3663,7 @@ export interface ProjectsSelect<T extends boolean = true> {
  * via the `definition` "events_select".
  */
 export interface EventsSelect<T extends boolean = true> {
+  franchise?: T;
   key?: T;
   site?: T;
   slug?: T;
@@ -3672,6 +3688,7 @@ export interface EventsSelect<T extends boolean = true> {
  * via the `definition` "models_select".
  */
 export interface ModelsSelect<T extends boolean = true> {
+  franchise?: T;
   slug?: T;
   fileSha?: T;
   mode?: T;
@@ -3690,6 +3707,7 @@ export interface ModelsSelect<T extends boolean = true> {
  * via the `definition` "posts_select".
  */
 export interface PostsSelect<T extends boolean = true> {
+  franchise?: T;
   slug?: T;
   path?: T;
   fileSha?: T;
@@ -3744,6 +3762,7 @@ export interface MediaSelect<T extends boolean = true> {
 export interface UsersSelect<T extends boolean = true> {
   name?: T;
   role?: T;
+  sites?: T;
   updatedAt?: T;
   createdAt?: T;
   email?: T;

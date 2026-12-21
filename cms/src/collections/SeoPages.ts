@@ -1,5 +1,6 @@
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublishSeo, loggedIn } from '../access/roles';
+import { assertCanPublish, editSeoOwnSites, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
@@ -16,17 +17,12 @@ export const SeoPages: CollectionConfig = {
     description: 'Page SEO metadata (title, meta description, ogImage, robots) in content/wp/pages*.json. Editable by Admin, Editor, and SEO roles.',
   },
   versions: { drafts: true },
-  access: {
-    read: loggedIn,
-    update: ({ req }) => canPublishSeo(req),
-    create: () => false,
-    delete: () => false,
-  },
+  access: siteAccess(editSeoOwnSites),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublishSeo(req)) throw new APIError('Authors save drafts; an editor or SEO user publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc, true);
 
         const site = (originalDoc.site === 'reno' ? 'reno' : 'main') as 'main' | 'reno';
         const file = SEO_FILES[site];
@@ -57,6 +53,7 @@ export const SeoPages: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.byPath),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
     { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
     { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },

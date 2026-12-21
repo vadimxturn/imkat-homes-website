@@ -204,3 +204,22 @@ folder (`lib/franchises.mjs`), so **a new file is a new office site** at `/<id>/
 - When `src/cityPages/schema.json` changes (`node scripts/sync-schema.mjs` after a layout change), create a migration:
   `npx payload migrate:create <name>`. `npm run build` stops when the schema is out of date.
 - If someone re-runs `scripts/extract-city-pages.py`, run `npm run import` so the CMS loads the new files.
+
+## Roles and sites (CMS4, 2026-12-21)
+
+Plan: `docs/cms-franchise-plan.md`. Code: `src/access/roles.ts`, `src/access/sites.ts`.
+
+- **Super admin**: everything, users, the main site, Site settings and City layouts.
+- **Franchise admin**: reads, edits and publishes only the entries of the franchises ticked on their user. Uploads photos.
+- **SEO editor**: reads the entries of their franchises, edits and publishes only SEO Pages there.
+- Every entry has a read-only **Site** (`franchise` column): from its address (`/reno/…` is Reno, `/bay-area/…` Bay
+  Area, everything else the main site), for Projects and Events from their `site`. It is worked out again on each save
+  from the stored entry, so the API cannot move an entry to another site.
+- Checked on the server for lists, single entries, versions and publish. Only a super admin adds users or changes a
+  role or franchises; the first user of an empty database becomes super admin; the last super admin cannot step down or
+  be deleted. (Before, anyone could create a user through the API while logged out, with any role.)
+- The migration `…_roles_sites` moves old users: admin → super admin, seo → SEO editor of all five franchises, editor
+  and author → franchise admin with **no franchise** (they see nothing until a super admin ticks some).
+- **Today the CMS holds only main-site and Reno entries.** The office sites (Sacramento, Bay Area, Walnut Creek,
+  San Jose) are not in the CMS yet: their pages come with CMS5 and CMS6. Their city pages at `/cities/…` are main-site
+  pages, so a super admin edits them.
