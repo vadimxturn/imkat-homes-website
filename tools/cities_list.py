@@ -63,8 +63,7 @@ if cov is not None and not cov.select_one(".imk-cov__offices"):
     cards = "".join(
         f'<article class="imk-cov__office"><p class="imk-cov__office-tag">Office</p><h3>{_e(o["name"])}</h3>'
         f'<p class="imk-cov__office-addr">{_e(o["addr"])}</p><p class="imk-cov__office-serves">Serves {_e(o["serves"])}.</p>'
-        f'<p class="imk-cov__office-links"><a href="{o["url"]}">Office page <span aria-hidden="true">→</span></a>'
-        f'<a href="https://www.google.com/maps/dir/?api=1&amp;destination={_e(o["addr"].replace(" ", "+"))}" target="_blank" rel="noopener">Directions</a></p></article>'
+        f'<p class="imk-cov__office-links"><a href="{o["url"]}">Visit Website <span aria-hidden="true">→</span></a></p></article>'
         for o in OFFICES)
     cov.select_one(".imk-cov__regions").replace_with(BeautifulSoup(f'<div class="imk-cov__offices">{cards}</div>', "html.parser"))
     open(fp, "w").write(str(s))

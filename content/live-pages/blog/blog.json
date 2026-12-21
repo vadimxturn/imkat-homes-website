@@ -61,24 +61,32 @@
       "label": "All Articles"
      },
      {
-      "value": "cost",
-      "label": "Cost"
+      "value": "cost-financing",
+      "label": "Cost & Financing"
      },
      {
-      "value": "design",
-      "label": "Design"
+      "value": "laws-permits",
+      "label": "Laws & Permits"
+     },
+     {
+      "value": "design-floor-plans",
+      "label": "Design & Floor Plans"
+     },
+     {
+      "value": "planning-building",
+      "label": "Planning & Building"
+     },
+     {
+      "value": "rental-investment",
+      "label": "Rental & Investment"
+     },
+     {
+      "value": "family-retirement",
+      "label": "Family & Retirement"
      },
      {
       "value": "featured",
       "label": "Featured"
-     },
-     {
-      "value": "guide",
-      "label": "Guide"
-     },
-     {
-      "value": "uncategorized",
-      "label": "Uncategorized"
      }
     ]
    }
