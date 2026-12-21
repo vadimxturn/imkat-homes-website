@@ -207,7 +207,7 @@
     "tag": "h2",
     "html": "Why Customers Choose<br/> Imkat Homes?"
    },
-   "text": "<p>You’ve probably seen dozens of ADU companies pop up overnight—promising the world, only to underdeliver. At IMKAT, we’ve proven time and time again that experience, integrity, and results matter most. With hundreds of successful ADUs across California, our team delivers what others only promise—on time, on budget, and with craftsmanship you can count on. We don’t just talk—we build.</p>",
+   "text": "<p>You’ve probably seen dozens of ADU companies pop up overnight, promising the world, only to underdeliver. At IMKAT, we’ve proven time and time again that experience, integrity, and results matter most. With hundreds of successful ADUs across California, our team delivers what others only promise: on time, on budget, and with craftsmanship you can count on. We don’t just talk, we build.</p>",
    "projects": {
     "cards": [
      {
@@ -778,7 +778,7 @@
     "tag": "h2",
     "html": "A Model for Every Backyard"
    },
-   "text": "<p data-end=\"543\" data-start=\"403\">Choose from modern, pre-designed ADUs built for comfort, rental income, or multigenerational living—ready to personalize.</p>",
+   "text": "<p data-end=\"543\" data-start=\"403\">Choose from modern, pre-designed ADUs built for comfort, rental income, or multigenerational living, ready to personalize.</p>",
    "models": {
     "count": "6",
     "tabs": [
@@ -893,9 +893,9 @@
      },
      "title2": {
       "tag": "h2",
-      "html": "Keep Loved Ones Close — With Privacy"
+      "html": "Keep Loved Ones Close, With Privacy"
      },
-     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-570\" dir=\"auto\"> <div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"> <div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"> <div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"> <div class=\"relative flex-col gap-1 md:gap-3\"> <div class=\"flex max-w-full flex-col grow\"> <div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"b1fcc609-cff5-40a3-95e5-108668ff78fa\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"> <div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"> <div class=\"markdown prose dark:prose-invert w-full break-words dark\"> <p data-end=\"145\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\">Build an ADU to keep family close—perfect for aging parents or adult kids. It’s a private, affordable alternative to adu-retirement homes or rentals.</p></div></div></div></div></div></div></div></div></article>"
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-570\" dir=\"auto\"> <div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"> <div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"> <div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"> <div class=\"relative flex-col gap-1 md:gap-3\"> <div class=\"flex max-w-full flex-col grow\"> <div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"b1fcc609-cff5-40a3-95e5-108668ff78fa\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"> <div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"> <div class=\"markdown prose dark:prose-invert w-full break-words dark\"> <p data-end=\"145\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\">Build an ADU to keep family close, perfect for aging parents or adult kids. It’s a private, affordable alternative to adu-retirement homes or rentals.</p></div></div></div></div></div></div></div></div></article>"
     },
     {
      "title": {
@@ -906,7 +906,7 @@
       "tag": "h2",
       "html": "Turn Your Backyard Into a Cash-Flowing Asset"
      },
-     "text": "<p>A backyard ADU can earn $2,000–$3,000/month and pay for itself fast—making it a smart way to turn unused space into income.</p>"
+     "text": "<p>A backyard ADU can earn $2,000–$3,000/month and pay for itself fast, making it a smart way to turn unused space into income.</p>"
     },
     {
      "title": {
@@ -917,7 +917,7 @@
       "tag": "h2",
       "html": "Create a Quiet, Focused Space That’s All Yours"
      },
-     "text": "<p>Need space to focus? An ADU makes the perfect office, studio, or gym—private, quiet, and just steps from home.</p>"
+     "text": "<p>Need space to focus? An ADU makes the perfect office, studio, or gym: private, quiet, and just steps from home.</p>"
     },
     {
      "title": {
@@ -928,7 +928,7 @@
       "tag": "h2",
       "html": "Welcome Guests With Comfort and Privacy"
      },
-     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-578\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"77f2d680-2076-4b66-84ec-0075bce30ba5\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"402\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"188\">An ADU is the perfect guest house—offering friends or family their own private space without crowding your main home. Whether it’s for holidays, long visits, or occasional stays, you’ll always be ready.</p></div></div></div></div></div></div></div></div></article>"
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-578\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"77f2d680-2076-4b66-84ec-0075bce30ba5\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"402\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"188\">An ADU is the perfect guest house, offering friends or family their own private space without crowding your main home. Whether it’s for holidays, long visits, or occasional stays, you’ll always be ready.</p></div></div></div></div></div></div></div></div></article>"
     }
    ],
    "items2": [
@@ -939,9 +939,9 @@
      },
      "title2": {
       "tag": "h2",
-      "html": "Get the Space You Need—Without Moving"
+      "html": "Get the Space You Need, Without Moving"
      },
-     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-580\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"363c090f-bb11-49e6-a464-b1132418ca4b\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"350\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"151\">Whether you need storage, a hobby room, or a quiet retreat, an ADU gives you the extra space your main home can’t. Build the breathing room your lifestyle deserves—right in your backyard.</p></div></div></div></div></div></div></div></div></article>"
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-580\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"363c090f-bb11-49e6-a464-b1132418ca4b\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"350\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"151\">Whether you need storage, a hobby room, or a quiet retreat, an ADU gives you the extra space your main home can’t. Build the breathing room your lifestyle deserves, right in your backyard.</p></div></div></div></div></div></div></div></div></article>"
     },
     {
      "title": {
@@ -952,7 +952,7 @@
       "tag": "h2",
       "html": "Upgrade Your Backyard With a Private Pool House"
      },
-     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-582\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"8e6a1918-dba2-4e2f-a537-98531be5d64f\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"358\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"162\">Turn your ADU into a stylish poolside retreat—complete with a bathroom, lounge, or guest suite. Perfect for entertaining, rinsing off, or relaxing in comfort just steps from the water.</p></div></div></div></div></div></div></div></div></article>"
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-582\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"8e6a1918-dba2-4e2f-a537-98531be5d64f\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"358\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"162\">Turn your ADU into a stylish poolside retreat: complete with a bathroom, lounge, or guest suite. Perfect for entertaining, rinsing off, or relaxing in comfort just steps from the water.</p></div></div></div></div></div></div></div></div></article>"
     }
    ],
    "text": "<p>Top Rated ADU Builder in CA</p>",
@@ -974,7 +974,7 @@
     "tag": "h2",
     "html": "Types of ADUs We Build in Sacramento"
    },
-   "text": "<p>We build all types of ADUs in Sacramento — including attached units, detached backyard homes, and garage conversions — designed to fit your lot, needs, and budget.</p>",
+   "text": "<p>We build all types of ADUs in Sacramento: including attached units, detached backyard homes, and garage conversions: designed to fit your lot, needs, and budget.</p>",
    "cards": [
     {
      "card": {
@@ -989,7 +989,7 @@
       "icon": "@icon/82ac5932",
       "titleTag": "h3",
       "title": "Detached ADUs",
-      "description": "Standalone backyard homes that offer privacy, flexibility, and full living space — perfect for rentals or extended family."
+      "description": "Standalone backyard homes that offer privacy, flexibility, and full living space, perfect for rentals or extended family."
      }
     },
     {
@@ -1110,7 +1110,7 @@
       "question": "Can I sell an ADU separately from my home?",
       "container": "dc12eaa",
       "widget": "071cc5f",
-      "answer": "<p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
+      "answer": "<p>Generally, <strong>no</strong>ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
      },
      {
       "item": "2783",

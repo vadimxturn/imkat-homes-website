@@ -29,12 +29,12 @@
     "$items": {
      "0": {
       "card": {
-       "description": "A legal ADU conversion costs more because it needs a kitchen, a bathroom, a separate entrance and its own utility connections. In the Bay Area this typically runs $110,000 to $250,000, depending on plumbing complexity, electrical capacity and finish level. This is the route if you plan to rent the unit or house family long-term — and at Bay Area rents, it is the one that produces income."
+       "description": "A legal ADU conversion costs more because it needs a kitchen, a bathroom, a separate entrance and its own utility connections. In the Bay Area this typically runs $110,000 to $250,000, depending on plumbing complexity, electrical capacity and finish level. This is the route if you plan to rent the unit or house family long-term, and at Bay Area rents, it is the one that produces income."
       }
      },
      "1": {
       "card": {
-       "description": "Converting the garage into a bedroom, office or family room skips the kitchen and most of the plumbing. In the Bay Area this usually falls between $25,000 and $100,000 depending on garage size. It is faster and considerably cheaper for homeowners who just need the square footage — but the space stays part of your house and cannot be rented as an independent unit."
+       "description": "Converting the garage into a bedroom, office or family room skips the kitchen and most of the plumbing. In the Bay Area this usually falls between $25,000 and $100,000 depending on garage size. It is faster and considerably cheaper for homeowners who just need the square footage, but the space stays part of your house and cannot be rented as an independent unit."
       }
      }
     }
@@ -51,7 +51,7 @@
    "title": {
     "html": "Garage Conversion Cost by Bay Area City"
    },
-   "text": "<div><div>Location matters more here than almost anywhere, because the Bay Area is not one market. San Francisco carries the region’s highest labour rates and permit fees, and its review times run longest. San Jose and the Peninsula sit close behind. Oakland and the inner East Bay run somewhat lower. Solano County and the outer East Bay — Vacaville, Fairfield, Antioch, Brentwood — are the most affordable part of the region to build in.</div></div>"
+   "text": "<div><div>Location matters more here than almost anywhere, because the Bay Area is not one market. San Francisco carries the region’s highest labour rates and permit fees, and its review times run longest. San Jose and the Peninsula sit close behind. Oakland and the inner East Bay run somewhat lower. Solano County and the outer East Bay: Vacaville, Fairfield, Antioch, Brentwood, are the most affordable part of the region to build in.</div></div>"
   },
   "waysToSave": {
    "text": "<div><div>Keeping the bathroom and kitchen close to your existing plumbing lines reduces rerouting costs, often by thousands. Reusing the existing slab instead of pouring new concrete saves more. Choosing durable mid-range finishes rather than premium ones controls the largest swing factor in the budget.</div></div>",
@@ -60,7 +60,7 @@
    }
   },
   "worthIt": {
-   "text": "<div><div>A converted garage adds finished square footage to your property, and a legal ADU adds a second income stream. Bay Area rents are among the highest in the country — a one-bedroom unit rents for roughly $2,100 a month in Oakland, $2,770 in San Jose and over $4,000 in San Francisco — which means a garage-to-ADU conversion here recovers its cost faster than almost anywhere else in California.</div></div>",
+   "text": "<div><div>A converted garage adds finished square footage to your property, and a legal ADU adds a second income stream. Bay Area rents are among the highest in the country: a one-bedroom unit rents for roughly $2,100 a month in Oakland, $2,770 in San Jose and over $4,000 in San Francisco, which means a garage-to-ADU conversion here recovers its cost faster than almost anywhere else in California.</div></div>",
    "button": {
     "href": "/bay-area/adu-finance/"
    }

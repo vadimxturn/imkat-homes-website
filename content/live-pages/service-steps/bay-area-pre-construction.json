@@ -8,7 +8,7 @@
     "items": {
      "$items": {
       "2": {
-       "html": "Bay Area ADU code specialists — every city, every ordinance"
+       "html": "Bay Area ADU code specialists, every city, every ordinance"
       },
       "3": {
        "html": "250+ plan sets completed"
@@ -21,20 +21,20 @@
    }
   },
   "intro": {
-   "text": "<p>Pre-construction is the planning and approval phase of your ADU project — the part that determines whether your build goes smoothly or stalls for months.<br/><br/>At IMKAT we handle every step in-house: design, structural engineering, Title 24, site plans and full permit submission to your city. You get a clear plan, accurate pricing and build-ready documents.</p>"
+   "text": "<p>Pre-construction is the planning and approval phase of your ADU project, the part that determines whether your build goes smoothly or stalls for months.<br/><br/>At IMKAT we handle every step in-house: design, structural engineering, Title 24, site plans and full permit submission to your city. You get a clear plan, accurate pricing and build-ready documents.</p>"
   },
   "reasons": {
    "text": "<p>Most ADU delays, surprise costs and failed permits happen before construction starts. A strong pre-construction phase removes the guesswork and gives you a clear, build-ready plan.</p>",
    "items": {
     "$items": {
      "0": {
-      "text": "<p>When design and engineering are settled, your construction quote becomes exact — including your city’s permit and impact fees, which we itemize separately rather than fold into one number.</p>"
+      "text": "<p>When design and engineering are settled, your construction quote becomes exact, including your city’s permit and impact fees, which we itemize separately rather than fold into one number.</p>"
      },
      "1": {
       "title": {
        "html": "Built to Your City's Standards"
       },
-      "text": "<p>Everything is designed to meet California ADU law, Title 24, your local zoning and structural requirements — and whatever design standards your particular city applies on top.</p>"
+      "text": "<p>Everything is designed to meet California ADU law, Title 24, your local zoning and structural requirements, and whatever design standards your particular city applies on top.</p>"
      }
     }
    },
@@ -45,7 +45,7 @@
    "title7": {
     "html": "Avoid Costly Plan Check Delays"
    },
-   "text6": "<p>Complete, accurate plans drawn to your city’s requirements — fewer corrections, fewer resubmittals, less time waiting.</p>"
+   "text6": "<p>Complete, accurate plans drawn to your city’s requirements: fewer corrections, fewer resubmittals, less time waiting.</p>"
   },
   "processSlider": {
    "text": "We handle your ADU’s design, engineering and permitting in a guided workflow, so you always know what is happening and what comes next.<br/>"
@@ -120,31 +120,31 @@
    "items": {
     "$items": {
      "0": {
-      "answerHtml": "<p>ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> Bay Area rents are among the highest in the country — a one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city.</li><li><strong>Housing without land:</strong> add a home without buying additional land or new infrastructure.</li><li><strong>Family flexibility:</strong> extended family can live close while everyone keeps their privacy.</li><li><strong>Efficient use of space:</strong> turns underused yard or garage into permitted, finished square footage.</li></ul>"
+      "answerHtml": "<p>ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> Bay Area rents are among the highest in the country: a one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city.</li><li><strong>Housing without land:</strong> add a home without buying additional land or new infrastructure.</li><li><strong>Family flexibility:</strong> extended family can live close while everyone keeps their privacy.</li><li><strong>Efficient use of space:</strong> turns underused yard or garage into permitted, finished square footage.</li></ul>"
      },
      "1": {
       "answerHtml": "<p>An ADU can share utilities with the main house or have its own meters, and some Bay Area cities require separate sewer and water connections. The item worth planning for early is electrical: many older Bay Area homes still run 100-amp service, which will not support a second dwelling alongside the main house. A panel upgrade is common and PG&amp;E scheduling can add time, so our consultants assess your panel during the site visit.</p>"
      },
      "2": {
       "question": "How much does it cost to build an ADU in the Bay Area?",
-      "answerHtml": "<p>Most fully permitted detached ADUs here run $250,000 to $450,000, at roughly $300 to $500 per square foot. Garage conversions sit lower; detached new builds higher. Site conditions matter — hillside lots, difficult access and long utility runs all push costs up. Our estimates itemize city permit and impact fees separately.</p>"
+      "answerHtml": "<p>Most fully permitted detached ADUs here run $250,000 to $450,000, at roughly $300 to $500 per square foot. Garage conversions sit lower; detached new builds higher. Site conditions matter, hillside lots, difficult access and long utility runs all push costs up. Our estimates itemize city permit and impact fees separately.</p>"
      },
      "3": {
       "question": "What permits are required for an ADU in the Bay Area?",
-      "answerHtml": "<p>Building, zoning and utility permits, submitted to your city rather than the county. California law requires a city to approve or deny a complete ADU application within 60 days, but that clock starts only once your application is complete and each correction cycle restarts it. The full process typically takes 3 to 5 months from first drawing to permit in hand. Actual city performance varies — San Jose’s median runs around 132 days.</p>"
+      "answerHtml": "<p>Building, zoning and utility permits, submitted to your city rather than the county. California law requires a city to approve or deny a complete ADU application within 60 days, but that clock starts only once your application is complete and each correction cycle restarts it. The full process typically takes 3 to 5 months from first drawing to permit in hand. Actual city performance varies, San Jose’s median runs around 132 days.</p>"
      },
      "4": {
-      "answerHtml": "<p>Yes — long-term rental is permitted and is what most Bay Area ADU owners do. Short-term rental is regulated separately and varies by city; San Francisco, Oakland and San Jose each have their own registration and residency requirements. Some cities also apply tenant-protection or just-cause ordinances to accessory units, so confirm locally before your first tenancy.</p>"
+      "answerHtml": "<p>Yes, long-term rental is permitted and is what most Bay Area ADU owners do. Short-term rental is regulated separately and varies by city; San Francisco, Oakland and San Jose each have their own registration and residency requirements. Some cities also apply tenant-protection or just-cause ordinances to accessory units, so confirm locally before your first tenancy.</p>"
      },
      "5": {
       "question": "What are the size limits for an ADU in the Bay Area?",
-      "answerHtml": "<ul><li><p>State law sets the baseline: detached ADUs up to 1,200 sq. ft.; attached up to 50% of the primary home or 800 sq. ft., whichever is greater; JADUs up to 500 sq. ft. Your city’s ordinance sits on top, and Bay Area cities vary — some apply tighter lot coverage, setback or height rules that limit what actually fits.</p></li></ul>"
+      "answerHtml": "<ul><li><p>State law sets the baseline: detached ADUs up to 1,200 sq. ft.; attached up to 50% of the primary home or 800 sq. ft., whichever is greater; JADUs up to 500 sq. ft. Your city’s ordinance sits on top, and Bay Area cities vary, some apply tighter lot coverage, setback or height rules that limit what actually fits.</p></li></ul>"
      },
      "6": {
-      "answerHtml": "<p>Usually no — an ADU is part of the main property and sold with it. State law now allows cities to adopt ordinances permitting separate condominium sale, but it applies only where the city has adopted it, and most have not. SB 9 is a different mechanism — it allows lot splits in certain circumstances, not separate ADU sale.</p>"
+      "answerHtml": "<p>Usually no, an ADU is part of the main property and sold with it. State law now allows cities to adopt ordinances permitting separate condominium sale, but it applies only where the city has adopted it, and most have not. SB 9 is a different mechanism, it allows lot splits in certain circumstances, not separate ADU sale.</p>"
      },
      "7": {
-      "answerHtml": "<p>Adding an ADU triggers reassessment of the new unit only — your main home keeps its existing Prop 13 basis. The increase is typically 1–1.25% of the ADU’s assessed value, so roughly $3,000 to $5,000 a year on a $300,000–$400,000 Bay Area build. Prop 13 then caps future annual increases at 2%. Your county assessor is the authority.</p>"
+      "answerHtml": "<p>Adding an ADU triggers reassessment of the new unit only, your main home keeps its existing Prop 13 basis. The increase is typically 1–1.25% of the ADU’s assessed value, so roughly $3,000 to $5,000 a year on a $300,000–$400,000 Bay Area build. Prop 13 then caps future annual increases at 2%. Your county assessor is the authority.</p>"
      },
      "8": {
       "answerHtml": "<p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/bay-area/adu-finance/\">Learn More Here</a></p>"

@@ -3,7 +3,7 @@
  "like": "/adu-process/",
  "sections": {
   "statsHero": {
-   "text2": "<p>Learn how IMKAT guides homeowners through every stage — from site assessment and city permits to design and final hand-off.</p>"
+   "text2": "<p>Learn how IMKAT guides homeowners through every stage, from site assessment and city permits to design and final hand-off.</p>"
   },
   "client/journey": {
    "phases": {
@@ -12,7 +12,7 @@
       "steps": {
        "$items": {
         "0": {
-         "text": "It begins with your vision. Our ADU specialists learn about your goals, your property and your timeline, and explain what is possible — from costs to design options to what your city allows."
+         "text": "It begins with your vision. Our ADU specialists learn about your goals, your property and your timeline, and explain what is possible, from costs to design options to what your city allows."
         },
         "1": {
          "text": "We visit your property to look at space, access, utilities and zoning. In the Bay Area that means checking the things that actually decide a project: your city’s ADU ordinance and size limits, setbacks and lot coverage, slope and soil conditions, access for equipment on a tight lot, where utilities run, and whether your electrical panel can carry a second dwelling. You leave knowing what fits and what it will take."
@@ -30,13 +30,13 @@
       "steps": {
        "$items": {
         "0": {
-         "text": "When you are ready, we finalize the agreement together, making sure every detail is clear — including what is in scope and what is not — so you move forward with confidence."
+         "text": "When you are ready, we finalize the agreement together, making sure every detail is clear, including what is in scope and what is not, so you move forward with confidence."
         },
         "1": {
          "text": "A $1,000 deposit begins design and feasibility review, and moves your project into our active pipeline."
         },
         "2": {
-         "text": "Our designers create detailed plans for your property. You review layouts, request adjustments and approve the final design — drawn to your city’s specific standards, which vary considerably across the Bay Area."
+         "text": "Our designers create detailed plans for your property. You review layouts, request adjustments and approve the final design, drawn to your city’s specific standards, which vary considerably across the Bay Area."
         },
         "3": {
          "text": "We handle permitting end to end: preparing the drawing and specification set, submitting to your city, and managing every review and correction through to approval."
@@ -97,7 +97,7 @@
    "items": {
     "$items": {
      "0": {
-      "answerHtml": "<p>Most Bay Area ADU projects run 6 to 9 months from contract to keys, depending on your city’s review times and the scope of the project. Because design, engineering and permitting are all in-house, we are not waiting on handoffs between separate firms — the part of the timeline we control, we control tightly.</p>"
+      "answerHtml": "<p>Most Bay Area ADU projects run 6 to 9 months from contract to keys, depending on your city’s review times and the scope of the project. Because design, engineering and permitting are all in-house, we are not waiting on handoffs between separate firms, the part of the timeline we control, we control tightly.</p>"
      },
      "1": {
       "answerHtml": "<p>Yes. We require a $1,000 initial deposit to begin design, feasibility review, and move your project into our active pipeline.</p>"

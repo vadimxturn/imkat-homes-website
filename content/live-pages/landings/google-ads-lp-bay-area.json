@@ -327,7 +327,7 @@
       "required": true,
       "markRequired": false,
       "type": "radio",
-      "label": "\n\t\t\t\t\t\t\t\tWhat's the estimated square footage of this addition?<p class=\"form-field-instruction\">Choose the option that’s closest to your plan — this helps us estimate your cost and timeline accurately.</p> ",
+      "label": "\n\t\t\t\t\t\t\t\tWhat's the estimated square footage of this addition?<p class=\"form-field-instruction\">Choose the option that’s closest to your plan, this helps us estimate your cost and timeline accurately.</p> ",
       "options": [
        {
         "label": "Less than 300",
@@ -378,7 +378,7 @@
       "required": false,
       "markRequired": false,
       "type": "textarea",
-      "label": "\n\t\t\t\t\t\t\t\tTell us a little about your project (optional)<p class=\"form-field-instruction\">Share any extra details that can help us understand your goals — like purpose, layout ideas, or who the space is for.</p><p class=\"form-field-sub-label\">Project Details</p> ",
+      "label": "\n\t\t\t\t\t\t\t\tTell us a little about your project (optional)<p class=\"form-field-instruction\">Share any extra details that can help us understand your goals: like purpose, layout ideas, or who the space is for.</p><p class=\"form-field-sub-label\">Project Details</p> ",
       "rows": 6,
       "placeholder": "e.g Building a rental ADU for extra income."
      },
@@ -990,7 +990,7 @@
       "icon": "<i aria-hidden=\"true\" class=\"far fa-check-square\"></i>",
       "titleTag": "h3",
       "title": "Permits &amp; Approvals",
-      "description": "We handle all city paperwork, zoning research, and code compliance—no red tape for you to worry about."
+      "description": "We handle all city paperwork, zoning research, and code compliance, no red tape for you to worry about."
      }
     },
     {
@@ -1035,7 +1035,7 @@
     "tag": "h2",
     "html": "Types of ADUs We Build in the Bay Area"
    },
-   "text": "<p>We build all types of ADUs in the Bay Area — including attached units, detached backyard homes, and garage conversions — designed to fit your lot, needs, and budget.</p>",
+   "text": "<p>We build all types of ADUs in the Bay Area: including attached units, detached backyard homes, and garage conversions: designed to fit your lot, needs, and budget.</p>",
    "cards": [
     {
      "card": {
@@ -1050,7 +1050,7 @@
       "icon": "@icon/82ac5932",
       "titleTag": "h3",
       "title": "Detached ADUs",
-      "description": "Standalone backyard homes that offer privacy, flexibility, and full living space — perfect for rentals or extended family."
+      "description": "Standalone backyard homes that offer privacy, flexibility, and full living space, perfect for rentals or extended family."
      }
     },
     {
@@ -1316,7 +1316,7 @@
       "question": "Can I sell an ADU separately from my home?",
       "container": "411cac4",
       "widget": "3759d1f",
-      "answer": "<p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
+      "answer": "<p>Generally, <strong>no</strong>ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
      },
      {
       "item": "2053",

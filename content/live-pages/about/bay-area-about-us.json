@@ -3,7 +3,7 @@
  "like": "/about-us/",
  "sections": {
   "hero": {
-   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019 we had expanded into general contracting — home remodels, new construction and commercial projects.</p><p>In 2020 we built our first custom Accessory Dwelling Unit. By the end of 2021 we had committed to ADUs entirely, refining a process that handles design, engineering, permitting and construction under one roof. Today that process has delivered more than 250 ADUs, and it runs across the Bay Area — where the housing pressure that makes an ADU worth building is sharper than anywhere else in California, and where every city writes its own rules on top of state law.</p>"
+   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019 we had expanded into general contracting, home remodels, new construction and commercial projects.</p><p>In 2020 we built our first custom Accessory Dwelling Unit. By the end of 2021 we had committed to ADUs entirely, refining a process that handles design, engineering, permitting and construction under one roof. Today that process has delivered more than 250 ADUs, and it runs across the Bay Area, where the housing pressure that makes an ADU worth building is sharper than anywhere else in California, and where every city writes its own rules on top of state law.</p>"
   },
   "mission": {
    "title4": {
@@ -38,7 +38,7 @@
    "items": {
     "$items": {
      "0": {
-      "answerHtml": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019 we had expanded into general contracting — home remodels, new construction and commercial projects. We built our first custom ADU in 2020, and by the end of 2021 we had committed to ADUs as our focus.</p>"
+      "answerHtml": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019 we had expanded into general contracting, home remodels, new construction and commercial projects. We built our first custom ADU in 2020, and by the end of 2021 we had committed to ADUs as our focus.</p>"
      },
      "1": {
       "answerHtml": "<p>More than 250 designed and built to date, with new projects delivered every month. Our in-house design, permitting and construction teams let us run more projects at once than builders who outsource those stages.</p>"

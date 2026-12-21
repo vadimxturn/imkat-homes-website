@@ -36,14 +36,14 @@
    "text": "<p>Upcoming IMKAT events across the Bay Area. Visit completed ADUs, meet our builders, and get what you need to start your own project.</p>"
   },
   "benefits": {
-   "text": "<p>Discover how an ADU can turn your property into an income source, a retirement plan, or a modern family space — all without leaving the Bay Area.</p>",
+   "text": "<p>Discover how an ADU can turn your property into an income source, a retirement plan, or a modern family space, all without leaving the Bay Area.</p>",
    "title2": {
     "html": "Earn Rental Income"
    },
    "text2": "<p> A one-bedroom ADU in the Bay Area rents for roughly $2,100 to $4,200 a month depending on your city <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\"></span></p>",
-   "text3": "<p>Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
+   "text3": "<p>Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
    "text4": "<p>Build a flexible space that adapts as your family changes.</p>",
-   "text5": "<p>IMKAT handles design, permits and construction from start to finish — including your city’s specific requirements.</p>",
+   "text5": "<p>IMKAT handles design, permits and construction from start to finish, including your city’s specific requirements.</p>",
    "items": {
     "$items": {
      "0": {
@@ -88,7 +88,7 @@
     },
     {
      "question": "Do you host events across the whole Bay Area?",
-     "answerHtml": "<p>We run events in different parts of the region rather than one fixed location. Join the notify list and tell us your area — East Bay, Peninsula, South Bay or North Bay — and we will let you know when something is happening near you.</p>"
+     "answerHtml": "<p>We run events in different parts of the region rather than one fixed location. Join the notify list and tell us your area: East Bay, Peninsula, South Bay or North Bay, and we will let you know when something is happening near you.</p>"
     }
    ]
   }

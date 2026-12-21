@@ -43,7 +43,7 @@
     "html": "Win $30K"
    },
    "text": "<p>Toward Your ADU Build</p>",
-   "text2": "<p>One lucky homeowner will receive $30K in construction credits with IMKAT Homes—making your ADU more affordable than ever.</p>",
+   "text2": "<p>One lucky homeowner will receive $30K in construction credits with IMKAT Homes, making your ADU more affordable than ever.</p>",
    "card": {
     "icon": "@icon/a9fd7745",
     "iconLabel": "Enter Now to Win $30K",
@@ -273,7 +273,7 @@
     "tag": "h2",
     "html": "The Benefits of Adding an<br/> ADU to Your Property"
    },
-   "text": "<p>An Accessory Dwelling Unit (ADU) isn’t just extra space—it’s one of the smartest investments you can make in your home.</p>",
+   "text": "<p>An Accessory Dwelling Unit (ADU) isn’t just extra space, it’s one of the smartest investments you can make in your home.</p>",
    "list": {
     "inline": false,
     "items": [
@@ -310,7 +310,7 @@
     "tag": "h2",
     "html": "The Benefits of Adding an<br/> ADU to Your Property"
    },
-   "text": "<p>An Accessory Dwelling Unit (ADU) isn’t just extra space—it’s one of the smartest investments you can make in your home.</p>",
+   "text": "<p>An Accessory Dwelling Unit (ADU) isn’t just extra space, it’s one of the smartest investments you can make in your home.</p>",
    "list": {
     "inline": false,
     "items": [
@@ -366,7 +366,7 @@
     "tag": "h2",
     "html": "Who’s Behind the Giveaway?"
    },
-   "text": "<p>We’re more than builders—we’re homeowners’ partners in creating lasting value. With years of experience designing and constructing ADUs, IMKAT Homes is here to help you unlock the potential of your property.</p>",
+   "text": "<p>We’re more than builders, we’re homeowners’ partners in creating lasting value. With years of experience designing and constructing ADUs, IMKAT Homes is here to help you unlock the potential of your property.</p>",
    "list": {
     "inline": false,
     "items": [
@@ -435,7 +435,7 @@
       "question": "Who can enter the giveaway?",
       "container": "39baa2e",
       "widget": "27a3ecb",
-      "answer": "<p>Any California homeowner 18 or older who owns a property within IMKAT’s service areas—Sacramento or the Bay Area—and is eligible to build an ADU may enter. Properties must meet basic zoning and buildability requirements.</p>"
+      "answer": "<p>Any California homeowner 18 or older who owns a property within IMKAT’s service areas, Sacramento or the Bay Area, and is eligible to build an ADU may enter. Properties must meet basic zoning and buildability requirements.</p>"
      },
      {
       "item": "8202",

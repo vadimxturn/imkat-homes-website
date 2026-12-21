@@ -23,7 +23,7 @@
    "items": {
     "$items": {
      "0": {
-      "text": "<p>The Bay Area sits in one of the most seismically active regions in the country, and California code requires ADUs to be engineered accordingly — shear walls, hold-downs, connections and foundation design all follow from it.</p>"
+      "text": "<p>The Bay Area sits in one of the most seismically active regions in the country, and California code requires ADUs to be engineered accordingly: shear walls, hold-downs, connections and foundation design all follow from it.</p>"
      },
      "1": {
       "text": "<p>Engineered plans drawn to California code and your city’s requirements, reducing the risk of rejections, redesigns and costly corrections.</p>"
@@ -39,7 +39,7 @@
       "text": "<p>Complete, engineering-accurate plans move through review with fewer correction cycles, because everything aligns with the code from the first submission.</p>"
      },
      "1": {
-      "text": "<p>Strong engineering removes guesswork on site — avoiding delays, structural issues and unexpected costs once building starts.</p>"
+      "text": "<p>Strong engineering removes guesswork on site, avoiding delays, structural issues and unexpected costs once building starts.</p>"
      }
     }
    }
@@ -50,7 +50,7 @@
     "$items": {
      "0": {
       "card": {
-       "description": "Beams, loads, shear walls, lateral design — everything your ADU needs to stand up to Bay Area seismic demands."
+       "description": "Beams, loads, shear walls, lateral design, everything your ADU needs to stand up to Bay Area seismic demands."
       }
      },
      "1": {
@@ -60,7 +60,7 @@
      },
      "2": {
       "card": {
-       "description": "Complete details for slabs, footings, framing layouts and roof structures — including the stepped or pier foundations that hillside lots often require."
+       "description": "Complete details for slabs, footings, framing layouts and roof structures, including the stepped or pier foundations that hillside lots often require."
       }
      },
      "3": {
@@ -81,7 +81,7 @@
     }
    },
    "title3": {
-    "html": "Your ADU starts with accurate, engineer-stamped plans — all handled by one team."
+    "html": "Your ADU starts with accurate, engineer-stamped plans, all handled by one team."
    }
   },
   "reasons": {
@@ -99,7 +99,7 @@
      }
     }
    },
-   "text2": "<p>Engineered to last — structurally sound, efficient, and designed for the conditions your site actually has.</p>",
+   "text2": "<p>Engineered to last: structurally sound, efficient, and designed for the conditions your site actually has.</p>",
    "text3": "<p>Every detail meets California building code, seismic requirements and Title 24.</p>",
    "text4": "<p>We engineer to your site, soil, slope, setbacks, utilities and layout.</p>",
    "title6": {
@@ -108,7 +108,7 @@
    "text5": "<p>Both are done in-house, so the structure matches the drawings rather than clashing with them later.</p>"
   },
   "nextSteps": {
-   "text": "<p>Continue with the team that handles every stage — from design through permits.</p>",
+   "text": "<p>Continue with the team that handles every stage, from design through permits.</p>",
    "items": {
     "$items": {
      "0": {
@@ -126,7 +126,7 @@
    }
   },
   "buildBanner": {
-   "text": "<p>Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property — stamped by a California-licensed engineer.</p>",
+   "text": "<p>Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property, stamped by a California-licensed engineer.</p>",
    "list": {
     "items": {
      "$items": {
@@ -136,7 +136,7 @@
      }
     }
    },
-   "text2": "<p>Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property — stamped by a California-licensed engineer.</p>",
+   "text2": "<p>Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property, stamped by a California-licensed engineer.</p>",
    "list2": {
     "items": {
      "$items": {
@@ -158,7 +158,7 @@
    "items": [
     {
      "question": "What does ADU engineering include?",
-     "answerHtml": "<p>The technical plans required to safely build your unit: structural calculations, foundation plans, framing details, shear wall and lateral design, and load calculations for gravity, seismic and wind forces — all to California building code and your city’s requirements.</p>"
+     "answerHtml": "<p>The technical plans required to safely build your unit: structural calculations, foundation plans, framing details, shear wall and lateral design, and load calculations for gravity, seismic and wind forces, all to California building code and your city’s requirements.</p>"
     },
     {
      "question": "Why is engineering required for an ADU?",
@@ -174,7 +174,7 @@
     },
     {
      "question": "Does my site affect the engineering?",
-     "answerHtml": "<p>Significantly. Slope, soil conditions and access all change the foundation design and sometimes the structure above it. A flat lot in Fremont and a sloped lot in the Oakland hills need different engineering for the same floor plan — which is why we assess the site before engineering begins.</p>"
+     "answerHtml": "<p>Significantly. Slope, soil conditions and access all change the foundation design and sometimes the structure above it. A flat lot in Fremont and a sloped lot in the Oakland hills need different engineering for the same floor plan, which is why we assess the site before engineering begins.</p>"
     }
    ]
   }

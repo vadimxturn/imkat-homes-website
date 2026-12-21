@@ -86,7 +86,7 @@
     "tag": "h3",
     "html": "Flexible ADU Loan Options"
    },
-   "text2": "<p>Get approved for cash-out refinance, HELOC, HELOAN, or construction loans — all customized for Accessory Dwelling Unit (ADU) projects in California.</p>",
+   "text2": "<p>Get approved for cash-out refinance, HELOC, HELOAN, or construction loans, all customized for Accessory Dwelling Unit (ADU) projects in California.</p>",
    "photo": {
     "photo": {
      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062323/Group-39890-1.png",
@@ -155,7 +155,7 @@
     "tag": "h2",
     "html": "What You Could Pay with IMKAT ADU Financing"
    },
-   "text": "<p>See how IMKAT’s ADU financing plans help you save more each month compared to traditional ADU loans or generic home improvement lenders. With RenoFi-backed low-interest options, you get predictable payments and transparent terms — no surprises, no hidden costs.</p>",
+   "text": "<p>See how IMKAT’s ADU financing plans help you save more each month compared to traditional ADU loans or generic home improvement lenders. With RenoFi-backed low-interest options, you get predictable payments and transparent terms, no surprises, no hidden costs.</p>",
    "title3": {
     "tag": "h3",
     "html": "Other ADU financing"
@@ -328,7 +328,7 @@
       "items": [
        {
         "icon": "@icon/f7db5e08",
-        "html": "Yes — ideal for ADU projects"
+        "html": "Yes, ideal for ADU projects"
        }
       ]
      }
@@ -628,7 +628,7 @@
       "icon": "@icon/522f8c84",
       "titleTag": "h3",
       "title": "HELoan (Home Equity Loan)",
-      "description": "Get your full loan amount upfront at a fixed rate — ideal for complete ADU builds."
+      "description": "Get your full loan amount upfront at a fixed rate, ideal for complete ADU builds."
      },
      "list": {
       "inline": false,

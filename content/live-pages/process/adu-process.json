@@ -26,7 +26,7 @@
     "tag": "h2",
     "html": "Here’s How Your ADU Comes to Life"
    },
-   "text2": "<p>Learn how IMKAT helps homeowners navigate every stage — from site assessment and permits to design and final hand-off.</p>",
+   "text2": "<p>Learn how IMKAT helps homeowners navigate every stage, from site assessment and permits to design and final hand-off.</p>",
    "button": {
     "href": "#how-it-works",
     "icon": "@icon/60ab67c4",
@@ -70,7 +70,7 @@
         "loading": "lazy"
        },
        "title": "Receive an Estimate",
-       "text": "We prepare a formal, transparent quote outlining costs, scope, and payment terms — so you know exactly what’s included before we start."
+       "text": "We prepare a formal, transparent quote outlining costs, scope, and payment terms, so you know exactly what’s included before we start."
       },
       {
        "photo": {
@@ -131,7 +131,7 @@
         "loading": "lazy"
        },
        "title": "Permit Process",
-       "text": "We handle the entire permitting process — submitting documents, coordinating with city or county officials, and managing every approval step."
+       "text": "We handle the entire permitting process: submitting documents, coordinating with city or county officials, and managing every approval step."
       }
      ],
      "fact": {
@@ -165,7 +165,7 @@
         "loading": "lazy"
        },
        "title": "Site Preparation & Construction",
-       "text": "Our construction team gets to work — managing grading, foundation, framing, and all utilities. You’ll receive updates at every stage until inspection is complete."
+       "text": "Our construction team gets to work: managing grading, foundation, framing, and all utilities. You’ll receive updates at every stage until inspection is complete."
       },
       {
        "photo": {
@@ -174,7 +174,7 @@
         "loading": "lazy"
        },
        "title": "Hand-Off",
-       "text": "Once your ADU is ready, we finalize finishing touches and hand you the keys. Whether it’s for family, guests, or rental income — your space is move-in ready."
+       "text": "Once your ADU is ready, we finalize finishing touches and hand you the keys. Whether it’s for family, guests, or rental income, your space is move-in ready."
       }
      ]
     }

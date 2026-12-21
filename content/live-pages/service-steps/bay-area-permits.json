@@ -15,7 +15,7 @@
        "html": "250+ ADU permits prepared and submitted"
       },
       "1": {
-       "html": "Experienced across Bay Area cities — every ordinance, every plan check desk"
+       "html": "Experienced across Bay Area cities, every ordinance, every plan check desk"
       },
       "3": {
        "html": "Accurate documentation that keeps corrections down"
@@ -32,7 +32,7 @@
    "items": {
     "$items": {
      "0": {
-      "text": "<p>Incomplete or incorrect submissions can add months to your timeline — and because each Bay Area city runs its own process, what passes in one does not always pass in the next.</p>"
+      "text": "<p>Incomplete or incorrect submissions can add months to your timeline, and because each Bay Area city runs its own process, what passes in one does not always pass in the next.</p>"
      },
      "1": {
       "title": {
@@ -131,14 +131,14 @@
     "html": "Fees Itemized, Not Buried"
    },
    "text3": "<p>City permit and impact fees are listed separately in your estimate, so you can see what is the build and what is the city.</p>",
-   "text4": "<p>No calling the permit office, chasing updates or decoding requirements — we handle it.</p>",
+   "text4": "<p>No calling the permit office, chasing updates or decoding requirements, we handle it.</p>",
    "title6": {
     "html": "You Know Where It Stands"
    },
    "text5": "<p>We tell you what the city has come back with and what we are doing about it, rather than going quiet between milestones.</p>"
   },
   "nextSteps": {
-   "text": "<p>Permitting is one part of a successful ADU. Continue with the team that handles every phase — from design through construction.</p>",
+   "text": "<p>Permitting is one part of a successful ADU. Continue with the team that handles every phase, from design through construction.</p>",
    "items": {
     "$items": {
      "0": {
@@ -198,11 +198,11 @@
      },
      "1": {
       "question": "What are the zoning requirements for an ADU?",
-      "answerHtml": "<p>State law sets the baseline and your city layers its own ordinance on top — lot coverage, setbacks, height limits, and in some cities design review. Detached ADUs can be up to 1,200 sq. ft.; attached up to 50% of your main home or 800 sq. ft., whichever is greater. State law also prevents a city from blocking an ADU of at least 800 sq. ft. that meets basic setback and height requirements. Tell us your address and we will confirm what applies.</p>"
+      "answerHtml": "<p>State law sets the baseline and your city layers its own ordinance on top: lot coverage, setbacks, height limits, and in some cities design review. Detached ADUs can be up to 1,200 sq. ft.; attached up to 50% of your main home or 800 sq. ft., whichever is greater. State law also prevents a city from blocking an ADU of at least 800 sq. ft. that meets basic setback and height requirements. Tell us your address and we will confirm what applies.</p>"
      },
      "2": {
       "question": "Do you handle the ADU permitting process?",
-      "answerHtml": "<p>Yes. We have a dedicated in-house permitting team that manages the entire approval process — plan preparation, city submission, plan check responses and coordination with local departments, start to finish.</p>"
+      "answerHtml": "<p>Yes. We have a dedicated in-house permitting team that manages the entire approval process: plan preparation, city submission, plan check responses and coordination with local departments, start to finish.</p>"
      },
      "3": {
       "answerHtml": "<p>Timelines vary by city. Most Bay Area approvals take roughly 2 to 4 months, though some take longer depending on review cycles, plan check comments or site-specific conditions. San Jose’s median permit timeline runs around 132 days. Our in-house team works proactively with each jurisdiction to keep things moving.</p>"

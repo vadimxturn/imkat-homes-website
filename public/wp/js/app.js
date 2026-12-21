@@ -725,7 +725,7 @@
       var map = L.map(el, { scrollWheelZoom: false, zoomControl: false, attributionControl: true, tap: true, zoomSnap: 0.25 });
       L.control.zoom({ position: 'bottomright' }).addTo(map);
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 16, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
+        maxZoom: 16, attribution: 'Tiles &copy; Esri: Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
       }).addTo(map);
       var bounds = L.latLngBounds(AREA); // frames the service area; no outline drawn
       CITIES.forEach(function (c) {
@@ -783,7 +783,7 @@
       var map = L.map(el, { scrollWheelZoom: false, zoomControl: false, attributionControl: true, zoomSnap: 0.25 });
       L.control.zoom({ position: 'bottomright' }).addTo(map);
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 16, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
+        maxZoom: 16, attribution: 'Tiles &copy; Esri: Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
       }).addTo(map);
       L.circle([city.lat, city.lng], { radius: 6000, stroke: false, fillColor: '#D7B285', fillOpacity: .28 }).addTo(map);
       var pts = [[city.lat, city.lng]];
@@ -829,7 +829,7 @@
       var map = L.map(el, { scrollWheelZoom: false, zoomControl: false, zoomSnap: 0.25 });
       L.control.zoom({ position: 'bottomright' }).addTo(map);
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 16, attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
+        maxZoom: 16, attribution: 'Tiles &copy; Esri: Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
       }).addTo(map);
       var pts = [];
       offices.forEach(function (o) {
@@ -1441,7 +1441,7 @@
     });
   }
 
-  // Compact cost calculator (lib/calculator/compact.ts; owner, 2026-12-18) — same prices as lib/calculator/pricing.ts
+  // Compact cost calculator (lib/calculator/compact.ts; owner, 2026-12-18), same prices as lib/calculator/pricing.ts
   function initImkCalc() {
     var BASE = { 328: 101305, 462: 115055, 500: 119100, 588: 128115, 692: 135820, 704: 137642, 736: 140925, 738: 153390, 748: 159560, 1035: 193980, 1183: 203750 };
     var KEYS = Object.keys(BASE).map(Number);

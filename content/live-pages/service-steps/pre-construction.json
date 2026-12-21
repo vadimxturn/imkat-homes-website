@@ -115,7 +115,7 @@
    },
    "title2": {
     "tag": "h2",
-    "html": "Get Complete ADU Plans—Designed, Engineered &amp; Permit-Ready"
+    "html": "Get Complete ADU Plans, Designed, Engineered &amp; Permit-Ready"
    },
    "photo5": {
     "svg": "@icon/2c29e806"
@@ -127,7 +127,7 @@
     "tag": "h2",
     "html": "What Exactly Is ADU Pre-Construction?"
    },
-   "text": "<p>Pre-construction is the planning and approval phase of your ADU project — the part that determines whether your build goes smoothly or gets delayed for months.<br/><br/>At IMKAT, we handle every step in-house: design, engineering, Title 24, site plans, and full permit submission to your city. You get a clear plan, accurate pricing, and build-ready documents without stress or guesswork.</p>",
+   "text": "<p>Pre-construction is the planning and approval phase of your ADU project, the part that determines whether your build goes smoothly or gets delayed for months.<br/><br/>At IMKAT, we handle every step in-house: design, engineering, Title 24, site plans, and full permit submission to your city. You get a clear plan, accurate pricing, and build-ready documents without stress or guesswork.</p>",
    "photo": {
     "photo": {
      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062439/Mask-group-1.png",
@@ -156,7 +156,7 @@
       "tag": "h2",
       "html": "Accurate &amp; Transparent Pricing"
      },
-     "text": "<p>When the design and engineering are solid, your construction quote becomes exact — no surprises later.</p>"
+     "text": "<p>When the design and engineering are solid, your construction quote becomes exact, no surprises later.</p>"
     },
     {
      "title": {
@@ -546,7 +546,7 @@
     },
     {
      "question": "Can I sell an ADU separately from my home?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-123cbdc elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"123cbdc\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+     "answerHtml": "<div class=\"elementor-element elementor-element-123cbdc elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"123cbdc\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
     },
     {
      "question": "How do ADUs impact property taxes?",

@@ -36,7 +36,7 @@
     "tag": "h1",
     "html": "Our Completed ADU <br/> Projects in Sacramento"
    },
-   "text3": "<p>Explore real ADU projects built by our team — from cozy backyard rentals to two-story duplexes. Every home is designed with precision, functionality, and long-term value in mind.</p>",
+   "text3": "<p>Explore real ADU projects built by our team, from cozy backyard rentals to two-story duplexes. Every home is designed with precision, functionality, and long-term value in mind.</p>",
    "button2": {
     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
     "icon": "@icon/a0145b22",
@@ -648,7 +648,7 @@
     "tag": "h2",
     "html": "Let’s Build Your Dream ADU Together"
    },
-   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "text": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
    "list": {
     "inline": false,
     "items": [
@@ -675,7 +675,7 @@
     "tag": "h2",
     "html": "Let’s Build Your Dream ADU Together"
    },
-   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "text2": "<p>You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
    "list2": {
     "inline": false,
     "items": [
@@ -735,7 +735,7 @@
     },
     {
      "question": "Can I sell an ADU separately from my home?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-708d8bb elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"708d8bb\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+     "answerHtml": "<div class=\"elementor-element elementor-element-708d8bb elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"708d8bb\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
     },
     {
      "question": "How do ADUs impact property taxes?",

@@ -3,22 +3,22 @@
  "like": "/1-bedroom-adu-model/",
  "sections": {
   "hero": {
-   "text": "<p>Explore IMKAT’s most-loved one-bedroom ADUs — energy-efficient, permit-ready, and designed for rental income, guest living or family comfort.</p>",
+   "text": "<p>Explore IMKAT’s most-loved one-bedroom ADUs: energy-efficient, permit-ready, and designed for rental income, guest living or family comfort.</p>",
    "button2": {
     "href": "/bay-area/adu-projects/"
    }
   },
   "categoryModels": {
-   "text": "<p>Browse our one-bedroom ADU models — each designed for comfort, energy efficiency and long-term value. Filter by size, bathroom count or budget to find the best fit for your lot.</p>"
+   "text": "<p>Browse our one-bedroom ADU models, each designed for comfort, energy efficiency and long-term value. Filter by size, bathroom count or budget to find the best fit for your lot.</p>"
   },
   "benefits": {
-   "text": "<p>Accessory dwelling units are no longer a trend — they are how Bay Area homeowners add housing without buying land. From rental income to multigenerational living, an ADU adds long-term value, flexibility and financial options.</p>",
+   "text": "<p>Accessory dwelling units are no longer a trend, they are how Bay Area homeowners add housing without buying land. From rental income to multigenerational living, an ADU adds long-term value, flexibility and financial options.</p>",
    "title2": {
     "html": "Earn Rental Income"
    },
-   "text2": "<p> A one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city — among the highest rents in the country. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\"></span></p>",
-   "text3": "<p>Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
-   "text4": "<p>Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
+   "text2": "<p> A one-bedroom ADU rents for roughly $2,100 to $4,200 a month depending on your city, among the highest rents in the country. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\"></span></p>",
+   "text3": "<p>Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
+   "text4": "<p>Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
    "title5": {
     "html": "Permit-Ready Construction"
    },
@@ -29,7 +29,7 @@
       "text": "<p>A permitted ADU adds finished square footage and a second income stream to one of the most valuable pieces of land in the country. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\"></span></p>"
      },
      "1": {
-      "text": "<p>Build a flexible space that adapts as your family changes — guest room now, rental later, or the reverse.</p>"
+      "text": "<p>Build a flexible space that adapts as your family changes: guest room now, rental later, or the reverse.</p>"
      }
     }
    }
@@ -37,14 +37,14 @@
   "cardsAndPhoto": {
    "eyebrow": "<p>Built With Everything You Need</p>",
    "title2": {
-    "html": "From Structure to Style — It's All Included"
+    "html": "From Structure to Style, It's All Included"
    },
    "text": "<p>Every IMKAT 1-Bedroom ADU is delivered as a complete, move-in-ready space, built with quality materials, energy-efficient systems and finishes that last.</p>",
    "items": {
     "$items": {
      "0": {
       "card": {
-       "description": "Foundation, framing, roofing, plumbing and electrical — handled by licensed California contractors, CSLB #1094866."
+       "description": "Foundation, framing, roofing, plumbing and electrical, handled by licensed California contractors, CSLB #1094866."
       }
      },
      "1": {
@@ -67,7 +67,7 @@
      "4": {
       "card": {
        "title": "Energy-Efficient Build",
-       "description": "Insulated walls, LED lighting, HVAC and solar-ready options — lower running costs, and full Title 24 compliance."
+       "description": "Insulated walls, LED lighting, HVAC and solar-ready options, lower running costs, and full Title 24 compliance."
       }
      },
      "5": {
@@ -79,7 +79,7 @@
    }
   },
   "paymentPlans": {
-   "text": "<p>Adding a one-bedroom ADU is one of the most effective ways to add value to a Bay Area property — and with flexible financing you can build now and pay over time. Whether it is for family, guests or rental income, we will help you find the right structure for your budget.</p>",
+   "text": "<p>Adding a one-bedroom ADU is one of the most effective ways to add value to a Bay Area property, and with flexible financing you can build now and pay over time. Whether it is for family, guests or rental income, we will help you find the right structure for your budget.</p>",
    "list": {
     "items": {
      "$items": {
@@ -97,7 +97,7 @@
    "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
   },
   "buildBanner": {
-   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.",
+   "text": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.",
    "list": {
     "items": {
      "$items": {
@@ -107,7 +107,7 @@
      }
     }
    },
-   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.</p>",
+   "text2": "<p>You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.</p>",
    "list2": {
     "items": {
      "$items": {

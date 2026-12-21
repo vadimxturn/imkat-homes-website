@@ -11,7 +11,7 @@
    },
    "rsvpNote": {
     "tag": "h3",
-    "html": "RSVP Now — Limited Spots Available!"
+    "html": "RSVP Now, Limited Spots Available!"
    },
    "expertsTitle": {
     "tag": "h3",
@@ -101,7 +101,7 @@
     "tag": "h2",
     "html": "The Benefits of an ADU"
    },
-   "text": "<p>Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space — all without moving.</p>",
+   "text": "<p>Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space, all without moving.</p>",
    "incomeTitle": {
     "tag": "h2",
     "html": "Earn Passive Income"
@@ -147,7 +147,7 @@
     "tag": "h2",
     "html": "Explore Our Interior Design Packages"
    },
-   "text": "<p>Choose from modern, classic, or premium finish packages — curated to make your ADU look stunning inside and out. Download our brochure to explore materials, color palettes, and design styles.</p>",
+   "text": "<p>Choose from modern, classic, or premium finish packages, curated to make your ADU look stunning inside and out. Download our brochure to explore materials, color palettes, and design styles.</p>",
    "button": {
     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjU2NTAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
     "icon": "<svg fill=\"none\" height=\"20\" viewbox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9.9963 5.76425L1.67743 3.41725C1.67207 3.41568 1.66663 3.41944 1.66663 3.42472V15.16L10.0412 17.512L18.3333 15.1463V3.46756C18.3333 3.46232 18.3386 3.40277 18.3333 3.40428L15.0145 4.34128M9.9963 5.76425L15.0016 2.63708C15.0071 2.63359 15.0145 2.63732 15.0145 2.64359V13.5916L10.5223 17.1328M9.9963 5.76425L10.0397 17.1328\" stroke=\"#0F0F0F\"></path></svg>",

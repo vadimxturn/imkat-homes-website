@@ -36,34 +36,27 @@ export default function LocalRules({ section, ctx: { city, t, href } }: SectionP
     <section className="imk-svc-sec imk-rules" aria-labelledby="city-law">
       <div className="imk-svc__inner">
         <div className="imk-rules__head">
-          <div>
+          <div className="imk-rules__intro">
             <p className="imk-eyebrow">{t(section.eyebrow)}</p>
             <h2 className="imk-svc__title" id="city-law">
               {t(section.title)}
             </h2>
             <p className="imk-svc__text">{t(section.text)}</p>
           </div>
-          <div className="imk-rules__help">
-            <strong>{section.help.title}</strong>
-            <span>{section.help.text}</span>
-            <a className="imk-svc__btn" href={href(section.help.link.href)}>
-              {section.help.link.label} <span aria-hidden="true">→</span>
-            </a>
-          </div>
+          {glance.length >= 2 && (
+            <ul className="imk-rules__glance" aria-label={`${city.name} ADU rules at a glance`}>
+              {glance.map((g) => (
+                <li key={g.label}>
+                  <strong>
+                    {g.value}
+                    <small>{g.unit}</small>
+                  </strong>
+                  <span>{g.label}</span>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
-        {glance.length >= 2 && (
-          <ul className="imk-rules__glance" aria-label={`${city.name} ADU rules at a glance`}>
-            {glance.map((g) => (
-              <li key={g.label}>
-                <strong>
-                  {g.value}
-                  <small>{g.unit}</small>
-                </strong>
-                <span>{g.label}</span>
-              </li>
-            ))}
-          </ul>
-        )}
         <div className="imk-rules__tabs" data-imk-tabs>
           <div className="imk-rules__nav" role="tablist" aria-label="Rule topics">
             {topics.map((topic, i) => (
@@ -84,6 +77,7 @@ export default function LocalRules({ section, ctx: { city, t, href } }: SectionP
               </button>
             ))}
           </div>
+          <div className="imk-rules__body">
           {topics.map((topic, i) => (
             <div
               role="tabpanel"
@@ -101,6 +95,16 @@ export default function LocalRules({ section, ctx: { city, t, href } }: SectionP
               </ul>
             </div>
           ))}
+            <div className="imk-rules__help">
+              <div>
+                <strong>{section.help.title}</strong>
+                <span>{section.help.text}</span>
+              </div>
+              <a className="imk-rules__help-btn" href={href(section.help.link.href)}>
+                {section.help.link.label} <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>

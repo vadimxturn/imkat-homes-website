@@ -102,7 +102,7 @@
     "tag": "h2",
     "html": "Your Backyard, Reimagined with a Pool House ADU"
    },
-   "text": "<p>A Pool House ADU (Accessory Dwelling Unit) is a detached living space built near your pool or backyard for relaxation and function. It can serve as a guest suite, home office, fitness studio, or entertainment area — all within steps of your main home. IMKAT Homes designs pool houses that combine modern style with practical value for Sacramento homeowners.</p>",
+   "text": "<p>A Pool House ADU (Accessory Dwelling Unit) is a detached living space built near your pool or backyard for relaxation and function. It can serve as a guest suite, home office, fitness studio, or entertainment area, all within steps of your main home. IMKAT Homes designs pool houses that combine modern style with practical value for Sacramento homeowners.</p>",
    "list": {
     "inline": false,
     "items": [
@@ -189,21 +189,21 @@
       "tag": "h3",
       "html": "Local Sacramento Specialists"
      },
-     "text": "<p>We know the local codes, neighborhoods, and building regulations — which means faster permits and fewer headaches.</p>"
+     "text": "<p>We know the local codes, neighborhoods, and building regulations, which means faster permits and fewer headaches.</p>"
     },
     {
      "title": {
       "tag": "h3",
       "html": "Design-to-Build Service"
      },
-     "text": "<p>Our in-house team manages the full process from 3D design to final inspection — ensuring a smooth, one-team experience.</p>"
+     "text": "<p>Our in-house team manages the full process from 3D design to final inspection, ensuring a smooth, one-team experience.</p>"
     }
    ],
    "title2": {
     "tag": "h3",
     "html": "Energy-Efficient Construction"
    },
-   "text3": "<p>Every IMKAT Pool House is designed with sustainability in mind — using eco-friendly materials and modern HVAC systems.</p>",
+   "text3": "<p>Every IMKAT Pool House is designed with sustainability in mind, using eco-friendly materials and modern HVAC systems.</p>",
    "photo": {
     "svg": "@icon/64f2a2cc"
    },
@@ -211,7 +211,7 @@
     "tag": "h3",
     "html": "Licensed &amp; Insured Experts"
    },
-   "text4": "<p>We’re fully licensed, bonded, and insured — giving homeowners complete peace of mind with every project.</p>",
+   "text4": "<p>We’re fully licensed, bonded, and insured, giving homeowners complete peace of mind with every project.</p>",
    "title4": {
     "tag": "h3",
     "html": "Transparent &amp; On-Time Delivery"

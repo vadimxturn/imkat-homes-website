@@ -4,17 +4,17 @@
  "sections": {
   "client/svcHero": {
    "head": {
-    "text": "Build an income-producing ADU on land you already own — in the market with the highest rents in the country and the most expensive land to buy."
+    "text": "Build an income-producing ADU on land you already own, in the market with the highest rents in the country and the most expensive land to buy."
    },
    "checks": [
-    "Build on land you already own — no second lot to buy",
+    "Build on land you already own, no second lot to buy",
     "End-to-end project management",
     "250+ ADUs designed and built",
     "Rental demand across every Bay Area submarket"
    ]
   },
   "photoPanel": {
-   "text": "<p>ADUs are one of California’s fastest-growing real estate investments, and the Bay Area is where the economics are sharpest — the highest rents in the country, on land that costs more to buy than anywhere else.</p>",
+   "text": "<p>ADUs are one of California’s fastest-growing real estate investments, and the Bay Area is where the economics are sharpest, the highest rents in the country, on land that costs more to buy than anywhere else.</p>",
    "list": {
     "items": {
      "$items": {
@@ -33,7 +33,7 @@
    "items": {
     "$items": {
      "0": {
-      "text": "<p>We look at your property, your goals and the realistic return — including your city’s permit, which vary widely across the Bay Area.</p>"
+      "text": "<p>We look at your property, your goals and the realistic return, including your city’s permit, which vary widely across the Bay Area.</p>"
      },
      "1": {
       "text": "<p>Our in-house team designs a rental-ready ADU and handles your city’s approvals.</p>"
@@ -43,7 +43,7 @@
    "items2": {
     "$items": {
      "0": {
-      "text": "<p>We manage every phase — foundation, framing, utilities, finishes — with licensed crews and a single project manager.</p>"
+      "text": "<p>We manage every phase: foundation, framing, utilities, finishes, with licensed crews and a single project manager.</p>"
      },
      "1": {
       "text": "<p>Once the ADU passes final inspection, you start collecting rent and building equity.</p>"
@@ -53,7 +53,7 @@
    "items3": {
     "$items": {
      "0": {
-      "text": "<p>We manage every phase — foundation, framing, utilities, finishes — with licensed crews and a single project manager.</p>"
+      "text": "<p>We manage every phase: foundation, framing, utilities, finishes, with licensed crews and a single project manager.</p>"
      },
      "1": {
       "text": "<p>Once the ADU passes final inspection, you start collecting rent and building equity.</p>"
@@ -82,7 +82,7 @@
   "client/svcCta": {
    "head": {
     "title": "Build Rental Income on Land You Already Own",
-    "text": "Your Bay Area property has untapped potential. Tell us the address and we will model it — what you can build, what it costs including city fees, what it should rent for, and what the return actually looks like."
+    "text": "Your Bay Area property has untapped potential. Tell us the address and we will model it: what you can build, what it costs including city fees, what it should rent for, and what the return actually looks like."
    },
    "checks": [
     "Rental income from land you already own",
@@ -118,7 +118,7 @@
    "items": [
     {
      "question": "What rent can I realistically charge in the Bay Area?",
-     "answerHtml": "<p>Rates vary by city, size and finish. Typical Bay Area ranges:</p><ul><li><strong>Studio or 1 bed, 1 bath (400–600 sq. ft.)</strong> — $2,100–$4,200 depending on city. Oakland sits near the bottom, San Francisco at the top, San Jose in between.</li><li><strong>2 bed, 1–2 bath (600–900 sq. ft.)</strong> — $2,600–$6,000, with two-bath units at the upper end of each market.</li><li><strong>3 bed, 2 bath (1,000–1,200 sq. ft.)</strong> — above the two-bedroom range in every submarket.</li></ul><p>Actual rent depends on location, parking, privacy, finishes and local demand. Well-designed ADUs with modern finishes rent at the higher end.</p>"
+     "answerHtml": "<p>Rates vary by city, size and finish. Typical Bay Area ranges:</p><ul><li><strong>Studio or 1 bed, 1 bath (400–600 sq. ft.)</strong>$2,100–$4,200 depending on city. Oakland sits near the bottom, San Francisco at the top, San Jose in between.</li><li><strong>2 bed, 1–2 bath (600–900 sq. ft.)</strong>$2,600–$6,000, with two-bath units at the upper end of each market.</li><li><strong>3 bed, 2 bath (1,000–1,200 sq. ft.)</strong>above the two-bedroom range in every submarket.</li></ul><p>Actual rent depends on location, parking, privacy, finishes and local demand. Well-designed ADUs with modern finishes rent at the higher end.</p>"
     },
     {
      "question": "What does cash flow look like after mortgage, taxes, insurance, and maintenance?",

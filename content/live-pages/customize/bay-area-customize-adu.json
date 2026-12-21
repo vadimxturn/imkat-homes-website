@@ -8,10 +8,10 @@
    }
   },
   "chooseModel": {
-   "text": "<p>Browse our ADU floor plans and pick the layout that fits your lot, your lifestyle and your budget. Every model is fully customizable — interiors, exteriors and layout options are all available inside the customizer.</p>"
+   "text": "<p>Browse our ADU floor plans and pick the layout that fits your lot, your lifestyle and your budget. Every model is fully customizable, interiors, exteriors and layout options are all available inside the customizer.</p>"
   },
   "fourSteps": {
-   "text": "<p>The customizer lets you visualize your ADU, compare layouts and explore finishes — all before the pre-construction process begins.</p>",
+   "text": "<p>The customizer lets you visualize your ADU, compare layouts and explore finishes, all before the pre-construction process begins.</p>",
    "items": {
     "$items": {
      "0": {
@@ -24,7 +24,7 @@
    "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
   },
   "buildBanner": {
-   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.",
+   "text": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.",
    "list": {
     "items": {
      "$items": {
@@ -34,7 +34,7 @@
      }
     }
    },
-   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.</p>",
+   "text2": "<p>You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Bay Area homeowners.</p>",
    "list2": {
     "items": {
      "$items": {
@@ -80,7 +80,7 @@
     },
     {
      "question": "Can I sell an ADU separately from my home?",
-     "answerHtml": "<p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
+     "answerHtml": "<p>Generally, <strong>no</strong>ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
     },
     {
      "question": "How do ADUs impact property taxes?",
@@ -92,7 +92,7 @@
     },
     {
      "question": "Is the customizer price the final price?",
-     "answerHtml": "<p>No. It gives you a realistic starting figure based on your model and selections. Your written estimate accounts for your actual lot — site conditions, utility runs, grading — plus your city’s permit and impact fees, which we itemize separately.</p>"
+     "answerHtml": "<p>No. It gives you a realistic starting figure based on your model and selections. Your written estimate accounts for your actual lot: site conditions, utility runs, grading, plus your city’s permit and impact fees, which we itemize separately.</p>"
     },
     {
      "question": "Can I customize any model?",

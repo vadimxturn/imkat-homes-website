@@ -127,7 +127,7 @@
    "projects": {
     "initial": "3",
     "title": "Our ADU Projects",
-    "description": "Our ADU construction California service footprint covers two core regions and 70+ cities — the Greater Sacramento Area and the San Francisco Bay Area.",
+    "description": "Our ADU construction California service footprint covers two core regions and 70+ cities, the Greater Sacramento Area and the San Francisco Bay Area.",
     "viewAll": {
      "href": "/adu-projects/",
      "label": "View All Projects"
@@ -168,7 +168,7 @@
     "tag": "h2",
     "html": "How Our ADU Process Works"
    },
-   "text2": "<p>Our step-by-step ADU process keeps your project moving without unnecessary delays. We start with a thorough site evaluation, then finalize your custom blueprint design and submit it for approval. From there, our crews build with real attention to detail. Local building codes can be genuinely tricky to navigate on your own — every project has to follow specific rules on setbacks, maximum height, and utility tie-ins. Our team draws up the architectural plans and secures every required city permit directly, so your finished unit is fully compliant from day one.</p>"
+   "text2": "<p>Our step-by-step ADU process keeps your project moving without unnecessary delays. We start with a thorough site evaluation, then finalize your custom blueprint design and submit it for approval. From there, our crews build with real attention to detail. Local building codes can be genuinely tricky to navigate on your own: every project has to follow specific rules on setbacks, maximum height, and utility tie-ins. Our team draws up the architectural plans and secures every required city permit directly, so your finished unit is fully compliant from day one.</p>"
   },
   "reasons": {
    "text1": "why choose us",

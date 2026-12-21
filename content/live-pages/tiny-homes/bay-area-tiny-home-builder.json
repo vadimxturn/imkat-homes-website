@@ -25,7 +25,7 @@
    }
   },
   "photoPanel": {
-   "text": "<p>Tiny homes are compact houses that give you everything you need — bedroom, bathroom, kitchen, living space and privacy — in a well-planned layout. They are the right answer when you want more room without the cost or disruption of a major addition to your existing house.</p>",
+   "text": "<p>Tiny homes are compact houses that give you everything you need: bedroom, bathroom, kitchen, living space and privacy, in a well-planned layout. They are the right answer when you want more room without the cost or disruption of a major addition to your existing house.</p>",
    "list": {
     "items": {
      "$items": {
@@ -33,7 +33,7 @@
        "html": "460 to 1,185 sq. ft. of well-designed living space"
       },
       "1": {
-       "html": "Built like a real home — plumbing, HVAC, insulation and full code compliance"
+       "html": "Built like a real home: plumbing, HVAC, insulation and full code compliance"
       },
       "2": {
        "html": "Ideal for family members, guests or your own use"
@@ -53,18 +53,18 @@
   },
   "client/steps": {
    "head": {
-    "text": "Building a tiny home should not feel confusing. Our team handles every step — design, engineering, permits and construction — so you always know what is happening and what comes next."
+    "text": "Building a tiny home should not feel confusing. Our team handles every step: design, engineering, permits and construction, so you always know what is happening and what comes next."
    },
    "cards": {
     "$items": {
      "0": {
-      "text": "We walk your property, discuss your goals, and confirm which layouts will work on your lot — setbacks, access, slope and where your utilities run."
+      "text": "We walk your property, discuss your goals, and confirm which layouts will work on your lot: setbacks, access, slope and where your utilities run."
      },
      "1": {
       "text": "We draw your floor plan and elevations, you review them, and we adjust until the layout works the way you want it to."
      },
      "2": {
-      "text": "Structural calculations, foundation and framing plans, and Title 24 energy documentation — everything your city needs to approve the build."
+      "text": "Structural calculations, foundation and framing plans, and Title 24 energy documentation, everything your city needs to approve the build."
      },
      "3": {
       "text": "We submit to your city, respond to every plan check comment, and manage resubmittals through to an issued permit."
@@ -91,7 +91,7 @@
      "0": {
       "card": {
        "title": "California Builders, Bay Area Specialists",
-       "description": "We build to California code and know how Bay Area cities differ — each one runs its own ADU ordinance, fee schedule and plan check process."
+       "description": "We build to California code and know how Bay Area cities differ, each one runs its own ADU ordinance, fee schedule and plan check process."
       }
      },
      "1": {
@@ -106,12 +106,12 @@
      },
      "3": {
       "card": {
-       "description": "Our in-house team produces all drawings, engineering and Title 24 reports, so your submission goes in complete — which is what keeps correction cycles down."
+       "description": "Our in-house team produces all drawings, engineering and Title 24 reports, so your submission goes in complete, which is what keeps correction cycles down."
       }
      },
      "4": {
       "card": {
-       "description": "Fully licensed, bonded and insured — CSLB #1094866 — with years of hands-on construction experience."
+       "description": "Fully licensed, bonded and insured, CSLB #1094866, with years of hands-on construction experience."
       }
      },
      "5": {
@@ -704,7 +704,7 @@
    }
   },
   "buildBanner": {
-   "text": "<p>You have explored the options — now let’s bring your plans to life. IMKAT Homes designs and builds beautiful, code-approved tiny homes for Bay Area families.</p>",
+   "text": "<p>You have explored the options, now let’s bring your plans to life. IMKAT Homes designs and builds beautiful, code-approved tiny homes for Bay Area families.</p>",
    "list": {
     "items": {
      "$items": {

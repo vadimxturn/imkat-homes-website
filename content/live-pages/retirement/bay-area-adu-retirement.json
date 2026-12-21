@@ -49,7 +49,7 @@
   },
   "client/modelRow": {
    "head": {
-    "text": "Thoughtfully designed ADUs built for comfort, safety and ease — each one shaped around your lifestyle and your future needs.",
+    "text": "Thoughtfully designed ADUs built for comfort, safety and ease, each one shaped around your lifestyle and your future needs.",
     "link": {
      "href": "/bay-area/adu-models/"
     }
@@ -57,7 +57,7 @@
   },
   "client/stats": {
    "head": {
-    "text": "An ADU is not just more affordable than a care facility — it builds long-term value, lowers your monthly costs, and lets you live on your own terms."
+    "text": "An ADU is not just more affordable than a care facility: it builds long-term value, lowers your monthly costs, and lets you live on your own terms."
    },
    "stats": {
     "$items": {
@@ -108,7 +108,7 @@
   },
   "client/split-2": {
    "head": {
-    "text": "Building an ADU for retirement should not feel out of reach. Through our lending partners you can access ADU loans and home-equity financing based on what your home will be worth once the ADU is finished — flexible payment plans, quick approvals and guidance from start to finish."
+    "text": "Building an ADU for retirement should not feel out of reach. Through our lending partners you can access ADU loans and home-equity financing based on what your home will be worth once the ADU is finished, flexible payment plans, quick approvals and guidance from start to finish."
    },
    "cta": {
     "href": "/bay-area/adu-finance/"
@@ -224,11 +224,11 @@
     },
     {
      "question": "Is an ADU cheaper than assisted living or adu-retirement communities?",
-     "answerHtml": "<p>Over time, usually. Assisted living in the Bay Area runs roughly $6,000 to $8,000 a month, every month, with no ownership at the end of it. An ADU is a one-time investment, or a financed monthly payment, on property you already own — and the unit keeps its value. It is the difference between renting and owning: instead of paying monthly fees with no return, you are building equity in your own property.</p>"
+     "answerHtml": "<p>Over time, usually. Assisted living in the Bay Area runs roughly $6,000 to $8,000 a month, every month, with no ownership at the end of it. An ADU is a one-time investment, or a financed monthly payment, on property you already own, and the unit keeps its value. It is the difference between renting and owning: instead of paying monthly fees with no return, you are building equity in your own property.</p>"
     },
     {
      "question": "Do you provide assisted living services?",
-     "answerHtml": "<p>No. IMKAT designs and builds the ADU. We have partnered with Right at Home so you can access professional in-home care — personal care, medical support or daily assistance — while living independently in your ADU. Care services are provided by Right at Home as an independent provider; IMKAT does not provide medical or personal care services.</p>"
+     "answerHtml": "<p>No. IMKAT designs and builds the ADU. We have partnered with Right at Home so you can access professional in-home care, personal care, medical support or daily assistance, while living independently in your ADU. Care services are provided by Right at Home as an independent provider; IMKAT does not provide medical or personal care services.</p>"
     },
     {
      "question": "Can my parents live in an ADU on my property?",

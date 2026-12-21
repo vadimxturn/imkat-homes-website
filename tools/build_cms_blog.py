@@ -1,8 +1,8 @@
 """Prepare the blog for the CMS.
 
-1. content/cms/post-template-<site>.json — the site's Elementor blog template with markers where the
+1. content/cms/post-template-<site>.json: the site's Elementor blog template with markers where the
    CMS fills in a post (badge, date, title, featured image, body, related posts).
-2. content/cms/import-<site>.json — every captured WordPress post split into CMS fields
+2. content/cms/import-<site>.json, every captured WordPress post split into CMS fields
    (sections of text / image / custom-HTML blocks) for the one-time import.
 
 usage: build_cms_blog.py REPO

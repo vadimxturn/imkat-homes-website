@@ -132,7 +132,7 @@
     "tag": "h2",
     "html": "Find the Perfect 2-Bedroom ADU for Your Property"
    },
-   "text": "<p>Browse our fully permitted 2-bedroom ADU models — designed for families, rentals, and multigenerational living. Each model blends comfort, space efficiency, and modern craftsmanship to fit your property and lifestyle.</p>",
+   "text": "<p>Browse our fully permitted 2-bedroom ADU models: designed for families, rentals, and multigenerational living. Each model blends comfort, space efficiency, and modern craftsmanship to fit your property and lifestyle.</p>",
    "models": {
     "category": "2-bedroom-adu-model",
     "bathrooms": [
@@ -294,7 +294,7 @@
     "tag": "h2",
     "html": "The Smartest Way to Add<br/>Value to Your Property"
    },
-   "text": "<p>A two-Bedroom ADU is more than extra space — it’s a flexible investment that increases property value, builds new income opportunities, and adapts to your family’s changing lifestyle.</p>",
+   "text": "<p>A two-Bedroom ADU is more than extra space: it’s a flexible investment that increases property value, builds new income opportunities, and adapts to your family’s changing lifestyle.</p>",
    "title2": {
     "tag": "h2",
     "html": "Earn Passive Income"
@@ -304,7 +304,7 @@
     "tag": "h2",
     "html": "Expand<br/>Living Space"
    },
-   "text3": "<p>Add space for guests, in-laws, or a private home office — designed for comfort and privacy.</p>",
+   "text3": "<p>Add space for guests, in-laws, or a private home office, designed for comfort and privacy.</p>",
    "photo": {
     "photo": {
      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062102/image-5-6.png",
@@ -320,7 +320,7 @@
     "tag": "h2",
     "html": "Expand Living Space"
    },
-   "text4": "<p>Add space for guests, in-laws, or a private home office — designed for comfort and privacy.</p>",
+   "text4": "<p>Add space for guests, in-laws, or a private home office, designed for comfort and privacy.</p>",
    "photo2": {
     "photo": {
      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062103/image-5-5.png",
@@ -355,7 +355,7 @@
    ]
   },
   "cardsAndPhoto": {
-   "eyebrow": "<p>BUILT WITH EVERYTHING YOU NEED — ZERO STRESS</p>",
+   "eyebrow": "<p>BUILT WITH EVERYTHING YOU NEED, ZERO STRESS</p>",
    "title": {
     "tag": "h2",
     "html": "From Structure to Style Everything’s Included"
@@ -364,14 +364,14 @@
     "tag": "h2",
     "html": "From Structure to Style Everything’s Included"
    },
-   "text": "<p>Every IMKAT 2-Bedroom ADU comes as a complete, move-in-ready space — built with premium materials, efficient systems, and finishes that combine comfort, style, and long-term durability.</p>",
+   "text": "<p>Every IMKAT 2-Bedroom ADU comes as a complete, move-in-ready space: built with premium materials, efficient systems, and finishes that combine comfort, style, and long-term durability.</p>",
    "items": [
     {
      "card": {
       "icon": "@icon/72603276",
       "titleTag": "h3",
       "title": "Full ADU Construction Package",
-      "description": "Foundation, framing, roofing, plumbing, and electrical — handled by licensed California contractors for strength and longevity."
+      "description": "Foundation, framing, roofing, plumbing, and electrical, handled by licensed California contractors for strength and longevity."
      }
     },
     {
@@ -379,7 +379,7 @@
       "icon": "@icon/aa9e5253",
       "titleTag": "h3",
       "title": "Move-In-Ready Interiors",
-      "description": "High-end flooring, lighting, trim, and paint included — so your ADU is ready for immediate living or rental use."
+      "description": "High-end flooring, lighting, trim, and paint included, so your ADU is ready for immediate living or rental use."
      }
     },
     {
@@ -411,7 +411,7 @@
       "icon": "@icon/9358cd8a",
       "titleTag": "h3",
       "title": "Permits, Site Work &amp; Warranty",
-      "description": "We manage grading, permits, and utility connections — backed by full workmanship and structural warranty coverage."
+      "description": "We manage grading, permits, and utility connections, backed by full workmanship and structural warranty coverage."
      }
     }
    ],
@@ -435,7 +435,7 @@
     "tag": "h2",
     "html": "Flexible Financing for Your 2-Bedroom ADU"
    },
-   "text": "<p>Building your dream 2-bedroom ADU is easier than ever with IMKAT’s simple and affordable payment plans. Whether you’re expanding your family space, creating a rental unit, or planning a guest suite, our financing options help you start now and pay later — without compromising quality.</p>",
+   "text": "<p>Building your dream 2-bedroom ADU is easier than ever with IMKAT’s simple and affordable payment plans. Whether you’re expanding your family space, creating a rental unit, or planning a guest suite, our financing options help you start now and pay later, without compromising quality.</p>",
    "list": {
     "inline": false,
     "items": [
@@ -445,7 +445,7 @@
      },
      {
       "icon": "@icon/ad796665",
-      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start Now, Pay Later:</span> Build today with little to no upfront cost — enjoy flexible monthly installments."
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start Now, Pay Later:</span> Build today with little to no upfront cost, enjoy flexible monthly installments."
      },
      {
       "icon": "@icon/563b4244",
@@ -474,7 +474,7 @@
     "tag": "h2",
     "html": "Let’s Build Your Dream ADU Together"
    },
-   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "text": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
    "list": {
     "inline": false,
     "items": [
@@ -501,7 +501,7 @@
     "tag": "h2",
     "html": "Let’s Build Your Dream ADU Together"
    },
-   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "text2": "<p>You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
    "list2": {
     "inline": false,
     "items": [
@@ -782,7 +782,7 @@
     "tag": "h3",
     "html": "Maximum size, maximum complexity"
    },
-   "text7": "<p>A three-bedroom ADU gives you maximum square footage with maximum complexity — higher costs, longer permitting, and a larger lot footprint than most standard California yards can comfortably absorb.</p>",
+   "text7": "<p>A three-bedroom ADU gives you maximum square footage with maximum complexity: higher costs, longer permitting, and a larger lot footprint than most standard California yards can comfortably absorb.</p>",
    "text8": "<p>$2,800–$4,000</p>",
    "photo4": {
     "svg": "@icon/bcd1760f"
@@ -988,7 +988,7 @@
     },
     {
      "question": "Can I sell an ADU separately from my home?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-1e57653 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1e57653\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+     "answerHtml": "<div class=\"elementor-element elementor-element-1e57653 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1e57653\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
     },
     {
      "question": "How do ADUs impact property taxes?",
