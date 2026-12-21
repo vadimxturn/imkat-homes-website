@@ -16,10 +16,10 @@
  ],
  "sections": {
   "centeredHero": {
-   "eyebrow": "<p>statewide since 2017</p>",
+   "eyebrow": "<p>building ADUs since 2017</p>",
    "title": {
     "tag": "h1",
-    "html": "ADU Builder Serving Northern California"
+    "html": "ADU Builders Serving 90+ Cities"
    },
    "text": "<p>We IMKAT is one of the leading <b>california adu builders</b>, with <b>250+ ADUs built</b> from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof — one team, one contract, one accountable timeline.</p>",
    "text2": "<p>We design and build high-quality ADUs in <span class=\"city-title\">San Jose</span> with a streamlined, end-to-end process that covers plans, permits, engineering, and construction.</p>",
@@ -69,10 +69,10 @@
      }
     ]
    },
-   "text3": "<p>statewide since 2017</p>",
+   "text3": "<p>building ADUs since 2017</p>",
    "title2": {
     "tag": "h2",
-    "html": "ADU Builders Across California"
+    "html": "Local ADU Builders Near You"
    },
    "text4": "<p>We IMKAT is one of the leading <b>california adu builders</b>, with <b>250+ ADUs built</b> from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof — one team, one contract, one accountable timeline.</p>",
    "list3": {
@@ -118,7 +118,7 @@
    "head": {
     "id": "imk-cov-title",
     "eyebrow": "Our offices",
-    "title": "Where We Build ADUs Across California and Nevada",
+    "title": "Five Local Offices, One Team",
     "text": "We design and build ADUs from five local offices: Sacramento, Pleasanton, Walnut Creek, San Jose and Reno. Each one covers the cities around it, so your project is run by a team that knows your city's rules."
    },
    "label": "Map of IMKAT Homes offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno, and the cities each one serves",
@@ -187,7 +187,7 @@
   "client/cityAreas": {
    "head": {
     "eyebrow": "Find your city",
-    "title": "Find Your City and Start Building",
+    "title": "Find Your City and See What You Can Build",
     "text": "Looking for adu builders near you? Click your city to learn more — each page covers local permit timelines, lot rules, and recent projects. If you searched adu builder near me, adu contractors near me, or adu contractor near me, chances are we’re already building nearby."
    },
    "suffix": "-cities",
@@ -564,7 +564,7 @@
    "eyebrow": "<p>Why imkat</p>",
    "title": {
     "tag": "h2",
-    "html": "Why California Homeowners Build With IMKAT"
+    "html": "Why Homeowners Build With IMKAT"
    },
    "text": "<p>We’re <b>custom adu builders</b> — licensed (CSLB #1094866), rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We’re also <b>affordable adu builders</b>: no vague allowances, no surprise change orders.</p>",
    "items": [
@@ -598,7 +598,7 @@
       "tag": "h3",
       "html": "4.9 on Google"
      },
-     "text": "<p>100+ verified reviews from California homeowners we’ve built with.</p>"
+     "text": "<p>100+ verified reviews from homeowners we’ve built with.</p>"
     },
     {
      "photo": {
@@ -684,9 +684,9 @@
    "eyebrow": "<p>Free Feasibility Review</p>",
    "title": {
     "tag": "h2",
-    "html": "Get Your Free ADU Estimate Today"
+    "html": "Get a Free Estimate for Your Property"
    },
-   "text": "<p>Free, no-obligation quote — usually back to you within 24 hours. As the <b>adu company near me</b> California homeowners trust, we’ll price your project honestly and clearly, before you ever sign a thing.</p>",
+   "text": "<p>Free, no-obligation quote — usually back to you within 24 hours. As the <b>adu company near me</b> homeowners trust, we’ll price your project honestly and clearly, before you ever sign a thing.</p>",
    "button": {
     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
     "label": "Get a Free Estimate"

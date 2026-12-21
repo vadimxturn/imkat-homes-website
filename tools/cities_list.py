@@ -53,7 +53,7 @@ if cov is not None and not cov.select_one(".imk-cov__offices"):
     m["data-offices"] = _json.dumps([{k: o[k] for k in ("name", "lat", "lng", "addr", "url")} for o in OFFICES], separators=(",", ":"))
     card = cov.select_one(".imk-cov__card")
     card.select_one(".imk-eyebrow").string = "Our offices"
-    card.select_one(".imk-cov__title").string = "Where We Build ADUs Across California and Nevada"
+    card.select_one(".imk-cov__title").string = "Five Local Offices, One Team"
     t = card.select_one(".imk-cov__text"); t.clear()
     t.append("We design and build ADUs from five local offices: Sacramento, Pleasanton, Walnut Creek, San Jose and Reno. "
              "Each one covers the cities around it, so your project is run by a team that knows your city's rules.")
