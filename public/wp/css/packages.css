@@ -1,0 +1,17 @@
+/* Interior design package pages; everything else comes from the shared .imk-svc system in custom.css */
+.imk-pk-title { margin-bottom: 32px; }
+.imk-svc .imk-svc-hero__media .imk-pk-hero { aspect-ratio: 4 / 3; }
+.imk-pk-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 20px; }
+.imk-pk-item__photos { display: flex; gap: 8px; margin-bottom: 16px; }
+.imk-svc .imk-pk-item .imk-pk-item__photos img { display: block; flex: 1 1 0; min-width: 0; height: 220px; object-fit: cover; border-radius: 20px; }
+.imk-pk-item h3 { margin: 0 0 4px; color: #0F0F0F; font-family: Montserrat, sans-serif; font-size: 18px; font-weight: 600; }
+.imk-pk-item p { margin: 0; color: #555; font-size: 15px; line-height: 1.6; }
+.imk-pk-item a { display: block; color: inherit; text-decoration: none; }
+.imk-pk-item a:focus-visible { outline: 2px solid #0F0F0F; outline-offset: 4px; border-radius: 20px; }
+@media (max-width: 900px) { .imk-pk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .imk-pk-grid { gap: 24px 12px; }
+  .imk-svc .imk-pk-item .imk-pk-item__photos img { height: 140px; border-radius: 16px; }
+  .imk-pk-item h3 { font-size: 16px; }
+  .imk-pk-item p { font-size: 14px; }
+}

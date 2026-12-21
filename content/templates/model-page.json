@@ -1,5 +1,5 @@
 {
- "_about": "Sections of the model plan pages (/models/…/ and /reno/models/…/), in order, per site. The designer and closing blocks link to each plan in the 3D tool. Text may use {quote} (the estimate popup). Questions: content/faq/. Rendered by components/templates/ModelTemplate.tsx.",
+ "_about": "Sections of the model plan pages (/models/…/ and /reno/models/…/), in order, per site. The designer and closing blocks link to each plan in the 3D tool. Text may use {quote} (the estimate popup). Questions: content/faq/. Rendered by components/templates/ModelTemplate.tsx. modelBuy and the questions' \"own\" head draw only on the client's pages (content/client-design.json).",
  "main": {
   "sections": [
    {
@@ -17,6 +17,28 @@
    },
    {
     "type": "modelStyles"
+   },
+   {
+    "type": "modelBuy",
+    "cost": {
+     "eyebrow": "Cost",
+     "title": "What {name} costs to build"
+    },
+    "compare": {
+     "eyebrow": "Compare",
+     "title": "{name} next to the closest plans",
+     "text": "A little more space, or a little less? See what changes.",
+     "duplexText": "Two separate homes in one building, next to our largest single homes.",
+     "columns": {
+      "plan": "Plan",
+      "size": "Size",
+      "rooms": "Rooms",
+      "cost": "Typical cost",
+      "fees": "City fees"
+     },
+     "current": "This plan",
+     "note": "*Sacramento County, from our cost calculator. It is a starting point, not a quote."
+    }
    },
    {
     "type": "modelDesigner",
@@ -111,7 +133,20 @@
    },
    {
     "type": "modelFaq",
-    "questions": "common"
+    "questions": "common",
+    "own": {
+     "eyebrow": "FAQ",
+     "title": "Questions about {name}",
+     "text": "Cost, fees, permits and changes for this {label} plan, and answers about ADUs in general.",
+     "help": {
+      "title": "Didn’t find your answer?",
+      "text": "Our team is happy to walk you through it.",
+      "link": {
+       "label": "Talk to an ADU Expert",
+       "href": "/contact-us/"
+      }
+     }
+    }
    }
   ]
  },

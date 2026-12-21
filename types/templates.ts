@@ -254,12 +254,27 @@ export interface RelatedProjectsSection {
   text: TemplateText;
 }
 
+/** The client's design (main site): "A home like this on your lot": cost of a new one this size, the closest plan, fees, local rules */
+export interface BuildLikeSection {
+  type: 'buildLike';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  quote: Link;
+  /** Second button when no plan is close: the plans list */
+  plans: Link;
+  /** "See {plan}" */
+  planLink: TemplateText;
+  note: TemplateText;
+}
+
 export interface ProjectFaqSection {
   type: 'projectFaq';
   /** The set of questions (content/faq/) */
   questions: FaqName;
   /** Reno pages not copied again from live: the head in the site's own questions design */
   head?: FaqHead;
+  /** The client's design (main site): the project's own questions first, under this head, then the common ones */
+  own?: FaqHead;
 }
 
 export type ProjectSection =
@@ -267,6 +282,7 @@ export type ProjectSection =
   | ProjectPhotosSection
   | ProjectOverviewSection
   | ProjectHighlightsSection
+  | BuildLikeSection
   | ProjectReviewsSection
   | ProjectCtaSection
   | RelatedProjectsSection
@@ -325,6 +341,21 @@ export interface ModelCtaSection {
   consult: Link;
 }
 
+/** The client's design (main site): what the plan costs to build, and how it compares with the closest plans */
+export interface ModelBuySection {
+  type: 'modelBuy';
+  cost: { eyebrow: TemplateText; title: TemplateText };
+  compare: {
+    eyebrow: TemplateText;
+    title: TemplateText;
+    text: TemplateText;
+    duplexText: TemplateText;
+    columns: { plan: string; size: string; rooms: string; cost: string; fees: string };
+    current: TemplateText;
+    note: TemplateText;
+  };
+}
+
 export interface ModelRelatedSection {
   type: 'modelRelated';
 }
@@ -335,9 +366,11 @@ export interface ModelFaqSection {
   questions: FaqName;
   /** Reno pages not copied again from live: the head in the site's own questions design */
   head?: FaqHead;
+  /** The client's design (main site): the plan's own questions first, under this head, then the common ones */
+  own?: FaqHead;
 }
 
-export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelDesignerSection | ModelResourcesSection | ModelReviewsSection | ModelCtaSection | ModelRelatedSection | ModelFaqSection;
+export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelDesignerSection | ModelResourcesSection | ModelReviewsSection | ModelCtaSection | ModelBuySection | ModelRelatedSection | ModelFaqSection;
 export type ModelSectionType = ModelSection['type'];
 
 // ---- city ad landing pages (content/templates/landing-page.json)

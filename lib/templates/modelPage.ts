@@ -12,6 +12,7 @@ const REQUIRED: Record<ModelSectionType, string[]> = {
   modelResources: ['eyebrow', 'title', 'text'],
   modelReviews: [],
   modelCta: ['title', 'build', 'consult.label', 'consult.href'],
+  modelBuy: ['cost.title', 'compare.title'],
   modelRelated: [],
   modelFaq: ['questions'],
 };

@@ -131,16 +131,20 @@ def main():
         sys.exit(__doc__)
     paths = Path(args[1]).read_text().split() if args[0] == '--list' else args
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
+    copied = 0
     for p in paths:
         try:
             out, source = recapture(p)
             print(p, '->', out)
+            copied += 1
             index[p] = {'captured': datetime.date.today().isoformat(), 'from': LIVE + source, 'file': str(out)}
             INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=1) + '\n')
         except ValueError as e:
             print('SKIPPED', e)
     INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=1) + '\n')
-    subprocess.run([sys.executable, str(ROOT / 'tools/fix_adu_count.py'), str(ROOT)], check=True)
+    # the count fix is for the pages just copied: nothing copied, nothing to fix
+    if copied:
+        subprocess.run([sys.executable, str(ROOT / 'tools/fix_adu_count.py'), str(ROOT)], check=True)
 
 
 if __name__ == '__main__':

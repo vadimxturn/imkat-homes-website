@@ -71,7 +71,7 @@ patterns = [
 total, files = 0, 0
 for pat in patterns:
     for fp in glob.glob(os.path.join(REPO, pat), recursive=True):
-        rel = os.path.relpath(fp, REPO)
+        rel = os.path.relpath(fp, REPO).replace(os.sep, '/')  # SKIP uses '/', Windows gives '\\'
         if not os.path.isfile(fp) or rel in SKIP or rel.startswith(SKIP_PREFIX):
             continue
         raw = open(fp, encoding="utf-8", errors="surrogateescape").read()
