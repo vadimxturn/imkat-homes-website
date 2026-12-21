@@ -41,7 +41,7 @@ relabelled "live copy, not shown": its files no longer reach the site.
 
 - Load: `npm run import:all -- client-cities` (after the deploy has run migration `20261221_060445_client_city_pages`).
 - Checks: `npm run roundtrip:all` (258 cities written back unchanged, an edit changes one line) and
-  `npx payload run scripts/check-all.ts` (all 258 read back from the database unchanged).
+  `npm run check:all` (all 258 read back from the database unchanged).
 - Tested locally on 2026-12-21: published edits on a main, an office and a Reno city changed only the edited lines and
   showed on the pages; an author's publish was refused (403).
 
