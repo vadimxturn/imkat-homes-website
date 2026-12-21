@@ -29,7 +29,7 @@ const sizeOf = (el: string) => el.match(/\belementor-size-(\w+)/)?.[1] ?? '';
 function fieldOf(group: string, where: string): FormField | 'submit' {
   const cls = classesOf(group);
   if (cls.includes('elementor-field-type-submit')) return 'submit';
-  const input = group.match(/<(?:input|textarea)\b[^>]*>/)?.[0] ?? '';
+  const input = group.match(/<(?:input|textarea|select)\b[^>]*>/)?.[0] ?? '';
   const name = attr(input, 'name')?.match(/^form_fields\[(.+)\]$/)?.[1];
   if (cls.length === 1 && cls[0] === 'elementor-field-type-text') return { type: 'honeypot', key: name ?? '' };
   const type = cls.find((c) => c.startsWith('elementor-field-type-'))?.slice('elementor-field-type-'.length);
@@ -83,6 +83,13 @@ function fieldOf(group: string, where: string): FormField | 'submit' {
           value: decode(attr(inp!, 'value') ?? ''),
         })),
       };
+    case 'select':
+      return {
+        ...base,
+        type,
+        ...label,
+        options: [...group.matchAll(/<option\b([^>]*)>([\s\S]*?)<\/option>/g)].map(([, at, text]) => ({ label: plain(text!), value: decode(attr(`<option${at}>`, 'value') ?? '') })),
+      };
     case 'acceptance':
       return { ...base, type, text: group.match(/<label for="[^"]*">([\s\S]*?)<\/label>/)?.[1] ?? '' };
     case 'upload':
@@ -129,7 +136,7 @@ export function readForm(formEl: string, where: string): Form {
     ...(domId !== undefined && { domId: decode(domId) }),
     name: decode(attr(formEl, 'name') ?? ''),
     sends,
-    fieldSize: sizeOf(wrapper.match(/<(?:input|textarea)\b[^>]*elementor-size-\w+[^>]*>/)?.[0] ?? ''),
+    fieldSize: sizeOf(wrapper.match(/<(?:input|textarea|select)\b[^>]*elementor-size-\w+[^>]*>/)?.[0] ?? ''),
     fields,
     submit,
   };

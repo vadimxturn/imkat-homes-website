@@ -15,7 +15,6 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| P1 | F5c: the last 28 pages as components (open-event x5, `/events/`, FAQ x3, `/reno/adu-finance/`, `/imkhome/`, blog x2, adu-builder-bay-area, reno/city, reno/what-is-a-casita, 12 ad landing pages) | Claude 2 | `python3 scripts/live-pages.py generate` gives the reason for each page |
 | P2 | Featured projects first in the project grids (`tools/feature_projects.py`) | Session A (cloud) | Started before Dec 16, no news since |
 
 ## 2. CMS work
@@ -34,7 +33,6 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| R1 | 12 ad landing pages still differ from live (a hero heading missing): `/general-landing/`, `/bay-general-landing/`, `/walnut-creek-general-landing/`, `/adu-builder-sacramento-google/`, `/adu-sacramento-landing-page-2/`, `/bay-area-fb/`, `/google-ads-lp-bay-area/`, `/investment-landing/`, `/landing-new/`, `/seminar-landing-page/`, `/fairfield-meta/`, `/freemont-lp-v1/`, `/south-san-fransisco-lp-v1/` | Claude 2 | Part of P1. Listed in `qa/live-sections-known.json` |
 | R2 | `/reno/project/` misses 3 live sections ("adu builders in your city", "ADU MODELS", "Popular ADU models…") | Claude 1 | Check against live first |
 
 ## 5. Waiting for the owner or the client
@@ -54,3 +52,4 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 | O11 | Thank-you pages (`/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`): keep session A's Dec 14 design or go back to live | `qa/live-sections-known.json` |
 | O12 | ADU rules not confirmed in 5 places (state site was down) | `docs/city-details-check.md` |
 | O13 | `/cities/` at 375px: the first checklist line ("30+ years of combined experience") wraps to two centred lines next to a left icon. It is the client's design, so we left it. Fix it (one CSS rule, branch `fix/phone-375-design`) or keep it? | Was R3, checked by Claude 4 on 2026-12-21 |
+| O14 | 3 ad landing pages fix spelling that live has wrong: `/fairfield-meta/` ("Fairfield build" -> "Fairfield homeowners build"), `/freemont-lp-v1/` (Freemont -> Fremont), `/south-san-fransisco-lp-v1/` (Fransisco -> Francisco). Keep the fixes or go back to live? | Found by Claude 2 during R1, 2026-12-21; listed in `qa/live-sections-known.json` |

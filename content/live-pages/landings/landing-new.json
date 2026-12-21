@@ -1,0 +1,503 @@
+{
+ "path": "/landing-new/",
+ "root": {
+  "id": "25988",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-25988"
+ },
+ "order": [
+  "giveawayHero",
+  "countdownKGiveaway",
+  "heresCouldWin",
+  "enterSimpleSteps",
+  "giveawayGap",
+  "enterSimpleStep",
+  "benefitsAddingProperty",
+  "benefitsAddingProperty2",
+  "giveawayReviews",
+  "whosBehindGiveaway",
+  "gotQuestionsWeve",
+  "readOfficialTerm",
+  "towardBuildGiveaway"
+ ],
+ "sections": {
+  "giveawayHero": {
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045531/image-6.png",
+     "alt": "",
+     "width": 147,
+     "height": 48,
+     "className": "attachment-full size-full wp-image-25990",
+     "decoding": "async",
+     "fetchpriority": "high"
+    },
+    "to": {
+     "href": "/"
+    }
+   },
+   "eyebrow": "<p>Giveaway Ending Soon!</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Win $30K"
+   },
+   "text": "<p>Toward Your ADU Build</p>",
+   "text2": "<p>One lucky homeowner will receive $30K in construction credits with IMKAT Homes—making your ADU more affordable than ever.</p>",
+   "card": {
+    "icon": "@icon/a9fd7745",
+    "iconLabel": "Enter Now to Win $30K",
+    "titleTag": "h3",
+    "to": {
+     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+    },
+    "title": "Enter Now to Win $30K"
+   },
+   "title2": {
+    "tag": "span",
+    "html": "<a href=\"#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6IjQyYjk2MDk3IiwiZGlzcGxheU1vZGUiOiJvcGVuIn0%3D\">Terms and Conditions</a>"
+   }
+  },
+  "countdownKGiveaway": {
+   "title": {
+    "tag": "h2",
+    "html": "Countdown to $30K Giveaway Ends In…"
+   },
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "in $30,000 toward your dream ADU"
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "Enter in less than 1 minute"
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "One lucky homeowner will be selected"
+     }
+    ]
+   },
+   "countdown": {
+    "date": 1763713980,
+    "units": [
+     {
+      "unit": "days",
+      "label": "Days"
+     },
+     {
+      "unit": "hours",
+      "label": "Hours"
+     },
+     {
+      "unit": "minutes",
+      "label": "Minutes"
+     },
+     {
+      "unit": "seconds",
+      "label": "Seconds"
+     }
+    ],
+    "digits": "00"
+   },
+   "html": "<style>\n  .countdown {\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    flex-wrap: wrap;\n    font-family: 'Courier New', monospace;\n    font-size: 36px;\n    text-align: center;\n    gap: 40px;\n  }\n\n  .time-box {\n    min-width: 60px;\n    text-align: center;\n    color: #000;\n    font-family: Montserrat;\n    font-size: 128px;\n    font-style: normal;\n    font-weight: 400;\n    line-height: 100%;\n    letter-spacing: -2.56px;\n  }\n\n  .colon {\n    font-weight: bold;\n    color: #967E64;\n    font-size: 100px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n\n  .label {\n    display: block;\n    color: #000;\n    text-align: center;\n    font-family: Montserrat;\n    font-size: 24px;\n    font-style: normal;\n    font-weight: 400;\n    line-height: 160%;\n    letter-spacing: -0.48px;\n    margin-top: 5px;\n  }\n\n  .row.desktop {\n    display: flex;\n    gap: 40px;\n  }\n  .row.mobile{\n      display: none;\n  }\n\n  /* Tablet Layout (keep 1 row) */\n  @media (max-width: 1024px) and (min-width: 601px) {\n    .row.desktop {\n      flex-wrap: wrap; /* optional: allow wrapping if needed */\n      gap: 40px;\n    }\n    .row.mobile {\n      display: none;\n    }\n    .time-box {\n      font-size: 60px;\n    }\n    .colon {\n      font-size: 70px;\n    }\n    .label{\n        font-size: 20px;\n    }\n  }\n\n  /* Mobile Layout */\n  @media (max-width: 600px) {\n    .row.desktop {\n      display: none !important; /* hide desktop row on mobile */\n    }\n    .row.mobile {\n      display: flex;\n      justify-content: center;\n      align-items: center;\n      gap: 40px;\n      width: 100%;\n    }\n    .countdown {\n      flex-direction: column;\n      gap: 40px; /* gap between rows */\n    }\n    .time-box {\n      font-size: 60px;\n      line-height: 100%;\n      letter-spacing: -1.2px;\n    }\n    .colon {\n      font-size: 50px;\n    }\n  }\n</style>\n<div class=\"countdown\">\n<!-- Desktop Row -->\n<div class=\"row desktop\">\n<div class=\"time-box\">\n<span id=\"days\">30</span>\n<span class=\"label\">Days</span>\n</div>\n<span class=\"colon\">:</span>\n<div class=\"time-box\">\n<span id=\"hours\">05</span>\n<span class=\"label\">Hours</span>\n</div>\n<span class=\"colon\">:</span>\n<div class=\"time-box\">\n<span id=\"minutes\">48</span>\n<span class=\"label\">Min</span>\n</div>\n<span class=\"colon\">:</span>\n<div class=\"time-box\">\n<span id=\"seconds\">52</span>\n<span class=\"label\">Sec</span>\n</div>\n</div>\n<!-- Mobile Rows -->\n<div class=\"row mobile\">\n<div class=\"time-box\">\n<span id=\"days-m\">30</span>\n<span class=\"label\">Days</span>\n</div>\n<span class=\"colon\">:</span>\n<div class=\"time-box\">\n<span id=\"hours-m\">05</span>\n<span class=\"label\">Hours</span>\n</div>\n</div>\n<div class=\"row mobile\">\n<div class=\"time-box\">\n<span id=\"minutes-m\">48</span>\n<span class=\"label\">Min</span>\n</div>\n<span class=\"colon\">:</span>\n<div class=\"time-box\">\n<span id=\"seconds-m\">52</span>\n<span class=\"label\">Sec</span>\n</div>\n</div>\n</div>"
+  },
+  "heresCouldWin": {
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045530/image-7-1.png",
+     "alt": "",
+     "width": 694,
+     "height": 800,
+     "className": "attachment-full size-full wp-image-25993",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045530/image-7-1.png 694w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045530/image-7-1-260x300.png 260w",
+     "sizes": "(max-width: 694px) 100vw, 694px",
+     "decoding": "async"
+    }
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Here’s What You Could Win"
+   },
+   "text": "<p>One lucky homeowner will receive $30,000 in professional ADU construction services from IMKAT Homes. This isn’t just a prize it’s your chance to transform your property forever.</p>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/3aee94da",
+      "titleTag": "h3",
+      "title": "$30,000 Credit toward your ADU build"
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/f142b9fe",
+      "titleTag": "h3",
+      "title": "Custom design + construction with IMKAT experts"
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/35fafb05",
+      "titleTag": "h3",
+      "title": "Increase your property’s value instantly"
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/ae3c2739",
+      "titleTag": "h3",
+      "title": "Use your ADU for rental income, guests, or personal space"
+     }
+    }
+   ],
+   "card": {
+    "icon": "@icon/a9fd7745",
+    "iconLabel": "Enter Now to Win $30K Off",
+    "titleTag": "h3",
+    "to": {
+     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+    },
+    "title": "Enter Now to Win $30K Off"
+   }
+  },
+  "enterSimpleSteps": {
+   "title": {
+    "tag": "h2",
+    "html": "How to Enter in<br/> 3 Simple Steps"
+   },
+   "text": "<p>No long forms. No hidden catches. Just follow these simple steps to secure your entry into the $30K ADU Giveaway.</p>",
+   "items": [
+    {
+     "eyebrow": "<p>Step 01</p>",
+     "divider": {},
+     "card": {
+      "icon": "@icon/7a65277b",
+      "titleTag": "h3",
+      "title": "Follow IMKAT Homes on Instagram",
+      "description": "Stay updated on giveaway deadlines, winner announcements, and ADU tips."
+     },
+     "link": {
+      "href": "https://www.instagram.com/imkat.homes/",
+      "target": "_blank",
+      "rel": "noopener"
+     },
+     "text": "<p>Follow Us on Instagram</p>",
+     "icon": {
+      "svg": "@icon/2fe8f0f1"
+     }
+    },
+    {
+     "eyebrow": "<p>Step 02</p>",
+     "divider": {},
+     "card": {
+      "icon": "@icon/abdb911d",
+      "titleTag": "h3",
+      "title": "Fill out the entry form",
+      "description": "Takes less than 30 seconds. This officially locks in your entry for the $30K credit."
+     },
+     "link": {
+      "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+     },
+     "text": "<p>Fill Out the Entry Form</p>",
+     "icon": {
+      "svg": "@icon/658579fd"
+     }
+    },
+    {
+     "eyebrow": "<p>Step 03</p>",
+     "divider": {},
+     "card": {
+      "icon": "@icon/abdb911d",
+      "titleTag": "h3",
+      "title": "Schedule Consultation",
+      "description": "Schedule an ADU consultation to see if your property is eligible for an ADU"
+     },
+     "link": {
+      "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+     },
+     "text": "<p>Fill Out the Entry Form</p>",
+     "icon": {
+      "svg": "@icon/658579fd"
+     }
+    }
+   ]
+  },
+  "giveawayGap": {},
+  "enterSimpleStep": {
+   "title": {
+    "tag": "h2",
+    "html": "How to Enter in 2 Simple Step"
+   },
+   "text": "<p>No long forms. No hidden catches. Just follow these simple steps to secure your entry into the $30K ADU Giveaway.</p>",
+   "text2": "<p>Step 01</p>",
+   "divider": {},
+   "card": {
+    "icon": "@icon/7a65277b",
+    "titleTag": "h3",
+    "title": "Follow IMKAT Homes on Instagram",
+    "description": "Stay updated on giveaway deadlines, winner announcements, and ADU tips."
+   },
+   "link": {
+    "href": "https://www.instagram.com/imkat.homes",
+    "target": "_blank",
+    "rel": "noopener"
+   },
+   "text3": "<p>Follow Us on Instagram</p>",
+   "icon": {
+    "svg": "@icon/2fe8f0f1"
+   },
+   "text4": "<p>Already following? Move to Step 2</p>",
+   "text5": "<p>Step 02</p>",
+   "card2": {
+    "icon": "@icon/abdb911d",
+    "titleTag": "h3",
+    "title": "Fill out the entry form",
+    "description": "Takes less than 30 seconds. This officially locks in your entry for the $30K credit."
+   },
+   "link2": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+   },
+   "text6": "<p>Fill Out the Entry Form</p>",
+   "icon2": {
+    "svg": "@icon/658579fd"
+   },
+   "text7": "<p>Both steps are required.</p>",
+   "link3": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+   }
+  },
+  "benefitsAddingProperty": {
+   "title": {
+    "tag": "h2",
+    "html": "The Benefits of Adding an<br/> ADU to Your Property"
+   },
+   "text": "<p>An Accessory Dwelling Unit (ADU) isn’t just extra space—it’s one of the smartest investments you can make in your home.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Boost Property Value</b> → Increase your home’s market worth instantly."
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Rental Income Potential</b> → Turn your ADU into a steady revenue stream."
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Extra Living Space</b> → Perfect for family, guests, or a home office."
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Smarter Use of Space</b> → Transform an empty yard into something useful."
+     }
+    ]
+   },
+   "card": {
+    "icon": "@icon/2d29faf0",
+    "iconLabel": "Enter Now to Win $30K Off",
+    "titleTag": "h3",
+    "to": {
+     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+    },
+    "title": "Enter Now to Win $30K Off"
+   }
+  },
+  "benefitsAddingProperty2": {
+   "title": {
+    "tag": "h2",
+    "html": "The Benefits of Adding an<br/> ADU to Your Property"
+   },
+   "text": "<p>An Accessory Dwelling Unit (ADU) isn’t just extra space—it’s one of the smartest investments you can make in your home.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Boost Property Value</b> → Increase your home’s market worth instantly."
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Rental Income Potential</b> → Turn your ADU into a steady revenue stream."
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Extra Living Space</b> → Perfect for family, guests, or a home office."
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "<b>Smarter Use of Space</b> → Transform an empty yard into something useful."
+     }
+    ]
+   },
+   "card": {
+    "icon": "@icon/2d29faf0",
+    "iconLabel": "Enter Now to Win $30K",
+    "titleTag": "h3",
+    "to": {
+     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI2NDgyIiwidG9nZ2xlIjpmYWxzZX0%3D"
+    },
+    "title": "Enter Now to Win $30K"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/DSC02751-.webp",
+     "alt": "",
+     "width": 1200,
+     "height": 800,
+     "className": "attachment-full size-full wp-image-26002",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/DSC02751-.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/DSC02751--300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/DSC02751--1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/DSC02751--768x512.webp 768w",
+     "sizes": "(max-width: 1200px) 100vw, 1200px",
+     "decoding": "async"
+    }
+   }
+  },
+  "giveawayReviews": {
+   "reviews": {}
+  },
+  "whosBehindGiveaway": {
+   "title": {
+    "tag": "h2",
+    "html": "Who’s Behind the<br/> Giveaway?"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Who’s Behind the Giveaway?"
+   },
+   "text": "<p>We’re more than builders—we’re homeowners’ partners in creating lasting value. With years of experience designing and constructing ADUs, IMKAT Homes is here to help you unlock the potential of your property.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "Licensed &amp; insured ADU specialists"
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "5.0 ★ Google Reviews"
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "100+ backyard transformations completed"
+     },
+     {
+      "icon": "@icon/7a9d2d32",
+      "html": "Serving homeowners across California"
+     }
+    ]
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045525/image-8.png",
+     "alt": "",
+     "width": 342,
+     "height": 60,
+     "className": "attachment-full size-full wp-image-26004",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045525/image-8.png 342w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045525/image-8-300x53.png 300w",
+     "sizes": "(max-width: 342px) 100vw, 342px",
+     "decoding": "async"
+    }
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/Group-2-scaled-1.webp",
+     "alt": "",
+     "width": 1920,
+     "height": 1080,
+     "className": "attachment-full size-full wp-image-26005",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/Group-2-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/Group-2-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/Group-2-scaled-1-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/Group-2-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074651/Group-2-scaled-1-1536x864.webp 1536w",
+     "sizes": "(max-width: 1920px) 100vw, 1920px",
+     "decoding": "async"
+    }
+   }
+  },
+  "gotQuestionsWeve": {
+   "title": {
+    "tag": "h2",
+    "html": "Got Questions? <br/> We’ve Got Answers"
+   },
+   "questions": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "8200",
+      "open": false,
+      "question": "Can I redeem it for cash?",
+      "container": "a485bd9",
+      "widget": "723e9c3",
+      "answer": "<p>No, this is a service credit only. The $30,000 goes directly toward your ADU design, permitting, and construction with IMKAT Homes. It’s not redeemable for cash or transferable to another builder.</p>"
+     },
+     {
+      "item": "8201",
+      "open": false,
+      "question": "Who can enter the giveaway?",
+      "container": "39baa2e",
+      "widget": "27a3ecb",
+      "answer": "<p>Any California homeowner 18 or older who owns a property within IMKAT’s service areas—Sacramento or the Bay Area—and is eligible to build an ADU may enter. Properties must meet basic zoning and buildability requirements.</p>"
+     },
+     {
+      "item": "8202",
+      "open": false,
+      "question": "What do I do if my ADU cost more then 30K?",
+      "container": "7976170",
+      "widget": "15b7308",
+      "answer": "<p>No. The $30K credit can’t be stacked with other IMKAT offers, promotions, or giveaways.</p>"
+     },
+     {
+      "item": "8203",
+      "open": false,
+      "question": "Can I combine this giveaway with other discounts and or promotions?",
+      "container": "71ce25a",
+      "widget": "e4e0671",
+      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div>"
+     },
+     {
+      "item": "8204",
+      "open": false,
+      "question": "What if I already have a contract with Imkat?",
+      "container": "fe07836",
+      "widget": "360e0fb",
+      "answer": "<div class=\"flex max-w-full flex-col flex-grow\"><div class=\"min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words text-start [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"1f199a2f-a417-4661-aa9b-a4811d3fdfd5\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose w-full break-words dark:prose-invert dark\"><p>As long as you have no started construction, you are eligible to get $30,000 off your ADU.</p></div></div></div></div>"
+     },
+     {
+      "item": "8205",
+      "open": false,
+      "question": "What if I win, but can't start building right away?",
+      "container": "c1b306b",
+      "widget": "5f6b8ec",
+      "answer": "<div class=\"flex max-w-full flex-col flex-grow\"><div class=\"min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words text-start [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"1f199a2f-a417-4661-aa9b-a4811d3fdfd5\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose w-full break-words dark:prose-invert dark\"><p>You’ll need to begin your ADU project within 6 months of accepting the prize, or the credit will be forfeited.</p></div></div></div></div>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   }
+  },
+  "readOfficialTerm": {
+   "title": {
+    "tag": "h2",
+    "html": "Read Official Term and Condition of giveaway"
+   },
+   "text": "<p>This giveaway is in no way sponsored, endorsed, administered by, or associated with Instagram or Facebook. By entering, participants release Instagram and Facebook from any responsibility or liability. You are providing your information to IMKAT Homes and not to Instagram or Facebook.</p>",
+   "title2": {
+    "tag": "span",
+    "html": "<a href=\"#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6IjQyYjk2MDk3IiwiZGlzcGxheU1vZGUiOiJvcGVuIn0%3D\">Terms and Conditions</a>"
+   }
+  },
+  "towardBuildGiveaway": {
+   "panel": {
+    "label": "T and c"
+   },
+   "icon": {
+    "svg": "@icon/b39705c7",
+    "to": {
+     "href": "#elementor-action%3Aaction%3Doff_canvas%3Aclose%26settings%3DeyJpZCI6IjQyYjk2MDk3IiwiZGlzcGxheU1vZGUiOiJjbG9zZSJ9"
+    }
+   },
+   "eyebrow": "<p><b>IMKAT Homes – $30,000 Toward an ADU Build Giveaway</b></p><p><b>NO PURCHASE NECESSARY. VOID WHERE PROHIBITED.</b></p><p><span style=\"font-weight: 400;\">This promotion is offered and governed by IMKAT Homes, a licensed construction company operating in California, including the Greater Sacramento Region and Bay Area. By entering, you agree to abide by these terms and conditions, which constitute a binding agreement.</span></p><h3><b>1. SPONSOR</b></h3><p><span style=\"font-weight: 400;\">This giveaway is sponsored by IMKAT Homes (“Sponsor”), with a principal business address in Sacramento, CA.</span></p><h3><b>2. ELIGIBILITY</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Open only to legal residents of California, 18 years or older, who own a single-family property within the Sponsor’s service area.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><b>Eligible properties must be located within IMKAT’s primary service area: the Sacramento region or Bay Area.</b></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Entrants must have legal ownership and be in good standing with any applicable homeowners’ associations, city or county agencies, and mortgage lenders.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Entrants must have property zoning and site conditions compatible with the construction of an Accessory Dwelling Unit (ADU).</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Employees, contractors, affiliates, and immediate family members of IMKAT Homes are not eligible.</span></li></ul><h3><b>3. PRIZE DESCRIPTION</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">One (1) winner will receive a </span><b>$30,000 credit toward the design and construction of an ADU</b><span style=\"font-weight: 400;\"> built by IMKAT Homes.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">The credit must be applied solely to IMKAT Homes’ services, including design, permitting, site planning, and construction.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">This prize is </span><b>not transferable</b><span style=\"font-weight: 400;\">, </span><b>not redeemable for cash</b><span style=\"font-weight: 400;\">, and may not be used with other offers.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">The ADU project must have a minimum contract value of $150,000.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If the total cost of the selected ADU exceeds $30,000, the winner is responsible for all remaining costs.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">The $30,000 is a service credit and </span><b>not a cash prize</b><span style=\"font-weight: 400;\">. No funds will be disbursed directly to the winner.</span></li></ul><h3><b>4. ENTRY &amp; SELECTION</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">To enter, participants must submit their full name, email, phone number, and property address via the official giveaway form.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">IMKAT will evaluate whether each property is eligible for ADU construction prior to final prize confirmation.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">One winner will be selected at random from eligible entries.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">The winner will be contacted within 5 business days of the drawing and must respond within 7 business days to accept the prize.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If the winner is determined to be ineligible or unresponsive, an alternate winner may be selected.</span></li></ul><h3><b>5. VERIFICATION</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Winner may be required to sign and return an Affidavit of Eligibility and Liability/Publicity Release.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Winner must provide any documentation required to confirm eligibility, including proof of ownership, valid identification, and/or verification of build feasibility.</span></li></ul><h3><b>6. TAXES</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Winner is solely responsible for any and all federal, state, and local taxes that may apply to the value of the prize.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">The prize may be considered taxable income. Please consult a tax advisor for details.</span></li></ul><h3><b>7. LIMITATIONS &amp; CONDITIONS</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">IMKAT Homes reserves the right to disqualify any entrant who provides false information or tampers with the entry process.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Project construction must begin within 6 months of prize acceptance or the credit will be forfeited.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">The prize is subject to delay or cancellation if zoning, utility access, or local permitting requirements cannot be met.</span></li></ul><h3><b>8. MODIFICATIONS AND TERMINATION</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Sponsor reserves the right to modify, suspend, or cancel the giveaway at any time for any reason, including but not limited to technical failures, fraud, or insufficient entries.</span></li></ul><h3><b>9. PUBLICITY RELEASE</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">By accepting the prize, the winner agrees to allow IMKAT Homes to use their name, property, likeness, photos, and project images in advertising and promotional materials, both online and in print.</span></li></ul><h3><b>10. PRIVACY</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Information submitted by entrants will be used solely for the purposes of administering the promotion and may be used for marketing and communications related to IMKAT Homes.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Personal data will not be sold or shared with third parties.</span></li></ul><h3><b>11. DISCLAIMERS</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">This promotion is in no way sponsored, endorsed, or administered by, or associated with, Facebook, Instagram, or any other platform where it may be promoted.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Sponsor is not responsible for technical failures, delays, or unauthorized access to entry submissions.</span></li></ul><h3><b>12. GOVERNING LAW</b></h3><ul><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">All disputes arising from or relating to this giveaway shall be governed by the laws of the State of California.</span></li><li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Any legal action must be filed in a court of competent jurisdiction located in Sacramento County, CA.</span></li></ul>"
+  }
+ }
+}

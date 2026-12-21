@@ -1,0 +1,292 @@
+{
+ "path": "/reno/adu-finance/",
+ "like": "/adu-finance/",
+ "styles": {
+  "922f982": "background:#FAF8F3 url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-6%20-3%20103%20147%22%3E%3Cpath%20d%3D%22M0%200H93V116L82%20118L84%20140L0%2060Z%22%20fill%3D%22%23D7B285%22%20fill-opacity%3D%22.35%22%20stroke%3D%22%23B98F5E%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%225%22%20cy%3D%2249%22%20r%3D%224%22%20fill%3D%22%230F0F0F%22%2F%3E%3Ctext%20x%3D%2213%22%20y%3D%2253%22%20font-family%3D%22Arial%22%20font-size%3D%2211%22%20fill%3D%22%230F0F0F%22%3EReno%3C%2Ftext%3E%3C%2Fsvg%3E) no-repeat right 28px top 20px/auto 58%"
+ },
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "ADU Financing Options for Northern Nevada Homeowners",
+    "text": "Build your ADU without the financial stress. IMKAT helps you secure flexible loans based on your home’s value, with transparent terms and guidance at every step."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "tel:+17755259346"
+     }
+    }
+   }
+  },
+  "financialFlexibilityEvery": {
+   "text": "<p>We make ADU financing straightforward. Working with lending partners who specialize in accessory dwelling units, you can choose from flexible, transparent loan options that fit your budget and timeline.</p>",
+   "text2": "<p>Cash-out refinance, HELOC, HELOAN, renovation or construction loans, structured for accessory dwelling unit projects.</p>",
+   "text3": "<p>Get pre-qualified within days and start building sooner, with guidance from our lending partners.</p>",
+   "title4": {
+    "html": "Built for Northern Nevada Homeowners"
+   },
+   "text4": "<p>Financing for Reno, Sparks and Washoe County homeowners adding value, space and income through an ADU, with no Nevada state income tax on the rental income it produces.</p>",
+   "title5": {
+    "html": "Built for Northern Nevada Homeowners"
+   },
+   "title6": {
+    "html": "Transparent, Competitive Funding"
+   },
+   "text5": "<p>No hidden fees, no confusing terms. Clear financing and support from IMKAT and our lending partners.</p>"
+  },
+  "couldPayFinancing": {
+   "text": "<p>See how IMKAT’s ADU financing plans help you save more each month compared to traditional ADU loans or generic home improvement lenders. With RenoFi-backed low-interest options, you get predictable payments and transparent terms. No surprises, no hidden costs.</p>",
+   "text3": "<p>Enjoy affordable ADU financing with low fixed rates, transparent pricing, and no upfront surprises. Perfect for Northern Nevada homeowners ready to build now and pay smart.</p>"
+  },
+  "financeCalculator": {
+   "calculator": {
+    "county": "Washoe"
+   }
+  },
+  "sideBySide": {
+   "text": "<p>How a renovation loan based on after-renovation value compares to a standard cash-out refinance, a HELOC and a construction loan: rates, approval times and requirements, so you can pick the right route for your project.</p>"
+  },
+  "findRightFinancing": {
+   "text": "<p>Every homeowner’s situation is different. We work with multiple ADU financing routes: cash-out refinances, HELOCs, home equity loans, renovation and construction loans, and unsecured options. Here is what each one suits.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Replace your existing mortgage with a new one and access your home’s equity for construction."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Keep your current mortgage and draw only what you need, when you need it."
+      }
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Unsecured funding for smaller projects or gap financing."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "If you have a retirement account, you may be able to use it to fund the build, as a loan or a withdrawal."
+      }
+     }
+    }
+   }
+  },
+  "client/svcCta": {
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(775) 525-9346",
+      "href": "tel:+17755259346"
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "text": "A few of the ADUs we have recently built. These are California projects. Our Reno builds are underway now.",
+    "link": {
+     "href": "/reno/adu-projects/"
+    }
+   },
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/reno/project/ottoman-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "height": 1280
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "height": 1280
+       },
+       "title": "Ottoman ADU",
+       "location": "Orangevale, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "770"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "460"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/reno/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "450"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": null,
+        "sizes": null,
+        "decoding": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": null
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "2": {
+      "question": "Can rental income from the ADU help me qualify?"
+     }
+    }
+   }
+  }
+ }
+}

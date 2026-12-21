@@ -20,7 +20,8 @@
   "faq"
  ],
  "classes": {
-  "4f98b6e": "elementor-widget__width-auto elementor-hidden-mobile elementor-widget elementor-widget-text-editor"
+  "4f98b6e": "elementor-widget__width-auto elementor-hidden-mobile elementor-widget elementor-widget-text-editor",
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
  },
  "settings": {
   "cb86d5a": "{\"background_background\":\"classic\"}"

@@ -19,6 +19,8 @@ export interface LivePage {
   ids?: Record<string, string>;
   /** The name links on the page point to (#plans), by container; empty: none here */
   anchors?: Record<string, string>;
+  /** Containers whose inline style on this page is another than the component's ('': none) */
+  styles?: Record<string, string>;
   /** Containers only some pages have and whose content does not tell it (a line, a background photo) */
   parts?: string[];
   /** Containers whose parts stand in another order on this page: the ids of the parts */

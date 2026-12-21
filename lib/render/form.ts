@@ -46,6 +46,13 @@ function field(f: FormField, size: string): string {
           .join('') +
         '</div>';
       break;
+    case 'select':
+      inside =
+        `${label}<div class="elementor-field elementor-select-wrapper remove-before"><div class="select-caret-down-wrapper"><i aria-hidden="true" class="eicon-caret-down"></i></div>` +
+        `<select name="${esc(name)}" id="${esc(id)}" class="elementor-field-textual elementor-size-${size}"${req(f.required)}>` +
+        f.options.map((o) => `<option value="${esc(o.value)}">${esc(o.label)}</option>`).join('') +
+        '</select></div>';
+      break;
     case 'acceptance':
       inside = `<div class="elementor-field-subgroup"><span class="elementor-field-option"><input type="checkbox" name="${esc(name)}" id="${esc(id)}" class="elementor-field elementor-size-${size} elementor-acceptance-field"${req(f.required)}><label for="${esc(id)}">${f.text}</label></span></div>`;
       break;

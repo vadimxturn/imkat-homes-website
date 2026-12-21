@@ -1,0 +1,1087 @@
+{
+ "path": "/adu-builder-bay-area/",
+ "root": {
+  "id": "29604",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-29604"
+ },
+ "order": [
+  "centeredHero",
+  "servingEntireBay",
+  "buildBayArea",
+  "twoWays",
+  "financeCalculator",
+  "citiesServeBay",
+  "bayAreaRegulations",
+  "whyBuildImkat",
+  "noTemplateBuilds",
+  "bayAreaClients",
+  "buildBanner",
+  "faq"
+ ],
+ "classes": {
+  "104ac44": "elementor-hidden-mobile elementor-widget elementor-widget-text-editor",
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
+ "ids": {
+  "645fd075": "1f90632",
+  "1795f01b": "7583083",
+  "71fd9b5d": "b9e1143",
+  "30ed0ea3": "a45fcc5",
+  "68c27822": "acd4d14",
+  "104ac44": "56c277a",
+  "68ef8a01": "e77a92d",
+  "712f4dbc": "ac468ac",
+  "3be8c51a": "5f41ff0",
+  "289c25c7": "1195687",
+  "676f973c": "0b63a54",
+  "4415c9ea": "bc10f67",
+  "3bde9319": "15553df",
+  "7b90d887": "a30628a",
+  "6928a8cb": "5755bbf",
+  "6c873ec": "849f9f2",
+  "2331a1c6": "f6b950c",
+  "4702979d": "04b0b39",
+  "5700ce52": "b1d8f80",
+  "99a1909": "76637c3",
+  "5be6849a": "c3ff973",
+  "50ef5589": "32e6425",
+  "ac808d6": "b576f91",
+  "3289684": "59f99ce",
+  "f7a6ccd": "3721974",
+  "b34f8ee": "5a61882",
+  "75b2a66": "065e433",
+  "8870ea9": "98ec564",
+  "48d5ed4": "80c3be6",
+  "852ab35": "8879a11",
+  "dc9a262": "c64d7a8",
+  "e6ce0b7": "2ae2bd3",
+  "5b6a0ec": "d3acf5d",
+  "d45848d": "8ecd2ed",
+  "fda14ae": "ebff7e6",
+  "3236560": "2aed4df",
+  "438566a7": "f1058d1",
+  "7d2e7b14": "ca9a855",
+  "293fe385": "bc3b3db",
+  "3fc3b2ee": "cfe93bc",
+  "3cb8158d": "b49ef8b",
+  "220b1bb1": "bb51d9a",
+  "6dcb2b69": "43dec8e",
+  "78edacd1": "3d86e17",
+  "236d01c": "34d97b8",
+  "a4582d0": "2a31d25"
+ },
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "SERVING THE ENTIRE BAY AREA",
+   "title": {
+    "tag": "h1",
+    "html": "ADU Builder in the Bay Area"
+   },
+   "text": "<div><div>Building a backyard home requires design, engineering, permitting, and construction to work together. As a trusted ADU builder in the Bay Area, IMKAT covers all four across the region, with offices in Sacramento and Pleasanton to keep projects close to home.</div></div>",
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free ROI Estimate"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "text3": "SERVING THE ENTIRE BAY AREA",
+   "title2": {
+    "tag": "h2",
+    "html": "ADU Builder in the Bay Area"
+   },
+   "text4": "<div><div>Building a backyard home requires design, engineering, permitting, and construction to work together. As a trusted ADU builder in the Bay Area, IMKAT covers all four across the region, with offices in Sacramento and Pleasanton to keep projects close to home.</div></div>",
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     }
+    ]
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "servingEntireBay": {
+   "title": {
+    "tag": "h2",
+    "html": "Serving the Entire Bay Area"
+   },
+   "text": "<p>Our crews work throughout the East Bay, including Alameda, Oakland, Fremont, Antioch, Walnut Creek, Pleasant Hill, and more. We also build in the South Bay, including San Jose. Our Pleasanton office puts us within easy reach of most of these neighborhoods, and our Bay Area ADU construction also covers Sacramento.</p>",
+   "html": "<iframe allowfullscreen=\"\" height=\"420\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\" src=\"https://maps.google.com/maps?q=Bay%20Area%2C%20California&amp;z=8&amp;hl=en&amp;gl=US&amp;output=embed\" style=\"border:0; display:block;\" width=\"100%\"></iframe>"
+  },
+  "buildBayArea": {
+   "eyebrow": "<p>why build</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Why Build an ADU in the Bay Area"
+   },
+   "text": "<div><div>Rents in this region run high, and housing demand shows no signs of slowing down. A private ADU in the Bay Area can bring in strong monthly rent, often well above what a similar unit would earn in Sacramento. Beyond rental income, a well-built backyard home adds real, lasting value to your property.</div></div>",
+   "title2": {
+    "tag": "h2",
+    "html": "Earn Up to $2,500–$3,500/Month"
+   },
+   "text2": "<p>Bay Area rental demand is high, and a well-built ADU can generate $3,000+ per month in long-term rental income — often more in high-demand neighborhoods like Silicon Valley or the Peninsula.</p>",
+   "title3": {
+    "tag": "h2",
+    "html": "Add 400–1,200 sq. ft. of <br/>Living Space"
+   },
+   "text3": "<p>Create new space for family, guests, or work-from-home setups without needing to buy a larger home.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061322/a57e4d4fdcc7543a419276714d804ea134675eb9.png",
+     "alt": "",
+     "width": 1920,
+     "height": 791,
+     "className": "attachment-full size-full wp-image-7751",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061322/a57e4d4fdcc7543a419276714d804ea134675eb9.png 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061322/a57e4d4fdcc7543a419276714d804ea134675eb9-300x124.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061322/a57e4d4fdcc7543a419276714d804ea134675eb9-1024x422.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061322/a57e4d4fdcc7543a419276714d804ea134675eb9-768x316.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061322/a57e4d4fdcc7543a419276714d804ea134675eb9-1536x633.png 1536w",
+     "sizes": "(max-width: 1920px) 100vw, 1920px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061257/image-5.png",
+     "alt": "",
+     "width": 161,
+     "height": 255,
+     "className": "attachment-full size-full wp-image-7842",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h2",
+    "html": "Flexible, Future-Proof Living"
+   },
+   "text4": "<p>An ADU adapts as your needs change — from hosting aging parents to creating a private space for adult children or long-term guests.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "The Perfect <svg fill=\"none\" height=\"33\" viewbox=\"0 0 37 33\" width=\"37\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_1425_26205)\"><path d=\"M35.8958 4.98026C35.2404 3.45049 34.3379 1.98571 32.9112 1.05585C31.6004 0.200981 29.9568 -0.098973 28.409 0.0310073C24.517 0.360957 21.6433 3.06055 19.0721 5.73514C17.2269 3.43549 14.449 2.01571 11.4896 1.71575C8.20752 1.3858 4.96076 2.66061 2.79289 5.12524C0.619977 7.59986 -0.448833 10.9793 0.17632 14.2239C0.872055 17.8433 3.93732 21.3128 6.78076 23.5924C8.66126 25.1022 10.6426 26.492 12.5836 27.9168C14.5599 29.3666 16.5362 30.8163 18.5125 32.2661C18.4217 32.771 19.1074 33.276 19.5863 32.821C22.586 29.9915 25.5908 27.1719 28.5704 24.3273C31.2626 21.7627 33.9699 19.0281 35.5983 15.6486C36.3747 14.0389 36.899 12.3091 36.9847 10.5194C37.0755 8.61971 36.6419 6.71999 35.8958 4.97526V4.98026ZM1.36613 11.0543C1.45183 10.4544 1.593 9.85952 1.79466 9.27961C1.79466 9.46958 1.81987 9.65455 1.86524 9.82952C1.68375 10.2295 1.51233 10.6344 1.36613 11.0543ZM2.82314 15.5487C2.73743 15.8336 2.88868 16.0836 3.10547 16.2236C2.8786 16.2236 2.64668 16.3285 2.52569 16.5085C2.47527 16.5835 2.4299 16.6585 2.37948 16.7335C2.34923 16.6735 2.32402 16.6135 2.29378 16.5585C2.22319 15.9536 2.14757 15.3487 2.11732 14.7388C2.43998 14.8788 2.84835 14.7888 2.91893 14.3488C2.99959 13.8339 3.12563 13.339 3.27688 12.8491C3.39283 12.7791 3.48862 12.6591 3.51887 12.4741C3.54912 12.2842 3.58946 12.0942 3.6197 11.9042C3.9827 11.0093 4.44652 10.1595 4.9658 9.3346C4.16923 11.3743 3.44829 13.444 2.82314 15.5437V15.5487ZM5.35904 16.3835C5.35904 16.2336 5.30863 16.1136 5.23805 16.0186C5.40946 15.7086 5.58087 15.3987 5.74724 15.0887C5.88841 15.8186 5.97411 16.5585 6.08503 17.2934C5.95395 17.8333 5.75733 18.3432 5.49516 18.8232C5.40442 18.0133 5.35904 17.1984 5.35904 16.3835ZM5.56575 20.8728C5.78253 20.6279 5.9842 20.3729 6.17073 20.108C6.17073 20.5529 6.17073 20.9978 6.17578 21.4428C5.96907 21.2578 5.76741 21.0628 5.56575 20.8728ZM33.7632 3.65046C33.8338 3.75044 33.8993 3.86043 33.9648 3.96541C33.859 3.99041 33.7581 4.0404 33.6724 4.14038C33.7027 3.97541 33.7329 3.81043 33.7632 3.64546V3.65046ZM33.0826 7.19992C33.2137 6.95496 33.3548 6.71499 33.501 6.47503C33.4758 6.78498 33.4456 7.09994 33.3951 7.40989C32.9263 7.83982 32.4524 8.26976 31.9835 8.69969C32.1852 8.30475 32.3818 7.90981 32.5784 7.50987C32.77 7.51487 32.9616 7.42989 33.0826 7.19492V7.19992ZM25.2682 2.53063C25.3186 2.41565 25.3387 2.30066 25.3287 2.19068C25.6664 2.02071 26.0143 1.87073 26.3723 1.74075C25.8328 2.37565 25.2883 3.01056 24.7489 3.64546C24.9253 3.27052 25.0967 2.90057 25.2732 2.52563L25.2682 2.53063ZM21.7441 4.82028C21.487 5.18023 21.24 5.54517 20.998 5.92011C20.9072 5.87512 20.8114 5.84513 20.7106 5.84513C21.0484 5.50018 21.3912 5.15523 21.7441 4.82528V4.82028ZM20.2871 22.4426C20.3526 22.4576 20.4182 22.4576 20.4837 22.4526C20.2216 23.0025 19.9544 23.5524 19.7023 24.1074C19.6519 24.2173 19.6367 24.3223 19.6418 24.4223C19.5964 24.4923 19.546 24.5573 19.4956 24.6223C19.3544 24.4473 19.1275 24.3423 18.9057 24.3623C19.0267 23.8524 19.1527 23.3475 19.2838 22.8376C19.4956 22.9625 19.7678 22.9625 19.9997 22.7276C20.0955 22.6326 20.1913 22.5376 20.2871 22.4426ZM19.8233 14.1939C19.6267 15.1487 19.4199 16.0986 19.2082 17.0534C18.9662 17.3034 18.7545 17.5883 18.5578 17.8533C18.7343 16.9434 18.8956 16.0286 19.0217 15.1087C19.0973 14.5538 19.183 13.9839 19.2233 13.419C19.43 13.164 19.6317 12.9041 19.8283 12.6391C19.7628 12.964 19.7023 13.289 19.6468 13.6139C19.6065 13.8639 19.6872 14.0639 19.8233 14.1989V14.1939ZM17.9377 7.85982C18.0587 7.86982 18.1797 7.84482 18.2906 7.77483C18.5024 7.63985 18.6234 7.39489 18.5982 7.15493C18.9007 7.41489 19.3544 7.29991 19.5611 7.02495C19.5813 7.00995 19.5964 6.99495 19.6166 6.97995C19.667 6.92996 19.7174 6.87997 19.7628 6.82498C19.546 7.17992 19.3292 7.53987 19.1074 7.89482C18.9108 7.80983 18.6839 7.82983 18.4923 8.05979C18.0789 8.56471 17.6554 9.06464 17.2269 9.55456C17.4638 8.98965 17.7008 8.42474 17.9377 7.85482V7.85982ZM10.935 20.088C11.056 19.708 11.177 19.3281 11.293 18.9531C11.4593 18.9531 11.6207 18.8931 11.7417 18.7532C11.7265 19.3081 11.7215 19.868 11.7215 20.4229C11.5854 20.8628 11.4896 21.3128 11.4392 21.7727C11.3988 21.8477 11.3585 21.9327 11.3131 22.0077C11.2375 22.1377 11.1316 22.2676 11.0358 22.4026C10.9249 21.7627 10.935 21.1078 11.0157 20.4679C11.0358 20.3129 10.9955 20.188 10.9249 20.093L10.935 20.088ZM12.634 10.3494C12.6996 10.1545 12.7701 9.9595 12.8357 9.75953C12.9163 9.51957 12.9869 9.27461 13.0525 9.02964C13.0676 9.03964 13.0878 9.04964 13.1079 9.05464C12.9718 9.48458 12.8357 9.90951 12.6996 10.3394C12.6794 10.3394 12.6542 10.3394 12.634 10.3494ZM13.9095 15.0887L14.1465 14.6888C14.0759 15.5287 14.0356 16.3735 14.0204 17.2134C13.9549 17.3584 13.8793 17.5034 13.8137 17.6483C13.8541 16.8535 13.8994 16.0586 13.9347 15.2637C13.9347 15.1987 13.9297 15.1387 13.9146 15.0837L13.9095 15.0887ZM14.4338 23.6574C14.4893 24.0224 14.5448 24.3923 14.6103 24.7573C14.4439 25.0022 14.2826 25.2522 14.1061 25.4921C14.0557 25.1672 14.0356 24.8422 14.0305 24.5123C14.1868 24.2423 14.3229 23.9524 14.4389 23.6574H14.4338ZM17.0101 27.1019C16.9445 27.4119 16.8588 27.7468 16.7933 28.0868C16.6975 28.0018 16.6068 27.9168 16.511 27.8318C16.5614 27.7718 16.6068 27.7118 16.6521 27.6468C16.7782 27.4668 16.8941 27.2769 17.0101 27.0919C17.0101 27.0919 17.0101 27.1019 17.0101 27.1069V27.1019ZM16.1782 26.0471C16.2085 25.8471 16.2488 25.6471 16.2891 25.4472C16.39 25.3372 16.4757 25.2122 16.5563 25.0772C16.5866 25.1272 16.6168 25.1822 16.6521 25.2272C16.4958 25.5021 16.3446 25.7771 16.1782 26.0521V26.0471ZM16.5715 18.8182C16.5311 19.2681 16.5009 19.718 16.4706 20.168C16.3396 20.5229 16.2034 20.8728 16.0522 21.2228C15.9665 21.4178 15.9715 21.5977 16.032 21.7477C15.8707 22.1527 15.7346 22.5676 15.6085 22.9825C15.5027 22.2026 15.4321 21.4178 15.3766 20.6329C15.5581 19.943 15.7194 19.2431 15.8606 18.5432C15.9665 18.0233 16.0522 17.4984 16.1379 16.9684C16.1833 16.9084 16.2236 16.8485 16.269 16.7885C16.4202 16.5785 16.6572 16.1736 16.9395 15.7936C16.7983 16.7985 16.6723 17.8083 16.5816 18.8182H16.5715ZM15.8858 7.49988C16.2034 7.24991 16.4807 6.97496 16.7126 6.665C16.7378 6.69 16.7681 6.71499 16.7983 6.74499L15.8152 7.70484C15.8404 7.63486 15.8657 7.56987 15.8858 7.49988ZM14.8019 3.92542C14.6708 3.97041 14.5397 4.0454 14.4086 4.14038C14.3885 3.99041 14.3582 3.84543 14.3129 3.71045C14.4792 3.78044 14.6406 3.85043 14.8019 3.93042V3.92542ZM13.9549 10.5344C14.1969 10.6844 14.5347 10.6994 14.7565 10.4794C15.1699 10.0745 15.5833 9.67455 15.9917 9.26961C15.9009 9.48957 15.8052 9.71454 15.7144 9.93451C15.4825 9.90951 15.2455 9.9995 15.1145 10.2295C14.8573 10.6694 14.691 11.1393 14.5649 11.6193C14.2524 11.9992 13.9902 12.4391 13.7482 12.8641C13.7331 12.4841 13.728 12.1042 13.7129 11.7242C13.7129 11.6392 13.6877 11.5593 13.6524 11.4893C13.7532 11.1693 13.8541 10.8494 13.9549 10.5294V10.5344ZM13.3297 5.96511C13.2743 6.18507 13.2239 6.40004 13.1684 6.62001C13.1634 6.64501 13.1533 6.675 13.1483 6.7C13.1382 6.665 13.1331 6.63001 13.123 6.59001C13.0928 6.48003 13.0323 6.39004 12.9617 6.32005C13.0777 6.20507 13.1987 6.09009 13.3146 5.97511C13.3146 5.97511 13.3197 5.97011 13.3247 5.96511H13.3297ZM12.8004 4.45534C12.8004 4.45534 12.8155 4.44534 12.8205 4.43534C12.8911 4.36035 13.0071 4.19538 13.118 4.15038C13.123 4.23537 13.1281 4.32036 13.1331 4.40534C13.1331 4.40534 13.1331 4.41534 13.1331 4.42034C12.9466 4.57032 12.7701 4.74529 12.6138 4.90527C12.6743 4.76029 12.7399 4.61031 12.7953 4.45534H12.8004ZM11.9786 8.06479C11.903 8.6697 11.6812 9.26961 11.4845 9.84952C11.4946 9.79453 11.5047 9.74454 11.5148 9.68954C11.5551 9.46958 11.4745 9.26961 11.3383 9.11963C11.5299 8.75469 11.7316 8.38974 11.9837 8.06479H11.9786ZM11.2577 4.99026C11.1871 5.14523 11.1266 5.27021 11.0963 5.3402C11.0661 5.41019 11.0409 5.48018 11.0106 5.55017C10.9199 5.51518 10.8241 5.49518 10.7233 5.50018C10.8947 5.32521 11.0711 5.15523 11.2526 4.99026H11.2577ZM10.3603 16.3985C10.7283 15.4937 11.0913 14.5888 11.4341 13.6739C11.5652 13.454 11.7013 13.244 11.8475 13.034C11.2677 14.8638 10.688 16.6985 10.1082 18.5282C10.1788 17.8133 10.2645 17.1034 10.3603 16.3935V16.3985ZM9.57883 6.0301C9.65445 6.07009 9.74016 6.09509 9.82082 6.11009C9.6847 6.25007 9.54858 6.39504 9.4175 6.54002C9.478 6.37005 9.52841 6.20007 9.57379 6.0301H9.57883ZM10.0779 7.69485C9.95694 8.23976 9.75024 8.77468 9.57883 9.28461C9.357 9.93451 9.12509 10.5794 8.89822 11.2243C8.85788 11.3093 8.81755 11.3943 8.77722 11.4793C8.77722 10.8544 8.77722 10.2295 8.77722 9.60456C9.17046 8.93966 9.59395 8.29475 10.083 7.69985L10.0779 7.69485ZM7.91511 4.49533C7.9504 4.46534 7.99074 4.44034 8.03107 4.41034C8.19744 4.36035 8.36885 4.30536 8.53522 4.26037C8.54027 4.27536 8.55035 4.29036 8.56043 4.30036C8.29827 4.75529 8.04619 5.21522 7.78403 5.67515C7.77899 5.3852 7.56725 5.14023 7.32021 5.05025C7.50675 4.85528 7.70337 4.6703 7.91511 4.49533ZM7.34542 21.9577C7.42104 21.8577 7.48658 21.7577 7.55716 21.6577C7.66808 21.9577 7.99074 22.0777 8.2781 22.0277C8.35373 22.2476 8.44448 22.4626 8.53522 22.6776C8.4596 22.7976 8.42431 22.9525 8.4596 23.1225C8.47473 23.2075 8.49489 23.2875 8.5201 23.3675C8.02099 22.9825 7.52187 22.5926 7.03284 22.1876C7.1488 22.1427 7.25971 22.0677 7.34038 21.9577H7.34542ZM17.5949 23.3975C17.5949 23.3975 17.5949 23.3675 17.5949 23.3575C17.5999 22.8176 17.6201 22.2826 17.6403 21.7427C17.7209 21.4578 17.7966 21.1678 17.8722 20.8778C17.8722 20.8678 17.8823 20.8528 17.8823 20.8429C18.094 20.5579 18.3058 20.2729 18.5175 19.988C18.3663 20.6079 18.2201 21.2328 18.0587 21.8477C17.9226 22.3626 17.7865 22.8925 17.5899 23.3925L17.5949 23.3975ZM18.1293 29.2566C18.1293 29.2566 18.1444 29.2416 18.1495 29.2266C18.9208 27.8818 19.7023 26.532 20.5846 25.2572C19.8081 26.487 19.1376 27.7818 18.5982 29.1416C18.5629 29.2266 18.5528 29.3066 18.5528 29.3766C18.4671 29.3316 18.3713 29.3066 18.2503 29.3066C18.1999 29.3066 18.1646 29.2816 18.1293 29.2516V29.2566ZM19.3443 31.3363C18.9914 31.0763 18.6335 30.8163 18.2806 30.5564C18.7091 30.5314 18.9007 30.1514 18.8452 29.8165C18.8603 29.8265 18.8805 29.8365 18.8956 29.8415C18.7393 30.4114 19.4502 31.0863 19.914 30.5114C19.9493 30.4714 19.9796 30.4264 20.0098 30.3864C20.0098 30.3864 20.0098 30.3864 20.0098 30.3814C20.3476 29.9565 20.6652 29.5165 20.9677 29.0666C21.0988 29.2116 21.3055 29.2966 21.5172 29.2866C20.7913 29.9715 20.0653 30.6564 19.3342 31.3413L19.3443 31.3363ZM23.2364 20.9628C23.06 20.8878 22.8482 20.8778 22.6667 20.9678C23.0398 20.4179 23.4028 19.863 23.7607 19.3081C23.5792 19.858 23.3977 20.4079 23.2364 20.9628ZM25.0665 5.70515C24.9808 5.85013 24.9707 5.9951 25.001 6.13008C24.8295 6.46003 24.6581 6.78998 24.4918 7.12493C24.2447 6.77998 23.6952 6.66 23.4683 7.14493C22.9137 8.33975 22.2936 9.49457 21.613 10.6194C21.85 9.79453 22.1374 8.98465 22.4449 8.18477C22.5205 8.14978 22.5961 8.09978 22.6667 8.0148C23.7204 6.77998 24.769 5.54517 25.8227 4.31036C25.5908 4.78529 25.3438 5.25022 25.0615 5.70515H25.0665ZM26.6294 20.3079C26.5689 20.4229 26.5538 20.5429 26.5638 20.6529C26.3319 20.9828 26.095 21.3078 25.8631 21.6377C26.0345 21.2678 26.2059 20.9028 26.3773 20.5329C26.5689 20.2379 26.7655 19.948 26.952 19.653C26.8411 19.868 26.7403 20.088 26.6294 20.3029V20.3079ZM26.7403 15.4487C27.0226 14.6938 27.3049 13.9339 27.5822 13.179C27.6528 13.034 27.7234 12.8941 27.794 12.7491C27.4411 13.6489 27.0882 14.5488 26.7353 15.4487H26.7403ZM27.7335 8.6597C27.6074 8.6747 27.4814 8.72469 27.3654 8.81468C27.2041 8.94466 27.0529 9.07464 26.9016 9.20962C27.0529 8.92466 27.2041 8.6397 27.3554 8.35475C27.4108 8.32475 27.4663 8.27976 27.5167 8.22477C27.7083 8.0198 27.8948 7.80983 28.0864 7.60486C27.9805 7.95981 27.8595 8.30975 27.7335 8.6597ZM27.9251 2.45064C28.0309 2.11069 28.1318 1.76574 28.2175 1.4158C28.2276 1.3758 28.2326 1.34081 28.2326 1.30081C28.4847 1.27082 28.7317 1.25082 28.9888 1.24582C28.6359 1.64576 28.278 2.0507 27.9251 2.45064ZM28.8477 13.499C29.0191 13.064 29.1905 12.6291 29.3569 12.1942C29.4879 12.2692 29.6442 12.3041 29.8005 12.2692L28.8477 13.494V13.499ZM31.2172 2.32566C30.5164 3.09554 29.8156 3.86043 29.1098 4.63031C29.5736 3.55547 30.0324 2.48064 30.4963 1.4058C30.4963 1.4058 30.4963 1.3958 30.4963 1.3908C30.8996 1.48079 31.2928 1.60577 31.6659 1.78574C32.0894 1.99071 32.4625 2.26067 32.8002 2.56062C32.7095 2.63561 32.644 2.7456 32.6188 2.89557C32.4877 3.61546 32.3566 4.33536 32.2255 5.06025C31.5953 5.65016 30.9702 6.25006 30.3601 6.85497C31.0105 5.61516 31.6256 4.35535 32.1953 3.08055C32.4625 2.48564 31.7264 1.75575 31.2071 2.32566H31.2172ZM30.5265 8.78468C30.5265 8.6847 30.5265 8.58471 30.5114 8.48973C30.6324 8.36474 30.7534 8.23976 30.8794 8.11478C30.7635 8.33975 30.6425 8.55972 30.5265 8.78468ZM32.5583 9.87452C32.3768 10.2495 32.1953 10.6244 32.0138 11.0043C31.9533 10.8544 31.8373 10.7294 31.7012 10.6594C31.9886 10.3994 32.2709 10.1345 32.5583 9.87452ZM31.7113 16.1886C31.9986 15.5787 32.2709 14.9637 32.523 14.3388C32.523 14.3338 32.528 14.3288 32.533 14.3238C32.5532 14.2738 32.5784 14.2239 32.5986 14.1739C32.6793 13.9689 32.6288 13.7789 32.5078 13.6389C32.8809 13.249 33.2691 12.8691 33.6674 12.5041C33.0977 13.7739 32.4373 14.9987 31.7163 16.1886H31.7113ZM33.6069 10.9194C33.5162 10.9943 33.4204 11.0693 33.3296 11.1493C33.5464 10.6994 33.7632 10.2545 33.98 9.80453C33.8791 10.1845 33.7531 10.5544 33.6069 10.9194ZM34.7614 6.39504C34.7816 6.12008 34.7866 5.84013 34.7866 5.56517C34.9026 5.84513 35.0135 6.12508 35.1093 6.41004C34.9984 6.37005 34.8774 6.36005 34.7614 6.39504ZM35.4874 12.2392C35.5479 11.8392 35.5933 11.4293 35.6134 11.0143C35.6437 10.9294 35.679 10.8494 35.7092 10.7644C35.6739 11.2593 35.5933 11.7492 35.4874 12.2342V12.2392ZM35.7395 10.2995C35.6588 10.0945 35.4622 9.92951 35.2454 9.88451C35.3967 9.26461 35.4924 8.6347 35.5328 7.9948C35.679 8.73969 35.7546 9.49957 35.7395 10.2595C35.7395 10.2745 35.7395 10.2895 35.7395 10.3045V10.2995Z\" fill=\"#D71D1C\"></path></g><defs><clippath id=\"clip0_1425_26205\"><rect fill=\"white\" height=\"33\" width=\"37\"></rect></clippath></defs></svg><br/>Retirement Plan"
+     },
+     "text": "<p>Thousands of Bay Area retirees are downsizing into accessible, low-maintenance ADUs while renting out their main homes for income.</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Increase Property Value"
+     },
+     "text": "<p>Boost your home’s value by <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\">25%–35%</span> with a quality-built ADU. </p>"
+    }
+   ],
+   "title5": {
+    "tag": "h3",
+    "html": "Save $300k+ Compared to Buying a Bigger Home"
+   },
+   "text5": "<p>A new ADU costs far less than upgrading to a larger property in Bay Area — making it one of the smartest financial decisions for homeowners.</p>",
+   "title6": {
+    "tag": "h3",
+    "html": "Simplify the Entire Process"
+   },
+   "text6": "<p>IMKAT handles design, permits, and construction start to finish.</p>",
+   "items2": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Save $300k+ Compared to Buying a Bigger Home"
+     },
+     "text": "A new ADU costs far less than upgrading to a larger property in <span class=\"city-title\">San Jose</span> — making it one of the smartest financial decisions for homeowners."
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Lower Monthly Cost Than Major Renovations"
+     },
+     "text": "<p>Most ADUs qualify for financing with low monthly payments — often cheaper than large-scale home remodels.</p>"
+    }
+   ]
+  },
+  "twoWays": {
+   "eyebrow": "<p>types of ADUs we build</p>",
+   "title": {
+    "tag": "h2",
+    "html": "ADU Types We Build"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05080421/Adu-Seminar-Sketching-1.svg",
+     "alt": "",
+     "width": 754,
+     "height": 326,
+     "className": "attachment-full size-full wp-image-7862",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/56af61dc",
+      "titleTag": "h3",
+      "title": "Attached ADUs",
+      "description": "An attached ADU shares a wall with your home and typically costs less to build."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/b169ab15",
+      "titleTag": "h3",
+      "title": "Detached ADUs",
+      "description": "A detached unit gives you full separation from the main house — a good fit for renters or extended family who want their own space."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/574c148b",
+      "titleTag": "h3",
+      "title": "Garage Conversions",
+      "description": "For homeowners looking at an ADU garage conversion in the Bay Area, reusing your existing foundation and framing usually means a faster timeline and a smaller budget."
+     }
+    }
+   ]
+  },
+  "financeCalculator": {
+   "calculator": {
+    "size": 0,
+    "presets": [
+     {
+      "label": "Studio",
+      "size": 350
+     },
+     {
+      "label": "1 Bed",
+      "size": 600
+     },
+     {
+      "label": "2 Bed",
+      "size": 750
+     },
+     {
+      "label": "3 Bed",
+      "size": 1200
+     }
+    ],
+    "counties": [
+     "Alameda",
+     "Amador",
+     "Butte",
+     "Calaveras",
+     "Colusa",
+     "Contra Costa",
+     "Jackson",
+     "El Dorado",
+     "Glenn",
+     "Marin",
+     "Napa",
+     "Nevada County",
+     "Placer",
+     "Sacramento",
+     "San Francisco",
+     "San Joaquin",
+     "San Mateo",
+     "Santa Clara",
+     "Solano",
+     "Sonoma",
+     "Stanislaus",
+     "Sutter",
+     "Yolo",
+     "Washoe",
+     "Carson City",
+     "Storey",
+     "Douglas",
+     "Lyon"
+    ],
+    "head": {
+     "eyebrow": "Cost Calculator",
+     "title": "Estimate your ADU cost in seconds.",
+     "text": "Pick a size and county. No email needed."
+    },
+    "county": "Sacramento"
+   }
+  },
+  "citiesServeBay": {
+   "eyebrow": "<p>why build</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Cities We Serve in the Bay Area"
+   },
+   "text": "<div><div>We build across the region, city by city. Explore local project details for:</div></div>",
+   "cities": {
+    "region": "bay-area",
+    "cards": [
+     {
+      "city": "alameda",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061332/City-Card-31-1024x683.png",
+       "alt": "Alameda",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Alameda, CA",
+      "href": "/cities/alameda-adu-builder/",
+      "label": "Alameda",
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "american canyon",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061351/City-Card-29-1024x683.png",
+       "alt": "American Canyon",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "American Canyon, CA",
+      "href": "/cities/american-canyon-adu-builder/",
+      "label": "American Canyon",
+      "description": "<p>Turn your unused space into a rental-ready ADU with IMKAT’s expert builders.</p>"
+     },
+     {
+      "city": "antioch",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061342/City-Card-30-1024x486.png",
+       "alt": "Antioch",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Antioch, CA",
+      "href": "/cities/antioch-adu-builder/",
+      "label": "Antioch",
+      "description": "<p>Expand your property with modern, code-compliant ADUs in Antioch.</p>"
+     },
+     {
+      "city": "concord",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061416/City-Card-25.png",
+       "alt": "Concord",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Concord, CA",
+      "href": "/cities/concord-adu-builder/",
+      "label": "Concord",
+      "description": "<p>Affordable, fast-permit ADU builds for growing families in Concord.</p>"
+     },
+     {
+      "city": "daly city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061420/City-Card-24-1024x576.png",
+       "alt": "Daly City",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Daly City, CA",
+      "href": "/cities/daly-city-adu-builder/",
+      "label": "Daly City",
+      "description": "<p>Optimize your property value with an energy-efficient ADU or garage conversion.</p>"
+     },
+     {
+      "city": "danville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061431/City-Card-23-1024x558.png",
+       "alt": "Danville",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Danville, CA",
+      "href": "/cities/danville-adu-builder/",
+      "label": "Danville",
+      "description": "<p>High-end ADUs with finishes that match Danville’s premium lifestyle.</p>"
+     },
+     {
+      "city": "dublin",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061441/City-Card-22-1024x486.png",
+       "alt": "Dublin",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Dublin, CA",
+      "href": "/cities/dublin-adu-builder/",
+      "label": "Dublin",
+      "extra": true,
+      "description": "<p>Modern backyard units built with precision, comfort, and style.</p>"
+     },
+     {
+      "city": "fair oaks",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074630/DJI_0910-min-scaled-1-1024x767.webp",
+       "alt": "Fair Oaks",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Fair Oaks, CA",
+      "href": "/cities/fair-oaks-adu-builder/",
+      "label": "Fair Oaks",
+      "extra": true,
+      "description": "<p>Custom backyard ADUs and garage conversions built for island living.</p>"
+     },
+     {
+      "city": "fremont",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/05074559/Fremont-California-1-1024x684.webp",
+       "alt": "Fremont",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Fremont, CA",
+      "href": "/cities/fremont/",
+      "label": "Fremont",
+      "extra": true
+     },
+     {
+      "city": "martinez",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061514/City-Card-18-1024x683.png",
+       "alt": "Martinez",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Martinez, CA",
+      "href": "/cities/martinez-adu-builder/",
+      "label": "Martinez",
+      "extra": true,
+      "description": "<p>Cost-effective and durable ADU designs perfect for small lots.</p>"
+     },
+     {
+      "city": "milpitas",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061521/City-Card-17-1024x486.png",
+       "alt": "Milpitas",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Milpitas, CA",
+      "href": "/cities/milpitas-adu-builder/",
+      "label": "Milpitas",
+      "extra": true,
+      "description": "<p>Add modern living space with fast-track ADU construction.</p>"
+     },
+     {
+      "city": "oakland",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061542/City-Card-14-1024x683.png",
+       "alt": "Oakland",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Oakland, CA",
+      "href": "/cities/oakland-adu-builder/",
+      "label": "Oakland",
+      "extra": true,
+      "description": "<p>Full-service ADU solutions — from design to city permit approval.</p>"
+     },
+     {
+      "city": "pleasant hill",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main-1024x683.webp",
+       "alt": "Pleasant Hill",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Pleasant Hill, CA",
+      "href": "/cities/pleasant-hill-adu-builder/",
+      "label": "Pleasant Hill",
+      "extra": true,
+      "description": "<p>Full-service ADU design, permitting and construction in Pleasant Hill and across Contra Costa County.</p>"
+     },
+     {
+      "city": "pleasanton",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044155/Pleasanton-1-1024x396.jpg",
+       "alt": "Pleasanton",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Pleasanton, CA",
+      "href": "/cities/pleasanton-adu-builder/",
+      "label": "Pleasanton",
+      "extra": true
+     },
+     {
+      "city": "san jose",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061612/City-Card-9-1024x439.png",
+       "alt": "San Jose",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "San Jose, CA",
+      "href": "/cities/san-jose-adu-builder/",
+      "label": "San Jose",
+      "extra": true,
+      "description": "<p>Leading ADU builder serving Silicon Valley with end-to-end project delivery.</p>"
+     },
+     {
+      "city": "santa clara",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061634/City-Card-6-1024x768.png",
+       "alt": "Santa Clara",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Santa Clara, CA",
+      "href": "/cities/santa-clara-adu-builder/",
+      "label": "Santa Clara",
+      "extra": true,
+      "description": "<p>Smart ADUs with modern designs for homeowners in the heart of the Valley.</p>"
+     },
+     {
+      "city": "vacaville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061700/City-Card-3-1024x682.png",
+       "alt": "Vacaville",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Vacaville, CA",
+      "href": "/cities/vacaville-adu-builder/",
+      "label": "Vacaville",
+      "extra": true,
+      "description": "<p>Family-friendly ADUs with open layouts and practical finishes.</p>"
+     },
+     {
+      "city": "walnut creek",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061722/City-Card-1024x682.png",
+       "alt": "Walnut Creek",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Walnut Creek, CA",
+      "href": "/cities/walnut-creek-adu-builder/",
+      "label": "Walnut Creek",
+      "extra": true,
+      "description": "<p>Spacious ADUs built for families, guests, or home offices.</p>"
+     },
+     {
+      "city": "stockton",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg",
+       "alt": "Stockton",
+       "loading": "lazy"
+      },
+      "title": "Stockton, CA",
+      "href": "/cities/stockton-adu-builder/",
+      "label": "Stockton",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "lodi",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/20060430/F02A8589-1.jpg",
+       "alt": "Lodi",
+       "loading": "lazy"
+      },
+      "title": "Lodi, CA",
+      "href": "/cities/lodi-adu-builder/",
+      "label": "Lodi",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "tracy",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Tracy",
+       "loading": "lazy"
+      },
+      "title": "Tracy, CA",
+      "href": "/cities/tracy-adu-builder/",
+      "label": "Tracy",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "manteca",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+       "alt": "Manteca",
+       "loading": "lazy"
+      },
+      "title": "Manteca, CA",
+      "href": "/cities/manteca-adu-builder/",
+      "label": "Manteca",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "galt",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075039/DJI_0105-min-scaled-1.webp",
+       "alt": "Galt",
+       "loading": "lazy"
+      },
+      "title": "Galt, CA",
+      "href": "/cities/galt-adu-builder/",
+      "label": "Galt",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "yuba-city",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074843/DJI_0147-scaled-1.webp",
+       "alt": "Yuba City",
+       "loading": "lazy"
+      },
+      "title": "Yuba City, CA",
+      "href": "/cities/yuba-city-adu-builder/",
+      "label": "Yuba City",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "marysville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074843/DSC8321.webp",
+       "alt": "Marysville",
+       "loading": "lazy"
+      },
+      "title": "Marysville, CA",
+      "href": "/cities/marysville-adu-builder/",
+      "label": "Marysville",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "santa-cruz",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01050555/DJI_0978-1-scaled.jpg",
+       "alt": "Santa Cruz",
+       "loading": "lazy"
+      },
+      "title": "Santa Cruz, CA",
+      "href": "/cities/santa-cruz-adu-builder/",
+      "label": "Santa Cruz",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "scotts-valley",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075223/Untitled-8.webp",
+       "alt": "Scotts Valley",
+       "loading": "lazy"
+      },
+      "title": "Scotts Valley, CA",
+      "href": "/cities/scotts-valley-adu-builder/",
+      "label": "Scotts Valley",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "watsonville",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+       "alt": "Watsonville",
+       "loading": "lazy"
+      },
+      "title": "Watsonville, CA",
+      "href": "/cities/watsonville-adu-builder/",
+      "label": "Watsonville",
+      "arrow": "@icon/27add722"
+     },
+     {
+      "city": "capitola",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075408/DJI_0490.webp",
+       "alt": "Capitola",
+       "loading": "lazy"
+      },
+      "title": "Capitola, CA",
+      "href": "/cities/capitola-adu-builder/",
+      "label": "Capitola",
+      "arrow": "@icon/27add722"
+     }
+    ],
+    "more": "Show 12 more",
+    "icons": {
+     "arrow": "@icon/16a20533",
+     "more": "@icon/5c95e091"
+    },
+    "script": "document.addEventListener(\"click\",function(e){var b=e.target.closest(\".cbr-more\");if(!b)return;var w=b.closest(\".cities-by-region\");if(!w)return;w.querySelectorAll(\".cbr-extra\").forEach(function(c){c.classList.remove(\"cbr-extra\");});var mw=b.closest(\".adu-cities-dir__morewrap\");(mw||b).remove();});"
+   },
+   "text2": "<div><div>Each city page covers area-specific permitting, pricing, and design notes, so you can see exactly what to expect where you live.</div></div>"
+  },
+  "bayAreaRegulations": {
+   "eyebrow": "<p>regulations</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Bay Area ADU Regulations"
+   },
+   "text": "<div><div>Setback rules, parking requirements, size limits, and utility standards shift from one city to the next, and sometimes from one county to the next. Most homeowners don’t want to handle it all alone. Our team of ADU contractors in the Bay Area handles the permitting process directly, city by city, so your project stays fully compliant from day one.</div></div>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/6b1bdefb",
+      "titleTag": "h3",
+      "title": "Maximum ADU Size",
+      "description": "Size limits for detached ADUs and Junior ADUs are set by California state law but applied differently from city to city across the Bay Area. We confirm the maximum allowed for your specific lot and zoning before design begins."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/43e26afb",
+      "titleTag": "h3",
+      "title": "Setback Rules",
+      "description": "Side and rear setbacks for ADUs are defined by state standards, while front setbacks depend on your local zoning district. Conversions of existing structures often need no added setback — we check the exact rules for your address."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/93783ea8",
+      "titleTag": "h3",
+      "title": "Parking Requirements",
+      "description": "Many Bay Area homes qualify for reduced or waived ADU parking, especially near public transit, and garage conversions typically need no replacement parking. We verify what applies at your property."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/722f25c4",
+      "titleTag": "h3",
+      "title": "Utility Connections",
+      "description": "Detached ADUs usually need their own water, sewer, and electrical connections, while attached units and JADUs can often share existing systems. Requirements vary by city and utility provider, and our team handles the coordination."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/c541d9ba",
+      "titleTag": "h3",
+      "title": "Height Limits",
+      "description": "Height allowances for one- and two-story ADUs are governed by state minimums and local zoning, and vary across Bay Area cities. We design your unit within the exact limit for your zone."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/c4777ebd",
+      "titleTag": "h3",
+      "title": "ADU Zoning",
+      "description": "ADUs are permitted in nearly every residential zone across the Bay Area. We confirm lot eligibility, setbacks, and easements with your local city before starting your project."
+     }
+    }
+   ]
+  },
+  "whyBuildImkat": {
+   "eyebrow": "<p>why choose IMKAT</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Why build with IMKAT Homes?"
+   },
+   "text": "<div><div>IMKAT has been building homes since 1981. We’re a licensed contractor with design and construction handled fully in-house. Our team has completed more than 4,500 projects, backed by offices in Pleasanton and Sacramento and a solid warranty on our work. That track record is a big reason we’re considered one of the best ADU companies in the Bay Area.</div></div>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Features"
+     }
+    },
+    {
+     "title": {
+      "tag": "h4",
+      "html": "Specializing in ADUs"
+     }
+    },
+    {
+     "title": {
+      "tag": "h4",
+      "html": "ADU Built in Just 8 Months"
+     }
+    },
+    {
+     "title": {
+      "tag": "h4",
+      "html": "Financing Options Available"
+     }
+    },
+    {
+     "title": {
+      "tag": "h4",
+      "html": "3 Months of Free Assisted Living for Retirees"
+     }
+    },
+    {
+     "title": {
+      "tag": "h4",
+      "html": "Over 250 ADUs Built"
+     }
+    }
+   ],
+   "items2": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "General Contractors"
+     },
+     "icon": {
+      "svg": "@icon/b8eeedad"
+     },
+     "icon2": {
+      "svg": "@icon/b8eeedad"
+     }
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Other ADU Contractors"
+     },
+     "icon": {
+      "svg": "@icon/bbf918f2"
+     },
+     "icon2": {
+      "svg": "@icon/b8eeedad"
+     }
+    }
+   ],
+   "photo": {
+    "svg": "@icon/855b9c82"
+   },
+   "items3": [
+    {
+     "list": {
+      "inline": false,
+      "items": [
+       {
+        "icon": "@icon/bbf918f2",
+        "html": "ADU specialists with 200+ builds"
+       }
+      ]
+     }
+    },
+    {
+     "list": {
+      "inline": false,
+      "items": [
+       {
+        "icon": "@icon/bbf918f2",
+        "html": "Average 8–10 month build timeline"
+       }
+      ]
+     }
+    },
+    {
+     "list": {
+      "inline": false,
+      "items": [
+       {
+        "icon": "@icon/bbf918f2",
+        "html": "Flexible financing plans for <span class=\"city-title\">San Jose</span> homeowners"
+       }
+      ]
+     }
+    },
+    {
+     "list": {
+      "inline": false,
+      "items": [
+       {
+        "icon": "@icon/bbf918f2",
+        "html": "Exclusive benefit for senior homeowners"
+       }
+      ]
+     }
+    },
+    {
+     "list": {
+      "inline": false,
+      "items": [
+       {
+        "icon": "@icon/bbf918f2",
+        "html": "Proven experience with 200+ completed ADUs"
+       }
+      ]
+     }
+    }
+   ],
+   "title2": {
+    "tag": "h4",
+    "html": "Create a comfortable, modern ADU that adds space, value, and rental income to your <span class=\"city-title\">San Jose</span> home."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo2": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "Your <span class=\"city-title\">San Jose</span> ADU starts with the right estimate"
+  },
+  "noTemplateBuilds": {
+   "eyebrow": "<p>financing options</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Flexible ADU Financing Options"
+   },
+   "text": "<div><div>We offer several ways to fund your project, including loans, HELOC options, and in-house financing plans. Monthly payments can often fit comfortably into your existing budget, and our team will walk you through the numbers before you commit to anything.</div></div>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/d2556bcd",
+      "html": "<b>Home Equity Loans (HELoan):</b>Get funds upfront with a fixed interest rate and predictable payments."
+     },
+     {
+      "icon": "@icon/07debd25",
+      "html": "<b>HELOC:</b> Borrow as needed, ideal for phased pool house construction."
+     },
+     {
+      "icon": "@icon/cf4746b7",
+      "html": "<b>Cash-Out Refinance:</b> Use your home’s increased value to pay for your new ADU project."
+     },
+     {
+      "icon": "@icon/0d38f72e",
+      "html": "<b>Fast Approval Process:</b> Quick pre-qualification and same-week approvals through trusted lenders."
+     }
+    ]
+   },
+   "button": {
+    "href": "/adu-finance/",
+    "target": "_blank",
+    "icon": "@icon/0fbc9784",
+    "label": "Check Financing Eligibility"
+   }
+  },
+  "bayAreaClients": {
+   "eyebrow": "<p>Testimonials</p>",
+   "title": {
+    "tag": "h2",
+    "html": "What Our Bay Area Clients Say"
+   },
+   "text": "<div><div>IMKAT made the whole process painless from start to finish.”` · `”Our new ADU brings in more rent than we expected.”` · `”We hold a 4.9★ rating across our Bay Area projects.</div></div>",
+   "reviews": {}
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Get a Free Rental-ROI Estimate"
+   },
+   "text": "<div><div>Curious what your property could earn with a backyard home? Get a free rental-ROI estimate built around your specific lot. Fill out our booking form or reach our Pleasanton team directly to get started.</div></div>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADY Together"
+   },
+   "text2": "<p>From the first sketch to the final tile, IMKAT Homes delivers custom ADUs built to your lifestyle, your property, and your timeline.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Bay Area ADU FAQ",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "How much does an ADU cost in the Bay Area?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-86739d6 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"86739d6\" data-widget_type=\"text-editor.default\"> <div><div>Cost depends on size, type, and finishes, with garage conversions on the lower end and custom detached units on the higher end.</div></div> </div>"
+    },
+    {
+     "question": "How long does it take to build?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-c9a35fe elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"c9a35fe\" data-widget_type=\"text-editor.default\"> <div><div>Most projects move from design through completion within several months, depending on scope and permitting timelines.</div></div> </div>"
+    },
+    {
+     "question": "Do you handle permits?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-22a3701 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"22a3701\" data-widget_type=\"text-editor.default\"> <div><div>Yes, our team manages the entire permitting process directly with your local city or county.</div></div><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "Which cities do you serve?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-c9e35be elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"c9e35be\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><div><div>We build throughout the East Bay and South Bay, plus Sacramento.</div></div></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent it out?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-22e1d85 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"22e1d85\" data-widget_type=\"text-editor.default\"> <div><div>Yes, a backyard home is a common way to generate steady rental income in this market.</div></div> </div>"
+    }
+   ]
+  }
+ }
+}

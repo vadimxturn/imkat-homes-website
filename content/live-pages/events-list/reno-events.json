@@ -1,23 +1,16 @@
 {
  "path": "/reno/events/",
- "root": {
-  "id": "7497",
-  "postType": "elementor_library",
-  "type": "archive",
-  "cls": "elementor elementor-7497 elementor-location-archive"
- },
- "order": [
-  "allEvents"
- ],
+ "like": "/events/",
  "sections": {
   "allEvents": {
-   "title": {
-    "tag": "h1",
-    "html": "Events"
-   },
-   "note": {
-    "text": "No events found.",
-    "className": "no-found"
+   "events": {
+    "events": [],
+    "icons": {
+     "location": null,
+     "time": null,
+     "date": null
+    },
+    "none": "No events found."
    }
   }
  }

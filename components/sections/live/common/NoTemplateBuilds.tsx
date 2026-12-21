@@ -16,10 +16,12 @@ export default function NoTemplateBuilds({ s, c }: SectionProps<NoTemplateBuilds
         <Button id="6dcb2b69" cls="elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit" d={s.button} c={c} />
       </Box>
       <Box id="78edacd1" settings='{"background_background":"classic"}' c={c}>
-        <Box id="1501390e" c={c}>
-          <Text id="23960748" d={s.text2} c={c} />
-          <Icon id="7014eb4c" cls="elementor-view-default" d={s.icon} c={c} />
-        </Box>
+        {s.text2 && (
+          <Box id="1501390e" c={c}>
+            <Text id="23960748" d={s.text2} c={c} />
+            {s.icon && <Icon id="7014eb4c" cls="elementor-view-default" d={s.icon} c={c} />}
+          </Box>
+        )}
       </Box>
     </Box>
   );

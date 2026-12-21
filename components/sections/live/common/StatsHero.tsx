@@ -16,12 +16,12 @@ export default function StatsHero({ s, c }: SectionProps<StatsHeroData>) {
       <Box id="cf592c4" settings='{"background_background":"classic"}' c={c}>
         {s.title && (
           <Box id="a557ad7" c={c}>
-            {s.eyebrow && <Text id="813d3b4" cls="elementor-widget__width-auto" d={s.eyebrow} c={c} />}
-            {s.text && <Text id="62c0cde" cls="elementor-widget__width-auto" d={s.text} c={c} />}
-            <Heading id="418bc52" cls="elementor-hidden-tablet elementor-hidden-mobile" d={s.title} c={c} />
+            {s.eyebrow !== undefined && <Text id="813d3b4" cls="elementor-widget__width-auto" d={s.eyebrow} c={c} />}
+            {s.text !== undefined && <Text id="62c0cde" cls="elementor-widget__width-auto" d={s.text} c={c} />}
+            <Heading id="418bc52" d={s.title} c={c} />
             {s.title2 && <Heading id="c0bb6e7" d={s.title2} c={c} />}
             {s.title3 && <Heading id="be49953" cls="elementor-hidden-widescreen elementor-hidden-desktop" d={s.title3} c={c} />}
-            {s.text2 && <Text id="096e486" d={s.text2} c={c} />}
+            {s.text2 !== undefined && <Text id="096e486" d={s.text2} c={c} />}
           </Box>
         )}
         {s.button && <Button id="82ad2c5" cls="elementor-align-left elementor-mobile-align-justify" d={s.button} c={c} />}

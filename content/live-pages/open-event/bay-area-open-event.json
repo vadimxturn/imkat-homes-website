@@ -1,0 +1,96 @@
+{
+ "path": "/bay-area/open-event/",
+ "like": "/open-event/",
+ "sections": {
+  "statsHero": {
+   "title2": {
+    "html": "ADU Events, Open Houses and Seminars Across the Bay Area"
+   },
+   "text2": "<p>See finished ADUs in person, meet the team that builds them, and get straight answers on what you can build, what it costs, and how your city’s permitting works.</p>",
+   "cards": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Walk through completed accessory dwelling units and see the design, finishes and space planning in person."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Free advice from licensed ADU builders, and a clear answer on how to start your own project."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Learn what an ADU costs in the Bay Area, what financing looks like, and how permitting works in your specific city."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "See modern ADU layouts, materials and backyard design ideas suited to Bay Area lots."
+      }
+     }
+    }
+   }
+  },
+  "findEventNear": {
+   "text": "<p>Upcoming IMKAT events across the Bay Area. Visit completed ADUs, meet our builders, and get what you need to start your own project.</p>"
+  },
+  "benefits": {
+   "text": "<p>Discover how an ADU can turn your property into an income source, a retirement plan, or a modern family space — all without leaving the Bay Area.</p>",
+   "title2": {
+    "html": "Earn Rental Income"
+   },
+   "text2": "<p> A one-bedroom ADU in the Bay Area rents for roughly $2,100 to $4,200 a month depending on your city <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\"></span></p>",
+   "text3": "<p>Add a finished, permitted unit with its own kitchen and bath — room for guests, a home office, or family staying close.</p>",
+   "text4": "<p>Build a flexible space that adapts as your family changes.</p>",
+   "text5": "<p>IMKAT handles design, permits and construction from start to finish — including your city’s specific requirements.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Downsize into a single-level, low-maintenance ADU and rent the main house, or keep parents close without moving them.</p>"
+     },
+     "1": {
+      "text": "<p>A permitted ADU adds finished square footage and a second income stream to one of the most valuable pieces of land in the country. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\"></span></p>"
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  },
+  "latestCards": {
+   "text": "<p>A few of the ADUs we have recently built across California.</p>"
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "Who should attend these events?",
+     "answerHtml": "<p>Our events suit:</p><ul><li>Homeowners interested in building an ADU</li><li>Families planning for multigenerational living</li><li>Property owners looking to create rental income</li><li>Anyone exploring retirement housing options</li></ul><p>No prior knowledge needed.</p>"
+    },
+    {
+     "question": "Are the events free to attend?",
+     "answerHtml": "<p>Yes. All IMKAT educational events and open houses are completely free. Our goal is to provide clear, helpful information so you can make confident decisions.</p>"
+    },
+    {
+     "question": "Can I see a real ADU in person?",
+     "answerHtml": "<p>Yes. Many of our events include open house tours where you can walk through completed ADUs, see finishes, and experience the space firsthand.</p>"
+    },
+    {
+     "question": "What types of events does IMKAT host?",
+     "answerHtml": "<p>IMKAT hosts a range of educational and in-person events to help homeowners learn about ADUs in different ways.</p><p><strong>Open House Tours</strong></p><p>Visit completed ADUs, walk through the space, see finishes, and experience what it feels like to live in one.</p><p><strong>Educational Seminars</strong></p><p>Presentations covering ADU costs, timelines, financing options, design choices and the full building process step by step.</p><p><strong>Homeowner Workshops</strong></p><p>Smaller, interactive sessions on specific topics such as planning retirement housing, creating rental income, or maximizing property value.</p><p><strong>Community &amp; Trade Shows</strong></p><p>Meet our team at local home improvement expos, community events and housing shows.</p><p><strong>Private Property Consultations</strong></p><p>By request, one-on-one meetings to review your property and discuss what is possible.</p>"
+    },
+    {
+     "question": "Do you host events across the whole Bay Area?",
+     "answerHtml": "<p>We run events in different parts of the region rather than one fixed location. Join the notify list and tell us your area — East Bay, Peninsula, South Bay or North Bay — and we will let you know when something is happening near you.</p>"
+    }
+   ]
+  }
+ }
+}

@@ -288,12 +288,17 @@ def r_icon_box(d):
 
 
 def p_icon(w):
-    wrap = only(w, 'div', 'elementor-icon-wrapper')
-    return {'svg': inner(only(wrap, 'div', 'elementor-icon'))}
+    icon = only(only(w, 'div', 'elementor-icon-wrapper'), None, 'elementor-icon')
+    if icon.name == 'a' and not set(icon.attrs) - {'class', 'href', 'target', 'rel'}:
+        return {'svg': inner(icon), 'to': parse_link(icon)}
+    if icon.name != 'div':
+        raise Mismatch(f'icon in a <{icon.name}>')
+    return {'svg': inner(icon)}
 
 
 def r_icon(d):
-    return f'<div class="elementor-icon-wrapper"><div class="elementor-icon">{d["svg"]}</div></div>'
+    tag = 'a' if 'to' in d else 'div'
+    return f'<div class="elementor-icon-wrapper"><{tag} class="elementor-icon"{link_attrs(d["to"]) if "to" in d else ""}>{d["svg"]}</{tag}></div>'
 
 
 def p_html(w):
@@ -535,7 +540,8 @@ def tree(html):
                 if t:
                     out.append(('T', t))
                 continue
-            a = tuple(sorted((k, ' '.join(v) if isinstance(v, list) else v) for k, v in c.attrs.items()))
+            # a style's line breaks are spacing too (inner() collapses them)
+            a = tuple(sorted((k, ' '.join(v) if isinstance(v, list) else WS.sub(' ', v) if k == 'style' else v) for k, v in c.attrs.items()))
             out.append(('<', c.name, a))
             if c.name not in ('style', 'script'):
                 walk(c)
@@ -652,6 +658,42 @@ KINDS['calculator'] = (p_calculator, None)
 
 
 # ---------- the city list of /cities/ and /reno/cities/: search box, city cards, "Show more" ----------
+def p_city_card(item, base, extra):
+    """One city card: its classes are `base`, then `extra` on the cards a "Show more" button shows. Returns it and its arrow"""
+    want = base.split()
+    if item['class'][:len(want)] != want or item['class'][len(want):] not in ([], [extra]) or set(item.attrs) - {'data-city'} != {'class'}:
+        raise Mismatch('city card')
+    image, meta = kids(item) if len(kids(item)) == 2 else (None, only(item))
+    mparts = kids(meta)
+    h3, lw = kids(mparts[0])
+    a = only(lw, 'a')
+    if set(a.attrs) - {'aria-label'} != {'href'} or image is not None and image['class'] != ['model-city-image'] or meta['class'] != ['model-city-meta']:
+        raise Mismatch('city card parts')
+    card = {**({'city': item['data-city']} if item.get('data-city') is not None else {}), **({} if image is None else {'photo': parse_photo(only(image, 'img'))}),
+            'title': text_of(h3), 'href': a['href'], **({'label': a['aria-label']} if a.get('aria-label') is not None else {})}
+    if extra in item['class']:
+        card['extra'] = True
+    if len(mparts) == 2:
+        if mparts[1]['class'] != ['model-city-description']:
+            raise Mismatch('city card description')
+        card['description'] = inner(mparts[1])
+    elif len(mparts) != 1:
+        raise Mismatch('city card meta')
+    return card, inner(a)
+
+
+def r_city_card(c, arrow, base, extra):
+    label = f' aria-label="{esc(c["label"])}"' if 'label' in c else ''
+    return (f'<div class="{base}{" " + extra if c.get("extra") else ""}"' + (f' data-city="{esc(c["city"])}"' if 'city' in c else '') + '>'
+            + (f'<div class="model-city-image">{render_photo(c["photo"])}</div>' if 'photo' in c else '') +
+            f'<div class="model-city-meta"><div class="model-city-title-wrapper"><h3 class="model-city-title">{esc(c["title"])}</h3>'
+            f'<div class="model-city-link-wrapper"><a{label} href="{esc(c["href"])}">{arrow}</a></div></div>'
+            + (f'<div class="model-city-description">{c["description"]}</div>' if 'description' in c else '') + '</div></div>')
+
+
+DIR_CARD = 'model-city-item adu-cities-dir__card'
+
+
 def p_city_directory(w):
     body = shortcode_body(w)
     parts = kids(body)
@@ -674,25 +716,9 @@ def p_city_directory(w):
     blabel, bicon = kids(btn)
     cards, arrow = [], None
     for item in kids(grid):
-        if item['class'] not in (['model-city-item', 'adu-cities-dir__card'], ['model-city-item', 'adu-cities-dir__card', 'is-extra']) or set(item.attrs) != {'class', 'data-city'}:
-            raise Mismatch('city card')
-        image, meta = kids(item) if len(kids(item)) == 2 else (None, only(item))
-        mparts = kids(meta)
-        tw = mparts[0]
-        h3, lw = kids(tw)
-        a = only(lw, 'a')
-        if set(a.attrs) != {'aria-label', 'href'} or image is not None and image['class'] != ['model-city-image'] or meta['class'] != ['model-city-meta']:
-            raise Mismatch('city card parts')
-        arrow = inner(a)
-        card = {'city': item['data-city'], **({} if image is None else {'photo': parse_photo(only(image, 'img'))}), 'title': text_of(h3), 'href': a['href'], 'label': a['aria-label']}
-        if 'is-extra' in item['class']:
-            card['extra'] = True
-        if len(mparts) == 2:
-            if mparts[1]['class'] != ['model-city-description']:
-                raise Mismatch('city card description')
-            card['description'] = inner(mparts[1])
-        elif len(mparts) != 1:
-            raise Mismatch('city card meta')
+        card, arrow = p_city_card(item, DIR_CARD, 'is-extra')
+        if 'city' not in card or 'label' not in card:
+            raise Mismatch('city card without its city')
         cards.append(card)
     if empty.name != 'p' or empty['class'] != ['adu-cities-dir__empty'] or set(empty.attrs) != {'class', 'hidden'}:
         raise Mismatch('city list empty line')
@@ -703,12 +729,7 @@ def p_city_directory(w):
 
 def r_city_directory(d):
     i = d['icons']
-    cards = ''.join(
-        f'<div class="model-city-item adu-cities-dir__card{" is-extra" if c.get("extra") else ""}" data-city="{esc(c["city"])}">'
-        + (f'<div class="model-city-image">{render_photo(c["photo"])}</div>' if 'photo' in c else '') +
-        f'<div class="model-city-meta"><div class="model-city-title-wrapper"><h3 class="model-city-title">{esc(c["title"])}</h3>'
-        f'<div class="model-city-link-wrapper"><a aria-label="{esc(c["label"])}" href="{esc(c["href"])}">{i["arrow"]}</a></div></div>'
-        + (f'<div class="model-city-description">{c["description"]}</div>' if 'description' in c else '') + '</div></div>' for c in d['cards'])
+    cards = ''.join(r_city_card(c, i['arrow'], DIR_CARD, 'is-extra') for c in d['cards'])
     m = d['more']
     return (f'<div class="elementor-shortcode"><div class="adu-cities-dir adu-cities-dir--cards"><div class="adu-cities-dir__searchwrap"><label class="adu-cities-dir__search">{i["search"]}'
             f'<input aria-label="{esc(d["search"]["label"])}" placeholder="{esc(d["search"]["placeholder"])}" type="text"/></label></div>'

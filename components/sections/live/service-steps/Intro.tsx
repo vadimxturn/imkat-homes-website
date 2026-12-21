@@ -54,7 +54,7 @@ export default function Intro({ s, c }: SectionProps<IntroData>) {
                 {s.title2 && (
                   <Box id="3254e08" c={c}>
                     <Heading id="c3c88eb" d={s.title2} c={c} />
-                    {s.text3 && <Text id="026091e" d={s.text3} c={c} />}
+                    {s.text3 !== undefined && <Text id="026091e" d={s.text3} c={c} />}
                   </Box>
                 )}
               </Box>

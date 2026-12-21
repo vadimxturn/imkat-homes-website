@@ -1,5 +1,5 @@
 // Elementor section 9957e2b (the events list). Written by scripts/live-pages.py; its content: content/live-pages/.
-import { Box, Heading, Note } from '@/components/sections/live/widgets';
+import { Box, Events, Heading } from '@/components/sections/live/widgets';
 import type { SectionProps } from '@/components/sections/live/context';
 import type { AllEventsData } from './types';
 
@@ -9,7 +9,7 @@ export default function AllEvents({ s, c }: SectionProps<AllEventsData>) {
       <Box id="879b5e3" c={c}>
         <Heading id="998675e" cls="elementor-widget__width-inherit" d={s.title} c={c} />
       </Box>
-      <Note id="7d59800" cls="elementor-widget__width-inherit" d={s.note} c={c} />
+      <Events id="7d59800" cls="elementor-widget__width-inherit" eager={3} d={s.events} c={c} />
     </Box>
   );
 }

@@ -51,13 +51,13 @@ export default function Reasons({ s, c }: SectionProps<ReasonsData>) {
           <Box id="07895a6" c={c}>
             <Box id="e8a54dd" settings='{"background_background":"classic"}' c={c}>
               <Heading id="42c7579" d={s.title5} c={c} />
-              {s.text4 && <Text id="1f99a36" d={s.text4} c={c} />}
+              {s.text4 !== undefined && <Text id="1f99a36" d={s.text4} c={c} />}
             </Box>
             {s.title6 && (
               <Box id="11b06e4" settings='{"background_background":"classic"}' c={c}>
                 <Box id="c6c4495" c={c}>
                   <Heading id="f7b41a4" d={s.title6} c={c} />
-                  {s.text5 && <Text id="bb135f1" d={s.text5} c={c} />}
+                  {s.text5 !== undefined && <Text id="bb135f1" d={s.text5} c={c} />}
                 </Box>
               </Box>
             )}
@@ -66,7 +66,7 @@ export default function Reasons({ s, c }: SectionProps<ReasonsData>) {
         {s.title7 && (
           <Box id="3eb6b4d" settings='{"background_background":"classic"}' c={c}>
             <Heading id="ac2e1d0" d={s.title7} c={c} />
-            {s.text6 && <Text id="ed8bbef" d={s.text6} c={c} />}
+            {s.text6 !== undefined && <Text id="ed8bbef" d={s.text6} c={c} />}
           </Box>
         )}
       </Box>

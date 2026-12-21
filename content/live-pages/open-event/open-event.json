@@ -1,0 +1,525 @@
+{
+ "path": "/open-event/",
+ "root": {
+  "id": "957",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-957"
+ },
+ "order": [
+  "statsHero",
+  "findEventNear",
+  "getNotifiedAbout",
+  "benefits",
+  "reviewsWall",
+  "client/interior",
+  "latestCards",
+  "faq"
+ ],
+ "classes": {
+  "83f701a": "e-con-full e-flex e-con e-child",
+  "652a413": "e-con-full e-flex e-con e-child"
+ },
+ "ids": {
+  "b1ce8d4": "d644e47",
+  "ddb3084": "38a7f93",
+  "d3dee3e": "a3005e9",
+  "2f522a4": "2af0076",
+  "9780b8d": "cdce068",
+  "29cfd85": "236d958",
+  "bbe113a": "824a3cd",
+  "abda727": "79f839b",
+  "761f90c": "bb31cc8",
+  "22bea7f": "5e94073",
+  "83f701a": "06e481c",
+  "e707548": "2171a0f",
+  "abc2ab9": "dcf109f",
+  "5679343": "7234bb1",
+  "a81f3ea": "d90980e",
+  "652a413": "4334c1d",
+  "2f797dc": "dfe3128",
+  "41fc521": "5db10f8",
+  "a70add9": "981b7c3",
+  "51efe00": "4d121d1",
+  "6fd14f2": "b2af48c",
+  "bb5e110": "71a4c71",
+  "1620ef8": "ed3e4a5",
+  "aaa778f": "ffe98ec",
+  "95b4427": "38d6e65",
+  "16d1532": "7c4a717",
+  "fd5b14f": "69a4365",
+  "b58760b": "0417422",
+  "e192dc0": "5e174e6",
+  "23eb26c": "e2285f7",
+  "284ca7d": "a705ba3",
+  "fd7359e": "a8a645d"
+ },
+ "sections": {
+  "statsHero": {
+   "title": {
+    "tag": "h1",
+    "html": "View the Latest IMKAT Events"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "IMKAT ADU Events, Open Houses, and Seminars"
+   },
+   "text2": "<p>Expand your home with a connected custom ADU addition that blends perfectly with your main house.</p>",
+   "button": {
+    "href": "#events",
+    "icon": "@icon/51384d76",
+    "label": "Explore Our Open House Events"
+   },
+   "cards": [
+    {
+     "card": {
+      "icon": "@icon/1d702aee",
+      "titleTag": "h3",
+      "title": "Tour Real ADUs",
+      "description": "Explore completed Accessory Dwelling Units and see professional design, finishes, and space planning in person."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/b0153811",
+      "titleTag": "h3",
+      "title": "Talk With ADU Experts",
+      "description": "Get free advice from licensed ADU builders and learn how to start your own project."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/57e6af33",
+      "titleTag": "h3",
+      "title": "Understand Costs &amp; Permits",
+      "description": "Learn about ADU pricing, financing options, and city permit requirements in California."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/6ba09366",
+      "titleTag": "h3",
+      "title": "Find Inspiration",
+      "description": "Discover modern ADU layouts, materials, and backyard design ideas for your property."
+     }
+    }
+   ]
+  },
+  "findEventNear": {
+   "eyebrow": "<p>See what’s happening near you</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Find an ADU Event Near You"
+   },
+   "text": "<p>Explore all upcoming IMKAT ADU events across California. Visit completed ADUs, meet our builders, and learn everything you need to start your own project.</p>",
+   "events": {
+    "events": [
+     {
+      "href": "/events/746-sqft-adu-open-house/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-1024x576.png",
+       "alt": "",
+       "width": 1024,
+       "height": 576,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-1024x576.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-768x432.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies.png 1200w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "title": "746 SQFT ADU Open House",
+      "location": "Rancho Cordova",
+      "time": "11:00 am - 4:00 pm",
+      "date": "December 11, 2026",
+      "more": "View Details"
+     },
+     {
+      "href": "/events/coffee-and-adus-in-concord/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1024x683.webp",
+       "alt": "",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-2048x1366.webp 2048w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "title": "Coffee and ADUs in Concord",
+      "location": "Gratitude Coffee Bar",
+      "time": "4:00 pm - 6:00 pm",
+      "date": "December 15, 2026",
+      "more": "View Details"
+     },
+     {
+      "href": "/events/duplex-adu-open-house/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/12052235/Modern-Cream-Duplex-with-Manicured-Lawn.png",
+       "alt": "",
+       "width": 1000,
+       "height": 563,
+       "className": "attachment-large size-large wp-post-image",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Duplex ADU Open House",
+      "location": "Sacramento CA",
+      "time": "11:00 am - 4:00 pm",
+      "date": "December 18, 2026",
+      "more": "View Details"
+     }
+    ],
+    "icons": {
+     "location": "@icon/b74fa78f",
+     "time": "@icon/18574b63",
+     "date": "@icon/47bacf9d"
+    }
+   }
+  },
+  "getNotifiedAbout": {
+   "eyebrow": "<p>Stay in the loop</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Get Notified About Future Events"
+   },
+   "text": "<p>Be the first to hear about upcoming ADU open houses, home tours, and events near you.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI5OTY2IiwidG9nZ2xlIjpmYWxzZX0%3D",
+    "icon": "@icon/364b3f4b",
+    "label": "Notify Me"
+   }
+  },
+  "benefits": {
+   "eyebrow": "<p>WHY adu</p>",
+   "title": {
+    "tag": "h2",
+    "html": "The Benefits of an ADU"
+   },
+   "text": "<p>Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space — all without moving.</p>",
+   "title2": {
+    "tag": "h3",
+    "html": "Earn Passive Income"
+   },
+   "text2": "<p> Earn up to <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\">$2,500/month</span> in rental income from your backyard. </p>",
+   "title3": {
+    "tag": "h3",
+    "html": "Expand<br/>Living Space"
+   },
+   "text3": "<p>Add up to 1,200 sq. ft. of extra living area perfect for guests or work-from-home.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062722/image-5.png",
+     "alt": "ADU map",
+     "width": 160,
+     "height": 200,
+     "className": "attachment-full size-full wp-image-317",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h3",
+    "html": "Future-Proof Your Lifestyle"
+   },
+   "text4": "<p>Build a flexible space that adapts with your family’s changing needs.</p>",
+   "title5": {
+    "tag": "h3",
+    "html": "Simplify the Entire Process"
+   },
+   "text5": "<p>IMKAT handles design, permits, and construction start to finish.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h3",
+      "html": "The Perfect <svg fill=\"none\" height=\"33\" viewbox=\"0 0 37 33\" width=\"37\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_1425_26205)\"><path d=\"M35.8958 4.98026C35.2404 3.45049 34.3379 1.98571 32.9112 1.05585C31.6004 0.200981 29.9568 -0.098973 28.409 0.0310073C24.517 0.360957 21.6433 3.06055 19.0721 5.73514C17.2269 3.43549 14.449 2.01571 11.4896 1.71575C8.20752 1.3858 4.96076 2.66061 2.79289 5.12524C0.619977 7.59986 -0.448833 10.9793 0.17632 14.2239C0.872055 17.8433 3.93732 21.3128 6.78076 23.5924C8.66126 25.1022 10.6426 26.492 12.5836 27.9168C14.5599 29.3666 16.5362 30.8163 18.5125 32.2661C18.4217 32.771 19.1074 33.276 19.5863 32.821C22.586 29.9915 25.5908 27.1719 28.5704 24.3273C31.2626 21.7627 33.9699 19.0281 35.5983 15.6486C36.3747 14.0389 36.899 12.3091 36.9847 10.5194C37.0755 8.61971 36.6419 6.71999 35.8958 4.97526V4.98026ZM1.36613 11.0543C1.45183 10.4544 1.593 9.85952 1.79466 9.27961C1.79466 9.46958 1.81987 9.65455 1.86524 9.82952C1.68375 10.2295 1.51233 10.6344 1.36613 11.0543ZM2.82314 15.5487C2.73743 15.8336 2.88868 16.0836 3.10547 16.2236C2.8786 16.2236 2.64668 16.3285 2.52569 16.5085C2.47527 16.5835 2.4299 16.6585 2.37948 16.7335C2.34923 16.6735 2.32402 16.6135 2.29378 16.5585C2.22319 15.9536 2.14757 15.3487 2.11732 14.7388C2.43998 14.8788 2.84835 14.7888 2.91893 14.3488C2.99959 13.8339 3.12563 13.339 3.27688 12.8491C3.39283 12.7791 3.48862 12.6591 3.51887 12.4741C3.54912 12.2842 3.58946 12.0942 3.6197 11.9042C3.9827 11.0093 4.44652 10.1595 4.9658 9.3346C4.16923 11.3743 3.44829 13.444 2.82314 15.5437V15.5487ZM5.35904 16.3835C5.35904 16.2336 5.30863 16.1136 5.23805 16.0186C5.40946 15.7086 5.58087 15.3987 5.74724 15.0887C5.88841 15.8186 5.97411 16.5585 6.08503 17.2934C5.95395 17.8333 5.75733 18.3432 5.49516 18.8232C5.40442 18.0133 5.35904 17.1984 5.35904 16.3835ZM5.56575 20.8728C5.78253 20.6279 5.9842 20.3729 6.17073 20.108C6.17073 20.5529 6.17073 20.9978 6.17578 21.4428C5.96907 21.2578 5.76741 21.0628 5.56575 20.8728ZM33.7632 3.65046C33.8338 3.75044 33.8993 3.86043 33.9648 3.96541C33.859 3.99041 33.7581 4.0404 33.6724 4.14038C33.7027 3.97541 33.7329 3.81043 33.7632 3.64546V3.65046ZM33.0826 7.19992C33.2137 6.95496 33.3548 6.71499 33.501 6.47503C33.4758 6.78498 33.4456 7.09994 33.3951 7.40989C32.9263 7.83982 32.4524 8.26976 31.9835 8.69969C32.1852 8.30475 32.3818 7.90981 32.5784 7.50987C32.77 7.51487 32.9616 7.42989 33.0826 7.19492V7.19992ZM25.2682 2.53063C25.3186 2.41565 25.3387 2.30066 25.3287 2.19068C25.6664 2.02071 26.0143 1.87073 26.3723 1.74075C25.8328 2.37565 25.2883 3.01056 24.7489 3.64546C24.9253 3.27052 25.0967 2.90057 25.2732 2.52563L25.2682 2.53063ZM21.7441 4.82028C21.487 5.18023 21.24 5.54517 20.998 5.92011C20.9072 5.87512 20.8114 5.84513 20.7106 5.84513C21.0484 5.50018 21.3912 5.15523 21.7441 4.82528V4.82028ZM20.2871 22.4426C20.3526 22.4576 20.4182 22.4576 20.4837 22.4526C20.2216 23.0025 19.9544 23.5524 19.7023 24.1074C19.6519 24.2173 19.6367 24.3223 19.6418 24.4223C19.5964 24.4923 19.546 24.5573 19.4956 24.6223C19.3544 24.4473 19.1275 24.3423 18.9057 24.3623C19.0267 23.8524 19.1527 23.3475 19.2838 22.8376C19.4956 22.9625 19.7678 22.9625 19.9997 22.7276C20.0955 22.6326 20.1913 22.5376 20.2871 22.4426ZM19.8233 14.1939C19.6267 15.1487 19.4199 16.0986 19.2082 17.0534C18.9662 17.3034 18.7545 17.5883 18.5578 17.8533C18.7343 16.9434 18.8956 16.0286 19.0217 15.1087C19.0973 14.5538 19.183 13.9839 19.2233 13.419C19.43 13.164 19.6317 12.9041 19.8283 12.6391C19.7628 12.964 19.7023 13.289 19.6468 13.6139C19.6065 13.8639 19.6872 14.0639 19.8233 14.1989V14.1939ZM17.9377 7.85982C18.0587 7.86982 18.1797 7.84482 18.2906 7.77483C18.5024 7.63985 18.6234 7.39489 18.5982 7.15493C18.9007 7.41489 19.3544 7.29991 19.5611 7.02495C19.5813 7.00995 19.5964 6.99495 19.6166 6.97995C19.667 6.92996 19.7174 6.87997 19.7628 6.82498C19.546 7.17992 19.3292 7.53987 19.1074 7.89482C18.9108 7.80983 18.6839 7.82983 18.4923 8.05979C18.0789 8.56471 17.6554 9.06464 17.2269 9.55456C17.4638 8.98965 17.7008 8.42474 17.9377 7.85482V7.85982ZM10.935 20.088C11.056 19.708 11.177 19.3281 11.293 18.9531C11.4593 18.9531 11.6207 18.8931 11.7417 18.7532C11.7265 19.3081 11.7215 19.868 11.7215 20.4229C11.5854 20.8628 11.4896 21.3128 11.4392 21.7727C11.3988 21.8477 11.3585 21.9327 11.3131 22.0077C11.2375 22.1377 11.1316 22.2676 11.0358 22.4026C10.9249 21.7627 10.935 21.1078 11.0157 20.4679C11.0358 20.3129 10.9955 20.188 10.9249 20.093L10.935 20.088ZM12.634 10.3494C12.6996 10.1545 12.7701 9.9595 12.8357 9.75953C12.9163 9.51957 12.9869 9.27461 13.0525 9.02964C13.0676 9.03964 13.0878 9.04964 13.1079 9.05464C12.9718 9.48458 12.8357 9.90951 12.6996 10.3394C12.6794 10.3394 12.6542 10.3394 12.634 10.3494ZM13.9095 15.0887L14.1465 14.6888C14.0759 15.5287 14.0356 16.3735 14.0204 17.2134C13.9549 17.3584 13.8793 17.5034 13.8137 17.6483C13.8541 16.8535 13.8994 16.0586 13.9347 15.2637C13.9347 15.1987 13.9297 15.1387 13.9146 15.0837L13.9095 15.0887ZM14.4338 23.6574C14.4893 24.0224 14.5448 24.3923 14.6103 24.7573C14.4439 25.0022 14.2826 25.2522 14.1061 25.4921C14.0557 25.1672 14.0356 24.8422 14.0305 24.5123C14.1868 24.2423 14.3229 23.9524 14.4389 23.6574H14.4338ZM17.0101 27.1019C16.9445 27.4119 16.8588 27.7468 16.7933 28.0868C16.6975 28.0018 16.6068 27.9168 16.511 27.8318C16.5614 27.7718 16.6068 27.7118 16.6521 27.6468C16.7782 27.4668 16.8941 27.2769 17.0101 27.0919C17.0101 27.0919 17.0101 27.1019 17.0101 27.1069V27.1019ZM16.1782 26.0471C16.2085 25.8471 16.2488 25.6471 16.2891 25.4472C16.39 25.3372 16.4757 25.2122 16.5563 25.0772C16.5866 25.1272 16.6168 25.1822 16.6521 25.2272C16.4958 25.5021 16.3446 25.7771 16.1782 26.0521V26.0471ZM16.5715 18.8182C16.5311 19.2681 16.5009 19.718 16.4706 20.168C16.3396 20.5229 16.2034 20.8728 16.0522 21.2228C15.9665 21.4178 15.9715 21.5977 16.032 21.7477C15.8707 22.1527 15.7346 22.5676 15.6085 22.9825C15.5027 22.2026 15.4321 21.4178 15.3766 20.6329C15.5581 19.943 15.7194 19.2431 15.8606 18.5432C15.9665 18.0233 16.0522 17.4984 16.1379 16.9684C16.1833 16.9084 16.2236 16.8485 16.269 16.7885C16.4202 16.5785 16.6572 16.1736 16.9395 15.7936C16.7983 16.7985 16.6723 17.8083 16.5816 18.8182H16.5715ZM15.8858 7.49988C16.2034 7.24991 16.4807 6.97496 16.7126 6.665C16.7378 6.69 16.7681 6.71499 16.7983 6.74499L15.8152 7.70484C15.8404 7.63486 15.8657 7.56987 15.8858 7.49988ZM14.8019 3.92542C14.6708 3.97041 14.5397 4.0454 14.4086 4.14038C14.3885 3.99041 14.3582 3.84543 14.3129 3.71045C14.4792 3.78044 14.6406 3.85043 14.8019 3.93042V3.92542ZM13.9549 10.5344C14.1969 10.6844 14.5347 10.6994 14.7565 10.4794C15.1699 10.0745 15.5833 9.67455 15.9917 9.26961C15.9009 9.48957 15.8052 9.71454 15.7144 9.93451C15.4825 9.90951 15.2455 9.9995 15.1145 10.2295C14.8573 10.6694 14.691 11.1393 14.5649 11.6193C14.2524 11.9992 13.9902 12.4391 13.7482 12.8641C13.7331 12.4841 13.728 12.1042 13.7129 11.7242C13.7129 11.6392 13.6877 11.5593 13.6524 11.4893C13.7532 11.1693 13.8541 10.8494 13.9549 10.5294V10.5344ZM13.3297 5.96511C13.2743 6.18507 13.2239 6.40004 13.1684 6.62001C13.1634 6.64501 13.1533 6.675 13.1483 6.7C13.1382 6.665 13.1331 6.63001 13.123 6.59001C13.0928 6.48003 13.0323 6.39004 12.9617 6.32005C13.0777 6.20507 13.1987 6.09009 13.3146 5.97511C13.3146 5.97511 13.3197 5.97011 13.3247 5.96511H13.3297ZM12.8004 4.45534C12.8004 4.45534 12.8155 4.44534 12.8205 4.43534C12.8911 4.36035 13.0071 4.19538 13.118 4.15038C13.123 4.23537 13.1281 4.32036 13.1331 4.40534C13.1331 4.40534 13.1331 4.41534 13.1331 4.42034C12.9466 4.57032 12.7701 4.74529 12.6138 4.90527C12.6743 4.76029 12.7399 4.61031 12.7953 4.45534H12.8004ZM11.9786 8.06479C11.903 8.6697 11.6812 9.26961 11.4845 9.84952C11.4946 9.79453 11.5047 9.74454 11.5148 9.68954C11.5551 9.46958 11.4745 9.26961 11.3383 9.11963C11.5299 8.75469 11.7316 8.38974 11.9837 8.06479H11.9786ZM11.2577 4.99026C11.1871 5.14523 11.1266 5.27021 11.0963 5.3402C11.0661 5.41019 11.0409 5.48018 11.0106 5.55017C10.9199 5.51518 10.8241 5.49518 10.7233 5.50018C10.8947 5.32521 11.0711 5.15523 11.2526 4.99026H11.2577ZM10.3603 16.3985C10.7283 15.4937 11.0913 14.5888 11.4341 13.6739C11.5652 13.454 11.7013 13.244 11.8475 13.034C11.2677 14.8638 10.688 16.6985 10.1082 18.5282C10.1788 17.8133 10.2645 17.1034 10.3603 16.3935V16.3985ZM9.57883 6.0301C9.65445 6.07009 9.74016 6.09509 9.82082 6.11009C9.6847 6.25007 9.54858 6.39504 9.4175 6.54002C9.478 6.37005 9.52841 6.20007 9.57379 6.0301H9.57883ZM10.0779 7.69485C9.95694 8.23976 9.75024 8.77468 9.57883 9.28461C9.357 9.93451 9.12509 10.5794 8.89822 11.2243C8.85788 11.3093 8.81755 11.3943 8.77722 11.4793C8.77722 10.8544 8.77722 10.2295 8.77722 9.60456C9.17046 8.93966 9.59395 8.29475 10.083 7.69985L10.0779 7.69485ZM7.91511 4.49533C7.9504 4.46534 7.99074 4.44034 8.03107 4.41034C8.19744 4.36035 8.36885 4.30536 8.53522 4.26037C8.54027 4.27536 8.55035 4.29036 8.56043 4.30036C8.29827 4.75529 8.04619 5.21522 7.78403 5.67515C7.77899 5.3852 7.56725 5.14023 7.32021 5.05025C7.50675 4.85528 7.70337 4.6703 7.91511 4.49533ZM7.34542 21.9577C7.42104 21.8577 7.48658 21.7577 7.55716 21.6577C7.66808 21.9577 7.99074 22.0777 8.2781 22.0277C8.35373 22.2476 8.44448 22.4626 8.53522 22.6776C8.4596 22.7976 8.42431 22.9525 8.4596 23.1225C8.47473 23.2075 8.49489 23.2875 8.5201 23.3675C8.02099 22.9825 7.52187 22.5926 7.03284 22.1876C7.1488 22.1427 7.25971 22.0677 7.34038 21.9577H7.34542ZM17.5949 23.3975C17.5949 23.3975 17.5949 23.3675 17.5949 23.3575C17.5999 22.8176 17.6201 22.2826 17.6403 21.7427C17.7209 21.4578 17.7966 21.1678 17.8722 20.8778C17.8722 20.8678 17.8823 20.8528 17.8823 20.8429C18.094 20.5579 18.3058 20.2729 18.5175 19.988C18.3663 20.6079 18.2201 21.2328 18.0587 21.8477C17.9226 22.3626 17.7865 22.8925 17.5899 23.3925L17.5949 23.3975ZM18.1293 29.2566C18.1293 29.2566 18.1444 29.2416 18.1495 29.2266C18.9208 27.8818 19.7023 26.532 20.5846 25.2572C19.8081 26.487 19.1376 27.7818 18.5982 29.1416C18.5629 29.2266 18.5528 29.3066 18.5528 29.3766C18.4671 29.3316 18.3713 29.3066 18.2503 29.3066C18.1999 29.3066 18.1646 29.2816 18.1293 29.2516V29.2566ZM19.3443 31.3363C18.9914 31.0763 18.6335 30.8163 18.2806 30.5564C18.7091 30.5314 18.9007 30.1514 18.8452 29.8165C18.8603 29.8265 18.8805 29.8365 18.8956 29.8415C18.7393 30.4114 19.4502 31.0863 19.914 30.5114C19.9493 30.4714 19.9796 30.4264 20.0098 30.3864C20.0098 30.3864 20.0098 30.3864 20.0098 30.3814C20.3476 29.9565 20.6652 29.5165 20.9677 29.0666C21.0988 29.2116 21.3055 29.2966 21.5172 29.2866C20.7913 29.9715 20.0653 30.6564 19.3342 31.3413L19.3443 31.3363ZM23.2364 20.9628C23.06 20.8878 22.8482 20.8778 22.6667 20.9678C23.0398 20.4179 23.4028 19.863 23.7607 19.3081C23.5792 19.858 23.3977 20.4079 23.2364 20.9628ZM25.0665 5.70515C24.9808 5.85013 24.9707 5.9951 25.001 6.13008C24.8295 6.46003 24.6581 6.78998 24.4918 7.12493C24.2447 6.77998 23.6952 6.66 23.4683 7.14493C22.9137 8.33975 22.2936 9.49457 21.613 10.6194C21.85 9.79453 22.1374 8.98465 22.4449 8.18477C22.5205 8.14978 22.5961 8.09978 22.6667 8.0148C23.7204 6.77998 24.769 5.54517 25.8227 4.31036C25.5908 4.78529 25.3438 5.25022 25.0615 5.70515H25.0665ZM26.6294 20.3079C26.5689 20.4229 26.5538 20.5429 26.5638 20.6529C26.3319 20.9828 26.095 21.3078 25.8631 21.6377C26.0345 21.2678 26.2059 20.9028 26.3773 20.5329C26.5689 20.2379 26.7655 19.948 26.952 19.653C26.8411 19.868 26.7403 20.088 26.6294 20.3029V20.3079ZM26.7403 15.4487C27.0226 14.6938 27.3049 13.9339 27.5822 13.179C27.6528 13.034 27.7234 12.8941 27.794 12.7491C27.4411 13.6489 27.0882 14.5488 26.7353 15.4487H26.7403ZM27.7335 8.6597C27.6074 8.6747 27.4814 8.72469 27.3654 8.81468C27.2041 8.94466 27.0529 9.07464 26.9016 9.20962C27.0529 8.92466 27.2041 8.6397 27.3554 8.35475C27.4108 8.32475 27.4663 8.27976 27.5167 8.22477C27.7083 8.0198 27.8948 7.80983 28.0864 7.60486C27.9805 7.95981 27.8595 8.30975 27.7335 8.6597ZM27.9251 2.45064C28.0309 2.11069 28.1318 1.76574 28.2175 1.4158C28.2276 1.3758 28.2326 1.34081 28.2326 1.30081C28.4847 1.27082 28.7317 1.25082 28.9888 1.24582C28.6359 1.64576 28.278 2.0507 27.9251 2.45064ZM28.8477 13.499C29.0191 13.064 29.1905 12.6291 29.3569 12.1942C29.4879 12.2692 29.6442 12.3041 29.8005 12.2692L28.8477 13.494V13.499ZM31.2172 2.32566C30.5164 3.09554 29.8156 3.86043 29.1098 4.63031C29.5736 3.55547 30.0324 2.48064 30.4963 1.4058C30.4963 1.4058 30.4963 1.3958 30.4963 1.3908C30.8996 1.48079 31.2928 1.60577 31.6659 1.78574C32.0894 1.99071 32.4625 2.26067 32.8002 2.56062C32.7095 2.63561 32.644 2.7456 32.6188 2.89557C32.4877 3.61546 32.3566 4.33536 32.2255 5.06025C31.5953 5.65016 30.9702 6.25006 30.3601 6.85497C31.0105 5.61516 31.6256 4.35535 32.1953 3.08055C32.4625 2.48564 31.7264 1.75575 31.2071 2.32566H31.2172ZM30.5265 8.78468C30.5265 8.6847 30.5265 8.58471 30.5114 8.48973C30.6324 8.36474 30.7534 8.23976 30.8794 8.11478C30.7635 8.33975 30.6425 8.55972 30.5265 8.78468ZM32.5583 9.87452C32.3768 10.2495 32.1953 10.6244 32.0138 11.0043C31.9533 10.8544 31.8373 10.7294 31.7012 10.6594C31.9886 10.3994 32.2709 10.1345 32.5583 9.87452ZM31.7113 16.1886C31.9986 15.5787 32.2709 14.9637 32.523 14.3388C32.523 14.3338 32.528 14.3288 32.533 14.3238C32.5532 14.2738 32.5784 14.2239 32.5986 14.1739C32.6793 13.9689 32.6288 13.7789 32.5078 13.6389C32.8809 13.249 33.2691 12.8691 33.6674 12.5041C33.0977 13.7739 32.4373 14.9987 31.7163 16.1886H31.7113ZM33.6069 10.9194C33.5162 10.9943 33.4204 11.0693 33.3296 11.1493C33.5464 10.6994 33.7632 10.2545 33.98 9.80453C33.8791 10.1845 33.7531 10.5544 33.6069 10.9194ZM34.7614 6.39504C34.7816 6.12008 34.7866 5.84013 34.7866 5.56517C34.9026 5.84513 35.0135 6.12508 35.1093 6.41004C34.9984 6.37005 34.8774 6.36005 34.7614 6.39504ZM35.4874 12.2392C35.5479 11.8392 35.5933 11.4293 35.6134 11.0143C35.6437 10.9294 35.679 10.8494 35.7092 10.7644C35.6739 11.2593 35.5933 11.7492 35.4874 12.2342V12.2392ZM35.7395 10.2995C35.6588 10.0945 35.4622 9.92951 35.2454 9.88451C35.3967 9.26461 35.4924 8.6347 35.5328 7.9948C35.679 8.73969 35.7546 9.49957 35.7395 10.2595C35.7395 10.2745 35.7395 10.2895 35.7395 10.3045V10.2995Z\" fill=\"#D71D1C\"></path></g><defs><clippath id=\"clip0_1425_26205\"><rect fill=\"white\" height=\"33\" width=\"37\"></rect></clippath></defs></svg><br/>Retirement Plan"
+     },
+     "text": "<p>Thousands of retirees are downsizing with accessible, low-maintenance ADUs.</p>"
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Increase Property Value"
+     },
+     "text": "<p>Boost your home’s value by <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\">25%–35%</span> with a quality-built ADU. </p>"
+    }
+   ]
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "client/interior": {
+   "head": {
+    "id": "imk-int-title",
+    "eyebrow": "Interior Design Packages",
+    "title": "Pick a finish package. We handle the rest.",
+    "text": "Curated modern, classic, and premium packages make your ADU look stunning inside and out — no endless showroom trips."
+   },
+   "photo": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075836/image-7.webp",
+    "alt": "ADU interior with a finished kitchen and living area",
+    "className": "imk-int__img imk-int__img--main",
+    "decoding": "async",
+    "loading": "lazy"
+   },
+   "packages": [
+    {
+     "title": "Modern",
+     "text": "Clean lines, neutral tones"
+    },
+    {
+     "title": "Classic",
+     "text": "Warm wood, timeless details"
+    },
+    {
+     "title": "Premium",
+     "text": "High-end materials throughout"
+    }
+   ],
+   "cta": {
+    "label": "Download the Brochure",
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjU2NTAiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+   },
+   "note": "Free PDF with materials, color palettes, and design styles."
+  },
+  "latestCards": {
+   "eyebrow": "<p>Our Work</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Recently Completed ADU Projects"
+   },
+   "text": "<p>Explore a few of our recently built ADUs across California</p>",
+   "projects": {
+    "cards": [
+     {
+      "href": "/project/spanish-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Spanish ADU",
+      "location": "Sacramento CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "684"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/davis-adu-project/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Davis ADU",
+      "location": "Davis CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/749-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "749 SQFT ADU",
+      "location": "Pleasant Hill CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "749"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "phone": {
+     "initialCount": "3",
+     "page": "1",
+     "perPage": "6",
+     "total": "57",
+     "listId": "projects-mobile-grid-list",
+     "buttonId": "load-more-mg-btn",
+     "button": "Load more",
+     "cards": [
+      {
+       "href": "/project/attached-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "alt": "",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Attached ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "600",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/736-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "736 SQFT ADU",
+       "location": "Rocklin",
+       "facts": [
+        "736",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/burnett-duplex-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Burnett Duplex ADU",
+       "location": "Sacramento",
+       "facts": [
+        "1,150",
+        "2",
+        "2"
+       ]
+      }
+     ],
+     "icons": {
+      "arrow": "@icon/37b39f22",
+      "arrowLabel": "View project",
+      "location": "@icon/c6da0902",
+      "facts": [
+       "@icon/1e72c4fb",
+       "@icon/6d40bc83",
+       "@icon/dbb64322"
+      ]
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "Who should attend these events?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-5bd2716 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"5bd2716\" data-widget_type=\"text-editor.default\"> <p data-end=\"391\" data-start=\"364\">Our events are perfect for:</p><p data-end=\"588\" data-start=\"393\">• Homeowners interested in building an ADU<br data-end=\"438\" data-start=\"435\"/>• Families planning for multigenerational living<br data-end=\"489\" data-start=\"486\"/>• Property owners looking to create rental income<br data-end=\"541\" data-start=\"538\"/>• Anyone exploring adu-retirement housing options</p><p data-end=\"619\" data-start=\"590\">No prior knowledge is needed.</p> </div>"
+    },
+    {
+     "question": "Are the events free to attend?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-571dcf9 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"571dcf9\" data-widget_type=\"text-editor.default\"> <p data-end=\"818\" data-start=\"661\">Yes. All IMKAT educational events and open houses are completely free. Our goal is to provide clear, helpful information so you can make confident decisions.</p> </div>"
+    },
+    {
+     "question": "Can I see a real ADU in person?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-6217f32 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"6217f32\" data-widget_type=\"text-editor.default\"> <p data-end=\"1271\" data-start=\"1130\">Yes. Many of our events include open house tours where you can walk through completed ADUs, see finishes, and experience the space firsthand.</p> </div>"
+    },
+    {
+     "question": "What types of events does IMKAT host?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9314fa7 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9314fa7\" data-widget_type=\"text-editor.default\"> <p data-end=\"216\" data-start=\"95\">IMKAT hosts a variety of educational and in person events designed to help homeowners learn about ADUs in different ways.</p><p data-end=\"355\" data-start=\"218\"><strong data-end=\"238\" data-start=\"218\">Open House Tours</strong><br data-end=\"241\" data-start=\"238\"/>Visit real completed ADUs, walk through the space, see finishes, and experience what it feels like to live in one.</p><p data-end=\"522\" data-start=\"357\"><strong data-end=\"381\" data-start=\"357\">Educational Seminars</strong><br data-end=\"384\" data-start=\"381\"/>Attend presentations where we explain ADU costs, timelines, financing options, design choices, and the full building process step by step.</p><p data-end=\"703\" data-start=\"524\"><strong data-end=\"547\" data-start=\"524\">Homeowner Workshops</strong><br data-end=\"550\" data-start=\"547\"/>Smaller, interactive sessions focused on specific topics like planning for adu-retirement housing, creating rental income, or maximizing your property value.</p><p data-end=\"864\" data-start=\"705\"><strong data-end=\"732\" data-start=\"705\">Community &amp; Trade Shows</strong><br data-end=\"735\" data-start=\"732\"/>Meet our team at local home improvement expos, community events, and housing shows where we share resources and answer questions.</p><p data-end=\"1011\" data-start=\"866\"><strong data-end=\"900\" data-start=\"866\">Private Property Consultations</strong><br data-end=\"903\" data-start=\"900\"/>By request, we can also host one on one meetings to review your property and discuss your ADU possibilities.</p> </div>"
+    }
+   ]
+  }
+ }
+}

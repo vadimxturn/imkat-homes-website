@@ -1,0 +1,89 @@
+{
+ "path": "/san-jose/open-event/",
+ "like": "/open-event/",
+ "sections": {
+  "statsHero": {
+   "text2": "<p>Walk through a finished ADU, meet the people who build them, and get your costs and permit questions answered in person.</p>",
+   "cards": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Walk through completed Accessory Dwelling Units and see the design, finishes, and space planning in person."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Get free advice from licensed ADU builders and ask what your own property can support."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Learn what an ADU costs in San Jose, what financing exists, and how city permitting works."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "See modern ADU layouts, materials, and backyard design ideas you can picture on your own lot."
+      }
+     }
+    }
+   }
+  },
+  "findEventNear": {
+   "text": "<p>Upcoming IMKAT events across California. Visit completed ADUs, meet our builders, and get what you need to start your own project.</p>"
+  },
+  "getNotifiedAbout": {
+   "text": "<p>Be the first to hear about ADU open houses, home tours, and events near San Jose.</p>"
+  },
+  "benefits": {
+   "text": "<p>An ADU turns unused backyard into rental income, a place for family, or a retirement plan, all without moving.</p>",
+   "text2": "<p> One-bedroom ADUs rent for about <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\">$2,770 a month</span> in San Jose. </p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Retirees downsize into accessible, low-maintenance ADUs and stay in the neighborhood.</p>"
+     },
+     "1": {
+      "text": "<p>Permitted, rentable square footage that an appraiser can count. <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\"></span></p>"
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+  },
+  "client/interior": {
+   "head": {
+    "text": "Four curated finish packages with cabinets, flooring, tile, and countertops already coordinated, so you choose a look instead of assembling one. Download the brochure for materials and palettes."
+   }
+  },
+  "latestCards": {
+   "text": "<p>A few of our recently built ADUs across California, designed for comfort, privacy, and long-term value.</p>"
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Our events are useful for:</p><ul><li>Homeowners considering an ADU</li><li>Families planning for multigenerational living</li><li>Property owners looking to create rental income</li><li>Anyone weighing an ADU as a retirement or downsizing plan</li></ul><p>No prior knowledge needed. Bring your address and your questions.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. All IMKAT educational events and open houses are completely free. Our goal is to provide clear, helpful information so you can make confident decisions.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes. Many events include open house tours of completed ADUs. We can also arrange a private walkthrough if nothing is scheduled near you.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>IMKAT hosts several kinds of in-person events for homeowners learning about ADUs.</p><p><strong>Open House Tours.</strong></p><p>Visit completed ADUs, walk through the space, see the finishes, and get a feel for living in one.</p><p><strong>Educational Seminars.</strong></p><p>Presentations covering ADU costs, timelines, financing, design choices, and the full build process step by step.</p><p><strong>Homeowner Workshops.</strong></p><p>Smaller, interactive sessions on specific topics such as planning for retirement housing, creating rental income, or getting the most from your property.</p><p><strong>Community &amp; Trade Shows.</strong></p><p>Meet our team at local home improvement expos, community events, and housing shows.</p><p><strong>Private Property Consultations.</strong></p><p>By request, a one-to-one meeting to review your property and talk through what is possible.</p>"
+     }
+    }
+   }
+  }
+ }
+}

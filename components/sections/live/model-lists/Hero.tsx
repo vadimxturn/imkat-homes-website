@@ -46,7 +46,7 @@ export default function Hero({ s, c }: SectionProps<HeroData>) {
           <Box id="187f1f8" c={c}>
             <Text id="56c5608" cls="elementor-widget__width-auto" d={s.text2} c={c} />
             {s.title2 && <Heading id="b9264be" cls="elementor-hidden-widescreen elementor-hidden-desktop" d={s.title2} c={c} />}
-            {s.text3 && <Text id="ed8d540" d={s.text3} c={c} />}
+            {s.text3 !== undefined && <Text id="ed8d540" d={s.text3} c={c} />}
           </Box>
           {s.button3 && (
             <Box id="ff43255" c={c}>

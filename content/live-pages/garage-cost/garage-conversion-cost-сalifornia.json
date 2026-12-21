@@ -18,7 +18,8 @@
   "buildBanner"
  ],
  "classes": {
-  "104ac44": "elementor-hidden-mobile elementor-widget elementor-widget-text-editor"
+  "104ac44": "elementor-hidden-mobile elementor-widget elementor-widget-text-editor",
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
  },
  "ids": {
   "645fd075": "21b6d7b",
@@ -55,6 +56,17 @@
   "e6ce0b7": "05e155e",
   "5b6a0ec": "b424dfe",
   "fda14ae": "f6ca3d9",
+  "39a6b9a": "628093e",
+  "ecfe4e5": "67ba81c",
+  "86a41e4": "fe1cead",
+  "870e570": "b6678e1",
+  "e2575c6": "dba1c5f",
+  "30605ef": "49fe9b6",
+  "58b1705": "6c512ed",
+  "aa2dfec": "da01e47",
+  "7ad5ad8": "f9419db",
+  "7001fce": "d7be762",
+  "334e90c": "40e4914",
   "5e97c90": "2e8ccda",
   "c69c450": "add4256",
   "cc9418a": "b2d87c3",
@@ -190,18 +202,24 @@
      "loading": "lazy"
     }
    },
-   "card": {
-    "icon": "@icon/56af61dc",
-    "titleTag": "h3",
-    "title": "Garage-to-ADU (Kitchen &amp; Bath):",
-    "description": "A legal ADU conversion costs more because it requires a kitchen, a bathroom, a separate entrance, and its own utility connections. In California, converting a garage to an ADU typically costs between $60,000 and $150,000, depending on plumbing complexity and finish quality. This route makes sense if you plan to rent the unit or house family members long-term."
-   },
-   "card2": {
-    "icon": "@icon/b169ab15",
-    "titleTag": "h3",
-    "title": "Garage-to-Living-Space or Bedroom:",
-    "description": "Converting your garage into a bedroom, office, or family room skips the kitchen and plumbing work entirely. The cost to convert a garage to a bedroom or general living space usually falls between $15,000 and $45,000. It's a faster, more affordable project for homeowners who just need extra square footage."
-   }
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/56af61dc",
+      "titleTag": "h3",
+      "title": "Garage-to-ADU (Kitchen &amp; Bath):",
+      "description": "A legal ADU conversion costs more because it requires a kitchen, a bathroom, a separate entrance, and its own utility connections. In California, converting a garage to an ADU typically costs between $60,000 and $150,000, depending on plumbing complexity and finish quality. This route makes sense if you plan to rent the unit or house family members long-term."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/b169ab15",
+      "titleTag": "h3",
+      "title": "Garage-to-Living-Space or Bedroom:",
+      "description": "Converting your garage into a bedroom, office, or family room skips the kitchen and plumbing work entirely. The cost to convert a garage to a bedroom or general living space usually falls between $15,000 and $45,000. It's a faster, more affordable project for homeowners who just need extra square footage."
+     }
+    }
+   ]
   },
   "costFactors": {
    "eyebrow": "<p>KEY FACTORS</p>",

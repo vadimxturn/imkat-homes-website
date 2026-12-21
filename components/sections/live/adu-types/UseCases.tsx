@@ -13,7 +13,7 @@ export default function UseCases({ s, c }: SectionProps<UseCasesData>) {
     <Box id="97a1a80" cls="e-con-full e-flex e-con e-parent" c={c}>
       <Box id="aba129d" c={c}>
         <Text id="4f98b6e" cls="elementor-widget__width-auto" d={s.eyebrow} c={c} />
-        {s.text && <Text id="c3009cb" cls="elementor-widget__width-auto elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet" d={s.text} c={c} />}
+        {s.text !== undefined && <Text id="c3009cb" cls="elementor-widget__width-auto elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet" d={s.text} c={c} />}
         <Heading id="f6e8fe2" cls="elementor-widget__width-inherit" d={s.title} c={c} />
         <Text id="9e41204" cls="elementor-widget__width-inherit" d={s.text2} c={c} />
       </Box>
@@ -49,7 +49,7 @@ export default function UseCases({ s, c }: SectionProps<UseCasesData>) {
             {s.title4 && (
               <Box id="8c19ed0" settings='{"background_background":"classic"}' c={c}>
                 <Heading id="7044212" d={s.title4} c={c} />
-                {s.text5 && <Text id="b53e529" d={s.text5} c={c} />}
+                {s.text5 !== undefined && <Text id="b53e529" d={s.text5} c={c} />}
               </Box>
             )}
             {s.title5 && (

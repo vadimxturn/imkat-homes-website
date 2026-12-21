@@ -2,6 +2,5 @@
 import Hero from './Hero';
 import GetOffCustom from './GetOffCustom';
 import ExploreModels from './ExploreModels';
-import JourneyScroll from './JourneyScroll';
 
-export const SECTIONS = { hero: Hero, getOffCustom: GetOffCustom, exploreModels: ExploreModels, journeyScroll: JourneyScroll };
+export const SECTIONS = { hero: Hero, getOffCustom: GetOffCustom, exploreModels: ExploreModels };

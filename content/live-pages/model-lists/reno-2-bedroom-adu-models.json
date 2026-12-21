@@ -20,9 +20,6 @@
   "consultation",
   "faq"
  ],
- "classes": {
-  "392a496": null
- },
  "ids": {
   "b1ce8d4": "3acf0b6",
   "ddb3084": "935c0b2",
@@ -521,5 +518,6 @@
   "cardsAndPhoto": null,
   "reviewsWall": null
  },
+ "classes": null,
  "moved": null
 }

@@ -11,6 +11,8 @@ export interface LiveContext extends CityPageContext {
   /** Whether the page has a container that only some pages have */
   has: (id: string) => boolean;
   anchorOf: (id: string) => string | undefined;
+  /** A container's inline style on this page ('': none), where it is another than the component's */
+  styleOf: (id: string) => string | undefined;
   /** The ids of a container's parts, where the page has them in another order */
   orderOf: (id: string) => string[] | undefined;
 }

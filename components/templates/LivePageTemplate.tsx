@@ -24,10 +24,12 @@ const same = (text: string) => text;
 
 const SHARED = {
   faq: ({ s, c }: Shared<{ head: FaqHead; items: FaqItem[] }>) => <FaqSection {...s} items={s.items.map((i) => ({ ...i, question: fixRetirement(i.question) }))} answer="html" t={same} href={c.hrefOf} polish={(html) => c.polish(html, 0)} />,
-  liveFaq: ({ s, c, site }: Shared<{ ids: LiveFaqIds; faq: Faq; href: string; newTab?: boolean }>) => (
-    <LiveFaq ids={s.ids} questions={s.faq} contactHref={c.hrefOf(s.href)} newTab={!!s.newTab} site={site} polish={(html) => c.polish(html, 0)} />
+  liveFaq: ({ s, c, site }: Shared<{ ids: LiveFaqIds; faq: Faq; href: string; newTab?: boolean; settings?: string }>) => (
+    <LiveFaq ids={s.ids} questions={s.faq} contactHref={c.hrefOf(s.href)} newTab={!!s.newTab} settings={s.settings} site={site} polish={(html) => c.polish(html, 0)} />
   ),
   reviewsWall: ({ s, c }: Shared<{ text: string; noBadge?: boolean }>) => <ReviewsWall text={s.text} badge={!s.noBadge} polish={(html) => c.polish(html, 0)} />,
+  /** A script of the page's own between its sections (public/wp/js/app.js runs it) */
+  script: ({ s }: Shared<{ code: string }>) => <script type="text/imkat-inline" dangerouslySetInnerHTML={{ __html: s.code }} />,
   liveReviews: ({ s, c, site }: Shared<{ ids: { section: string; widget: string }; text: string; filled?: boolean }>) => (
     <LiveReviews ids={s.ids} text={s.text} filled={!!s.filled} site={site.id} polish={(html) => c.polish(html, 0)} />
   ),
@@ -52,6 +54,7 @@ export default function LivePageTemplate({ path, wpBase }: { path: string; wpBas
     settingsOf: (id) => page.settings?.[id],
     has: (id) => !!page.parts?.includes(id),
     anchorOf: (id) => page.anchors?.[id],
+    styleOf: (id) => page.styles?.[id],
     orderOf: (id) => page.moved?.[id],
   };
   return (
