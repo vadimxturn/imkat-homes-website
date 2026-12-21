@@ -1,5 +1,5 @@
 {
- "_about": "Sections of the city pages, in order, per site. Text may use {city}, {county}, {place}, {cityPlace}, {region}, {state}, {stateCode} and {quote} (the estimate popup). Links to pages are written as on the main site; on another site they point to that site's own copy when it has one. Rendered by components/templates/CityTemplate.tsx.",
+ "_about": "Sections of the city pages, in order, per site. Text may use {city}, {county}, {place}, {cityPlace}, {region}, {state}, {stateCode} and {quote} (the estimate popup). Links to pages are written as on the main site; on another site they point to that site's own copy when it has one. Rendered by components/templates/CityTemplate.tsx. Section order changed by the owner, 2026-12-21: why to build first, then options, models and proof, then cost and rules, then process, FAQ and the estimate; nearby cities last.",
  "main": {
   "sections": [
    {
@@ -33,6 +33,19 @@
     }
    },
    {
+    "type": "reasons",
+    "eyebrow": "Why Build Now",
+    "images": [
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145346/city-why-left.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145350/city-why-right.webp"
+    ],
+    "button": {
+     "label": "Explore Financing",
+     "href": "/adu-finance/"
+    }
+   },
+   {
     "type": "options",
     "eyebrow": "ADU Options",
     "links": [
@@ -61,6 +74,18 @@
      "label": "See All Models",
      "href": "/adu-models/"
     }
+   },
+   {
+    "type": "projects",
+    "eyebrow": "Our Projects",
+    "title": "ADUs We’ve Built Near {city}",
+    "link": {
+     "label": "See All Projects",
+     "href": "/adu-projects/"
+    }
+   },
+   {
+    "type": "reviews"
    },
    {
     "type": "cost",
@@ -159,32 +184,15 @@
     ]
    },
    {
-    "type": "projects",
-    "eyebrow": "Our Projects",
-    "title": "ADUs We’ve Built Near {city}",
-    "link": {
-     "label": "See All Projects",
-     "href": "/adu-projects/"
-    }
-   },
-   {
-    "type": "reasons",
-    "eyebrow": "Why Build Now",
-    "images": [
-     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main.webp",
-     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145346/city-why-left.webp",
-     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145350/city-why-right.webp"
-    ],
-    "button": {
-     "label": "Explore Financing",
-     "href": "/adu-finance/"
-    }
-   },
-   {
-    "type": "reviews"
-   },
-   {
     "type": "faq"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Free Feasibility Review",
+    "primary": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
+    }
    },
    {
     "type": "nearby",
@@ -196,14 +204,6 @@
      "href": "/cities/"
     },
     "mapTitle": "Google map of {city}, {stateCode}"
-   },
-   {
-    "type": "cta",
-    "eyebrow": "Free Feasibility Review",
-    "primary": {
-     "label": "Get a Free Estimate",
-     "href": "{quote}"
-    }
    }
   ]
  },
@@ -240,6 +240,19 @@
     }
    },
    {
+    "type": "reasons",
+    "eyebrow": "Where We Build",
+    "images": [
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145346/city-why-left.webp",
+     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145350/city-why-right.webp"
+    ],
+    "button": {
+     "label": "All Nevada Areas",
+     "href": "/cities/"
+    }
+   },
+   {
     "type": "options",
     "eyebrow": "ADU Options",
     "links": [
@@ -267,6 +280,15 @@
     "link": {
      "label": "See All Models",
      "href": "/adu-models/"
+    }
+   },
+   {
+    "type": "projects",
+    "eyebrow": "Our Projects",
+    "title": "ADU Projects by the Same Team",
+    "link": {
+     "label": "See All Projects",
+     "href": "/adu-projects/"
     }
    },
    {
@@ -316,25 +338,11 @@
     ]
    },
    {
-    "type": "projects",
-    "eyebrow": "Our Projects",
-    "title": "ADU Projects by the Same Team",
-    "link": {
-     "label": "See All Projects",
-     "href": "/adu-projects/"
-    }
-   },
-   {
-    "type": "reasons",
-    "eyebrow": "Where We Build",
-    "images": [
-     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145348/city-why-main.webp",
-     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145346/city-why-left.webp",
-     "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20145350/city-why-right.webp"
-    ],
-    "button": {
-     "label": "All Nevada Areas",
-     "href": "/cities/"
+    "type": "cta",
+    "eyebrow": "Free Feasibility Review",
+    "primary": {
+     "label": "Get a Free Estimate",
+     "href": "{quote}"
     }
    },
    {
@@ -347,14 +355,6 @@
      "href": "/cities/"
     },
     "mapTitle": "Google map of {city}, {stateCode}"
-   },
-   {
-    "type": "cta",
-    "eyebrow": "Free Feasibility Review",
-    "primary": {
-     "label": "Get a Free Estimate",
-     "href": "{quote}"
-    }
    }
   ]
  }
