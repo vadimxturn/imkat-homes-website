@@ -25,9 +25,9 @@ const pages = [];
 for (const list of ['content/wp/pages.json', 'content/wp/pages-reno.json'])
   for (const [path, { id }] of Object.entries(json(list))) if (EVENT.test(path)) pages.push({ path, file: `content/wp/html/${id}.html` });
 for (const [path, { file }] of Object.entries(json('content/extra/pages.json'))) if (EVENT.test(path)) pages.push({ path, file: `content/extra/${file}` });
-// the client's own design (content/client-design.json, CLAUDE.md): not the live layout; their stored data is kept
-const client = json('content/client-design.json').pages;
-pages.splice(0, pages.length, ...pages.filter((p) => !(p.path in client)));
+// the client's own design (content/client-design.json, CLAUDE.md): not the live layout. Their values are read and
+// written the same way (eventFields.mjs knows his markup), but the rest of the page is his and stays in his page
+const client = new Set(Object.keys(json('content/client-design.json').pages));
 
 // --- the rest of the page ---
 /** Everything the event pages of a site have in common, as a number (see the top of this file) */
@@ -105,7 +105,7 @@ for (const { path, file } of pages) {
   const html = readFileSync(file, 'utf8');
   const fields = readEvent(html);
   const stop = (why) => { console.error(`${path} (${file}): ${why}`); process.exit(1); };
-  if (!fields) stop('not an event page of the live layout');
+  if (!fields) stop(client.has(path) ? "not an event page of the client's design" : 'not an event page of the live layout');
   if (twinsDiffer(html).length) stop(`computer and phone layout differ: ${twinsDiffer(html)}`);
   // proof that each value can be changed and changed back without touching anything else
   const other = Object.fromEntries(Object.entries(fields).map(([k, v]) => [k, k === 'photo' ? { ...v, alt: `${v.alt} x` } : v && `${v} x`]));
@@ -114,8 +114,10 @@ for (const { path, file } of pages) {
   if (eventChanges(readEvent(writeEvent(writeEvent(html, other), fields)), fields).length) stop('does not come back the same');
 
   const site = reno ? 'reno' : 'main';
-  if (structure(html) !== STRUCTURE[site]) stop(`its layout is not the one the components draw (structure ${structure(html)})`);
-  layout.pages[path] = rest(html, fields, stop);
+  if (!client.has(path)) {
+    if (structure(html) !== STRUCTURE[site]) stop(`its layout is not the one the components draw (structure ${structure(html)})`);
+    layout.pages[path] = rest(html, fields, stop);
+  }
 
   const out = `content/event-pages/${site}/${slug}.json`;
   if (existsSync(out) && !only.includes(path)) {

@@ -148,6 +148,12 @@ Set the local address back after an import.
   script with `--check`, and with `--reset <path>` where the live text is the one to keep.
 - `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, models,
   city-layouts, seo-pages).
+- **The client's event pages (C2, 2026-12-21).** 50 of the 51 events are in his own design (`content/client-design.json`,
+  stored pages, not the components above). Publish reaches them too: `lib/html/eventFields.mjs` reads and writes his
+  `imk-ev` markup (same data-ids: title, photo, both date/time/place lists, intro, map, form title), and
+  `withEventEdits` puts the values into his stored page. `extract-event-pages.mjs` reads his pages for the values only.
+  The 19 files that still held the live intro were reset to his text; after that deploy run
+  `npm --prefix cms run import:all -- events` on the online database, then `npm --prefix cms run check:all`.
 
 ## Projects (2026-12-19)
 
