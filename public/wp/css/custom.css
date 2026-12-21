@@ -2435,13 +2435,8 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   .imk-rules__glance { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* /customize-adu/ model grid (owner, 2026-12-21): hovering a card zooms the photo only; the info box stays as it is */
+/* /customize-adu/ model grid (owner, 2026-12-21): hovering a card zooms the photo only; the info box stays exactly as it is */
 #models-area-bath-grid .model-card:hover { transform: none !important; box-shadow: none !important; }
-#models-area-bath-grid .model-card:hover .model-details-wrapper { display: block !important; background: #faf8f3 !important; }
+#models-area-bath-grid .model-card:hover .model-details-wrapper { display: block !important; }
 #models-area-bath-grid .model-card:hover .model-details-wrapper-hover { display: none !important; }
-#models-area-bath-grid .model-card:hover h3.model-title,
-#models-area-bath-grid .model-card:hover .model-meta-wrapper p { color: #0f0f0f !important; }
-#models-area-bath-grid .model-card:hover .model-card-link svg path { fill: #0f0f0f !important; }
-#models-area-bath-grid .model-card:hover .model-meta-wrapper svg,
-#models-area-bath-grid .model-card:hover .model-title-wrapper svg { filter: none !important; }
-#models-area-bath-grid .model-card:hover .model-card-link { background: transparent !important; }
+#models-area-bath-grid .model-card:hover .model-card-link { background: #D7B285 !important; }
