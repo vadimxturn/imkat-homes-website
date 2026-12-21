@@ -5,9 +5,10 @@ import { roleOf, superOnly } from '../access/roles';
 export const Media: CollectionConfig = {
   slug: 'media',
   admin: {
-    group: 'Assets',
+    group: 'Photos',
     useAsTitle: 'filename',
-    defaultColumns: ['filename', 'alt', 'mimeType', 'updatedAt'],
+    defaultColumns: ['filename', 'alt', 'updatedAt'],
+    description: 'Upload photos here or from a page. Write in “alt” what the photo shows.',
   },
   access: {
     read: () => true,

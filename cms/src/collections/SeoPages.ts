@@ -5,6 +5,7 @@ import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../contentTypes/seoPages';
+import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 export const SeoPages: CollectionConfig = {
   slug: 'seo-pages',
@@ -12,9 +13,12 @@ export const SeoPages: CollectionConfig = {
   admin: {
     useAsTitle: 'path',
     group: 'SEO',
-    defaultColumns: ['path', 'site', 'title', 'robots', '_status', 'updatedAt'],
+    defaultColumns: ['path', 'title', '_status'],
     listSearchableFields: ['path', 'title', 'description', 'pageId'],
-    description: 'Page SEO metadata (title, meta description, ogImage, robots) in content/wp/pages*.json. Editable by Admin, Editor, and SEO roles.',
+    description: 'What Google shows for each page: the search title and description. Publish puts it on the website.',
+    preview: (doc) => onWebsite(doc.path),
+    baseFilter: bySite(),
+    hidden: noOwnPages,
   },
   versions: { drafts: true },
   access: siteAccess(editSeoOwnSites),
@@ -55,9 +59,9 @@ export const SeoPages: CollectionConfig = {
   fields: [
     siteField(SITE_OF.byPath),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
-    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'pageId', type: 'text', admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'pageId', type: 'text', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'title', label: 'Meta Title', type: 'text' },
     { name: 'description', label: 'Meta Description', type: 'textarea', admin: { description: 'At least 50 characters. If it is empty or shorter, the site writes one from the page text.' } },

@@ -4,6 +4,7 @@ import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { projectFile, projectFileFromEdit, projectProblem } from '../contentTypes/projects';
+import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 const photoFields: Field[] = [
   { name: 'media', label: 'Upload photo (optional)', type: 'upload', relationTo: 'media' },
@@ -15,10 +16,13 @@ export const Projects: CollectionConfig = {
   labels: { singular: 'Project', plural: 'Projects' },
   admin: {
     useAsTitle: 'title',
-    group: 'Content',
-    defaultColumns: ['title', 'site', 'location', 'area', '_status', 'updatedAt'],
+    group: 'Projects and events',
+    defaultColumns: ['title', 'location', 'franchise', '_status'],
     listSearchableFields: ['title', 'slug', 'location', 'wpPath'],
-    description: 'The finished-project pages (content/project-pages/). Publish changes the project page and its cards on the other pages. The search title and description are under SEO Pages.',
+    description: 'Finished projects. Publish changes the project page and its cards on the other pages. Search titles are under SEO.',
+    preview: (doc) => onWebsite(doc.wpPath),
+    baseFilter: bySite(),
+    hidden: noOwnPages,
   },
   versions: { drafts: true },
   access: siteAccess(),
@@ -62,9 +66,9 @@ export const Projects: CollectionConfig = {
   fields: [
     siteField(SITE_OF.bySite),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
-    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'title', type: 'text', required: true },
     { type: 'row', fields: [{ name: 'location', type: 'text' }, { name: 'area', label: 'Area (sq ft)', type: 'text' }, { name: 'bedrooms', type: 'text' }, { name: 'bathrooms', type: 'text' }, { name: 'yearBuilt', type: 'text' }, { name: 'style', type: 'text' }] },

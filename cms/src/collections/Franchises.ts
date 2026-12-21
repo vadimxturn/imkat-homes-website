@@ -3,9 +3,10 @@
 // settings there. A super admin adds a franchise: Publish copies every page of the chosen franchise into a new file,
 // and its pages appear under Franchise pages. Reno has its own pages: its settings are under Site settings.
 import { APIError, type CollectionConfig, type PayloadRequest } from 'payload';
-import { editOwnFranchises, isSuper, readOwnFranchises } from '../access/roles';
+import { editOwnFranchises, isSuper, onVersions, readOwnFranchises } from '../access/roles';
 import { ConflictError, contentStore, type StoredFile } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
+import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
 import {
   copyFranchise, FRANCHISE_DIR, FRANCHISE_ID, franchiseFile, franchiseJson, LEGACY_DIR, OWN_PAGES, pageFromFile,
   SETTING_LABELS, settingsFromFile, settingsProblem, settingsToFile, fileWithSettings,
@@ -68,12 +69,14 @@ export const Franchises: CollectionConfig = {
   labels: { singular: 'Franchise', plural: 'Franchises' },
   admin: {
     useAsTitle: 'name',
-    group: 'Franchises',
-    defaultColumns: ['name', 'id', 'phone', 'pageCount', 'hidden', '_status'],
-    description: 'Each franchise site (/reno/, /bay-area/ …). Publish writes the settings into the website’s files. A super admin adds a new franchise with “Create new”: its pages are copied from an existing franchise, then edited under Franchise pages.',
+    group: 'Settings',
+    defaultColumns: ['name', 'phone', 'hidden', '_status'],
+    description: 'Phone, address and cities served of each franchise site. A super admin adds a new franchise with “Create new”: its pages are copied from an existing franchise, then edited under Pages.',
+    preview: (doc) => onWebsite(`/${doc.id as string}/`),
+    baseFilter: bySite('id'),
   },
   versions: { drafts: true },
-  access: { read: readOwnFranchises, readVersions: readOwnFranchises, update: editOwnFranchises, create: onlySuper, delete: () => false },
+  access: { read: readOwnFranchises, readVersions: onVersions(readOwnFranchises), update: editOwnFranchises, create: onlySuper, delete: () => false },
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context, operation }) => {
@@ -154,9 +157,9 @@ export const Franchises: CollectionConfig = {
       access: { update: onlySuper },
     },
     { name: 'hidden', type: 'checkbox', admin: { position: 'sidebar', description: 'The website builds no page of a hidden franchise. Its texts stay here.' }, access: { update: onlySuper } },
-    { name: 'kind', type: 'select', options: [{ label: 'Office site (pages from the template)', value: 'office' }, { label: 'Own pages (Reno)', value: 'own' }], defaultValue: 'office', admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'kind', type: 'select', options: [{ label: 'Office site (pages from the template)', value: 'office' }, { label: 'Own pages (Reno)', value: 'own' }], defaultValue: 'office', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'pageCount', label: 'Pages', type: 'number', admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'file', type: 'text', admin: { readOnly: true, position: 'sidebar', condition: (data) => Boolean(data?.file) } },
+    { name: 'file', type: 'text', admin: { readOnly: true, position: 'sidebar', condition: (data) => Boolean(data?.file), components: { Field: SUPER_ONLY } } },
     { name: 'fileSha', type: 'text', admin: { hidden: true } },
   ],
 };

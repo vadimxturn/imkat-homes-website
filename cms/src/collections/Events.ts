@@ -4,16 +4,20 @@ import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { eventFile, eventFileFromEdit, eventProblem } from '../contentTypes/events';
+import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 export const Events: CollectionConfig = {
   slug: 'events',
   labels: { singular: 'Event', plural: 'Events' },
   admin: {
     useAsTitle: 'title',
-    group: 'Content',
-    defaultColumns: ['title', 'site', 'date', 'locationName', '_status', 'updatedAt'],
+    group: 'Projects and events',
+    defaultColumns: ['title', 'date', 'franchise', '_status'],
     listSearchableFields: ['title', 'slug', 'locationName', 'wpPath'],
-    description: 'The event pages (content/event-pages/). Publish changes the event page and its card on the events list. The search title and description are under SEO Pages.',
+    description: 'Open houses and seminars. Publish changes the event page and its card on the events list. Search titles are under SEO.',
+    preview: (doc) => onWebsite(doc.wpPath),
+    baseFilter: bySite(),
+    hidden: noOwnPages,
   },
   versions: { drafts: true },
   access: siteAccess(),
@@ -55,9 +59,9 @@ export const Events: CollectionConfig = {
   fields: [
     siteField(SITE_OF.bySite),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
-    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'title', type: 'text', required: true },
     {

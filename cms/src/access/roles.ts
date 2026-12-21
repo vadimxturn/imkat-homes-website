@@ -41,7 +41,7 @@ export const editSeoOwnSites = ownSites(['franchise_admin', 'seo_editor']);
 /** Access for a collection whose entries belong to a site: read, versions, edit; never created or deleted here */
 export const siteAccess = (edit: Access = editOwnSites) => ({
   read: readOwnSites,
-  readVersions: readOwnSites,
+  readVersions: onVersions(readOwnSites),
   update: edit,
   create: () => false,
   delete: () => false,
@@ -59,5 +59,13 @@ export function assertCanPublish(req: PayloadRequest, doc: { franchise?: unknown
 }
 
 /** Franchises: all for a super admin, the user's own for the others */
+/** A read rule for the versions of the same entries: there the fields are under "version", the entry's id is "parent" */
+export const onVersions =
+  (access: Access): Access =>
+  async (args) => {
+    const where = await access(args);
+    if (typeof where !== 'object') return where;
+    return Object.fromEntries(Object.entries(where).map(([k, v]) => [k === 'id' ? 'parent' : `version.${k}`, v]));
+  };
 export const readOwnFranchises: Access = ({ req }) => (isSuper(req) ? true : Boolean(req.user) && sitesOf(req).length > 0 && { id: { in: sitesOf(req) } });
 export const editOwnFranchises: Access = ({ req }) => (isSuper(req) ? true : roleOf(req) === 'franchise_admin' && sitesOf(req).length > 0 && { id: { in: sitesOf(req) } });

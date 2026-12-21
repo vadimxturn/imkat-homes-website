@@ -5,16 +5,20 @@ import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
 import { POSTS_FILE, postFromEntry, postHtmlFile, postsJsonFromEdit } from '../contentTypes/posts';
+import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 export const Posts: CollectionConfig = {
   slug: 'posts',
   labels: { singular: 'Post', plural: 'Posts' },
   admin: {
     useAsTitle: 'title',
-    group: 'Content',
-    defaultColumns: ['title', 'path', 'category', 'date', '_status', 'updatedAt'],
+    group: 'Blog',
+    defaultColumns: ['title', 'date', '_status'],
     listSearchableFields: ['title', 'path', 'slug'],
-    description: 'Reno guide posts (content/extra/reno-posts.json & content/extra/reno-posts/*.html). Publish writes back to the files.',
+    description: 'The Reno guide articles. Publish puts the change on the website.',
+    preview: (doc) => onWebsite(doc.path),
+    baseFilter: bySite(),
+    hidden: noOwnPages,
   },
   versions: { drafts: true },
   access: siteAccess(),
@@ -67,8 +71,8 @@ export const Posts: CollectionConfig = {
   },
   fields: [
     siteField(SITE_OF.byPath),
-    { name: 'slug', type: 'text', required: true, unique: true, index: true, admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'slug', type: 'text', required: true, unique: true, index: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'htmlSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'htmlSource', type: 'textarea', required: true, admin: { hidden: true } },

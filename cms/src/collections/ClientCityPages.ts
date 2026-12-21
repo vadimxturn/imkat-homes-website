@@ -7,6 +7,7 @@ import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
+import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 import {
   CLIENT_CITY_FILES,
   CLIENT_CITY_LABELS,
@@ -39,11 +40,12 @@ export const ClientCityPages: CollectionConfig = {
   admin: {
     useAsTitle: 'name',
     group: 'Pages',
-    defaultColumns: ['name', 'path', 'source', '_status', 'updatedAt'],
+    defaultColumns: ['name', 'franchise', '_status', 'updatedAt'],
     listSearchableFields: ['name', 'path'],
-    description:
-      'The city pages the website shows today (main site, office-site cities and Reno), in the client’s design. Save keeps a draft; Publish writes the city into the site’s files and the site rebuilds in a few minutes. Search title and description of main-site cities: SEO Pages.',
-    preview: (doc) => `${process.env.SITE_URL || 'https://imkat-homes-website.vercel.app'}${doc.path as string}`,
+    description: 'The city pages of every site. Save keeps a draft; Publish puts it on the website within a few minutes. Search titles are under SEO.',
+    preview: (doc) => onWebsite(doc.path),
+    baseFilter: bySite(),
+    hidden: noOwnPages,
   },
   versions: { drafts: true, maxPerDoc: 50 },
   access: siteAccess(),
@@ -104,8 +106,8 @@ export const ClientCityPages: CollectionConfig = {
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'keys', type: 'text', admin: { hidden: true } },
-    { name: 'source', type: 'select', required: true, options: ['main', 'office', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'source', type: 'select', required: true, options: ['main', 'office', 'reno'], admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     {
       type: 'tabs',
       tabs: [

@@ -1,5 +1,6 @@
 import { APIError, type CollectionConfig } from 'payload';
 import { isSuper, ROLES, superOnly } from '../access/roles';
+import { notSuper } from '../admin/plain';
 
 const onlySuper = ({ req }: { req: Parameters<typeof isSuper>[0] }) => isSuper(req);
 const supers = async (req: Parameters<typeof isSuper>[0]) =>
@@ -7,7 +8,7 @@ const supers = async (req: Parameters<typeof isSuper>[0]) =>
 
 export const Users: CollectionConfig = {
   slug: 'users',
-  admin: { useAsTitle: 'email', group: 'Settings', defaultColumns: ['email', 'name', 'role', 'sites'] },
+  admin: { useAsTitle: 'email', group: 'Settings', defaultColumns: ['email', 'name', 'role', 'sites'], hidden: notSuper },
   auth: true,
   access: {
     // only a super admin adds users; the very first user (the first visit to /admin) is the one exception

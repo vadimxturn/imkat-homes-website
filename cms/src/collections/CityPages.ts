@@ -8,6 +8,7 @@ import { LAYOUT_LABEL, LAYOUTS, pageName } from '../cityPages/convert';
 import { fileFromDoc, readLayout } from '../cityPages/files';
 import { resolveMediaUrls } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
+import { bySite, notSuper, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 /** Pages the site draws from something else, by the owner's choice (OWNER_DESIGN in the site's lib/content.js) */
 const NOT_FROM_CMS = ['/cities/'];
@@ -19,11 +20,13 @@ export const CityPages: CollectionConfig = {
   admin: {
     useAsTitle: 'name',
     group: 'Pages',
-    defaultColumns: ['name', 'path', 'layout', '_status', 'updatedAt'],
+    defaultColumns: ['name', 'franchise', '_status', 'updatedAt'],
     listSearchableFields: ['name', 'path'],
-    description:
-      'The city pages as copied from imkatconstruction.com (content/city-pages/). The website no longer shows these: since December 19 it shows the client’s design, edited in “City pages (client design)”. Changes here do not reach the website.',
-    preview: (doc) => `${process.env.SITE_URL || 'https://imkat-homes-website.vercel.app'}${doc.path as string}`,
+    description: 'The city pages as copied from the old website. The website no longer shows them: it shows “City pages”. Changes here do not reach the website.',
+    preview: (doc) => onWebsite(doc.path),
+    baseFilter: bySite(),
+    // nothing here reaches the website: kept for the super admin
+    hidden: notSuper,
   },
   versions: { drafts: true, maxPerDoc: 50 },
   access: siteAccess(),
@@ -61,9 +64,9 @@ export const CityPages: CollectionConfig = {
       fields: [],
     },
     { name: 'name', type: 'text', required: true, admin: { readOnly: true } },
-    { name: 'path', type: 'text', required: true, unique: true, index: true, admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'layout', type: 'select', required: true, options: LAYOUTS.map((l) => ({ label: LAYOUT_LABEL[l] ?? l, value: l })), admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'file', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'path', type: 'text', required: true, unique: true, index: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'layout', type: 'select', required: true, options: LAYOUTS.map((l) => ({ label: LAYOUT_LABEL[l] ?? l, value: l })), admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'file', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     // the file as last imported or published, and its git id: what Publish changes, and how it sees a newer file
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'source', type: 'textarea', required: true, admin: { hidden: true } },

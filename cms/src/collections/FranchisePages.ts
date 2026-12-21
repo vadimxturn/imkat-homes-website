@@ -9,6 +9,7 @@ import { ConflictError, contentStore } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
 import { fileWithoutPage, fileWithPage, PAGE_LABELS, pagePartsFromEdit, pagePartsOfFile, pageProblem } from '../contentTypes/franchises';
 import { readFranchiseFile } from './Franchises';
+import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 type Obj = Record<string, any>;
 const has = (part: string) => (data: Obj) => String(data?.parts ?? '').split(' ').includes(part);
@@ -23,11 +24,12 @@ export const FranchisePages: CollectionConfig = {
   labels: { singular: 'Franchise page', plural: 'Franchise pages' },
   admin: {
     useAsTitle: 'path',
-    group: 'Franchises',
-    defaultColumns: ['path', 'franchise', 'title', '_status', 'updatedAt'],
+    group: 'Pages',
+    defaultColumns: ['path', 'title', 'franchise', '_status'],
     listSearchableFields: ['path', 'title'],
-    description: 'The pages of each franchise site. Each one is a main-site page with the franchise’s own texts. Save keeps a draft; Publish writes the page into the website’s files.',
-    preview: (doc) => `${process.env.SITE_URL || 'https://imkat-homes-website.vercel.app'}${doc.path as string}`,
+    description: 'The pages of each franchise site, with the franchise’s own texts. Save keeps a draft; Publish puts it on the website.',
+    preview: (doc) => onWebsite(doc.path),
+    baseFilter: bySite(),
   },
   versions: { drafts: true },
   access: { ...siteAccess(editSeoOwnSites), delete: ({ req }) => isSuper(req) },
@@ -74,8 +76,8 @@ export const FranchisePages: CollectionConfig = {
   fields: [
     siteField(SITE_OF.own),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
-    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'mainPath', label: 'Main-site page it follows', type: 'text', admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'mainPath', label: 'Main-site page it follows', type: 'text', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'parts', type: 'text', admin: { hidden: true } },
     { name: 'fileSha', type: 'text', admin: { hidden: true } },
     {

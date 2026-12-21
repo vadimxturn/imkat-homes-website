@@ -57,8 +57,16 @@ export default buildConfig({
     user: Users.slug,
     meta: { titleSuffix: ' | IMKAT CMS' },
     importMap: { baseDir: path.resolve(dirname) },
+    // the simpler screens (CMS7): the site picker at the top, a home screen with big buttons
+    components: {
+      actions: ['/components/SitePicker#SitePicker'],
+      views: { dashboard: { Component: '/components/Home#Home' } },
+    },
   },
-  collections: [Franchises, FranchisePages, ClientCityPages, CityPages, SeoPages, Projects, Events, Models, Posts, Media, Users],
+  // the button that opens an entry's page (admin.preview of each collection)
+  i18n: { translations: { en: { version: { preview: 'View on website' } } } },
+  // in menu order: Pages, Projects and events, Blog, SEO, Photos, Settings
+  collections: [FranchisePages, ClientCityPages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Models, Users],
   globals: [SiteSettings, CityLayouts],
   plugins,
   editor: lexicalEditor(),

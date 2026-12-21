@@ -255,3 +255,29 @@ File format: `docs/cms-franchise-plan.md`, "File format shared by CMS5 and CMS6"
 - Field names: a list called `texts` breaks Payload's Postgres queries (it uses `<collection>_texts` itself), so the
   lines list is called `lines`.
 - Fixed from CMS4: a user created by a script (nobody logged in) became super admin; now only the first user does.
+
+## Simpler screens (CMS7, 2026-12-21)
+
+Code: `src/admin/plain.ts`, `src/components/` (`SitePicker`, `Home`, `SuperOnlyField`), the `admin:` part of each
+collection, the `admin` block of `payload.config.ts`, styles in `src/app/(payload)/custom.css`.
+
+- **Site picker** at the top: the user's own sites (a super admin also gets "Main site" and "All my sites"). The pick is
+  a cookie (`cms-site`); every list filters on it (`admin.baseFilter`, by the entry's Site, Franchises by id). Access
+  still decides what a user may see at all: the picker only narrows.
+- **Home screen** (`admin.components.views.dashboard`): big buttons (Pages, City pages, Projects, Events, SEO, Photos,
+  Franchises, Users), each shown only when the user has entries there, and "Recently changed" for the picked site.
+- **Menu**: groups Pages, Projects and events, Blog, SEO, Photos, Settings. Users, Site settings, City layouts, Models
+  and the old City pages copy: super admin only (`admin.hidden`). Projects, Events, Blog, City pages and SEO hold only
+  main-site and Reno entries, so office-franchise users do not get them.
+- **Technical fields** (file, path, layout, key, slug, page address, kind) are drawn only for the super admin
+  (`SuperOnlyField`). Not `admin.condition`: that makes Payload type the required fields as optional. The values stay
+  and are saved unchanged (checked with Save Draft as a franchise admin).
+- **Fewer columns**, plain descriptions, and a **View on website** button on each entry (`admin.preview`; the label is
+  set in `i18n`).
+- Fixed on the way (CMS4 code): a new entry got Site "main" whatever its address, because on create Payload passes an
+  empty `originalDoc` (`src/access/sites.ts`; online entries were set by the migration, only later creates were
+  wrong); and the edit screen was blank for every user but the super admin, because the versions count used the
+  read rule `franchise in …` where versions have `version.franchise` (`onVersions` in `src/access/roles.ts`).
+- Known, not from CMS7: on Windows, `roundtrip:all` stops at `sites.json` and `check:all` reports every client city
+  page, post and the site settings as changed. Both compare against text with `\r\n` line ends; the same happens on
+  main before CMS5.

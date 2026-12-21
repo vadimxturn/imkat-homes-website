@@ -2,6 +2,7 @@ import { APIError, type Field, type GlobalConfig } from 'payload';
 import { isSuper, loggedIn, superOnly } from '../access/roles';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { SITES_FILE, sitesToJson } from '../contentTypes/sites';
+import { notSuper } from '../admin/plain';
 
 const siteGroupFields = (hasRegion: boolean): Field[] => [
   { type: 'row', fields: [{ name: 'name', type: 'text' }, { name: 'origin', type: 'text' }, { name: 'basePath', type: 'text' }] },
@@ -18,6 +19,7 @@ export const SiteSettings: GlobalConfig = {
   slug: 'site-settings',
   label: 'Site & Office Settings',
   admin: {
+    hidden: notSuper,
     group: 'Settings',
     description: 'Edits content/settings/sites.json (Main & Reno phone numbers, license, trust stats). Publish writes the file.',
   },

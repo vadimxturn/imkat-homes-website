@@ -6,6 +6,7 @@ import { LAYOUT_LABEL, LAYOUTS, editToLayout, layoutKey, stringify, type LayoutF
 import { layoutSectionTabs } from '../cityPages/fields';
 import { resolveMediaUrls } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
+import { notSuper } from '../admin/plain';
 
 export const layoutFile = (id: string) => `content/city-pages/layouts/${id}.json`;
 
@@ -13,6 +14,7 @@ export const CityLayouts: GlobalConfig = {
   slug: 'city-layouts',
   label: 'City Layout Defaults',
   admin: {
+    hidden: notSuper,
     group: 'Pages',
     description: 'Shared defaults for each city page layout (content/city-pages/layouts/*.json). Publish writes the changed layout file(s).',
   },

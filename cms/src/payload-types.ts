@@ -67,16 +67,16 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    franchises: Franchise;
     'franchise-pages': FranchisePage;
     'client-city-pages': ClientCityPage;
     'city-pages': CityPage;
-    'seo-pages': SeoPage;
     projects: Project;
     events: Event;
-    models: Model;
     posts: Post;
+    'seo-pages': SeoPage;
     media: Media;
+    franchises: Franchise;
+    models: Model;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -85,16 +85,16 @@ export interface Config {
   };
   collectionsJoins: {};
   collectionsSelect: {
-    franchises: FranchisesSelect<false> | FranchisesSelect<true>;
     'franchise-pages': FranchisePagesSelect<false> | FranchisePagesSelect<true>;
     'client-city-pages': ClientCityPagesSelect<false> | ClientCityPagesSelect<true>;
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
-    'seo-pages': SeoPagesSelect<false> | SeoPagesSelect<true>;
     projects: ProjectsSelect<false> | ProjectsSelect<true>;
     events: EventsSelect<false> | EventsSelect<true>;
-    models: ModelsSelect<false> | ModelsSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
+    'seo-pages': SeoPagesSelect<false> | SeoPagesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    franchises: FranchisesSelect<false> | FranchisesSelect<true>;
+    models: ModelsSelect<false> | ModelsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -142,63 +142,7 @@ export interface UserAuthOperations {
   };
 }
 /**
- * Each franchise site (/reno/, /bay-area/ …). Publish writes the settings into the website’s files. A super admin adds a new franchise with “Create new”: its pages are copied from an existing franchise, then edited under Franchise pages.
- *
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "franchises".
- */
-export interface Franchise {
-  /**
-   * The franchise’s address on the website: fresno makes imkatconstruction.com/fresno/. Lower-case letters, digits and “-”. Cannot be changed later.
-   */
-  id: string;
-  /**
-   * As written in the texts, such as “Walnut Creek”
-   */
-  name: string;
-  /**
-   * (916) 702-7802
-   */
-  phone: string;
-  county?: string | null;
-  areaServed?:
-    | {
-        /**
-         * Such as “Fresno, CA”
-         */
-        value?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  address?: {
-    streetAddress?: string | null;
-    addressLocality?: string | null;
-    addressRegion?: string | null;
-    postalCode?: string | null;
-    addressCountry?: string | null;
-  };
-  /**
-   * A Google Maps link to the office, if it has one
-   */
-  directions?: string | null;
-  /**
-   * A new franchise gets every page of this franchise, with its name, county, phone and addresses replaced. Read the texts afterwards under Franchise pages: local facts stay as they were. Sacramento has 5 pages, Bay Area 29.
-   */
-  copyFrom?: (string | null) | Franchise;
-  /**
-   * The website builds no page of a hidden franchise. Its texts stay here.
-   */
-  hidden?: boolean | null;
-  kind?: ('office' | 'own') | null;
-  pageCount?: number | null;
-  file?: string | null;
-  fileSha?: string | null;
-  updatedAt: string;
-  createdAt: string;
-  _status?: ('draft' | 'published') | null;
-}
-/**
- * The pages of each franchise site. Each one is a main-site page with the franchise’s own texts. Save keeps a draft; Publish writes the page into the website’s files.
+ * The pages of each franchise site, with the franchise’s own texts. Save keeps a draft; Publish puts it on the website.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "franchise-pages".
@@ -282,7 +226,7 @@ export interface FranchisePage {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * The city pages the website shows today (main site, office-site cities and Reno), in the client’s design. Save keeps a draft; Publish writes the city into the site’s files and the site rebuilds in a few minutes. Search title and description of main-site cities: SEO Pages.
+ * The city pages of every site. Save keeps a draft; Publish puts it on the website within a few minutes. Search titles are under SEO.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "client-city-pages".
@@ -357,6 +301,8 @@ export interface ClientCityPage {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * Upload photos here or from a page. Write in “alt” what the photo shows.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "media".
  */
@@ -378,7 +324,7 @@ export interface Media {
   focalY?: number | null;
 }
 /**
- * The city pages as copied from imkatconstruction.com (content/city-pages/). The website no longer shows these: since December 19 it shows the client’s design, edited in “City pages (client design)”. Changes here do not reach the website.
+ * The city pages as copied from the old website. The website no longer shows them: it shows “City pages”. Changes here do not reach the website.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "city-pages".
@@ -2028,33 +1974,7 @@ export interface CityPage {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * Page SEO metadata (title, meta description, ogImage, robots) in content/wp/pages*.json. Editable by Admin, Editor, and SEO roles.
- *
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "seo-pages".
- */
-export interface SeoPage {
-  id: number;
-  franchise?: string | null;
-  key: string;
-  site: 'main' | 'reno';
-  path: string;
-  pageId?: string | null;
-  fileSha: string;
-  title?: string | null;
-  /**
-   * At least 50 characters. If it is empty or shorter, the site writes one from the page text.
-   */
-  description?: string | null;
-  ogMedia?: (number | null) | Media;
-  ogImage?: string | null;
-  robots?: string | null;
-  updatedAt: string;
-  createdAt: string;
-  _status?: ('draft' | 'published') | null;
-}
-/**
- * The finished-project pages (content/project-pages/). Publish changes the project page and its cards on the other pages. The search title and description are under SEO Pages.
+ * Finished projects. Publish changes the project page and its cards on the other pages. Search titles are under SEO.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "projects".
@@ -2110,7 +2030,7 @@ export interface Project {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * The event pages (content/event-pages/). Publish changes the event page and its card on the events list. The search title and description are under SEO Pages.
+ * Open houses and seminars. Publish changes the event page and its card on the events list. Search titles are under SEO.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "events".
@@ -2156,29 +2076,7 @@ export interface Event {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * Model style image rules (content/extra/model-styles.json). Publish writes back to the file.
- *
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "models".
- */
-export interface Model {
-  id: number;
-  franchise?: string | null;
-  slug: string;
-  fileSha: string;
-  mode: 'keep' | 'swap';
-  styles?:
-    | {
-        style?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  updatedAt: string;
-  createdAt: string;
-  _status?: ('draft' | 'published') | null;
-}
-/**
- * Reno guide posts (content/extra/reno-posts.json & content/extra/reno-posts/*.html). Publish writes back to the files.
+ * The Reno guide articles. Publish puts the change on the website.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "posts".
@@ -2212,6 +2110,110 @@ export interface Post {
    * Article HTML body (content/extra/reno-posts/<slug>.html)
    */
   articleHtml?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * What Google shows for each page: the search title and description. Publish puts it on the website.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seo-pages".
+ */
+export interface SeoPage {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  site: 'main' | 'reno';
+  path: string;
+  pageId?: string | null;
+  fileSha: string;
+  title?: string | null;
+  /**
+   * At least 50 characters. If it is empty or shorter, the site writes one from the page text.
+   */
+  description?: string | null;
+  ogMedia?: (number | null) | Media;
+  ogImage?: string | null;
+  robots?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * Phone, address and cities served of each franchise site. A super admin adds a new franchise with “Create new”: its pages are copied from an existing franchise, then edited under Pages.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "franchises".
+ */
+export interface Franchise {
+  /**
+   * The franchise’s address on the website: fresno makes imkatconstruction.com/fresno/. Lower-case letters, digits and “-”. Cannot be changed later.
+   */
+  id: string;
+  /**
+   * As written in the texts, such as “Walnut Creek”
+   */
+  name: string;
+  /**
+   * (916) 702-7802
+   */
+  phone: string;
+  county?: string | null;
+  areaServed?:
+    | {
+        /**
+         * Such as “Fresno, CA”
+         */
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  address?: {
+    streetAddress?: string | null;
+    addressLocality?: string | null;
+    addressRegion?: string | null;
+    postalCode?: string | null;
+    addressCountry?: string | null;
+  };
+  /**
+   * A Google Maps link to the office, if it has one
+   */
+  directions?: string | null;
+  /**
+   * A new franchise gets every page of this franchise, with its name, county, phone and addresses replaced. Read the texts afterwards under Franchise pages: local facts stay as they were. Sacramento has 5 pages, Bay Area 29.
+   */
+  copyFrom?: (string | null) | Franchise;
+  /**
+   * The website builds no page of a hidden franchise. Its texts stay here.
+   */
+  hidden?: boolean | null;
+  kind?: ('office' | 'own') | null;
+  pageCount?: number | null;
+  file?: string | null;
+  fileSha?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * Which style photos each model page shows. Publish writes the rules into the website.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "models".
+ */
+export interface Model {
+  id: number;
+  franchise?: string | null;
+  slug: string;
+  fileSha: string;
+  mode: 'keep' | 'swap';
+  styles?:
+    | {
+        style?: string | null;
+        id?: string | null;
+      }[]
+    | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
@@ -2276,10 +2278,6 @@ export interface PayloadLockedDocument {
   id: number;
   document?:
     | ({
-        relationTo: 'franchises';
-        value: string | Franchise;
-      } | null)
-    | ({
         relationTo: 'franchise-pages';
         value: number | FranchisePage;
       } | null)
@@ -2292,10 +2290,6 @@ export interface PayloadLockedDocument {
         value: number | CityPage;
       } | null)
     | ({
-        relationTo: 'seo-pages';
-        value: number | SeoPage;
-      } | null)
-    | ({
         relationTo: 'projects';
         value: number | Project;
       } | null)
@@ -2304,16 +2298,24 @@ export interface PayloadLockedDocument {
         value: number | Event;
       } | null)
     | ({
-        relationTo: 'models';
-        value: number | Model;
-      } | null)
-    | ({
         relationTo: 'posts';
         value: number | Post;
       } | null)
     | ({
+        relationTo: 'seo-pages';
+        value: number | SeoPage;
+      } | null)
+    | ({
         relationTo: 'media';
         value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'franchises';
+        value: string | Franchise;
+      } | null)
+    | ({
+        relationTo: 'models';
+        value: number | Model;
       } | null)
     | ({
         relationTo: 'users';
@@ -2360,41 +2362,6 @@ export interface PayloadMigration {
   batch?: number | null;
   updatedAt: string;
   createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "franchises_select".
- */
-export interface FranchisesSelect<T extends boolean = true> {
-  id?: T;
-  name?: T;
-  phone?: T;
-  county?: T;
-  areaServed?:
-    | T
-    | {
-        value?: T;
-        id?: T;
-      };
-  address?:
-    | T
-    | {
-        streetAddress?: T;
-        addressLocality?: T;
-        addressRegion?: T;
-        postalCode?: T;
-        addressCountry?: T;
-      };
-  directions?: T;
-  copyFrom?: T;
-  hidden?: T;
-  kind?: T;
-  pageCount?: T;
-  file?: T;
-  fileSha?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  _status?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -3870,26 +3837,6 @@ export interface CityPagesSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "seo-pages_select".
- */
-export interface SeoPagesSelect<T extends boolean = true> {
-  franchise?: T;
-  key?: T;
-  site?: T;
-  path?: T;
-  pageId?: T;
-  fileSha?: T;
-  title?: T;
-  description?: T;
-  ogMedia?: T;
-  ogImage?: T;
-  robots?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  _status?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "projects_select".
  */
 export interface ProjectsSelect<T extends boolean = true> {
@@ -3959,25 +3906,6 @@ export interface EventsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "models_select".
- */
-export interface ModelsSelect<T extends boolean = true> {
-  franchise?: T;
-  slug?: T;
-  fileSha?: T;
-  mode?: T;
-  styles?:
-    | T
-    | {
-        style?: T;
-        id?: T;
-      };
-  updatedAt?: T;
-  createdAt?: T;
-  _status?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "posts_select".
  */
 export interface PostsSelect<T extends boolean = true> {
@@ -4011,6 +3939,26 @@ export interface PostsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seo-pages_select".
+ */
+export interface SeoPagesSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  site?: T;
+  path?: T;
+  pageId?: T;
+  fileSha?: T;
+  title?: T;
+  description?: T;
+  ogMedia?: T;
+  ogImage?: T;
+  robots?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "media_select".
  */
 export interface MediaSelect<T extends boolean = true> {
@@ -4028,6 +3976,60 @@ export interface MediaSelect<T extends boolean = true> {
   height?: T;
   focalX?: T;
   focalY?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "franchises_select".
+ */
+export interface FranchisesSelect<T extends boolean = true> {
+  id?: T;
+  name?: T;
+  phone?: T;
+  county?: T;
+  areaServed?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  address?:
+    | T
+    | {
+        streetAddress?: T;
+        addressLocality?: T;
+        addressRegion?: T;
+        postalCode?: T;
+        addressCountry?: T;
+      };
+  directions?: T;
+  copyFrom?: T;
+  hidden?: T;
+  kind?: T;
+  pageCount?: T;
+  file?: T;
+  fileSha?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "models_select".
+ */
+export interface ModelsSelect<T extends boolean = true> {
+  franchise?: T;
+  slug?: T;
+  fileSha?: T;
+  mode?: T;
+  styles?:
+    | T
+    | {
+        style?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

@@ -4,16 +4,20 @@ import { SITE_OF, siteField } from '../access/sites';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
 import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from '../contentTypes/cmsLists';
+import { notSuper } from '../admin/plain';
+
 
 export const Models: CollectionConfig = {
   slug: 'models',
   labels: { singular: 'Model Style Fix', plural: 'Models' },
   admin: {
     useAsTitle: 'slug',
-    group: 'Content',
+    group: 'Settings',
     defaultColumns: ['slug', 'mode', '_status', 'updatedAt'],
     listSearchableFields: ['slug'],
-    description: 'Model style image rules (content/extra/model-styles.json). Publish writes back to the file.',
+    description: 'Which style photos each model page shows. Publish writes the rules into the website.',
+    // a technical list: the super admin's
+    hidden: notSuper,
   },
   versions: { drafts: true },
   access: siteAccess(),
