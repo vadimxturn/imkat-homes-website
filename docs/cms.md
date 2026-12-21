@@ -31,7 +31,7 @@ and its Next.js version are not touched. The old `cms` branch (MongoDB, renderin
 
 Since December 19 the site shows the client's design on all 258 city pages (V4a in `HANDOFF.md`), drawn from
 `content/cities/cities.json` (91 main), `content/extra/cities.json` (141 office-site cities) and
-`content/extra/reno-cities.json` (26 Reno). The **City pages (client design)** collection
+`content/extra/reno-cities.json` (26 Reno). The **City pages** collection (menu name since CMS8; the old live copy is "City pages (live copy, not shown)")
 (`src/collections/ClientCityPages.ts`, `src/contentTypes/clientCities.ts`) edits those entries: texts, headings, the hero
 photo (address or upload), the ADU options, stats row, hero check marks and nearby cities. A field shows only when the
 city's file has it. Publish writes the city's entry back into its file; every other entry and key stays byte for byte,

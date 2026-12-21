@@ -4,15 +4,16 @@ import type { AdminViewServerProps, CollectionSlug, Where } from 'payload';
 import { Gutter } from '@payloadcms/ui';
 import { pickedSite } from '../admin/plain';
 
-const BUTTONS: { slug: CollectionSlug; label: string; hint: string }[] = [
-  { slug: 'franchise-pages', label: 'Pages', hint: 'The texts of each franchise site' },
-  { slug: 'client-city-pages', label: 'City pages', hint: 'The pages of each city' },
-  { slug: 'projects', label: 'Projects', hint: 'Finished projects, their photos and facts' },
-  { slug: 'events', label: 'Events', hint: 'Open houses and seminars' },
-  { slug: 'seo-pages', label: 'SEO', hint: 'Titles and descriptions Google shows' },
-  { slug: 'media', label: 'Photos', hint: 'Upload and find photos' },
-  { slug: 'franchises', label: 'Franchises', hint: 'Phone, address, cities served' },
-  { slug: 'users', label: 'Users', hint: 'Who can log in, and what they may change' },
+const BUTTONS: { slug: CollectionSlug; label: string; hint: string; icon: string; unit: string }[] = [
+  { slug: 'franchise-pages', label: 'Pages', hint: 'The texts of each franchise site', icon: '📄', unit: 'pages' },
+  { slug: 'client-city-pages', label: 'City pages', hint: 'The pages of each city', icon: '📍', unit: 'cities' },
+  { slug: 'projects', label: 'Projects', hint: 'Finished projects, their photos and facts', icon: '🏡', unit: 'projects' },
+  { slug: 'events', label: 'Events', hint: 'Open houses and seminars', icon: '📅', unit: 'events' },
+  { slug: 'posts', label: 'Blog', hint: 'Guide articles', icon: '✍️', unit: 'articles' },
+  { slug: 'seo-pages', label: 'Google results', hint: 'The title and description Google shows', icon: '🔍', unit: 'pages' },
+  { slug: 'media', label: 'Photos', hint: 'Upload and find photos', icon: '🖼️', unit: 'photos' },
+  { slug: 'franchises', label: 'Franchises', hint: 'Phone, address, cities served', icon: '🏢', unit: 'sites' },
+  { slug: 'users', label: 'Users', hint: 'Who can log in, and what they may change', icon: '👤', unit: 'users' },
 ];
 // "Recently changed" looks in these; the site picked at the top narrows them by their Site field
 const RECENT: { slug: CollectionSlug; label: string; title: string }[] = [
@@ -24,6 +25,9 @@ const RECENT: { slug: CollectionSlug; label: string; title: string }[] = [
   { slug: 'posts', label: 'Post', title: 'title' },
 ];
 
+// the collections with a Site field (the others are not narrowed by the site picker)
+const SITE_FIELD: string[] = ['franchise-pages', 'client-city-pages', 'projects', 'events', 'seo-pages', 'posts'];
+
 type Recent = { href: string; kind: string; title: string; updatedAt: string; status?: string };
 
 export async function Home({ initPageResult, permissions, user }: AdminViewServerProps & { permissions: { collections?: Record<string, { read?: boolean }> } }) {
@@ -32,12 +36,17 @@ export async function Home({ initPageResult, permissions, user }: AdminViewServe
   const site = pickedSite(req.headers.get('cookie'));
   const admin = req.payload.config.routes.admin;
   const isSuper = (user as { role?: string } | null)?.role === 'super_admin';
-  // a button only where the user has something to change: a role may read a section and own none of its entries
+  // a button only where the user has something to change: a role may read a section and own none of its entries.
+  // The count is of the picked site, as the list will show.
   const buttons = (
     await Promise.all(
-      BUTTONS.filter((b) => can(b.slug) && (isSuper || b.slug !== 'users')).map(async (b) =>
-        isSuper || b.slug === 'media' || (await req.payload.count({ collection: b.slug, overrideAccess: false, user: req.user, req })).totalDocs ? b : null,
-      ),
+      BUTTONS.filter((b) => can(b.slug) && (isSuper || b.slug !== 'users')).map(async (b) => {
+        const mine = (await req.payload.count({ collection: b.slug, overrideAccess: false, user: req.user, req })).totalDocs;
+        if (!mine && !isSuper && b.slug !== 'media') return null;
+        const bySite = site && SITE_FIELD.includes(b.slug);
+        const total = bySite ? (await req.payload.count({ collection: b.slug, where: { franchise: { equals: site } }, overrideAccess: false, user: req.user, req })).totalDocs : mine;
+        return { ...b, total };
+      }),
     )
   ).filter((b) => b !== null);
 
@@ -74,12 +83,19 @@ export async function Home({ initPageResult, permissions, user }: AdminViewServe
   return (
     <Gutter className="imk-home">
       <h1>Hello{name ? `, ${name}` : ''}</h1>
-      <p className="imk-home__lead">Pick your site at the top, then choose what to change. Save keeps a draft; Publish puts it on the website.</p>
+      <p className="imk-home__lead">What would you like to change today?</p>
+      <ol className="imk-home__steps">
+        <li><b>1</b> Pick your site at the top right</li>
+        <li><b>2</b> Choose what to change below, then open it</li>
+        <li><b>3</b> <span><em>Save draft</em> keeps it for later, <em>Publish</em> puts it on the website</span></li>
+      </ol>
       <div className="imk-home__buttons">
         {buttons.map((b) => (
           <a key={b.slug} className="imk-home__button" href={`${admin}/collections/${b.slug}`}>
+            <span className="imk-home__icon" aria-hidden="true">{b.icon}</span>
             <strong>{b.label}</strong>
             <span>{b.hint}</span>
+            <small>{b.total.toLocaleString('en-US')} {b.unit}</small>
           </a>
         ))}
       </div>
@@ -90,14 +106,14 @@ export async function Home({ initPageResult, permissions, user }: AdminViewServe
             <li key={r.href}>
               <a href={r.href}>{r.title}</a>
               <span>
-                {r.kind} · {new Date(r.updatedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                {r.status === 'draft' ? ' · draft, not on the website yet' : ''}
+                {r.kind} · {new Date(r.updatedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}{' '}
+                {r.status === 'draft' ? <em className="imk-badge imk-badge--draft">Draft, not on the website yet</em> : <em className="imk-badge">On the website</em>}
               </span>
             </li>
           ))}
         </ul>
       ) : (
-        <p>Nothing yet.</p>
+        <p className="imk-home__empty">Nothing changed yet. Open a section above to make your first change.</p>
       )}
     </Gutter>
   );

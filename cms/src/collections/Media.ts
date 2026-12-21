@@ -4,6 +4,7 @@ import { roleOf, superOnly } from '../access/roles';
 
 export const Media: CollectionConfig = {
   slug: 'media',
+  labels: { singular: 'Photo', plural: 'Photos' },
   admin: {
     group: 'Photos',
     useAsTitle: 'filename',

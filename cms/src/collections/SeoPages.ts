@@ -9,7 +9,7 @@ import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 export const SeoPages: CollectionConfig = {
   slug: 'seo-pages',
-  labels: { singular: 'SEO Page', plural: 'SEO Pages' },
+  labels: { singular: 'Google result (SEO)', plural: 'Google results (SEO)' },
   admin: {
     useAsTitle: 'path',
     group: 'SEO',

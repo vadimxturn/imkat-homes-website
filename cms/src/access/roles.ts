@@ -54,7 +54,7 @@ export function assertCanPublish(req: PayloadRequest, doc: { franchise?: unknown
   const site = (doc.franchise as string | undefined) ?? siteOfPath(doc.path);
   const allowed = role === 'franchise_admin' || (seo && role === 'seo_editor');
   if (!allowed || !sitesOf(req).includes(site)) {
-    throw new APIError(seo ? 'You can publish only the pages of your own franchises.' : 'You can publish only the pages of your own franchises. SEO editors publish under SEO Pages.', 403, null, true);
+    throw new APIError(seo ? 'You can publish only the pages of your own franchises.' : 'You can publish only the pages of your own franchises. SEO editors publish under Google results (SEO).', 403, null, true);
   }
 }
 

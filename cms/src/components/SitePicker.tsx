@@ -39,7 +39,7 @@ export function SitePicker() {
     <label className="imk-site-picker">
       <span>Site</span>
       <select value={site} onChange={(e) => pick(e.target.value)} aria-label="Site to work on">
-        {sites.length > 1 && <option value="">All my sites</option>}
+        {(sites.length > 1 || isSuper) && <option value="">All my sites</option>}
         {sites.map((s) => (
           <option key={s.value} value={s.value}>
             {s.label}

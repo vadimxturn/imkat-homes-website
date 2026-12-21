@@ -36,7 +36,7 @@ const onlyIf = (name: string) => ({ condition: (data: Record<string, any>) => ha
 export const ClientCityPages: CollectionConfig = {
   slug: 'client-city-pages',
   dbName: 'client_city',
-  labels: { singular: 'City page (client design)', plural: 'City pages (client design)' },
+  labels: { singular: 'City page', plural: 'City pages' },
   admin: {
     useAsTitle: 'name',
     group: 'Pages',

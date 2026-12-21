@@ -56,9 +56,13 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     meta: { titleSuffix: ' | IMKAT CMS' },
+    // one look for everyone, in the website's colours (custom.css)
+    theme: 'light',
     importMap: { baseDir: path.resolve(dirname) },
     // the simpler screens (CMS7): the site picker at the top, a home screen with big buttons
     components: {
+      graphics: { Logo: '/components/Brand#Logo', Icon: '/components/Brand#Icon' },
+      beforeLogin: ['/components/Brand#LoginHelp'],
       actions: ['/components/SitePicker#SitePicker'],
       views: { dashboard: { Component: '/components/Home#Home' } },
     },
@@ -66,7 +70,8 @@ export default buildConfig({
   // the button that opens an entry's page (admin.preview of each collection)
   i18n: { translations: { en: { version: { preview: 'View on website' } } } },
   // in menu order: Pages, Projects and events, Blog, SEO, Photos, Settings
-  collections: [FranchisePages, ClientCityPages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Models, Users],
+  // no "API" tab on the edit screens: it shows raw data editors do not need
+  collections: [FranchisePages, ClientCityPages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Models, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
   globals: [SiteSettings, CityLayouts],
   plugins,
   editor: lexicalEditor(),
