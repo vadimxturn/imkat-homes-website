@@ -356,48 +356,10 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 
 Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
 
-## Pending work, all sessions (list made 2026-12-21)
+## Pending work, all sessions
 
-> One list of what is still open on this board. Checked on a fresh build of `main` (34afa26) on 2026-12-21:
-> `npm run build` passes, `python3 scripts/live-check.py compare` passes (it now skips the 458 pages of
-> `content/client-design.json`, which rule 0 does not cover; 26 other pages still differ from live, listed in
-> `qa/live-sections-known.json`, was 56).
-
-**Waiting for the owner or the client (no session can do these alone)**
-
-| What | Where it is noted |
-|------|-------------------|
-| Main flooring for interior Package 3 | row 11 |
-| Photos for 41 city pages | C4 |
-| Style renders: L-1 Spanish, Modern, Farmhouse; B2 Classic; B3 Modern | row 45, E6 |
-| Approve the 20 new Reno articles (on the site, not on live) | C8, E10 |
-| Keep or drop the ~11 city pages and 151 `/cities/` addresses that live does not have | F3, E14 |
-| `/garage-conversion/`: live redirects it to `/`, we show a page | E11, E14 |
-| `/detached-adu/`: our real detached page vs live's home-addition page (row 21) | E11 |
-| SEO tags that differ from live on 434 pages (`docs/seo-vs-live.md`): keep ours or go back to live | E13 |
-| One Google rating: landing heroes say 4.9, `/reno/` home "4.9 · 68", the rest 4.8 | row 36, V3 |
-| `/reno/detached-adu/`: both "Ready to Build…" headings say "Attached ADU in Reno" (live: Attached and Detached, in Sacramento) | E11 |
-| ADU rules still "not confirmed" in 5 places (state site was down) | E3, E4, `docs/city-details-check.md` |
-| The client's list of CMS user roles | `docs/handover.md` §7 |
-| CMS admin login: add the Dec 18 Duplex open house as a CMS event; after the CMS deploy run `npm run import:all -- projects` on the online database | Session A, CMS3 |
-
-**Work in progress in another session (do not start)**
-
-| What | Who |
-|------|-----|
-| F5c: the last 28 pages as components (open-event x5, `/events/`, FAQ x3, 12 ad landing pages, …) | session event-components (`claude/convert-pages`) |
-| CMS: the City pages editor and event edits no longer reach the client's city and event pages (V4a, V4b) | session CMS |
-| Featured projects first in the project grids | Session A |
-
-**Small, open, anyone may take it (add your name here first)**
-
-| What | Notes |
-|------|-------|
-| 26 non-client pages that still differ from live (`qa/live-sections-known.json`) | 12 are ad landing pages (F5c); the Reno ones are Nevada wording (Title 24, licence) and stay; `/blog/` and `/reno/blog/` list the posts in the page (row 24); the 3 thank-you pages are session A's Dec 14 design |
-| Branch `fix/phone-375-design` (one CSS rule for the `/cities/` checklist at 375px) was never merged | `/cities/` is now the owner's design; check it is still needed before merging |
-| Project grids ask `/cms-feed/…` first and get a 404 (console only, then fall back to `cards.json`) | `public/wp/js/app.js` `feedOk`; harmless, session A's file |
-| Error phone number (916) 347-5679 and the career form résumé in `app.js` | worked around in `site-extra.js` (row 16); fix in `app.js` only together with that workaround |
-| A local edit in `content/city-pages/pages/reno-cities.json` (`"text1": "statewide since 2017 ------"`) on the owner's machine, not committed | looks like a CMS test; the owner decides |
+> **The list of unfinished tasks, with who works on each, is in `PENDING-TASKS.md`** (made 2026-12-21). Keep it
+> up to date: put your name on a task before you start it, and delete the row when it is done.
 
 ## Done
 
