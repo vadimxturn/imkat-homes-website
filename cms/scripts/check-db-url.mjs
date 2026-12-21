@@ -3,6 +3,10 @@
 // ("connect ENETUNREACH 2a05:..."). Use the Session pooler address instead (IPv4):
 //   Supabase dashboard > the project > Connect > Session pooler
 //   postgresql://postgres.<project>:<password>@aws-<n>-<region>.pooler.supabase.com:5432/postgres
+// on this computer DATABASE_URL is in cms/.env (payload reads that file itself, plain node does not); Vercel has none
+try {
+  process.loadEnvFile(new URL('../.env', import.meta.url));
+} catch {}
 const raw = process.env.DATABASE_URL;
 if (!raw) {
   console.error('DATABASE_URL is not set. Add it in the Vercel project (Settings > Environment Variables), for Production and Preview.');
