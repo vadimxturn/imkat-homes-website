@@ -1,0 +1,1004 @@
+{
+ "path": "/2-bedroom-adu-models/",
+ "root": {
+  "id": "5462",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-5462"
+ },
+ "order": [
+  "hero",
+  "categoryModels",
+  "featuredHome",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "reviewsWall",
+  "buildBanner",
+  "overview",
+  "planChooser",
+  "oneBathPlans",
+  "twoBathPlans",
+  "bedroomComparison",
+  "includedList",
+  "pricing",
+  "consultation",
+  "faq"
+ ],
+ "classes": {
+  "392a496": "e-con-full el-floating e-flex e-con e-child"
+ },
+ "moved": {
+  "22bea7f": [
+   "51efe00",
+   "83f701a",
+   "652a413"
+  ],
+  "e845137": [
+   "89d877e",
+   "5f8e86b",
+   "3dc736b",
+   "d28df4c"
+  ]
+ },
+ "ids": {
+  "c57b103": "0f4d5b2",
+  "925765d": "3fac719",
+  "e845137": "89dca17",
+  "89d877e": "64e6d5a",
+  "3dc736b": "01bec1d",
+  "5f8e86b": "f2ced72",
+  "d28df4c": "5656db4",
+  "7355bf3": "76d94fa",
+  "cf8948d": "c7a8e5c",
+  "4a5fb7e": "96d9264",
+  "d424b4a": "cc248e7",
+  "a1155c7": "a656b77",
+  "9f103bd": "1839cce",
+  "f8e6a58": "51e225d",
+  "31c56aa": "7491387",
+  "2427f3d": "613b1c8",
+  "81f5512": "3192a44",
+  "ae88ce1": "aefa3bf",
+  "a190871": "dcda3c8",
+  "0129041": "ed01e93",
+  "8e637e0": "028e106",
+  "edd8366": "6279611",
+  "c8102b5": "77c6982",
+  "4676a4c": "c661eba",
+  "392a496": "746ccd8",
+  "afd973a": "58a6d5d",
+  "e3d418e": "dbe1d3e"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>2-BEDROOM ADU MODELS</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Two Bedroom ADU Models and Floor Plans"
+   },
+   "text": "<p>Discover IMKAT’s most popular Two-bedroom ADUs thoughtfully crafted for comfort, privacy, and lasting value. Perfect for multigenerational living, rental income, or expanding your main home’s livable space.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   },
+   "button2": {
+    "href": "/adu-projects/",
+    "icon": "@icon/265958b9",
+    "label": "View Completed Projects"
+   },
+   "photo3": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "text2": "<p>2-BEDROOM ADU MODELS</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Two Bedroom ADU Models and Floor Plans"
+   },
+   "text3": "<p>Discover IMKAT’s most popular Two-bedroom ADUs thoughtfully crafted for comfort, privacy, and lasting value. Perfect for multigenerational living, rental income, or expanding your main home’s livable space.</p>",
+   "button3": {
+    "icon": "@icon/5d51c996",
+    "label": "View Completed Projects"
+   },
+   "button4": {
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   }
+  },
+  "categoryModels": {
+   "eyebrow": "<p>Explore Designs That Fit Your Space</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Find the Perfect 2-Bedroom ADU for Your Property"
+   },
+   "text": "<p>Browse our fully permitted 2-bedroom ADU models — designed for families, rentals, and multigenerational living. Each model blends comfort, space efficiency, and modern craftsmanship to fit your property and lifestyle.</p>",
+   "models": {
+    "category": "2-bedroom-adu-model",
+    "bathrooms": [
+     {
+      "value": "",
+      "label": "Select Bathroom"
+     },
+     {
+      "value": "1",
+      "label": "1 Bathroom"
+     },
+     {
+      "value": "2",
+      "label": "2 Bathroom"
+     }
+    ],
+    "areas": [
+     {
+      "value": "",
+      "label": "Select Area"
+     },
+     {
+      "value": "692",
+      "label": "692 sq"
+     },
+     {
+      "value": "702",
+      "label": "702 sq"
+     },
+     {
+      "value": "738",
+      "label": "738 sq"
+     },
+     {
+      "value": "748",
+      "label": "748 sq"
+     },
+     {
+      "value": "835",
+      "label": "835 sq"
+     },
+     {
+      "value": "985",
+      "label": "985 sq"
+     }
+    ]
+   }
+  },
+  "featuredHome": {
+   "featured": {
+    "project": {
+     "photos": [
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075447/DJI_0377-scaled-1-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075447/DSC09633-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075448/DSC09539-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075449/DSC09517-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075450/DSC09664-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075450/DSC09609-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075451/DJI_0006-min-1-scaled-1.webp",
+       "alt": "Modern white house with landscaped driveway",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075452/DJI_0024-min-1-scaled-1.webp",
+       "alt": "Modern white house with landscaped driveway",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075453/DSC09546-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075453/DSC09639-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075454/DSC09573-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075455/DSC09651-min-1-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075455/DSC09691-min-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     ],
+     "badge": "Featured Project",
+     "title": "Spanish ADU",
+     "facts": [
+      {
+       "icon": "@icon/bf4e81dd",
+       "text": "1198 sq"
+      },
+      {
+       "icon": "@icon/03824b21",
+       "text": "2 Bedroom"
+      },
+      {
+       "icon": "@icon/e9aa92bc",
+       "text": "2 Bathroom"
+      }
+     ],
+     "description": "Inside, enjoy a bright kitchen with wood cabinets, quartz countertops, and premium appliances. Both bathrooms include walk-in showers and sleek brass fixtures. Whether for guests, rental income, or family, this 2-bed, 2-bath unit is move-in ready and full of character.",
+     "link": {
+      "href": "/project/spanish-adu-project/",
+      "label": "View Project Details"
+     }
+    }
+   }
+  },
+  "benefits": {
+   "eyebrow": "<p>Practical, Profitable, and Beautifully Built</p>",
+   "title": {
+    "tag": "h2",
+    "html": "The Smartest Way to Add<br/>Value to Your Property"
+   },
+   "text": "<p>A two-Bedroom ADU is more than extra space — it’s a flexible investment that increases property value, builds new income opportunities, and adapts to your family’s changing lifestyle.</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Earn Passive Income"
+   },
+   "text2": "Earn up to <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: bold; line-height: normal;\">$3,000–$4,000/month</span> in long-term or short-term rental income from your backyard ADU.",
+   "title3": {
+    "tag": "h2",
+    "html": "Expand<br/>Living Space"
+   },
+   "text3": "<p>Add space for guests, in-laws, or a private home office — designed for comfort and privacy.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062102/image-5-6.png",
+     "alt": "ADU Model",
+     "width": 160,
+     "height": 197,
+     "className": "attachment-full size-full wp-image-5596",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h2",
+    "html": "Expand Living Space"
+   },
+   "text4": "<p>Add space for guests, in-laws, or a private home office — designed for comfort and privacy.</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062103/image-5-5.png",
+     "alt": "ADU Model",
+     "width": 218,
+     "height": 272,
+     "className": "attachment-large size-large wp-image-5594",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title5": {
+    "tag": "h2",
+    "html": "Fast, Permit-Ready Construction"
+   },
+   "text5": "<p>IMKAT’s streamlined design and permit process help you move from idea to construction faster.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Increase Property Value"
+     },
+     "text": "Boost your home’s resale worth by up to <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">35%</span> with a high-quality, city-approved ADU."
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Future-Proof Your Lifestyle"
+     },
+     "text": "<p>Build a flexible, multi-purpose space that grows with your family’s evolving needs.</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>BUILT WITH EVERYTHING YOU NEED — ZERO STRESS</p>",
+   "title": {
+    "tag": "h2",
+    "html": "From Structure to Style Everything’s Included"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "From Structure to Style Everything’s Included"
+   },
+   "text": "<p>Every IMKAT 2-Bedroom ADU comes as a complete, move-in-ready space — built with premium materials, efficient systems, and finishes that combine comfort, style, and long-term durability.</p>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/72603276",
+      "titleTag": "h3",
+      "title": "Full ADU Construction Package",
+      "description": "Foundation, framing, roofing, plumbing, and electrical — handled by licensed California contractors for strength and longevity."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/aa9e5253",
+      "titleTag": "h3",
+      "title": "Move-In-Ready Interiors",
+      "description": "High-end flooring, lighting, trim, and paint included — so your ADU is ready for immediate living or rental use."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/c7a0d4b7",
+      "titleTag": "h3",
+      "title": "Modern Kitchen Design",
+      "description": "Spacious layouts with energy-efficient appliances, quartz countertops, and custom cabinetry for a premium cooking experience."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/a6b2ecf3",
+      "titleTag": "h3",
+      "title": "Luxury Bathroom Setup",
+      "description": "Designed with modern fixtures, full showers, and water-saving systems for a spa-quality feel at home."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9f096056",
+      "titleTag": "h3",
+      "title": "Energy-Efficient",
+      "description": "Insulated walls, LED lighting, and HVAC systems designed to reduce energy costs and meet Title 24 standards."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9358cd8a",
+      "titleTag": "h3",
+      "title": "Permits, Site Work &amp; Warranty",
+      "description": "We manage grading, permits, and utility connections — backed by full workmanship and structural warranty coverage."
+     }
+    }
+   ],
+   "title3": {
+    "tag": "h2",
+    "html": "Turn your backyard into a spacious, income-generating 2-bedroom ADU expertly built, fully permitted, and designed for lasting comfort."
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book Your Free Consultation"
+   },
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Your 2-Bedroom ADU Journey Starts with the Right Estimate</p>"
+  },
+  "paymentPlans": {
+   "eyebrow": "<p>financing option</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Flexible Financing for Your 2-Bedroom ADU"
+   },
+   "text": "<p>Building your dream 2-bedroom ADU is easier than ever with IMKAT’s simple and affordable payment plans. Whether you’re expanding your family space, creating a rental unit, or planning a guest suite, our financing options help you start now and pay later — without compromising quality.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/6cde3a58",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Low-Interest ADU Loans:</span> Tailored financing programs designed specifically for 2-bedroom ADU projects."
+     },
+     {
+      "icon": "@icon/ad796665",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start Now, Pay Later:</span> Build today with little to no upfront cost — enjoy flexible monthly installments."
+     },
+     {
+      "icon": "@icon/563b4244",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Loan Approval:</span> Get pre-qualified in days and move closer to completing your 2-bedroom ADU."
+     },
+     {
+      "icon": "@icon/f96e0a61",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Boost Property Value Instantly:</span> A 2-bedroom ADU can raise your home’s worth by up to 35% while generating passive income."
+     }
+    ]
+   },
+   "button": {
+    "href": "/adu-finance/",
+    "icon": "@icon/0fbc9784",
+    "label": "Explore 2-Bedroom ADU Financing Options"
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "overview": {
+   "html": "<span class=\"adu-badge\">Built For California Living</span>",
+   "title": {
+    "tag": "h2",
+    "html": "Two-Bedroom ADU Models &amp; Floor Plans Built for California Living"
+   },
+   "text": "<p>Some homeowners have already decided to come to us. Others spend weeks comparing layouts and running numbers, yet still land on a two-bedroom unit. After 250+ ADU builds across California, the pattern is consistent: the two-bedroom ADU outperforms every other size when it comes to long-term versatility. It works as a rental, works for aging parents, and works for an adult child who needs their own front door. And it adapts as your life changes in ways a one-bedroom never can.</p>",
+   "photo": {
+    "svg": "@icon/f1f00d3a"
+   },
+   "text2": "<p>The Practical Choice</p>",
+   "text3": "<p>The 2-bedroom ADU is the most practical choice for the widest range of homeowners, and it’s the most-built category in our portfolio by a significant margin.</p>",
+   "text4": "<p>Our 2-bedroom ADU models weren’t developed in a design studio. They were shaped through real projects on real California lots – tight city parcels, open suburban yards, Sacramento backyards. Every layout reflects actual permit feedback and the lived experience of the families using them today. If you’re looking at 2-bedroom ADU floor plans and want to move forward with confidence, we know what you need.</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172656/ImageWithFallback-4-1024x467.webp",
+     "alt": "",
+     "width": 1024,
+     "height": 467,
+     "className": "attachment-large size-large wp-image-29277",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172656/ImageWithFallback-4-1024x467.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172656/ImageWithFallback-4-300x137.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172656/ImageWithFallback-4-768x350.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172656/ImageWithFallback-4.webp 1140w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "photo3": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172657/ImageWithFallback-1-2.webp",
+     "alt": "",
+     "width": 554,
+     "height": 400,
+     "className": "attachment-large size-large wp-image-29278",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172657/ImageWithFallback-1-2.webp 554w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172657/ImageWithFallback-1-2-300x217.webp 300w",
+     "sizes": "(max-width: 554px) 100vw, 554px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "photo4": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172657/ImageWithFallback-2-2.webp",
+     "alt": "BAY AREA background image",
+     "width": 554,
+     "height": 400,
+     "className": "attachment-large size-large wp-image-29279",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172657/ImageWithFallback-2-2.webp 554w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172657/ImageWithFallback-2-2-300x217.webp 300w",
+     "sizes": "(max-width: 554px) 100vw, 554px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   }
+  },
+  "planChooser": {
+   "html": "<span class=\"adu-badge\">Find Your Fit</span>",
+   "title": {
+    "tag": "h2",
+    "html": "Pick Your Plan by Square Footage"
+   },
+   "text": "<p>Square footage shapes everything: your total budget, backyard footprint, how the space functions, and what it rents for.</p>",
+   "items": [
+    {
+     "photo": {
+      "svg": "@icon/b1a4205b"
+     },
+     "eyebrow": "<p>692–985</p>",
+     "text": "<p>sq ft standard lineup</p>",
+     "text2": "<p>The everyday range most homeowners build within.</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/b8afa182"
+     },
+     "eyebrow": "<p>1,198</p>",
+     "text": "<p>sq ft Spanish-style model</p>",
+     "text2": "<p>A featured plan for a full-sized secondary home.</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/fa55a1dc"
+     },
+     "eyebrow": "<p>~30 min</p>",
+     "text": "<p>free consultation</p>",
+     "text2": "<p>Clearer direction than browsing floor plans alone.</p>"
+    }
+   ],
+   "text2": "<p>Our 2-bedroom ADU floor plans range from 692 to 985 square feet in the standard lineup, with a featured Spanish-style model at 1,198 sq ft for those who want a full-sized secondary home. Smaller plans make sense when you’re prioritizing budget or working within strict lot coverage rules. Larger plans are right when you’re targeting premium rental rates or housing a full household.</p>",
+   "text3": "<p>Our team works through this calculation during every free consultation (it usually takes thirty minutes and gives you clearer direction than browsing floor plans alone).</p>"
+  },
+  "oneBathPlans": {
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172700/Container-1-1024x757.webp",
+     "alt": "",
+     "width": 1024,
+     "height": 757,
+     "className": "attachment-large size-large wp-image-29283",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172700/Container-1-1024x757.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172700/Container-1-300x222.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172700/Container-1-768x568.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172700/Container-1.webp 1136w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "html": "<span class=\"adu-badge adu-badge--self-start\">One-Bath Plans · 692–748 Sq Ft</span>",
+   "title": {
+    "tag": "h2",
+    "html": "One-Bath Plans (692-748 Sq Ft)"
+   },
+   "texts": [
+    {
+     "eyebrow": "<p>Our one-bath models sit at the compact, cost-effective end of the lineup – designed for tighter lots and projects where keeping a 2-bedroom ADU cost under control is a genuine priority.</p>"
+    },
+    {
+     "eyebrow": "<p>What makes them work is how the square footage is distributed: one centrally located bathroom frees up meaningful space in the kitchen and living areas, where daily life actually happens. These 2-bedroom ADU layouts make the footprint feel larger than the number suggests. Ideal for:</p>"
+    },
+    {
+     "eyebrow": "<p>Ideal for:</p>"
+    }
+   ],
+   "items": [
+    {
+     "photo": {
+      "svg": "@icon/2b1f6e50"
+     },
+     "eyebrow": "<p>Homeowners who need a clean rental unit on a budget</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/2b1f6e50"
+     },
+     "eyebrow": "<p>Families housing an aging parent or young adult on the property</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/2b1f6e50"
+     },
+     "eyebrow": "<p>Owners working within city coverage rules who want a smooth, fast permit process</p>"
+    }
+   ]
+  },
+  "twoBathPlans": {
+   "html": "<span class=\"adu-badge adu-badge--self-start\">Most Requested</span>",
+   "title": {
+    "tag": "h2",
+    "html": "Two-Bath Plans (835-985<br/>Sq Ft)"
+   },
+   "text": "<p>This is the most requested category we build. A 2-bed 2-bath ADU is simply more functional – two private bathrooms change how a unit works in real life:</p>",
+   "items": [
+    {
+     "photo": {
+      "svg": "@icon/2b1f6e50"
+     },
+     "eyebrow": "<p>Roommates with different schedules</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/2b1f6e50"
+     },
+     "eyebrow": "<p>A couple that values personal space</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/2b1f6e50"
+     },
+     "eyebrow": "<p>A rental where each occupant needs a private area</p>"
+    }
+   ],
+   "text2": "<p>All solved cleanly with two bathrooms, complicated by everything less. From an income standpoint, two-bath configurations directly increase your 2-bedroom ADU rental income. They expand the tenant pool, reduce vacancy, and support higher monthly rents. In the Sacramento metro, two-bath units consistently rent at the top of the two-bedroom range.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172703/bathroom-1-1024x505.webp",
+     "alt": "",
+     "width": 1024,
+     "height": 505,
+     "className": "attachment-large size-large wp-image-29285",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172703/bathroom-1-1024x505.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172703/bathroom-1-300x148.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172703/bathroom-1-768x379.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172703/bathroom-1.webp 1136w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "photo2": {
+    "svg": "@icon/f54f5f7e"
+   },
+   "text3": "<p>Plans run from 835 to 985 square feet. At that scale, you’re building a complete home: full-sized appliances, a dedicated laundry, a proper dining area, finished throughout. Every plan in this category is fully engineered and city-ready across dozens of California jurisdictions.</p>"
+  },
+  "bedroomComparison": {
+   "html": "<span class=\"adu-badge\">Compare The Options</span>",
+   "title": {
+    "tag": "h2",
+    "html": "2-Bed vs. 1-Bed vs. 3-Bed: Which Should You Build?"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172704/ImageWithFallback-2-1-1.webp",
+     "alt": "",
+     "width": 756,
+     "height": 360,
+     "className": "attachment-large size-large wp-image-29287",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172704/ImageWithFallback-2-1-1.webp 756w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172704/ImageWithFallback-2-1-1-300x143.webp 300w",
+     "sizes": "(max-width: 756px) 100vw, 756px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "html2": "<span class=\"adu-compare-card__pill\">1-Bedroom</span>",
+   "title2": {
+    "tag": "h3",
+    "html": "Lower upfront, lower ceiling"
+   },
+   "text": "<p>A one-bedroom ADU costs less upfront but caps rental income and limits your tenant pool for the entire life of the property. The construction savings rarely offset the long-term income difference.</p>",
+   "text2": "<p>$2,800–$4,000</p>",
+   "text3": "<p>Sacramento monthly rent</p>",
+   "text4": "<p>+25–35%</p>",
+   "text5": "<p>Added property value</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172705/ImageWithFallback-1-1-1.webp",
+     "alt": "",
+     "width": 756,
+     "height": 440,
+     "className": "attachment-large size-large wp-image-29288",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172705/ImageWithFallback-1-1-1.webp 756w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172705/ImageWithFallback-1-1-1-300x175.webp 300w",
+     "sizes": "(max-width: 756px) 100vw, 756px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "html3": "<span class=\"adu-compare-card__pill\">2-Bedroom · Recommended</span>",
+   "title3": {
+    "tag": "h3",
+    "html": "The practical center"
+   },
+   "text6": "<p>The two-bedroom ADU is the practical center. It costs enough that most homeowners can finance, fits cleanly on a standard lot, and qualifies smoothly under most California ADU ordinances.</p>",
+   "items": [
+    {
+     "eyebrow": "<p>$2,800–$4,000</p>",
+     "text": "<p>Sacramento monthly rent</p>"
+    },
+    {
+     "eyebrow": "<p>+25–35%</p>",
+     "text": "<p>Added property value</p>"
+    }
+   ],
+   "photo3": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172705/ImageWithFallback-3-1.webp",
+     "alt": "",
+     "width": 756,
+     "height": 360,
+     "className": "attachment-large size-large wp-image-29289",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172705/ImageWithFallback-3-1.webp 756w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172705/ImageWithFallback-3-1-300x143.webp 300w",
+     "sizes": "(max-width: 756px) 100vw, 756px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "html4": "<span class=\"adu-compare-card__pill\">3-Bedroom</span>",
+   "title4": {
+    "tag": "h3",
+    "html": "Maximum size, maximum complexity"
+   },
+   "text7": "<p>A three-bedroom ADU gives you maximum square footage with maximum complexity — higher costs, longer permitting, and a larger lot footprint than most standard California yards can comfortably absorb.</p>",
+   "text8": "<p>$2,800–$4,000</p>",
+   "photo4": {
+    "svg": "@icon/bcd1760f"
+   },
+   "text9": "<p>Among all the ADU models Sacramento homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.</p>"
+  },
+  "includedList": {
+   "html": "<span class=\"adu-badge\">Milpitas ADU regulations</span>",
+   "title": {
+    "tag": "h2",
+    "html": "What Comes With Every IMKAT 2-Bedroom ADU"
+   },
+   "text": "<p>Everything below is standard on every 2-bedroom ADU we deliver:</p>",
+   "items": [
+    {
+     "photo": {
+      "svg": "@icon/d73f6210"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Complete in-house permitting and engineering"
+     },
+     "text": "<p>Architectural design, structural calculations, Title 24 compliance, permit submissions, and city approvals – managed internally. One point of contact, no separate firms.</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/71ecef6f"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Move-in-ready finishes"
+     },
+     "text": "<p>Durable flooring, painted drywall, modern interior doors, and finished baseboards throughout.</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/a98068ca"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Fully equipped kitchen"
+     },
+     "text": "<p>Durable flooring, painted drywall, modern interior doors, and finished baseboards throughout.</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/4a713ff5"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Finished bathrooms"
+     },
+     "text": "<p>Quality tile, proper vanities, efficient fixtures.</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/f39e86ea"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Title 24 energy compliance."
+     },
+     "text": "<p>High-performance insulation, double-pane windows, and efficient climate systems built in.</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/04d35884"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Full structural warranty"
+     },
+     "text": "<p>on every project, regardless of size or price point.</p>"
+    }
+   ]
+  },
+  "pricing": {
+   "html": "<span class=\"adu-badge\">Transparent Numbers</span>",
+   "title": {
+    "tag": "h2",
+    "html": "2-Bedroom ADU Pricing &amp; Payment Options"
+   },
+   "text": "<p>$150K – $300K+</p>",
+   "text2": "<p>depending on finishes &amp; site conditions</p>",
+   "text3": "<p>2-bedroom ADU costs range from $150,000 to over $300,000, depending on finishes and site conditions. A detached 2-bedroom ADU on a straightforward lot falls on the lower end of that range compared to a custom build on a complex site. The most accurate number comes from a free estimate based on your actual property.</p>",
+   "text4": "<p>We work with trusted lenders who specialize in ADU financing:</p>",
+   "items": [
+    {
+     "photo": {
+      "svg": "@icon/0e4881b8"
+     },
+     "eyebrow": "<p>Structured monthly payments</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/24fc1f9e"
+     },
+     "eyebrow": "<p>Fast pre-approval</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/7174d099"
+     },
+     "eyebrow": "<p>Home equity options</p>"
+    }
+   ],
+   "photo": {
+    "svg": "@icon/5b3111df"
+   },
+   "text5": "<p>What we don’t do is underquote to win the contract and recover the margin through change orders. The estimate you receive reflects the actual build, and that predictability is what a meaningful share of our referrals come back to mention.</p>"
+  },
+  "consultation": {
+   "html": "<span class=\"adu-badge\">Let’s Talk</span>",
+   "title": {
+    "tag": "h2",
+    "html": "Book a Design Consultation"
+   },
+   "text": "<p>Book a free consultation, and our team will walk your lot, review your goals, and show you which of our 2-bedroom ADU models makes sense for your situation. You’ll leave with a clear picture of the project: the timeline, a realistic cost, and a layout that fits your backyard and your plans for it.</p>",
+   "items": [
+    {
+     "photo": {
+      "svg": "@icon/b09959e0"
+     },
+     "eyebrow": "<p>Licensed</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/b09959e0"
+     },
+     "eyebrow": "<p>Bonded</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/b09959e0"
+     },
+     "eyebrow": "<p>Insured</p>"
+    },
+    {
+     "photo": {
+      "svg": "@icon/b09959e0"
+     },
+     "eyebrow": "<p>Sacramento &amp; Bay Area</p>"
+    }
+   ],
+   "text2": "<p>We’re licensed, bonded, insured, and building across Sacramento and the Bay Area. The projects page shows the finished work. When you’re ready to talk about yours, the first conversation is free.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/753ecdb2",
+    "label": "Book a Free Consultation"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172717/citchen-1-998x1024.webp",
+     "alt": "",
+     "width": 998,
+     "height": 1024,
+     "className": "attachment-large size-large wp-image-29303",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172717/citchen-1-998x1024.webp 998w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172717/citchen-1-292x300.webp 292w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172717/citchen-1-768x788.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20172717/citchen-1.webp 1082w",
+     "sizes": "(max-width: 998px) 100vw, 998px",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-5ca0840 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"5ca0840\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-0f47139 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"0f47139\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-744227c elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"744227c\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ac216b0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ac216b0\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-965392f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"965392f\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d64eef4 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d64eef4\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-1e57653 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1e57653\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-10ea05f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"10ea05f\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-91b003c elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"91b003c\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

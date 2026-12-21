@@ -50,12 +50,12 @@
   .imk-buy-facts > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
 
-/* compare table: a photo of each plan next to its name (owner, 2026-12-14) */
-.imk-buy-plan { display: inline-flex; align-items: center; gap: 16px; color: inherit; text-decoration: none !important; }
-.imk-buy-plan img { flex: 0 0 auto; width: 112px; height: 76px; border-radius: 12px; object-fit: cover; background: #EEEBE5; transition: transform .25s ease; }
+/* compare table: a photo of each plan next to its name (owner, 2026-12-14); scoped to the table so the project rule above does not widen it */
+.imk-buy-table .imk-buy-plan { display: inline-flex; align-items: center; gap: 16px; color: inherit; text-decoration: none !important; }
+.imk-buy-table .imk-buy-plan img { flex: 0 0 auto; width: 112px; height: 76px; border-radius: 12px; object-fit: cover; background: #EEEBE5; transition: transform .25s ease; }
 a.imk-buy-plan span { text-decoration: underline; text-decoration-color: rgba(15,15,15,.25); text-underline-offset: 4px; }
 a.imk-buy-plan:hover img { transform: scale(1.03); }
 .imk-buy-table tbody th { padding-block: 14px; }
 @media (max-width: 700px) {
-  .imk-buy-plan img { width: 88px; height: 60px; border-radius: 10px; }
+  .imk-buy-table .imk-buy-plan img { width: 88px; height: 60px; border-radius: 10px; }
 }

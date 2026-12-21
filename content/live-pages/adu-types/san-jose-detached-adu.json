@@ -1,0 +1,227 @@
+{
+ "path": "/san-jose/detached-adu/",
+ "like": "/detached-adu/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>Add Privacy. Add Income. Add Value Without Moving</p>",
+   "text": "<p>Add Privacy. Add Income. Add Value Without Moving</p>",
+   "title2": {
+    "html": "Detached ADU Builders in San Jose"
+   },
+   "text4": "<p>Our design-build team constructs standalone backyard cottages that maximize privacy, capture strong Silicon Valley rental income, and boost your property’s long-term resale value.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Standalone privacy from your main home"
+      },
+      "1": {
+       "html": "Full-service design, permitting, and construction"
+      },
+      "2": {
+       "html": "Permitted up to 1,200 sq ft"
+      },
+      "3": {
+       "html": "High rental yield and resale equity"
+      }
+     }
+    }
+   }
+  },
+  "features": {
+   "eyebrow": "<p>Detached ADU Configurations</p>",
+   "title": {
+    "html": "Build a Private Backyard Home in San Jose"
+   },
+   "text": "<p>From compact studio cottages to two-story backyard duplexes, IMKAT Homes builds ground-up detached ADUs engineered for San Jose and Santa Clara County lots.</p>",
+   "items3": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Single-Story Backyard Cottages"
+      },
+      "text": "<p>Build a 400 to 1,200 sq ft freestanding home with zero-step access, private patio space, and 18-foot height clearance.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Two-Story &amp; Loft ADUs"
+      },
+      "text": "<p>Maximize compact San Jose rear yards by building upward to 24 feet with 4-foot side and rear setbacks.</p>"
+     },
+     "2": {
+      "title": {
+       "html": "Detached Garage Conversions"
+      },
+      "text": "<p>Convert or rebuild an existing detached garage right on a 0-foot property line setback with no replacement parking needed.</p>"
+     }
+    }
+   }
+  },
+  "useCases": {
+   "title": {
+    "html": "Unlock Your Backyard's Full Potential Without Moving."
+   },
+   "text2": "<p>A standalone backyard ADU gives your household a second complete residence on land you already own, avoiding South Bay home prices and property tax resets.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Skip Land Acquisition Costs"
+      },
+      "text": "<p>Avoid realtor commissions, bidding wars, and Prop 13 tax resets by building a brand-new home on your existing lot.</p>"
+     },
+     "1": {
+      "text": "<p>Keep your Silicon Valley school district, commute, and community while adding independent living space for family.</p>"
+     }
+    }
+   },
+   "title2": {
+    "html": "Minimal Main-House Disruption"
+   },
+   "text3": "<p>Because construction happens in your rear yard, your household lives comfortably in the main home throughout the build.</p>",
+   "title3": {
+    "html": "True Freestanding Privacy"
+   },
+   "text4": "<p>With zero shared walls and a private entry path, tenants or relatives enjoy complete day-to-day independence.</p>",
+   "title5": {
+    "html": "Every square foot in a detached ADU delivers independent living today and lasting equity tomorrow."
+   }
+  },
+  "stepCards": {
+   "title": {
+    "html": "From Backyard Lot Check to Move-In Ready"
+   },
+   "text": "<p>Building a detached ADU should feel organized, not overwhelming. Our turnkey process handles zoning checks, architectural plans, permits, and construction under one roof.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Consultation &amp; Lot Check"
+      },
+      "text": "<p>We inspect your rear yard coverage, property-line setbacks, fire hydrant access, and target build budget.</p>"
+     },
+     "1": {
+      "text": "<p>Our in-house drafting team creates code-compliant ADU plans and manages City of San Jose permit approvals.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>Licensed crews complete utility trenching, foundation, framing, and interior finishes with weekly project manager updates.</p>"
+     },
+     "1": {
+      "text": "<p>We pass final city inspections, secure occupancy sign-off, and hand over the keys to your new cottage.</p>"
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "text": "<p>Licensed crews complete utility trenching, foundation, framing, and interior finishes with weekly project manager updates.</p>"
+     },
+     "1": {
+      "text": "<p>We pass final city inspections, secure occupancy sign-off, and hand over the keys to your new cottage.</p>"
+     }
+    }
+   }
+  },
+  "paymentPlans": {
+   "title": {
+    "html": "San Jose's Trusted Detached ADU Experts"
+   },
+   "text": "<p>IMKAT Homes helps San Jose and Santa Clara County homeowners turn underused rear yards into high-performing cottages. We manage every phase from 3D design and permits to turnkey construction under one contract.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Licensed &amp; Insured Professionals: </span> California CSLB License #1094866, fully bonded and insured."
+      },
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> End-to-End Design &amp; Build: </span> One dedicated team, one schedule, and full accountability."
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> 250+ Projects Completed: </span> Proven residential construction experience across Northern California and the Bay Area."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Title 24 Energy Efficiency: </span> All-electric heat pumps, solar-ready roofs, and high-grade insulation."
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Finance Your Detached ADU: Simple, Flexible, Affordable"
+   },
+   "text": "<p>We make funding your backyard ADU straightforward and predictable. IMKAT Homes partners with RenoFi and specialty lenders to match your budget and timeline.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Low Monthly Payments: </span> Spread your ADU build cost over 10 to 30 year terms."
+      },
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Tap Current or Future Equity: </span> Borrow up to 90% of after-renovation value while keeping your first mortgage."
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Fast Pre-Approval: </span> Get pre-qualified in days so design and permitting can start immediately."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Transparent Loan Terms: </span> Competitive credit union rates with zero hidden fees or surprises."
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "/san-jose/adu-finance/"
+   }
+  },
+  "modelTabs": {
+   "title": {
+    "html": "Detached ADUs That Add Freedom &amp; Income"
+   },
+   "text": "<p>Your backyard can do more. IMKAT Homes builds detached ADUs tailored to your goals, whether housing aging parents, welcoming guests, or generating monthly rental income in San Jose.</p>"
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Ready to Build Your Detached ADU in San Jose?"
+   },
+   "text": "<p>Let IMKAT Homes transform your backyard into a private, income-producing living space. From design to permits, we handle everything on time and on budget.</p>",
+   "title2": {
+    "html": "Ready to Build Your Detached ADU in San Jose?"
+   },
+   "text2": "<p>Let IMKAT Homes transform your backyard into a private, income-producing living space. From design to permits, we handle everything on time and on budget.</p>"
+  },
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+  },
+  "latestCards": {
+   "title": {
+    "html": "Explore Our Latest ADU Builds"
+   },
+   "text": "<p>See how IMKAT Homes designs modern, ADUs that maximize comfort, privacy, and backyard potential.</p>"
+  },
+  "faq": {
+   "head": {
+    "text": "Everything you need to know about sizing, setbacks, permitting, and building your detached backyard ADU in San Jose with IMKAT.",
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "How big can a detached ADU be in San Jose?",
+      "answerHtml": "<p>A detached ADU on a single-family lot up to 9,000 square feet can be up to 1,000 square feet. On lots of 9,000 square feet or larger, you can build up to 1,200 square feet, subject to 40% rear yard coverage (with at least 800 square feet guaranteed by state law).</p>"
+     },
+     "3": {
+      "answerHtml": "<p>In San Jose and Santa Clara County, most detached ADUs run from $250,000 to $450,000. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,37 +1,41 @@
 import { APIError, type CollectionConfig } from 'payload';
-import { canPublish, loggedIn } from '../access/roles';
+import { assertCanPublish, siteAccess } from '../access/roles';
+import { SITE_OF, siteField } from '../access/sites';
+import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { eventFile, eventFileFromEdit, eventProblem } from '../contentTypes/events';
+import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 export const Events: CollectionConfig = {
   slug: 'events',
   labels: { singular: 'Event', plural: 'Events' },
   admin: {
     useAsTitle: 'title',
-    group: 'Content',
-    defaultColumns: ['title', 'site', 'date', 'locationName', '_status', 'updatedAt'],
+    group: 'Projects and events',
+    defaultColumns: ['title', 'date', 'franchise', '_status'],
     listSearchableFields: ['title', 'slug', 'locationName', 'wpPath'],
-    description: 'The event pages (content/event-pages/). Publish changes the event page and its card on the events list. The search title and description are under SEO Pages.',
+    description: 'Open houses and seminars. Publish changes the event page and its card on the events list. Search titles are under SEO.',
+    preview: (doc) => onWebsite(doc.wpPath),
+    baseFilter: bySite(),
+    hidden: noOwnPages,
   },
   versions: { drafts: true },
-  access: { read: loggedIn, update: loggedIn, create: () => false, delete: () => false },
+  access: siteAccess(),
   hooks: {
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        if (!canPublish(req)) throw new APIError('Authors save drafts; an editor publishes them.', 403, null, true);
+        assertCanPublish(req, originalDoc);
 
         const file = eventFile(originalDoc.site, originalDoc.slug);
         const store = contentStore();
         const cur = await store.read(file);
         if (!cur) throw new APIError(`Missing ${file}`, 500, null, true);
 
-        if (data.heroMedia && typeof data.heroMedia !== 'object') {
-          const m = await req.payload.findByID({ collection: 'media', id: data.heroMedia, req });
-          if (m?.url) {
-            data.heroImageUrl = m.url;
-            if (!data.heroImageAlt && m.alt) data.heroImageAlt = m.alt;
-          }
+        if (data.heroMedia) {
+          const m = await mediaPhoto(data.heroMedia, req);
+          data.heroImageUrl = m.url;
+          if (!data.heroImageAlt && m.alt) data.heroImageAlt = m.alt;
         }
         const { text, changed } = eventFileFromEdit(cur.text, { ...originalDoc, ...data });
         if (!changed) {
@@ -53,10 +57,11 @@ export const Events: CollectionConfig = {
     ],
   },
   fields: [
+    siteField(SITE_OF.bySite),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
-    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar' } },
-    { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar' } },
+    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
     { name: 'title', type: 'text', required: true },
     {

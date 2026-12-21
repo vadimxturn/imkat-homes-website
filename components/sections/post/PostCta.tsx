@@ -15,5 +15,5 @@ const IDS: BuildCtaIds = {
 };
 
 export default function PostCta({ section, ctx }: PostSectionProps<PostCtaSection>) {
-  return <BuildCta ids={IDS} fields={section} drawing={ctx.shared.drawing} t={ctx.t} href={ctx.href} />;
+  return <BuildCta ids={IDS} fields={section} t={ctx.t} href={ctx.href} />;
 }

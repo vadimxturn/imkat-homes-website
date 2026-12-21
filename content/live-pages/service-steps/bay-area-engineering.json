@@ -1,0 +1,182 @@
+{
+ "path": "/bay-area/engineering/",
+ "like": "/engineering/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>BAY AREA ADU ENGINEERING SERVICES</p>",
+   "text": "<p>Our engineers produce detailed structural and energy-compliant plans, so your ADU is safe, efficient and ready for city submission.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "California-licensed engineering team"
+      },
+      "2": {
+       "html": "Engineered for Bay Area seismic conditions. Seamless handoff to permitting."
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p>Behind every safe, durable, approved ADU is precise engineering. This stage protects your investment, prevents costly problems and keeps the project moving through city review.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>The Bay Area sits in one of the most seismically active regions in the country, and California code requires ADUs to be engineered accordingly — shear walls, hold-downs, connections and foundation design all follow from it.</p>"
+     },
+     "1": {
+      "text": "<p>Engineered plans drawn to California code and your city’s requirements, reducing the risk of rejections, redesigns and costly corrections.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Complete Permit Packages"
+      },
+      "text": "<p>Complete, engineering-accurate plans move through review with fewer correction cycles, because everything aligns with the code from the first submission.</p>"
+     },
+     "1": {
+      "text": "<p>Strong engineering removes guesswork on site — avoiding delays, structural issues and unexpected costs once building starts.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "<p>A complete engineering package prepared for permits, construction and long-term safety.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Beams, loads, shear walls, lateral design — everything your ADU needs to stand up to Bay Area seismic demands."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Gravity, seismic and wind load calculations, with foundation sizing to match your site's soil conditions."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Complete details for slabs, footings, framing layouts and roof structures — including the stepped or pier foundations that hillside lots often require."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Code-accurate engineering that keeps your ADU standing through an earthquake."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "State-required energy compliance, prepared to current California standards."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "A full set of documents, stamped and prepared for permit submission."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your ADU starts with accurate, engineer-stamped plans — all handled by one team."
+   }
+  },
+  "reasons": {
+   "text": "<p>Engineering is more than calculations. It determines how cleanly your ADU gets approved, what it costs to build, and how it stands up over decades.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Fewer Correction Cycles"
+      },
+      "text": "<p>Accurate, complete plans mean fewer comments back from plan check and less time in resubmittal.</p>"
+     },
+     "1": {
+      "text": "<p>Proper engineering avoids over-specified materials and prevents change orders mid-build.</p>"
+     }
+    }
+   },
+   "text2": "<p>Engineered to last — structurally sound, efficient, and designed for the conditions your site actually has.</p>",
+   "text3": "<p>Every detail meets California building code, seismic requirements and Title 24.</p>",
+   "text4": "<p>We engineer to your site, soil, slope, setbacks, utilities and layout.</p>",
+   "title6": {
+    "html": "Design and Engineering Aligned"
+   },
+   "text5": "<p>Both are done in-house, so the structure matches the drawings rather than clashing with them later.</p>"
+  },
+  "nextSteps": {
+   "text": "<p>Continue with the team that handles every stage — from design through permits.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "button": {
+       "href": "/bay-area/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p>We submit your ADU plans to your city, manage corrections and handle all communication through to approval.</p>",
+      "button": {
+       "href": "/bay-area/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p>Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property — stamped by a California-licensed engineer.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   },
+   "text2": "<p>Avoid delays, mistakes and rejected plans. Our engineering team prepares a complete, submission-ready plan set for your property — stamped by a California-licensed engineer.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What does ADU engineering include?",
+     "answerHtml": "<p>The technical plans required to safely build your unit: structural calculations, foundation plans, framing details, shear wall and lateral design, and load calculations for gravity, seismic and wind forces — all to California building code and your city’s requirements.</p>"
+    },
+    {
+     "question": "Why is engineering required for an ADU?",
+     "answerHtml": "<p>An ADU is a dwelling, and your city reviews it as one. Engineering is what demonstrates the building is structurally safe and code-compliant, and the plans are required before a permit can be issued.</p>"
+    },
+    {
+     "question": "Does IMKAT handle the engineering process?",
+     "answerHtml": "<p>Yes. Structural, foundation, framing and Title 24 documentation are produced for you and handed straight to permitting, so nothing is lost between firms.</p>"
+    },
+    {
+     "question": "Is engineering included in the ADU process?",
+     "answerHtml": "<p>Yes. It sits between design and permitting and is included in the price we quote, itemized so you can see what you are paying for. Most ADU projects require:</p><ul><li>Structural engineering plans</li><li>Foundation and framing details</li><li>Roof and floor load calculations</li><li>Seismic compliance documentation</li><li>Title 24 energy compliance</li></ul>"
+    },
+    {
+     "question": "Does my site affect the engineering?",
+     "answerHtml": "<p>Significantly. Slope, soil conditions and access all change the foundation design and sometimes the structure above it. A flat lot in Fremont and a sloped lot in the Oakland hills need different engineering for the same floor plan — which is why we assess the site before engineering begins.</p>"
+    }
+   ]
+  }
+ }
+}

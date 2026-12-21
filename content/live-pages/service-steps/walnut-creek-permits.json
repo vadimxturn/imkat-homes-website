@@ -1,0 +1,186 @@
+{
+ "path": "/walnut-creek/permits/",
+ "like": "/permits/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>ADU Permitting Services in Walnut Creek</p>",
+   "text": "<p>Permitting is often the longest part of an ADU project, but you do not have to handle it alone. Our team prepares complete plan sets, submits them to the City of Walnut Creek, manages revisions, and stays in contact with the city until your permit is issued.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Experience with East Bay and Northern California cities"
+      },
+      "1": {
+       "html": "Plan check management from start to finish with Sacramento &amp; Bay Area cities"
+      },
+      "2": {
+       "html": "Complete, accurate documentation to help avoid delays"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p>ADU permitting is more than paperwork. It is a required approval that shapes how long your project takes, what it costs, and when construction can begin. Walnut Creek has its own zoning rules, documentation standards, and plan check requirements, and one missing detail can add weeks to a review. IMKAT works to get every plan, form, and correction right the first time.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Incomplete or incorrect submissions can add months to your timeline.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Better Documentation, Fewer Revisions"
+      },
+      "text": "<p>Accurate plans and engineering help reduce revisions and the chance of a permit rejection.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Plans Built Around Code"
+      },
+      "text": "<p>We prepare plans around California building codes, Title 24, fire separation, setbacks, and local city requirements.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Less Back-and-Forth for You"
+      },
+      "text": "<p>We handle the emails, calls, and comments with the permit office so you do not have to.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "We take care of the permitting process: preparing documents, submitting to the city, responding to corrections, and following your application through to approval. You get a guided experience with far less back-and-forth with the city.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "We prepare and submit the required permit documents to the City of Walnut Creek building department."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "We track your application, stay in contact with the city, and manage its requests."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Our team answers plan check comments and updates drawings until they meet the city's standards."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Each corrected document is resubmitted and monitored while we work toward approval."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "We work to take your ADU from \"submitted\" to \"approved\" so you are cleared to begin construction."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your ADU permit process runs more smoothly when one team manages every document, correction, and city contact."
+   }
+  },
+  "reasons": {
+   "text": "A dedicated permitting team managing the process can make your path to city approval smoother and less stressful.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Plans are submitted complete and code-ready, which helps reduce the chance of an early rejection or delay.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "A Smoother Approval Path"
+      },
+      "text": "<p>We prepare correct documentation the first time, which can help shorten your ADU’s review.</p>"
+     }
+    }
+   },
+   "text2": "<p>Your ADU is engineered to be structurally sound and energy efficient for years to come.</p>",
+   "title4": {
+    "html": "Built to Code and Safe"
+   },
+   "text3": "<p>Plans follow California building codes, seismic requirements, and energy standards.</p>",
+   "title5": {
+    "html": "City Communication Handled for You"
+   },
+   "text4": "<p>You do not need to call the permit office or chase updates. We take care of that.</p>",
+   "title6": {
+    "html": "Design and Engineering Aligned"
+   },
+   "text5": "<p>Design and engineering are coordinated before submission, so plans are less likely to clash during construction.</p>"
+  },
+  "nextSteps": {
+   "text": "<p>Permitting is one part of a successful ADU. Continue with the IMKAT team that supports each phase, from design to permits.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "button": {
+       "href": "/walnut-creek/adu-design/"
+      }
+     },
+     "1": {
+      "button": {
+       "href": "/walnut-creek/engineering/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Get Engineer-Stamped ADU Plans Ready for Permit Submission"
+   },
+   "text": "<p>Avoid avoidable delays and mistakes. Let our team prepare a complete, permit-ready plan set for your Walnut Creek property.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Get Engineer-Stamped ADU Plans Ready for Permit Submission"
+   },
+   "text2": "<p>Avoid avoidable delays and mistakes. Let our team prepare a complete, permit-ready plan set for your Walnut Creek property.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "items": [
+    {
+     "question": "What are the zoning requirements for ADUs?",
+     "answerHtml": "<p>• City permit and plan check fees for reviewing and approving your ADU plans<br/><br/>• Impact fees, which may apply depending on ADU size and local regulations<br/><br/></p><p>• Utility connection or upgrade fees for water, sewer, electric, or gas</p><p><br/>• School or special district fees, if required by the city</p><p><br/>• Inspection fees tied to required city inspections during construction</p>"
+    },
+    {
+     "question": "Do you handle the ADU permitting process?",
+     "answerHtml": "<p>Yes. IMKAT Homes has a dedicated in house permitting team that manages the entire ADU approval process. We handle plan preparation, city submissions, plan check responses, and coordination with local departments to keep your project moving efficiently and compliant from start to finish.</p>"
+    },
+    {
+     "question": "What happens after permits are approved?",
+     "answerHtml": "<p>Once approved, your project moves into construction and the build schedule is finalized.</p>"
+    },
+    {
+     "question": "How long does permitting take?",
+     "answerHtml": "<p>ADU permitting timelines vary by city, but most approvals take approximately 2 to 4 months. Some projects may take longer due to city review cycles, plan check comments, or site specific conditions. Our in house permitting team works proactively with local jurisdictions to minimize delays and keep the process moving as efficiently as possible.</p>"
+    }
+   ]
+  }
+ }
+}

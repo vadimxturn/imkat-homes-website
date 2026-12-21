@@ -1,0 +1,288 @@
+{
+ "path": "/reno/open-event/",
+ "like": "/open-event/",
+ "order": [
+  "statsHero",
+  "findEventNear",
+  "getNotifiedAbout",
+  "benefits",
+  "liveReviews",
+  "client/interior",
+  "latestCards",
+  "faq"
+ ],
+ "sections": {
+  "statsHero": {
+   "title2": {
+    "html": "ADU Events, Open Houses and Seminars in Northern Nevada"
+   },
+   "text2": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">See finished ADUs in person, meet the team that builds them, and get straight answers about what you can build on your lot under Reno’s new ordinance.</p>",
+   "cards": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Walk through completed accessory dwelling units and see the design, finishes and space planning in person."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Free advice from experienced ADU builders, and a clear answer on how to start your own project."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Learn what an ADU costs in Reno, what financing looks like, and how City of Reno and Washoe County permitting actually works."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "See modern ADU layouts, materials and backyard design ideas suited to Northern Nevada lots."
+      }
+     }
+    }
+   }
+  },
+  "findEventNear": {
+   "text": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Upcoming IMKAT events across Reno, Sparks and Northern Nevada. Visit completed ADUs, meet our builders and get what you need to start your own project.</p>",
+   "events": {
+    "events": [],
+    "icons": {
+     "location": null,
+     "time": null,
+     "date": null
+    },
+    "none": "No events found."
+   }
+  },
+  "getNotifiedAbout": {
+   "text": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Be the first to hear about ADU open houses, home tours and seminars near you.</p>"
+  },
+  "benefits": {
+   "title": {
+    "html": "The Benefits of an ADU in Reno"
+   },
+   "text": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Discover how an ADU can turn your property into an income source, a retirement plan or a modern family space, without leaving Reno.</p>",
+   "title2": {
+    "html": "Earn Rental Income"
+   },
+   "text2": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">A one-bedroom ADU in Reno rents in the range of a one-bedroom apartment, roughly $1,150 to $1,580 a month depending on neighborhood. Reno allows both long-term and short-term rental.</p>",
+   "text3": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office or adult children staying close.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "text4": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Build a flexible space that adapts as your family changes.</p>",
+   "text5": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">IMKAT handles design, City of Reno permitting, utility coordination and construction start to finish.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Downsize into a single-level, low-maintenance ADU and rent the main house, or keep parents close without moving them.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Add Value to Your Property"
+      },
+      "text": "<p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">A permitted, well-built ADU adds usable square footage and a second income stream to your lot.</p>"
+     }
+    }
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "30a97d7",
+    "widget": "1ba90d3"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "latestCards": {
+   "text": "<p>Explore a few of our recently built ADUs across Reno</p>",
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "490"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/reno/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": {
+        "$items": {
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "total": "53",
+     "cards": {
+      "$items": {
+       "0": {
+        "href": "/reno/project/490-sqft-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+         "alt": "490 SQFT ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w",
+         "loading": null
+        },
+        "title": "490 SQFT ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "490",
+         "1",
+         "1"
+        ]
+       },
+       "1": {
+        "href": "/reno/project/model-b1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+         "alt": "Model B1 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w",
+         "loading": null
+        },
+        "title": "Model B1 ADU",
+        "location": "Citrus Heights, CA",
+        "facts": [
+         "750",
+         "2",
+         "2"
+        ]
+       },
+       "2": {
+        "href": "/reno/project/model-b2-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+         "alt": "Model B2 ADU",
+         "height": 225,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w",
+         "loading": null
+        },
+        "title": "Model B2 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "750",
+         "2",
+         "1"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-5bd2716 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"5bd2716\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Our events suit:</p><ul><li>Homeowners interested in building an ADU</li><li>Families planning for multigenerational living</li><li>Property owners looking to create rental income</li><li>Anyone exploring ADU retirement housing options</li><li>Reno homeowners who have heard ADUs are now legal and want to know what that means for their lot</li></ul><p>No prior knowledge needed.</p> </div>"
+     },
+     "1": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-571dcf9 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"571dcf9\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\"><strong>Are the events free to attend?</strong></p> </div>"
+     },
+     "2": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-6217f32 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"6217f32\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"8b3dffa1-305d-4231-8098-bd5fc2da3755\" data-pm-slice=\"1 1 []\">Yes. Our open houses are held at completed ADUs so you can walk through the space, see the finishes and get a feel for the size before you commit to anything.</p> </div>"
+     }
+    }
+   }
+  },
+  "reviewsWall": null
+ }
+}

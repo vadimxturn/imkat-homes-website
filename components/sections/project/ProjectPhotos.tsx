@@ -20,7 +20,7 @@ export default function ProjectPhotos({ section, ctx }: ProjectSectionProps<Proj
   return (
     <>
       <Container id="f3d7506" layout="boxed" level="parent" extra={['elementor-hidden-mobile']}>
-        <Container id="0d9131e" extra={['bg-cover']} settings='{"background_background":"classic"}' />
+        <Container id="0d9131e" extra={['bg-cover']} settings='{"background_background":"classic"}' backgroundPhoto={project.mainPhoto} />
         <Container id="b42f094">
           <Widget id={GALLERY_ID} type="gallery" extra={['project-gallery']} settings={project.cover.settings} html={ctx.polishTop(galleryInner(project.cover, GALLERY_ID))} />
           <Shortcode id="39fb976" extra={['elementor-absolute']} settings={ABSOLUTE} domId="view-gallery">

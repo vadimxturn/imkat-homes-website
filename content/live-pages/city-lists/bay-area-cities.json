@@ -1,0 +1,47 @@
+{
+ "path": "/bay-area/cities/",
+ "like": "/cities/",
+ "sections": {
+  "centeredHero": {
+   "title": {
+    "html": "ADU Builder Serving the Bay Area"
+   },
+   "text": "<p>We design and build ADUs across the Bay Area and Greater Sacramento, with one team handling plans, permits, engineering and construction. <b></b><b></b></p>",
+   "text2": "<p>We design and build ADUs across the Bay Area and Greater Sacramento, with one team handling plans, permits, engineering and construction. <span class=\"city-title\">San Jose</span></p>",
+   "text4": "<p>We design and build ADUs across the Bay Area and Greater Sacramento, with one team handling plans, permits, engineering and construction. <b></b><b></b></p>"
+  },
+  "client/cityAreas": {
+   "contactHref": "/bay-area/contact-us/"
+  },
+  "reasons": {
+   "text": "<p>Licensed, rated 4.9 on Google, with fixed-price contracts and no vague allowances and a $5,000 discount on contracts signed this quarter. <b></b><b></b></p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We evaluate your lot, utility access, and goals to create a clear project roadmap.</p>"
+     },
+     "1": {
+      "text": "<p>Hundreds of verified reviews from California homeowners we’ve built with.</p>"
+     }
+    }
+   }
+  },
+  "oneTeam": {
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>One company handling every stage from concept to keys. No juggling separate designers, engineers and general contractors — one coordinated team, one point of contact, one accountable timeline. <b></b></p>"
+     },
+     "1": {
+      "text": "<p>City-specific code knowledge and Title 24 energy compliance, across every jurisdiction we build in. We know each city’s requirements because we work in them. <b></b><b></b></p>"
+     }
+    }
+   }
+  },
+  "estimateBanner": {
+   "title": {
+    "html": "Get Your Free ADU Estimate"
+   }
+  }
+ }
+}

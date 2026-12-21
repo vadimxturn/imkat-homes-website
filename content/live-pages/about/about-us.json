@@ -1,0 +1,839 @@
+{
+ "path": "/about-us/",
+ "root": {
+  "id": "1466",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-1466"
+ },
+ "order": [
+  "photoSlider",
+  "milestones",
+  "hero",
+  "mission",
+  "numbers",
+  "people",
+  "scrollStory",
+  "reviewsWall",
+  "recentProjects",
+  "faq"
+ ],
+ "ids": {
+  "df48de8": "e13a5e4",
+  "3edcc2b": "eb2f49d",
+  "6569a02": "6569a02",
+  "676c4c7f": "676c4c7f",
+  "68262a26": "68262a26",
+  "2ef80b86": "2ef80b86",
+  "c653c4a": "c653c4a",
+  "401b3781": "401b3781",
+  "2019090c": "2019090c"
+ },
+ "sections": {
+  "photoSlider": {
+   "photo": {
+    "svg": "@icon/9f5f863f"
+   },
+   "html": "<div class=\"elementor-vertical-slider\">\n<div class=\"slider-track\">\n<svg fill=\"none\" height=\"50\" viewbox=\"0 0 352 50\" width=\"352\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 0.578125H14.9768V18.9492H48.2827V0.578125H63.2594V49.7157H48.2827V31.6295H14.9768V49.7157H0V0.578125Z\" fill=\"#D7B285\"></path><path d=\"M90.8402 50.1684C89.7255 50.1684 88.5689 50.1516 87.3872 50.1097C86.2055 50.0678 85.2417 50.0343 84.5042 50.0092C82.2162 50.0092 80.188 49.6404 78.4112 48.9029C76.6428 48.1653 75.1175 47.101 73.8352 45.7097C72.7457 44.6202 71.9663 43.4888 71.5053 42.3154C70.8516 40.8152 70.3488 38.7368 69.9968 36.0716C69.6448 33.4149 69.4688 30.1714 69.4688 26.3581V19.9718C69.4688 17.8179 69.5945 15.8735 69.8543 14.1387C70.1141 12.4038 70.4996 10.736 71.0192 9.12684C72.1674 5.52303 74.6733 3.01715 78.5453 1.60076C79.9617 1.08115 82.4844 0.687243 86.1133 0.410671C89.7423 0.142481 94.511 0 100.436 0H111.197C118.724 0 123.769 0.452572 126.333 1.34933C131.513 3.15124 134.488 6.96456 135.251 12.7977C135.335 13.5855 135.418 14.6499 135.494 15.9908C135.578 17.3234 135.62 18.6476 135.62 19.955L135.745 28.051C135.745 31.4621 135.62 34.2027 135.377 36.2895C135.134 38.3764 134.614 40.304 133.826 42.0724C132.678 44.7208 130.943 46.7238 128.613 48.1067C126.283 49.4811 123.375 50.1684 119.889 50.1684L112.287 50.2941L90.8318 50.1684H90.8402ZM109.898 37.6137C112.27 37.6137 114.055 37.5299 115.262 37.3707C117.257 37.0941 118.673 36.1303 119.52 34.4625C120.366 32.7947 120.785 29.2327 120.785 23.7684C120.785 20.9859 120.651 18.9745 120.375 17.7425C119.939 15.4461 118.707 14.013 116.695 13.4431C116.042 13.2754 115.287 13.133 114.441 12.9905C113.594 12.8564 112.765 12.7893 111.943 12.7893L102.372 12.7055H96.975C96.1286 12.7055 94.9887 12.7223 93.5556 12.7474C92.1225 12.7726 91.2425 12.7893 90.9156 12.7893C89.692 12.7893 88.6528 12.9988 87.8063 13.4263C86.9598 13.8537 86.2474 14.4907 85.6775 15.3371C84.8059 16.6529 84.3701 20.6339 84.3701 27.28C84.3701 31.9482 85.1328 34.8899 86.6581 36.0968C87.7476 37.0271 90.7899 37.4964 95.785 37.4964L109.898 37.6221V37.6137Z\" fill=\"#D7B285\"></path><path d=\"M141.562 0.578125H165.373L182.52 32.1659L200.036 0.578125H223.847V49.7157H208.87V13.8703L188.454 49.7157H176.628L156.539 13.7111V49.7157H141.562V0.578125Z\" fill=\"#D7B285\"></path><path d=\"M231.133 0.578125H285.182V12.0349H246.102V18.748H283.011V29.3835H246.102V38.2589H285.626V49.7157H231.125V0.578125H231.133Z\" fill=\"#D7B285\"></path><path d=\"M305.681 33.0785C305.681 35.685 306.351 37.3611 307.684 38.1071C308.179 38.3585 308.883 38.5513 309.796 38.7021C310.71 38.853 311.891 38.9284 313.333 38.9284L317.59 39.0541H332.525C335.551 39.0541 337.068 37.7718 337.068 35.2072C337.068 33.0533 336.028 31.813 333.958 31.4861L330.924 31.285L327.899 31.1173L318.898 30.7486L314.523 30.5055L306.997 30.0949C305.823 30.0949 304.767 30.0613 303.829 29.9943C302.89 29.9272 301.625 29.7429 300.041 29.4411C295.808 28.7623 293.21 26.6419 292.23 23.0968C291.651 21.1356 291.366 19.0069 291.366 16.7105C291.366 12.5619 291.743 9.55314 292.515 7.66743C293.772 4.55809 295.867 2.50477 298.817 1.50743C301.767 0.5101 307.86 0.015625 317.104 0.015625C318.797 0.015625 321.211 0.0742891 324.345 0.183241C327.48 0.292194 329.776 0.350871 331.218 0.350871C334.302 0.350871 336.992 0.568775 339.297 1.00458C341.602 1.44039 343.521 2.04382 345.046 2.80648C346.79 3.6781 348.139 5.00229 349.094 6.77905C350.05 8.55581 350.527 10.7768 350.527 13.4503V16.7608H335.551L335.308 14.9589C334.981 13.3497 334.126 12.3021 332.726 11.8076C332.643 11.7825 332.316 11.7238 331.746 11.64C330.656 11.4724 329.567 11.397 328.469 11.397L324.421 11.2293H315.663L311.774 11.3551C310.71 11.3551 309.729 11.5059 308.824 11.8076C307.164 12.1931 306.326 13.3413 306.326 15.2438C306.326 17.1463 307.332 18.3951 309.352 18.9231C309.763 19.0069 310.291 19.0907 310.944 19.1745C311.598 19.2583 312.176 19.3002 312.662 19.3002H316.551L330.338 19.7528L338.358 20.0796C339.423 20.0796 340.479 20.1802 341.526 20.3897C342.574 20.5909 343.63 20.8758 344.694 21.2278C349.58 22.8621 352.019 27.5722 352.019 35.3413C352.019 43.9318 348.063 48.7509 340.152 49.7817C339.657 49.832 338.962 49.9074 338.065 49.9829C337.168 50.0583 336.431 50.1086 335.852 50.1086C334.352 50.1086 332.425 50.1421 330.061 50.2091C327.698 50.2762 326.315 50.3097 325.913 50.3097C325.418 50.3097 323.147 50.2594 319.099 50.1505C315.051 50.0415 311.916 49.9912 309.712 49.9912C308.782 49.9912 307.852 49.9661 306.93 49.9242C306 49.8739 305.069 49.7901 304.147 49.6644C302.069 49.6644 300.208 49.3627 298.566 48.7676C296.915 48.1642 295.473 47.3512 294.249 46.312C293.244 45.4404 292.422 44.1665 291.794 42.4903C291.165 40.8141 290.855 38.8278 290.855 36.5398L290.688 33.1036H305.664L305.681 33.0785Z\" fill=\"#D7B285\"></path></svg><svg fill=\"none\" height=\"50\" viewbox=\"0 0 528 50\" width=\"528\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M51.134 0.566406V11.9564H14.8894V21.3133H49.1426V32.7032H14.8894V49.4257H0V0.574746H51.134V0.566406Z\" fill=\"#D7B285\"></path><path d=\"M56.0898 0.566406H70.9793V49.4174H56.0898V0.566406Z\" fill=\"#D7B285\"></path><path d=\"M102.625 0.566406L130.77 37.0109V0.566406H145.66V49.4174H121.988L93.8425 12.8896V49.4174H78.9531V0.566406H102.625Z\" fill=\"#D7B285\"></path><path d=\"M176.412 0.566406H195.326L222.297 49.4174H205.416L200.859 41.0353H170.713L166.322 49.4174H149.441L176.412 0.566406ZM176.654 29.6537H194.793L185.928 12.9729L176.654 29.6537Z\" fill=\"#D7B285\"></path><path d=\"M249.789 0.566406L277.934 37.0109V0.566406H292.824V49.4174H269.152L241.007 12.8896V49.4174H226.117V0.566406H249.789Z\" fill=\"#D7B285\"></path><path d=\"M343.39 13.6313C342.174 12.9564 340.433 12.6148 338.183 12.6148H329.109C326.801 12.6148 325.052 12.6314 323.843 12.6564C322.635 12.6814 321.544 12.7148 320.569 12.7398C319.077 12.7398 317.836 13.048 316.844 13.6563C315.853 14.2645 315.153 15.1394 314.753 16.2809C314.537 16.8808 314.37 17.739 314.262 18.8722C314.153 19.997 314.095 21.5135 314.095 23.4132C314.095 28.3541 314.262 31.5119 314.586 32.8617C315.37 35.8779 317.844 37.386 322.01 37.386H340.116C343.682 37.386 345.648 35.7113 346.032 32.3702V30.5871H360.921V32.9784C360.921 36.9528 360.488 40.069 359.621 42.3353C359.296 43.3601 358.722 44.2683 357.913 45.0516C355.664 47.3762 351.556 48.8177 345.59 49.3843C344.374 49.4926 343.041 49.6009 341.607 49.7092C340.166 49.8175 338.475 49.8675 336.525 49.8675L330.792 49.9925C328.593 49.9925 326.726 49.9758 325.177 49.9508C323.627 49.9258 322.152 49.8925 320.744 49.8675C319.819 49.8675 318.811 49.8175 317.711 49.7258C316.611 49.6342 315.436 49.5009 314.195 49.3426C312.079 49.101 310.129 48.651 308.337 48.0011C306.196 47.3512 304.513 46.2514 303.297 44.71C301.455 42.5936 300.314 40.0356 299.88 37.0194C299.447 34.0115 299.23 30.3621 299.23 26.0794C299.23 21.7967 299.38 17.839 299.68 14.6895C299.68 13.7979 299.78 12.923 299.989 12.0648C300.197 11.2066 300.48 10.3235 300.864 9.39861C302.572 4.81597 306.271 2.03304 311.97 1.05819C316.361 0.349964 322.394 0 330.068 0H336.858C345.182 0 351.039 0.82486 354.43 2.48294C356.872 3.67443 358.605 5.99911 359.638 9.44026C360.071 10.9567 360.288 13.9146 360.288 18.3056H345.399C345.399 15.9226 344.732 14.3562 343.407 13.6313H343.39Z\" fill=\"#D7B285\"></path><path d=\"M368.449 0.566406H383.339V49.4174H368.449V0.566406Z\" fill=\"#D7B285\"></path><path d=\"M414.981 0.566406L443.126 37.0109V0.566406H458.016V49.4174H434.336L406.19 12.8896V49.4174H391.301V0.566406H414.972H414.981Z\" fill=\"#D7B285\"></path><path d=\"M511.831 17.5286C511.831 16.0122 511.423 14.829 510.615 13.9875C509.798 13.1459 508.665 12.7293 507.198 12.7293C505.732 12.7293 504.149 12.7126 502.357 12.6876C500.566 12.6626 498.833 12.6377 497.15 12.6043L487.876 12.7293C484.843 12.7293 482.619 13.2042 481.202 14.1541C480.419 14.6957 479.803 15.4789 479.353 16.4954C478.903 17.5119 478.678 18.7701 478.678 20.2615L478.511 25.5107C478.511 27.8937 478.619 29.9018 478.836 31.5348C479.186 35.0093 480.819 36.9007 483.719 37.2256C484.935 37.3923 486.81 37.4673 489.334 37.4673H505.407C509.99 37.4673 512.281 35.9758 512.281 32.9846V31.3682H493.734V21.403H527.17V23.1528C527.17 31.6682 527.012 37.0007 526.704 39.1587C526.396 41.3167 525.312 43.4081 523.471 45.4411C521.846 47.2325 519.697 48.374 517.039 48.8572C516.172 49.0239 515.247 49.1738 514.272 49.3238C513.298 49.4738 512.389 49.5488 511.548 49.5488C510.765 49.5488 507.507 49.6404 501.783 49.8321C498.5 49.9404 495.967 49.9987 494.175 49.9987H483.802C479.486 49.9987 476.236 49.6571 474.037 48.9822C470.562 47.974 468.013 46.0326 466.388 43.158C465.605 41.8249 464.98 40.2002 464.513 38.2921C464.055 36.3758 463.822 34.2511 463.822 31.9181C463.822 30.1017 463.805 28.6353 463.78 27.5188C463.672 23.0361 463.613 20.5948 463.613 20.1865L463.655 16.5621C463.655 15.6122 463.738 14.6624 463.905 13.7125C464.072 12.7627 464.338 11.7878 464.721 10.7796C466.513 5.26377 470.704 1.95594 477.286 0.839437C478.069 0.706124 479.003 0.564487 480.069 0.431174C481.144 0.29786 481.969 0.231212 482.569 0.231212L494.85 0.03125C497.35 0.03125 499.924 0.0562178 502.582 0.10621C505.24 0.156203 508.057 0.197883 511.04 0.231212C516.164 0.231212 520.055 1.42268 522.713 3.80566C525.371 6.18863 526.704 9.67978 526.704 14.2791V17.5703H511.814L511.831 17.5286Z\" fill=\"#D7B285\"></path></svg><svg fill=\"none\" height=\"50\" viewbox=\"0 0 632 50\" width=\"632\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M44.1343 0C45.8027 0 46.9465 0.0209838 47.5656 0.0629565C48.1952 0.104929 49.1081 0.199378 50.3358 0.335789C54.9947 0.807982 58.1742 2.49735 59.8636 5.41445C60.5036 6.52673 60.9758 7.69149 61.2801 8.90869C61.532 10.1049 61.7209 11.3117 61.8573 12.5499C61.9937 13.7881 62.0671 15.0577 62.0671 16.3588C62.0671 20.4931 61.511 23.5887 60.3987 25.6453C59.2864 27.702 56.6526 29.3494 52.4869 30.5981C56.6736 31.7628 59.2759 33.1899 60.2938 34.8688C61.3116 36.5477 61.8153 39.5488 61.8153 43.8825V50H46.5792L46.4533 45.383C46.4533 42.2455 46.0755 40.1994 45.3305 39.2235C44.5016 38.1427 42.5288 37.5971 39.4229 37.5971H15.2361V50H0V0.0105034H44.1238L44.1343 0ZM15.2361 12.9066V24.6904H41.3746C42.0147 24.6904 42.5918 24.6484 43.106 24.5645C43.6201 24.4805 44.0923 24.3231 44.5435 24.1028C46.065 23.4312 46.831 21.6159 46.831 18.6568C46.831 16.6421 46.3064 15.1521 45.2466 14.1658C44.4386 13.4103 42.8961 13.0325 40.6296 13.0325L36.17 12.9066H15.2361Z\" fill=\"#D7B285\"></path><path d=\"M69.0586 0H124.043V11.6579H84.2947V18.489H121.839V29.3074H84.2947V38.342H124.505V50H69.0586V0.0105034V0Z\" fill=\"#D7B285\"></path><path d=\"M187.058 0V12.9066H165.159V50H149.923V12.9066H128.023V0H187.048H187.058Z\" fill=\"#D7B285\"></path><path d=\"M192.059 0H207.295V49.9895H192.059V0Z\" fill=\"#D7B285\"></path><path d=\"M259.988 0C261.657 0 262.8 0.0209838 263.42 0.0629565C264.049 0.104929 264.973 0.199378 266.19 0.335789C270.849 0.807982 274.028 2.49735 275.728 5.41445C276.368 6.52673 276.84 7.69149 277.145 8.90869C277.396 10.1049 277.585 11.3117 277.732 12.5499C277.869 13.7881 277.942 15.0577 277.942 16.3588C277.942 20.4931 277.386 23.5887 276.274 25.6453C275.161 27.702 272.528 29.3494 268.362 30.5981C272.549 31.7628 275.151 33.1899 276.169 34.8688C277.176 36.5477 277.69 39.5488 277.69 43.8825V50H262.454L262.328 45.383C262.328 42.2455 261.951 40.1994 261.206 39.2235C260.377 38.1427 258.404 37.5971 255.298 37.5971H231.111V50H215.875V0.0105034H259.999L259.988 0ZM231.101 12.9066V24.6904H257.239C257.879 24.6904 258.456 24.6484 258.97 24.5645C259.485 24.4805 259.957 24.3231 260.408 24.1028C261.93 23.4312 262.696 21.6159 262.696 18.6568C262.696 16.6421 262.171 15.1521 261.111 14.1658C260.303 13.4103 258.761 13.0325 256.494 13.0325L252.034 12.9066H231.101Z\" fill=\"#D7B285\"></path><path d=\"M284.922 0H339.906V11.6579H300.158V18.489H337.703V29.3074H300.158V38.342H340.368V50H284.922V0.0105034V0Z\" fill=\"#D7B285\"></path><path d=\"M347.523 0H371.752L389.192 32.1301L407.009 0H431.238V49.9895H416.002V13.5257L395.236 49.9895H383.2L362.76 13.3578V49.9895H347.523V0Z\" fill=\"#D7B285\"></path><path d=\"M438.641 0H493.625V11.6579H453.877V18.489H491.421V29.3074H453.877V38.342H494.087V50H438.641V0.0105034V0Z\" fill=\"#D7B285\"></path><path d=\"M525.01 0L553.814 37.2927V0H569.05V49.9895H544.821L516.017 12.6128V49.9895H500.781V0H525.01Z\" fill=\"#D7B285\"></path><path d=\"M631.937 0V12.9066H610.038V50H594.802V12.9066H572.902V0H631.926H631.937Z\" fill=\"#D7B285\"></path></svg><svg fill=\"none\" height=\"51\" viewbox=\"0 0 201 51\" width=\"201\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15.1325 0.00249863V36.8425H48.4175V49.66H0V0.00249863H15.1325ZM56.6475 0.00249863H71.78V30.93C71.78 32.86 72.3875 34.37 73.6025 35.4575C74.8175 36.5475 76.5975 37.09 78.9425 37.09C79.9075 37.09 81.37 37.145 83.33 37.255C85.29 37.365 86.7525 37.42 87.7175 37.42C92.3525 37.42 95.6925 37.295 97.735 37.0475C99.7775 36.8 101.35 36.1725 102.455 35.1675C103.56 34.1625 104.113 32.75 104.113 30.93L104.238 27.125V0H119.37V32.54L119.163 34.855C119.163 36.9775 118.853 38.865 118.233 40.52C117.613 42.175 116.765 43.62 115.69 44.8625C113.787 47.0125 110.7 48.5425 106.427 49.4525L104.195 49.865C101.88 50.1125 95.8425 50.2375 86.085 50.2375L75.4175 50.0725C66.7625 50.0725 61.3875 47.5775 59.2925 42.5875C58.4925 40.825 57.8725 39.025 57.4325 37.1925C56.99 35.36 56.77 33.4225 56.77 31.3825L56.645 27.3725V0L56.6475 0.00249863ZM150.587 24.645L127.267 0.00249863H147.32L163.033 17.535L178.827 0.00249863H198.632L175.478 24.645L200.202 49.66H179.445L163.03 31.55L146.45 49.66H125.983L150.585 24.645H150.587Z\" fill=\"#D7B285\"></path></svg>\n<svg fill=\"none\" height=\"50\" viewbox=\"0 0 352 50\" width=\"352\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 0.578125H14.9768V18.9492H48.2827V0.578125H63.2594V49.7157H48.2827V31.6295H14.9768V49.7157H0V0.578125Z\" fill=\"#D7B285\"></path><path d=\"M90.8402 50.1684C89.7255 50.1684 88.5689 50.1516 87.3872 50.1097C86.2055 50.0678 85.2417 50.0343 84.5042 50.0092C82.2162 50.0092 80.188 49.6404 78.4112 48.9029C76.6428 48.1653 75.1175 47.101 73.8352 45.7097C72.7457 44.6202 71.9663 43.4888 71.5053 42.3154C70.8516 40.8152 70.3488 38.7368 69.9968 36.0716C69.6448 33.4149 69.4688 30.1714 69.4688 26.3581V19.9718C69.4688 17.8179 69.5945 15.8735 69.8543 14.1387C70.1141 12.4038 70.4996 10.736 71.0192 9.12684C72.1674 5.52303 74.6733 3.01715 78.5453 1.60076C79.9617 1.08115 82.4844 0.687243 86.1133 0.410671C89.7423 0.142481 94.511 0 100.436 0H111.197C118.724 0 123.769 0.452572 126.333 1.34933C131.513 3.15124 134.488 6.96456 135.251 12.7977C135.335 13.5855 135.418 14.6499 135.494 15.9908C135.578 17.3234 135.62 18.6476 135.62 19.955L135.745 28.051C135.745 31.4621 135.62 34.2027 135.377 36.2895C135.134 38.3764 134.614 40.304 133.826 42.0724C132.678 44.7208 130.943 46.7238 128.613 48.1067C126.283 49.4811 123.375 50.1684 119.889 50.1684L112.287 50.2941L90.8318 50.1684H90.8402ZM109.898 37.6137C112.27 37.6137 114.055 37.5299 115.262 37.3707C117.257 37.0941 118.673 36.1303 119.52 34.4625C120.366 32.7947 120.785 29.2327 120.785 23.7684C120.785 20.9859 120.651 18.9745 120.375 17.7425C119.939 15.4461 118.707 14.013 116.695 13.4431C116.042 13.2754 115.287 13.133 114.441 12.9905C113.594 12.8564 112.765 12.7893 111.943 12.7893L102.372 12.7055H96.975C96.1286 12.7055 94.9887 12.7223 93.5556 12.7474C92.1225 12.7726 91.2425 12.7893 90.9156 12.7893C89.692 12.7893 88.6528 12.9988 87.8063 13.4263C86.9598 13.8537 86.2474 14.4907 85.6775 15.3371C84.8059 16.6529 84.3701 20.6339 84.3701 27.28C84.3701 31.9482 85.1328 34.8899 86.6581 36.0968C87.7476 37.0271 90.7899 37.4964 95.785 37.4964L109.898 37.6221V37.6137Z\" fill=\"#D7B285\"></path><path d=\"M141.562 0.578125H165.373L182.52 32.1659L200.036 0.578125H223.847V49.7157H208.87V13.8703L188.454 49.7157H176.628L156.539 13.7111V49.7157H141.562V0.578125Z\" fill=\"#D7B285\"></path><path d=\"M231.133 0.578125H285.182V12.0349H246.102V18.748H283.011V29.3835H246.102V38.2589H285.626V49.7157H231.125V0.578125H231.133Z\" fill=\"#D7B285\"></path><path d=\"M305.681 33.0785C305.681 35.685 306.351 37.3611 307.684 38.1071C308.179 38.3585 308.883 38.5513 309.796 38.7021C310.71 38.853 311.891 38.9284 313.333 38.9284L317.59 39.0541H332.525C335.551 39.0541 337.068 37.7718 337.068 35.2072C337.068 33.0533 336.028 31.813 333.958 31.4861L330.924 31.285L327.899 31.1173L318.898 30.7486L314.523 30.5055L306.997 30.0949C305.823 30.0949 304.767 30.0613 303.829 29.9943C302.89 29.9272 301.625 29.7429 300.041 29.4411C295.808 28.7623 293.21 26.6419 292.23 23.0968C291.651 21.1356 291.366 19.0069 291.366 16.7105C291.366 12.5619 291.743 9.55314 292.515 7.66743C293.772 4.55809 295.867 2.50477 298.817 1.50743C301.767 0.5101 307.86 0.015625 317.104 0.015625C318.797 0.015625 321.211 0.0742891 324.345 0.183241C327.48 0.292194 329.776 0.350871 331.218 0.350871C334.302 0.350871 336.992 0.568775 339.297 1.00458C341.602 1.44039 343.521 2.04382 345.046 2.80648C346.79 3.6781 348.139 5.00229 349.094 6.77905C350.05 8.55581 350.527 10.7768 350.527 13.4503V16.7608H335.551L335.308 14.9589C334.981 13.3497 334.126 12.3021 332.726 11.8076C332.643 11.7825 332.316 11.7238 331.746 11.64C330.656 11.4724 329.567 11.397 328.469 11.397L324.421 11.2293H315.663L311.774 11.3551C310.71 11.3551 309.729 11.5059 308.824 11.8076C307.164 12.1931 306.326 13.3413 306.326 15.2438C306.326 17.1463 307.332 18.3951 309.352 18.9231C309.763 19.0069 310.291 19.0907 310.944 19.1745C311.598 19.2583 312.176 19.3002 312.662 19.3002H316.551L330.338 19.7528L338.358 20.0796C339.423 20.0796 340.479 20.1802 341.526 20.3897C342.574 20.5909 343.63 20.8758 344.694 21.2278C349.58 22.8621 352.019 27.5722 352.019 35.3413C352.019 43.9318 348.063 48.7509 340.152 49.7817C339.657 49.832 338.962 49.9074 338.065 49.9829C337.168 50.0583 336.431 50.1086 335.852 50.1086C334.352 50.1086 332.425 50.1421 330.061 50.2091C327.698 50.2762 326.315 50.3097 325.913 50.3097C325.418 50.3097 323.147 50.2594 319.099 50.1505C315.051 50.0415 311.916 49.9912 309.712 49.9912C308.782 49.9912 307.852 49.9661 306.93 49.9242C306 49.8739 305.069 49.7901 304.147 49.6644C302.069 49.6644 300.208 49.3627 298.566 48.7676C296.915 48.1642 295.473 47.3512 294.249 46.312C293.244 45.4404 292.422 44.1665 291.794 42.4903C291.165 40.8141 290.855 38.8278 290.855 36.5398L290.688 33.1036H305.664L305.681 33.0785Z\" fill=\"#D7B285\"></path></svg></div>\n</div>"
+  },
+  "milestones": {
+   "title": {
+    "tag": "h2",
+    "html": "<span style=\"color: var(--Foundation-Primary-primary-500, #D7B285);font-family: Montserrat;font-size: 32px;font-style: italic;font-weight: 500;line-height: 132%;letter-spacing: -0.64px\"> 250+ </span> ADUs Completed. 100% Client Satisfaction."
+   },
+   "text": "<p>IMKAT Homes is a full-service ADU builder creating functional, modern spaces that fit your family’s needs and your property’s potential.</p>"
+  },
+  "hero": {
+   "title": {
+    "tag": "h1",
+    "html": "About <span class=\"imkat-homes\"> Imkat Homes </span>"
+   },
+   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento.  By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p>"
+  },
+  "mission": {
+   "title": {
+    "tag": "p",
+    "html": "Our mission"
+   },
+   "title2": {
+    "tag": "p",
+    "html": "Since 2016 · Sacramento"
+   },
+   "title3": {
+    "tag": "h2",
+    "html": "We build spaces.<br/>You build <span style=\"font-style:italic;font-weight:600;color:#d7b285\">memories.</span>"
+   },
+   "title4": {
+    "tag": "p",
+    "html": "Our mission is simple: make quality housing accessible and effortless for California homeowners."
+   },
+   "titles": [
+    {
+     "title": {
+      "tag": "p",
+      "html": "FOUNDED BY BROTHERS"
+     }
+    },
+    {
+     "title": {
+      "tag": "h3",
+      "html": "Two brothers.<br/><span style=\"font-style:italic;font-weight:600;color:#d7b285\">One standard.</span>"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "Ivan and Vitaly Katrenyak founded IMKAT in Sacramento in 2016."
+     }
+    }
+   ],
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151711/founder-ivan-1.webp",
+       "alt": "",
+       "width": 788,
+       "height": 915,
+       "className": "attachment-full size-full wp-image-31265",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151711/founder-ivan-1.webp 788w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151711/founder-ivan-1-258x300.webp 258w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151711/founder-ivan-1-768x892.webp 768w",
+       "sizes": "(max-width: 788px) 100vw, 788px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "p",
+      "html": "Ivan Katrenyak"
+     },
+     "title2": {
+      "tag": "p",
+      "html": "CEO"
+     }
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151712/founder-vitaly-1.webp",
+       "alt": "",
+       "width": 394,
+       "height": 458,
+       "className": "attachment-full size-full wp-image-31266",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151712/founder-vitaly-1.webp 394w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151712/founder-vitaly-1-258x300.webp 258w",
+       "sizes": "(max-width: 394px) 100vw, 394px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "p",
+      "html": "Vitaly Katrenyak"
+     },
+     "title2": {
+      "tag": "p",
+      "html": "COO"
+     }
+    }
+   ],
+   "photos": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151713/mosaic-1-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-31267",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151713/mosaic-1-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151713/mosaic-1-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151713/mosaic-1-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151713/mosaic-1-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     }
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151715/mosaic-2-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-31268",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151715/mosaic-2-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151715/mosaic-2-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151715/mosaic-2-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151715/mosaic-2-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     }
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151716/mosaic-3-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-31269",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151716/mosaic-3-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151716/mosaic-3-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151716/mosaic-3-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151716/mosaic-3-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     }
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151717/mosaic-4-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 626,
+       "className": "attachment-full size-full wp-image-31270",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151717/mosaic-4-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151717/mosaic-4-1-300x157.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151717/mosaic-4-1-1024x534.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151717/mosaic-4-1-768x401.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     }
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151719/mosaic-5-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-31271",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151719/mosaic-5-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151719/mosaic-5-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151719/mosaic-5-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151719/mosaic-5-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     }
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151720/mosaic-6-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 650,
+       "className": "attachment-full size-full wp-image-31272",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151720/mosaic-6-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151720/mosaic-6-1-300x163.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151720/mosaic-6-1-1024x555.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/28151720/mosaic-6-1-768x416.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     }
+    }
+   ],
+   "title5": {
+    "tag": "p",
+    "html": "250+"
+   },
+   "title6": {
+    "tag": "p",
+    "html": "ADUs built across Sacramento"
+   },
+   "html": "@icon/a58dfd55",
+   "titles2": [
+    {
+     "title": {
+      "tag": "p",
+      "html": "RATED ON GOOGLE"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "4.9"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "★★★★★"
+     }
+    }
+   ],
+   "title7": {
+    "tag": "p",
+    "html": "“Imkat was professional from start to finish. Fantastic experience.”"
+   },
+   "title8": {
+    "tag": "p",
+    "html": "David Robert  ·  100+ Google reviews"
+   },
+   "title9": {
+    "tag": "p",
+    "html": "OUR VALUES"
+   },
+   "title10": {
+    "tag": "h3",
+    "html": "Building <span style=\"font-style:italic;font-weight:600;color:#d7b285\">together.</span>"
+   },
+   "items2": [
+    {
+     "title": {
+      "tag": "p",
+      "html": "Integrity"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "Craftsmanship"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "Clarity"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "Reliability"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "Expertise"
+     }
+    }
+   ],
+   "title11": {
+    "tag": "p",
+    "html": "OUR STORY"
+   },
+   "title12": {
+    "tag": "h3",
+    "html": "From drywall repair to <span style=\"font-style:italic;font-weight:600;color:#d7b285\">250+ ADUs.</span>"
+   },
+   "items3": [
+    {
+     "title": {
+      "tag": "p",
+      "html": "2016"
+     },
+     "title2": {
+      "tag": "p",
+      "html": "Founded by the Katrenyak brothers"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "2019"
+     },
+     "title2": {
+      "tag": "p",
+      "html": "Expanded into general contracting"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "2020"
+     },
+     "title2": {
+      "tag": "p",
+      "html": "First custom ADU in Sacramento"
+     }
+    },
+    {
+     "title": {
+      "tag": "p",
+      "html": "2021"
+     },
+     "title2": {
+      "tag": "p",
+      "html": "All in on ADUs"
+     }
+    }
+   ],
+   "title13": {
+    "tag": "p",
+    "html": "Today"
+   },
+   "title14": {
+    "tag": "p",
+    "html": "250+ ADUs designed &amp; built"
+   },
+   "html2": "<div aria-hidden=\"true\" class=\"imkat-tl-script-wrap\">\n<script type=\"text/imkat-inline\">\n(function () {\n  var TILE_SEL = '.elementor-element-375a5b94';\n  var ROW_SEL = '.elementor-element-6b8134a4';\n\n  function reducedMotion() {\n    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;\n  }\n\n  function onReady(fn) {\n    if (document.readyState === 'loading') {\n      document.addEventListener('DOMContentLoaded', fn);\n    } else {\n      fn();\n    }\n  }\n\n  function markParts(tile) {\n    var row = tile.querySelector(ROW_SEL);\n    if (!row) return [];\n    var items = [];\n    var i, el, headings, cons, c, cs, minH, rad;\n    for (i = 0; i < row.children.length; i++) {\n      el = row.children[i];\n      if (el.classList && el.classList.contains('e-con')) items.push(el);\n    }\n    items.forEach(function (item, index) {\n      item.classList.add('imkat-tl-item');\n      item.style.setProperty('--imkat-tl-i', String(index));\n      headings = item.querySelectorAll('.elementor-widget-heading');\n      if (headings[0]) headings[0].classList.add('imkat-tl-year');\n      if (headings[1]) headings[1].classList.add('imkat-tl-desc');\n      cons = item.querySelectorAll('.e-con');\n      for (i = 0; i < cons.length; i++) {\n        c = cons[i];\n        if (c === item || c.querySelector('.elementor-widget')) continue;\n        cs = window.getComputedStyle(c);\n        minH = parseFloat(cs.minHeight) || 0;\n        rad = cs.borderRadius || '';\n        if (rad.indexOf('50%') !== -1 || (minH >= 10 && minH <= 16)) {\n          c.classList.add('imkat-tl-dot');\n        } else if (minH > 0 && minH <= 4) {\n          c.classList.add('imkat-tl-line');\n        }\n      }\n    });\n    return items;\n  }\n\n  function start() {\n    var tile = document.querySelector(TILE_SEL);\n    if (!tile || tile.getAttribute('data-imkat-tl') === '1') return;\n    tile.setAttribute('data-imkat-tl', '1');\n\n    var items = markParts(tile);\n    if (!items.length) return;\n\n    /* Reduced motion: leave content visible, do not add the hide class. */\n    if (reducedMotion()) return;\n\n    tile.classList.add('imkat-tl-ready');\n    void tile.offsetWidth;\n\n    var mobileMq = window.matchMedia('(max-width: 767px)');\n\n    function revealAll() {\n      items.forEach(function (item) { item.classList.add('is-on'); });\n    }\n\n    function observe() {\n      tile.classList.add('imkat-tl-armed');\n\n      if (typeof IntersectionObserver === 'undefined') {\n        revealAll();\n        return;\n      }\n\n      var tileObs = new IntersectionObserver(function (entries) {\n        entries.forEach(function (entry) {\n          if (!entry.isIntersecting) return;\n          if (!mobileMq.matches) revealAll();\n          tileObs.unobserve(entry.target);\n        });\n      }, { threshold: 0.28, rootMargin: '0px 0px -8% 0px' });\n\n      var itemObs = new IntersectionObserver(function (entries) {\n        entries.forEach(function (entry) {\n          if (!entry.isIntersecting) return;\n          if (mobileMq.matches) entry.target.classList.add('is-on');\n          itemObs.unobserve(entry.target);\n        });\n      }, { threshold: 0.4, rootMargin: '0px 0px -12% 0px' });\n\n      tileObs.observe(tile);\n      items.forEach(function (item) { itemObs.observe(item); });\n    }\n\n    requestAnimationFrame(function () { requestAnimationFrame(observe); });\n  }\n\n  onReady(start);\n  window.addEventListener('load', start);\n})();\n</script></div>"
+  },
+  "numbers": {
+   "title": {
+    "tag": "div",
+    "html": "250<span class=\"plus\" style=\"font-size:56px;letter-spacing:0;color:#D7B285\">+</span>"
+   },
+   "text": "<p>ADUs designed &amp; built</p>",
+   "text2": "<p>Building in Sacramento since 2016</p>",
+   "title2": {
+    "tag": "div",
+    "html": "WHY IMKAT"
+   },
+   "title3": {
+    "tag": "h2",
+    "html": "What Makes<br/><span style=\"font-style:italic;font-weight:600;color:#D7B285\">IMKAT Homes</span> Different"
+   },
+   "text3": "After 250+ ADUs, we know what goes wrong on a backyard build, and how to prevent it. Here’s what that experience means for your project.",
+   "icon": {
+    "svg": "@icon/88c18d70"
+   },
+   "title4": {
+    "tag": "h3",
+    "html": "Design + build under one roof"
+   },
+   "text4": "–",
+   "text5": "Design, engineering, permits and construction. One team, no hand-offs.",
+   "items": [
+    {
+     "icon": {
+      "svg": "@icon/3a0d9b13"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Transparent pricing &amp; timelines"
+     },
+     "text": "+"
+    },
+    {
+     "icon": {
+      "svg": "@icon/bbac51b1"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "City-permit specialists"
+     },
+     "text": "+"
+    },
+    {
+     "icon": {
+      "svg": "@icon/bd8bae14"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Faster turnaround"
+     },
+     "text": "+"
+    },
+    {
+     "icon": {
+      "svg": "@icon/ff7efcd8"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Licensed &amp; insured"
+     },
+     "text": "+"
+    }
+   ],
+   "html": "<script type=\"text/imkat-inline\">\n        (function(){var L=document.querySelector('.elementor-element-6d68a8c1');if(!L)return;\n        var rows=[].filter.call(L.children,function(e){return e.classList.contains('e-con')});if(rows.length<5)return;\n        var A=['','Clear, upfront pricing with no hidden fees. Changes are discussed and approved before any added cost.','We prepare the plans, submit them to the city and handle revisions. Everything is approved before construction begins.','In-house design, permitting and construction mean fewer delays. Most ADUs take 4 to 6 months to build after permits are approved.','Fully licensed and insured team. Licensed CA Contractor #1094866.'];\n        var I=[null,'<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" style=\"display:block\"><path d=\"M2.75 11V3.66667H10.0833L19.25 12.8333L11.9167 20.1667L2.75 11Z\" stroke=\"#141311\" stroke-width=\"1.65\" fill=\"none\" stroke-linejoin=\"round\"/><circle cx=\"7.33333\" cy=\"7.33333\" r=\"1.1\" stroke=\"#141311\" stroke-width=\"1.65\" fill=\"none\" stroke-linejoin=\"round\"/></svg>',\n        '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" style=\"display:block\"><path d=\"M5.5 2.75H13.75L17.4167 6.41667V19.25H5.5V2.75Z\" stroke=\"#141311\" stroke-width=\"1.65\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M8.25 11L10.0833 12.8333L13.75 9.16667\" stroke=\"#141311\" stroke-width=\"1.65\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>',\n        '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" style=\"display:block\"><path d=\"M11.9167 1.83333L3.66667 12.8333H10.0833L9.16667 20.1667L17.4167 9.16667H11L11.9167 1.83333Z\" stroke=\"#141311\" stroke-width=\"1.65\" fill=\"none\" stroke-linejoin=\"round\"/></svg>',\n        '<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" style=\"display:block\"><path d=\"M11 2.75L18.3333 5.5V11C18.3333 15.5833 15.125 18.3333 11 19.25C6.875 18.3333 3.66667 15.5833 3.66667 11V5.5L11 2.75Z\" stroke=\"#141311\" stroke-width=\"1.65\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M7.79167 11L10.0833 13.2917L14.2083 9.16667\" stroke=\"#141311\" stroke-width=\"1.65\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>'];\n        var d1=rows[0].children[1];\n        function wrap(r,el){var w=document.createElement('div');w.className='imkat-wrap';var n=document.createElement('div');n.className='imkat-in';n.setAttribute('aria-hidden','true');w.appendChild(n);r.appendChild(w);n.appendChild(el);}\n        var tmpl=d1.cloneNode(true);\n        function set(n){rows.forEach(function(r,i){var o=i===n;r.classList.toggle('imkat-open',o);var h=r.children[0];h.setAttribute('aria-expanded',o?'true':'false');h.lastElementChild.textContent=o?'\\u2013':'+';r.querySelector('.imkat-in').setAttribute('aria-hidden',o?'false':'true');});}\n        function toggle(r,i,h){var y=h.getBoundingClientRect().top,end=performance.now()+320;\n            set(r.classList.contains('imkat-open')?-1:i);\n            (function f(){var d=h.getBoundingClientRect().top-y;if(Math.abs(d)>0.5)window.scrollBy(0,d);if(performance.now()<end)requestAnimationFrame(f);})();}\n            rows.forEach(function(r,i){if(i===0){wrap(r,d1);}else{var c=tmpl.cloneNode(true);c.removeAttribute('data-id');c.textContent=A[i];wrap(r,c);var e=r.children[0].querySelector('.elementor-icon');if(e)e.innerHTML=I[i];}\n                var h=r.children[0];h.setAttribute('role','button');h.setAttribute('tabindex','0');\n                function t(){toggle(r,i,h);}\n                h.addEventListener('click',t);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});\n                set(-1);})();\n                </script>",
+   "button": {
+    "href": "/adu-models/",
+    "icon": "@icon/c3f122f6",
+    "label": "View Models"
+   }
+  },
+  "people": {
+   "eyebrow": "<p>WHY adu</p>",
+   "title": {
+    "tag": "h2",
+    "html": "The People Behind IMKAT Homes"
+   },
+   "text": "<p>Our success comes from teamwork, transparency, and shared passion for quality. Every IMKAT project reflects the dedication of the people behind it.</p>",
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062608/Rectangle-2355.png",
+       "alt": "Ivan Katrenyak",
+       "width": 788,
+       "height": 915,
+       "className": "attachment-full size-full wp-image-1663",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062608/Rectangle-2355.png 788w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062608/Rectangle-2355-258x300.png 258w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062608/Rectangle-2355-768x892.png 768w",
+       "sizes": "(max-width: 788px) 100vw, 788px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Ivan Katrenyak</p> <p><gwmw style=\"display:none;\"></gwmw></p> <gwmw style=\"display:none;\"></gwmw>",
+     "text": "<p>ceo</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062604/Rectangle-2355-1.png",
+       "alt": "Vitaly Katrenyak",
+       "width": 394,
+       "height": 458,
+       "className": "attachment-full size-full wp-image-1664",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062604/Rectangle-2355-1.png 394w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062604/Rectangle-2355-1-258x300.png 258w",
+       "sizes": "(max-width: 394px) 100vw, 394px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Vitaly Katrenyak</p>",
+     "text": "<p>COO</p>"
+    }
+   ],
+   "items2": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062600/Rectangle-2355-2.png",
+       "alt": "Nik Tkachuk",
+       "width": 303,
+       "height": 352,
+       "className": "attachment-full size-full wp-image-1668",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062600/Rectangle-2355-2.png 303w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062600/Rectangle-2355-2-258x300.png 258w",
+       "sizes": "(max-width: 303px) 100vw, 303px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Nik Tkachuk</p>",
+     "text": "<p>Director Of Sales</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/03084703/Rectangle-2355-5.png",
+       "alt": "",
+       "width": 303,
+       "height": 352,
+       "className": "attachment-full size-full wp-image-28667",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/03084703/Rectangle-2355-5.png 303w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/03084703/Rectangle-2355-5-258x300.png 258w",
+       "sizes": "(max-width: 303px) 100vw, 303px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Brandon Bailey</p>",
+     "text": "<p>Director Of Operations</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062555/Rectangle-2355-4.png",
+       "alt": "Ruvim Yakimiyuk",
+       "width": 303,
+       "height": 352,
+       "className": "attachment-full size-full wp-image-1670",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062555/Rectangle-2355-4.png 303w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062555/Rectangle-2355-4-258x300.png 258w",
+       "sizes": "(max-width: 303px) 100vw, 303px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Ruvim Yakimyuk</p>",
+     "text": "<p>CFO</p>"
+    }
+   ],
+   "items3": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062600/Rectangle-2355-2.png",
+       "alt": "Nik Tkachuk",
+       "width": 303,
+       "height": 352,
+       "className": "attachment-full size-full wp-image-1668",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062600/Rectangle-2355-2.png 303w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062600/Rectangle-2355-2-258x300.png 258w",
+       "sizes": "(max-width: 303px) 100vw, 303px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Nik Tkachuk</p>",
+     "text": "<p>Director Of Sales</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/03084703/Rectangle-2355-5.png",
+       "alt": "",
+       "width": 303,
+       "height": 352,
+       "className": "attachment-full size-full wp-image-28667",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/03084703/Rectangle-2355-5.png 303w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/03084703/Rectangle-2355-5-258x300.png 258w",
+       "sizes": "(max-width: 303px) 100vw, 303px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Brandon Bailey</p>",
+     "text": "<p>Director Of Operations</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062555/Rectangle-2355-4.png",
+       "alt": "Ruvim Yakimiyuk",
+       "width": 303,
+       "height": 352,
+       "className": "attachment-full size-full wp-image-1670",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062555/Rectangle-2355-4.png 303w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062555/Rectangle-2355-4-258x300.png 258w",
+       "sizes": "(max-width: 303px) 100vw, 303px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "eyebrow": "<p>Ruvim Yakimiyuk</p>",
+     "text": "<p>CFO</p>"
+    }
+   ]
+  },
+  "scrollStory": {
+   "html": "<div class=\"sticky-wrapper\" id=\"wrapper\">\n<div class=\"custom-fixed-section\" id=\"section\">\n<div class=\"custom-inner\">\n<div class=\"left-col\">\n<div class=\"left-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small Sacramento team to one of California’s leading ADU builders — every milestone reflects our dedication to quality, trust, and innovation.</p>\n</div>\n</div>\n<div class=\"right-col\">\n<div class=\"image-track\" id=\"track\">\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062553/Group-4-1.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062527/Group-4-2.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062530/Group-4-3.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062532/Group-4-4.png\"/></div>\n</div>\n</div>\n<div class=\"mobile-col\">\n<div class=\"mobile-track\" id=\"mobileTrack\">\n<div class=\"mobile-block\">\n<div class=\"left-card mobile-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small Sacramento team to one of California’s leading ADU builders — every milestone reflects our dedication to quality, trust, and innovation.</p>\n</div>\n</div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080514/Group-4-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080508/Group-4-5-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080511/Group-4-3-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080510/Group-4-4-1-1.svg\"/></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<script type=\"text/imkat-inline\">\n(() => {\n  const wrapper = document.getElementById('wrapper');\n  const track = document.getElementById('track');          // desktop\n  const mobileTrack = document.getElementById('mobileTrack'); // mobile\n\n  function getAlignTop(trackEl) {\n    // mobile track uses larger offset\n    if (trackEl === mobileTrack) return 280;\n\n    // desktop track\n    return 163;\n  }\n\n  function animate(trackEl) {\n    if (!trackEl) return;\n\n    const ALIGN_TOP = getAlignTop(trackEl);\n\n    const blocks = trackEl.children;\n    const rect = wrapper.getBoundingClientRect();\n    const viewport = window.innerHeight;\n    const totalScroll = wrapper.offsetHeight - viewport;\n    const scrolled = Math.min(Math.max(-rect.top, 0), totalScroll);\n    const progress = scrolled / totalScroll;\n\n    const lastBlock = blocks[blocks.length - 1];\n    const maxTranslate = lastBlock.offsetTop - ALIGN_TOP;\n\n    trackEl.style.transform =\n      `translateY(${-Math.min(progress * maxTranslate, maxTranslate)}px)`;\n  }\n\n  function update() {\n    animate(track);        // desktop\n    animate(mobileTrack);  // mobile\n  }\n\n  window.addEventListener('scroll', update);\n  window.addEventListener('resize', update);\n})();\n</script>"
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "recentProjects": {
+   "eyebrow": "<p>Our Work</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Recently Completed ADUs<br/>Designed for Independent Living"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Recently Completed ADUs Designed for Independent Living"
+   },
+   "text": "<p>Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.</p>",
+   "projects": {
+    "cards": [
+     {
+      "href": "/project/spanish-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Spanish ADU",
+      "location": "Sacramento CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "684"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/davis-adu-project/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Davis ADU",
+      "location": "Davis CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/749-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "749 SQFT ADU",
+      "location": "Pleasant Hill CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "749"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "phone": {
+     "initialCount": "3",
+     "page": "1",
+     "perPage": "6",
+     "total": "57",
+     "listId": "projects-mobile-grid-list",
+     "buttonId": "load-more-mg-btn",
+     "button": "Load more",
+     "cards": [
+      {
+       "href": "/project/attached-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "alt": "",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Attached ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "600",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/736-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "736 SQFT ADU",
+       "location": "Rocklin",
+       "facts": [
+        "736",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/burnett-duplex-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Burnett Duplex ADU",
+       "location": "Sacramento",
+       "facts": [
+        "1,150",
+        "2",
+        "2"
+       ]
+      }
+     ],
+     "icons": {
+      "arrow": "@icon/37b39f22",
+      "arrowLabel": "View project",
+      "location": "@icon/c6da0902",
+      "facts": [
+       "@icon/1e72c4fb",
+       "@icon/6d40bc83",
+       "@icon/dbb64322"
+      ]
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "When did Imkat homes start?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-aca6a8f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"aca6a8f\" data-widget_type=\"text-editor.default\"> <p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento.  By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p> </div>"
+    },
+    {
+     "question": "How many ADUs had Imkat Built so far?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d21a1e6 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d21a1e6\" data-widget_type=\"text-editor.default\"> <p>IMKAT Homes has built over 250 ADUs across California and continues to deliver new projects every month. With one of the largest ADU portfolios in the state, we are known for our proven process, fast build times, and consistent quality at scale. Our in house design, permitting, and construction teams allow us to build more ADUs, faster, and with fewer delays than traditional builders.</p> </div>"
+    },
+    {
+     "question": "Why is IMKAT Homes considered one of California’s most trusted ADU builders?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-4c0e171 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"4c0e171\" data-widget_type=\"text-editor.default\"> <p>IMKAT Homes has built over 250 ADUs across California and continues to deliver new projects every month. With one of the largest ADU portfolios in the state, we are known for our proven process, fast build times, and consistent quality at scale. Our in house design, permitting, and construction teams allow us to build more ADUs, faster, and with fewer delays than traditional builders.</p> </div>"
+    }
+   ]
+  }
+ }
+}

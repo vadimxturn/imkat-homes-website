@@ -1,0 +1,200 @@
+{
+ "path": "/bay-area/detached-adu/",
+ "like": "/detached-adu/",
+ "sections": {
+  "hero": {
+   "title2": {
+    "html": "Detached ADU Builders in the Bay Area"
+   },
+   "text4": "<p>A standalone backyard home with its own entrance, kitchen and bath — complete privacy for family, guests or tenants, designed and permitted for your lot.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Full privacy — a separate building, not a shared wall"
+      },
+      "1": {
+       "html": "Up to 1,200 sq. ft. under California law"
+      },
+      "2": {
+       "html": "Design, permits and construction handled by one team"
+      },
+      "3": {
+       "html": "The strongest rental value of any ADU type"
+      }
+     }
+    }
+   }
+  },
+  "features": {
+   "title": {
+    "html": "Build the Backyard Home You've Been Picturing"
+   },
+   "text": "<p>From a compact studio to a full three-bedroom, IMKAT Homes delivers standalone backyard homes that add space, privacy and value — designed and built across the Bay Area.</p>",
+   "items3": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Backyard Homes for Family"
+      },
+      "text": "<p>A private home for parents or adult children on the same lot. Their own front door, their own kitchen, their own space — with you a few steps away.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Rental Units"
+      },
+      "text": "<p>A fully separate unit rents at the top of the market because tenants value real privacy. Long-term letting across the Bay Area, or short-term where your city allows it.</p>"
+     },
+     "2": {
+      "title": {
+       "html": "Home Offices &amp; Studios"
+      },
+      "text": "<p>A quiet, separate workspace with no shared walls and no household noise — and a building that converts to a guest house or rental whenever you need it to.</p>"
+     }
+    }
+   }
+  },
+  "useCases": {
+   "title": {
+    "html": "Love Your Home? Add Another One."
+   },
+   "text2": "<p>Moving is stressful and expensive, and in the Bay Area it often is not even possible at the price you want. Build a second home on the lot you already own instead — more space, more flexibility, same address.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>No agent fees, no closing costs, and no trading your mortgage rate for today’s. If you bought before rates rose, moving means giving that rate up. Building does not.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Stay in the Neighborhood You Chose"
+      },
+      "text": "<p>Keep your street, your schools and your neighbors — in a region where moving one town over can mean a different school district and a different price bracket entirely.</p>"
+     }
+    }
+   },
+   "text3": "<p>No structural work on your existing home, no living through a renovation inside your own walls, and no retrofit surprises in older Bay Area housing.</p>",
+   "text4": "<p>Every ADU is custom-built to suit your lot, your main house and how your family actually plans to use the space.</p>",
+   "title5": {
+    "html": "Every square foot you add pays off with more flexibility now, more value later."
+   }
+  },
+  "stepCards": {
+   "title": {
+    "html": "From First Idea to Final Nail We Handle It All"
+   },
+   "text": "<p>Building a second home in your backyard should be exciting, not overwhelming. Our process is transparent and structured from concept to completion.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We listen to your goals and walk your property — where the unit can sit, setback clearance, access for equipment, slope, and where your utilities run.</p>"
+     },
+     "1": {
+      "text": "<p>Our in-house team designs your ADU and handles your city’s approvals — drawings, submission, plan-check responses and every sign-off, start to finish.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>Licensed crews handle every phase from foundation to finishes, with daily quality checks.</p>"
+     },
+     "1": {
+      "text": "<p>A full inspection and walkthrough together, then the keys.</p>"
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "text": "<p>Licensed crews handle every phase from foundation to finishes, with daily quality checks.</p>"
+     },
+     "1": {
+      "text": "<p>A full inspection and walkthrough together, then the keys.</p>"
+     }
+    }
+   }
+  },
+  "paymentPlans": {
+   "title": {
+    "html": "Detached ADUs, Designed and Built by One Team"
+   },
+   "text": "<p>IMKAT Homes has helped families across California add a second home to the lot they already own. We handle every step — design, engineering, permits and construction — so you get one process, one point of contact and one team accountable for the result.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Licensed &amp; Insured Professionals: </span> Fully certified and bonded for your peace of mind."
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> 250+ ADUs Completed: </span> Proven across the Bay Area and Northern California."
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Finance Your Detached ADU — Simple, Flexible, Affordable"
+   },
+   "text": "<p>We make building a second home straightforward and budget-friendly. IMKAT Homes partners with lenders who specialize in ADU projects to offer financing that fits your goals and timeline.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Borrow Against Future Value: </span> Renovation loans are based on what your property will be worth once the ADU is finished."
+      }
+     }
+    }
+   },
+   "button": {
+    "href": "/bay-area/adu-finance/"
+   }
+  },
+  "modelTabs": {
+   "title": {
+    "html": "Detached ADUs That Add Freedom, Family &amp; Flexibility"
+   },
+   "text": "<p>Your backyard can do more. IMKAT Homes builds detached ADUs that adapt to your lifestyle — a home for family, rental income, or room to work. Beautifully designed, expertly built, and fully permitted across the Bay Area. Every model below fits within California’s 1,200 sq. ft. detached limit, whatever the size of your existing home.</p>"
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Ready to Build Your Detached ADU in the Bay Area?"
+   },
+   "text": "<p>Let IMKAT Homes turn your backyard into a private second home. From design to permits, we handle it all — on time and within budget.</p>",
+   "title2": {
+    "html": "Ready to Build Your Detached ADU in the Bay Area?"
+   },
+   "text2": "<p>Let IMKAT Homes turn your backyard into a private second home. From design to permits, we handle it all — on time and within budget.</p>"
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  },
+  "latestCards": {
+   "title": {
+    "html": "Detached ADUs We've Recently Built"
+   },
+   "text": "<p>A few of the detached backyard homes we have completed across California — designed to maximize comfort, privacy and backyard potential.</p>"
+  },
+  "faq": {
+   "head": {
+    "text": "Size, placement, cost and timing for a detached backyard home in the Bay Area.",
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "How big can a detached ADU be in the Bay Area?",
+      "answerHtml": "<p>California law allows a detached ADU of up to 1,200 square feet, whatever the size of your main house. Your city may set limits on lot coverage, height and placement, but it cannot use lot coverage to block a unit of up to 800 square feet that meets the basic height and setback rules. Some Bay Area cities apply tighter limits above that size.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>In the Bay Area, most detached ADUs run from $250,000 to $450,000. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
+     }
+    }
+   }
+  }
+ }
+}

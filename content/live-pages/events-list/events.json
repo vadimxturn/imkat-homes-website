@@ -1,0 +1,82 @@
+{
+ "path": "/events/",
+ "root": {
+  "id": "7497",
+  "postType": "elementor_library",
+  "type": "archive",
+  "cls": "elementor elementor-7497 elementor-location-archive"
+ },
+ "order": [
+  "allEvents"
+ ],
+ "sections": {
+  "allEvents": {
+   "title": {
+    "tag": "h1",
+    "html": "Events"
+   },
+   "events": {
+    "events": [
+     {
+      "href": "/events/746-sqft-adu-open-house/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-1024x576.png",
+       "alt": "",
+       "width": 1024,
+       "height": 576,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-1024x576.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies-768x432.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/05060936/Modern-ADU-Facade-Under-Blue-Skies.png 1200w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "title": "746 SQFT ADU Open House",
+      "location": "Rancho Cordova",
+      "time": "11:00 am - 4:00 pm",
+      "date": "December 11, 2026",
+      "more": "View Details"
+     },
+     {
+      "href": "/events/coffee-and-adus-in-concord/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1024x683.webp",
+       "alt": "",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/08170815/shop-2048x1366.webp 2048w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "title": "Coffee and ADUs in Concord",
+      "location": "Gratitude Coffee Bar",
+      "time": "4:00 pm - 6:00 pm",
+      "date": "December 15, 2026",
+      "more": "View Details"
+     },
+     {
+      "href": "/events/duplex-adu-open-house/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/12052235/Modern-Cream-Duplex-with-Manicured-Lawn.png",
+       "alt": "",
+       "width": 1000,
+       "height": 563,
+       "className": "attachment-large size-large wp-post-image",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Duplex ADU Open House",
+      "location": "Sacramento CA",
+      "time": "11:00 am - 4:00 pm",
+      "date": "December 18, 2026",
+      "more": "View Details"
+     }
+    ],
+    "icons": {
+     "location": "@icon/b74fa78f",
+     "time": "@icon/18574b63",
+     "date": "@icon/47bacf9d"
+    }
+   }
+  }
+ }
+}

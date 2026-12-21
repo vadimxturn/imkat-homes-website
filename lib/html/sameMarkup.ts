@@ -1,6 +1,6 @@
 // The check that keeps captured HTML and data in step while pages move to data: markup built from the data must equal
 // the captured markup, apart from what does not change the page: comments, the spacing around tags, the order of a
-// tag's attributes, how an attribute's value is quoted and escaped, and the "/" that closes an empty tag.
+// tag's attributes, the case of their names, how a value is quoted and escaped, and the "/" that closes an empty tag.
 import { decode } from '@/lib/html/elements';
 
 const value = (v: string) => decode(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -10,9 +10,10 @@ function tag(open: string): string {
   const attrs = [...m[2]!.matchAll(/([^\s=/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'))?/g)]
     .map(([, name, dq, sq]) => {
       const v = dq ?? sq;
-      if (v === undefined) return name!;
+      const key = name!.toLowerCase();
+      if (v === undefined) return key;
       // a class list's spacing does not matter
-      return `${name}="${value(name === 'class' ? v.trim().split(/\s+/).join(' ') : v)}"`;
+      return `${key}="${value(key === 'class' ? v.trim().split(/\s+/).join(' ') : v)}"`;
     })
     .sort();
   return `<${m[1]}${attrs.map((a) => ` ${a}`).join('')}>`;
@@ -21,6 +22,8 @@ function tag(open: string): string {
 const markup = (html: string) =>
   html
     .replace(/<!--[\s\S]*?-->/g, '')
+    // a drawing's shapes may be closed either way
+    .replace(/<(path|rect|circle|ellipse|line|polygon|polyline|use|stop)\b([^>]*)\/>/g, '<$1$2></$1>')
     .replace(/\s*(<[^>]+>)\s*/g, (_, t: string) => (t.startsWith('</') ? t : tag(t)))
     .replace(/\s+/g, ' ')
     .trim();

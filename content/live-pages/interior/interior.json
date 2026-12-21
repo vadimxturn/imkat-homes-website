@@ -1,0 +1,299 @@
+{
+ "path": "/interior/",
+ "root": {
+  "id": "24858",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-24858"
+ },
+ "order": [
+  "hero",
+  "packageList",
+  "reviewsWall",
+  "buildBanner",
+  "faq"
+ ],
+ "classes": {
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
+ "ids": {
+  "ac808d6": "ddc688f",
+  "3289684": "e9ab249",
+  "f7a6ccd": "0ab7540",
+  "b34f8ee": "c96a08a",
+  "75b2a66": "3b7524f",
+  "8870ea9": "4eac493",
+  "658d873": "16fb13e",
+  "48d5ed4": "deadd62",
+  "852ab35": "f3a3783",
+  "dc9a262": "055587e",
+  "e6ce0b7": "0b3e241",
+  "5b6a0ec": "6ebc8cc",
+  "d45848d": "ef0930a",
+  "fda14ae": "97a485d"
+ },
+ "sections": {
+  "hero": {
+   "texts": [
+    {
+     "eyebrow": "<p>INTERIOR DESIGN PACKAGES</p>"
+    },
+    {
+     "eyebrow": "<h1 data-end=\"204\" data-start=\"160\">Interior Design Packages <br/>for Custom ADUs</h1>"
+    },
+    {
+     "eyebrow": "<p>Four professionally curated finish packages with coordinated cabinets, flooring, tile, and countertops—simple, stylish, and ADU-optimized.</p>"
+    }
+   ],
+   "button": {
+    "href": "#packages",
+    "icon": "@icon/9e85d3aa",
+    "label": "View Finish Packages"
+   },
+   "button2": {
+    "href": "/adu-projects/",
+    "icon": "@icon/e11d530c",
+    "label": "View Completed Projects"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "texts2": [
+    {
+     "eyebrow": "<p>INTERIOR DESIGN PACKAGES</p>"
+    },
+    {
+     "eyebrow": "<p data-end=\"204\" data-start=\"160\">Interior Design Packages for Custom ADUs</p>"
+    },
+    {
+     "eyebrow": "<p>Four professionally curated finish packages with coordinated cabinets, flooring, tile, and countertops—simple, stylish, and ADU-optimized.</p>"
+    }
+   ],
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "packageList": {
+   "eyebrow": "<p>SPACIOUS DESIGNS, FAMILY-READY LIVING SPACES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Explore IMKAT’s Curated<br/>Interior Finish Packages"
+   },
+   "text": "<p>Designed specifically for ADUs, each package combines durable materials, cohesive colors, and modern finishes—so your space feels polished, functional, and ready for California living.</p>",
+   "packages": {
+    "packages": [
+     {
+      "href": "https://imkatconstruction.com/packages/package-1/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-1024x683.png",
+       "alt": "",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-1536x1024.png 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e-2048x1366.png 2048w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055839/00a5f660fd22d0dc718faddf0f35e06a25dc029e.png 1620w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Package 1",
+      "name": "Modern White",
+      "text": "White shaker cabinets, Verona light flooring, white/ivory backsplash, quartz look"
+     },
+     {
+      "href": "https://imkatconstruction.com/packages/package-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1-1024x683.png",
+       "alt": "",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1-1536x1024.png 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055812/469163f120713f64e57afa945db6242bdf82e62d-1.png 1920w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Package 2",
+      "name": "Urban Gray",
+      "text": "Dark gray shaker, cool-toned floors, white subway backsplash"
+     },
+     {
+      "href": "https://imkatconstruction.com/packages/package-3/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9-1024x683.png",
+       "alt": "",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9-1536x1024.png 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055832/5d006f408f6b8b93439e937c4cf90580337d30b9.png 1920w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Package 3",
+      "name": "Soft Classic",
+      "text": "Antique white cabinets, warm flooring, ivory/lead backsplash"
+     },
+     {
+      "href": "https://imkatconstruction.com/packages/package-4/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a-1024x683.png",
+       "alt": "",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a-1536x1024.png 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055826/7dcf0d400da56a7e4bdbbaa03d82cf2fa4d2e90a.png 1620w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "title": "Package 4",
+      "name": "Natural Oak",
+      "text": "Oak shaker, warm beige tile, Norwegian-tone floors"
+     }
+    ]
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Get a Custom ADU Design Tailored to Your Property"
+   },
+   "text": "<p>See exactly how your future ADU will look and function. From floor plans to 3D renderings, our design team creates layouts that maximize space, comfort, and long-term value.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get a Custom ADU Design Tailored to Your Property"
+   },
+   "text2": "<p>See exactly how your future ADU will look and function. From floor plans to 3D renderings, our design team creates layouts that maximize space, comfort, and long-term value.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-53025b5 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"53025b5\" data-widget_type=\"text-editor.default\"> <p> ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-2942dc2 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2942dc2\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-95ae20e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"95ae20e\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-e3a9ee9 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"e3a9ee9\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-8afcadd elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"8afcadd\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d82a318 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d82a318\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-7bfeef1 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"7bfeef1\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-2d6411f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2d6411f\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-7f7450e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"7f7450e\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

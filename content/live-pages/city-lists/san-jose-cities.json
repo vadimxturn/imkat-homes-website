@@ -1,0 +1,68 @@
+{
+ "path": "/san-jose/cities/",
+ "like": "/cities/",
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "<p>Serving Silicon Valley &amp; Northern California Since 2017</p>",
+   "title": {
+    "html": "ADU Builder Serving San Jose and the South Bay"
+   },
+   "text": "<p>We design and build high-quality ADUs across San Jose and Santa Clara County with a streamlined, in-house process that covers architectural plans, engineering, permits, and construction. <b></b><b></b></p>",
+   "text2": "<p>We design and build high-quality ADUs across San Jose and Santa Clara County with a streamlined, in-house process that covers architectural plans, engineering, permits, and construction. <span class=\"city-title\">San Jose</span></p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed, bonded, and fully insured (CSLB #1094866)"
+      }
+     }
+    }
+   },
+   "text3": "<p>Serving Silicon Valley &amp; Northern California Since 2017</p>",
+   "text4": "<p>IMKAT is one of the leading <b>california adu builders</b>, with <b>250+ ADUs built</b> from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof — one team, one contract, one accountable timeline.</p>"
+  },
+  "client/cityAreas": {
+   "contactHref": "/san-jose/contact-us/"
+  },
+  "reasons": {
+   "title": {
+    "html": "Why San Jose Homeowners Build With IMKAT"
+   },
+   "text": "<p>We are licensed custom ADU builders (CSLB #1094866) rated 4.9 stars on Google, offering transparent fixed-price contracts and a $5,000-off promotion this quarter. With IMKAT, you get clear itemized pricing with no vague allowances or surprise change orders. <b></b><b></b></p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Fully licensed California general contractors (CSLB #1094866), bonded, and insured for complete homeowner peace of mind.</p>"
+     },
+     "1": {
+      "text": "<p>Backed by dozens of verified five-star reviews from California homeowners who have built with our team.</p>"
+     },
+     "2": {
+      "text": "<p>Clear, fixed-price construction contracts with itemized scopes, zero hidden allowances, and no surprise change orders.</p>"
+     },
+     "3": {
+      "text": "<p>Start your project this quarter and receive $5,000 off your ADU build, applied directly at contract signing.</p>"
+     }
+    }
+   }
+  },
+  "oneTeam": {
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We are a full-service ADU design-build contractor managing every phase from initial feasibility to final keys. Instead of juggling separate architects, structural engineers, and contractors, you get one coordinated in-house team, one point of contact, and one accountable schedule. <b></b></p>"
+     },
+     "1": {
+      "text": "<p>In-house knowledge of local municipal codes, Title 24 energy rules, and city or county plan-check desks means smoother approvals across the South Bay. We tailor every submittal to match your jurisdiction’s exact zoning and fire standards. <b></b><b></b></p>"
+     }
+    }
+   }
+  },
+  "estimateBanner": {
+   "title": {
+    "html": "Get Your Free San Jose ADU Estimate Today"
+   },
+   "text": "<p>Request a free, no-obligation feasibility review and project quote, typically returned within 24 hours. As a trusted San Jose and Santa Clara County ADU builder, we price your build clearly and honestly before you sign a contract. <b></b></p>"
+  }
+ }
+}

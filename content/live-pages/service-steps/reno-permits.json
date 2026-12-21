@@ -1,0 +1,292 @@
+{
+ "path": "/reno/permits/",
+ "like": "/permits/",
+ "classes": {
+  "3dc736b": null
+ },
+ "ids": {
+  "c57b103": "807b159",
+  "925765d": "3add299",
+  "e845137": "e97a093",
+  "89d877e": "7372776",
+  "3dc736b": "e6d214e",
+  "5f8e86b": "e120d2a",
+  "d28df4c": "46e52ba",
+  "7355bf3": "9b14a86",
+  "cf8948d": "27df46b",
+  "4a5fb7e": "d3b81f9",
+  "d424b4a": "cbda9b2",
+  "a1155c7": "b78ce2a",
+  "9f103bd": "d7d9e67",
+  "f8e6a58": "8bab0c0",
+  "31c56aa": "762eae4",
+  "2427f3d": "e9595ac",
+  "81f5512": "1594e85",
+  "ae88ce1": "8db8fe3",
+  "a190871": "9fb8467",
+  "0129041": "351b5cd",
+  "8e637e0": "d26fda7",
+  "edd8366": "cb5c834",
+  "c8102b5": "f270616",
+  "4676a4c": "ccd2b59",
+  "392a496": "a8e1951",
+  "afd973a": "2283c8b",
+  "e3d418e": "068908b"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>ADU Permitting Services in Reno</p>",
+   "title": {
+    "html": "ADU Permitting in Reno, From Submission to Approval"
+   },
+   "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Permitting is the most time-consuming part of an ADU project, and it does not have to be yours. We prepare complete plan sets, submit to the City of Reno, manage every correction, and handle all communication until the permit is issued.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "250+ ADU permits prepared and submitted"
+      },
+      "1": {
+       "html": "Built around Reno's ADU ordinance, adopted October 2025"
+      },
+      "2": {
+       "html": "Complete plan check management, start to finish"
+      },
+      "3": {
+       "html": "Accurate documentation that keeps corrections down"
+      }
+     }
+    }
+   },
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list4": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "list5": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Structural &amp; Energy Code Engineering You Can Trust"
+   }
+  },
+  "intro": {
+   "title": {
+    "html": "Permits Decide Whether Your ADU Moves Forward or Stalls"
+   },
+   "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">ADU permitting is more than paperwork. It is a required approval that determines how long your project takes, what it costs, and whether construction can begin at all. Reno has specific zoning rules, documentation standards and plan check requirements, and one missing detail can add weeks. We handle every plan, form and correction properly the first time.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Incomplete or incorrect submissions can add months to your timeline, and under a new ordinance, where everyone is still learning the standards, that risk is higher than usual.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Complete Documentation From the Start"
+      },
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Accurate plans and engineering reduce revisions and prevent rejections.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Full Code and Ordinance Compliance"
+      },
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">We meet the adopted Nevada building code, the Northern Nevada amendments, and Reno’s ADU standards: lot size, setbacks, parking, height and architectural compatibility.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "We Deal With the City, Not You"
+      },
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">We handle the emails, calls, comments and updates so you do not have to.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "title": {
+    "html": "Complete ADU Permitting, Managed for You"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Complete ADU Permitting, Managed for You"
+   },
+   "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">We prepare the documents, submit to the city, respond to corrections and secure final approval. No guesswork, and no back-and-forth with the building department for you.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "icon": "@icon/10442b57",
+       "description": "We prepare and submit every required document through the City of Reno's online permitting portal."
+      }
+     },
+     "1": {
+      "card": {
+       "icon": "@icon/3fe37159",
+       "title": "Corrections &amp; Revisions",
+       "description": "We respond to plan check comments and update drawings until everything meets the standard."
+      }
+     },
+     "2": {
+      "card": {
+       "icon": "@icon/074101e4",
+       "title": "Complete Permit Packet",
+       "description": "A finalized, build-ready plan set including architecture, engineering and energy-code documentation."
+      }
+     },
+     "3": {
+      "card": {
+       "icon": "@icon/fd0513cf",
+       "title": "Full Plan Check Management",
+       "description": "We track the application, handle communication and manage every request from the city."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Resubmittals &amp; Follow-Ups",
+       "description": "Every corrected document is resubmitted, monitored and pushed through to approval."
+      }
+     },
+     "5": {
+      "card": {
+       "icon": "@icon/6c614e7d",
+       "description": "From submitted to approved, cleared for construction."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your permit moves cleanly when one team manages every document, correction and city communication."
+   },
+   "text2": "<p>Start Your ADU With Safe, Code-Accurate Engineering Plans</p>"
+  },
+  "reasons": {
+   "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">The process moves more smoothly when one team owns every document and every city conversation.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Complete Submittals"
+      },
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Plans go in complete and code-ready, which is what keeps an application from bouncing on its first review.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "One Package, One Team"
+      },
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Design, engineering and permitting are produced in-house, so the drawings, the calculations and the application agree with each other.</p>"
+     }
+    }
+   },
+   "title3": {
+    "html": "One Point of Contact"
+   },
+   "text2": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">The same project manager from permit approval through final walkthrough, with a direct number.</p>",
+   "title4": {
+    "html": "Fees Itemized, Not Buried"
+   },
+   "text3": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">City permit and impact fees are listed separately in your estimate, so you can see what is the build and what is the city.</p>",
+   "text4": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">No calling the permit office, chasing updates or decoding requirements. We handle it.</p>",
+   "title6": {
+    "html": "You Know Where It Stands"
+   },
+   "text5": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">We tell you what the city has come back with and what we are doing about it, rather than going quiet between milestones.</p>"
+  },
+  "nextSteps": {
+   "title": {
+    "html": "Everything You Need to Start Your ADU, In One Place"
+   },
+   "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Permitting is one part of a successful ADU. Continue with the team that handles every phase.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Floor plans, layouts, elevations and 3D visuals tailored to your property, and to Reno’s architectural compatibility standards.</p>",
+      "button": {
+       "href": "/reno/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Structural calculations, framing plans, energy-code documentation and build-ready engineering stamped by a Nevada-licensed engineer.</p>",
+      "button": {
+       "href": "/reno/engineering/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Avoid delays, incomplete submissions and rejected plans. We prepare the full package, submit it to the City of Reno, and manage every correction through to approval.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Avoid delays, incomplete submissions and rejected plans. We prepare the full package, submit it to the City of Reno, and manage every correction through to approval.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "What are the zoning requirements for an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-cfe720e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cfe720e\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">One ADU per lot, on a lot of at least 5,000 sq. ft., anywhere single-family homes are allowed. The ADU must meet the same setbacks as your main house, cannot exceed its height, needs one designated on-site parking space, and must be architecturally compatible with the principal residence. Maximum size depends on your zoning district and on the size of your existing home: in SF-3, for instance, 1,600 sq. ft. or 50% of the principal structure, whichever is less.</p> </div>"
+     },
+     "1": {
+      "question": "What fees will I pay?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-d520afa elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d520afa\" data-widget_type=\"text-editor.default\"> <ul data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"3 1 []\"><li>City building permit and plan check fees, based on valuation and construction type</li><li>Regional Road Impact Fee, roughly $3,700</li><li>Park fees, roughly $800 to $1,000</li><li>Police impact fee, $100 to $140</li><li>Sewer connection fee, typically $8,744 to $13,235 depending on size and existing fixtures</li><li>Utility connection costs through TMWA and NV Energy</li><li>Inspection fees during construction</li></ul><p>Fees are set by the city and verified at the time of permit. This is the answer that belongs where the fee list currently sits.</p> </div>"
+     },
+     "2": {
+      "question": "Do you handle the whole permitting process?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-f4e104e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f4e104e\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"3ae2d644-9862-480a-aca9-b3ee021a0d97\" data-pm-slice=\"1 1 []\">Yes. We prepare the documents, submit through the city’s portal, respond to every plan check comment, resubmit and follow up until the permit is issued. You sign where required; we do the rest.</p> </div>"
+     }
+    }
+   }
+  }
+ }
+}

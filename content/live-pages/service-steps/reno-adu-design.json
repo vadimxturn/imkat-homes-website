@@ -1,0 +1,190 @@
+{
+ "path": "/reno/adu-design/",
+ "like": "/adu-design/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Professional ADU Design and Floor Plans in Reno"
+   },
+   "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">From floor plans to elevations, our in-house team designs smart, code-compliant ADU layouts built for comfort, efficiency and City of Reno approval.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Designed to Reno, Sparks and Washoe County ADU standards"
+      },
+      "2": {
+       "html": "Fast revisions and clear communication"
+      }
+     }
+    }
+   },
+   "photo4": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list8": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "list9": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Design is the foundation of the whole project. Your layout, elevations and planning directly affect construction cost, approval timeline, interior comfort and long-term usability. Get the design phase right and everything after it becomes easier, faster and more predictable.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Your ADU design is not just a drawing. It is the complete visual and functional plan that guides engineering, permitting and construction. We prepare every asset you need to move confidently into the next phase.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Layouts optimized for flow, comfort and Reno's ADU size and setback rules."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Front, side and rear elevations drawn to meet Reno's architectural compatibility standards."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Functional placement of kitchen, bath, bedroom and storage."
+      }
+     }
+    }
+   },
+   "card": {
+    "title": "Site Plan",
+    "description": "Where the ADU sits on your lot, with setbacks, the required on-site parking space and utility routing"
+   },
+   "card2": {
+    "title": "Compatibility Study",
+    "description": "A short comparison of your existing home's materials, trim, fenestration and roof pitch against the proposed ADU, prepared for plan check."
+   }
+  },
+  "reasons": {
+   "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">We handle the technical detail up front, so your ADU moves through approval cleanly and gets built without the surprises most homeowners run into.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "No juggling designers, engineers, or permit offices. IMKAT handles everything in-house."
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Accurate plans and complete submissions mean fewer correction cycles and less time waiting on resubmittals.</p>"
+     }
+    }
+   },
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "title4": {
+    "html": "Built to Reno's ADU Standards"
+   },
+   "text3": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Designed specifically for the City of Reno ordinance: size caps, setbacks, parking, height and architectural compatibility.</p>"
+  },
+  "nextSteps": {
+   "title": {
+    "html": "Everything You Need to Start Your ADU, In One Place"
+   },
+   "title2": {
+    "html": "Everything You Need to Start Your ADU, In One Place"
+   },
+   "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Go deeper into each part of the pre-construction phase. Whether you are starting with a sketch or need full engineering and permit handling, we have a service for every step.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Structural calculations, framing plans, energy code reports, and build-ready engineering documents.</p>",
+      "button": {
+       "href": "/reno/engineering/"
+      }
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">We submit your plans to the City of Reno, manage corrections and handle every communication through to approval.</p>",
+      "button": {
+       "href": "/reno/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value, and that satisfy Reno’s compatibility standards.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value, and that satisfy Reno’s compatibility standards.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-cfe720e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cfe720e\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Our in-house team handles everything from initial floor plans to elevations and the site plan. We create layouts that are functional, comfortable and fully prepared for City of Reno approval, including the architectural compatibility standards the ordinance requires.</p> </div>"
+     },
+     "1": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-d520afa elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d520afa\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Yes. Every ADU we design can be customized to fit your property, your zoning district’s requirements and your goals, whether that’s rental income, multigenerational living or retirement planning. We also offer pre-designed models, which can save time and cost because the layouts are already optimized and faster to move through design and permitting.</p> </div>"
+     },
+     "2": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-f4e104e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f4e104e\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Yes. You always receive detailed floor plans so you understand the layout, room sizes and flow before anything is built. For some projects we also provide 3D renderings of the exterior and interior.</p> </div>"
+     },
+     "3": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-9a0d5c0 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a0d5c0\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Yes. We offer a range of models developed from real homeowner needs, city requirements and years of building experience. Our models include studios, one-bedroom and two-bedroom layouts. Each is designed to maximize space, natural light, storage and long-term livability, and each can be customized to your property.</p> </div>"
+     },
+     "4": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-ec2b86e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ec2b86e\" data-widget_type=\"text-editor.default\"> <ul data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"3 3 []\"> <li>Your lot size and shape. Reno requires at least 5,000 sq. ft.</li> <li>The size of your existing home, since the ADU must stay subordinate to it</li> <li>Your zoning district’s size cap</li> <li>Setbacks, which match the principal structure</li> <li>Where the required on-site parking space goes</li> <li>Your existing home’s materials, detailing and roof pitch</li> <li>Budget, intended use, privacy and access</li> </ul> </div>"
+     },
+     "5": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-a8a4222 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"a8a4222\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"80825017-0539-45e8-83fb-45c1f18148c1\" data-pm-slice=\"1 1 []\">Yes, and in Reno it has to. The ordinance requires a detached ADU to be architecturally compatible with the principal residence: exterior materials that are identical or similar, contemporary interpretations of the home’s trim, windows, dormers, columns, gables and decorative work, and a roof pitch within the range of the existing building’s. Designing to match is not an upgrade we offer; it is how we design every Reno ADU.</p> </div>"
+     }
+    }
+   }
+  }
+ }
+}

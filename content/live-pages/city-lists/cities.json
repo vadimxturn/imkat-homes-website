@@ -1,0 +1,696 @@
+{
+ "path": "/cities/",
+ "root": {
+  "id": "29183",
+  "postType": "elementor_library",
+  "type": "archive",
+  "cls": "elementor elementor-29183 elementor-location-archive"
+ },
+ "order": [
+  "centeredHero",
+  "client/coverage",
+  "client/cityAreas",
+  "reasons",
+  "oneTeam",
+  "estimateBanner"
+ ],
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "<p>statewide since 2017</p>",
+   "title": {
+    "tag": "h1",
+    "html": "ADU Builder Serving Northern California"
+   },
+   "text": "<p>We IMKAT is one of the leading <b>california adu builders</b>, with <b>250+ ADUs built</b> from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof — one team, one contract, one accountable timeline.</p>",
+   "text2": "<p>We design and build high-quality ADUs in <span class=\"city-title\">San Jose</span> with a streamlined, end-to-end process that covers plans, permits, engineering, and construction.</p>",
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "30+ years of combined experience"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "Licensed, bonded, and insured"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "250+ ADUs designed and built"
+     }
+    ]
+   },
+   "button": {
+    "icon": "@icon/01b46b82",
+    "label": "Get a Free Consultation"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "fetchpriority": "high"
+    }
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "text3": "<p>statewide since 2017</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "ADU Builders Across California"
+   },
+   "text4": "<p>We IMKAT is one of the leading <b>california adu builders</b>, with <b>250+ ADUs built</b> from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof — one team, one contract, one accountable timeline.</p>",
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "30+ years of combined experience"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "Licensed, bonded, and insured"
+     },
+     {
+      "icon": "@icon/3b275ae0",
+      "html": "250+ ADUs designed and built"
+     }
+    ]
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732"
+    }
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "client/coverage": {
+   "head": {
+    "id": "imk-cov-title",
+    "eyebrow": "Our offices",
+    "title": "Where We Build ADUs Across California and Nevada",
+    "text": "We design and build ADUs from five local offices: Sacramento, Pleasanton, Walnut Creek, San Jose and Reno. Each one covers the cities around it, so your project is run by a team that knows your city's rules."
+   },
+   "label": "Map of IMKAT Homes offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno, and the cities each one serves",
+   "stats": [
+    {
+     "value": "5",
+     "label": "local offices"
+    },
+    {
+     "value": "90+",
+     "label": "cities served"
+    },
+    {
+     "value": "250+",
+     "label": "ADUs built"
+    }
+   ],
+   "offices": [
+    {
+     "name": "Sacramento",
+     "lat": 38.6455,
+     "lng": -121.515,
+     "addr": "1300 National Dr #120, Sacramento, CA",
+     "url": "/sacramento/",
+     "serves": "Serves Sacramento, Elk Grove, Roseville, Folsom, Davis and up to Yuba City.",
+     "directions": "https://www.google.com/maps/dir/?api=1&destination=1300+National+Dr+#120,+Sacramento,+CA"
+    },
+    {
+     "name": "Pleasanton",
+     "lat": 37.693,
+     "lng": -121.887,
+     "addr": "415 Boulder Ct STE 200, Pleasanton, CA 94566",
+     "url": "/bay-area/",
+     "serves": "Serves Pleasanton, Dublin, Livermore, Fremont and the Tri-Valley.",
+     "directions": "https://www.google.com/maps/dir/?api=1&destination=415+Boulder+Ct+STE+200,+Pleasanton,+CA+94566"
+    },
+    {
+     "name": "Walnut Creek",
+     "lat": 37.9101,
+     "lng": -122.0652,
+     "addr": "Walnut Creek, CA",
+     "url": "/walnut-creek/",
+     "serves": "Serves Walnut Creek, Concord, Lafayette, Danville and the East Bay.",
+     "directions": "https://www.google.com/maps/dir/?api=1&destination=Walnut+Creek,+CA"
+    },
+    {
+     "name": "San Jose",
+     "lat": 37.3382,
+     "lng": -121.8863,
+     "addr": "San Jose, CA",
+     "url": "/san-jose/",
+     "serves": "Serves San Jose, Santa Clara, Cupertino, Palo Alto, Santa Cruz and Gilroy.",
+     "directions": "https://www.google.com/maps/dir/?api=1&destination=San+Jose,+CA"
+    },
+    {
+     "name": "Reno",
+     "lat": 39.5296,
+     "lng": -119.8138,
+     "addr": "Reno, NV",
+     "url": "/reno/",
+     "serves": "Serves Reno, Sparks, Carson City and Northern Nevada.",
+     "directions": "https://www.google.com/maps/dir/?api=1&destination=Reno,+NV"
+    }
+   ]
+  },
+  "client/cityAreas": {
+   "head": {
+    "eyebrow": "Find your city",
+    "title": "Find Your City and Start Building",
+    "text": "Looking for adu builders near you? Click your city to learn more — each page covers local permit timelines, lot rules, and recent projects. If you searched adu builder near me, adu contractors near me, or adu contractor near me, chances are we’re already building nearby."
+   },
+   "suffix": "-cities",
+   "directory": true,
+   "cities": [
+    {
+     "name": "Alameda",
+     "href": "/cities/alameda-adu-builder/"
+    },
+    {
+     "name": "American Canyon",
+     "href": "/cities/american-canyon-adu-builder/"
+    },
+    {
+     "name": "Antelope",
+     "href": "/cities/antelope-adu-builder/"
+    },
+    {
+     "name": "Antioch",
+     "href": "/cities/antioch-adu-builder/"
+    },
+    {
+     "name": "Arden Arcade",
+     "href": "/cities/arden-arcade-adu-builder/"
+    },
+    {
+     "name": "Auburn",
+     "href": "/cities/auburn-adu-builder/"
+    },
+    {
+     "name": "Benicia",
+     "href": "/cities/benicia-adu-builder/"
+    },
+    {
+     "name": "Berkeley",
+     "href": "/cities/berkeley-adu-builder/"
+    },
+    {
+     "name": "Brentwood",
+     "href": "/cities/brentwood-adu-builder/"
+    },
+    {
+     "name": "Campbell",
+     "href": "/cities/campbell-adu-builder/"
+    },
+    {
+     "name": "Capitola",
+     "href": "/cities/capitola-adu-builder/"
+    },
+    {
+     "name": "Carmichael",
+     "href": "/cities/carmichael-adu-builder/"
+    },
+    {
+     "name": "Castro Valley",
+     "href": "/cities/castro-valley-adu-builder/"
+    },
+    {
+     "name": "Citrus Heights",
+     "href": "/cities/citrus-heights-adu-builder/"
+    },
+    {
+     "name": "Concord",
+     "href": "/cities/concord-adu-builder/"
+    },
+    {
+     "name": "Cupertino",
+     "href": "/cities/cupertino-adu-builder/"
+    },
+    {
+     "name": "Daly City",
+     "href": "/cities/daly-city-adu-builder/"
+    },
+    {
+     "name": "Danville",
+     "href": "/cities/danville-adu-builder/"
+    },
+    {
+     "name": "Davis",
+     "href": "/cities/davis-adu-builder/"
+    },
+    {
+     "name": "Dixon",
+     "href": "/cities/dixon-adu-builder/"
+    },
+    {
+     "name": "Dublin",
+     "href": "/cities/dublin-adu-builder/"
+    },
+    {
+     "name": "El Dorado Hills",
+     "href": "/cities/el-dorado-hills-adu-builder/"
+    },
+    {
+     "name": "Elk Grove",
+     "href": "/cities/elk-grove-adu-builder/"
+    },
+    {
+     "name": "Fair Oaks",
+     "href": "/cities/fair-oaks-adu-builder/"
+    },
+    {
+     "name": "Fairfield",
+     "href": "/cities/fairfield-adu-builder/"
+    },
+    {
+     "name": "Folsom",
+     "href": "/cities/folsom-adu-builder/"
+    },
+    {
+     "name": "Fremont",
+     "href": "/cities/fremont/"
+    },
+    {
+     "name": "Galt",
+     "href": "/cities/galt-adu-builder/"
+    },
+    {
+     "name": "Gilroy",
+     "href": "/cities/gilroy-adu-builder/"
+    },
+    {
+     "name": "Gold River",
+     "href": "/cities/gold-river-adu-builder/"
+    },
+    {
+     "name": "Granite Bay",
+     "href": "/cities/granite-bay-adu-builder/"
+    },
+    {
+     "name": "Grass valley",
+     "href": "/cities/grass-valley-adu-builder/"
+    },
+    {
+     "name": "Hayward",
+     "href": "/cities/hayward-adu-builder/"
+    },
+    {
+     "name": "Lafayette",
+     "href": "/cities/lafayette-adu-builder/"
+    },
+    {
+     "name": "Land Park",
+     "href": "/cities/land-park-adu-builder/"
+    },
+    {
+     "name": "Lincoln",
+     "href": "/cities/lincoln-adu-builder/"
+    },
+    {
+     "name": "Livermore",
+     "href": "/cities/livermore-adu-builder/"
+    },
+    {
+     "name": "Lodi",
+     "href": "/cities/lodi-adu-builder/"
+    },
+    {
+     "name": "Loomis",
+     "href": "/cities/loomis-adu-builder/"
+    },
+    {
+     "name": "Los Altos",
+     "href": "/cities/los-altos-adu-builder/"
+    },
+    {
+     "name": "Los Gatos",
+     "href": "/cities/los-gatos-adu-builder/"
+    },
+    {
+     "name": "Manteca",
+     "href": "/cities/manteca-adu-builder/"
+    },
+    {
+     "name": "Martinez",
+     "href": "/cities/martinez-adu-builder/"
+    },
+    {
+     "name": "Marysville",
+     "href": "/cities/marysville-adu-builder/"
+    },
+    {
+     "name": "Mill Valley",
+     "href": "/cities/mill-valley-adu-builder/"
+    },
+    {
+     "name": "Milpitas",
+     "href": "/cities/milpitas-adu-builder/"
+    },
+    {
+     "name": "Morgan Hill",
+     "href": "/cities/morgan-hill-adu-builder/"
+    },
+    {
+     "name": "Mountain View",
+     "href": "/cities/mountain-view-adu-builder/"
+    },
+    {
+     "name": "Napa",
+     "href": "/cities/napa-adu-builder/"
+    },
+    {
+     "name": "Natomas",
+     "href": "/cities/natomas-adu-builder/"
+    },
+    {
+     "name": "North Highlands",
+     "href": "/cities/north-highlands-adu-builder/"
+    },
+    {
+     "name": "Novato",
+     "href": "/cities/novato-adu-builder/"
+    },
+    {
+     "name": "Oakland",
+     "href": "/cities/oakland-adu-builder/"
+    },
+    {
+     "name": "Orangevale",
+     "href": "/cities/orangevale-adu-builder/"
+    },
+    {
+     "name": "Pacifica",
+     "href": "/cities/pacifica-adu-builder/"
+    },
+    {
+     "name": "Palo Alto",
+     "href": "/cities/palo-alto-adu-builder/"
+    },
+    {
+     "name": "Penryn",
+     "href": "/cities/penryn-adu-builder/"
+    },
+    {
+     "name": "Placerville",
+     "href": "/cities/placerville-adu-builder/"
+    },
+    {
+     "name": "Pleasant Hill",
+     "href": "/cities/pleasant-hill-adu-builder/"
+    },
+    {
+     "name": "Pleasanton",
+     "href": "/cities/pleasanton-adu-builder/"
+    },
+    {
+     "name": "Rancho Cordova",
+     "href": "/cities/rancho-cordova-adu-builder/"
+    },
+    {
+     "name": "Redwood City",
+     "href": "/cities/redwood-city-adu-builder/"
+    },
+    {
+     "name": "Richmond",
+     "href": "/cities/richmond-adu-builder/"
+    },
+    {
+     "name": "Rio Linda",
+     "href": "/cities/rio-linda-adu-builder/"
+    },
+    {
+     "name": "Rocklin",
+     "href": "/cities/rocklin/"
+    },
+    {
+     "name": "Roseville",
+     "href": "/cities/roseville-adu-builder/"
+    },
+    {
+     "name": "Sacramento",
+     "href": "/cities/sacramento-adu-builder/"
+    },
+    {
+     "name": "San Francisco",
+     "href": "/cities/san-francisco-adu-builder/"
+    },
+    {
+     "name": "San Jose",
+     "href": "/cities/san-jose-adu-builder/"
+    },
+    {
+     "name": "San Leandro",
+     "href": "/cities/san-leandro-adu-builder/"
+    },
+    {
+     "name": "San Mateo",
+     "href": "/cities/san-mateo-adu-builder/"
+    },
+    {
+     "name": "San Rafael",
+     "href": "/cities/san-rafael-adu-builder/"
+    },
+    {
+     "name": "San Ramon",
+     "href": "/cities/san-ramon-adu-builder/"
+    },
+    {
+     "name": "Santa Clara",
+     "href": "/cities/santa-clara-adu-builder/"
+    },
+    {
+     "name": "Santa Cruz",
+     "href": "/cities/santa-cruz-adu-builder/"
+    },
+    {
+     "name": "Santa Rosa",
+     "href": "/cities/santa-rosa-adu-builder/"
+    },
+    {
+     "name": "Saratoga",
+     "href": "/cities/saratoga/"
+    },
+    {
+     "name": "Scotts Valley",
+     "href": "/cities/scotts-valley-adu-builder/"
+    },
+    {
+     "name": "Sebastopol",
+     "href": "/cities/sebastopol-adu-builder/"
+    },
+    {
+     "name": "Sonoma",
+     "href": "/cities/sonoma-adu-builder/"
+    },
+    {
+     "name": "Stockton",
+     "href": "/cities/stockton-adu-builder/"
+    },
+    {
+     "name": "Sunnyvale",
+     "href": "/cities/sunnyvale-adu-builder/"
+    },
+    {
+     "name": "Tracy",
+     "href": "/cities/tracy-adu-builder/"
+    },
+    {
+     "name": "Vacaville",
+     "href": "/cities/vacaville-adu-builder/"
+    },
+    {
+     "name": "Vallejo",
+     "href": "/cities/vallejo-adu-builder/"
+    },
+    {
+     "name": "Vineyard",
+     "href": "/cities/vineyard-adu-builder/"
+    },
+    {
+     "name": "Walnut Creek",
+     "href": "/cities/walnut-creek-adu-builder/"
+    },
+    {
+     "name": "Watsonville",
+     "href": "/cities/watsonville-adu-builder/"
+    },
+    {
+     "name": "West Sacramento",
+     "href": "/cities/west-sacramento-adu-builder/"
+    },
+    {
+     "name": "Woodland",
+     "href": "/cities/woodland-adu-builder/"
+    },
+    {
+     "name": "Yuba City",
+     "href": "/cities/yuba-city-adu-builder/"
+    }
+   ],
+   "contactHref": "/contact-us/"
+  },
+  "reasons": {
+   "eyebrow": "<p>Why imkat</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Why California Homeowners Build With IMKAT"
+   },
+   "text": "<p>We’re <b>custom adu builders</b> — licensed (CSLB #1094866), rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We’re also <b>affordable adu builders</b>: no vague allowances, no surprise change orders.</p>",
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150633/cities-why-1-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29175"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Licensed &amp; Insured"
+     },
+     "text": "<p>We evaluate your Milpitas lot, utility access, and goals to create a clear project roadmap.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150633/cities-why-2-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29176"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "4.9 on Google"
+     },
+     "text": "<p>100+ verified reviews from California homeowners we’ve built with.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150634/cities-why-3-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29177"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Transparent Pricing"
+     },
+     "text": "<p>Fixed-price contracts. No surprise change orders, no vague allowances.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150634/cities-why-4-1.webp",
+       "alt": "",
+       "width": 209,
+       "height": 220,
+       "className": "attachment-full size-full wp-image-29178"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "$5,000 Off Offer"
+     },
+     "text": "<p>Sign this quarter and take $5,000 off your ADU — applied at contract.</p>"
+    }
+   ]
+  },
+  "oneTeam": {
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-29179",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150635/cities-dual-1-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px"
+      }
+     },
+     "photo2": {
+      "svg": "@icon/e9736252"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Design, Permits &amp; Construction — One Team"
+     },
+     "text": "<p>We’re a single <b>adu construction company</b> handling every stage from concept to keys. No juggling separate designers, engineers, and general contractors — one coordinated team, one point of contact, one accountable timeline.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1.webp",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-image-29181",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1.webp 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/20150637/cities-dual-2-1-768x512.webp 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px"
+      }
+     },
+     "photo2": {
+      "svg": "@icon/a22211ba"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Local Permit &amp; Code Experts"
+     },
+     "text": "<p>City-specific code knowledge, Title-24 energy compliance, and relationships with local plan-check desks mean faster approvals when you search <b>adu construction near me</b>. As experienced <b>adu contractors california</b>-wide, we know each jurisdiction’s quirks.</p>"
+    }
+   ]
+  },
+  "estimateBanner": {
+   "eyebrow": "<p>Free Feasibility Review</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Get Your Free ADU Estimate Today"
+   },
+   "text": "<p>Free, no-obligation quote — usually back to you within 24 hours. As the <b>adu company near me</b> California homeowners trust, we’ll price your project honestly and clearly, before you ever sign a thing.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free Estimate"
+   }
+  }
+ }
+}

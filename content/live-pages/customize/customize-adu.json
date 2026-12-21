@@ -1,0 +1,375 @@
+{
+ "path": "/customize-adu/",
+ "root": {
+  "id": "1345",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-1345"
+ },
+ "order": [
+  "photoHero",
+  "chooseModel",
+  "fourSteps",
+  "reviewsWall",
+  "buildBanner",
+  "faq"
+ ],
+ "ids": {
+  "ac808d6": "e3f708d",
+  "3289684": "71e848f",
+  "f7a6ccd": "58c5f19",
+  "b34f8ee": "6429449",
+  "75b2a66": "368bca1",
+  "8870ea9": "5b66a21",
+  "658d873": "838617d",
+  "48d5ed4": "ed92706",
+  "852ab35": "a38e5f9",
+  "dc9a262": "4e5cd00",
+  "e6ce0b7": "934eacf",
+  "5b6a0ec": "936b9e9",
+  "d45848d": "9b5acd3",
+  "fda14ae": "49a6188"
+ },
+ "sections": {
+  "photoHero": {
+   "eyebrow": "<p>Fast, simple, and builder-ready.</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Customize Your ADU Model With Our Interactive 3D Design Tool"
+   },
+   "text": "<p>Choose a model, customize the design, and preview your ADU before construction begins.</p>",
+   "button": {
+    "href": "/customize-adu/#choose-model",
+    "label": "Start by Choosing a Model"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   },
+   "title3": {
+    "tag": "h2",
+    "html": "Build Your ADU Exactly the Way You Imagine"
+   },
+   "button4": {
+    "label": "Start by Choosing a Model"
+   }
+  },
+  "chooseModel": {
+   "eyebrow": "<p>Start Your ADU Customization</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Choose Your ADU Model"
+   },
+   "text": "<p>Browse our curated ADU floor plans and select the layout that fits your space, lifestyle, and budget. Every model is fully customizable—interiors, exteriors, and layout options are all available inside the ADU Customizer.</p>",
+   "models": {
+    "bathrooms": [
+     {
+      "value": "",
+      "label": "Select Bathroom"
+     },
+     {
+      "value": "1",
+      "label": "1 Bathroom"
+     },
+     {
+      "value": "2",
+      "label": "2 Bathroom"
+     }
+    ],
+    "areas": [
+     {
+      "value": "",
+      "label": "Select Area"
+     },
+     {
+      "value": "1,185",
+      "label": "1,185 sq"
+     },
+     {
+      "value": "1,035",
+      "label": "1,035 sq"
+     },
+     {
+      "value": "1,200",
+      "label": "1,200 sq"
+     },
+     {
+      "value": "328",
+      "label": "328 sq"
+     },
+     {
+      "value": "462",
+      "label": "462 sq"
+     },
+     {
+      "value": "494",
+      "label": "494 sq"
+     },
+     {
+      "value": "600",
+      "label": "600 sq"
+     },
+     {
+      "value": "692",
+      "label": "692 sq"
+     },
+     {
+      "value": "702",
+      "label": "702 sq"
+     },
+     {
+      "value": "730",
+      "label": "730 sq"
+     },
+     {
+      "value": "738",
+      "label": "738 sq"
+     },
+     {
+      "value": "748",
+      "label": "748 sq"
+     },
+     {
+      "value": "780",
+      "label": "780 sq"
+     },
+     {
+      "value": "835",
+      "label": "835 sq"
+     },
+     {
+      "value": "985",
+      "label": "985 sq"
+     }
+    ]
+   }
+  },
+  "fourSteps": {
+   "eyebrow": "<p>How the Customizer Works</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Design Your ADU in Four Simple Steps"
+   },
+   "text": "<p>Our customizer makes it easy to visualize your ADU, compare layout options, and explore finishes—all before you begin the pre-construction process.</p>",
+   "items": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062638/Image-1.jpg",
+       "alt": "Customize ADU",
+       "width": 320,
+       "height": 200,
+       "className": "attachment-full size-full wp-image-1409",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062638/Image-1.jpg 320w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062638/Image-1-300x188.jpg 300w",
+       "sizes": "(max-width: 320px) 100vw, 320px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "photo2": {
+      "svg": "@icon/9bd0a839"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Choose Your Model"
+     },
+     "text": "<p>Browse ADU layouts and select the one that fits your property and budget.</p><p> </p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062633/Image-2.jpg",
+       "alt": "Customize ADU",
+       "width": 320,
+       "height": 200,
+       "className": "attachment-full size-full wp-image-1411",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062633/Image-2.jpg 320w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062633/Image-2-300x188.jpg 300w",
+       "sizes": "(max-width: 320px) 100vw, 320px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "photo2": {
+      "svg": "@icon/9d9d69a7"
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Customize Your Layout"
+     },
+     "text": "<p>Adjust floor plans, add features, and personalize the interior and exterior design.</p>"
+    }
+   ],
+   "items2": [
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062630/Image-3.jpg",
+       "alt": "Customize ADU",
+       "width": 320,
+       "height": 200,
+       "className": "attachment-full size-full wp-image-1412",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062630/Image-3.jpg 320w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062630/Image-3-300x188.jpg 300w",
+       "sizes": "(max-width: 320px) 100vw, 320px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Preview Your ADU"
+     },
+     "text": "<p>See your selections come to life with accurate visuals and material options.</p>"
+    },
+    {
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062627/Image-4.jpg",
+       "alt": "Customize ADU",
+       "width": 320,
+       "height": 200,
+       "className": "attachment-full size-full wp-image-1413",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062627/Image-4.jpg 320w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062627/Image-4-300x188.jpg 300w",
+       "sizes": "(max-width: 320px) 100vw, 320px",
+       "decoding": "async",
+       "loading": "lazy"
+      }
+     },
+     "title": {
+      "tag": "h3",
+      "html": "Request Your Estimate"
+     },
+     "text": "<p>Get a transparent cost breakdown based on your chosen model and customizations.</p>"
+    }
+   ]
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-320dbd8 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"320dbd8\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-cece104 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cece104\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-01c106e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"01c106e\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-83f9c03 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"83f9c03\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-42382e5 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"42382e5\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-dc14cda elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"dc14cda\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-7535f6b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"7535f6b\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-76596ec elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"76596ec\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-4a3a840 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"4a3a840\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

@@ -1,37 +1,74 @@
-// One event's page content (/events/…/ and /reno/events/…/), the same shape for both sites.
+// A single event's page (/events/…/ and /reno/events/…/), the same shape for both sites: the live event layout
+// (Elementor 1175). lib/data/eventPages.ts reads and checks it.
 import type { PagePath, SiteId } from './content';
+import type { ButtonData, HeadingData, Html, ImageData, Photo, ProjectGridData } from './cityPageWidgets';
+import type { Form } from './form';
 
-/** The person who leads the event */
+/** The person who leads the event ("Meet the Experts") */
 export interface EventHost {
   name: string;
   /** "IMKAT CEO" */
   role: string;
-  bio: string;
-  photo: { src: string; alt: string };
+  bio: Html;
+  photo: ImageData;
 }
 
-export interface Event {
+/** What every event page of a site shows around its own content (content/event-layout/shared.json) */
+export interface EventShared {
+  details: {
+    /** On the page but hidden at every screen size, as on live */
+    learnTitle: HeadingData;
+    expertsTitle: HeadingData;
+    rsvpTitle: HeadingData;
+    rsvpNote: HeadingData;
+    icons: { place: Html; time: Html; date: Html };
+    /** The reservation form, without what it sends about the event */
+    form: Omit<Form, 'sends'>;
+  };
+  benefits: {
+    eyebrow: Html;
+    title: HeadingData;
+    text: Html;
+    incomeTitle: HeadingData;
+    incomeText: Html;
+    spaceTitle: HeadingData;
+    spaceText: Html;
+    spacePhoto: ImageData;
+    lifestyleTitle: HeadingData;
+    lifestyleText: Html;
+    processTitle: HeadingData;
+    processText: Html;
+    retirementTitle: HeadingData;
+    retirementText: Html;
+    valueTitle: HeadingData;
+    valueText: Html;
+  };
+  packages: { title: HeadingData; text: Html; button: ButtonData; photo1: ImageData; photo2: ImageData };
+  projects: { eyebrow: Html; title: HeadingData; titlePhone: HeadingData; text: Html; projects: ProjectGridData };
+}
+
+export interface EventPage {
   path: PagePath;
   site: SiteId;
-  /** Classes WordPress put on the page's root (post id) */
-  rootClass: string;
-  title: string;
-  photo: { src: string; alt: string };
-  /** "May 8, 2026", as shown; also decides whether the event is over */
-  date: string;
+  /** WordPress's number of the event, sent with every reservation */
+  postId: number;
+  /** As HTML, like the other texts */
+  title: Html;
+  /** "May 8, 2026" */
+  date: Html;
   /** "11:00 am" */
-  start: string;
-  end: string;
+  startTime: Html;
+  endTime: Html;
   /** Where it is, as shown next to the pin */
-  place: string;
-  /** "About this event": rich text as captured */
-  introHtml: string;
-  /** "What you'll learn": plain text, one item each */
-  learn: string[];
-  /** "Meet your host" (only the seminar has one) */
+  place: Html;
+  /** The address the map shows; no map when empty */
+  mapAddress: string;
+  photo: Photo;
+  introHtml?: Html;
+  /** The second text block ("event_learn") */
+  learnHtml?: Html;
   host?: EventHost;
-  /** Address the map shows; no map when left out */
-  mapAddress?: string;
-  /** What the reservation form sends besides the visitor's details */
-  form: { refererTitle: string; queriedId: string; postTitle: string; eventId: string };
+  /** What the reservation form sends besides the visitor's details (plain text) */
+  sends: { pageTitle: string; title: string };
+  shared: EventShared;
 }

@@ -1,6 +1,7 @@
 // Old URLs that pages still link to (or Google still has) but that have no page on this site.
 // Kept apart from next.config.mjs so adding one never collides with config changes.
 import fs from 'node:fs';
+import { officeSites as offices } from './lib/franchises.mjs';
 
 const both = (from, to, permanent) => [
   { source: from, destination: to, permanent },
@@ -61,20 +62,16 @@ const attachments = [
 ];
 
 // The live WordPress has separate office sites at /sacramento/, /walnut-creek/, /san-jose/ and /bay-area/.
-// Local pages listed in content/local/*.json are served directly; everything else redirects permanently (308) to the
+// Local pages listed in content/franchises/*.json are served directly; everything else redirects permanently (308) to the
 // same page on the main site, so search engines pass its ranking on. Should a local version be built later, add it to
-// content/local/ and the redirect stops for that page.
+// content/franchises/ and the redirect stops for that page.
 // Cities without a page go to the city list for now (307), and start pointing at their own page as soon as
 // one is added to content/wp/pages.json or content/extra/cities.json.
 const pathsIn = (file) => Object.keys(JSON.parse(fs.readFileSync(new URL(file, import.meta.url), 'utf8')));
-const localBuilt = (site) => {
-  const file = new URL(`./content/local/${site}.json`, import.meta.url);
-  if (!fs.existsSync(file)) return [];
-  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-  return Object.keys(data.pages || {})
+const localBuilt = (site) =>
+  Object.keys(offices.find((f) => f.site === site)?.pages || {})
     .map((p) => p.replace(new RegExp(`^/${site}/`), '').replace(/\/$/, ''))
     .filter(Boolean);
-};
 // City, city-list and category addresses have their own rules below. Vercel can apply this catch-all before them
 // (it sent /bay-area/cities/fremont-adu-builder/ to a missing page), so it must never match them.
 const OWN_RULES = '(?:cities|city|category)/';
@@ -102,10 +99,8 @@ const officeSites = [
   { source: `${newOffice}/cities/:city/`, destination: '/cities/', permanent: false },
   { source: `${office}/category/:slug/`, destination: '/blog/', permanent: true },
   { source: `${newOffice}/category/:slug/`, destination: '/blog/', permanent: true },
-  localCatchAll('bay-area'),
-  localCatchAll('sacramento'),
-  localCatchAll('walnut-creek'),
-  localCatchAll('san-jose'),
+  // every office site, also a new franchise (content/franchises/)
+  ...offices.map((f) => localCatchAll(f.site)),
 ];
 
 // Ad landing pages: old versions, and /reno/ copies of pages that only exist on the main site

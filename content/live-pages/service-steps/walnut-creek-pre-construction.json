@@ -1,0 +1,175 @@
+{
+ "path": "/walnut-creek/pre-construction/",
+ "like": "/pre-construction/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "ADU Pre-Construction Services in Walnut Creek: Design, Engineering, and Permits"
+   },
+   "text": "<p>From floor plans to stamped drawings and permit management, we take your ADU from concept to a permit-ready plan set, with clear steps along the way.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Complete architectural and structural plan set"
+      },
+      "1": {
+       "html": "City submission and revisions managed"
+      },
+      "2": {
+       "html": "Familiar with Walnut Creek and East Bay ADU codes"
+      },
+      "3": {
+       "html": "Experienced plan production across California"
+      },
+      "4": {
+       "html": "Experienced plan production across California"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p>Pre-construction is the planning and approval phase of your ADU project. It is the part that often decides whether the build goes smoothly or gets held up for months.<br/><br/>At IMKAT, one team coordinates each step: design, engineering, Title 24, site plans, and permit submission to the City of Walnut Creek. You get a clear plan, an accurate quote, and build-ready documents with far less guesswork.</p>"
+  },
+  "reasons": {
+   "text": "<p>Many ADU delays, surprise costs, and permit problems start before construction even begins. A strong pre-construction phase takes out much of the guesswork and gives you a clear, build-ready plan.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>When design and engineering are solid, your construction quote is more precise, with fewer surprises later.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Plans Prepared for Code"
+      },
+      "text": "<p>Plans are prepared around California ADU law, Title 24, zoning, and structural requirements.</p>"
+     }
+    }
+   },
+   "title3": {
+    "html": "Fewer Re-Designs During Construction"
+   },
+   "text2": "<p>Build-ready plans cut down on backtracking, change orders, and lost weeks.</p>",
+   "title4": {
+    "html": "A Clearer Project Timeline"
+   },
+   "text3": "<p>A clean pre-construction package moves your ADU from “idea” to “ready to build” with fewer roadblocks.</p>",
+   "title7": {
+    "html": "Reduce Permit Delays"
+   },
+   "text6": "<p>Complete, accurate plans help Walnut Creek reviewers move through your application with fewer questions.</p>"
+  },
+  "processSlider": {
+   "title": {
+    "html": "A Clear, Structured Process From First Call to Permit-Ready Plans<br/>"
+   },
+   "title2": {
+    "html": "A Clear, Structured Process From First Call to Permit-Ready Plans"
+   },
+   "text": "We guide your ADU’s design, engineering, and permitting through a simple workflow, so you always know what is happening and what comes next.<br/>"
+  },
+  "cardsAndPhoto": {
+   "text": "<p>Your ADU needs a complete set of plans, reports, and documents before building can start. We prepare them as one package so your project moves from planning to permit review without gaps.</p>",
+   "title3": {
+    "html": "Your pre-construction phase begins with accurate design, engineering, and permits, all coordinated by one team."
+   }
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Designed to Make Your ADU Project Smoother and Less Stressfull"
+   },
+   "text": "<p>Before construction begins, strong pre-construction work protects your time, budget, and peace of mind. IMKAT takes care of the details up front so you are less likely to face redesigns, delays, or unexpected fees later.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> One team coordinates it all, so you are not juggling architects, engineers, and permit offices.</span>"
+      },
+      "1": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Complete, code-aware plan sets help reduce back-and-forth with the city.</span>"
+      },
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Plans are prepared around Walnut Creek and California ADU laws.</span>"
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Pricing based on accurate plans, not guesses</span>"
+      },
+      "4": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fewer surprises during construction because issues are worked out before building starts.</span>"
+      }
+     }
+    }
+   }
+  },
+  "nextSteps": {
+   "text": "<p>Each part of pre-construction has its own role. Explore our design, engineering, and permitting services to see how we prepare your ADU for review and construction.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "button": {
+       "href": "/walnut-creek/adu-design/"
+      }
+     },
+     "1": {
+      "button": {
+       "href": "/walnut-creek/engineering/"
+      }
+     },
+     "2": {
+      "text": "<p>We submit your ADU plans to the city, respond to corrections, and stay in contact with the city through to approval.</p>",
+      "button": {
+       "href": "/walnut-creek/permits/"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About ADUs in Walnut Creek",
+    "text": "Everything you need to know about building, pricing and designing an ADU in Walnut Creek."
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "Can I build an ADU in Walnut Creek?",
+      "answerHtml": "<p>Yes. California law requires Walnut Creek to approve a qualifying ADU by right, and the city allows ADUs on any lot with an existing or proposed home. There is no minimum lot size.</p>"
+     },
+     "1": {
+      "question": "How many ADUs can I build on my lot?",
+      "answerHtml": "<p>On a single-family lot, one ADU plus one Junior ADU inside the home. In some cases a new detached ADU and a garage or space conversion are both allowed, when one of them is 800 sq. ft. or smaller. We confirm what your lot qualifies for on the first call.</p>"
+     },
+     "2": {
+      "question": "How large can my ADU be?",
+      "answerHtml": "<p>Up to 1,000 sq. ft. for two or more bedrooms. Studios and one-bedrooms are capped at 850 sq. ft. on lots under 15,000 sq. ft., rising to 950 sq. ft. on lots of 20,000 sq. ft. or more. An attached ADU over 800 sq. ft. may not exceed 50% of the main home. A Junior ADU can be up to 500 sq. ft.</p>"
+     },
+     "3": {
+      "question": "How tall can it be, and how close to the property line?",
+      "answerHtml": "<p>Detached ADUs are generally limited to 16 ft., or 18 ft. near a major transit stop. Attached ADUs can reach 25 ft. and two stories. Side and rear setbacks are 4 ft.</p>"
+     },
+     "4": {
+      "question": "Do I need to add parking?",
+      "answerHtml": "<p>Usually not. Walnut Creek does not require parking within half a mile of public transit, and does not require you to replace parking lost to a garage conversion.</p>"
+     },
+     "5": {
+      "question": "How long does the permit take?",
+      "answerHtml": "<p>The city must act on a complete application within 60 days. In practice, most Walnut Creek projects take about three to four months from application to permit, depending on design revisions.</p>"
+     },
+     "6": {
+      "question": "What fees will I pay?",
+      "answerHtml": "<p>An ADU of 750 sq. ft. or less pays no impact fees under state law; larger ADUs pay fees proportional to the main home. You will still pay building permit and plan check fees, plus any utility connection charges. We include these in your estimate.</p>"
+     },
+     "7": {
+      "question": "Do I have to live on the property?",
+      "answerHtml": "<p>Not for an ADU. Owner-occupancy can only be required for a Junior ADU.</p>"
+     },
+     "8": {
+      "question": "Can I rent out my ADU?",
+      "answerHtml": "<p>Yes. ADUs can be rented long-term. Short-term rentals are restricted, so confirm current city rules before planning around nightly stays.</p>"
+     }
+    }
+   }
+  }
+ }
+}

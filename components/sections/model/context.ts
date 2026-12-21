@@ -1,8 +1,7 @@
 import type { Model } from '@/types/model';
 import type { SiteSettings } from '@/types/site';
-import type { ModelShared } from '@/lib/data/modelFragments';
 
-/** Main site: what lib/buyerPages.js works out for the plan (cost, closest plans, questions, related cards) */
+/** The client's design (main site): what lib/buyerPages.js works out for the plan (cost, closest plans, questions, related cards) */
 export interface ModelExtras {
   name: string;
   duplex: boolean;
@@ -19,7 +18,7 @@ export interface ModelExtras {
 export interface ModelContext {
   model: Model;
   site: SiteSettings;
-  shared: ModelShared;
+  /** Only on the client's pages (content/client-design.json) */
   extras: ModelExtras | null;
   /** Fills the {tokens} of template text */
   t: (text: string) => string;

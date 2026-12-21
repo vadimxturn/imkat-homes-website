@@ -1,0 +1,222 @@
+{
+ "path": "/san-jose/engineering/",
+ "like": "/engineering/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>San Jose ADU Engineering Services</p>",
+   "title": {
+    "html": "Complete ADU Engineering Plans for San Jose Permits and Construction"
+   },
+   "text": "<p>Our licensed engineers prepare detailed structural calculations and Title 24 energy plans so your San Jose ADU is safe, efficient, and ready for city permit review.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "In-house structural engineering team"
+      },
+      "1": {
+       "html": "Code-compliant structural &amp; energy plan sets"
+      },
+      "2": {
+       "html": "Direct handoff to San Jose permitting"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "title": {
+    "html": "Why Precise ADU Engineering Matters in San Jose"
+   },
+   "text": "<p>Every safe, durable, and city-approved ADU starts with sound engineering. This phase protects your construction budget, prevents field delays, and moves your plans cleanly through San Jose plan check.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Bay Area fault zones require strict seismic bracing and load support, and proper engineering ensures your ADU meets every structural standard.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "San Jose Code-Compliant Plans"
+      },
+      "text": "<p>Engineered plans match City of San Jose, Santa Clara County, and California ADU regulations, reducing the risk of plan-check rejections and costly redesigns.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Faster Permit Approvals"
+      },
+      "text": "<p>Municipal reviewers approve complete, stamped engineering packages faster because every calculation aligns with state and local building codes from day one.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Prevents Field Construction Issues"
+      },
+      "text": "<p>Detailed structural engineering removes guesswork for crews on site, avoiding mid-build delays, framing conflicts, and surprise costs once construction starts.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "<p>We deliver a complete structural and energy engineering package prepared for permits, construction, and long-term safety. No third-party outsourcing. No bottlenecks.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Beam sizing, gravity loads, lateral bracing, and seismic safety details that give your ADU a rock-solid structural frame."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Precise wind, seismic, roof, and floor load calculations required for foundation sizing, Title 24 coordination, and city approval."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Complete structural sheets for concrete slabs, footings, wall framing layouts, and roof assemblies tailored to South Bay soil conditions."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Hold-down schedules, shear wall nailing patterns, and connection details designed for Santa Clara County seismic requirements."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "State-mandated Climate Zone 4 energy compliance calculations covering insulation, windows, HVAC, and solar readiness."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "A complete set of engineer-stamped construction documents formatted for immediate submittal to your local building department."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your ADU starts with accurate, engineer-stamped plans built for faster city sign-off and managed by one in-house team."
+   }
+  },
+  "reasons": {
+   "title": {
+    "html": "Smart Engineering That<br/>Saves You Time, Money, and Stress"
+   },
+   "title2": {
+    "html": "Smart Engineering That Saves You Time, Money, and Stress"
+   },
+   "text": "<p>Engineering goes far beyond math. It determines how quickly your ADU clears city review, how efficiently materials are used on site, and how safely your structure stands for decades. With IMKAT, our engineers and builders coordinate in-house to prevent delays and keep your build on schedule.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Faster Permit Sign-Off"
+      },
+      "text": "<p>Complete structural calculations mean fewer city review comments, quicker permit issuance, and a smoother path through plan check.</p>"
+     },
+     "1": {
+      "text": "<p>Value-engineered foundations and framing avoid overbuilding with unnecessary materials and prevent expensive change orders during construction.</p>"
+     }
+    }
+   },
+   "text2": "<p>Your unit is engineered for decades of performance with solid foundations, tight thermal envelopes, and durable structural framing.</p>",
+   "title4": {
+    "html": "Code-Compliant &amp; Seismic Safe"
+   },
+   "text3": "<p>Every structural sheet meets current California Residential Code requirements, Bay Area seismic rules, and state energy standards.</p>",
+   "text4": "<p>We tailor foundation and structural plans to your specific site, soil conditions, property setbacks, utility trenches, and floor plan.</p>",
+   "text5": "<p>Architecture and structural engineering are coordinated in-house, so framing layouts and mechanical runs never clash during construction.</p>"
+  },
+  "nextSteps": {
+   "title": {
+    "html": "Connected Design, Engineering, and Permitting Under One Roof"
+   },
+   "title2": {
+    "html": "Connected Design, Engineering, and Permitting Under One Roof"
+   },
+   "text": "<p>Structural engineering works best when paired with architecture and permit management. Continue your project with one IMKAT team that manages every phase from initial design to city permits.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Custom floor plans, interior layouts, exterior elevations, and 3D renderings tailored to your backyard and local zoning rules.</p>",
+      "button": {
+       "href": "/san-jose/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p>We submit your stamped ADU package to San Jose or Santa Clara County, handle plan-check corrections, and manage city reviews until permit issuance.</p>",
+      "button": {
+       "href": "/san-jose/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Get Engineer-Stamped ADU Plans Ready for San Jose Approval"
+   },
+   "text": "<p>Avoid plan-check delays, structural revisions, and rejected submittals. Let our in-house engineering team prepare a complete, permit-ready plan set built around your property.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site property assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible ADU financing options available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Get Engineer-Stamped ADU Plans Ready for San Jose Approval"
+   },
+   "text2": "<p>Avoid plan-check delays, structural revisions, and rejected submittals. Let our in-house engineering team prepare a complete, permit-ready plan set built around your property.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site property assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible ADU financing options available"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>ADU engineering covers the technical calculations and structural drawings needed to permit and build your unit safely. A complete package includes foundation plans, wall and roof framing details, seismic shear wall schedules, vertical and lateral load calculations, and California Title 24 energy compliance reports.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Every California city and county requires stamped structural engineering and Title 24 energy reports before issuing a building permit. In San Jose and Santa Clara County, engineering verifies that your foundation, framing, and lateral bracing can safely handle regional seismic forces, wind loads, and local soil conditions.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes. IMKAT handles architectural design, structural engineering, Title 24 energy calculations, and permit submittals in-house. Keeping design and engineering under one roof eliminates communication gaps between outside consultants, reduces city plan-check corrections, and ensures your structural plans match what our crews build on site.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Yes. When you build with IMKAT, structural engineering and Title 24 energy compliance are included in our pre-construction scope. We also offer standalone design, engineering, and permitting packages if you want a complete, city-approved plan set before starting construction.</p>"
+     }
+    }
+   }
+  }
+ }
+}

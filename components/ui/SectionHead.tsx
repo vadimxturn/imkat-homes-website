@@ -5,7 +5,7 @@ interface SectionHeadProps {
   eyebrow: string;
   title: string;
   /** id of the title, named by the section's aria-labelledby */
-  id: string;
+  id?: string | undefined;
   text?: string;
   /** "center" for a centred head, "row" for a head with a link on the right */
   layout?: 'center' | 'row';

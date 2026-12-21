@@ -4,6 +4,11 @@ import * as migration_20261217_110634_add_content_types from './20261217_110634_
 import * as migration_20261218_055741_add_city_layouts from './20261218_055741_add_city_layouts';
 import * as migration_20261218_060958_add_seo_role from './20261218_060958_add_seo_role';
 import * as migration_20261218_072249_add_seo_pages from './20261218_072249_add_seo_pages';
+import * as migration_20261219_062106_project_pages from './20261219_062106_project_pages';
+import * as migration_20261221_060445_client_city_pages from './20261221_060445_client_city_pages';
+import * as migration_20261221_100947_roles_sites from './20261221_100947_roles_sites';
+import * as migration_20261221_102410_sites_as_text from './20261221_102410_sites_as_text';
+import * as migration_20261221_102551_franchises from './20261221_102551_franchises';
 
 export const migrations = [
   {
@@ -34,6 +39,31 @@ export const migrations = [
   {
     up: migration_20261218_072249_add_seo_pages.up,
     down: migration_20261218_072249_add_seo_pages.down,
-    name: '20261218_072249_add_seo_pages'
+    name: '20261218_072249_add_seo_pages',
+  },
+  {
+    up: migration_20261219_062106_project_pages.up,
+    down: migration_20261219_062106_project_pages.down,
+    name: '20261219_062106_project_pages',
+  },
+  {
+    up: migration_20261221_060445_client_city_pages.up,
+    down: migration_20261221_060445_client_city_pages.down,
+    name: '20261221_060445_client_city_pages',
+  },
+  {
+    up: migration_20261221_100947_roles_sites.up,
+    down: migration_20261221_100947_roles_sites.down,
+    name: '20261221_100947_roles_sites',
+  },
+  {
+    up: migration_20261221_102410_sites_as_text.up,
+    down: migration_20261221_102410_sites_as_text.down,
+    name: '20261221_102410_sites_as_text',
+  },
+  {
+    up: migration_20261221_102551_franchises.up,
+    down: migration_20261221_102551_franchises.down,
+    name: '20261221_102551_franchises'
   },
 ];

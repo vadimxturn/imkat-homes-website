@@ -32,9 +32,10 @@ CITY = re.compile(r'^/(reno/)?cities/([^/]+/)?$')
 
 def main():
     copies = json.loads((ROOT / 'content/wp/recaptured.json').read_text())
+    client = json.loads((ROOT / 'content/client-design.json').read_text())['pages']  # his own design: keep their stored data
     pages = {}
     for path, rec in sorted(copies.items()):
-        if not CITY.match(path):
+        if not CITY.match(path) or path in client:
             continue
         page = read_page(ROOT / rec['file'])
         spec = FIELDS.get(page['layout'])

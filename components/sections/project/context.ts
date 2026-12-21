@@ -1,8 +1,7 @@
 import type { Project } from '@/types/project';
 import type { SiteSettings } from '@/types/site';
-import type { ProjectShared } from '@/lib/data/projectFragments';
 
-/** Main site: what lib/buyerPages.js works out for the project (cost, closest plan, related homes, questions) */
+/** The client's design (main site): what lib/buyerPages.js works out for the project (cost, closest plan, related homes, questions) */
 export interface ProjectExtras {
   facts: { label: string; html: string }[];
   plan: { href: string; name: string; size: number; photo: string } | null;
@@ -15,7 +14,7 @@ export interface ProjectExtras {
 export interface ProjectContext {
   project: Project;
   site: SiteSettings;
-  shared: ProjectShared;
+  /** Only on the client's main-site pages (content/client-design.json) */
   extras: ProjectExtras | null;
   /** Fills the {tokens} of template text; `more` adds tokens for one text */
   t: (text: string, more?: Record<string, string>) => string;

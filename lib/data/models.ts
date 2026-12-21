@@ -4,9 +4,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
-import { attr, byDataId, decode, inner, plain } from '@/lib/html/elements';
+import { attr, byDataId, byOpening, decode, inner, plain } from '@/lib/html/elements';
 import { pagePath } from '@/lib/data/validate';
-import { fixProjectCopy } from '@/lib/buyerPages';
+import { fixProjectCopy } from '@/lib/text/projectCopy';
+import { heroPhotoOf } from '@/lib/data/heroPhoto';
 import { fixCopy, localLinks } from '@/lib/seo';
 import { pathSet } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
@@ -21,6 +22,7 @@ import recaptured from '@/content/wp/recaptured.json';
 
 // Elementor ids of the model layout (WordPress template 2347). The hero is drawn twice: wide screens and phones.
 const PART = {
+  hero: '254ff5d',
   category: { wide: '32cee82', phone: 'e89c0a5' },
   name: { wide: '46c47fe', phone: '71e980c' },
   facts: { wide: '5cf5a83', phone: 'f0f8f8d' },
@@ -40,10 +42,12 @@ const items = (html: string | undefined) => [...(html ?? '').matchAll(/<span cla
 
 function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { sourceId: string }) | undefined {
   const raw = read(page.id);
-  const rootClass = attr(raw.match(/^\s*<div\b[^>]*>/)?.[0] ?? '', 'class');
+  const rootClass = attr(raw.match(/<div\b[^>]*>/)?.[0] ?? '', 'class');
   if (!rootClass?.includes(LAYOUT)) return undefined;
   // the copy fixes and local links every captured model page gets (lib/content.js, lib/render/polish.ts)
-  const html: string = localLinks(fixCopy(site === 'reno' ? renoCopy(raw) : fixProjectCopy(raw)), pathSet());
+  // a page copied again from live keeps live's text as it is
+  const live = p in recaptured;
+  const html: string = localLinks(fixCopy(site === 'reno' ? renoCopy(raw) : live ? raw : fixProjectCopy(raw)), pathSet());
   const fail = (what: string): never => {
     throw new Error(`lib/data/models.ts: content/wp/html/${page.id}.html has the model layout but ${what}`);
   };
@@ -53,9 +57,9 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { s
     if (read(byDataId(html, part.phone)) !== wide) fail(`the phone hero's ${what} differs from the wide one`);
     return wide!;
   };
-  const link = (w: string | undefined) => w?.match(/<a class="elementor-post-info__terms-list-item" href="([^"]+)">([\s\S]*?)<\/a>/);
-  const categoryHref = both(PART.category, (w) => link(w)?.[1], 'category link');
-  const categoryLabel = both(PART.category, (w) => (link(w) ? plain(link(w)![2]!) : undefined), 'category');
+  const link = (w: string | undefined) => w && byOpening(w, /<a\b[^>]*class="elementor-post-info__terms-list-item"/);
+  const categoryHref = both(PART.category, (w) => attr(link(w) ?? '', 'href'), 'category link');
+  const categoryLabel = both(PART.category, (w) => (link(w) ? plain(link(w)!) : undefined), 'category');
   const name = both(PART.name, (w) => (w ? plain(inner(w)) : undefined), 'name');
   const heroFacts = both(PART.facts, (w) => items(w).join('|') || undefined, 'size and rooms').split('|');
   const features = items(byDataId(html, PART.features));
@@ -67,12 +71,12 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { s
   const styles = byDataId(html, PART.styles);
   const related = byDataId(html, PART.related);
   if (!floorPlan || intro === undefined || !styles || !related) fail('no floor plan, overview text, styles or related plans');
-  const tabs = [...styles!.matchAll(/<button class="style-tab[^"]*" data-slide="\d+">([\s\S]*?)<\/button>/g)].map((m) => plain(m[1]!));
+  const tabs = [...styles!.matchAll(/<button\b[^>]*class="style-tab[^>]*>([\s\S]*?)<\/button>/g)].map((m) => plain(m[1]!));
   const slides = (styles!.match(/<img\b[^>]*>/g) ?? []).map((tag) => ({ name: plain(attr(tag, 'alt') ?? ''), src: decode(attr(tag, 'src') ?? '') }));
   if (slides.some((slide) => !slide.src)) fail('a style photo without an address');
   const active = plain(styles!.match(/<div class="active-style-name">([\s\S]*?)<\/div>/)?.[1] ?? '');
   if (!tabs.length || tabs.join('|') !== slides.map((s) => s.name).join('|') || active !== tabs[0]) fail('style tabs that do not match their photos');
-  const styles_ = fixStyles(p, slides, fail);
+  const styles_ = live ? slides : fixStyles(p, slides, fail);
   const [area, bedrooms, bathrooms, closets] = features as [string, string, string, string];
   const planTag = inner(floorPlan!).trim();
   const mediaId = Number(attr(planTag, 'class')?.match(/\bwp-image-(\d+)\b/)?.[1]);
@@ -87,7 +91,9 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { s
     sourceId: page.id,
     path: p,
     site,
-    rootClass,
+    live,
+    heroPhoto: heroPhotoOf(raw, PART.hero),
+    rootClass: rootClass!,
     name,
     category: { label: categoryLabel, href: decode(categoryHref) },
     facts: { area, bedrooms, bathrooms, closets },
@@ -125,8 +131,7 @@ function models() {
   ];
   for (const [pages, site] of captured) {
     for (const [p, page] of Object.entries(pages)) {
-      // a model page copied again from live (content/wp/recaptured.json) is drawn from that copy, not the template
-      if (!IS_MODEL.test(p) || p in recaptured) continue;
+      if (!IS_MODEL.test(p)) continue;
       const model = fromCaptured(pagePath(p, `content/wp/pages ${p}`), page, site);
       if (model) cache.set(model.path, model);
     }

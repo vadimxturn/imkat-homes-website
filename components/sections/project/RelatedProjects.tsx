@@ -1,4 +1,5 @@
-// "Explore more completed ADU projects": three cards, as a row (computers) and a grid (phones)
+// "Explore more completed ADU projects": the three projects live chose, or on the client's pages the matching homes
+// (lib/buyerPages.js), as a row (computers) and a grid (phones)
 import { tagProps } from '@/lib/render/outer';
 import { Container, Heading, Widget } from '@/components/elementor/Elementor';
 import CapturedHtml from '@/components/ui/CapturedHtml';
@@ -40,7 +41,7 @@ export default function RelatedProjects({ section, ctx }: ProjectSectionProps<Re
           </div>
         </Widget>
       ) : (
-        // Reno pages, and a project the card list does not have: the projects WordPress chose
+        // pages not of the client's design, and a project the card list does not have: the projects live chose
         <Widget id="45c9319" type="shortcode" extra={['elementor-widget__width-inherit']} html={ctx.polish(relatedCardsInner(ctx.project.related, section.cardLabels))} />
       )}
     </Container>

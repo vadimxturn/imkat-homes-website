@@ -41,11 +41,17 @@ export type ProjectFact = (typeof PROJECT_FACTS)[number];
 export interface Project {
   path: PagePath;
   site: SiteId;
+  /** Copied again from live (content/wp/recaptured.json): drawn in the live layout to the last block */
+  live: boolean;
+  /** The photo behind the top of the page; the older copies have it in their page styles */
+  heroPhoto?: string;
   /** Classes WordPress put on the page's root (post id, project types) */
   rootClass: string;
   title: string;
   /** "VIEW ALL 12 PHOTOS" */
   photoCount: number;
+  /** The large photo on computers, when the CMS changed it; otherwise it is in the page's styles */
+  mainPhoto?: string;
   /** The photo grid at the top on computers (four photos), and the slider that replaces it on phones */
   cover: Gallery;
   slider: { slides: SizedPhoto[]; thumbs: SizedPhoto[] };
@@ -67,6 +73,4 @@ export interface Project {
   /** The three related projects WordPress chose (Reno pages, and main projects the card list lacks; the main site
    *  otherwise chooses them itself) */
   related: RelatedCard[];
-  /** Reno pages: the reviews block as captured */
-  reviewsHtml?: string;
 }

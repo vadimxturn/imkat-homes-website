@@ -11,8 +11,10 @@ section headings (h2/h3, in order) of every page with the live page and fails wh
 
 qa/live-sections-known.json lists the pages that differ from live today (the redesigns of December 10-14, to be undone
 by the F tasks in HANDOFF.md). `compare` fails if a page outside that list differs, or a listed page differs more.
+Not compared: the pages in content/client-design.json (the client's own designs, CLAUDE.md).
 Ignored: the live mega menu, the footer, project/model card names (their order comes from the CMS), "200"/"250",
-the Google rating 4.8/4.9 (one rating site-wide from content/reviews.json, lib/seo.js oneRating; live mixes both).
+the Google rating 4.8/4.9 (one rating site-wide from content/reviews.json, lib/seo.js oneRating; live mixes both),
+a live h2 that our page has as its h1 (same text and look; the h1 is kept for SEO, qa/seo-baseline.json).
 """
 import concurrent.futures as cf, html, json, re, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -21,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LIVE = 'https://imkatconstruction.com'
 SNAP = ROOT / 'qa/live-sections.json'
 KNOWN = ROOT / 'qa/live-sections-known.json'
+CLIENT = ROOT / 'content/client-design.json'  # the client's own designs: rule 0 does not apply (CLAUDE.md)
 UA = {'User-Agent': 'Mozilla/5.0 (Macintosh) imkat-live-check'}
 FOOTER = {'Company', 'ADU Services', 'Connect With Us', 'Models', 'Resources', 'Legal Pages',
           'Download Your ADU Design Brochure', 'See What We’re Building on Instagram'}
@@ -48,6 +51,10 @@ def headings(page):
         if x and x not in FOOTER and x not in out:
             out.append(x)
     return out
+
+
+def h1s(page):
+    return [norm(x) for x in re.findall(r'<h1[^>]*>(.*?)</h1>', page, flags=re.S)]
 
 
 def key(x):  # spacing, case and punctuation are not a design change; nor is the Google rating (4.8/4.9)
@@ -83,13 +90,16 @@ def snapshot():
 def diff(base):
     snap = json.loads(SNAP.read_text())
     ign = set(snap['ignored'])
-    todo = {p: h for p, h in snap['pages'].items() if h is not None}
+    mine = set(json.loads(CLIENT.read_text())['pages']) if CLIENT.exists() else set()
+    todo = {p: h for p, h in snap['pages'].items() if h is not None and p not in mine}
+    print(f'{len(mine)} pages in {CLIENT.relative_to(ROOT)} are the client\'s design and are not compared with live')
 
     def one(item):
         p, live = item
         _, body = fetch(base.rstrip('/') + urllib.parse.quote(p, safe='/%'))
         ours = [x for x in headings(body) if x not in ign]
         lk, ok = {key(x) for x in live}, {key(x) for x in ours}
+        ok |= {key(x) for x in h1s(body)}  # the same heading made the page's h1 (SEO, qa/seo-baseline.json) is no change
         gone = [x for x in live if key(x) not in ok and not card(x)]
         new = [x for x in ours if key(x) not in lk and not card(x)]
         return p, {'removed': gone, 'added': new}
@@ -109,7 +119,7 @@ def main():
     known = json.loads(KNOWN.read_text()) if KNOWN.exists() else {}
     bad = []
     for p, x in sorted(d.items()):
-        k = known.get(p, {'removed': [], 'added': []})
+        k = {'removed': [], 'added': [], **known.get(p, {})}  # an entry may hold only a note
         more = [('removed', s) for s in x['removed'] if s not in k['removed']] + \
                [('added', s) for s in x['added'] if s not in k['added']]
         if more:

@@ -1,25 +1,41 @@
-import type { CollectionConfig } from 'payload';
-import { isAdmin, ROLES } from '../access/roles';
+import { APIError, type CollectionConfig } from 'payload';
+import { isSuper, ROLES, superOnly } from '../access/roles';
+import { notSuper } from '../admin/plain';
+
+const onlySuper = ({ req }: { req: Parameters<typeof isSuper>[0] }) => isSuper(req);
+const supers = async (req: Parameters<typeof isSuper>[0]) =>
+  (await req.payload.count({ collection: 'users', where: { role: { equals: 'super_admin' } }, req, overrideAccess: true })).totalDocs;
 
 export const Users: CollectionConfig = {
   slug: 'users',
-  admin: { useAsTitle: 'email', group: 'Settings', defaultColumns: ['email', 'name', 'role'] },
+  admin: { useAsTitle: 'email', group: 'Settings', defaultColumns: ['email', 'name', 'role', 'sites'], hidden: notSuper },
   auth: true,
   access: {
-    // the first user (created on the first visit to /admin) is made an admin by the hook below
-    create: ({ req }) => !req.user || isAdmin({ req } as never),
-    read: ({ req }) => (isAdmin({ req } as never) ? true : { id: { equals: req.user?.id } }),
-    update: ({ req }) => (isAdmin({ req } as never) ? true : { id: { equals: req.user?.id } }),
-    delete: isAdmin,
+    // only a super admin adds users; the very first user (the first visit to /admin) is the one exception
+    create: async ({ req }) => isSuper(req) || (!req.user && (await req.payload.count({ collection: 'users', req, overrideAccess: true })).totalDocs === 0),
+    read: ({ req }) => (isSuper(req) ? true : { id: { equals: req.user?.id } }),
+    update: ({ req }) => (isSuper(req) ? true : { id: { equals: req.user?.id } }),
+    delete: superOnly,
   },
   hooks: {
     beforeChange: [
-      async ({ data, operation, req }) => {
-        if (operation === 'create') {
-          const { totalDocs } = await req.payload.count({ collection: 'users', req });
-          if (totalDocs === 0) data.role = 'admin';
+      async ({ data, operation, originalDoc, req }) => {
+        // the very first user (the first visit to /admin) is the super admin; scripts that add users set the role
+        if (operation === 'create' && !req.user && (await req.payload.count({ collection: 'users', req, overrideAccess: true })).totalDocs === 0) {
+          data.role = 'super_admin';
+          data.sites = [];
+        }
+        // the CMS always keeps one super admin
+        if (operation === 'update' && originalDoc?.role === 'super_admin' && data.role && data.role !== 'super_admin' && (await supers(req)) <= 1) {
+          throw new APIError('This is the only super admin. Make another user super admin first.', 400, null, true);
         }
         return data;
+      },
+    ],
+    beforeDelete: [
+      async ({ id, req }) => {
+        const user = await req.payload.findByID({ collection: 'users', id, req, overrideAccess: true });
+        if (user.role === 'super_admin' && (await supers(req)) <= 1) throw new APIError('This is the only super admin; it cannot be deleted.', 400, null, true);
       },
     ],
   },
@@ -29,9 +45,21 @@ export const Users: CollectionConfig = {
       name: 'role',
       type: 'select',
       required: true,
-      defaultValue: 'author',
+      defaultValue: 'franchise_admin',
       options: ROLES,
-      access: { update: ({ req }) => (req.user as { role?: string } | null)?.role === 'admin' },
+      access: { create: onlySuper, update: onlySuper },
+    },
+    {
+      name: 'sites',
+      label: 'Franchises',
+      type: 'relationship',
+      relationTo: 'franchises',
+      hasMany: true,
+      access: { create: onlySuper, update: onlySuper },
+      admin: {
+        description: 'The franchises this user works on. A super admin works on all of them and on the main site.',
+        condition: (data) => data?.role !== 'super_admin',
+      },
     },
   ],
 };

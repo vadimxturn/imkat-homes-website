@@ -1,7 +1,7 @@
 # Local sites: what is built
 
 Four office sites, 84 pages: `/walnut-creek/` (24), `/san-jose/` (26), `/sacramento/` (5) and `/bay-area/` (29).
-Each page is the main site's current page with the local wording from the live office site. Data: `content/local/<site>.json`. Code: `lib/localSites.js`.
+Each page is the main site's current page with the local wording from the live office site. Data: `content/franchises/<site>.json`. Code: `lib/localSites.js`.
 
 ## How the text is matched
 

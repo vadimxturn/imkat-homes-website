@@ -1,0 +1,291 @@
+{
+ "path": "/san-jose/adu-retirement/",
+ "like": "/adu-retirement/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Living Designed for Aging in Place",
+    "text": "Backyard ADUs make it simple to keep loved ones close in San Jose, with step-free privacy, comfort, and independence built into every layout."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/san-jose/adu-models/"
+     }
+    }
+   },
+   "checks": [
+    "Stay close to family, live independently",
+    "Engineered for comfort, safety, and accessibility",
+    "Built by IMKAT Homes, San Jose ADU experts",
+    "Supported by Right at Home for in-home care"
+   ]
+  },
+  "client/photoGrid": {
+   "head": {
+    "text": "Your own front door, your own full kitchen, and your daily routine, just steps from the family who matters."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "Keep aging parents or family nearby in San Jose while preserving everyone’s space and privacy."
+     },
+     "1": {
+      "text": "Build a permanent housing asset that increases home equity and future rental opportunities."
+     },
+     "2": {
+      "text": "Lower upkeep, lower monthly living costs, and zero assisted-living facility fees."
+     }
+    }
+   }
+  },
+  "client/split": {
+   "head": {
+    "text": "IMKAT builds single-story San Jose ADUs that make retirement living simpler. Step-free layouts, wide mobility access, and Title 24 energy efficiency support independent living without giving up comfort or style."
+   },
+   "cta": {
+    "href": "/san-jose/adu-models/"
+   },
+   "benefits": {
+    "$items": {
+     "0": {
+      "text": "No stairs and flush thresholds for easy daily movement."
+     },
+     "1": {
+      "text": "Generous natural light and open room to move."
+     },
+     "2": {
+      "title": "Wide doorways & accessible baths:",
+      "text": "Grab bars, curbless walk-in showers, and turning space."
+     },
+     "3": {
+      "title": "Title 24 energy efficiency:",
+      "text": "Lower monthly PG&E bills and quiet climate control."
+     }
+    }
+   }
+  },
+  "client/modelRow": {
+   "head": {
+    "text": "Thoughtfully designed single-story ADUs built for comfort, safety, and ease, each one adaptable to your San Jose lot and future mobility needs.",
+    "link": {
+     "href": "/san-jose/adu-models/"
+    }
+   }
+  },
+  "client/stats": {
+   "head": {
+    "text": "A San Jose ADU is a one-time property investment instead of a permanent monthly bill, and the equity stays in your family afterwards."
+   },
+   "stats": {
+    "$items": {
+     "0": {
+      "value": "$6.5K+",
+      "label": "Average monthly assisted living cost in Santa Clara County"
+     },
+     "1": {
+      "value": "$0",
+      "label": "Monthly facility fees once your San Jose ADU is built"
+     },
+     "2": {
+      "value": "100%",
+      "label": "Yours to keep, rent out, or pass on to family"
+     },
+     "3": {
+      "label": "Of new homes permitted in California are now ADUs."
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+  },
+  "client/care": {
+   "head": {
+    "text": "We have partnered with Right at Home, a trusted national leader in senior in-home care, to make independent backyard living safer and more comfortable."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "title": "3 Months of In-Home Care, Free",
+      "text": "Three months of complimentary in-home care services when you move into your IMKAT ADU. Limited-time partnership offer."
+     },
+     "1": {
+      "text": "Fresh meals brought to the door, so daily cooking is a choice rather than a chore."
+     },
+     "2": {
+      "text": "Respectful personal bathing and mobility assistance that protects safety, comfort, and dignity every day."
+     },
+     "3": {
+      "text": "Daily medication reminders and wellness check-ins designed for senior health and safety."
+     },
+     "4": {
+      "text": "Experience vetted in-home care services from Right at Home, bringing peace of mind to your family."
+     },
+     "5": {
+      "text": "Through RenoFi, access affordable ADU financing so seniors can build safe, accessible homes sooner.",
+      "link": {
+       "href": "/san-jose/adu-finance/"
+      }
+     }
+    }
+   }
+  },
+  "client/split-2": {
+   "head": {
+    "text": "Building a retirement ADU in San Jose should not feel out of reach. Through our partnership with RenoFi, you can access low-interest ADU loans and home-equity financing built for California homeowners, with predictable monthly payments, fast approvals, and guidance from start to finish."
+   },
+   "cta": {
+    "href": "/san-jose/adu-finance/"
+   },
+   "points": {
+    "$items": {
+     "0": {
+      "text": "Build your ADU without draining retirement savings."
+     },
+     "2": {
+      "text": "Designed for retirees and South Bay homeowners."
+     }
+    }
+   }
+  },
+  "client/compare": {
+   "head": {
+    "text": "Compare the real monthly costs, comfort, and long-term family equity of building a San Jose ADU against moving into a retirement home, 55+ community, or assisted living facility."
+   },
+   "rows": [
+    [
+     "Cost",
+     "$4,500 to $10,000/month",
+     "HOA dues, moving & upkeep costs",
+     "$6,500 to $9,000+/month in Santa Clara County",
+     "One-time build, or financed"
+    ],
+    [
+     "Independence",
+     "Limited personal space & daily schedules",
+     "Staff-managed routines",
+     "Partial independence with rules",
+     "Full privacy, freedom & control"
+    ],
+    [
+     "Proximity to family",
+     "Often far from loved ones",
+     "May require relocating away",
+     "Limited visiting hours",
+     "Close to family, with your own space"
+    ],
+    [
+     "Customization",
+     "Standard layouts, no personalization",
+     "Limited modification options",
+     "Some accessibility, shared amenities",
+     "Custom-built for accessibility & future needs"
+    ],
+    [
+     "Long-term value",
+     "No ownership, no equity",
+     "Ownership, but HOA restrictions",
+     "No ownership, recurring costs",
+     "Adds property value & rental income"
+    ],
+    [
+     "Maintenance costs",
+     "High monthly fees",
+     "HOA & upkeep costs",
+     "Included, but expensive",
+     "Low cost, new construction with warranties"
+    ],
+    [
+     "Assisted care",
+     "Extra monthly charges",
+     "Not included",
+     "Included, but limited",
+     "3 months of free in-home care via Right at Home"
+    ],
+    [
+     "Privacy & safety",
+     "Shared rooms, staff supervision",
+     "Community oversight",
+     "Shared facilities",
+     "Private, safe, age-friendly design"
+    ],
+    [
+     "Investment return",
+     "None, recurring expense",
+     "Minimal appreciation",
+     "None",
+     "Appreciates over time, adds resale value"
+    ],
+    [
+     "Lifestyle & comfort",
+     "Institutional environment",
+     "Restricted community lifestyle",
+     "Structured care routines",
+     "Personalized comfort, familiar surroundings"
+    ]
+   ]
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Recently Completed ADUs",
+    "text": "A few of our recently built ADUs across California, designed for comfort, privacy, and long-term value.",
+    "link": {
+     "href": "/san-jose/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About Retirement ADUs",
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "Can I live in the ADU and rent out my main home for income?",
+     "answerHtml": "<p>Yes, and it is one of the smartest retirement strategies in Silicon Valley. Downsizing into a brand-new, step-free backyard ADU lets you stay in your San Jose neighborhood while leasing your main 3- or 4-bedroom house for <strong>$4,300 to $5,500+ per month</strong>, turning your home equity into steady monthly retirement income while keeping your low Prop 13 tax base.</p>"
+    },
+    {
+     "question": "Is building a Retirement ADU cheaper than assisted living in Santa Clara County?",
+     "answerHtml": "<p>Over a multi-year horizon, yes. Assisted living in Santa Clara County averages <strong>$6,500 to $8,500+ per month</strong> ($78,000 to $102,000+ per year) and never builds a dime of equity. A financed Retirement ADU typically costs <strong>$1,400 to $2,200 per month</strong>, includes 3 complimentary months of Right at Home care, and leaves your family owning a high-value property asset.</p>"
+    },
+    {
+     "question": "Do you provide in-home care or assisted living services directly?",
+     "answerHtml": "<p>IMKAT Homes designs and builds the accessible residence; we are a licensed general contractor rather than a care provider. To support our clients, we have partnered with <strong>Right at Home</strong>, a leading national in-home care provider, to include <strong>3 months of complimentary in-home care services</strong> with your IMKAT Retirement ADU, with ongoing personal or medical care arranged directly through Right at Home.</p>"
+    },
+    {
+     "question": "Can my aging parents live in an ADU on my San Jose property?",
+     "answerHtml": "<p>Yes! Housing aging parents or grandparents is one of the primary reasons San Jose families build a backyard ADU. Your parents get a private, single-level home with their own kitchen, living room, and front door just steps from your main house, giving everyone daily connection and peace of mind.</p>"
+    },
+    {
+     "question": "What happens to the ADU if our family's needs change in the future?",
+     "answerHtml": "<p>Unlike Assisted Living facility fees that are gone forever, a permitted San Jose ADU is a permanent, flexible real estate asset. In the future, you can lease the unit for <strong>$2,600 to $3,500+ per month</strong> in long-term rental income, use it for an adult child or guest suite, or even sell it separately as a condo under San Jose’s AB 1033 ordinance.</p>"
+    },
+    {
+     "question": "What accessibility features can IMKAT build into a San Jose Retirement ADU?",
+     "answerHtml": "<p>Every IMKAT Retirement ADU (Models A1 to A4 and Models R1 to R3) can be built with zero-step flush entries, 36-inch wide doorways, 5-foot wheelchair turning radiuses, curbless roll-in tile showers with built-in seating and reinforced grab-bar blocking, lever door hardware, and reachable counter and outlet heights. Plus, models under 750 sq ft waive San Jose impact fees.</p>"
+    }
+   ]
+  },
+  "client/svcCta": {
+   "checks": [
+    "Private, step-free living steps from loved ones",
+    "Custom-engineered for senior comfort and mobility",
+    "Supported by 3 free months of Right at Home care",
+    "Permitted and built in San Jose by IMKAT Homes"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(669) 348-3233",
+      "href": "tel:6693483233"
+     }
+    }
+   }
+  }
+ }
+}

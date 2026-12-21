@@ -1,0 +1,122 @@
+{
+ "path": "/san-jose/adu-process/",
+ "like": "/adu-process/",
+ "sections": {
+  "statsHero": {
+   "text2": "<p>Every stage, from site assessment and San Jose permits to design and final hand-off, handled by one team.</p>"
+  },
+  "client/journey": {
+   "phases": {
+    "$items": {
+     "0": {
+      "text": "Every ADU starts with a conversation and a clear plan.",
+      "steps": {
+       "$items": {
+        "0": {
+         "text": "It begins with your vision. Our ADU specialists learn about your goals, property, and timeline, and explain what is possible from costs to design options."
+        },
+        "1": {
+         "text": "We visit your property to check space, access, setbacks, and utilities. You will get a clear idea of what fits your lot and what it will take."
+        },
+        "2": {
+         "text": "We prepare a formal, transparent quote covering costs, scope, and payment terms, so you know exactly what is included before we start."
+        },
+        "3": {
+         "text": "See materials, finishes, and floor plans in person. The visit helps you picture your ADU and choose the style and comfort level you want."
+        }
+       }
+      }
+     },
+     "1": {
+      "steps": {
+       "$items": {
+        "1": {
+         "text": "A $1,000 deposit reserves your spot on our build schedule and starts design and feasibility review."
+        },
+        "2": {
+         "text": "Our designers create detailed plans for your property and needs. You review layouts, request adjustments, and approve the final design."
+        },
+        "3": {
+         "text": "We handle permitting end to end: preparing the submittal, filing with San Jose, answering plan-check corrections, and tracking every approval."
+        }
+       }
+      }
+     },
+     "2": {
+      "steps": {
+       "$items": {
+        "0": {
+         "text": "Our designers work with you on colors, textures, and materials, either from one of our four finish packages or fully custom."
+        },
+        "1": {
+         "text": "Our crews handle grading, foundation, framing, utilities, and finishes. You get updates at every stage, and we schedule and attend every city inspection."
+        },
+        "2": {
+         "text": "We complete the finishing touches, walk the finished unit with you, and hand over the keys. Your ADU is move-in ready."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "heart": {
+   "text": "One of the top reasons homeowners build an ADU is to <span style=\"color:#000;font-family:'Montserrat',sans-serif;font-size:16px;font-style:normal;font-weight:700;line-height:160%;\">keep family close</span>, giving aging parents or adult children their own space without anyone moving away."
+  },
+  "recentProjects": {
+   "text": "<p>A few of our recently built ADUs across California, designed for comfort, privacy, and long-term value.</p>"
+  },
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+  },
+  "latestCards": {
+   "text": "<p>Practical guides on ADU costs, permits, financing, and design for California homeowners.</p>",
+   "posts": {
+    "posts": {
+     "$items": {
+      "0": {
+       "title": "Building an ADU on a Sloped Lot: Engineering, Grading and Real Costs"
+      },
+      "1": {
+       "title": "What to Check in an ADU Construction Contract Before You Sign"
+      },
+      "2": {
+       "title": "Building an ADU in a Fire Hazard Severity Zone: WUI Requirements"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>In San Jose, plan on roughly nine to twelve months from first call to keys. That breaks down as one to two months for design and estimate, four to five months for city approval, and four to six months of construction. Our in-house design and permitting teams keep the handoffs between those stages short.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. We require a $1,000 initial deposit to begin design, feasibility review, and move your project into our active pipeline.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Construction begins. Your project moves onto a structured build schedule with a dedicated construction manager and regular progress updates.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Yes. You will have a dedicated team supporting you throughout the entire process, including your consultant, interior designer, pre construction project manager, and construction manager. In addition, our Directors of Sales and Construction remain involved to ensure alignment, quality, and clear communication from start to finish.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>While every effort is made to stay on schedule, there are occasional outliers. Timelines can be affected by city approvals, inspections, or unforeseen site conditions, and some projects may be more complex than others. If adjustments are needed, our team communicates proactively so you are always informed.</p>"
+     },
+     "5": {
+      "answerHtml": "<p>If you decide to adjust material selections or design elements, any changes from the original contract will require a formal change order. Depending on the scope, changes may affect the overall cost and project timeline. All change orders are reviewed and approved with you before any work begins, ensuring full clarity and control over cost and scope.</p>"
+     }
+    }
+   }
+  }
+ }
+}

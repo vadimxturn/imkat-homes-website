@@ -1,0 +1,89 @@
+{
+  "path": "/project/model-b2-adu/",
+  "file": "content/wp/html/project-model-b2-adu.html",
+  "title": "Model B2 ADU",
+  "location": "Sacramento, CA",
+  "area": "750",
+  "bedrooms": "2",
+  "bathrooms": "1",
+  "yearBuilt": "2024",
+  "style": "Modern",
+  "details": "Our 750 SQFT two bedroom two bath ADU. This ADU in Sacramento is one of our most popular models.",
+  "highlightTitle": "Model B2 ADU Tour",
+  "highlightText": "Discover spacious living with 10-foot ceilings, a sleek modern façade, and a generously sized kitchen that’s perfect for culinary enthusiasts.",
+  "tourUrl": "https://my.matterport.com/show/?m=EwbjYgSeTHV",
+  "videoUrl": "https://youtu.be/ZRfJ4BP6j6E",
+  "videoCover": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+  "topPhotos": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+      "alt": "Model B2 ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075307/DSC3495a-min-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075308/DSC3502-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075309/DSC3495d-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075312/DSC3524-min-scaled-1.webp",
+      "alt": ""
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+      "alt": "Model B2 ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DSC3515-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075312/DSC3524-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075311/DSC3547-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075311/DSC3538-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075310/DSC3541-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075309/DSC3495d-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075309/DSC3496-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075308/DSC3502-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075307/DSC3534-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075307/DSC3495a-min-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075306/DSC3527-min-scaled-1.webp",
+      "alt": ""
+    }
+  ]
+}

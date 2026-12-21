@@ -1,7 +1,6 @@
 // The ADU cost calculator's prices, as in the original WordPress plugin (adu-sf-calculator):
 // round(BASE of the plan nearest in size x 1.4 x (1 + county markup / 100)), a typical range of +-8%,
 // and a monthly payment of 0.7% of the total. Foundation and soils testing are not included (the client's rule).
-// The model and project pages quote the same numbers (lib/buyerPages.js), so change prices here only.
 import type { County, Estimate, SizePreset } from '@/types/calculator';
 
 /** Building cost of each plan size before overhead, in dollars (the client's spreadsheet) */

@@ -1,0 +1,728 @@
+{
+ "path": "/bay-area/tiny-home-builder/",
+ "like": "/tiny-home-builder/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Build Your Tiny Home in the Bay Area With a Trusted Local Builder",
+    "text": "From custom floor plans to final construction, we make the whole process simple, guided and predictable."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/bay-area/adu-projects/"
+     }
+    }
+   },
+   "checks": [
+    "250+ Backyard Homes Completed",
+    "Permits Handled In-House, Start to Finish",
+    "Fully licensed, bonded & insured in California",
+    "Transparent, fixed pricing, no hidden fees"
+   ],
+   "chip": {
+    "text": "Custom Layouts Designed for Your Property"
+   }
+  },
+  "photoPanel": {
+   "text": "<p>Tiny homes are compact houses that give you everything you need — bedroom, bathroom, kitchen, living space and privacy — in a well-planned layout. They are the right answer when you want more room without the cost or disruption of a major addition to your existing house.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "460 to 1,185 sq. ft. of well-designed living space"
+      },
+      "1": {
+       "html": "Built like a real home — plumbing, HVAC, insulation and full code compliance"
+      },
+      "2": {
+       "html": "Ideal for family members, guests or your own use"
+      },
+      "3": {
+       "html": "Custom interior and exterior design"
+      },
+      "4": {
+       "html": "Built on a permanent foundation on your property"
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "text": "<p>Every property and every family is different, which is why we offer tiny home models in a range of sizes and layouts. Whether you want a compact one-bedroom, a two-bedroom with a second bath, or something larger with room to breathe, we will help you pick a design that fits your lot and your needs.</p>"
+  },
+  "client/steps": {
+   "head": {
+    "text": "Building a tiny home should not feel confusing. Our team handles every step — design, engineering, permits and construction — so you always know what is happening and what comes next."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "We walk your property, discuss your goals, and confirm which layouts will work on your lot — setbacks, access, slope and where your utilities run."
+     },
+     "1": {
+      "text": "We draw your floor plan and elevations, you review them, and we adjust until the layout works the way you want it to."
+     },
+     "2": {
+      "text": "Structural calculations, foundation and framing plans, and Title 24 energy documentation — everything your city needs to approve the build."
+     },
+     "3": {
+      "text": "We submit to your city, respond to every plan check comment, and manage resubmittals through to an issued permit."
+     },
+     "4": {
+      "text": "Grading, foundation and utility connections. Any electrical service upgrade is scheduled early, since PG&E timelines sit outside our control."
+     },
+     "5": {
+      "text": "Framing through to finishes, with one project manager and regular progress updates."
+     },
+     "6": {
+      "text": "Final inspection, a walkthrough together, and the keys."
+     }
+    }
+   }
+  },
+  "localBuilderCalifornia": {
+   "title": {
+    "html": "A Local Builder Bay Area Families Trust"
+   },
+   "text": "<p>We have helped hundreds of homeowners create safe, comfortable, modern backyard homes. With transparent pricing, clear communication and a fully guided process, IMKAT makes building a tiny home straightforward.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "title": "California Builders, Bay Area Specialists",
+       "description": "We build to California code and know how Bay Area cities differ — each one runs its own ADU ordinance, fee schedule and plan check process."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Proven experience designing, permitting and building across the Bay Area and Northern California."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Clear upfront estimates with no hidden fees. City permit and impact fees are itemized, so you know your real cost before we begin."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Our in-house team produces all drawings, engineering and Title 24 reports, so your submission goes in complete — which is what keeps correction cycles down."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "Fully licensed, bonded and insured — CSLB #1094866 — with years of hands-on construction experience."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "From consultation to final walkthrough, we manage everything, so the build feels predictable and organised."
+      }
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "text": "From compact studios to one- and two-bedroom layouts, here are a few of the backyard homes we have completed for families across California. Every project is designed around the homeowner’s lot, needs and lifestyle.",
+    "link": {
+     "href": "/bay-area/adu-projects/"
+    }
+   }
+  },
+  "client/split": {
+   "head": {
+    "text": "IMKAT Homes helps you turn your tiny home into reality with simple, flexible financing. Whether you are drawing on home equity or starting from scratch, we will help you find the plan that fits your budget."
+   },
+   "cta": {
+    "href": "/bay-area/adu-finance/"
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  },
+  "client/regions": {
+   "head": {
+    "text": "We design and build custom tiny homes throughout the Bay Area’s nine counties."
+   },
+   "regions": [
+    {
+     "title": "San Francisco County",
+     "cities": [
+      {
+       "name": "San Francisco",
+       "href": "/cities/san-francisco-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Alameda County",
+     "cities": [
+      {
+       "name": "Alameda",
+       "href": "/cities/alameda-adu-builder/"
+      },
+      {
+       "name": "Albany",
+       "href": "/cities/albany-adu-builder/"
+      },
+      {
+       "name": "Ashland",
+       "href": "/cities/ashland-adu-builder/"
+      },
+      {
+       "name": "Berkeley",
+       "href": "/cities/berkeley-adu-builder/"
+      },
+      {
+       "name": "Castro Valley",
+       "href": "/cities/castro-valley-adu-builder/"
+      },
+      {
+       "name": "Cherryland",
+       "href": "/cities/cherryland-adu-builder/"
+      },
+      {
+       "name": "Dublin",
+       "href": "/cities/dublin-adu-builder/"
+      },
+      {
+       "name": "Emeryville",
+       "href": "/cities/emeryville-adu-builder/"
+      },
+      {
+       "name": "Fairview",
+       "href": "/cities/fairview-adu-builder/"
+      },
+      {
+       "name": "Fremont",
+       "href": "/cities/fremont/"
+      },
+      {
+       "name": "Hayward",
+       "href": "/cities/hayward-adu-builder/"
+      },
+      {
+       "name": "Livermore",
+       "href": "/cities/livermore-adu-builder/"
+      },
+      {
+       "name": "Newark",
+       "href": "/cities/newark-adu-builder/"
+      },
+      {
+       "name": "Oakland",
+       "href": "/cities/oakland-adu-builder/"
+      },
+      {
+       "name": "Piedmont",
+       "href": "/cities/piedmont-adu-builder/"
+      },
+      {
+       "name": "Pleasanton",
+       "href": "/cities/pleasanton-adu-builder/"
+      },
+      {
+       "name": "San Leandro",
+       "href": "/cities/san-leandro-adu-builder/"
+      },
+      {
+       "name": "Sunol",
+       "href": "/cities/sunol-adu-builder/"
+      },
+      {
+       "name": "Union City",
+       "href": "/cities/union-city-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Contra Costa County",
+     "cities": [
+      {
+       "name": "Alamo",
+       "href": "/cities/alamo-adu-builder/"
+      },
+      {
+       "name": "Antioch",
+       "href": "/cities/antioch-adu-builder/"
+      },
+      {
+       "name": "Bay Point",
+       "href": "/cities/bay-point-adu-builder/"
+      },
+      {
+       "name": "Blackhawk",
+       "href": "/cities/blackhawk-adu-builder/"
+      },
+      {
+       "name": "Brentwood",
+       "href": "/cities/brentwood-adu-builder/"
+      },
+      {
+       "name": "Clayton",
+       "href": "/cities/clayton-adu-builder/"
+      },
+      {
+       "name": "Concord",
+       "href": "/cities/concord-adu-builder/"
+      },
+      {
+       "name": "Danville",
+       "href": "/cities/danville-adu-builder/"
+      },
+      {
+       "name": "El Cerrito",
+       "href": "/cities/el-cerrito-adu-builder/"
+      },
+      {
+       "name": "El Sobrante",
+       "href": "/cities/el-sobrante-adu-builder/"
+      },
+      {
+       "name": "Hercules",
+       "href": "/cities/hercules-adu-builder/"
+      },
+      {
+       "name": "Kensington",
+       "href": "/cities/kensington-adu-builder/"
+      },
+      {
+       "name": "Lafayette",
+       "href": "/cities/lafayette-adu-builder/"
+      },
+      {
+       "name": "Martinez",
+       "href": "/cities/martinez-adu-builder/"
+      },
+      {
+       "name": "Moraga",
+       "href": "/cities/moraga-adu-builder/"
+      },
+      {
+       "name": "North Richmond",
+       "href": "/cities/north-richmond-adu-builder/"
+      },
+      {
+       "name": "Oakley",
+       "href": "/cities/oakley-adu-builder/"
+      },
+      {
+       "name": "Orinda",
+       "href": "/cities/orinda-adu-builder/"
+      },
+      {
+       "name": "Pacheco",
+       "href": "/cities/pacheco-adu-builder/"
+      },
+      {
+       "name": "Pinole",
+       "href": "/cities/pinole-adu-builder/"
+      },
+      {
+       "name": "Pittsburg",
+       "href": "/cities/pittsburg-adu-builder/"
+      },
+      {
+       "name": "Pleasant Hill",
+       "href": "/cities/pleasant-hill-adu-builder/"
+      },
+      {
+       "name": "Richmond",
+       "href": "/cities/richmond-adu-builder/"
+      },
+      {
+       "name": "Rodeo",
+       "href": "/cities/rodeo-adu-builder/"
+      },
+      {
+       "name": "San Pablo",
+       "href": "/cities/san-pablo-adu-builder/"
+      },
+      {
+       "name": "San Ramon",
+       "href": "/cities/san-ramon-adu-builder/"
+      },
+      {
+       "name": "Saranap",
+       "href": "/cities/saranap-adu-builder/"
+      },
+      {
+       "name": "Walnut Creek",
+       "href": "/cities/walnut-creek-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "San Mateo County",
+     "cities": [
+      {
+       "name": "Atherton",
+       "href": "/cities/atherton-adu-builder/"
+      },
+      {
+       "name": "Belmont",
+       "href": "/cities/belmont-adu-builder/"
+      },
+      {
+       "name": "Brisbane",
+       "href": "/cities/brisbane-adu-builder/"
+      },
+      {
+       "name": "Burlingame",
+       "href": "/cities/burlingame-adu-builder/"
+      },
+      {
+       "name": "Colma",
+       "href": "/cities/colma-adu-builder/"
+      },
+      {
+       "name": "Daly City",
+       "href": "/cities/daly-city-adu-builder/"
+      },
+      {
+       "name": "East Palo Alto",
+       "href": "/cities/east-palo-alto-adu-builder/"
+      },
+      {
+       "name": "El Granada",
+       "href": "/cities/el-granada-adu-builder/"
+      },
+      {
+       "name": "Emerald Lake Hills",
+       "href": "/cities/emerald-lake-hills-adu-builder/"
+      },
+      {
+       "name": "Foster City",
+       "href": "/cities/foster-city-adu-builder/"
+      },
+      {
+       "name": "Half Moon Bay",
+       "href": "/cities/half-moon-bay-adu-builder/"
+      },
+      {
+       "name": "Highlands-Baywood Park",
+       "href": "/cities/highlands-baywood-park-adu-builder/"
+      },
+      {
+       "name": "Hillsborough",
+       "href": "/cities/hillsborough-adu-builder/"
+      },
+      {
+       "name": "Ladera",
+       "href": "/cities/ladera-adu-builder/"
+      },
+      {
+       "name": "Menlo Park",
+       "href": "/cities/menlo-park-adu-builder/"
+      },
+      {
+       "name": "Millbrae",
+       "href": "/cities/millbrae-adu-builder/"
+      },
+      {
+       "name": "Montara",
+       "href": "/cities/montara-adu-builder/"
+      },
+      {
+       "name": "Moss Beach",
+       "href": "/cities/moss-beach-adu-builder/"
+      },
+      {
+       "name": "North Fair Oaks"
+      },
+      {
+       "name": "Pacifica",
+       "href": "/cities/pacifica-adu-builder/"
+      },
+      {
+       "name": "Portola Valley",
+       "href": "/cities/portola-valley-adu-builder/"
+      },
+      {
+       "name": "Redwood City",
+       "href": "/cities/redwood-city-adu-builder/"
+      },
+      {
+       "name": "San Bruno",
+       "href": "/cities/san-bruno-adu-builder/"
+      },
+      {
+       "name": "San Carlos",
+       "href": "/cities/san-carlos-adu-builder/"
+      },
+      {
+       "name": "San Mateo",
+       "href": "/cities/san-mateo-adu-builder/"
+      },
+      {
+       "name": "South San Francisco",
+       "href": "/cities/south-san-francisco-adu-builder/"
+      },
+      {
+       "name": "Woodside",
+       "href": "/cities/woodside-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Marin County",
+     "cities": [
+      {
+       "name": "Belvedere",
+       "href": "/cities/belvedere-adu-builder/"
+      },
+      {
+       "name": "Corte Madera",
+       "href": "/cities/corte-madera-adu-builder/"
+      },
+      {
+       "name": "Fairfax",
+       "href": "/cities/fairfax-adu-builder/"
+      },
+      {
+       "name": "Kentfield",
+       "href": "/cities/kentfield-adu-builder/"
+      },
+      {
+       "name": "Larkspur",
+       "href": "/cities/larkspur-adu-builder/"
+      },
+      {
+       "name": "Marin City",
+       "href": "/cities/marin-city-adu-builder/"
+      },
+      {
+       "name": "Mill Valley",
+       "href": "/cities/mill-valley-adu-builder/"
+      },
+      {
+       "name": "Novato",
+       "href": "/cities/novato-adu-builder/"
+      },
+      {
+       "name": "Ross",
+       "href": "/cities/ross-adu-builder/"
+      },
+      {
+       "name": "San Anselmo",
+       "href": "/cities/san-anselmo-adu-builder/"
+      },
+      {
+       "name": "San Geronimo",
+       "href": "/cities/san-geronimo-adu-builder/"
+      },
+      {
+       "name": "San Rafael",
+       "href": "/cities/san-rafael-adu-builder/"
+      },
+      {
+       "name": "Sausalito",
+       "href": "/cities/sausalito-adu-builder/"
+      },
+      {
+       "name": "Strawberry",
+       "href": "/cities/strawberry-adu-builder/"
+      },
+      {
+       "name": "Tam Valley",
+       "href": "/cities/tam-valley-adu-builder/"
+      },
+      {
+       "name": "Tiburon",
+       "href": "/cities/tiburon-adu-builder/"
+      },
+      {
+       "name": "Woodacre",
+       "href": "/cities/woodacre-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Solano County",
+     "cities": [
+      {
+       "name": "Benicia",
+       "href": "/cities/benicia-adu-builder/"
+      },
+      {
+       "name": "Cordelia",
+       "href": "/cities/cordelia-adu-builder/"
+      },
+      {
+       "name": "Dixon",
+       "href": "/cities/dixon-adu-builder/"
+      },
+      {
+       "name": "Fairfield",
+       "href": "/cities/fairfield-adu-builder/"
+      },
+      {
+       "name": "Green Valley",
+       "href": "/cities/green-valley-adu-builder/"
+      },
+      {
+       "name": "Rio Vista",
+       "href": "/cities/rio-vista-adu-builder/"
+      },
+      {
+       "name": "Suisun City",
+       "href": "/cities/suisun-city-adu-builder/"
+      },
+      {
+       "name": "Travis AFB"
+      },
+      {
+       "name": "Vacaville",
+       "href": "/cities/vacaville-adu-builder/"
+      },
+      {
+       "name": "Vallejo",
+       "href": "/cities/vallejo-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Napa County",
+     "cities": [
+      {
+       "name": "American Canyon",
+       "href": "/cities/american-canyon-adu-builder/"
+      },
+      {
+       "name": "Angwin",
+       "href": "/cities/angwin-adu-builder/"
+      },
+      {
+       "name": "Calistoga",
+       "href": "/cities/calistoga-adu-builder/"
+      },
+      {
+       "name": "Deer Park",
+       "href": "/cities/deer-park-adu-builder/"
+      },
+      {
+       "name": "Napa",
+       "href": "/cities/napa-adu-builder/"
+      },
+      {
+       "name": "Oakville",
+       "href": "/cities/oakville-adu-builder/"
+      },
+      {
+       "name": "Rutherford",
+       "href": "/cities/rutherford-adu-builder/"
+      },
+      {
+       "name": "St. Helena",
+       "href": "/cities/st-helena-adu-builder/"
+      },
+      {
+       "name": "Yountville",
+       "href": "/cities/yountville-adu-builder/"
+      }
+     ]
+    },
+    {
+     "title": "Sonoma County",
+     "cities": [
+      {
+       "name": "Boyes Hot Springs",
+       "href": "/cities/boyes-hot-springs-adu-builder/"
+      },
+      {
+       "name": "Cloverdale",
+       "href": "/cities/cloverdale-adu-builder/"
+      },
+      {
+       "name": "Cotati",
+       "href": "/cities/cotati-adu-builder/"
+      },
+      {
+       "name": "El Verano",
+       "href": "/cities/el-verano-adu-builder/"
+      },
+      {
+       "name": "Fetters Hot Springs-Agua Caliente",
+       "href": "/cities/fetters-hot-springs-agua-caliente-adu-builder/"
+      },
+      {
+       "name": "Glen Ellen",
+       "href": "/cities/glen-ellen-adu-builder/"
+      },
+      {
+       "name": "Guerneville",
+       "href": "/cities/guerneville-adu-builder/"
+      },
+      {
+       "name": "Healdsburg",
+       "href": "/cities/healdsburg-adu-builder/"
+      },
+      {
+       "name": "Larkfield-Wikiup",
+       "href": "/cities/larkfield-wikiup-adu-builder/"
+      },
+      {
+       "name": "Penngrove",
+       "href": "/cities/penngrove-adu-builder/"
+      },
+      {
+       "name": "Petaluma",
+       "href": "/cities/petaluma-adu-builder/"
+      },
+      {
+       "name": "Rohnert Park",
+       "href": "/cities/rohnert-park-adu-builder/"
+      },
+      {
+       "name": "Roseland",
+       "href": "/cities/roseland-adu-builder/"
+      },
+      {
+       "name": "Santa Rosa",
+       "href": "/cities/santa-rosa-adu-builder/"
+      },
+      {
+       "name": "Sebastopol",
+       "href": "/cities/sebastopol-adu-builder/"
+      },
+      {
+       "name": "Sonoma",
+       "href": "/cities/sonoma-adu-builder/"
+      },
+      {
+       "name": "Windsor",
+       "href": "/cities/windsor-adu-builder/"
+      }
+     ]
+    }
+   ],
+   "note": {
+    "link": {
+     "href": "/bay-area/contact-us/"
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p>You have explored the options — now let’s bring your plans to life. IMKAT Homes designs and builds beautiful, code-approved tiny homes for Bay Area families.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   },
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   }
+  }
+ }
+}

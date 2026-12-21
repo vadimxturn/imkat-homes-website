@@ -1,0 +1,564 @@
+{
+ "path": "/reno/terms-and-conditions/",
+ "like": "/terms-and-conditions/",
+ "root": {
+  "cls": "elementor elementor-25480",
+  "custom": null
+ },
+ "order": [
+  "hero",
+  "legalText",
+  "latestCards",
+  "liveReviews",
+  "buildBanner"
+ ],
+ "classes": {
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
+ "ids": {
+  "ac808d6": "3d42669",
+  "3289684": "146c9a4",
+  "f7a6ccd": "81d1a75",
+  "b34f8ee": "821b322",
+  "75b2a66": "7bcf16f",
+  "8870ea9": "35f3379",
+  "658d873": "913113b",
+  "48d5ed4": "f1b976a",
+  "852ab35": "af11b59",
+  "dc9a262": "71b6685",
+  "e6ce0b7": "b8b338c",
+  "5b6a0ec": "a5a392d",
+  "d45848d": "b3c9975",
+  "fda14ae": "0b758e3",
+  "aad7c7e": "71ba930",
+  "67abcd8": "8f034ad",
+  "2f892dc": "36ace79",
+  "00a5f29": "97d59e5",
+  "d11f31f": "2601a10",
+  "ea86d82": "8644986"
+ },
+ "sections": {
+  "hero": {
+   "title": {
+    "tag": "h1",
+    "html": "Terms and Conditions"
+   }
+  },
+  "legalText": {
+   "title": {
+    "tag": "h2",
+    "html": "Privacy Policy for imkatconstruction.com/reno"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Terms and Conditions for imkatconstruction.com/reno"
+   },
+   "text": "<p>Updated: 10/12/26</p>",
+   "text2": "<p>Imkat Construction (“us,” “we,” or “our”) operates the website imkatconstruction.com/reno (the “Website”). This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of Personal Information we receive from users of the Website.<br/>By using the Website, you agree to the collection and use of information in accordance with this policy.</p>",
+   "title3": {
+    "tag": "h2",
+    "html": "Use of Our Website"
+   },
+   "text3": "<p data-end=\"873\" data-start=\"783\">You agree to use this website only for lawful purposes and in accordance with these Terms.</p> <p data-end=\"892\" data-start=\"875\">You agree NOT to:</p> <p data-end=\"1144\" data-start=\"894\">• Use the website for fraudulent or illegal activities<br data-end=\"951\" data-start=\"948\"/>• Attempt to hack, disrupt, or damage the website<br data-end=\"1003\" data-start=\"1000\"/>• Copy or reproduce content without permission<br data-end=\"1052\" data-start=\"1049\"/>• Submit false or misleading information<br data-end=\"1095\" data-start=\"1092\"/>• Interfere with website security or operations</p> <p data-end=\"1216\" data-start=\"1146\">We reserve the right to restrict or terminate access if misuse occurs.</p>",
+   "title4": {
+    "tag": "h2",
+    "html": "Services Disclaimer"
+   },
+   "text4": "<p data-end=\"1368\" data-start=\"1249\">Information provided on our website is for general informational purposes only and does not constitute a binding offer.</p> <p data-end=\"1439\" data-start=\"1370\">All services, pricing, timelines, and project details are subject to:</p> <p data-end=\"1550\" data-start=\"1441\">• Site evaluations<br data-end=\"1462\" data-start=\"1459\"/>• Written agreements<br data-end=\"1485\" data-start=\"1482\"/>• Permits and approvals<br data-end=\"1511\" data-start=\"1508\"/>• Engineering and design requirements</p> <p data-end=\"1612\" data-start=\"1552\">We do not guarantee project approval by local jurisdictions.</p>",
+   "title5": {
+    "tag": "h2",
+    "html": "Governing Law"
+   },
+   "text5": "<p dir=\"ltr\">These Terms are governed by the laws of the State of Nevada, without regard to conflict of law principles. Any dispute arising from these Terms or your use of the Website shall be brought exclusively in the state or federal courts located in Reno, Nevada.</p><p dir=\"ltr\">Nothing in these Terms affects the terms of any signed construction agreement between you and IMKAT, which governs the services themselves.</p>",
+   "title6": {
+    "tag": "h2",
+    "html": "Intellectual Property Rights"
+   },
+   "text6": "<p data-end=\"1693\" data-start=\"1654\">All content on this website, including:</p><p data-end=\"1761\" data-start=\"1695\">• Text<br/>• <a href=\"https://seo.games/\" rel=\"noopener\" target=\"_blank\">SEO</a><br data-end=\"1704\" data-start=\"1701\"/>• Images<br data-end=\"1715\" data-start=\"1712\"/>• Logos<br data-end=\"1725\" data-start=\"1722\"/>• Designs<br data-end=\"1737\" data-start=\"1734\"/>• Layouts<br data-end=\"1749\" data-start=\"1746\"/>• Graphics</p><p data-end=\"1840\" data-start=\"1763\">is the property of IMKAT Homes and protected by copyright and trademark laws.</p><p data-end=\"1916\" data-start=\"1842\">You may not copy, distribute, or reuse content without written permission.</p>",
+   "title7": {
+    "tag": "h2",
+    "html": "Third-Party Links"
+   },
+   "text7": "<p data-end=\"2017\" data-start=\"1947\">Our website may contain links to third-party websites for convenience.</p> <p data-end=\"2046\" data-start=\"2019\">We are not responsible for:</p> <p data-end=\"2113\" data-start=\"2048\">• Their content<br data-end=\"2066\" data-start=\"2063\"/>• Privacy practices<br data-end=\"2088\" data-start=\"2085\"/>• Policies<br data-end=\"2101\" data-start=\"2098\"/>• Services</p> <p data-end=\"2163\" data-start=\"2115\">Use of third-party websites is at your own risk.</p>",
+   "title8": {
+    "tag": "h2",
+    "html": "Limitation of Liability"
+   },
+   "text8": "<p data-end=\"2276\" data-start=\"2200\">To the fullest extent permitted by law, IMKAT Homes shall not be liable for:</p> <p data-end=\"2434\" data-start=\"2278\">• Any indirect or incidental damages<br data-end=\"2317\" data-start=\"2314\"/>• Loss of data or profits<br data-end=\"2345\" data-start=\"2342\"/>• Website interruptions<br data-end=\"2371\" data-start=\"2368\"/>• Errors or inaccuracies<br data-end=\"2398\" data-start=\"2395\"/>• Unauthorized access to user data</p> <p data-end=\"2480\" data-start=\"2436\">Your use of the website is at your own risk.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "No Professional Advice"
+     },
+     "text": "<p data-end=\"2560\" data-start=\"2516\">Content on this website does not constitute:</p> <p data-end=\"2650\" data-start=\"2562\">• Legal advice<br data-end=\"2579\" data-start=\"2576\"/>• Financial advice<br data-end=\"2600\" data-start=\"2597\"/>• Engineering advice<br data-end=\"2623\" data-start=\"2620\"/>• Construction guarantees</p> <p data-end=\"2738\" data-start=\"2652\">All project decisions should be based on official consultations and signed agreements.</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Privacy Policy"
+     },
+     "text": "<p data-end=\"3726\" data-start=\"3663\">Your use of our website is also governed by our Privacy Policy.</p> <p data-end=\"3750\" data-start=\"3728\">Please review it here:<br/><strong><a href=\"/reno/privacy-policy/\">Privacy Policy</a></strong></p>"
+    }
+   ]
+  },
+  "latestCards": {
+   "eyebrow": "<p>Our Projects</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Discover Our Latest Pool House ADU Builds"
+   },
+   "text": "<p>From modern retreats to guest-ready spaces, IMKAT Homes has helped countless Sacramento homeowners reimagine their backyards. Explore a few of our most popular Pool House ADUs.</p>",
+   "projects": {
+    "cards": [
+     {
+      "href": "/reno/project/model-a3-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+       "alt": "Model A3 ADU",
+       "width": 1920,
+       "height": 1439,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+       "alt": "Model A3 ADU",
+       "width": 1920,
+       "height": 1439,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "Model A3 ADU",
+      "location": "Sacramento, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "594"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/490-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+       "alt": "490 SQFT ADU",
+       "width": 1536,
+       "height": 1150,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+       "sizes": "(max-width: 1536px) 100vw, 1536px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+       "alt": "490 SQFT ADU",
+       "width": 1536,
+       "height": 1150,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+       "sizes": "(max-width: 1536px) 100vw, 1536px",
+       "decoding": "async"
+      },
+      "title": "490 SQFT ADU",
+      "location": "Sacramento, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "490"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/model-b1-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+       "alt": "Model B1 ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+       "alt": "Model B1 ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "Model B1 ADU",
+      "location": "Citrus Heights, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/model-b2-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+       "alt": "Model B2 ADU",
+       "width": 1920,
+       "height": 1438,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+       "alt": "Model B2 ADU",
+       "width": 1920,
+       "height": 1438,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "Model B2 ADU",
+      "location": "Sacramento, CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/c1-model-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+       "alt": "C1 Model ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+       "alt": "C1 Model ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "C1 Model ADU",
+      "location": "Galt",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "1,195"
+       },
+       {
+        "kind": "bedroom",
+        "text": "3 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     },
+     {
+      "href": "/reno/project/attached-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+       "alt": "Attached ADU",
+       "width": 1920,
+       "height": 1080,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+       "alt": "Attached ADU",
+       "width": 1920,
+       "height": 1080,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "Attached ADU",
+      "location": "Folsom",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "460"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "phone": {
+     "initialCount": "6",
+     "page": "1",
+     "perPage": "6",
+     "total": "53",
+     "listId": "projects-mobile-grid-list",
+     "buttonId": "load-more-mg-btn",
+     "button": "Load more",
+     "cards": [
+      {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+        "alt": "Model A3 ADU",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "594",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/reno/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+        "alt": "490 SQFT ADU",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "490",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/reno/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+        "alt": "Model B1 ADU",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": [
+        "750",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+        "alt": "Model B2 ADU",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": [
+        "750",
+        "2",
+        "1"
+       ]
+      },
+      {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+        "alt": "C1 Model ADU",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": [
+        "1,195",
+        "3",
+        "2"
+       ]
+      },
+      {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg",
+        "alt": "Attached ADU",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-2048x1150.jpg 2048w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": [
+        "460",
+        "1",
+        "1"
+       ]
+      }
+     ],
+     "icons": {
+      "arrow": "@icon/37b39f22",
+      "arrowLabel": "View project",
+      "location": "@icon/c6da0902",
+      "facts": [
+       "@icon/1e72c4fb",
+       "@icon/6d40bc83",
+       "@icon/dbb64322"
+      ]
+     }
+    }
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "7dff120",
+    "widget": "0286f6d"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Reno homeowners.",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "250+ ADUs built in California"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Reno homeowners.",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "250+ ADUs built in California"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "client/legalHero": null,
+  "client/legalText": null
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "path": "/reno/pre-construction/",
+ "like": "/pre-construction/",
+ "sections": {
+  "hero": {
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">From floor plans to stamped drawings and full permit management, we take your ADU from concept to city-approved plans.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "Built around Reno's ADU ordinance, adopted October 2025"
+      },
+      "3": {
+       "html": "250+ plan sets completed"
+      },
+      "4": {
+       "html": "Stamped by a Nevada-licensed design professional"
+      }
+     }
+    }
+   },
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "list3": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Get Complete ADU Plans: Designed, Engineered &amp; Permit-Ready"
+   }
+  },
+  "intro": {
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Pre-construction is the planning and approval phase of your ADU project, the part that determines whether your build goes smoothly or stalls for months.</p> <p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">At IMKAT we handle every step in-house: design, structural engineering, energy-code documentation, site plans and full permit submission to the City of Reno or Washoe County. You get a clear plan, accurate pricing and build-ready documents.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "reasons": {
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Most ADU delays, surprise costs and failed permits happen before construction starts. A strong pre-construction phase removes the guesswork and gives you a clear, build-ready plan.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">When design and engineering are settled, your construction quote becomes exact, including the City of Reno permit and impact fees, which we itemize separately rather than fold into one number.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Built to Reno's Standards"
+      },
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Everything is designed to meet Reno’s ADU ordinance, the adopted building and energy codes, zoning and structural requirements, including the architectural compatibility standards the city applies to detached units.</p>"
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Build-ready plans eliminate backtracking, change orders and wasted weeks on site.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "title4": {
+    "html": "A Clear Path to Approval"
+   },
+   "text3": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">A clean pre-construction package moves your ADU from idea to ready-to-build without roadblocks.</p>",
+   "text6": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Complete, accurate plans drawn to the City of Reno’s requirements: fewer corrections, fewer resubmittals, less time waiting.</p>"
+  },
+  "processSlider": {
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">We handle your ADU’s design, engineering and permitting in a guided workflow, so you always know what is happening and what comes next.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We evaluate your lot, setbacks, utilities and ADU options to determine what is possible.</p>"
+     },
+     "2": {
+      "text": "We develop your final layout, exterior style, elevations and interior flow, designed to meet Reno’s architectural compatibility standards"
+     },
+     "3": {
+      "title": {
+       "html": "Engineering &amp; Energy Code"
+      },
+      "text": "Engineers complete structural calculations, load plans and energy-code documentation, engineered to Northern Nevada’s design criteria for snow and stamped by a Nevada-licensed design professional."
+     },
+     "4": {
+      "text": "<p>We assemble all required drawings, notes, forms and technical documentation.</p>"
+     },
+     "5": {
+      "text": "<p>IMKAT submits your plans through the City of Reno’s permitting portal and handles all communication.</p>"
+     },
+     "6": {
+      "text": "<p>We respond to plan check comments, update drawings and see your plans through to approval.</p>"
+     }
+    }
+   }
+  },
+  "processScroll": {
+   "html": "<style>\n\n/* Horizontal Scroll */\n\n.mdw-horizontal-scroll{\n    --progress-bar: true;\n    --progress-bar-color: transparent;\n    --progress-bar-height: 0px;\n}\nbody{\n    --disable-movement-desktop: false;\n    --disable-movement-tablet: false;\n    --disable-movement-mobile: true;\n    --hide-default-scrollbar: false;\n    --disable-horizontal-scroll-mobile: false;\n}\nhtml.hide-scrollbar::-webkit-scrollbar{\n    display: none;\n}\nhtml.hide-scrollbar{\n    -ms-overflow-style: none;\n    scrollbar-width: none;\n}\n.mdw-horizontal-scroll{\n    overflow: hidden;\n    --initial-height: var(--min-height,100vh);\n}\n.mdw-horizontal-scroll:after{\n    content: \"\";\n    left: 0;\n    top: calc(100vh - var(--progress-bar-height,2px));\n    width: 100vw;\n    height: var(--progress-bar-height,2px);\n    background: var(--progress-bar-color,FFFF00);\n    transform: scaleX(calc(var(--progress,0)*100%));\n    position: fixed;\n    transform-origin: left;\n    will-change: transform;\n    transition: transform 0.1s linear;\n    opacity: 0;\n}\n.mdw-horizontal-scroll.fixed:after{\n    opacity: 1;\n}\n.mdw-horizontal-scroll.progress-bar-disabled:after{\n    display: none;\n}\n.mdw-horizontal-scroll > .e-con,\n.mdw-horizontal-scroll > .e-container{\n    transition: none;\n    height: var(--initial-height,100vh);\n}\nbody.tiny-scroll .mdw-horizontal-scroll > .e-con,\nbody.tiny-scroll .mdw-horizontal-scroll > .e-container{\n    will-change: transform;\n    transition: transform 1s cubic-bezier(0,.33,.07,1.03);\n}\n.mdw-horizontal-scroll.fixed > .e-con,\n.mdw-horizontal-scroll.fixed > .e-container{\n    position: fixed;\n    top: 0;\n    left: 0;\n}\n.mdw-horizontal-scroll.bottom{\n    justify-content: flex-end;\n}\n.mdw-horizontal-scroll > .e-con > *,\n.mdw-horizontal-scroll > .e-container > *{\n    height: var(--min-height, 100vh);\n}\n.mdw-horizontal-scroll.hs-disabled{\n    height: auto !important;\n}\n.mdw-horizontal-scroll.hs-disabled:after{\n    display: none;\n}\n.mdw-horizontal-scroll.hs-disabled > .e-con,\n.mdw-horizontal-scroll.hs-disabled > .e-container{\n    flex-direction: column;\n    height: auto;\n}\n.mdw-horizontal-scroll.hs-disabled.fixed > .e-con,\n.mdw-horizontal-scroll.hs-disabled.fixed > .e-container{\n    position: relative;\n}\n.mdw-horizontal-scroll.hs-disabled > .e-con > *,\n.mdw-horizontal-scroll.hs-disabled > .e-container > *{\n    height: auto;\n}\n.mdw-horizontal-scroll.hs-disabled > .e-con > .e-con,\n.mdw-horizontal-scroll.hs-disabled > .e-container > .e-container{\n    width: 100%;\n}\n\n/* Scrolling Movement */\n\n.e-con[class^='mdw-hs-movement'],\n.e-con[class*=' mdw-hs-movement'],\n.e-container[class^='mdw-hs-movement'],\n.e-container[class*=' mdw-hs-movement'],\n.elementor-widget[class^='mdw-hs-movement'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement'] .elementor-widget-container{\n    transform: translateX(calc(var(--e-transform-translateX,0px) + var(--translateX,0)*-1px)) translateY(calc(var(--e-transform-translateY,0px) + var(--translateY,0)*1px)) rotate(calc(var(--rotateZ,0deg) + var(--rotate,0)*1deg));\n    transition: none;\n}\nbody.tiny-scroll .e-con[class^='mdw-hs-movement'],\nbody.tiny-scroll .e-con[class*=' mdw-hs-movement'],\nbody.tiny-scroll .e-container[class^='mdw-hs-movement'],\nbody.tiny-scroll .e-container[class*=' mdw-hs-movement'],\nbody.tiny-scroll .elementor-widget[class^='mdw-hs-movement'] .elementor-widget-container,\nbody.tiny-scroll .elementor-widget[class*=' mdw-hs-movement'] .elementor-widget-container{\n    will-change: transform;\n    transition: transform 1s cubic-bezier(0,.33,.07,1.03);\n}\n.e-con[class^='mdw-hs-movement-translate-x'],\n.e-con[class*=' mdw-hs-movement-translate-x'],\n.e-container[class^='mdw-hs-movement-translate-x'],\n.e-container[class*=' mdw-hs-movement-translate-x'],\n.elementor-widget[class^='mdw-hs-movement-translate-x'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement-translate-x'] .elementor-widget-container{\n    --translateX: calc(var(--parallax,0)*var(--speed-x,10)*var(--direction-x,1));\n}\n.e-con[class^='mdw-hs-movement-translate-y'],\n.e-con[class*=' mdw-hs-movement-translate-y'],\n.e-container[class^='mdw-hs-movement-translate-y'],\n.e-container[class*=' mdw-hs-movement-translate-y'],\n.elementor-widget[class^='mdw-hs-movement-translate-y'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement-translate-y'] .elementor-widget-container{\n    --translateY: calc(var(--parallax,0)*var(--speed-y,10)*var(--direction-y,1));\n}\n.e-con[class^='mdw-hs-movement-rotate'],\n.e-con[class*=' mdw-hs-movement-rotate'],\n.e-container[class^='mdw-hs-movement-rotate'],\n.e-container[class*=' mdw-hs-movement-rotate'],\n.elementor-widget[class^='mdw-hs-movement-rotate'] .elementor-widget-container,\n.elementor-widget[class*=' mdw-hs-movement-rotate'] .elementor-widget-container{\n    --rotate: calc(var(--parallax,0)*var(--speed-r,10)*var(--direction-r,1));\n}\n\n/* Reveal Animtion */\n\n.mdw-reveal-animation,\n.mdw-reveal-animation-left,\n.mdw-reveal-animation-right,\n.mdw-reveal-animation-top,\n.mdw-reveal-animation-bottom{\n    animation: none !important;\n    transition: all 1s ease-in-out !important;\n    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);\n}\n.mdw-reveal-animation:not(.animated),\n.mdw-reveal-animation-left:not(.animated),\n.mdw-reveal-animation-right:not(.animated),\n.mdw-reveal-animation-top:not(.animated),\n.mdw-reveal-animation-bottom:not(.animated){\n    opacity: 0;\n}\n.mdw-reveal-animation:not(.animated),\n.mdw-reveal-animation-bottom:not(.animated){\n    transform: translateY(2em);\n    clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0% 100%);\n}\n.mdw-reveal-animation-left:not(.animated){\n    transform: translateX(-2em);\n    clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%);\n}\n.mdw-reveal-animation-right:not(.animated){\n    transform: translateX(2em);\n    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);\n}\n.mdw-reveal-animation-top:not(.animated){\n    transform: translateY(-2em);\n    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);\n}\n\n/* For Mobile Devices */\n\n@media (max-width: 767px){\n.mdw-horizontal-scroll > .e-con,\n.mdw-horizontal-scroll > .e-container{\n    transition: transform 0.1s linear;\n}\n}\n</style>\n<script type=\"text/imkat-inline\">\nif(!MDWNonce109){\nvar MDWNonce109 = true\n;(function($){\n\nfunction init(){\n$('body').append('<div class=\"mdw-100vh\" style=\"height: 100vh;display: none;\"></div>')\nif($('body').css('--hide-default-scrollbar') && $('body').css('--hide-default-scrollbar').trim() == 'true'){\n    $('html').addClass('hide-scrollbar')   \n}\n}\n\nfunction getValue(text, defaultValue){\n    return (text.match(/\\d+/) ? text.match(/\\d+/)[0] : defaultValue)/100\n}\nfunction getDirection(text){\n    return text.search('reverse') > -1 ? -1 : 1\n}\n\nfunction horizontalScroll(scroll, windowWidth, windowHeight, disableMobile){\n$('.mdw-horizontal-scroll').each(function(){\n    var $this = $(this),\n    container = $this.find('.e-con, .e-container').eq(0),\n    containerTop = $this.offset().top,\n    totalWidth = 0,\n    extraWidth = 0,\n    passed = scroll - containerTop,\n    translate = passed,\n    minHeight = $this.css('--min-height') ? $this.css('--min-height') : '100vh'\n    \n    container.children('.elementor-element').each(function(){\n        totalWidth += $(this).outerWidth() + parseFloat($(this).css('margin-left')) + parseFloat($(this).css('margin-right'))\n    })\n    \n    if( windowWidth < 768 && disableMobile ){\n        totalWidth = windowWidth\n        $this.addClass('hs-disabled')\n    }else{\n        $this.removeClass('hs-disabled')\n    }\n    \n    $this.attr('total-width', totalWidth)\n    \n    if(totalWidth > windowWidth){\n        extraWidth = totalWidth - windowWidth\n    }\n    \n    $this.height('calc(' + minHeight + ' + ' + extraWidth + 'px)')\n    \n    if(passed < 0){ translate = 0 }\n    if(passed > extraWidth){ translate = extraWidth }\n    \n    var progress = translate/extraWidth\n    \n    if(progress <= 0){\n        $this.removeClass('fixed bottom')\n    }\n    if(progress > 0 && progress < 1){\n        $this.addClass('fixed')\n        $this.removeClass('bottom')\n    }\n    if(progress >= 1){\n        $this.removeClass('fixed')\n        $this.addClass('bottom')\n    }\n    \n    container.css('transform', 'translateX(-' + translate + 'px)')\n    $this.css('--progress', progress)\n    \n    if($this.css('--progress-bar') && $this.css('--progress-bar') == 'true'){\n        $this.removeClass('progress-bar-disabled')\n    }else{\n        $this.addClass('progress-bar-disabled')\n    }\n})\n}\n\nvar parallaxUpdate = false\n\nfunction scrollMovement(scroll, windowWidth, windowHeight, disableMobile){\n\nvar enableMovement = false\n\nif(windowWidth > 0){\n    enableMovement = !$('body').css('--disable-movement-mobile') || $('body').css('--disable-movement-mobile').trim() != 'true'\n}\nif(windowWidth > 767){\n    enableMovement = !$('body').css('--disable-movement-tablet') || $('body').css('--disable-movement-tablet').trim() != 'true'\n}\nif(windowWidth > 1024){\n    enableMovement = !$('body').css('--disable-movement-desktop') || $('body').css('--disable-movement-desktop').trim() != 'true'\n}\n\nif(enableMovement){\n$(\"[class^='mdw-hs-movement'], [class*=' mdw-hs-movement']\").each(function(i){\n    var $this = $(this),\n    className = $this.attr('class'),\n    element = $this.hasClass('elementor-widget') ? $this.find('.elementor-widget-container') : $this,\n    parent = element.parent(),\n    elementRect = element.get(0).getBoundingClientRect(),\n    parentRect = parent.get(0).getBoundingClientRect(),\n    isHorizontal = $this.closest('.mdw-horizontal-scroll').length,\n    offset = 100,\n    elementVisible = elementRect.right > -1*offset && elementRect.left - windowWidth < offset && elementRect.top - windowHeight < offset && elementRect.bottom > -1*offset,\n    parentVisible = parentRect.right > -1*offset && parentRect.left - windowWidth < offset && parentRect.top - windowHeight < offset && parentRect.bottom > -1*offset,\n    hasChild = $this.find(\"div[class^='mdw-hs-movement'],div[class*=' mdw-hs-movement']\").length,\n    totalWidth = parseFloat($this.closest('.mdw-horizontal-scroll').attr('total-width')),\n    parallax\n    \n    $this.css({\n        '--speed-x': 0,\n        '--speed-y': 0,\n        '--speed-r': 0\n    })\n    className.split(' ').forEach(function(c){\n        if(c.startsWith('mdw-hs-movement-translate-x')){\n            $this.css('--speed-x', getValue(c, 10))\n            $this.css('--direction-x', getDirection(c))\n        }\n        if(c.startsWith('mdw-hs-movement-translate-y')){\n            $this.css('--speed-y', getValue(c, 10))\n            $this.css('--direction-y', getDirection(c))\n        }\n        if(c.startsWith('mdw-hs-movement-rotate')){\n            $this.css('--speed-r', getValue(c, 10))\n            $this.css('--direction-r', getDirection(c))\n        }\n    })\n    \n    if( windowWidth < 768 && disableMobile ){ isHorizontal = false }\n    \n    if(isHorizontal){\n        var HSRect = $this.closest('.mdw-horizontal-scroll').find('.e-con, .e-container').get(0).getBoundingClientRect(),\n        leftPos = Math.round(elementRect.left + element.outerWidth()/2 - parseFloat(element.css('transform').split(' ')[4]) - HSRect.left)\n        \n        if(leftPos < windowWidth/2 || totalWidth < windowWidth){\n            parallax = - HSRect.top - HSRect.left\n        }else if(leftPos > totalWidth - windowWidth/2){\n            parallax = - HSRect.top - HSRect.left - totalWidth + windowWidth\n        }else{\n            parallax = windowWidth/2 - elementRect.left - element.outerWidth()/2 - HSRect.top\n        }\n    }else{\n        var topPos = Math.round(elementRect.top + scroll + element.outerHeight()/2 - parseFloat(element.css('transform').split(' ')[5]))\n\n        if(topPos < windowHeight/2 || $('body').outerHeight(true) < windowHeight){\n            parallax = scroll\n        }else if(topPos > $('body').outerHeight(true) - windowHeight/2){\n            parallax = scroll - $('body').outerHeight(true) + windowHeight\n        }else{\n            parallax = windowHeight/2 - element.outerHeight()/2 - elementRect.top\n        }\n    }\n\n    if(parentVisible || elementVisible || hasChild || parallaxUpdate){\n        $(this).css('--parallax', parallax)    \n    }\n})\n}else{\n    $(\"[class^='mdw-hs-movement'], [class*=' mdw-hs-movement']\").css('--parallax', 0)\n}\n}\n\nvar currentTime, lastTime\n\nfunction scrollActivity(delayCall=true){\n\nvar scroll = $(window).scrollTop(),\n    windowWidth = $(window).width(),\n    windowHeight = $('.mdw-100vh').height(),\n    disableMobile = $('body').css('--disable-horizontal-scroll-mobile') && $('body').css('--disable-horizontal-scroll-mobile') == 'true'\n\n    lastTime = new Date()\n    setTimeout(function(){\n        currentTime = new Date()\n        if(currentTime - lastTime > 200 && delayCall){\n            scrollActivity(false)\n        }\n    },500)\n\n    horizontalScroll(scroll, windowWidth, windowHeight, disableMobile)\n    scrollMovement(scroll, windowWidth, windowHeight, disableMobile)\n}\n\nfunction scrollToSection(){\n    var link = $(this).attr('href')\n    if( link && link != '#' && link[0] == '#' ){\n        var el = $('.' + link.substr(1)).eq(0),\n        parentHS = el.closest('.mdw-horizontal-scroll'),\n        disableMobile = $('body').css('--disable-horizontal-scroll-mobile') && $('body').css('--disable-horizontal-scroll-mobile') == 'true'\n        \n        if(parentHS.length){\n            var scrollAmount = parentHS.offset().top + el.offset().left - parentHS.find('.e-con, .e-container').eq(0).offset().left\n            if($(window).width() < 768 && disableMobile){\n                scrollAmount = el.offset().top\n            }\n            $('html, body').stop().animate({scrollTop:scrollAmount}, 300, 'linear')\n        }\n    }\n}\n\n$(document).ready(function(){\n    init()\n    scrollActivity()\n    $('body').on('click', 'a', scrollToSection)\n})\n\nfunction runParallax(){\n    if(parallaxUpdate) return\n    parallaxUpdate = true\n    setTimeout(function(){\n        parallaxUpdate = false\n    },1000)\n    var repeatParallax = setInterval(function(){\n        if(parallaxUpdate){\n            scrollActivity()\n        }else{\n            clearInterval(repeatParallax)\n        }\n    },100)\n}\n\nvar currentIsTrackpad,\n    previosIsTrackpad\n\nfunction detectScrollResolution(e){\n    var isSafari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent)\n\n    if(e.wheelDeltaY !== undefined && e.deltaY !== undefined && !isSafari){\n    \n        var del = e.deltaY != 0 ? e.deltaY : 1,\n        delVal = Math.abs(e.wheelDeltaY/del),\n        currentIsTrackpad = delVal > 2.9 && delVal <= 3\n        \n        if(currentIsTrackpad && previosIsTrackpad){\n            $('body').addClass('tiny-scroll')\n        }else{\n            $('body').removeClass('tiny-scroll')\n        }\n        previosIsTrackpad = currentIsTrackpad\n    }else{\n        $('body').removeClass('tiny-scroll')\n    }\n}\n\n$(window).on('load resize', function(){\n    runParallax()\n    setTimeout(runParallax, 1000+100)\n})\n$(window).on('load resize scroll', scrollActivity)\nwindow.addEventListener('mousewheel', detectScrollResolution)\n$('body').on('keydown', function(e) {\n    if (e.key == \" \" || e.code == \"Space\" || e.keyCode == 32){\n        $('body').removeClass('tiny-scroll')\n    }\n})\n$('body').on('click', function(){\n    $('body').removeClass('tiny-scroll')\n})\n})(jQuery)\n}\n</script>",
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">We evaluate your lot, setbacks, utilities and ADU options to determine what is possible.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Our team measures your property and produces the first draft floor plan.</p>"
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">We develop your final layout, exterior style, elevations and interior flow, designed to meet Reno’s architectural compatibility standards</p>"
+     },
+     "2": {
+      "title": {
+       "html": "Engineering &amp; Energy Code"
+      },
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Engineers complete structural calculations, load plans and energy-code documentation, engineered to Northern Nevada’s design criteria for snow and stamped by a Nevada-licensed design professional.</p>"
+     },
+     "3": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">We assemble all required drawings, notes, forms and technical documentation.</p>"
+     },
+     "4": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">IMKAT submits your plans through the City of Reno’s permitting portal and handles all communication.</p>"
+     },
+     "5": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">We respond to plan check comments, update drawings and see your plans through to approval.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Your ADU needs a complete set of plans, reports and documents before building can start. We prepare everything in-house so your project moves cleanly from planning to approval.</p>",
+   "items": {
+    "$items": {
+     "4": {
+      "card": {
+       "title": "Energy Code Reports",
+       "description": "Energy compliance calculations required by the adopted energy code."
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Strong pre-construction work protects your time, your budget and your peace of mind. We handle the detail up front so you are not facing redesigns, delays or unexpected fees later.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Built to Reno's ADU ordinance</span> Lot size, setbacks, parking, height and architectural compatibility."
+      }
+     }
+    }
+   }
+  },
+  "nextSteps": {
+   "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Each part of the pre-construction phase has its own role. Explore our design, engineering and permitting services to see how we prepare your ADU for approval and construction.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Floor plans, layouts, elevations and 3D visuals tailored to your property, and to Reno’s architectural compatibility standards.</p>",
+      "button": {
+       "href": "/reno/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">Structural calculations, framing plans, energy-code documentation and build-ready engineering stamped by a Nevada-licensed engineer.</p>",
+      "button": {
+       "href": "/reno/engineering/"
+      }
+     },
+     "2": {
+      "text": "<p data-lfile-container=\"c9f29a4b-9f9d-403e-acef-c3ec8784d0e3\" data-pm-slice=\"1 1 []\">We submit your plans to the City of Reno, manage corrections and handle all communication through to approval.</p>",
+      "button": {
+       "href": "/reno/permits/"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "text": "Everything you need to know about building, pricing and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build, these answers cover it all.",
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-03200da elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"03200da\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">ADUs offer several advantages:</p> <ul> <li><strong>Affordable housing</strong>: a way to add a home without buying land or new infrastructure.</li> <li><strong>Additional income</strong>: rent the ADU long-term or short-term. Nevada has no state income tax, so rental income is taxed federally only.</li> <li><strong>Family flexibility</strong>: extended family can live close while everyone keeps their privacy.</li> <li><strong>Efficient use of space</strong>: turns underused backyard into permitted, finished square footage.</li> </ul> </div>"
+     },
+     "1": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-a3f0ee7 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"a3f0ee7\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU can share utilities with the main house or have its own meters, depending on your design and existing service. In Reno, water is coordinated through Truckee Meadows Water Authority and power through NV Energy, and the ADU requires a sewer connection. Our consultants also assess your electrical panel to see whether it can support the ADU or needs upgrading.</p> Budget for the sewer connection fee specifically. It typically runs between $8,744 and $13,235 depending on the ADU’s size, whether it is attached or detached, and your existing sewer fixtures. </div>"
+     },
+     "2": {
+      "question": "How much does it cost to build an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-21b2059 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"21b2059\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Costs depend on size, site conditions and finishes. Garage conversions are usually the least expensive; detached ADUs the most. View our models and speak with an ADU specialist for pricing on your property.</p> Our pricing does not include city permit and impact fees, which vary by property. See the next answer for what those typically are in Reno. </div>"
+     },
+     "3": {
+      "question": "What permits are required for an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-4f2cf97 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"4f2cf97\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"> <div class=\"card-expand\" id=\"expand-9e6ad04\"> <div class=\"card-body\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">An ADU requires a building permit from the City of Reno, submitted through the city’s online portal. The Building &amp; Safety Division reviews it as a One- or Two-Family Dwelling under the adopted International Residential Code, depending on whether it is detached or attached, alongside planning, utility and sewer review. We prepare and submit the full package and manage every approval.</p> Typical city fees, beyond building permit fees based on valuation: <table><colgroup> <col/> <col/></colgroup> <tbody> <tr> <th colspan=\"1\" rowspan=\"1\">Fee</th> <th colspan=\"1\" rowspan=\"1\">Amount</th> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Regional Road Impact Fee</td> <td colspan=\"1\" rowspan=\"1\">~$3,700</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Park Fee</td> <td colspan=\"1\" rowspan=\"1\">~$800 to $1,000</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Police Impact Fee</td> <td colspan=\"1\" rowspan=\"1\">$100 to $140</td> </tr> <tr> <td colspan=\"1\" rowspan=\"1\">Sewer Connection Fee</td> <td colspan=\"1\" rowspan=\"1\">$8,744 to $13,235</td> </tr> </tbody> </table> Fees are set by the city and subject to change; they are verified at the time of permit. </div> </div> </div> </div>"
+     },
+     "4": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-f7e82d2 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"f7e82d2\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Yes. Reno permits both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed while the ordinance was being drafted but was removed from the final version; the council indicated it would address short-term rentals separately for all structures. Because that rule may still change, confirm current requirements before building a plan around nightly rentals.</p> </div>"
+     },
+     "5": {
+      "question": "What are the size limits for an ADU in Reno?",
+      "answerHtml": "<div class=\"elementor-element elementor-element-0f4b786 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"0f4b786\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 3 []\">There is no single citywide number. The maximum depends on your zoning district, and the ADU must remain subordinate to the main house:</p> <ul> <li><strong>Size cap</strong>: set by your zoning district. In SF-3, for example, 1,600 sq. ft. or 50% of the principal structure, whichever is less.</li> <li><strong>Height</strong>: cannot exceed the height of your existing home.</li> <li><strong>Lot</strong>: minimum 5,000 sq. ft.</li> <li><strong>Number</strong>: one ADU per lot.</li> <li><strong>Setbacks</strong>: the same as the principal structure.</li> <li><strong>Design</strong>: a detached ADU must be architecturally compatible with the main house, with matching or similar exterior materials, comparable trim and window detailing, and a roof pitch within the range of the existing building.</li> </ul> </div>"
+     },
+     "6": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-7d363ae elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"7d363ae\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">No. In Reno an ADU cannot be sold separately from the primary residence. It stays part of the property, adding value and income rather than being a standalone asset.</p> </div>"
+     },
+     "7": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-882405f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"882405f\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"ab98f0b6-0c9b-4a05-8dc9-1e6444250d46\" data-pm-slice=\"1 1 []\">Adding an ADU increases your property’s assessed value, so your tax bill will rise. Nevada’s system works differently from California’s: under NRS 361.4722 the annual increase in a tax bill is capped at 3% for an owner-occupied primary residence and up to 8% for property that is not owner-occupied, though new construction does not receive a cap in its first fiscal year.</p> </div>"
+     },
+     "8": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-d2e3f0b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d2e3f0b\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/reno/adu-finance/\">Learn More Here</a></p> </div>"
+     }
+    }
+   }
+  }
+ }
+}

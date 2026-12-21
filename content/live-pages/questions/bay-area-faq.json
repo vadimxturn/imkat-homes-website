@@ -1,0 +1,109 @@
+{
+ "path": "/bay-area/faq/",
+ "like": "/faq/",
+ "sections": {
+  "questionGroups": {
+   "text": "<p>From permitting to interior finishes, straightforward answers to help you understand the ADU process and make informed decisions at every step.</p>",
+   "questions": {
+    "items": [
+     {
+      "question": "How long does IMKAT take to build an ADU?",
+      "answerHtml": "<p>Most ADUs take 4 to 6 months to build once permits are approved. Design and permitting come before that, so plan on 9 to 12 months end to end in the Bay Area — permitting here varies considerably by city, and that is the stage that moves most.</p>"
+     },
+     {
+      "question": "Do you handle permits and engineering?",
+      "answerHtml": "<p>Yes. We manage design, engineering, and all permit approvals in-house. Our team prepares the plans, submits them to the city, handles revisions, and ensures everything is approved before construction begins.</p>"
+     },
+     {
+      "question": "Can you help me understand what size ADU I can build?",
+      "answerHtml": "<p>Yes, and in the Bay Area this is the first thing to establish. State law allows a detached ADU up to 1,200 sq. ft., but your city’s lot coverage, setback and height rules usually decide what actually fits — and on compact lots those bind well before the state maximum does. We check all of it against your address before any design work starts.</p>"
+     },
+     {
+      "question": "Do I need to be present during construction?",
+      "answerHtml": "<p>No. We handle the full construction process and keep you updated throughout, so you do not need to be on site. You will have one project manager with a direct number, and regular progress updates.</p>"
+     },
+     {
+      "question": "How much does an ADU typically cost?",
+      "answerHtml": "<p>In the Bay Area, a fully permitted detached ADU typically runs $250,000 to $450,000, at roughly $300 to $500 per square foot. Garage conversions sit lower, at around $110,000 to $250,000. Site conditions move the figure considerably — a flat, accessible lot sits near the bottom of the range; a hillside lot with long utility runs sits near the top. We give you an itemized estimate after reviewing your property.</p>"
+     },
+     {
+      "question": "Do you offer financing?",
+      "answerHtml": "<p>Yes. We work with lending partners who finance ADU and construction projects. Options typically include a HELOC, a home equity loan, a cash-out refinance, or a renovation loan based on what your property will be worth once the ADU is finished.</p>"
+     },
+     {
+      "question": "Does choosing a finish package affect cost?",
+      "answerHtml": "<p>Yes. Different finish packages include different materials and upgrades, which can change the total project cost. We provide clear pricing so you can choose what fits your budget.</p>"
+     },
+     {
+      "question": "Are there hidden fees?",
+      "answerHtml": "<p>No, and we are specific about what that means. Your estimate itemizes construction separately from your city’s permit and impact fees, which in the Bay Area vary substantially between neighbouring jurisdictions — roughly $14,000 in Oakland, $15,000 in San Jose and $18,000 in San Francisco on a typical ADU. Those are set by the city, not by us. Any change to the project is discussed and approved by you before costs are added.</p>"
+     },
+     {
+      "question": "Can I customize the interior design?",
+      "answerHtml": "<p>Yes. Stay with a curated package, mix and match materials, or go fully custom. Your city’s rules govern the exterior — materials, height, setbacks, and in some cities design review — but say nothing about the inside. Your interior is entirely your choice.</p>"
+     },
+     {
+      "question": "Do finishes impact permitting?",
+      "answerHtml": "<p>Interior finishes, no — permits are based on the design and structure. Exterior finishes can, depending on your city. Several Bay Area jurisdictions apply design review or objective design standards to accessory structures, which means exterior materials, colours and roof treatment are part of the submission rather than a later decision. We design to your city’s standards from the first draft.</p>"
+     },
+     {
+      "question": "Can I change my selections after choosing a package?",
+      "answerHtml": "<p>Yes. Changes can be made after you select a package, though they may affect cost or timeline, and exterior changes may need a plan revision. We confirm every selection with you in writing before anything is ordered, and review any change with you before proceeding.</p>"
+     },
+     {
+      "question": "Do you offer 3D renderings or design previews?",
+      "answerHtml": "<p>Yes. You always receive layout drawings and design previews, and in many cases 3D renderings, so you can see how the project will look before construction starts.</p>"
+     },
+     {
+      "question": "How do I know if my property qualifies for an ADU?",
+      "answerHtml": "<p>Most Bay Area lots do. State law requires cities to allow an ADU on lots zoned for residential use, and it prevents a city from blocking a unit of at least 800 sq. ft. that meets basic setback and height rules. What varies is how much you can build — lot coverage, setbacks and access decide the size, and on compact lots that is the real constraint. We confirm zoning, coverage, utilities and available space during your consultation.</p>"
+     },
+     {
+      "question": "Do I need additional parking for an ADU?",
+      "answerHtml": "<p>Often not. California law removed parking requirements for ADUs in a range of circumstances — including units within half a mile walking distance of public transit, which covers much of the Bay Area. Where a requirement does apply, we confirm it for your address before design begins.</p>"
+     },
+     {
+      "question": "Can an ADU replace my garage?",
+      "answerHtml": "<p>Yes, and garage conversions are often the most cost-effective route — the shell already exists and usually already matches the house. California law also prevents cities from requiring you to replace the parking a converted garage provided, which removes what used to be the main obstacle. We check zoning, setbacks and utility capacity before design begins.</p>"
+     },
+     {
+      "question": "Can I rent out my ADU?",
+      "answerHtml": "<p>es — long-term rental is permitted and is what most Bay Area ADU owners do. Short-term rental is regulated separately and varies by city; San Francisco, Oakland and San Jose each have their own registration and residency requirements. Some cities also apply tenant-protection or just-cause ordinances to accessory units, so it is worth confirming your city’s position before your first tenancy.</p>"
+     },
+     {
+      "question": "What’s included in your construction service?",
+      "answerHtml": "<p>Everything from foundation, framing and roofing through plumbing, electrical, HVAC, insulation, drywall and finishes to final inspection, plus utility connections.</p><p>Worth knowing what is typically not included: landscaping and irrigation beyond the work area, fence restoration, and some storage and shelving. We go through the full scope with you before you sign, so there are no surprises at the end.</p>"
+     },
+     {
+      "question": "Do you provide a warranty?",
+      "answerHtml": "<p>Yes. We provide a workmanship and structural warranty, and we review the coverage and its duration with you before the project begins.</p>"
+     },
+     {
+      "question": "How do inspections work?",
+      "answerHtml": "<p>Inspections are done at different stages of construction. We schedule them, meet with the city inspector, and make sure everything passes before continuing the work.</p>"
+     },
+     {
+      "question": "What if something changes during construction?",
+      "answerHtml": "<p>If something comes up, we review it with you first, explain the cost and timeline impact, and proceed only once you approve. Every change is confirmed in writing.</p>"
+     },
+     {
+      "question": "What happens if my electrical service needs upgrading?",
+      "answerHtml": "<p>It is reasonably common in older Bay Area housing — many homes still run 100-amp service, which will not support a second dwelling. We check your panel at the site visit so the cost is in your estimate rather than a surprise. PG&amp;E scheduling sits outside our control, so we start that process early.</p>"
+     }
+    ]
+   },
+   "questions2": null,
+   "title3": null,
+   "questions3": null,
+   "title4": null,
+   "questions4": null,
+   "title5": null,
+   "questions5": null,
+   "title6": null,
+   "questions6": null
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, we are one of the most trusted ADU builders in California. See what homeowners say about working with our team."
+  }
+ }
+}

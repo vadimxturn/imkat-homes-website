@@ -1,0 +1,117 @@
+{
+ "path": "/bay-area/adu-design/",
+ "like": "/adu-design/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Professional ADU Design and Floor Plans in the Bay Area"
+   },
+   "text": "<p>From floor plans to elevations, our in-house team designs smart, code-compliant ADU layouts built for comfort, efficiency and city approval.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Designed to California ADU law and your city's own ordinance"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "Design is the foundation of the whole project. Your layout, elevations and planning directly affect construction cost, approval timeline, interior comfort and long-term usability. Get the design phase right and everything after it becomes easier and more predictable.<br/>"
+  },
+  "cardsAndPhoto": {
+   "text": "Your ADU design is not just a drawing — it is the complete visual and functional plan that guides engineering, permitting and construction. We prepare every asset you need to move confidently into the next phase.<br/>"
+  },
+  "reasons": {
+   "text": "<p>We handle the technical detail up front, so your ADU moves through approval cleanly and gets built without the surprises most homeowners run into.</p>",
+   "items": {
+    "$items": {
+     "1": {
+      "title": {
+       "html": "Complete Permit Packages"
+      },
+      "text": "<p>Accurate plans and complete submissions mean fewer correction cycles and less time waiting on resubmittals.</p>"
+     }
+    }
+   },
+   "text2": "<p>Clear upfront design and engineering costs, with no surprise add-ons.</p>",
+   "title4": {
+    "html": "Built to Your City's Standards"
+   },
+   "text3": "<p>Designed to California ADU law, Title 24, and whatever your specific city layers on top — lot coverage, setbacks, height and design review.</p>"
+  },
+  "nextSteps": {
+   "text": "<p>Go deeper into each part of the pre-construction phase. Whether you are starting with a sketch or need full engineering and permit handling, we have a service for every step.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "button": {
+       "href": "/bay-area/engineering/"
+      }
+     },
+     "1": {
+      "text": "<p>We submit your ADU plans to your city, manage corrections and handle all communication through to approval.</p>",
+      "button": {
+       "href": "/bay-area/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "text": "<p>See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value — drawn to what your city actually requires.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   },
+   "text2": "<p>See exactly how your ADU will look and function. From floor plans to elevations, our design team creates layouts that maximize space, comfort and long-term value — drawn to what your city actually requires.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Licensed &amp; insured Bay Area ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/bay-area/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Our in-house team handles everything from initial floor plans to elevations and the site plan. We create layouts that are functional, comfortable and fully prepared for city approval — drawn to California ADU law and to your city’s own ordinance.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. Every ADU we design can be customized to fit your property, your city’s zoning requirements and your goals — rental income, multigenerational living or retirement planning. We also offer pre-designed models, which can save time and cost because those layouts are already optimized and faster to move through design and permitting.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes. You always receive detailed floor plans so you understand the layout, room sizes and flow before anything is built. For some projects we also provide 3D renderings of the exterior and interior.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Yes — a range of models developed from real homeowner needs, city requirements and years of building experience. Our models include studios, one-bedroom, two-bedroom and two-story layouts, from 328 to 1,200 sq. ft. Each is designed to maximize space, natural light, storage and long-term livability, and each can be customized to your property.</p>"
+     },
+     "4": {
+      "question": "What factors affect ADU design choices in the Bay Area?",
+      "answerHtml": "<ul><li>Your lot size, shape and slope</li><li>Your city’s lot coverage and setback requirements</li><li>Height limits and any design review your city applies</li><li>Access for construction equipment, which on narrow lots can decide the approach</li><li>Where your utilities run, and whether your electrical service can carry a second dwelling</li><li>Budget, intended use, privacy and access</li></ul>"
+     },
+     "5": {
+      "answerHtml": "<p>Yes. We can design your ADU to complement your home’s architecture, rooflines, exterior finishes and overall style. Some Bay Area cities require a degree of architectural compatibility; others leave it entirely to you. Either way, matching is something we design for from the first draft rather than bolt on later.</p>"
+     }
+    }
+   }
+  }
+ }
+}

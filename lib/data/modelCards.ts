@@ -1,6 +1,5 @@
 // Plan cards as data (types/model.ts): read from the captured cards, each drawn again and compared, so the build stops
-// on any card the data does not describe. The main site's cards come from public/wp/cards.json.
-import cardList from '@/public/wp/cards.json';
+// on any card the data does not describe.
 import { attr, decode, plain } from '@/lib/html/elements';
 import { readImg } from '@/lib/data/photos';
 import { sameMarkup } from '@/lib/html/sameMarkup';
@@ -32,13 +31,3 @@ export const readModelCards = (html: string, where: string): ModelCard[] =>
   (html.match(/<div class="model-card">[\s\S]*?<div class="model-meta-wrapper mobile">[\s\S]*?<\/a>\s*<\/div>\s*<\/div>/g) ?? []).map((card, i) =>
     readModelCard(card, `${where}, card ${i + 1}`),
   );
-
-let main: Map<string, ModelCard> | undefined;
-
-/** The main site's card of the plan at this address (public/wp/cards.json) */
-export function modelCard(href: string): ModelCard {
-  main ??= new Map(cardList.models.map(({ href, html }) => [href, readModelCard(html, `public/wp/cards.json ${href}`)]));
-  const card = main.get(href);
-  if (!card) throw new Error(`public/wp/cards.json has no plan card for ${href}`);
-  return card;
-}

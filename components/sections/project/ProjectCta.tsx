@@ -15,5 +15,5 @@ const IDS: BuildCtaIds = {
 };
 
 export default function ProjectCta({ section, ctx }: ProjectSectionProps<ProjectCtaSection>) {
-  return <BuildCta ids={IDS} fields={section} drawing={ctx.shared.drawing} t={(text) => ctx.t(text)} href={ctx.href} />;
+  return <BuildCta ids={IDS} fields={section} t={(text) => ctx.t(text)} href={ctx.href} />;
 }

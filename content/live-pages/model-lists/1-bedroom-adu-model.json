@@ -1,0 +1,361 @@
+{
+ "path": "/1-bedroom-adu-model/",
+ "root": {
+  "id": "4998",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-4998"
+ },
+ "order": [
+  "hero",
+  "categoryModels",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "reviewsWall",
+  "buildBanner"
+ ],
+ "classes": {
+  "3bcfbe3": "elementor-widget elementor-widget-heading",
+  "392a496": "e-con-full el-floating e-flex e-con e-child"
+ },
+ "ids": {
+  "c57b103": "0f4d5b2",
+  "925765d": "3fac719",
+  "e845137": "89dca17",
+  "89d877e": "64e6d5a",
+  "3dc736b": "01bec1d",
+  "5f8e86b": "f2ced72",
+  "d28df4c": "5656db4",
+  "7355bf3": "76d94fa",
+  "cf8948d": "c7a8e5c",
+  "4a5fb7e": "96d9264",
+  "d424b4a": "cc248e7",
+  "a1155c7": "a656b77",
+  "9f103bd": "1839cce",
+  "f8e6a58": "51e225d",
+  "31c56aa": "7491387",
+  "2427f3d": "613b1c8",
+  "81f5512": "3192a44",
+  "ae88ce1": "aefa3bf",
+  "a190871": "dcda3c8",
+  "0129041": "ed01e93",
+  "8e637e0": "028e106",
+  "392a496": "746ccd8",
+  "afd973a": "58a6d5d",
+  "e3d418e": "dbe1d3e"
+ },
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>1-Bedroom ADU Models</p>",
+   "title": {
+    "tag": "h1",
+    "html": "One Bedroom ADU Models and Floor Plans"
+   },
+   "text": "<p>Explore IMKAT’s most-loved one-bedroom ADUs — energy-efficient, city-approved, and beautifully designed for rental income, guest living, or family comfort.</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/a0145b22",
+    "label": "Book Free Consultation"
+   },
+   "button2": {
+    "href": "/adu-projects/",
+    "icon": "@icon/265958b9",
+    "label": "View Completed Projects"
+   },
+   "photo4": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "@icon/94e9b3a5",
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "categoryModels": {
+   "eyebrow": "<p>Explore Designs That Fit Your Space</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Find the Perfect 1-Bedroom ADU<br/>for Your Property"
+   },
+   "text": "<p>Browse our fully permitted one-bedroom ADU models — each designed for comfort, energy efficiency, and long-term value. Filter by lot size, purpose, or budget to find the best fit for your home.</p>",
+   "models": {
+    "category": "1-bedroom-adu-model",
+    "bathrooms": [
+     {
+      "value": "",
+      "label": "Select Bathroom"
+     },
+     {
+      "value": "1",
+      "label": "1 Bathroom"
+     }
+    ],
+    "areas": [
+     {
+      "value": "",
+      "label": "Select Area"
+     },
+     {
+      "value": "462",
+      "label": "462 sq"
+     },
+     {
+      "value": "494",
+      "label": "494 sq"
+     },
+     {
+      "value": "600",
+      "label": "600 sq"
+     },
+     {
+      "value": "730",
+      "label": "730 sq"
+     },
+     {
+      "value": "780",
+      "label": "780 sq"
+     }
+    ]
+   }
+  },
+  "benefits": {
+   "eyebrow": "<p>Practical, Profitable, and Beautifully Built</p>",
+   "title": {
+    "tag": "h2",
+    "html": "The Smartest Way to Add<br/>Value to Your Property"
+   },
+   "text": "<p>Accessory Dwelling Units (ADUs) are no longer just a trend they’re a movement. From generating rental income to creating multigenerational living space, ADUs add long-term value, flexibility, and financial freedom for homeowners.</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Earn Passive Income"
+   },
+   "text2": "<p> Earn up to <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\">$2,500/month</span> in rental income from your backyard. </p>",
+   "title3": {
+    "tag": "h2",
+    "html": "Expand<br/>Living Space"
+   },
+   "text3": "<p>Add up to 1,200 sq. ft. of extra living area perfect for guests or work-from-home.</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062722/image-5.png",
+     "alt": "ADU map",
+     "width": 160,
+     "height": 200,
+     "className": "attachment-full size-full wp-image-317",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title4": {
+    "tag": "h2",
+    "html": "Expand Living Space"
+   },
+   "text4": "<p>Add up to 1,200 sq. ft. of extra living area perfect for guests or work-from-home.</p>",
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062113/image-5-1-1.png",
+     "alt": "ADU Model",
+     "width": 238,
+     "height": 298,
+     "className": "attachment-large size-large wp-image-5414",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "title5": {
+    "tag": "h2",
+    "html": "Fast, Permit-Ready Construction"
+   },
+   "text5": "<p>IMKAT handles design, permits, and construction start to finish.</p>",
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Increase Property Value"
+     },
+     "text": "<p>Boost your home’s value by <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\">25%–35%</span> with a quality-built ADU. </p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Future-Proof Your Lifestyle"
+     },
+     "text": "<p>Build a flexible space that adapts with your family’s changing needs.</p>"
+    }
+   ]
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>Built with Everything You Need — No Hidden Costs</p>",
+   "title": {
+    "tag": "h2",
+    "html": "From Structure to Style It’s All Included"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Everything Included in Our ADU Design Service"
+   },
+   "text": "<p>Every IMKAT 1-Bedroom ADU is delivered as a complete, move-in-ready space — built with premium materials, energy-efficient systems, and timeless finishes that last.</p>",
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/72603276",
+      "titleTag": "h3",
+      "title": "Full ADU Construction Package",
+      "description": "Foundation, framing, roofing, plumbing, and electrical — handled by certified California contractors to ensure lasting durability."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/aa9e5253",
+      "titleTag": "h3",
+      "title": "Move-In-Ready Interiors",
+      "description": "High-quality flooring, paint, lighting, and trim finishes included — your ADU feels like home from day one."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/c7a0d4b7",
+      "titleTag": "h3",
+      "title": "Modern Kitchen Design",
+      "description": "Pre-installed cabinets, energy-efficient appliances, and quartz countertops designed for compact luxury."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/a6b2ecf3",
+      "titleTag": "h3",
+      "title": "Luxury Bathroom Setup",
+      "description": "Includes modern shower systems, water-saving fixtures, and premium vanities for a spa-like experience."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9f096056",
+      "titleTag": "h3",
+      "title": "Energy-Efficient",
+      "description": "Built with insulated walls, LED lighting, HVAC, and solar-ready options — saving on utility bills and meeting Title 24 requirements."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/9358cd8a",
+      "titleTag": "h3",
+      "title": "Permits, Site Work &amp; Warranty",
+      "description": "We handle city permits, site grading, and utility connections — with full workmanship and structural warranty coverage."
+     }
+    }
+   ],
+   "photo": {
+    "svg": "@icon/f6caff81"
+   },
+   "text2": "<p>Your Dream ADU Starts with the Right Estimate</p>"
+  },
+  "paymentPlans": {
+   "eyebrow": "<p>financing option</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Affordable Payment Plans Designed for Your 1-Bedroom ADU"
+   },
+   "text": "<p>Adding a 1-bedroom ADU is one of the smartest ways to boost property value — and with IMKAT’s flexible financing options, you can build now and pay over time. Whether it’s for family, guests, or rental income, we’ll help you find the right plan for your budget.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/6cde3a58",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Low-Interest ADU Loans:</span> Special financing programs for 1-bedroom backyard units."
+     },
+     {
+      "icon": "@icon/ad796665",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Start With Little or No Upfront Cost: </span> Begin construction while spreading payments monthly."
+     },
+     {
+      "icon": "@icon/563b4244",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Approval Process:</span> Get pre-qualified for your 1-bedroom ADU in just a few days."
+     },
+     {
+      "icon": "@icon/f96e0a61",
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Add Value Instantly:</span> A 1-bedroom ADU can increase your property’s worth by up to 30%."
+     }
+    ]
+   },
+   "button": {
+    "href": "/adu-finance/",
+    "icon": "@icon/0fbc9784",
+    "label": "Explore 1-Bedroom ADU Financing Options"
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "<p>You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Licensed &amp; insured Sacramento ADU builders"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  }
+ }
+}

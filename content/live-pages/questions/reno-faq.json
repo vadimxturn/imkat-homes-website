@@ -1,0 +1,121 @@
+{
+ "path": "/reno/faq/",
+ "like": "/faq/",
+ "order": [
+  "questionGroups",
+  "liveReviews"
+ ],
+ "sections": {
+  "questionGroups": {
+   "questions2": {
+    "items": {
+     "$items": {
+      "0": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Most ADUs take 4 to 6 months to build once permits are approved. Design and permitting come before that, so plan on 6 to 9 months end to end. Timelines vary with scope, customization and city review, and in Northern Nevada, winter conditions can affect site work and foundations, which we factor into your schedule rather than discover mid-build.</p>"
+      },
+      "1": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. We manage design, engineering and permitting in-house. Our team prepares the plans, submits them to the City of Reno, responds to plan check comments and sees the permit through to approval before construction begins. All design documents are stamped and signed by a Nevada-licensed design professional, as the city requires.</p>"
+      },
+      "2": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes, and in Reno this is the first thing to establish. The maximum depends on your zoning district and on the size of your existing home, because the ADU has to stay subordinate to it. In SF-3, for example, the cap is 1,600 sq. ft. or 50% of the principal structure, whichever is less. Your lot also needs to be at least 5,000 sq. ft., with room for the ADU, the required setbacks and one on-site parking space. We check all of it against your address before any design work starts.</p>"
+      },
+      "3": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">No. We handle the full construction process and keep you updated throughout, so you do not need to be on site. You will have one project manager with a direct number, and regular progress updates.</p>"
+      }
+     }
+    }
+   },
+   "questions3": {
+    "items": {
+     "$items": {
+      "0": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">In Reno, a one-bedroom ADU typically runs around $95,000 to $250,000 all-in, and a two-bedroom around $140,000 to $290,000, depending on size, finishes and site conditions. Those figures include City of Reno permit and impact fees. A flat, accessible lot with short utility runs sits near the bottom of the range; a sloped site in the foothills sits near the top. We give you an itemized estimate after reviewing your property.</p>"
+      },
+      "1": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. We work with lending partners who finance ADU and construction projects, subject to your eligibility. Options typically include a HELOC, a cash-out refinance, or a renovation loan based on what your home will be worth once the ADU is finished.</p>"
+      },
+      "2": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. Different packages include different materials and upgrades, which change the total. We price each option clearly so you can choose what fits your budget.</p>"
+      },
+      "3": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">No, and we are specific about what that means. Your estimate itemizes construction separately from the City of Reno’s permit and impact fees, which on an ADU typically total $13,000 to $18,000: roughly $3,700 regional road impact, $800 to $1,000 in park fees, $100 to $140 police impact, and a sewer connection fee of $8,744 to $13,235 depending on size. Those are set by the city, not by us. Any change to the project is discussed and approved by you before costs are added.</p>"
+      }
+     }
+    }
+   },
+   "questions4": {
+    "items": {
+     "$items": {
+      "0": {
+       "answer": "<p>Yes. Stay with one of our curated packages, mix and match materials, or go fully custom. Reno’s ADU rules govern the exterior of the building (materials, roof pitch, height, placement) but say nothing about the inside. Your interior is entirely your choice.</p>"
+      },
+      "1": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Interior finishes, no. Permits are based on the design and structure. Exterior finishes, yes. Reno requires a detached ADU to be architecturally compatible with your main house: exterior materials identical or similar to the existing building, matching or complementary trim, window and detail treatments, and a roof pitch within the range of your existing roof. We design to those standards from the first draft, so exterior selections are settled before submission rather than at plan check.</p>"
+      },
+      "2": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. Changes can be made after you select a package, though they may affect cost or timeline, and exterior changes may need a plan revision. We confirm every selection with you in writing before anything is ordered, and review any change with you before proceeding.</p>"
+      },
+      "3": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. You always receive layout drawings and design previews, and in many cases 3D renderings, so you can see how the project will look before construction starts.</p>"
+      }
+     }
+    }
+   },
+   "questions5": {
+    "items": [
+     {
+      "item": "2200",
+      "open": true,
+      "question": "Do I need additional parking for an ADU?",
+      "container": "34a9008",
+      "widget": "707adc8",
+      "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. Reno requires one designated parking space for the ADU, located on your property. This matters most for garage conversions, where the space you are building over has to be replaced somewhere on the lot: a new pad, a widened driveway, or a reworked approach. We plan it into the site layout from the start, because on a tight lot it can be the thing that decides whether the project works.</p>"
+     },
+     {
+      "item": "2201",
+      "open": false,
+      "question": "Can an ADU replace my garage?",
+      "container": "b99a650",
+      "widget": "c482a72",
+      "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes, and garage conversions are often the most cost-effective route to a permitted ADU, since the shell already exists and it usually already matches the house. The thing to plan for is parking: converting the garage removes the space it provided, and Reno requires one on-site space for the ADU. We check zoning, setbacks and where the replacement parking goes before design begins.</p>"
+     },
+     {
+      "item": "2202",
+      "open": false,
+      "question": "Can I rent out my ADU?",
+      "container": "8c305cf",
+      "widget": "65055cb",
+      "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. Reno currently permits both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed during drafting but was removed from the final ordinance. The council indicated it would address short-term rentals separately for all structures, so confirm current rules before building a business case on nightly lets. Nevada has no state income tax, so rental income is taxed federally only. An ADU cannot be sold separately from the primary residence.</p>"
+     }
+    ]
+   },
+   "questions6": {
+    "items": {
+     "$items": {
+      "0": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Everything from foundation, framing and roofing through plumbing, electrical, HVAC, insulation, drywall and finishes to final inspection, plus utility and sewer connections.</p><p>Worth knowing what is typically not included: landscaping and irrigation beyond the work area, fencing restoration, and some storage and shelving. We go through the full scope with you before you sign, so there are no surprises at the end.</p>"
+      },
+      "1": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Yes. We provide a workmanship and structural warranty, and we review the coverage and its duration with you before the project begins.</p>"
+      },
+      "2": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">Inspections happen at stages through construction. We schedule them, meet the City of Reno inspector on site, and make sure each stage passes before work continues.</p>"
+      },
+      "3": {
+       "answer": "<p data-lfile-container=\"18da0f58-2818-46a3-ac12-74dec357b023\" data-pm-slice=\"1 1 []\">If something comes up, we review it with you first, explain the cost and timeline impact, and proceed only once you approve. Every change is confirmed in writing.</p>"
+      }
+     }
+    }
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "09f847f",
+    "widget": "52d624e"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "reviewsWall": null
+ }
+}

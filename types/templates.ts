@@ -1,5 +1,7 @@
 // Page templates built from sections (content/templates/*.json). A page type lists its sections in order, per site;
 // each section has its own settings and text. The CMS edits the same shape later (Payload "blocks").
+import type { FaqName } from '@/lib/data/faq';
+import type { SizedPhoto } from './photo';
 
 export interface Link {
   label: string;
@@ -235,18 +237,6 @@ export interface ProjectHighlightsSection {
   eyebrow: TemplateText;
 }
 
-export interface BuildLikeSection {
-  type: 'buildLike';
-  eyebrow: TemplateText;
-  title: TemplateText;
-  quote: Link;
-  /** Second button when no plan is close: the plans list */
-  plans: Link;
-  /** "See {plan}" */
-  planLink: TemplateText;
-  note: TemplateText;
-}
-
 export interface ProjectReviewsSection {
   type: 'projectReviews';
 }
@@ -264,9 +254,26 @@ export interface RelatedProjectsSection {
   text: TemplateText;
 }
 
+/** The client's design (main site): "A home like this on your lot": cost of a new one this size, the closest plan, fees, local rules */
+export interface BuildLikeSection {
+  type: 'buildLike';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  quote: Link;
+  /** Second button when no plan is close: the plans list */
+  plans: Link;
+  /** "See {plan}" */
+  planLink: TemplateText;
+  note: TemplateText;
+}
+
 export interface ProjectFaqSection {
   type: 'projectFaq';
-  /** Main site: the project's own questions first, under this heading. Left out: the site's common questions as captured */
+  /** The set of questions (content/faq/) */
+  questions: FaqName;
+  /** Reno pages not copied again from live: the head in the site's own questions design */
+  head?: FaqHead;
+  /** The client's design (main site): the project's own questions first, under this head, then the common ones */
   own?: FaqHead;
 }
 
@@ -281,38 +288,6 @@ export type ProjectSection =
   | RelatedProjectsSection
   | ProjectFaqSection;
 export type ProjectSectionType = ProjectSection['type'];
-
-// ---- event pages (content/templates/event-page.json)
-
-/** One field of the reservation form; its id is "imk-ev-{key}" and it is sent as form_fields[{key}] */
-export interface EventFormField {
-  key: string;
-  label: TemplateText;
-  placeholder: TemplateText;
-  type: 'text' | 'email' | 'tel';
-  autocomplete: string;
-  required?: boolean;
-  /** Takes the whole row */
-  full?: boolean;
-}
-
-/** The event itself: photo, facts, reservation card, about, map, and the bar on phones */
-export interface EventDetailsSection {
-  type: 'eventDetails';
-  eyebrow: TemplateText;
-  pastEyebrow: TemplateText;
-  reserve: { title: TemplateText; text: TemplateText; formName: TemplateText; fields: EventFormField[]; submit: TemplateText; fine: TemplateText };
-  headings: { about: TemplateText; learn: TemplateText; host: TemplateText; map: TemplateText };
-  bar: { label: TemplateText; price: TemplateText };
-}
-
-/** The blocks every event page of the site shows as captured (benefits, reviews, interior, projects, questions) */
-export interface EventSharedSection {
-  type: 'eventShared';
-}
-
-export type EventSection = EventDetailsSection | EventSharedSection;
-export type EventSectionType = EventSection['type'];
 
 // ---- model pages (content/templates/model-page.json)
 
@@ -333,7 +308,40 @@ export interface ModelStylesSection {
   type: 'modelStyles';
 }
 
-/** Main site: what the plan costs (with the calculator) and how it compares with the closest plans */
+/** "Build & Visualize Your Own ADU": the 3D design tool, opened on this plan */
+export interface ModelDesignerSection {
+  type: 'modelDesigner';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+  /** Four points; the title is bold */
+  points: { title: TemplateText; text: TemplateText }[];
+  button: TemplateText;
+  /** On the photo beside it */
+  photoLabel: TemplateText;
+}
+
+export interface ModelResourcesSection {
+  type: 'modelResources';
+  eyebrow: TemplateText;
+  title: TemplateText;
+  text: TemplateText;
+  /** Interior packages, open house (its photo is in the page styles), model catalog */
+  cards: { title: TemplateText; text: TemplateText; button: Link; photo?: SizedPhoto & { mediaId: number } }[];
+}
+
+export interface ModelReviewsSection {
+  type: 'modelReviews';
+}
+
+export interface ModelCtaSection {
+  type: 'modelCta';
+  title: TemplateText;
+  build: TemplateText;
+  consult: Link;
+}
+
+/** The client's design (main site): what the plan costs to build, and how it compares with the closest plans */
 export interface ModelBuySection {
   type: 'modelBuy';
   cost: { eyebrow: TemplateText; title: TemplateText };
@@ -348,23 +356,21 @@ export interface ModelBuySection {
   };
 }
 
-/** A block every model page of the site shows as captured; the designer and closing blocks link to this plan */
-export interface ModelSharedSection {
-  type: 'modelShared';
-  block: 'designer' | 'resources' | 'reviews' | 'cta';
-}
-
 export interface ModelRelatedSection {
   type: 'modelRelated';
 }
 
 export interface ModelFaqSection {
   type: 'modelFaq';
-  /** Main site: the plan's own questions first, under this head. Left out: the site's questions as captured */
+  /** The set of questions (content/faq/) */
+  questions: FaqName;
+  /** Reno pages not copied again from live: the head in the site's own questions design */
+  head?: FaqHead;
+  /** The client's design (main site): the plan's own questions first, under this head, then the common ones */
   own?: FaqHead;
 }
 
-export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelBuySection | ModelSharedSection | ModelRelatedSection | ModelFaqSection;
+export type ModelSection = ModelHeroSection | ModelOverviewSection | ModelStylesSection | ModelDesignerSection | ModelResourcesSection | ModelReviewsSection | ModelCtaSection | ModelBuySection | ModelRelatedSection | ModelFaqSection;
 export type ModelSectionType = ModelSection['type'];
 
 // ---- city ad landing pages (content/templates/landing-page.json)

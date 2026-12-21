@@ -1,0 +1,27 @@
+{
+ "path": "/terms-and-conditions/",
+ "root": {
+  "id": "25480",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-25480 imk-svc",
+  "custom": "1"
+ },
+ "order": [
+  "client/legalHero",
+  "client/legalText"
+ ],
+ "sections": {
+  "client/legalHero": {
+   "head": {
+    "id": "pg-title",
+    "eyebrow": "IMKAT Homes",
+    "title": "Terms and Conditions"
+   }
+  },
+  "client/legalText": {
+   "contents": true,
+   "html": "<h2 id=\"l0\">Terms and Conditions for imkatconstruction.com</h2><p>Updated: 4/19/23</p><p>Imkat Construction (“us,” “we,” or “our”) operates the website imkatconstruction.com (the “Website”). This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of Personal Information we receive from users of the Website.<br/>By using the Website, you agree to the collection and use of information in accordance with this policy.</p><h2 id=\"l1\">Use of Our Website</h2><p>You agree to use this website only for lawful purposes and in accordance with these Terms.</p> <p>You agree NOT to:</p> <p>• Use the website for fraudulent or illegal activities<br/>• Attempt to hack, disrupt, or damage the website<br/>• Copy or reproduce content without permission<br/>• Submit false or misleading information<br/>• Interfere with website security or operations</p> <p>We reserve the right to restrict or terminate access if misuse occurs.</p><h2 id=\"l2\">Services Disclaimer</h2><p>Information provided on our website is for general informational purposes only and does not constitute a binding offer.</p> <p>All services, pricing, timelines, and project details are subject to:</p> <p>• Site evaluations<br/>• Written agreements<br/>• Permits and approvals<br/>• Engineering and design requirements</p> <p>We do not guarantee project approval by local jurisdictions.</p><h2 id=\"l3\">Intellectual Property Rights</h2><p>All content on this website, including:</p><p>• Text<br/>• <a href=\"https://seo.games/\">SEO</a><br/>• Images<br/>• Logos<br/>• Designs<br/>• Layouts<br/>• Graphics</p><p>is the property of IMKAT Homes and protected by copyright and trademark laws.</p><p>You may not copy, distribute, or reuse content without written permission.</p><h2 id=\"l4\">Third-Party Links</h2><p>Our website may contain links to third-party websites for convenience.</p> <p>We are not responsible for:</p> <p>• Their content<br/>• Privacy practices<br/>• Policies<br/>• Services</p> <p>Use of third-party websites is at your own risk.</p><h2 id=\"l5\">Limitation of Liability</h2><p>To the fullest extent permitted by law, IMKAT Homes shall not be liable for:</p> <p>• Any indirect or incidental damages<br/>• Loss of data or profits<br/>• Website interruptions<br/>• Errors or inaccuracies<br/>• Unauthorized access to user data</p> <p>Your use of the website is at your own risk.</p><h2 id=\"l6\">No Professional Advice</h2><p>Content on this website does not constitute:</p> <p>• Legal advice<br/>• Financial advice<br/>• Engineering advice<br/>• Construction guarantees</p> <p>All project decisions should be based on official consultations and signed agreements.</p><h2 id=\"l7\">Privacy Policy</h2><p>Your use of our website is also governed by our Privacy Policy.</p> <p>Please review it here:<br/><strong><a href=\"/privacy-policy/\">Privacy Policy</a></strong></p>"
+  }
+ }
+}

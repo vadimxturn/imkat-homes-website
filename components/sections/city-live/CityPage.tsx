@@ -7,7 +7,7 @@ import { getSite, withSiteRating } from '@/lib/data/sites';
 import { polishHtml } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
 import { fillReviews } from '@/lib/reviews';
-import { officeLinks } from '@/lib/localSites';
+import { officeLinks, officeOf } from '@/lib/localSites';
 import type { CityPage as CityPageData } from '@/types/cityPage';
 import type { CityPageContext } from './context';
 import { SECTIONS } from './layouts';
@@ -17,7 +17,7 @@ export default function CityPage({ page, wpBase }: { page: CityPageData; wpBase:
   const site = getSite(reno ? 'reno' : 'main');
   // as for every page of its kind (lib/content.js): a city copied from a live office site links to our pages, a Reno
   // page gets the Nevada copy and the reviews slot
-  const office = page.copiedFrom.match(/imkatconstruction\.com\/(sacramento|san-jose|bay-area|walnut-creek)\//)?.[1];
+  const office = officeOf(page.copiedFrom);
   const own = (html: string) => (reno ? fillReviews(renoCopy(html)) : office ? officeLinks(html, office) : html);
   const c: CityPageContext = {
     polish: (html, eager) => polishHtml(own(html), { site: site.id, wpBase, reno, eager }),

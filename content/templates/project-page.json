@@ -1,7 +1,6 @@
 {
- "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. \"sharedFrom\" is the project whose common questions, reviews and call-to-action drawing the others show. Text may use {quote} (the estimate popup), {count} (photos) and {plan} (the closest plan). Main-site cost, matching homes and own questions come from lib/buyerPages.js (projectExtras). Rendered by components/templates/ProjectTemplate.tsx.",
+ "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. Text may use {quote} (the estimate popup) and {count} (photos). Questions: content/faq/. Rendered by components/templates/ProjectTemplate.tsx. \"renoLive\": what differs on the Reno pages copied again from live. buildLike and the questions' \"own\" head draw only on the client's pages (content/client-design.json).",
  "main": {
-  "sharedFrom": "/project/393-sqft-adu/",
   "sections": [
    {
     "type": "projectHeader",
@@ -24,7 +23,7 @@
      "location": "Location",
      "area": "Area",
      "bedrooms": "Bedrooms",
-     "year": "Year Built",
+     "year": "Year Build",
      "style": "Style",
      "bathrooms": "Bathrooms"
     },
@@ -82,13 +81,20 @@
    },
    {
     "type": "relatedProjects",
-    "cardLabels": { "bedroom": "Bedroom", "bedrooms": "Bedrooms", "bathroom": "Bathroom", "bathrooms": "Bathrooms", "view": "View project" },
+    "cardLabels": {
+     "bedroom": "Bedroom",
+     "bedrooms": "Bedroom",
+     "bathroom": "Bathroom",
+     "bathrooms": "Bathrooms",
+     "view": "View project"
+    },
     "eyebrow": "RELATED PROJECTS",
     "title": "Explore More Completed ADU Projects",
     "text": "See how other homeowners transformed their spaces with IMKAT. Each project is designed for comfort, value, and long-term performance — just like yours could be."
    },
    {
     "type": "projectFaq",
+    "questions": "common",
     "own": {
      "eyebrow": "FAQ",
      "title": "Questions about a home like this",
@@ -106,7 +112,6 @@
   ]
  },
  "reno": {
-  "sharedFrom": "/reno/project/393-sqft-adu/",
   "sections": [
    {
     "type": "projectHeader",
@@ -172,14 +177,55 @@
    },
    {
     "type": "relatedProjects",
-    "cardLabels": { "bedroom": "Bedroom", "bedrooms": "Bedrooms", "bathroom": "Bathroom", "bathrooms": "Bathrooms", "view": "View project" },
+    "cardLabels": {
+     "bedroom": "Bedroom",
+     "bedrooms": "Bedrooms",
+     "bathroom": "Bathroom",
+     "bathrooms": "Bathrooms",
+     "view": "View project"
+    },
     "eyebrow": "RELATED PROJECTS",
     "title": "Explore More Completed ADU Projects",
     "text": "See how other homeowners transformed their spaces with IMKAT. Each project is designed for comfort, value, and long-term performance — just like yours could be."
    },
    {
-    "type": "projectFaq"
+    "type": "projectFaq",
+    "questions": "common",
+    "head": {
+     "eyebrow": "FAQ",
+     "title": "Frequently Asked Questions About ADUs",
+     "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+     "help": {
+      "title": "Didn’t find your answer?",
+      "text": "Our team is happy to walk you through it.",
+      "link": {
+       "label": "Talk to an ADU Expert",
+       "href": "/contact-us/"
+      }
+     }
+    }
    }
   ]
+ },
+ "renoLive": {
+  "projectOverview": {
+   "factLabels": {
+    "year": "Year Build"
+   }
+  },
+  "projectCta": {
+   "text": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners.",
+   "phoneText": "You’ve read the tips — now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners.",
+   "points": [
+    "Free consultation & on-site assessment",
+    "250+ ADUs built in California",
+    "Flexible financing available"
+   ]
+  },
+  "relatedProjects": {
+   "cardLabels": {
+    "bedrooms": "Bedroom"
+   }
+  }
  }
 }

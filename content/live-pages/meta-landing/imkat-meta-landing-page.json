@@ -1,0 +1,56 @@
+{
+ "path": "/imkat-meta-landing-page/",
+ "root": {
+  "id": "28651",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-28651"
+ },
+ "order": [
+  "landingHero",
+  "aboutImkat"
+ ],
+ "sections": {
+  "landingHero": {
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-star\"></i>",
+      "html": "100+ 5 Star Reviews"
+     }
+    ]
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Sacramento's #1 ADU Builder"
+   },
+   "text": "<p class=\"text-sm md:text-lg text-muted-foreground max-w-xl md:leading-relaxed\">We’ll help you understand costs, financing options, timelines, and what it takes to build an ADU on your property.</p>",
+   "button": {
+    "href": "#",
+    "label": "Get an ADU Quote"
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-circle\"></i>",
+      "html": "250+ ADUs Built"
+     },
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-circle\"></i>",
+      "html": "Licensed &amp; Insured"
+     }
+    ]
+   },
+   "html": "<wistia-player aspect=\"1.7777777777777777\" media-id=\"93n5c0gpy4\" seo=\"false\"></wistia-player>"
+  },
+  "aboutImkat": {
+   "title": {
+    "tag": "h1",
+    "html": "About <span class=\"imkat-homes\"> Imkat Homes </span>"
+   },
+   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento.  By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p>"
+  }
+ }
+}

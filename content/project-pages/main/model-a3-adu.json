@@ -1,0 +1,89 @@
+{
+  "path": "/project/model-a3-adu/",
+  "file": "content/wp/html/project-model-a3-adu.html",
+  "title": "Model A3 ADU",
+  "location": "Sacramento, CA",
+  "area": "594",
+  "bedrooms": "1",
+  "bathrooms": "1",
+  "yearBuilt": "2024",
+  "style": "Modern",
+  "details": "Introducing our A3 model: a sleek, modern ADU featuring up to 16-foot tall ceilings and a contemporary design. This ADU is 594 SQFT featuring 1 bedroom and 1 bath. The starting price is $170,000.",
+  "highlightTitle": "ADU Details",
+  "highlightText": "With dark gray cabinets, custom white oak floating shelves, and black hardware finishes, it seamlessly matches the client’s main home while incorporating modern elements like a distinctive roofline. Complete with a luxurious curbless shower, this ADU redefines style and functionality.",
+  "tourUrl": "https://my.matterport.com/show/?m=zvgjATxunr5",
+  "videoUrl": "https://youtu.be/krqoYYGpYMs",
+  "videoCover": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075429/DJI_0335-min-scaled-1.webp",
+  "topPhotos": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+      "alt": "Model A3 ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075436/DSC2876-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075433/DSC2887-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075429/DJI_0335-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075428/DSC2938-min-scaled-1.webp",
+      "alt": ""
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075428/DSC02646-scaled-2.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075428/DSC2938-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075429/DJI_0335-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075430/DSC2896-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075430/DSC2929-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075431/DSC2908-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075432/DSC2869-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075432/DSC2923-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075433/DSC2887-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075434/DSC2890-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075434/DJI_0340-min-scaled-1.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075436/DSC2876-min-scaled-1.webp",
+      "alt": ""
+    }
+  ]
+}

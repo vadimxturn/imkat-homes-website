@@ -1,0 +1,182 @@
+{
+ "path": "/san-jose/pre-construction/",
+ "like": "/pre-construction/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "San Jose ADU Pre-Construction Services From Design to Permits and Engineering"
+   },
+   "text": "<p>From custom floor plans to stamped structural drawings and full permit management, we take your San Jose ADU from concept to city-approved plans without delays.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "San Jose &amp; Santa Clara County code specialists"
+      },
+      "3": {
+       "html": "250+ plans completed across San Jose"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "<p>Pre-construction is the architectural planning, engineering, and city approval phase of your ADU project, the stage that determines whether your build runs smoothly or stalls in plan check.<br/><br/>At IMKAT Homes, we complete every pre-construction step in-house: 3D architectural design, structural engineering, Title 24 energy calculations, site plans, and full permit management with the City of San Jose or Santa Clara County. You get build-ready drawings and exact construction pricing without guesswork.</p>"
+  },
+  "reasons": {
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Once architectural plans and structural engineering are finalized, your construction quote is exact.</p>"
+     },
+     "1": {
+      "text": "<p>Every sheet is drafted to meet San Jose zoning, Title 24 energy, fire, and seismic codes.</p>"
+     }
+    }
+   },
+   "text6": "<p>Complete, accurate plans that get approved faster by Bay Area &amp; CA cities.</p>"
+  },
+  "processSlider": {
+   "text": "We manage your San Jose ADU’s architectural design, engineering, and city permitting in a guided seven-step workflow so you always know what happens next.<br/>"
+  },
+  "cardsAndPhoto": {
+   "text": "<p>Your ADU requires a complete set of architectural drawings, engineering calculations, and energy reports before construction can begin. We prepare every document in-house for a smooth San Jose permit approval.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Dimensioned floor plans, roof plans, exterior elevations, and interior layouts."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Photorealistic 3D previews so you can visualize your finished ADU."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Seismic load calculations, framing plans, and foundation details."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Property lines, setbacks, easements, utilities, and ADU footprint mapped accurately."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "Mandatory California energy efficiency compliance calculations and specifications."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "Full submittal package filed directly with your city or county building department."
+      }
+     },
+     "6": {
+      "card": {
+       "description": "We handle plan-check comments, revisions, and resubmittals until permit issuance."
+      }
+     },
+     "7": {
+      "card": {
+       "description": "Finalized, stamped construction drawings ready for your build crew."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your San Jose pre-construction phase starts with architectural design, structural engineering, and permitting all handled by one team."
+   }
+  },
+  "photoPanel": {
+   "title": {
+    "html": "Designed to Make Your San Jose ADU Faster, Safer, and Stress-Free"
+   },
+   "text": "<p>Before construction begins, thorough pre-construction engineering protects your schedule, build budget, and peace of mind. IMKAT coordinates every technical detail up front so you avoid mid-build redesigns, plan-check bottlenecks, or surprise utility upgrades.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Guaranteed local compliance:</span> Engineered for San Jose, Santa Clara County, and California ADU laws."
+      },
+      "3": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fixed construction pricing:</span> Itemized build quotes based on stamped plans, never guesswork."
+      },
+      "4": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Zero mid-build surprises:</span> Utility, fire-access, and setback requirements are solved before trenching starts."
+      }
+     }
+    }
+   }
+  },
+  "nextSteps": {
+   "text": "<p>Every stage of pre-construction plays a critical role in your project’s success. Explore our in-house design, engineering, and permitting services to see how we prepare your San Jose ADU for construction.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Custom floor plans, exterior elevations, and 3D visuals tailored to your San Jose lot.</p>",
+      "button": {
+       "href": "/san-jose/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p>Stamped structural calculations, seismic framing plans, foundation details, and Title 24 energy reports.</p>",
+      "button": {
+       "href": "/san-jose/engineering/"
+      }
+     },
+     "2": {
+      "text": "<p>We submit your plan package to the city, address plan-check comments, and secure permit approval.</p>",
+      "button": {
+       "href": "/san-jose/permits/"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>ADUs offer several advantages:</p><ul><li><strong>Rental income:</strong> one-bedroom ADUs rent for about $2,770 a month in San Jose.</li><li><strong>Room for family:</strong> a parent or adult child lives on the property with their own kitchen, bath, and entrance.</li><li><strong>Flexibility:</strong> the same building works as an office now and a rental later.</li><li><strong>Property value:</strong> permitted, rentable square footage an appraiser can count.</li></ul>"
+     },
+     "1": {
+      "answerHtml": "<p>An ADU can share water, sewer, and electrical with your house, or run separate meters. The item that catches San Jose homeowners is the panel: many houses run 100-amp service, which cannot carry an all-electric ADU without an upgrade.</p>"
+     },
+     "2": {
+      "question": "How much does it cost to build an ADU in San Jose?",
+      "answerHtml": "<p>San Jose runs $350 to $650 per sq ft, with most projects between $450 and $550. A 450 sq ft garage conversion is roughly $170,000 to $250,000; a 600 sq ft detached one-bedroom roughly $350,000 to $500,000. Figures include design and engineering. Permit fees, utilities, and panel upgrades are quoted separately.</p>"
+     },
+     "3": {
+      "question": "How long does permitting take?",
+      "answerHtml": "<p>State law gives the city 60 days once your application is complete. In practice San Jose medians four to five months, because each round of plan-check corrections restarts the clock.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>Yes, on leases of 30 days or more. Short-term rentals under 30 days are separately regulated in San Jose.</p>"
+     },
+     "5": {
+      "question": "What are California's size limits for ADUs?",
+      "answerHtml": "<ul><li><strong>Detached ADUs:</strong> up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> up to <strong>50% of the primary home’s floor area</strong>, or 800 sq. ft., whichever is greater.</li><li><strong>JADUs:</strong> max <strong>500 sq. ft.</strong></li></ul>"
+     },
+     "6": {
+      "answerHtml": "<p>Usually no. An ADU is part of your parcel. <strong>AB 1033</strong> lets a city permit condo conversion and separate sale, but only where adopted; confirm San Jose status with the city. <strong>SB 9</strong> is lot splits, a different mechanism.</p>"
+     },
+     "7": {
+      "answerHtml": "<p>Only the new unit is reassessed; your house keeps its Prop 13 basis. The assessor adds the ADU’s value at roughly 1 to 1.25% a year. On a $400,000 ADU in Santa Clara County, budget around $4,000 to $5,000 annually, and confirm with the county assessor. Prop 13 then caps increases at 2%.</p>"
+     },
+     "8": {
+      "answerHtml": "<p>Yes! We partner with <a href=\"https://www.renofi.com/\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/san-jose/adu-finance/\">Learn More Here</a></p>"
+     }
+    }
+   }
+  }
+ }
+}

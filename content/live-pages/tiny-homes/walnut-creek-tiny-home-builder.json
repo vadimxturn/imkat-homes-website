@@ -1,0 +1,236 @@
+{
+ "path": "/walnut-creek/tiny-home-builder/",
+ "like": "/tiny-home-builder/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "title": "Build Your Tiny Home in Walnut Creek With a Trusted Local Builder",
+    "text": "From custom floor plans to final construction, we make the entire East Bay building process simple, guided, and completely stress-free."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/walnut-creek/adu-projects/"
+     }
+    }
+   },
+   "checks": [
+    "250+ Backyard Homes Completed",
+    "Fast permitting & quick build times",
+    "Fully licensed, bonded & insured in California",
+    "Transparent, fixed pricing, no hidden fees"
+   ],
+   "chip": {
+    "text": "Custom Layouts Designed for Your Property"
+   }
+  },
+  "photoPanel": {
+   "text": "<p>Tiny homes are thoughtfully designed mini-houses that give you everything you need in a compact, modern layout. Complete with a bedroom, bathroom, kitchen, and living space, they are perfect when you want more room without the cost or stress of a major home addition.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "250 to 800 sq ft of well-designed living space"
+      },
+      "3": {
+       "html": "Custom exterior and interior finish design"
+      },
+      "4": {
+       "html": "Built directly on your Walnut Creek property"
+      }
+     }
+    }
+   }
+  },
+  "modelTabs": {
+   "text": "<p>Every property and family is different, which is why we offer tiny home models in multiple sizes and layouts. Whether you want a simple studio, a cozy one-bedroom layout, or a spacious unit with extra room to breathe, we help you choose a design that fits your needs and your space.</p>"
+  },
+  "client/steps": {
+   "head": {
+    "text": "Building a tiny home should not feel confusing or stressful. Our team handles every step from design and engineering to permits and construction so you always know what is happening and what comes next."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "text": "We walk your property, discuss your goals, and confirm what layouts will work best for your lot."
+     },
+     "1": {
+      "text": "Our architectural team creates custom floor plans tailored to your East Bay property and lifestyle."
+     },
+     "2": {
+      "text": "We prepare structural calculations and Title 24 reports for strict California code compliance."
+     },
+     "3": {
+      "text": "Our permitting experts submit your package to Walnut Creek or your local city and handle all reviewer revisions."
+     },
+     "4": {
+      "text": "We grade the land, trench utilities, and pour a solid foundation for your tiny home."
+     },
+     "5": {
+      "text": "Our licensed crews handle framing, electrical, plumbing, and interior finish installation."
+     },
+     "6": {
+      "text": "We complete the final city inspection and hand over the keys to your new home."
+     }
+    }
+   }
+  },
+  "localBuilderCalifornia": {
+   "title": {
+    "html": "A Local Builder East Bay Families Trust"
+   },
+   "text": "<p>We have helped hundreds of homeowners create safe, comfortable, modern backyard homes. With transparent pricing, clear communication, and a fully guided process, IMKAT makes building a tiny home simple and stress-free.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "We specialize in California tiny home construction, local zoning, and building codes so your project is always compliant and built the right way."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Proven experience designing, permitting, and building high-quality tiny homes across Walnut Creek, Contra Costa County, and the Bay Area."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Clear, upfront estimates with no hidden fees. You will always know your exact tiny home cost before we begin."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Our in-house team handles all architectural drawings, structural engineering, and Title 24 reports, speeding up approvals and avoiding delays."
+      }
+     },
+     "4": {
+      "card": {
+       "description": "Fully licensed, bonded, and insured tiny home builders with years of hands-on California construction expertise."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "From your first consultation to the final walkthrough, we manage everything so your tiny home build feels predictable, organized, and hassle-free."
+      }
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "text": "From modern studios to cozy one-bedroom layouts, here are a few of the tiny homes we have completed for families across California. Every project is designed to fit the homeowner’s space, needs, and lifestyle.",
+    "link": {
+     "href": "/walnut-creek/adu-projects/"
+    }
+   }
+  },
+  "client/split": {
+   "head": {
+    "text": "IMKAT Homes helps you turn your dream tiny home into reality with simple, flexible financing options. Whether you are using home equity or starting from scratch, we will guide you to the plan that fits your budget."
+   },
+   "cta": {
+    "href": "/walnut-creek/adu-finance/"
+   }
+  },
+  "client/regions": {
+   "head": {
+    "title": "We Build Tiny Homes Across the East Bay",
+    "text": "Our team proudly designs and builds custom tiny homes for homeowners throughout Contra Costa County, Alameda County, and the broader San Francisco Bay Area. If you are in the East Bay, there is a good chance we serve your neighborhood."
+   },
+   "regions": [
+    {
+     "title": "Contra Costa County",
+     "cities": [
+      {
+       "name": "Moraga",
+       "href": "/cities/moraga-adu-builder/"
+      },
+      {
+       "name": "San Ramon",
+       "href": "/cities/san-ramon-adu-builder/"
+      },
+      {
+       "name": "Alamo",
+       "href": "/cities/alamo-adu-builder/"
+      },
+      {
+       "name": "Diablo",
+       "href": "/cities/diablo-adu-builder/"
+      },
+      {
+       "name": "Clayton",
+       "href": "/cities/clayton-adu-builder/"
+      },
+      {
+       "name": "Danville",
+       "href": "/cities/danville-adu-builder/"
+      },
+      {
+       "name": "Blackhawk",
+       "href": "/cities/blackhawk-adu-builder/"
+      },
+      {
+       "name": "Concord",
+       "href": "/cities/concord-adu-builder/"
+      },
+      {
+       "name": "Orinda",
+       "href": "/cities/orinda-adu-builder/"
+      },
+      {
+       "name": "Martinez",
+       "href": "/cities/martinez-adu-builder/"
+      },
+      {
+       "name": "Pleasant Hill",
+       "href": "/cities/pleasant-hill-adu-builder/"
+      },
+      {
+       "name": "Lafayette",
+       "href": "/cities/lafayette-adu-builder/"
+      }
+     ]
+    }
+   ]
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Let's Build Your Walnut Creek Tiny Home Together"
+   },
+   "text": "<p>Bring your backyard vision to life. IMKAT Homes designs and builds beautiful, code-approved tiny homes for East Bay families looking to maximize their property.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site backyard assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      },
+      "2": {
+       "html": "Flexible tiny home financing options available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Let's Build Your Walnut Creek Tiny Home Together"
+   },
+   "text2": "<p>Bring your backyard vision to life. IMKAT Homes designs and builds beautiful, code-approved tiny homes for East Bay families looking to maximize their property.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site backyard assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured Walnut Creek ADU builders"
+      },
+      "2": {
+       "html": "Flexible tiny home financing options available"
+      }
+     }
+    }
+   }
+  }
+ }
+}

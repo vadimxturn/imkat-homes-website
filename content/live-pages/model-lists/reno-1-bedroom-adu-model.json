@@ -1,0 +1,162 @@
+{
+ "path": "/reno/1-bedroom-adu-model/",
+ "like": "/1-bedroom-adu-model/",
+ "order": [
+  "hero",
+  "categoryModels",
+  "benefits",
+  "cardsAndPhoto",
+  "paymentPlans",
+  "liveReviews",
+  "buildBanner"
+ ],
+ "sections": {
+  "hero": {
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Explore IMKAT’s most-loved one-bedroom ADUs: energy-efficient, permit-ready, and designed for rental income, guest living or family comfort. Every model below fits comfortably within Reno’s ADU size standards on a qualifying lot.</p>",
+   "button2": {
+    "href": "/reno/adu-projects/"
+   },
+   "photo4": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list4": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   }
+  },
+  "categoryModels": {
+   "title": {
+    "html": "Find the Right 1-Bedroom ADU for Your Property"
+   },
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Browse our one-bedroom models, each designed for comfort, efficiency and long-term value. Filter by size or budget to find the best fit for your lot.</p>"
+  },
+  "benefits": {
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Reno legalized accessory dwelling units citywide in October 2025. From rental income to multigenerational living, an ADU adds long-term value and flexibility to a lot you already own.</p>",
+   "title2": {
+    "html": "Earn Rental Income"
+   },
+   "text2": "<p>Earn up to <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: bold; line-height: normal;\">$2,500/month</span> in rental income from your backyard.</p>",
+   "title3": {
+    "html": "Expand Your Living Space"
+   },
+   "text3": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "title4": {
+    "html": "Expand Your Living Space"
+   },
+   "text4": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Add a finished, permitted unit with its own kitchen and bath: room for guests, a home office, or family staying close.</p>",
+   "photo2": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "title5": {
+    "html": "Permit-Ready Construction"
+   },
+   "text5": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">IMKAT handles design, City of Reno permitting and construction start to finish.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Add Value to Your Property"
+      },
+      "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">A permitted ADU adds usable square footage and a second income stream to your lot.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "eyebrow": "<p>Built with Everything You Need, No Hidden Costs</p>",
+   "title": {
+    "html": "From Structure to Style, It's All Included"
+   },
+   "title2": {
+    "html": "From Structure to Style, It's All Included"
+   },
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">Every IMKAT one-bedroom ADU is delivered as a complete, move-in-ready home, with premium materials, efficient systems and finishes built to last.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Foundation, framing, roofing, plumbing and electrical, managed by one project team."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Flooring, paint, lighting and trim included. It feels like a home from day one."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Cabinets, efficient appliances and quartz countertops designed for a compact footprint."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Modern shower systems, water-saving fixtures and quality vanities."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Built for Reno's Climate",
+       "description": "Insulated walls, LED lighting, HVAC sized for hot summers and cold winters, and solar-ready options."
+      }
+     },
+     "5": {
+      "card": {
+       "description": "We handle City of Reno permits, site grading and utility connections, with workmanship and structural warranty coverage."
+      }
+     }
+    }
+   }
+  },
+  "paymentPlans": {
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 3 []\">A one-bedroom ADU is one of the most practical ways to add value and income to a Reno property, and our financing partners let you build now and pay over time.</p>",
+   "button": {
+    "href": "/reno/adu-finance/"
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "dbfd0f0",
+    "widget": "4300de7"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "text": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">You have seen the models. Now let’s see what your lot will take. IMKAT designs and builds permitted one-bedroom ADUs across Reno, Sparks and Washoe County.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   },
+   "text2": "<p data-lfile-container=\"bd38c606-779d-4617-9621-96780c42b8ab\" data-pm-slice=\"1 1 []\">You have seen the models. Now let’s see what your lot will take. IMKAT designs and builds permitted one-bedroom ADUs across Reno, Sparks and Washoe County.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "250+ ADUs built in California"
+      }
+     }
+    }
+   }
+  },
+  "reviewsWall": null
+ }
+}

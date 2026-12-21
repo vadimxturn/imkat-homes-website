@@ -1,0 +1,61 @@
+{
+ "path": "/walnut-creek/about-us/",
+ "like": "/about-us/",
+ "sections": {
+  "milestones": {
+   "title": {
+    "html": "<span style=\"color: var(--Foundation-Primary-primary-500, #D7B285);font-family: Montserrat;font-size: 32px;font-style: italic;font-weight: 500;line-height: 132%;letter-spacing: -0.64px\"> 250+ </span> ADUs Completed. Rated 4.9 on Google."
+   },
+   "text": "<p>IMKAT Homes is a full-service ADU builder creating functional, modern spaces that fit your family’s needs and your Walnut Creek property’s potential.</p>"
+  },
+  "hero": {
+   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019 we had expanded into general contracting, covering home remodels, new construction and commercial projects. In 2020 we built our first custom accessory dwelling unit in Sacramento. By the end of 2021 ADUs had become our specialty, and every part of the company was built around designing and constructing them well. Today we bring that same in-house team to Walnut Creek and the surrounding Contra Costa communities. Our Pleasanton office is about 20 minutes away, and our designers, permit coordinators and build crews work alongside each other on every project.</p>"
+  },
+  "mission": {
+   "title4": {
+    "html": "Our mission is simple: make quality housing accessible and effortless for California homeowners. In Walnut Creek, that means backyard homes that suit established neighborhoods and hillside lots, designed to match your home and built to last."
+   },
+   "title6": {
+    "html": "ADUs designed &amp; built"
+   }
+  },
+  "numbers": {
+   "button": {
+    "href": "/walnut-creek/adu-models/"
+   }
+  },
+  "people": {
+   "text": "<p>Our success comes from teamwork, transparency and a shared commitment to quality. Every IMKAT project reflects the people behind it.</p>"
+  },
+  "scrollStory": {
+   "html": "<div class=\"sticky-wrapper\" id=\"wrapper\">\n<div class=\"custom-fixed-section\" id=\"section\">\n<div class=\"custom-inner\">\n<div class=\"left-col\">\n<div class=\"left-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small Sacramento team to 250+ ADUs across Northern California, every milestone reflects our commitment to quality and trust.</p>\n</div>\n</div>\n<div class=\"right-col\">\n<div class=\"image-track\" id=\"track\">\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062553/Group-4-1.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062527/Group-4-2.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062530/Group-4-3.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062532/Group-4-4.png\"/></div>\n</div>\n</div>\n<div class=\"mobile-col\">\n<div class=\"mobile-track\" id=\"mobileTrack\">\n<div class=\"mobile-block\">\n<div class=\"left-card mobile-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small Sacramento team to 250+ ADUs across Northern California, every milestone reflects our commitment to quality and trust.</p>\n</div>\n</div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080514/Group-4-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080508/Group-4-5-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080511/Group-4-3-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080510/Group-4-4-1-1.svg\"/></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<script type=\"text/imkat-inline\">\n(() => {\n  const wrapper = document.getElementById('wrapper');\n  const track = document.getElementById('track');          // desktop\n  const mobileTrack = document.getElementById('mobileTrack'); // mobile\n\n  function getAlignTop(trackEl) {\n    // mobile track uses larger offset\n    if (trackEl === mobileTrack) return 280;\n\n    // desktop track\n    return 163;\n  }\n\n  function animate(trackEl) {\n    if (!trackEl) return;\n\n    const ALIGN_TOP = getAlignTop(trackEl);\n\n    const blocks = trackEl.children;\n    const rect = wrapper.getBoundingClientRect();\n    const viewport = window.innerHeight;\n    const totalScroll = wrapper.offsetHeight - viewport;\n    const scrolled = Math.min(Math.max(-rect.top, 0), totalScroll);\n    const progress = scrolled / totalScroll;\n\n    const lastBlock = blocks[blocks.length - 1];\n    const maxTranslate = lastBlock.offsetTop - ALIGN_TOP;\n\n    trackEl.style.transform =\n      `translateY(${-Math.min(progress * maxTranslate, maxTranslate)}px)`;\n  }\n\n  function update() {\n    animate(track);        // desktop\n    animate(mobileTrack);  // mobile\n  }\n\n  window.addEventListener('scroll', update);\n  window.addEventListener('resize', update);\n})();\n</script>"
+  },
+  "recentProjects": {
+   "text": "<p>Explore a few of our recently built ADUs across Northern California, designed to offer comfort, physical accessibility, and lifelong independence for retirees.</p>"
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About IMKAT",
+    "text": "Who we are, how we work, and what it is like to build with us in Walnut Creek."
+   },
+   "items": [
+    {
+     "question": "When did IMKAT Homes start?",
+     "answerHtml": "<p>The Katrenyak brothers founded IMKAT in 2016 as a restoration and drywall company. We moved into general contracting in 2019, built our first ADU in 2020, and have specialized in ADUs since 2021.</p>"
+    },
+    {
+     "question": "How many ADUs has IMKAT built so far?",
+     "answerHtml": "<p>More than 250, with new projects completed every month. Our in-house design, permitting and construction teams let us run many projects at once without handing work between separate firms.</p>"
+    },
+    {
+     "question": "Why do homeowners trust IMKAT with their ADU?",
+     "answerHtml": "<p>Because the whole project stays with one team. Design, engineering, permits and construction are all in-house, so you have one point of contact from start to finish. We have completed 250+ ADUs, hold a 4.9 Google rating, and are fully licensed and insured (CSLB #1094866).</p>"
+    },
+    {
+     "question": "Do you build in Walnut Creek?",
+     "answerHtml": "<p>Yes. We build across Walnut Creek and nearby Contra Costa communities, including Lafayette, Pleasant Hill, Concord, Danville, Alamo and San Ramon. Tell us your address and we will confirm what your city or the county allows on your lot.</p>"
+    }
+   ]
+  }
+ }
+}

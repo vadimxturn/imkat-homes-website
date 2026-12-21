@@ -14,6 +14,8 @@ import PostTemplate from '@/components/templates/PostTemplate';
 import ProjectTemplate from '@/components/templates/ProjectTemplate';
 import EventTemplate from '@/components/templates/EventTemplate';
 import ModelTemplate from '@/components/templates/ModelTemplate';
+import PackageTemplate from '@/components/templates/PackageTemplate';
+import LivePageTemplate from '@/components/templates/LivePageTemplate';
 import LandingTemplate from '@/components/templates/LandingTemplate';
 import OfficeHomeTemplate from '@/components/templates/OfficeHomeTemplate';
 import { officeHeroSource } from '@/lib/data/officeHomes';
@@ -21,11 +23,13 @@ import { getLanding } from '@/lib/data/landings';
 import { landingHeroSource } from '@/lib/data/landingFragments';
 import { getSite } from '@/lib/data/sites';
 import { getCityPage } from '@/lib/data/cityPages';
+import { isClientDesign } from '@/lib/clientDesign';
+import { getModel } from '@/lib/data/models';
 import { phoneDashed, phonePatterns } from '@/lib/text/phone';
 import type { PageTemplateRef } from '@/types/content';
 
 // The components that draw the page types built from data
-const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate, model: ModelTemplate, landing: LandingTemplate, officeHome: OfficeHomeTemplate };
+const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate, model: ModelTemplate, package: PackageTemplate, live: LivePageTemplate, landing: LandingTemplate, officeHome: OfficeHomeTemplate };
 // Templates whose hero photo is a background in the page styles: the captured hero, to find that photo and preload it
 const HERO_SOURCE: Partial<Record<PageTemplateRef['type'], (path: string) => string>> = {
   landing: (p) => landingHeroSource(getLanding(p)!),
@@ -79,14 +83,15 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const reno = page.site === 'reno' || /^extra:\/reno\//.test(page.id);
   // the site's number, for public/wp/js/site-extra.js (it cannot read content/settings/sites.json)
   const phone = reno ? RENO : MAIN;
-  const template = page.template;
+  // a page built in code brings its own HTML, whatever page its record was taken from
+  const template = htmlOverride === undefined ? page.template : undefined;
   const Template = template && TEMPLATES[template.type];
   const html = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
   const globalCss = page.globalCss || '/wp/css/global.css';
-  // most templates' hero is a real <img> that the browser finds by itself. A live city page's hero is a background
-  // in its post styles: found in its copy from live, the source of its data (content/city-pages/)
-  const cityCopy = template?.type === 'city' && getCityPage(template.path);
-  const heroSource = cityCopy
+  // most templates' hero is a real <img> that the browser finds by itself. The hero of a live city or model page is a
+  // background in its post styles: found in its copy from live, the source of its data
+  const liveCopy = (template?.type === 'city' && !isClientDesign(template.path) && getCityPage(template.path)) || (template?.type === 'model' && getModel(template.path)?.live) || template?.type === 'live';
+  const heroSource = liveCopy
     ? polishHtml(pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno })
     : template ? HERO_SOURCE[template.type]?.(template.path) : html;
   const [heroPhone, heroDesktop] = heroSource ? heroPhotos([globalCss, ...page.css, '/wp/css/custom.css', '/wp/css/site-extra.css'], heroSource, page.bodyClass) : [];

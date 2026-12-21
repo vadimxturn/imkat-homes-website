@@ -15,9 +15,9 @@ export function readGallery(widget: string, slideshow: string, where: string): G
   const settings = attr(widget, 'data-settings') ?? '';
   const inner = widget.slice(widget.indexOf('>') + 1, widget.lastIndexOf('</')).trim();
   const photos: GalleryPhoto[] = [];
-  for (const [item] of inner.matchAll(/<a class="e-gallery-item[\s\S]*?<\/a>/g)) {
+  for (const [item] of inner.matchAll(/<a\b[^>]*class="e-gallery-item[\s\S]*?<\/a>/g)) {
     const link = item.match(/^<a\b[^>]*>/)![0];
-    const image = item.match(/<div aria-label[^>]*>/)?.[0] ?? '';
+    const image = item.match(/<div\b[^>]*aria-label[^>]*>/)?.[0] ?? '';
     const settings = attr(link, 'data-e-action-hash')?.match(/settings%3D([A-Za-z0-9+/]+(?:%3D)*)$/)?.[1];
     const lightbox = settings ? (JSON.parse(Buffer.from(settings.replace(/%3D/g, '='), 'base64').toString('utf8')) as { id?: number }) : {};
     photos.push({
@@ -52,6 +52,7 @@ export function readImg(tag: string): SizedPhoto {
     ...(srcset !== undefined && { srcset: decode(srcset) }),
     ...(sizes !== undefined && { sizes: decode(sizes) }),
     ...(loading !== undefined && { loading }),
+    ...(loading !== 'eager' && attr(tag, 'fetchpriority') === 'high' && { first: true as const }),
     ...(decoding !== undefined && { decoding }),
   };
 }

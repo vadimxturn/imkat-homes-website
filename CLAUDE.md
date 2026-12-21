@@ -10,6 +10,10 @@ same text, same photos, same buttons. Faster and more stable, nothing else.
   looks better, even on one page, even "just on phones". Between December 10 and 14, 2026 sessions did exactly that
   on about 300 pages, and the owner had to pay for the work twice to undo it.
 - Converting code (WordPress HTML to React/TypeScript components) is the job. The result must look the same as before.
+- **Exception: the client's own designs (Vadim, December 19, 2026).** The pages in `content/client-design.json` and the
+  project and model cards in `public/wp/css/custom.css` are his design, not a mistake: rule 0 does not apply to them.
+  Never restyle, reorder, remove or "bring back to live" any of them, never copy them from live again (the copy tools
+  refuse them), and never take a page off that list, unless the client asks for it in chat. Content fixes on them stay.
 - Allowed changes: real bugs (broken link, overlap, text cut off), and changes the user asks for in chat by name.
   Agreed so far: the ADU count "250+"; project order from the CMS; never a Nevada licence on Reno pages.
 - If you are not sure whether something matches live, open the same page on https://imkatconstruction.com and compare,

@@ -2,7 +2,7 @@
 // content/extra/reno-cities.json; here the captured page records keep their title, description and address, and get
 // structured data for the area they serve.
 import cities from '@/content/extra/reno-cities.json';
-import recaptured from '@/content/wp/recaptured.json';
+import { liveCopy } from '@/lib/clientDesign';
 import { localBusinessSchema } from '@/lib/schema/business';
 import type { PageRecord } from '@/types/content';
 
@@ -19,7 +19,7 @@ export function buildRenoCities(pages: Record<string, PageRecord>): Record<strin
           {
             ...page,
             // a page copied again from live (content/wp/recaptured.json) is drawn from that copy, not the template
-            id: p in recaptured ? page.id : `extra:${p}`,
+            id: liveCopy(p) ? page.id : `extra:${p}`,
             schema: [...page.schema, localBusinessSchema({ site: 'reno', path: p, placeName: city.name, description: page.description, areaType: 'Place' })],
           },
         ];

@@ -34,7 +34,7 @@ export function imgTag(photo: SizedPhoto, className: string): string {
     `alt="${esc(photo.alt)}"`,
     `class="${className}"`,
     photo.decoding ? `decoding="${photo.decoding}"` : '',
-    photo.loading === 'eager' ? 'fetchpriority="high"' : '',
+    photo.loading === 'eager' || photo.first ? 'fetchpriority="high"' : '',
     photo.height !== undefined ? `height="${photo.height}"` : '',
     photo.loading ? `loading="${photo.loading}"` : '',
     photo.sizes !== undefined ? `sizes="${esc(photo.sizes)}"` : '',

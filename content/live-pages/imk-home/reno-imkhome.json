@@ -1,0 +1,648 @@
+{
+ "path": "/reno/imkhome/",
+ "like": "/imkhome/",
+ "order": [
+  "hero",
+  "typesBuild",
+  "backyardCustomBuilds",
+  "getOffCustom",
+  "modelTabs",
+  "financeCalculator",
+  "scrollStory",
+  "liveReviews",
+  "benefits",
+  "creatingSpacesWhere",
+  "client/openHouse",
+  "overBuiltFamilies",
+  "noTemplateBuilds",
+  "client/interior",
+  "journeyScroll",
+  "exploreModels",
+  "client/financing",
+  "latestCards",
+  "faq"
+ ],
+ "sections": {
+  "hero": {
+   "html": "<style>\n/* ===== Scoped to avoid Elementor conflicts ===== */\n.elementor-slideshow-bg {\n  position: relative;\n  width: 100%;\n  height: 840px;\n  overflow: hidden;\n}\n\n/* ===== Slides ===== */\n.elementor-slideshow-bg .slides {\n  position: absolute;\n  inset: 0;\n}\n\n.elementor-slideshow-bg .slide {\n  position: absolute;\n  inset: 0;\n  background-size: cover;\n  background-position: center;\n  opacity: 0;\n  transition: opacity 1.2s ease-in-out;\n}\n\n.elementor-slideshow-bg .slide.active {\n  opacity: 1;\n}\n/* ===== Bottom Gradient Overlay ===== */\n.elementor-slideshow-bg::after {\n  content: \"\";\n  position: absolute;\n  left: 0;\n  bottom: 0;\n  width: 100%;\n  height: 45%; /* adjust fade height */\n  background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 37.56%, #000 100%), url(<path-to-image>) lightgray 50% / cover no-repeat;\n  pointer-events: none;\n  z-index: 2;\n  background: linear-gradient(\n    180deg,\n    rgba(0, 0, 0, 0) 0%,\n    rgba(0, 0, 0, 1) 100%\n  );\n}\n\n\n/* ===== Tab Controls (Desktop & Tablet) ===== */\n.elementor-slideshow-bg .controls {\n  position: absolute;\n  bottom: 40px;\n  right: 40px;\n  display: flex;\n  background: rgba(0, 0, 0, 0.24);\n  border-radius: 80px;\n  overflow: hidden;\n  z-index: 5;\n  padding: 4px 8px;\n  gap: 8px;\n}\n\n.elementor-slideshow-bg .controls button {\n  padding: 8px 12px;\n  background: transparent;\n  cursor: pointer;\n  font-family: Montserrat, sans-serif;\n  font-size: 12px;\n  font-weight: 500;\n  line-height: 160%;\n  letter-spacing: -0.12px;\n  color: rgba(255, 255, 255, 0.5);\n  border: none;\n  border-radius: 24px;\n  white-space: nowrap;\n  transition: all 0.35s ease;\n}\n\n.elementor-slideshow-bg .controls button.active {\n  color: #F0E9D8;\n  border: 1px solid #F0E9D8;\n}\n\n/* ===== MOBILE ONLY ===== */\n@media (max-width: 767px) {\n  .elementor-slideshow-bg {\n    height: 820px;\n    \n  }\n  .elementor-slideshow-bg::after {\n    height: 100%;\n    background: linear-gradient(\n      180deg,\n      rgba(0, 0, 0, 0.00) 37.56%,\n      #000 77.67%\n    );\n  }\n\n  .elementor-slideshow-bg .controls {\n    left: 50%;\n    right: auto;\n    bottom: 24px;\n    transform: translateX(-50%);\n    width: 90%;                 /* ✅ key change */\n    padding: 6px;\n    gap: 6px;\n  }\n\n  .elementor-slideshow-bg .controls button {\n    flex: 0 0 auto;             /* inactive = fixed */\n    padding: 8px 12px;\n    min-width: 44px;\n    text-align: center;\n  }\n\n  .elementor-slideshow-bg .controls button.active {\n    flex: 1;                    /* ✅ only active expands */\n    padding: 8px 16px;\n  }\n}\n</style>\n<div class=\"elementor-slideshow-bg\">\n<div class=\"slides\">\n<div class=\"slide active\" style=\"background-image:url('http://darkviolet-bat-591627.hostingersite.com/wp-content/uploads/2025/12/1-Bedroom-1.webp');\"></div>\n<div class=\"slide\" style=\"background-image:url('http://darkviolet-bat-591627.hostingersite.com/wp-content/uploads/2025/12/2-Bedroom.webp');\"></div>\n<div class=\"slide\" style=\"background-image:url('https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01062038/ADU-Content-IMKAT-Marketing.jpg');\"></div>\n</div>\n<div class=\"controls\">\n<button class=\"active\" data-slide=\"0\">1 Bedroom</button>\n<button data-slide=\"1\">2 Bedroom</button>\n<button data-slide=\"2\">3 Bedroom</button>\n</div>\n</div>\n<script type=\"text/imkat-inline\">\n(function () {\n  const container = document.currentScript.previousElementSibling;\n  const slides = container.querySelectorAll(\".slide\");\n  const buttons = container.querySelectorAll(\".controls button\");\n\n  let current = 0;\n  let delay = 4000;\n  let timer;\n\n  function showSlide(index) {\n    slides.forEach((slide, i) => {\n      slide.classList.toggle(\"active\", i === index);\n    });\n\n    buttons.forEach((btn, i) => {\n      btn.classList.toggle(\"active\", i === index);\n    });\n\n    current = index;\n  }\n\n  function startAutoplay() {\n    timer = setInterval(() => {\n      showSlide((current + 1) % slides.length);\n    }, delay);\n  }\n\n  function resetAutoplay() {\n    clearInterval(timer);\n    startAutoplay();\n  }\n\n  buttons.forEach((btn, index) => {\n    btn.addEventListener(\"click\", () => {\n      showSlide(index);\n      resetAutoplay();\n    });\n  });\n\n  startAutoplay();\n})();\n</script>",
+   "button2": {
+    "href": "/reno/adu-projects/"
+   },
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "68 Reviews"
+      }
+     }
+    }
+   }
+  },
+  "backyardCustomBuilds": {
+   "photos": {
+    "$items": {
+     "0": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     },
+     "1": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     },
+     "2": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     },
+     "3": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     }
+    }
+   },
+   "photos2": {
+    "$items": {
+     "0": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     },
+     "1": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     },
+     "2": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     },
+     "3": {
+      "photo": {
+       "photo": {
+        "loading": null
+       }
+      }
+     }
+    }
+   }
+  },
+  "getOffCustom": {
+   "text": "<p>We’re giving homeowners a limited-time $5,000 discount on all custom ADUs. Pick your layout, finishes, and details with our design experts we’ll handle the permits, construction, and delivery.</p><p> </p>",
+   "button": {
+    "href": "/reno/customize-adu/"
+   },
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   }
+  },
+  "financeCalculator": {
+   "calculator": {
+    "counties": [
+     "Washoe",
+     "Carson City",
+     "Storey",
+     "Douglas",
+     "Lyon",
+     "Alameda",
+     "Amador",
+     "Butte",
+     "Calaveras",
+     "Colusa",
+     "Contra Costa",
+     "Jackson",
+     "El Dorado",
+     "Glenn",
+     "Marin",
+     "Napa",
+     "Nevada County",
+     "Placer",
+     "Sacramento",
+     "San Francisco",
+     "San Joaquin",
+     "San Mateo",
+     "Santa Clara",
+     "Solano",
+     "Sonoma",
+     "Stanislaus",
+     "Sutter",
+     "Yolo"
+    ],
+    "county": "Washoe"
+   }
+  },
+  "scrollStory": {
+   "html": "<div class=\"main-container\">\n<div class=\"text-container\">\n<span class=\"heading-text\">We Build the Ultimate</span>\n<span class=\"highlight-wrapper\">\n<span class=\"highlight-text\">ADUs</span>\n</span>\n</div>\n<div class=\"bg-slideshow\">\n<img class=\"active\" decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075849/01.webp\"/>\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075849/Slideshow.webp\"/>\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075848/Slideshow-1.webp\"/>\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075848/Slideshow-2.webp\"/>\n<img decoding=\"async\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075846/Slideshow-3.webp\"/>\n</div>\n</div>\n<style>\n/* ===== Layout ===== */\n.main-container {\n  position: relative;\n  width: 100%;\n  height: 100vh;\n  overflow: hidden;\n  padding-left: 120px;\n  display: flex;\n  align-items: center;\n}\n\n.text-container {\n  z-index: 10;\n  background: rgba(0,0,0,0.4);\n  backdrop-filter: blur(10px);\n  padding: 12px 16px;\n  display: flex;\n  align-items: center;\n}\n\n.heading-text {\n  color: #fff;\n  font-family: Montserrat, sans-serif;\n  font-size: 20px;\n  font-weight: 500;\n  margin-right: 10px;\n}\n\n/* ===== Highlight ===== */\n.highlight-wrapper {\n  height: 32px;\n  overflow: hidden;\n}\n\n.highlight-text {\n  display: block;\n  color: #E4CBAD;\n  font-family: Montserrat, sans-serif;\n  font-size: 20px;\n  font-style: italic;\n  font-weight: 600;\n  transform: translateY(0);\n}\n\n/* ===== Slideshow ===== */\n.bg-slideshow {\n  position: absolute;\n  inset: 0;\n  z-index: 1;\n  overflow: hidden;\n}\n\n.bg-slideshow img {\n  position: absolute;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n\n  transform: translateY(100%);\n  transition: transform 1.2s cubic-bezier(0.4,0,0.2,1);\n\n  will-change: transform;\n}\n\n/* Visible slide */\n.bg-slideshow img.active {\n  transform: translateY(0);\n  z-index: 2;\n}\n\n/* Slide going out */\n.bg-slideshow img.exit {\n  transform: translateY(-100%);\n  z-index: 1;\n}\n\n/* Slide waiting below */\n.bg-slideshow img.wait {\n  transform: translateY(100%);\n  z-index: 0;\n}\n\n/* ===== Mobile ===== */\n@media (max-width: 767px) {\n  .main-container {\n    padding: 20px;\n    align-items: flex-end;\n    justify-content: center;\n    height: 520px;\n  }\n\n  .heading-text,\n  .highlight-text {\n    font-size: 16px;\n    line-height: 32px;\n  }\n}\n</style>\n<script type=\"text/imkat-inline\">\nconst slides = document.querySelectorAll('.bg-slideshow img');\nlet index = 0;\n\nconst highlightTexts = [\n  \"ADUs\",\n  \"Pool House\",\n  \"Rental Houses\",\n  \"Retirement Homes\",\n  \"Guest Houses\"\n];\n\nconst highlight = document.querySelector('.highlight-text');\nlet textIndex = 1;\n\n/* INITIAL STATE */\nslides.forEach((slide, i) => {\n  slide.classList.add('wait');\n});\nslides[0].classList.remove('wait');\nslides[0].classList.add('active');\n\nfunction slideNext() {\n  const current = slides[index];\n  const nextIndex = (index + 1) % slides.length;\n  const next = slides[nextIndex];\n\n  /* prepare next */\n  next.classList.remove('wait');\n  next.classList.add('active');\n\n  /* move current out */\n  current.classList.add('exit');\n  current.classList.remove('active');\n\n  /* cleanup after animation */\n  setTimeout(() => {\n    current.classList.remove('exit');\n    current.classList.add('wait');\n  }, 1200);\n\n  index = nextIndex;\n\n  /* highlight text */\n  highlight.style.transform = 'translateY(-120%)';\n\n  setTimeout(() => {\n    highlight.textContent = highlightTexts[textIndex];\n    highlight.style.transition = 'none';\n    highlight.style.transform = 'translateY(120%)';\n    highlight.offsetHeight;\n\n    highlight.style.transition = 'transform 0.4s ease';\n    highlight.style.transform = 'translateY(0)';\n\n    textIndex = (textIndex + 1) % highlightTexts.length;\n  }, 400);\n}\n\nsetInterval(slideNext, 3500);\n</script>"
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "601d3340",
+    "widget": "3fa0077f"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "benefits": {
+   "text": "<p>Discover how an ADU can transform your property into an income source, adu-retirement plan, or modern family space, all without moving.</p>",
+   "photo": {
+    "photo": {
+     "loading": null
+    }
+   },
+   "items": {
+    "$items": {
+     "1": {
+      "text": "<p>Boost your home’s value by <span style=\"color: var(--foundation-shades-black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: bold; line-height: 160%;\">25% to 35%</span> with a quality-built ADU.</p>"
+     }
+    }
+   }
+  },
+  "creatingSpacesWhere": {
+   "text": "<p>Homes built with heart, designed for every generation under one roof.</p>"
+  },
+  "client/openHouse": {
+   "ctas": {
+    "$items": {
+     "0": {
+      "href": "/reno/events/"
+     }
+    }
+   },
+   "ticket": {
+    "href": "/reno/events/"
+   }
+  },
+  "overBuiltFamilies": {
+   "text": "<p>From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust, and long-term value.</p>",
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "height": 1439,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/reno/project/490-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "alt": "490 SQFT ADU",
+        "width": 1536,
+        "height": 1150,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "490 SQFT ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "490"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/reno/project/model-b1-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "alt": "Model B1 ADU",
+        "width": 1920,
+        "height": 1280,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Model B1 ADU",
+       "location": "Citrus Heights, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "loading": null
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "width": 1920,
+        "height": 1079,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "loading": null
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU",
+        "width": 1920,
+        "height": 1080,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async",
+        "loading": null
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "460"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "total": "53",
+     "cards": {
+      "$items": {
+       "0": {
+        "href": "/reno/project/model-a3-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp",
+         "alt": "Model A3 ADU",
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-768x576.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1-1536x1151.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp 1920w",
+         "loading": null
+        },
+        "title": "Model A3 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "594",
+         "1",
+         "1"
+        ]
+       },
+       "1": {
+        "href": "/reno/project/490-sqft-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+         "alt": "490 SQFT ADU",
+         "height": 225,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w",
+         "loading": null
+        },
+        "title": "490 SQFT ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "490",
+         "1",
+         "1"
+        ]
+       },
+       "2": {
+        "href": "/reno/project/model-b1-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+         "alt": "Model B1 ADU",
+         "height": 200,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w",
+         "loading": null
+        },
+        "title": "Model B1 ADU",
+        "location": "Citrus Heights, CA",
+        "facts": [
+         "750",
+         "2",
+         "2"
+        ]
+       },
+       "3": {
+        "href": "/reno/project/model-b2-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+         "alt": "Model B2 ADU",
+         "height": 225,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w",
+         "loading": null
+        },
+        "title": "Model B2 ADU",
+        "location": "Sacramento, CA",
+        "facts": [
+         "750",
+         "2",
+         "1"
+        ]
+       },
+       "4": {
+        "href": "/reno/project/c1-model-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp",
+         "alt": "C1 Model ADU",
+         "height": 169,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1024x575.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1-1536x863.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp 1920w",
+         "loading": null
+        },
+        "title": "C1 Model ADU",
+        "location": "Galt",
+        "facts": [
+         "1,195",
+         "3",
+         "2"
+        ]
+       },
+       "5": {
+        "href": "/reno/project/attached-adu/",
+        "photo": {
+         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg",
+         "alt": "Attached ADU",
+         "height": 169,
+         "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-1536x863.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1-2048x1150.jpg 2048w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg 1920w",
+         "loading": null
+        },
+        "title": "Attached ADU",
+        "location": "Folsom",
+        "facts": [
+         "460",
+         "1",
+         "1"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "noTemplateBuilds": {
+   "button": {
+    "href": "/reno/adu-models/"
+   }
+  },
+  "journeyScroll": {
+   "html": "<section class=\"tl-tabs-section\" id=\"tl-tabs-section\">\n<div class=\"tl-tabs-inner\">\n<!-- Background images -->\n<div aria-hidden=\"true\" class=\"tl-bg-layer\">\n<div class=\"tl-bg active\" data-index=\"0\" style=\"background-image:url('https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075830/01-1-1-scaled.webp');\"></div>\n<div class=\"tl-bg\" data-index=\"1\" style=\"background-image:url('https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075831/01-1-scaled.webp');\"></div>\n<div class=\"tl-bg\" data-index=\"2\" style=\"background-image:url('https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075833/01-2-scaled.webp');\"></div>\n<div class=\"tl-bg\" data-index=\"3\" style=\"background-image:url('https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075834/01-3-scaled.webp');\"></div>\n</div>\n<!-- Content -->\n<div class=\"tl-wrapper\">\n<!-- Tabs FIRST -->\n<nav class=\"tl-capsule-bar\" role=\"tablist\">\n<button class=\"tl-tab active\" data-index=\"0\">Consultation</button>\n<button class=\"tl-tab\" data-index=\"1\">Pre-Construction</button>\n<button class=\"tl-tab\" data-index=\"2\">Construction</button>\n<button class=\"tl-tab\" data-index=\"3\">Key Handover</button>\n</nav>\n<!-- Card BELOW tabs -->\n<aside class=\"tl-left-card\">\n<div class=\"tl-content active\" data-index=\"0\">\n<svg fill=\"none\" height=\"44\" viewbox=\"0 0 44 44\" width=\"44\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_1767_48343)\"><path d=\"M44 42.2812C44 42.9624 43.5637 44 42.2816 44C41.4813 44 40.849 43.2999 40.8308 43.2816C39.3507 41.8014 37.1179 41.4274 35.2751 42.3511C33.092 43.4452 30.7019 44 28.172 44C23.0679 44.0001 18.3954 41.6811 15.38 37.6368C14.8124 36.8758 14.9695 35.7989 15.7304 35.2315C16.4914 34.664 17.5685 34.821 18.1356 35.582C20.4958 38.7473 24.1612 40.5625 28.1704 40.5625C30.1626 40.5625 32.0341 40.1303 33.7349 39.278C35.9111 38.1874 38.3986 38.1438 40.5623 39.0425L40.5618 28.241C40.5618 28.2355 40.5618 28.2299 40.5619 28.2244C40.6001 24.2367 38.7075 20.4339 35.4989 18.0519C34.7368 17.4861 34.5776 16.4096 35.1434 15.6474C35.7093 14.8852 36.7859 14.7262 37.5479 15.2919C41.6338 18.3251 44.0451 23.1681 43.9992 28.2481L44 42.2812ZM15.8264 31.7969C13.2979 31.7969 10.9082 31.2421 8.72489 30.148C8.05002 29.8098 7.32291 29.646 6.59957 29.646C4.47537 29.646 2.87839 31.3467 2.87839 31.3467C2.55527 31.6421 2.13959 31.7969 1.71841 31.797C1.48414 31.797 1.24824 31.7491 1.02549 31.651C0.402273 31.3761 0 30.7593 0 30.078L0.0006875 16.0457C-0.0379844 11.7862 1.60016 7.76488 4.61398 4.72201C7.62979 1.67698 11.6374 0 15.8984 0C20.1901 0 24.2037 1.6659 27.1997 4.6909C30.2051 7.72518 31.8374 11.7608 31.7961 16.0542C31.7555 20.2833 30.0738 24.2455 27.0608 27.2111C24.0561 30.1684 20.0721 31.7969 15.8421 31.7969C15.8367 31.7969 15.8316 31.7969 15.8264 31.7969ZM10.2651 27.0749C11.9659 27.9272 13.8377 28.3594 15.8281 28.3594C22.6671 28.3598 28.2935 22.8259 28.3589 16.0212C28.3913 12.6521 27.1123 9.48741 24.7575 7.10987C22.4119 4.74169 19.2657 3.4375 15.8984 3.4375C12.5619 3.4375 9.42167 4.75277 7.05624 7.14098C4.69098 9.52909 3.40596 12.6827 3.43802 16.0212C3.4381 16.0267 3.43759 26.8394 3.43759 26.8394C4.4434 26.4217 5.51951 26.2074 6.60129 26.2074C7.84695 26.2074 9.10052 26.4912 10.2651 27.0749ZM22.6016 13.8359C21.415 13.8359 20.4531 14.7978 20.4531 15.9844C20.4531 17.1709 21.415 18.1328 22.6016 18.1328C23.7881 18.1328 24.75 17.1709 24.75 15.9844C24.75 14.7978 23.7882 13.8359 22.6016 13.8359ZM15.8125 13.8359C14.626 13.8359 13.6641 14.7978 13.6641 15.9844C13.6641 17.1709 14.626 18.1328 15.8125 18.1328C16.999 18.1328 17.9609 17.1709 17.9609 15.9844C17.9609 14.7978 16.9991 13.8359 15.8125 13.8359ZM9.02344 13.8359C7.8369 13.8359 6.875 14.7978 6.875 15.9844C6.875 17.1709 7.8369 18.1328 9.02344 18.1328C10.21 18.1328 11.1719 17.1709 11.1719 15.9844C11.1719 14.7978 10.2101 13.8359 9.02344 13.8359Z\" fill=\"white\"></path></g><defs><clippath id=\"clip0_1767_48343\"><rect fill=\"white\" height=\"44\" width=\"44\"></rect></clippath></defs></svg><h2>1- Consultation</h2>\n<p>We start with a free consultation to understand your goals, property layout, and budget. Whether you're planning a rental unit or space for family, we'll walk you through the possibilities and local ADU requirements.</p>\n</div>\n<div class=\"tl-content\" data-index=\"1\">\n<svg fill=\"none\" height=\"44\" viewbox=\"0 0 44 44\" width=\"44\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32.389 38.4997H11.6111C11.0428 38.4997 10.7587 38.4997 10.5255 38.4216C9.89285 38.2096 9.39868 37.592 9.22915 36.8011C9.16669 36.5098 9.16669 36.1545 9.16669 35.4441C9.16669 34.0234 9.16669 33.313 9.29163 32.7302C9.63067 31.1484 10.619 29.9131 11.8843 29.4892C12.3506 29.333 12.919 29.333 14.0556 29.333H29.9444C31.0811 29.333 31.6494 29.333 32.1156 29.4892C33.381 29.9131 34.3693 31.1484 34.7085 32.7302C34.8334 33.313 34.8334 34.0234 34.8334 35.4441C34.8334 36.1545 34.8334 36.5098 34.7708 36.8011C34.6014 37.592 34.1072 38.2096 33.4745 38.4216C33.2415 38.4997 32.9573 38.4997 32.389 38.4997Z\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-miterlimit=\"10\" stroke-width=\"2.75\"></path><path d=\"M17.4175 29.3333C18.361 24.6625 18.4883 21.9382 17.8866 20.2579C17.7559 19.8929 17.5333 19.5707 17.3074 19.2562C15.8165 17.1812 15.1392 15.5606 14.882 14.559C14.7313 13.9722 14.6845 13.3579 14.7115 12.7526C14.7607 11.6528 15.1181 9.98635 16.2779 8.36381C17.8363 6.18355 20.7403 5.51283 22.0008 5.5C23.2614 5.51283 26.2411 6.18355 27.7996 8.36381C28.9594 9.98635 29.3167 11.6528 29.3659 12.7526C29.3929 13.3579 29.3461 13.9722 29.1954 14.559C28.9382 15.5606 28.261 17.1812 26.77 19.2562C26.5441 19.5707 26.3215 19.8929 26.1908 20.2579C25.5891 21.9382 25.6407 24.6625 26.5842 29.3333\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.75\"></path><path d=\"M25.6667 23.833H18.3334\" stroke=\"white\" stroke-linecap=\"round\" stroke-width=\"2.75\"></path></svg><h2>2- Pre-Construction</h2>\n<p>Our team handles everything needed before building begins: site measurements, architectural design, structural engineering, energy code documents, and full permit submissions. We coordinate directly with the city to secure approvals and remove delays.</p>\n</div>\n<div class=\"tl-content\" data-index=\"2\">\n<svg fill=\"none\" height=\"44\" viewbox=\"0 0 44 44\" width=\"44\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M34.78 12.834H9.15771\" stroke=\"white\" stroke-width=\"2.75\"></path><path d=\"M31.119 12.834V16.5007C31.119 21.5632 27.022 25.6673 21.9682 25.6673C16.9144 25.6673 12.8174 21.5632 12.8174 16.5007V12.834\" stroke=\"white\" stroke-width=\"2.75\"></path><path d=\"M12.8174 14.667V10.9199C12.8174 8.45415 14.5039 6.16925 17.2601 4.90064L18.2018 4.46726C20.52 3.40024 23.4164 3.40024 25.7347 4.46726L26.6763 4.90064C29.4325 6.16925 31.119 8.45415 31.119 10.9199V14.667\" stroke=\"white\" stroke-linecap=\"round\" stroke-width=\"2.75\"></path><path d=\"M16.4781 23.836V29.4165M16.4781 29.4165L21.9667 33.0158L27.4524 29.3326M16.4781 29.4165L4.26782 32.8288C3.87224 32.9393 3.59863 33.3004 3.59863 33.7118V40.3358M27.4524 29.3326V23.8262M27.4524 29.3326L39.6009 32.8253C39.9932 32.9381 40.2635 33.2975 40.2635 33.7064V40.3358\" stroke=\"white\" stroke-width=\"2.75\"></path></svg><h2>3- Construction</h2>\n<p>Once permits are approved, your ADU moves into construction. We manage the entire build with clear timelines, quality materials, and consistent progress updates. Every phase (foundation, framing, interiors, and finishes) follows strict standards for durability and efficiency.</p>\n</div>\n<div class=\"tl-content\" data-index=\"3\">\n<svg fill=\"none\" height=\"44\" viewbox=\"0 0 44 44\" width=\"44\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3.66669 18.333L12.8334 7.33301M12.8334 7.33301L22.7594 17.2591C23.2893 17.7889 23.5542 18.0539 23.8912 18.1935C24.2281 18.333 24.6028 18.333 25.3521 18.333H40.3334L33.3656 9.97166C32.2843 8.67412 31.7436 8.02535 31.0045 7.67918C30.2655 7.33301 29.421 7.33301 27.7319 7.33301H12.8334Z\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.75\"></path><path d=\"M20.1667 14.667V36.667H5.5V16.2384\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.75\"></path><path d=\"M20.1667 36.6667H38.5V16.5\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.75\"></path><path d=\"M7.33337 13.7497V7.33301\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.75\"></path><path d=\"M12.848 22L12.8315 22\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3.66667\"></path><path d=\"M12.8334 36.6663V29.333\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.75\"></path><path d=\"M27.5 25.667L31.1667 25.667\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.75\"></path></svg><h2>4- Key Handover</h2>\n<p>After final inspections, your ADU is cleaned, completed, and ready for move-in. We walk you through the finished space, share maintenance guidelines, deliver warranty information, and officially hand over the keys.</p>\n</div>\n</aside>\n</div>\n</div>\n</section>\n<style>\n/* =============================\n   SECTION HEIGHT CONTROL\n============================= */\n.tl-tabs-section {\n  position: relative;\n  height: 100vh;\n  overflow: hidden;\n  border-radius: 20px;\n  padding-top: 80px;\n  padding-left: 48px;\n  \n}\n\n/* Mobile & tablet */\n@media (max-width: 1023px) {\n  .tl-tabs-section {\n    height: auto;\n  }\n}\n\n/* =============================\n   BACKGROUND\n============================= */\n.tl-bg-layer {\n  position: absolute;\n  inset: 0;\n  z-index: 0;\n}\n\n.tl-bg {\n  position: absolute;\n  inset: 0;\n  background-size: cover;\n  background-position: center;\n  opacity: 0;\n  transition: opacity 0.6s ease;\n}\n\n.tl-bg.active {\n  opacity: 1;\n}\n\n/* =============================\n   CONTENT WRAPPER\n============================= */\n.tl-wrapper {\n  position: relative;\n  z-index: 2;\n    width: 580px;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: flex-start;\n  height: 100%;\n  gap: 11px;\n}\n\n/* =============================\n   TAB BAR\n============================= */\n.tl-capsule-bar {\n  display: flex;\n  justify-content: space-between;\n  width: 580px;\n  flex-wrap: wrap;\n  padding: 4px;\n  background: linear-gradient(0deg, rgba(15, 15, 15, 0.75) 0%, rgba(15, 15, 15, 0.75) 100%), rgba(15, 15, 15, 0.50);\n  border-radius: 8px;\n}\n\n.tl-tab {\n  padding: 0px 12px;\n  height: 40px;\n  border-radius: 8px;\n  border: none;\n  cursor: pointer;\n  background: transparent;\n  color:#FAF8F3;\n\n/* Body/ParaSmall: Regular */\nfont-family: Montserrat;\nfont-size: 14px;\nfont-style: normal;\nfont-weight: 400;\nline-height: 160%; /* 22.4px */\nletter-spacing: -0.14px;\n}\n\n.tl-tab.active,\n.tl-tab:hover {\n  background: #D7B285;\n  color: #5A4B38;\n  font-family: Montserrat;\n  font-size: 14px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 160%; /* 22.4px */\n  letter-spacing: -0.14px;\n}\n\n\n/* =============================\n   CARD\n============================= */\n.tl-left-card {\n  max-width: 580px;\n  padding: 20px;\n  border-radius: 12px;\nbackground: rgba(15, 15, 15, 0.75);\nbackdrop-filter: blur(10px);\ngap: 3px;\njustify-content: space-between;\n}\n.tl-left-card img {\n    width: 44px;\n    height: 44px;\n}\n\n.tl-left-card h2 {\n  color: #FAF8F3;\nfont-family: Montserrat;\nfont-size: 24px;\nfont-style: normal;\nfont-weight: 700;\nline-height: 160%;\nletter-spacing: -0.48px;\nmargin-bottom: 3px;\n}\n.tl-left-card p {\n  color: #FFF;\nfont-family: Montserrat;\nfont-size: 16px;\nfont-style: normal;\nfont-weight: 400;\nline-height: 160%; }\n\n.tl-content {\n  display: none;\n}\n\n.tl-content.active {\n  display: block;\n}\n\n/* =====================================================\n   MOBILE LAYOUT (≤ 768px)\n   Image row + horizontal tabs + content card\n===================================================== */\n@media (max-width: 768px) {\n\n  /* Section reset */\n  .tl-tabs-section {\n    height: auto;\n    padding: 0;\n    border-radius: 0;\n  }\n\n  /* -----------------------------\n     IMAGE ROW (BACKGROUND)\n  ----------------------------- */\n  .tl-bg-layer {\n    position: relative;\n    height: 400px; /* mobile image height */\n  }\n\n  .tl-bg {\n    position: absolute;\n    inset: 0;\n    background-size: cover;\n    background-position: center;\n    opacity: 0;\n  }\n\n  .tl-bg.active {\n    opacity: 1;\n  }\n\n  /* -----------------------------\n     CONTENT STACK\n  ----------------------------- */\n  .tl-wrapper {\n    width: 100%;\n    height: auto;\n    align-items: stretch;\n    justify-content: flex-start;\n    gap: 0px;\n  }\n\n  /* -----------------------------\n     HORIZONTAL TABS\n  ----------------------------- */\n  .tl-capsule-bar {\n    width: 100%;\n    flex-wrap: nowrap;              /* single row */\n    overflow-x: auto;\n    overflow-y: hidden;\n    white-space: nowrap;\n    gap: 20px;\n    -webkit-overflow-scrolling: touch;\n    border-radius: 0;\n    background: #5A4B38;\n  }\n\n  .tl-tab {\n    flex: 0 0 auto;                 /* prevent shrinking */\n  }\n\n  /* Hide scrollbar */\n  .tl-capsule-bar::-webkit-scrollbar {\n    display: none;\n  }\n  .tl-capsule-bar {\n    scrollbar-width: none;\n  }\n\n  /* -----------------------------\n     CARD\n  ----------------------------- */\n  .tl-left-card {\n    width: 100%;\n    max-width: 100%;\n    border-radius: 0;\n    background: #FBF7F3;\n  }\n\n  .tl-left-card h2 {\n    color: black;\n\nfont-family: Montserrat;\nfont-size: 24px;\nfont-style: normal;\nfont-weight: 700;\nline-height: 160%;\nletter-spacing: -0.48px;\n  }\n\n  .tl-left-card p {\n    color: black;\n  }\n\n  .tl-left-card img {\n    width: 40px;\n    height: 40px;\n    filter: brightness(0) saturate(100%)\n          invert(74%) sepia(27%)\n          saturate(458%) hue-rotate(357deg)\n          brightness(93%) contrast(89%);\n    \n  }\n}\n\n\n</style>\n<script type=\"text/imkat-inline\">\n(function () {\n  const tabs = document.querySelectorAll('.tl-tab');\n  const contents = document.querySelectorAll('.tl-content');\n  const backgrounds = document.querySelectorAll('.tl-bg');\n\n  function activate(index) {\n    tabs.forEach(t => t.classList.remove('active'));\n    contents.forEach(c => c.classList.remove('active'));\n    backgrounds.forEach(b => b.classList.remove('active'));\n\n    tabs[index].classList.add('active');\n    contents[index].classList.add('active');\n    backgrounds[index].classList.add('active');\n  }\n\n  tabs.forEach(tab => {\n    tab.addEventListener('click', () => {\n      activate(tab.dataset.index);\n    });\n  });\n})();\n</script>"
+  },
+  "exploreModels": {
+   "plans": {
+    "plans": {
+     "$items": {
+      "0": {
+       "lazy": null
+      },
+      "1": {
+       "lazy": null
+      },
+      "2": {
+       "lazy": null
+      },
+      "3": {
+       "lazy": null
+      },
+      "4": {
+       "lazy": null
+      },
+      "5": {
+       "lazy": null
+      },
+      "6": {
+       "lazy": null
+      },
+      "7": {
+       "lazy": null
+      },
+      "8": {
+       "lazy": null
+      },
+      "9": {
+       "lazy": null
+      },
+      "10": {
+       "lazy": null
+      },
+      "11": {
+       "lazy": null
+      },
+      "12": {
+       "lazy": null
+      },
+      "13": {
+       "lazy": null
+      },
+      "14": {
+       "lazy": null
+      }
+     }
+    }
+   }
+  },
+  "client/financing": {
+   "cta": {
+    "href": "/reno/adu-finance/"
+   }
+  },
+  "latestCards": {
+   "posts": {
+    "posts": {
+     "$items": {
+      "0": {
+       "href": "/reno/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1024x576.jpg",
+        "alt": "",
+        "height": 576,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1536x864.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-2048x1152.jpg 2048w",
+        "loading": null
+       },
+       "category": "Guide",
+       "title": "Tiny Homes vs. ADUs vs. Prefab Homes What’s the Difference?",
+       "date": "October 21, 2026"
+      },
+      "1": {
+       "href": "/reno/best-sacramento-neighborhoods-for-building-an-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw.png",
+        "alt": "",
+        "width": 800,
+        "height": 500,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw-300x188.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw-768x480.png 768w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "loading": null
+       },
+       "title": "Best Sacramento Neighborhoods for Building an ADU",
+       "date": "October 21, 2026"
+      },
+      "2": {
+       "href": "/reno/how-to-choose-the-right-adu-builder/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-1024x683.png",
+        "alt": "ADU Builder",
+        "height": 683,
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1.png 1536w",
+        "loading": null
+       },
+       "title": "How to Choose the Right ADU Builder in Sacramento: A Homeowner’s Guide",
+       "date": "October 21, 2026"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "6": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-604b69bc elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"604b69bc\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>. ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+     },
+     "7": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-47a8c6a7 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"47a8c6a7\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1 to 1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K to $3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+     },
+     "8": {
+      "answerHtml": "<div class=\"elementor-element elementor-element-3279273a elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3279273a\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"noopener\" target=\"_blank\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/reno/adu-finance/\">Learn More Here</a></p> </div>"
+     }
+    }
+   }
+  },
+  "reviewsWall": null
+ }
+}

@@ -1,0 +1,61 @@
+{
+  "path": "/project/farmhouse-adu-2/",
+  "file": "content/wp/html/project-farmhouse-adu-2.html",
+  "title": "Farmhouse ADU",
+  "location": "Sacramento, CA",
+  "area": "748",
+  "bedrooms": "2",
+  "bathrooms": "2",
+  "yearBuilt": "2023",
+  "style": "Farmhouse",
+  "details": "Discover a charming farmhouse-style ADU near Sacramento with a welcoming porch, 2 beds, 2 baths, and a full kitchen in 748 sqft. Enjoy rustic charm and modern comfort, a serene escape.",
+  "highlightTitle": "ADU Details",
+  "highlightText": "A beautiful Farmhouse ADU located on a large plot of land on the outskirts of Sacramento. Enjoy a full kitchen, laundry, two bedrooms and two baths.",
+  "tourUrl": "",
+  "videoUrl": "",
+  "videoCover": "",
+  "topPhotos": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075416/image-72.webp",
+      "alt": "Farmhouse ADU"
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075415/image-75.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075414/image-78.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075413/image-76.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075413/image-62-2.webp",
+      "alt": ""
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075413/image-62-2.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075413/image-76.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075414/image-78.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075415/image-75.webp",
+      "alt": ""
+    },
+    {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075415/image-61-1.webp",
+      "alt": ""
+    }
+  ]
+}

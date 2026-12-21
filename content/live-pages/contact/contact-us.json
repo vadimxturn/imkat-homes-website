@@ -1,0 +1,195 @@
+{
+ "path": "/contact-us/",
+ "root": {
+  "id": "4283",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-4283"
+ },
+ "order": [
+  "client/contact",
+  "reviewsWall",
+  "faq"
+ ],
+ "sections": {
+  "client/contact": {
+   "head": {
+    "id": "imk-contact-title",
+    "eyebrow": "We’re here to help",
+    "title": "Contact IMKAT Homes",
+    "text": "Have a question about ADUs, construction, or financing? Reach out to our team — we’ll get back to you within one business day."
+   },
+   "items": [
+    {
+     "icon": "@icon/038b0650",
+     "label": "Call us",
+     "value": "(916) 702-7802",
+     "text": "Talk to our ADU specialists directly.",
+     "href": "tel:+19167027802"
+    },
+    {
+     "icon": "@icon/41298d88",
+     "label": "Email us",
+     "value": "contact@imkatconstruction.com",
+     "text": "Estimates, partnerships, or general questions.",
+     "href": "mailto:contact@imkatconstruction.com"
+    },
+    {
+     "icon": "@icon/772e690e",
+     "label": "Visit our office",
+     "value": "1300 National Dr #120, Sacramento, CA",
+     "text": "Get directions →",
+     "href": "https://maps.app.goo.gl/EvdXKxWhb5DCmRu88",
+     "newTab": true
+    }
+   ],
+   "map": {
+    "src": "https://maps.google.com/maps?q=IMKAT%20Homes%20ADU%20Builder&t=m&z=14&output=embed&iwloc=near",
+    "title": "IMKAT Homes office map"
+   },
+   "card": {
+    "title": "Let us know how we can help",
+    "text": "Send a message and our team will get back to you within one business day."
+   },
+   "form": {
+    "name": "Contact Us Form",
+    "post": "4283",
+    "id": "898d56f",
+    "pageTitle": "Contact IMKAT Homes | Sacramento ADU Builder",
+    "hidden": [
+     {
+      "name": "utm_source"
+     },
+     {
+      "name": "utm_medium"
+     },
+     {
+      "name": "utm_campaign"
+     },
+     {
+      "name": "utm_term"
+     },
+     {
+      "name": "utm_content"
+     },
+     {
+      "name": "turnx_vid"
+     }
+    ],
+    "fields": [
+     {
+      "name": "name",
+      "id": "imk-c-name",
+      "label": "First name",
+      "placeholder": "John",
+      "type": "text",
+      "autocomplete": "given-name",
+      "required": true,
+      "half": true
+     },
+     {
+      "name": "last",
+      "id": "imk-c-last",
+      "label": "Last name",
+      "placeholder": "Doe",
+      "type": "text",
+      "autocomplete": "family-name",
+      "required": true,
+      "half": true
+     },
+     {
+      "name": "phone",
+      "id": "imk-c-phone",
+      "label": "Phone",
+      "placeholder": "(916) 555-7890",
+      "type": "tel",
+      "autocomplete": "tel",
+      "required": true,
+      "half": true
+     },
+     {
+      "name": "email",
+      "id": "imk-c-email",
+      "label": "Email",
+      "placeholder": "john@example.com",
+      "type": "email",
+      "autocomplete": "email",
+      "required": true,
+      "half": true
+     },
+     {
+      "name": "subject",
+      "id": "imk-c-subject",
+      "label": "Subject",
+      "placeholder": "Building a new backyard ADU",
+      "type": "text"
+     },
+     {
+      "name": "message",
+      "id": "imk-c-message",
+      "label": "Message",
+      "placeholder": "Tell us a bit about your project goals or questions…",
+      "required": true
+     }
+    ],
+    "submit": "Send message"
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What are the benefits of building an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-4951719 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"4951719\" data-widget_type=\"text-editor.default\"> <p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul> </div>"
+    },
+    {
+     "question": "Do ADUs require separate utility connections?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d32340a elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d32340a\" data-widget_type=\"text-editor.default\"> <p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p> </div>"
+    },
+    {
+     "question": "How much does it cost to build an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-65f8617 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"65f8617\" data-widget_type=\"text-editor.default\"> <p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p> </div>"
+    },
+    {
+     "question": "What permits are required for an ADU in California?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-cb15fc3 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"cb15fc3\" data-widget_type=\"text-editor.default\"> <div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div> </div>"
+    },
+    {
+     "question": "Can I rent out my ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-01a3e35 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"01a3e35\" data-widget_type=\"text-editor.default\"> <p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p> </div>"
+    },
+    {
+     "question": "What are California’s size limits for ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-40ee433 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"40ee433\" data-widget_type=\"text-editor.default\"> <ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p> </div>"
+    },
+    {
+     "question": "Can I sell an ADU separately from my home?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-30cdeea elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"30cdeea\" data-widget_type=\"text-editor.default\"> <p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p> </div>"
+    },
+    {
+     "question": "How do ADUs impact property taxes?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-68f99da elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"68f99da\" data-widget_type=\"text-editor.default\"> <p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p> </div>"
+    },
+    {
+     "question": "Do you provide financing?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ce6799b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ce6799b\" data-widget_type=\"text-editor.default\"> <p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"/adu-finance/\">Learn More Here</a></p> </div>"
+    }
+   ]
+  }
+ }
+}

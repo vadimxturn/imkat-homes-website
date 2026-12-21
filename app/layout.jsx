@@ -29,7 +29,7 @@ export default function RootLayout({ children }) {
         {/* async={false}: run in this order; slick fails without jQuery, and the model grids with it */}
         <Script src="https://code.jquery.com/jquery-3.7.1.min.js" strategy="afterInteractive" async={false} />
         <Script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" strategy="afterInteractive" async={false} />
-        {/* before app.js: it takes over the job application form and the next-event ticket */}
+        {/* before app.js: it fills the next-event ticket and hides past events */}
         <Script src="/wp/js/site-extra.js" strategy="afterInteractive" async={false} />
         <Script src="/wp/js/app.js" strategy="afterInteractive" async={false} />
       </body>

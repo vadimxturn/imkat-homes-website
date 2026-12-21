@@ -1,0 +1,517 @@
+{
+ "path": "/adu-process/",
+ "root": {
+  "id": "1080",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-1080"
+ },
+ "order": [
+  "statsHero",
+  "client/journey",
+  "heart",
+  "recentProjects",
+  "reviewsWall",
+  "latestCards",
+  "faq"
+ ],
+ "sections": {
+  "statsHero": {
+   "eyebrow": "<p>Explore the Process</p>",
+   "title": {
+    "tag": "h1",
+    "html": "IMKAT ADU PROCESS"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Here’s How Your ADU Comes to Life"
+   },
+   "text2": "<p>Learn how IMKAT helps homeowners navigate every stage — from site assessment and permits to design and final hand-off.</p>",
+   "button": {
+    "href": "#how-it-works",
+    "icon": "@icon/60ab67c4",
+    "label": "See How It Works"
+   }
+  },
+  "client/journey": {
+   "head": {
+    "id": "imk-jrn-title",
+    "eyebrow": "Our process",
+    "title": "The IMKAT ADU Journey",
+    "text": "Three phases, 11 steps, one team. Here is every step from the first call to the day you get the keys."
+   },
+   "phases": [
+    {
+     "title": "Plan & Prepare",
+     "text": "Every great ADU starts with a conversation and a clear plan.",
+     "steps": [
+      {
+       "photo": {
+        "src": "/wp/img/process/talk-to-us.webp",
+        "alt": "Talk to Us",
+        "loading": "lazy"
+       },
+       "title": "Talk to Us",
+       "text": "It begins with your vision. Our ADU specialists learn about your goals, property, and timeline while explaining what’s possible from costs to design options."
+      },
+      {
+       "photo": {
+        "src": "/wp/img/process/site-assessment.webp",
+        "alt": "Site Assessment",
+        "loading": "lazy"
+       },
+       "title": "Site Assessment",
+       "text": "Next, we visit your property to explore space, access, and zoning details. You’ll get a clear idea of what fits your lot and how to make the most of it."
+      },
+      {
+       "photo": {
+        "src": "/wp/img/process/receive-an-estimate.webp",
+        "alt": "Receive an Estimate",
+        "loading": "lazy"
+       },
+       "title": "Receive an Estimate",
+       "text": "We prepare a formal, transparent quote outlining costs, scope, and payment terms — so you know exactly what’s included before we start."
+      },
+      {
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/04130730/ADU-Kitchen-Finish-Selection.png",
+        "alt": "Showroom Tour",
+        "loading": "lazy"
+       },
+       "title": "Showroom Tour",
+       "text": "Experience materials, finishes, and floor plans in person. This visit helps you visualize your future ADU and choose the right style and comfort level for your space."
+      }
+     ],
+     "fact": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075821/Frame-1171276053-scaled.webp",
+       "alt": "",
+       "loading": "lazy"
+      },
+      "tag": "Fun fact",
+      "title": "Did You Know?",
+      "text": "Homeowners with ADUs in California have seen their property values increase by around 35% compared to homes without them."
+     }
+    },
+    {
+     "title": "Design & Approval",
+     "text": "From blueprint to permits turning ideas into reality.",
+     "steps": [
+      {
+       "photo": {
+        "src": "/wp/img/process/sign-the-contract.webp",
+        "alt": "Sign the Contract",
+        "loading": "lazy"
+       },
+       "title": "Sign the Contract",
+       "text": "Once you’re ready, we finalize the agreement together, making sure every detail is clear and you feel confident moving forward."
+      },
+      {
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/10144832/2-Is-Building-an-ADU-Worth-It_-The-Real-ROI.jpg",
+        "alt": "Pay the Deposit",
+        "loading": "lazy"
+       },
+       "title": "Pay the Deposit",
+       "text": "A small deposit officially reserves your spot on our build schedule your project is now in motion."
+      },
+      {
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/04114443/California-ADU-Plans-Review.png",
+        "alt": "Architectural Design Phase",
+        "loading": "lazy"
+       },
+       "title": "Architectural Design Phase",
+       "text": "Our designers create detailed plans customized to your property and needs. You’ll review layouts, make adjustments, and approve the final design."
+      },
+      {
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/04133421/ADU-Design-Permits-Engineering.png",
+        "alt": "Permit Process",
+        "loading": "lazy"
+       },
+       "title": "Permit Process",
+       "text": "We handle the entire permitting process — submitting documents, coordinating with city or county officials, and managing every approval step."
+      }
+     ],
+     "fact": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075817/Frame-1171276058-scaled.webp",
+       "alt": "",
+       "loading": "lazy"
+      },
+      "tag": "Fun fact",
+      "title": "Not All ADUs Look Alike!",
+      "text": "An ADU can be a garage conversion, detached backyard home, or even a cozy basement unit all count as Accessory Dwelling Units."
+     }
+    },
+    {
+     "title": "Build & Deliver",
+     "text": "From foundation to finishes your ADU takes shape.",
+     "steps": [
+      {
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060539/DSC0177-scaled-1.jpg",
+        "alt": "Interior Design",
+        "loading": "lazy"
+       },
+       "title": "Interior Design",
+       "text": "Our designers collaborate with you to select colors, textures, and materials that reflect your vision and make your ADU feel like home."
+      },
+      {
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/21213549/2-Phase-3_-Construction.jpg",
+        "alt": "Site Preparation & Construction",
+        "loading": "lazy"
+       },
+       "title": "Site Preparation & Construction",
+       "text": "Our construction team gets to work — managing grading, foundation, framing, and all utilities. You’ll receive updates at every stage until inspection is complete."
+      },
+      {
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+        "alt": "Hand-Off",
+        "loading": "lazy"
+       },
+       "title": "Hand-Off",
+       "text": "Once your ADU is ready, we finalize finishing touches and hand you the keys. Whether it’s for family, guests, or rental income — your space is move-in ready."
+      }
+     ]
+    }
+   ]
+  },
+  "heart": {
+   "photo": {
+    "svg": "@icon/a2736314"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "The Heart Behind Every Build"
+   },
+   "text": "One of the top reasons homeowners build ADUs is to <span style=\"color:#000;font-family:'Montserrat',sans-serif;font-size:16px;font-style:normal;font-weight:700;line-height:160%;\">keep family close</span>, giving aging parents or adult children their own private space without moving away."
+  },
+  "recentProjects": {
+   "eyebrow": "<p>Our Work</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Recently Completed ADUs<br/>Designed for Independent Living"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Recently Completed ADUs Designed for Independent Living"
+   },
+   "text": "<p>Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.</p>",
+   "projects": {
+    "cards": [
+     {
+      "href": "/project/spanish-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+       "alt": "Spanish ADU",
+       "width": 1920,
+       "height": 1280,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Spanish ADU",
+      "location": "Sacramento CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "684"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/davis-adu-project/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp",
+       "alt": "Davis ADU",
+       "width": 1920,
+       "height": 1079,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "Davis ADU",
+      "location": "Davis CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "750"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/749-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "attachment-full size-full wp-post-image",
+       "loading": "lazy"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01053542/ChatGPT-Image-Feb-28-2026-Zoom-Out-Request-1.png",
+       "alt": "749 SQFT ADU",
+       "width": 1536,
+       "height": 1024,
+       "className": "hover-image wp-post-image",
+       "loading": "lazy"
+      },
+      "title": "749 SQFT ADU",
+      "location": "Pleasant Hill CA",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "749"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "phone": {
+     "initialCount": "3",
+     "page": "1",
+     "perPage": "6",
+     "total": "57",
+     "listId": "projects-mobile-grid-list",
+     "buttonId": "load-more-mg-btn",
+     "button": "Load more",
+     "cards": [
+      {
+       "href": "/project/attached-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "alt": "",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Attached ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "600",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/736-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "736 SQFT ADU",
+       "location": "Rocklin",
+       "facts": [
+        "736",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/burnett-duplex-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Burnett Duplex ADU",
+       "location": "Sacramento",
+       "facts": [
+        "1,150",
+        "2",
+        "2"
+       ]
+      }
+     ],
+     "icons": {
+      "arrow": "@icon/37b39f22",
+      "arrowLabel": "View project",
+      "location": "@icon/c6da0902",
+      "facts": [
+       "@icon/1e72c4fb",
+       "@icon/6d40bc83",
+       "@icon/dbb64322"
+      ]
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
+  },
+  "latestCards": {
+   "eyebrow": "<p>RESOURCES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Smart Building Starts Here"
+   },
+   "text": "<p>Discover strategies, inspiration, and practical guidance for ADUs, remodeling, and property investment.</p>",
+   "posts": {
+    "posts": [
+     {
+      "href": "/city-of-sacramento-vs-sacramento-county-adu-rules/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004520/1-City-of-Sacramento-vs-Sacramento-County-ADU-Rules-Which-One-Applies-to-You-1024x572.webp",
+       "alt": "Sacramento-City-vs-County-ADU-Rules",
+       "width": 1024,
+       "height": 572,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004520/1-City-of-Sacramento-vs-Sacramento-County-ADU-Rules-Which-One-Applies-to-You-1024x572.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004520/1-City-of-Sacramento-vs-Sacramento-County-ADU-Rules-Which-One-Applies-to-You-300x167.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004520/1-City-of-Sacramento-vs-Sacramento-County-ADU-Rules-Which-One-Applies-to-You-768x429.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004520/1-City-of-Sacramento-vs-Sacramento-County-ADU-Rules-Which-One-Applies-to-You.webp 1376w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "category": "Uncategorized",
+      "title": "City of Sacramento vs Sacramento County: Which ADU Rules Apply to You",
+      "date": "October 29, 2026"
+     },
+     {
+      "href": "/owner-builder-adu-california/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings-1024x572.webp",
+       "alt": "Owner-Builder-ADU",
+       "width": 1024,
+       "height": 572,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings-1024x572.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings-300x167.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings-768x429.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings.webp 1376w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "category": "Uncategorized",
+      "title": "Owner-Builder ADU in California: What You Save and What You Risk",
+      "date": "October 29, 2026"
+     },
+     {
+      "href": "/adu-soundproofing-fire-separation/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004500/1-Soundproofing-Fire-Separation-for-ADUs-1024x572.webp",
+       "alt": "ADU-Soundproofing-Fire-Separation",
+       "width": 1024,
+       "height": 572,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004500/1-Soundproofing-Fire-Separation-for-ADUs-1024x572.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004500/1-Soundproofing-Fire-Separation-for-ADUs-300x167.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004500/1-Soundproofing-Fire-Separation-for-ADUs-768x429.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004500/1-Soundproofing-Fire-Separation-for-ADUs.webp 1376w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async",
+       "loading": "lazy"
+      },
+      "category": "Uncategorized",
+      "title": "Soundproofing and Fire Separation for Attached ADUs and JADUs",
+      "date": "October 29, 2026"
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/5ae78d71",
+     "date": "@icon/95ba4333"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions About ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
+    "help": {
+     "title": "Didn’t find your answer?",
+     "text": "Our team is happy to walk you through it.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "How long does IMKAT take to build an ADU?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-1bba412 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"1bba412\" data-widget_type=\"text-editor.default\"> IMKAT Homes is one of the fastest ADU builders in California. Thanks to our fully in house design and permitting, most ADU projects are completed in approximately 6 to 9 months, depending on city approvals and project scope. Our streamlined process minimizes delays and allows us to deliver high quality ADUs faster than traditional builders. </div>"
+    },
+    {
+     "question": "Is there a deposit to get started?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-842fd34 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"842fd34\" data-widget_type=\"text-editor.default\"> Yes. We require a $1,000 initial deposit to begin design, feasibility review, and move your project into our active pipeline. </div>"
+    },
+    {
+     "question": "What happens after permits are approved?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-5d46202 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"5d46202\" data-widget_type=\"text-editor.default\"> Once permits are approved, construction begins and your project moves through a structured build schedule with regular updates. </div>"
+    },
+    {
+     "question": "Will I have a dedicated point of contact?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-2d61a94 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2d61a94\" data-widget_type=\"text-editor.default\"> Yes. You will have a dedicated team supporting you throughout the entire process, including your consultant, interior designer, pre construction project manager, and construction manager. In addition, our Directors of Sales and Construction remain involved to ensure alignment, quality, and clear communication from start to finish. </div>"
+    },
+    {
+     "question": "Can timelines change once the project starts?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-3334347 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3334347\" data-widget_type=\"text-editor.default\"> While every effort is made to stay on schedule, there are occasional outliers. Timelines can be affected by city approvals, inspections, or unforeseen site conditions, and some projects may be more complex than others. If adjustments are needed, our team communicates proactively so you are always informed. </div>"
+    },
+    {
+     "question": "What happens if I want to make changes during the process?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-08e176e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"08e176e\" data-widget_type=\"text-editor.default\"> If you decide to adjust material selections or design elements, any changes from the original contract will require a formal change order. Depending on the scope, changes may affect the overall cost and project timeline. All change orders are reviewed and approved with you before any work begins, ensuring full clarity and control over cost and scope. </div>"
+    }
+   ]
+  }
+ }
+}

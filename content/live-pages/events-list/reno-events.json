@@ -1,0 +1,17 @@
+{
+ "path": "/reno/events/",
+ "like": "/events/",
+ "sections": {
+  "allEvents": {
+   "events": {
+    "events": [],
+    "icons": {
+     "location": null,
+     "time": null,
+     "date": null
+    },
+    "none": "No events found."
+   }
+  }
+ }
+}

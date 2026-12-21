@@ -1,0 +1,330 @@
+{
+ "path": "/reno/adus-for-investors/",
+ "like": "/adus-for-investors/",
+ "sections": {
+  "client/svcHero": {
+   "checks": [
+    "Low-risk investment with high returns",
+    "End-to-end project management",
+    "Permitted under Reno’s ADU ordinance, adopted October 2025",
+    "Proven rental ROI across multiple cities"
+   ]
+  },
+  "photoPanel": {
+   "text": "<p>Reno legalized accessory dwelling units citywide in October 2025, opening a rental asset class that did not exist here before. For a homeowner or investor, an ADU can deliver rental income, property appreciation and financial flexibility, from a lot you already own.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Monthly Income Stream: </span> Rent an ADU long-term or short-term; Reno allows both."
+      }
+     }
+    }
+   }
+  },
+  "getBigReturns": {
+   "text": "<p>With no land to buy, flexible financing and steady rental demand in the Truckee Meadows, your backyard can become a source of income and equity.</p>",
+   "title3": {
+    "html": "Monthly Rental Income"
+   },
+   "text5": "<p>Earn roughly $1,200 to $1,900 a month, depending on size and neighborhood.</p>"
+  },
+  "stepCards": {
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>We look at your property and your goals and show you the numbers on your lot, including the Reno permit and impact fees most projections leave out.</p>"
+     },
+     "1": {
+      "text": "<p>Our in-house team designs a rental-ready ADU and handles City of Reno approvals, utility coordination and every plan-check response.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>We manage every phase (foundation, framing, utilities, finishes) with a single project manager.</p>"
+     },
+     "1": {
+      "text": "<p>Once the ADU passes final inspection, you start collecting rent. Reno permits both long-term and short-term rental.</p>"
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "text": "<p>We manage every phase (foundation, framing, utilities, finishes) with a single project manager.</p>"
+     },
+     "1": {
+      "text": "<p>Once the ADU passes final inspection, you start collecting rent. Reno permits both long-term and short-term rental.</p>"
+     }
+    }
+   }
+  },
+  "client/photoList": {
+   "cards": {
+    "$items": {
+     "1": {
+      "text": "Add a unit to a property you already hold, without competing for Reno’s tight for-sale inventory."
+     },
+     "2": {
+      "text": "Partner with us on repeatable ADU projects across the Truckee Meadows."
+     },
+     "3": {
+      "text": "Build for family use, or live in the ADU and rent the main house to fund retirement."
+     }
+    }
+   }
+  },
+  "client/cases": {
+   "head": {
+    "text": "We have helped homeowners and investors build income-producing ADUs on property they already owned. Here is what the numbers looked like on two California projects."
+   }
+  },
+  "buildingBeatsBuying": {
+   "text": "<p>How an ADU compares to buying a separate rental.</p>"
+  },
+  "reviewsWall": {
+   "text": "With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.",
+   "noBadge": true
+  },
+  "modelTabs": {
+   "text": "<p>Explore real ADU layouts designed for investors: modern, efficient, and optimized for rental income. Each model balances style with ROI potential.</p>"
+  },
+  "client/svcCta": {
+   "head": {
+    "text": "Your Reno property has untapped potential. Tell us the address and we will model it: what you can build, what it costs including city fees, what it should rent for, and what the payback actually looks like."
+   },
+   "checks": [
+    "Rent it long-term or short-term",
+    "Increase property value by 25–35%",
+    "Fast 6–8 year return on investment",
+    "Sustainable, low-maintenance builds"
+   ],
+   "ctas": {
+    "$items": {
+     "1": {
+      "label": "(775) 525-9346",
+      "href": "tel:+17755259346"
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Our Latest ADU Builds",
+    "text": "A few of the ADUs we have recently built. These are California projects. Our Reno builds are underway now.",
+    "link": {
+     "href": "/reno/adu-projects/"
+    }
+   },
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/reno/project/model-a3-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075427/DJI_0344-min-scaled-1.webp",
+        "alt": "Model A3 ADU",
+        "width": 1920,
+        "height": 1439
+       },
+       "title": "Model A3 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "594"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/reno/project/ottoman-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "width": 1920,
+        "height": 1280
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075140/DSC1010-scaled-1.webp",
+        "alt": "Ottoman ADU",
+        "width": 1920,
+        "height": 1280
+       },
+       "title": "Ottoman ADU",
+       "location": "Orangevale, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "770"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "2": {
+       "href": "/reno/project/attached-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU"
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+        "alt": "Attached ADU"
+       },
+       "title": "Attached ADU",
+       "location": "Folsom",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "460"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "3": {
+       "href": "/reno/project/office-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "height": 1280
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075123/DSC4962-scaled-1.webp",
+        "alt": "Office ADU",
+        "height": 1280
+       },
+       "title": "Office ADU",
+       "location": "Roseville CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "450"
+         },
+         "1": {
+          "text": "1 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      },
+      "4": {
+       "href": "/reno/project/c1-model-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "height": 1079
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075150/DJI_0814-scaled-1.webp",
+        "alt": "C1 Model ADU",
+        "height": 1079
+       },
+       "title": "C1 Model ADU",
+       "location": "Galt",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "1,195"
+         },
+         "1": {
+          "text": "3 Bedroom"
+         }
+        }
+       }
+      },
+      "5": {
+       "href": "/reno/project/model-b2-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "alt": "Model B2 ADU",
+        "width": 1920,
+        "height": 1438
+       },
+       "title": "Model B2 ADU",
+       "location": "Sacramento, CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "750"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "1 Bathroom"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/reno/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What rent can I realistically charge in Reno?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ec16c3f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ec16c3f\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"23c5d789-1388-422d-adbb-a708225b6a97\" data-pm-slice=\"1 1 []\">A one-bedroom ADU rents in the range of a one-bedroom apartment: roughly <strong>$1,150 to $1,580 a month</strong> depending on the source and the neighborhood. A two-bedroom runs higher. Rent varies by location, finish and whether you let long-term or short-term; we will give you a figure for your address.</p> </div>"
+    },
+    {
+     "question": "Can I build more than one ADU on my lot?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-53f83d3 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"53f83d3\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"23c5d789-1388-422d-adbb-a708225b6a97\" data-pm-slice=\"1 1 []\">No. Reno permits one ADU per lot, as do Sparks and unincorporated Washoe County.</p> </div>"
+    },
+    {
+     "question": "What does cash flow look like after financing, taxes, insurance and maintenance?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-d7de0ae elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"d7de0ae\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"23c5d789-1388-422d-adbb-a708225b6a97\" data-pm-slice=\"1 1 []\">It depends on your rent, your loan terms and your operating costs. The main variables are the size and rent of the ADU, how much you put down, your rate, and ongoing maintenance. We will model your specific numbers rather than quote an average.</p><p>The live answer states that around 35% of rental income typically remains as cash flow, and illustrates it with a $3,000 monthly rent producing roughly $1,000 of net cash flow. Both numbers need work for Reno. The 35% margin is unsourced and depends entirely on leverage. The $3,000 rent example is roughly double Reno market rent for an ADU, so an investor applying the worked example to a real Reno unit gets a materially wrong answer. If you keep a worked example, build it on a Reno rent figure and label the assumptions.</p> </div>"
+    },
+    {
+     "question": "What financing is available?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-2bee318 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"2bee318\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"23c5d789-1388-422d-adbb-a708225b6a97\" data-pm-slice=\"1 1 []\">HELOC, cash-out refinance and ADU construction loans are the common routes. We work with lending partners who finance ADU builds.</p> </div>"
+    },
+    {
+     "question": "Is an ADU better than buying a separate rental property?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-c3c4f09 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"c3c4f09\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"23c5d789-1388-422d-adbb-a708225b6a97\" data-pm-slice=\"1 1 []\">Different, rather than strictly better. An ADU means no land to buy, a smaller loan and new construction; a separate property means more rent against a larger purchase and more maintenance. The comparison above sets out both sides.</p> </div>"
+    },
+    {
+     "question": "Can I rent it short-term?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-62a460e elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"62a460e\" data-widget_type=\"text-editor.default\"> <p data-lfile-container=\"23c5d789-1388-422d-adbb-a708225b6a97\" data-pm-slice=\"1 1 []\">Yes. Reno’s final ordinance did not include the proposed 28-day minimum stay; council indicated it would address short-term rentals separately for all structures. Rules can change, so confirm current requirements before building a business case on nightly rentals.</p> </div>"
+    }
+   ]
+  }
+ }
+}

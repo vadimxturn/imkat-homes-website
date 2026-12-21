@@ -27,6 +27,24 @@ and its Next.js version are not touched. The old `cms` branch (MongoDB, renderin
   Publish changed exactly that one line of `content/city-pages/pages/cities-alameda-adu-builder.json` (reverted after).
 - `src/migrations/20261217_101033_initial.ts`: first migration, created from the schema above (not yet run on a server).
 
+## City pages (client design), added 2026-12-21
+
+Since December 19 the site shows the client's design on all 258 city pages (V4a in `HANDOFF.md`), drawn from
+`content/cities/cities.json` (91 main), `content/extra/cities.json` (141 office-site cities) and
+`content/extra/reno-cities.json` (26 Reno). The **City pages** collection (menu name since CMS8; the old live copy is "City pages (live copy, not shown)")
+(`src/collections/ClientCityPages.ts`, `src/contentTypes/clientCities.ts`) edits those entries: texts, headings, the hero
+photo (address or upload), the ADU options, stats row, hero check marks and nearby cities. A field shows only when the
+city's file has it. Publish writes the city's entry back into its file; every other entry and key stays byte for byte,
+a value changed on the site since import is kept or the publish is refused, authors only save drafts. Search title and
+description of main-site cities stay in **SEO Pages** (`content/wp/pages.json`). The old **City pages** collection is
+relabelled "live copy, not shown": its files no longer reach the site.
+
+- Load: `npm run import:all -- client-cities` (after the deploy has run migration `20261221_060445_client_city_pages`).
+- Checks: `npm run roundtrip:all` (258 cities written back unchanged, an edit changes one line) and
+  `npm run check:all` (all 258 read back from the database unchanged).
+- Tested locally on 2026-12-21: published edits on a main, an office and a Reno city changed only the edited lines and
+  showed on the pages; an author's publish was refused (403).
+
 ## Run it locally
 
 ```bash
@@ -80,11 +98,7 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 
 ## Review notes (session CMS, 2026-12-17)
 
-- **Projects and Events publish to files the site does not read.** They load and write `content/cms/import-projects-*.json`
-  and `content/cms/import-events-*.json` (left over from the old `cms` branch; only `tools/feature_projects.py` reads the
-  project file, for card order). The project and event pages are drawn from the pages copied from live
-  (`content/wp/html/`, F4/F6), so an edit published there changes nothing on the site. Until they are moved onto the
-  data the pages are drawn from, hide them from editors or label them as not live.
+- Projects and Events used to publish to files the site does not read; fixed on 2026-12-18 (Events) and 2026-12-19 (Projects), see below.
 - `GITHUB_REPO` must name the repository the site's Vercel project builds from (the build log clones
   `harry-turnxmedia/imkat-homes-website`); check it is the same as the one written here.
 - `engines.node` is pinned to `22.x` (Vercel was building with Node 26).
@@ -121,9 +135,9 @@ Set the local address back after an import.
 ## Events (2026-12-18)
 
 - **Events are live.** Publish writes `content/event-pages/<main|reno>/<slug>.json` (51 pages: title, date, times, place,
-  map address, text, photo). The site (`lib/data/eventEdits.ts`, `lib/html/eventFields.mjs`) puts a value into the copy
-  of the live page only where it differs: in both layouts, the RSVP forms, the map, and the event's card on `/events/` and
-  `/open-event/`. An unedited page is the copy, unchanged.
+  map address, text, photo). Since 2026-12-19 the event pages are drawn straight from these files
+  (`lib/data/eventPages.ts`, `components/sections/event/`): both reservation cards, the forms, the map. The event's card
+  on `/events/` and `/open-event/` follows too (`lib/data/eventEdits.ts`).
 - Refused on Publish: an empty value the page shows, a map address on the pages without a map, a date not written like
   "December 18, 2026", and a file changed since the import.
 - The search title and description are under SEO Pages. Not for the two events kept in `content/extra/pages.json`
@@ -134,7 +148,61 @@ Set the local address back after an import.
   script with `--check`, and with `--reset <path>` where the live text is the one to keep.
 - `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, models,
   city-layouts, seo-pages).
-- **Projects still publish to a file the site does not read** (see the review notes): next.
+- **The client's event pages (C2, 2026-12-21).** 50 of the 51 events are in his own design (`content/client-design.json`,
+  stored pages, not the components above). Publish reaches them too: `lib/html/eventFields.mjs` reads and writes his
+  `imk-ev` markup (same data-ids: title, photo, both date/time/place lists, intro, map, form title), and
+  `withEventEdits` puts the values into his stored page. `extract-event-pages.mjs` reads his pages for the values only.
+  The 19 files that still held the live intro were reset to his text; after that deploy run
+  `npm --prefix cms run import:all -- events` on the online database, then `npm --prefix cms run check:all`.
+
+## Projects (2026-12-19)
+
+- **Projects are live.** Publish writes `content/project-pages/<main|reno>/<slug>.json` (110 pages: title, location, area,
+  bedrooms, bathrooms, year, style, both texts, video and its cover, 3D tour link, top photos, gallery). The site
+  (`lib/data/projectEdits.ts`, `lib/html/projectFields.mjs`) puts a value into the stored page only where it differs, and
+  into the project's cards on every page. An unedited page is unchanged.
+- The first top photo is the main one: large on computers, first in the phone slider, and on the cards. The number of top
+  photos is fixed; the gallery can grow and shrink, and "VIEW ALL n PHOTOS" follows.
+- The main and the Reno page of one project are two entries: edit both. Not followed: a project's name in running text,
+  and the search title and description (SEO Pages).
+- A new project is not made in the CMS: copy it from live with `tools/recapture.py`, then
+  `node scripts/extract-project-pages.mjs` and `npm run import:all -- projects`. After copying an existing one again: the
+  script with `--check`, and `--reset <path>` where the live text is the one to keep.
+- `content/cms/import-projects-*.json` is no longer in the CMS; `tools/feature_projects.py` still reads it for card order.
+- **After the deploy of this change run `npm run import:all -- projects` once on the online database.** Until then the
+  online entries hold the old data, and publishing one is refused.
+
+## Publishing over a newer value (2026-12-19)
+
+SEO Pages, Posts and Models each share one file, so the file's id cannot tell whether an entry is out of date. Publish now
+compares every value with what was loaded into the CMS and with the site (`src/contentTypes/mergePublish.ts`): a value the
+editor did not touch keeps the site's newer text; a value changed on both sides is refused, and the message shows the
+site's text. To go on, put that text in the field and publish, then make the change.
+
+`/cities/` has the owner's own design and is not drawn from the CMS (`OWNER_DESIGN` in `lib/content.js`): the CMS says so on
+that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPages.ts`; keep the two lists the same).
+
+## Uploaded photos (2026-12-19)
+
+- With Vercel Blob or S3 a photo's address is now its public one. Before, the CMS wrote `/api/media/…` into the page, an
+  address the website does not have. A photo without a public address (no storage set up) is refused on Publish.
+- The storage needs two columns in `media` that the migrations did not have; they are in `…_project_pages` and exist
+  with and without a storage.
+
+## Franchises on the website (CMS5, 2026-12-21)
+
+One file per office franchise in `content/franchises/<id>.json` (`bay-area`, `sacramento`, `san-jose`, `walnut-creek`),
+in the format of `docs/cms-franchise-plan.md` (the old `content/local/<id>.json`, moved unchanged). The site reads the
+folder (`lib/franchises.mjs`), so **a new file is a new office site** at `/<id>/`; the CMS (CMS6) only has to write it.
+
+- Drawn with the office template (`lib/localSites.js`): its own name, phone and links, its pages in the sitemap, and
+  its other addresses redirected to the main site (`redirects.mjs`). `"hidden": true` builds none of its pages.
+  Tried 2026-12-21 with a test `fresno.json` in a throwaway copy: 25 pages with its own name, phone, titles and links.
+- Reno has no file: its pages and settings (phone, licence) stay in `content/extra/` and `content/settings/sites.json`.
+- Licence: an office site's pages are the main site's, which show the California licence, so the build stops for a
+  file whose `address.addressRegion` is not `CA`. Never a Nevada licence.
+- Check before a build: `node scripts/check-franchises.mjs` (phone format, tel, home page, page addresses, `mainPath`).
+- Pages copied from the live office sites stay in `content/local/pages/` (`tools/capture_office.py`).
 
 ## Rules that still apply
 
@@ -142,3 +210,74 @@ Set the local address back after an import.
 - When `src/cityPages/schema.json` changes (`node scripts/sync-schema.mjs` after a layout change), create a migration:
   `npx payload migrate:create <name>`. `npm run build` stops when the schema is out of date.
 - If someone re-runs `scripts/extract-city-pages.py`, run `npm run import` so the CMS loads the new files.
+
+## Roles and sites (CMS4, 2026-12-21)
+
+Plan: `docs/cms-franchise-plan.md`. Code: `src/access/roles.ts`, `src/access/sites.ts`.
+
+- **Super admin**: everything, users, the main site, Site settings and City layouts.
+- **Franchise admin**: reads, edits and publishes only the entries of the franchises ticked on their user. Uploads photos.
+- **SEO editor**: reads the entries of their franchises, edits and publishes only SEO Pages there.
+- Every entry has a read-only **Site** (`franchise` column): from its address (`/reno/…` is Reno, `/bay-area/…` Bay
+  Area, everything else the main site), for Projects and Events from their `site`. It is worked out again on each save
+  from the stored entry, so the API cannot move an entry to another site.
+- Checked on the server for lists, single entries, versions and publish. Only a super admin adds users or changes a
+  role or franchises; the first user of an empty database becomes super admin; the last super admin cannot step down or
+  be deleted. (Before, anyone could create a user through the API while logged out, with any role.)
+- The migration `…_roles_sites` moves old users: admin → super admin, seo → SEO editor of all five franchises, editor
+  and author → franchise admin with **no franchise** (they see nothing until a super admin ticks some).
+- **Today the CMS holds only main-site and Reno entries.** The office sites (Sacramento, Bay Area, Walnut Creek,
+  San Jose) are not in the CMS yet: their pages come with CMS5 and CMS6. Their city pages at `/cities/…` are main-site
+  pages, so a super admin edits them.
+
+## Franchises (CMS6, 2026-12-21)
+
+File format: `docs/cms-franchise-plan.md`, "File format shared by CMS5 and CMS6". Code: `src/collections/Franchises.ts`,
+`src/collections/FranchisePages.ts`, `src/contentTypes/franchises.ts`.
+
+- **Franchises**: one entry per franchise; its id is its address name (`bay-area`). Office franchises read and write
+  `content/franchises/<id>.json`, or `content/local/<id>.json` while CMS5 has not moved it. Reno is an entry without a
+  file (its pages are its own; its settings are under Site settings).
+- **Add franchise** (super admin, "Create new" under Franchises): address name, name, phone, county, areas, address,
+  and the franchise to start from. Publish writes `content/franchises/<id>.json` with every page of that franchise at
+  `/<id>/…`, its name, county, phone and addresses replaced, and adds the pages under Franchise pages. **The texts
+  still need reading**: the swap does not know local facts or grammar. Refused: a name already used by a franchise or
+  a website page, a bad phone, no source. Never a licence field, so no Nevada licence.
+- **Franchise pages**: the office pages, one entry each. Tabs: search fields; Texts (each main-site line and the
+  franchise's line; empty removes it); Sections (offer, FAQ, cities, regions, city cards). Publish writes only that
+  page, with the same three-way check as SEO Pages. SEO editors change only the search tab.
+- A super admin hides a franchise (the file gets `hidden: true`) or removes a page other than its home page.
+- Users' franchises are now a link to Franchises, so a new franchise can be given to users at once.
+- **The website builds a franchise from its file only once CMS5 is merged.** Until then an added franchise exists in
+  the files and the CMS, not on the site.
+- Migrations: `…_sites_as_text` (site values become plain text, users' franchises kept aside) and `…_franchises` (new
+  tables, the five franchises, users' franchises back). After the deploy: `npm run import:all -- franchises`.
+- Field names: a list called `texts` breaks Payload's Postgres queries (it uses `<collection>_texts` itself), so the
+  lines list is called `lines`.
+- Fixed from CMS4: a user created by a script (nobody logged in) became super admin; now only the first user does.
+
+## Simpler screens (CMS7, 2026-12-21)
+
+Code: `src/admin/plain.ts`, `src/components/` (`SitePicker`, `Home`, `SuperOnlyField`), the `admin:` part of each
+collection, the `admin` block of `payload.config.ts`, styles in `src/app/(payload)/custom.css`.
+
+- **Site picker** at the top: the user's own sites (a super admin also gets "Main site" and "All my sites"). The pick is
+  a cookie (`cms-site`); every list filters on it (`admin.baseFilter`, by the entry's Site, Franchises by id). Access
+  still decides what a user may see at all: the picker only narrows.
+- **Home screen** (`admin.components.views.dashboard`): big buttons (Pages, City pages, Projects, Events, SEO, Photos,
+  Franchises, Users), each shown only when the user has entries there, and "Recently changed" for the picked site.
+- **Menu**: groups Pages, Projects and events, Blog, SEO, Photos, Settings. Users, Site settings, City layouts, Models
+  and the old City pages copy: super admin only (`admin.hidden`). Projects, Events, Blog, City pages and SEO hold only
+  main-site and Reno entries, so office-franchise users do not get them.
+- **Technical fields** (file, path, layout, key, slug, page address, kind) are drawn only for the super admin
+  (`SuperOnlyField`). Not `admin.condition`: that makes Payload type the required fields as optional. The values stay
+  and are saved unchanged (checked with Save Draft as a franchise admin).
+- **Fewer columns**, plain descriptions, and a **View on website** button on each entry (`admin.preview`; the label is
+  set in `i18n`).
+- Fixed on the way (CMS4 code): a new entry got Site "main" whatever its address, because on create Payload passes an
+  empty `originalDoc` (`src/access/sites.ts`; online entries were set by the migration, only later creates were
+  wrong); and the edit screen was blank for every user but the super admin, because the versions count used the
+  read rule `franchise in …` where versions have `version.franchise` (`onVersions` in `src/access/roles.ts`).
+- Known, not from CMS7: on Windows, `roundtrip:all` stops at `sites.json` and `check:all` reports every client city
+  page, post and the site settings as changed. Both compare against text with `\r\n` line ends; the same happens on
+  main before CMS5.

@@ -1,0 +1,95 @@
+{
+ "path": "/sacramento/open-event/",
+ "like": "/open-event/",
+ "sections": {
+  "statsHero": {
+   "title": {
+    "html": "View the Latest IMKAT Events in Sacramento"
+   },
+   "title2": {
+    "html": "IMKAT ADU EVENTS, OPEN HOUSES &amp; SEMINARS"
+   },
+   "text2": "<p>Expand your property potential by attending our live open houses, community workshops, and educational seminars. Tour real completed ADUs and learn how to build your backyard home with confidence.</p>",
+   "cards": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Explore completed accessory dwelling units in person and see professional design, custom finishes, and smart space planning first-hand."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Get free, no-pressure advice from licensed ADU builders and learn how to navigate your specific property layout."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Learn about realistic turnkey ADU pricing, flexible financing options, and local city or county permit requirements in Greater Sacramento."
+      }
+     },
+     "3": {
+      "card": {
+       "description": "Discover modern floor plan layouts, durable exterior materials, and backyard design ideas tailored for your property."
+      }
+     }
+    }
+   }
+  },
+  "findEventNear": {
+   "text": "<p>Explore all upcoming IMKAT ADU events across the Sacramento region. Visit completed builds, meet our construction team, and learn everything you need to start your project.</p>"
+  },
+  "getNotifiedAbout": {
+   "title": {
+    "html": "Get Notified About Future Sacramento Events"
+   },
+   "text": "<p>Be the first to hear about upcoming ADU open houses, neighborhood home tours, and educational seminars near you.</p>"
+  },
+  "benefits": {
+   "title": {
+    "html": "The Benefits of a Sacramento ADU"
+   },
+   "text": "<p>Discover how an ADU can transform your property into a steady income source, retirement plan, or modern family space without moving.</p>",
+   "text2": "<p> Generate up to <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 20px; font-style: normal; font-weight: 700; line-height: normal;\">$2,500/month</span> in long-term rental income from your backyard. </p>",
+   "text3": "<p>Add up to 1,200 sq ft of extra living area perfect for guests or home offices.</p>",
+   "text4": "<p>Build a flexible space that adapts as your family’s needs change over time.</p>",
+   "text5": "<p>IMKAT handles architectural design, city permits, and construction start to finish.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Downsize gracefully with an accessible, low-maintenance retirement unit.</p>"
+     },
+     "1": {
+      "text": "<p>Boost your home’s resale market value by <span style=\"color: var(--Foundation-Shades-Black, #000); font-family: Montserrat; font-size: 16px; font-style: normal; font-weight: 700; line-height: 160%;\">25% to 35%</span> with a quality-built ADU. </p>"
+     }
+    }
+   }
+  },
+  "reviewsWall": {
+   "text": "With hundreds of successful ADU projects completed, we are proud to be one of the most trusted ADU builders across Sacramento and Northern California. See what real homeowners say about working with our team."
+  },
+  "latestCards": {
+   "text": "<p>Explore a few of our recently built ADUs across the Sacramento region, designed to offer comfort, accessibility, and independence.</p>"
+  },
+  "faq": {
+   "head": {
+    "text": "Everything you need to know about attending our open houses, seminars, and meeting our ADU experts."
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Our events are perfect for:</p><p>• Homeowners interested in building an ADU<br/>• Families planning for multigenerational living<br/>• Property owners looking to create rental income<br/>• Anyone exploring adu-retirement housing options</p><p>No prior knowledge is needed.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. All IMKAT educational events and open houses are completely free. Our goal is to provide clear, helpful information so you can make confident decisions.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes. Many of our events include open house tours where you can walk through completed ADUs, see finishes, and experience the space firsthand.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>IMKAT hosts a variety of educational and in-person events designed to help homeowners learn about ADUs in different ways:</p><ul><li><p><strong>Open House Tours:</strong> Visit real completed ADUs, walk through the floor plans, see finishes, and experience what it feels like to live in one.</p></li><li><p><strong>Educational Seminars:</strong> Attend presentations where we break down ADU construction costs, build timelines, financing options, design choices, and the full permitting process step-by-step.</p></li><li><p><strong>Homeowner Workshops:</strong> Smaller, interactive sessions focused on specific topics like planning for retirement housing, creating rental income, or maximizing property value.</p></li><li><p><strong>Community &amp; Trade Shows:</strong> Meet our team at local home improvement expos, community events, and housing shows where we share educational resources.</p></li><li><p><strong>Private Property Consultations:</strong> By request, we can also host one-on-one meetings to evaluate your specific Sacramento parcel and discuss your ADU possibilities.</p></li></ul>"
+     }
+    }
+   }
+  }
+ }
+}

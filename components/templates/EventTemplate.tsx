@@ -1,43 +1,44 @@
-// A single event's page: the sections listed for its site in content/templates/event-page.json, in that order, filled
-// with the event's content (lib/data/events.ts). The root keeps WordPress's classes, which the page styles use.
+// A single event's page (/events/…/, /reno/events/…/) as on https://imkatconstruction.com: the Elementor root of the live
+// event layout (1175), then its sections in order, each drawn from the event's data (lib/data/eventPages.ts).
 import type { ComponentType } from 'react';
-import { getEvent } from '@/lib/data/events';
-import { eventShared } from '@/lib/data/eventFragments';
-import { eventPageTemplate } from '@/lib/templates/eventPage';
-import { fillTokens } from '@/lib/text/tokens';
+import { getEventPage } from '@/lib/data/eventPages';
+import { getSite, withSiteRating } from '@/lib/data/sites';
 import { polishHtml } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
-import { fillReviews } from '@/lib/reviews';
-import type { EventSection } from '@/types/templates';
-import type { EventContext, EventSectionProps } from '@/components/sections/event/context';
-import EventDetails from '@/components/sections/event/EventDetails';
-import EventShared from '@/components/sections/event/EventShared';
+import type { CityPageContext } from '@/components/sections/city-live/context';
+import type { EventSectionProps } from '@/components/sections/event/context';
+import EventPhoto from '@/components/sections/event/Photo';
+import EventDetails from '@/components/sections/event/Details';
+import EventTeam from '@/components/sections/event/Team';
+import EventBenefits from '@/components/sections/event/Benefits';
+import EventReviews from '@/components/sections/event/Reviews';
+import EventPackages from '@/components/sections/event/Packages';
+import EventProjects from '@/components/sections/event/Projects';
+import EventFaq from '@/components/sections/event/Faq';
 
-type SectionComponent = ComponentType<EventSectionProps<never>>;
-const SECTIONS: Record<EventSection['type'], SectionComponent> = {
-  eventDetails: EventDetails,
-  eventShared: EventShared,
-};
+const SECTIONS: ComponentType<EventSectionProps>[] = [EventPhoto, EventDetails, EventTeam, EventBenefits, EventReviews, EventPackages, EventProjects, EventFaq];
 
 export default function EventTemplate({ path, wpBase }: { path: string; wpBase: string }) {
-  const event = getEvent(path);
+  const event = getEventPage(path);
   if (!event) throw new Error(`EventTemplate: no event at ${path}`);
-  const template = eventPageTemplate(event.site);
+  const site = getSite(event.site);
   const reno = event.site === 'reno';
-  const where = `content/templates/event-page.json (${path})`;
-  const ctx: EventContext = {
-    event,
-    shared: eventShared(template.sharedFrom!),
-    t: (text) => fillTokens(text, {}, where),
-    // captured pieces get what a captured page gets (lib/content.js): the Reno copy and reviews, then the page fixes
-    polish: (html, eager = 0) => polishHtml(reno ? fillReviews(renoCopy(html)) : html, { site: event.site, wpBase, reno, eager }),
+  const c: CityPageContext = {
+    polish: (html, eager) => polishHtml(reno ? renoCopy(html) : html, { site: event.site, wpBase, reno, eager }),
+    rating: (figure, label) => withSiteRating(site, figure, label),
+    reviews: (slot) => slot,
+    classOf: () => undefined,
   };
   return (
-    <div className={event.rootClass} data-elementor-id="1175" data-elementor-post-type="elementor_library" data-elementor-type="single-post">
-      {template.sections.map((section, i) => {
-        const Section = SECTIONS[section.type] as ComponentType<EventSectionProps<typeof section>>;
-        return <Section key={`${section.type}-${i}`} section={section} ctx={ctx} />;
-      })}
+    <div
+      className={`elementor elementor-1175 elementor-location-single post-${event.postId} event type-event status-publish has-post-thumbnail hentry`}
+      data-elementor-id="1175"
+      data-elementor-post-type="elementor_library"
+      data-elementor-type="single-post"
+    >
+      {SECTIONS.map((Section, i) => (
+        <Section key={i} e={event} c={c} />
+      ))}
     </div>
   );
 }

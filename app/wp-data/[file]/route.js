@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { responsiveData } from '@/lib/images';
+import { withProjectCards } from '@/lib/data/projectEdits';
 
 // Serves the generated card data in public/wp/ with phone-size photos added.
 // next.config.mjs points /wp/cards.json and the others here.
@@ -18,5 +19,7 @@ export function generateStaticParams() {
 export async function GET(_req, { params }) {
   const { file } = await params;
   const raw = fs.readFileSync(path.join(process.cwd(), 'public', 'wp', ...FILES[file]), 'utf8');
-  return Response.json(responsiveData(JSON.parse(raw)));
+  // project cards with the values edited in the CMS
+  const data = JSON.parse(raw, (_key, value) => (typeof value === 'string' ? withProjectCards(value) : value));
+  return Response.json(responsiveData(data));
 }

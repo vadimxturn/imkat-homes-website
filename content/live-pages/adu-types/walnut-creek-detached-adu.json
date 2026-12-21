@@ -1,0 +1,57 @@
+{
+ "path": "/walnut-creek/detached-adu/",
+ "like": "/detached-adu/",
+ "sections": {
+  "hero": {
+   "title2": {
+    "html": "Detached ADU Builders in Walnut Creek"
+   }
+  },
+  "features": {
+   "text": "<p>From a compact studio to a three-bedroom home, we design and build detached ADUs in Walnut Creek and across Contra Costa County. The same building can change its job as your family changes.</p>"
+  },
+  "paymentPlans": {
+   "title": {
+    "html": "Detached ADU Builders for Walnut Creek Homeowners"
+   },
+   "text": "<p>Walnut Creek lots can bring hills, mature trees and long driveways. Our designers, engineers and builders work in one company, so those questions are answered on the drawings and not halfway through construction.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "2": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> 250+ ADUs Completed: </span> Finished projects across the East Bay and Northern California."
+      }
+     }
+    }
+   }
+  },
+  "photoPanel": {
+   "button": {
+    "href": "/walnut-creek/adu-finance/"
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Ready to Build Your Detached ADU in Walnut Creek?"
+   },
+   "title2": {
+    "html": "Ready to Build Your Detached ADU in Walnut Creek?"
+   }
+  },
+  "faq": {
+   "head": {
+    "text": "Size, placement, cost and timing for a detached backyard home in Walnut Creek."
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "How big can a detached ADU be in Walnut Creek?"
+     },
+     "3": {
+      "answerHtml": "<p>In the Bay Area, including Walnut Creek, most detached ADUs run from $250,000 to $450,000. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
+     }
+    }
+   }
+  }
+ }
+}

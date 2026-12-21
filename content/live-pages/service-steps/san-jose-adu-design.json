@@ -1,0 +1,187 @@
+{
+ "path": "/san-jose/adu-design/",
+ "like": "/adu-design/",
+ "sections": {
+  "hero": {
+   "title": {
+    "html": "Professional ADU Design and Floor Plans in San Jose"
+   },
+   "text": "<p>From custom floor plans to exterior elevations, our in-house team drafts space-efficient, code-compliant ADU layouts built for comfort and fast San Jose approval.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Space-optimized backyard layouts"
+      },
+      "1": {
+       "html": "Designed for San Jose &amp; Santa Clara County codes"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "text": "Architectural design is the foundation of your entire ADU build. The precision of your floor plan, site layout, and exterior elevations shapes your construction budget, San Jose plan-check timeline, and everyday comfort.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Cost-engineered layouts prevent budget overruns and expensive change orders later.</p>"
+     },
+     "1": {
+      "text": "<p>Smart room proportions make even compact ADUs feel bright and open.</p>"
+     }
+    }
+   },
+   "text3": "<p>Accurate setback dimensions, height limits, and code-checked elevations reduce city plan-check corrections.</p>",
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p> Detailed floor plans and 3D views eliminate layout guesswork.</p>"
+     },
+     "1": {
+      "text": "<p>Clean architectural drawings make structural calculations and Title 24 energy reports seamless.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "Your ADU design is more than a sketch; it is a complete visual and technical blueprint that guides structural engineering, San Jose permitting, and construction. We prepare every drawing you need to move forward with confidence.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Dimensioned layouts optimized for flow, natural light, and San Jose ADU rules."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Front, side, and rear building elevations drafted to meet city height limits."
+      }
+     },
+     "2": {
+      "card": {
+       "description": "Thoughtful placement of kitchen cabinetry, bathrooms, bedrooms, laundry, and built-in storage."
+      }
+     }
+    }
+   },
+   "card": {
+    "description": "Property lines, rear-yard coverage, easements, fire access, and utility runs mapped accurately."
+   },
+   "card2": {
+    "description": "Roof pitches, window alignments, and exterior visuals matched to your main home."
+   },
+   "title3": {
+    "html": "Your San Jose ADU starts with complete, build-ready plans designed, engineered, and permitted by one team."
+   }
+  },
+  "reasons": {
+   "text": "<p>We coordinate every architectural and zoning detail up front so your San Jose ADU is permitted faster, built smoother, and delivered without mid-build surprises.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>No juggling outside architects, engineers, or permit runners; IMKAT handles everything in-house.</p>"
+     },
+     "1": {
+      "text": "<p>Code-checked drawings and complete submittal packages speed up San Jose plan check.</p>"
+     }
+    }
+   },
+   "text2": "<p>Clear upfront design and engineering pricing with zero surprise add-on fees.</p>",
+   "text3": "<p>Drafted for San Jose, Santa Clara County, and California ADU codes.</p>",
+   "text6": "<p>Build-ready plans prevent field mistakes, change orders, and mid-project redesigns.</p>"
+  },
+  "nextSteps": {
+   "text": "<p>Explore the next steps of our pre-construction phase. Once your architectural floor plans and elevations are finalized, IMKAT’s in-house engineering and permitting specialists carry your San Jose project across the finish line.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Stamped structural calculations, seismic framing plans, foundation details, and Title 24 energy reports.</p>",
+      "button": {
+       "href": "/san-jose/engineering/"
+      }
+     },
+     "1": {
+      "text": "<p>We submit your ADU plan package to the city, address plan-check comments, and secure permit approval.</p>",
+      "button": {
+       "href": "/san-jose/permits/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Get a Custom ADU Design Tailored to Your San Jose Property"
+   },
+   "text": "<p>See how your future backyard home will look and function before construction starts. From floor plans to exterior elevations, our design team maximizes space, privacy, and long-term value.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible equity &amp; after-renovation financing available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Get a Custom ADU Design Tailored to Your San Jose Property"
+   },
+   "text2": "<p>See how your future backyard home will look and function before construction starts. From floor plans to exterior elevations, our design team maximizes space, privacy, and long-term value.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; on-site lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible equity &amp; after-renovation financing availabl"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "text": "Everything you need to know about floor plans, custom drafting, 3D visuals, and designing your backyard ADU in San Jose with IMKAT. Whether you are just starting or ready to build, these answers cover it all.",
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "question": "What does IMKAT's ADU design service include?",
+      "answerHtml": "<p>Our in-house architectural design team prepares your complete preliminary and permit-ready drawing set, including scaled site plans, dimensioned floor plans, roof plans, exterior elevations, and interior space planning. Every sheet is drafted to meet City of San José ADU zoning rules and California building codes for smooth plan-check approval.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>Yes. Every ADU we design can be fully customized around your San Jose lot dimensions, rear-yard setbacks, and household goals, whether you are building for Silicon Valley rental income, multigenerational family living, or step-free retirement comfort.</p><p>We also offer 15 pre-engineered ADU models and floor plans (ranging from a 328 sq ft studio to a 1,200 sq ft duplex). Starting with a proven model saves time and design cost because the structural layout is already optimized, code-compliant, and ready to move quickly through permitting.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Yes. You will receive detailed, dimensioned floor plans and exterior elevations so you can review room sizes, window placements, door swings, and overall flow before engineering begins. We also provide 3D renderings and our interactive 3D ADU Customizer so you can preview exterior siding, roofing, cabinetry, and finishes in advance.</p>"
+     },
+     "3": {
+      "answerHtml": "<p>Yes. We offer 15 pre-designed ADU floor plans developed from hundreds of completed California builds and local city plan-check requirements.</p><p>Our catalog includes studios, one-bedroom, two-bedroom, three-bedroom, and two-unit duplex layouts. Nine of our models sit under <strong>750 square feet</strong>, which waives 100% of San Jose school district and parkland impact fees.</p><p>Using a pre-designed plan lowers upfront drafting costs and speeds up permitting, while still letting you customize interior finishes, window locations, and exterior architectural details to fit your San Jose property.</p>"
+     },
+     "4": {
+      "answerHtml": "<p>In San Jose and Santa Clara County, your ADU design is shaped by six main factors:</p><ul><li><p><strong>Lot Size &amp; Rear-Yard Coverage:</strong> San Jose allows detached ADUs up to 1,000 sq ft on lots under 9,000 sq ft and up to 1,200 sq ft on lots 9,000+ sq ft (within 40% rear-yard coverage, with 800 sq ft guaranteed by state law).</p></li><li><p><strong>750 Sq Ft Impact-Fee Threshold:</strong> Designing under 750 sq ft waives school and parkland impact fees.</p></li><li><p><strong>Setbacks, Easements &amp; Fire Access:</strong> Single-story detached ADUs (up to 18 ft tall) can use 0-foot side and rear setbacks, while two-story ADUs (up to 24 ft) use 4-foot setbacks, provided utility easements and 150-foot fire hose-pull paths are clear.</p></li><li><p><strong>Target Build Budget &amp; Intended Use:</strong> Whether designing for maximum bedroom count, rental ROI, or accessible aging-in-place living.</p></li><li><p><strong>Privacy &amp; Yard Orientation:</strong> Window and entry placement so both your main house and ADU keep private outdoor space.</p></li></ul>"
+     },
+     "5": {
+      "answerHtml": "<p>Yes. Our design team matches your existing San Jose home’s architectural style, roof pitch, stucco texture or lap siding, trim profiles, window grids, and paint palette so your new ADU looks like a natural extension of your property.</p>"
+     }
+    }
+   }
+  }
+ }
+}

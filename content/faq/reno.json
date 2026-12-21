@@ -1,0 +1,42 @@
+{
+ "base": "common",
+ "questions": [
+  {
+   "question": "Can I build an ADU in Reno?",
+   "answer": "<p>Yes. The Reno City Council adopted an ADU ordinance on 8 October 2025, allowing one ADU anywhere single-family homes are allowed. Before that, Reno was the only large jurisdiction in Nevada that did not permit them.</p>"
+  },
+  {
+   "question": "What are the requirements for an ADU in Reno?",
+   "answer": "<p>The main standards: a minimum lot size of 5,000 sq. ft.; one ADU per lot; one designated on-site parking space; the ADU may not exceed the height of the existing home; both attached and detached ADUs must meet the same setbacks as the principal structure; and a detached ADU must be subordinate to the main house and architecturally compatible with it, matching exterior materials, trim and roof pitch.</p>"
+  },
+  {
+   "question": "How large can my ADU be?",
+   "answer": "<p>Maximum size depends on your zoning district. In SF-3, an ADU is capped at 1,600 sq. ft. or 50% of the principal structure, whichever is less. We check your zoning on the first call.</p>"
+  },
+  {
+   "question": "Can I build two ADUs or a duplex ADU?",
+   "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>No. Reno permits one ADU per lot.</p></div></div></div>"
+  },
+  {
+   "question": "Can I rent out my ADU?",
+   "answer": "<p>Yes. Reno allows both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed during drafting but was removed from the final ordinance; council indicated it would address short-term rentals separately for all structures. Short-term rental rules can change, so confirm current requirements before building a business case around nightly rentals.</p>"
+  },
+  {
+   "question": "What permits do I need?",
+   "answer": "<p>A building permit through the City of Reno. The Building &amp; Safety Division classifies an ADU as a One- or Two-Family Dwelling under the adopted International Residential Code, depending on whether it is detached or attached, and it must meet all applicable IRC provisions. Applications are submitted online through the city’s permitting portal. IMKAT prepares and submits the full package for you.</p>"
+  },
+  {
+   "question": "What does the permit cost?",
+   "answer": "<p>Building fees are based on valuation and construction type, plus these city fees:</p><table><colgroup> <col/> <col/></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Fee</p></th><th colspan=\"1\" rowspan=\"1\"><p>Amount</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Regional Road Impact Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>~$3,700</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Park Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>~$800 to $1,000</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Police Impact Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>$100 to $140</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Sewer Connection Fee</p></td><td colspan=\"1\" rowspan=\"1\"><p>$8,744 to $13,235</p></td></tr></tbody></table><p>The sewer connection fee varies with ADU size, attached versus detached, and your existing sewer fixtures. All figures are from the city’s ADU guide and are subject to change. Verify at the time of permit.</p>"
+  },
+  {
+   "question": "Do ADUs need separate utility connections?",
+   "answer": "<p>Coordination runs through Truckee Meadows Water Authority for water and NV Energy for power. Whether the ADU gets its own meters depends on your design and existing service; we walk through the options during design.</p>"
+  },
+  {
+   "question": "How much does it cost to build an ADU in Reno?",
+   "answer": "<p>Use the calculator above for a ballpark, then book a free consultation for a figure based on your actual lot, access and utility locations.</p>"
+  }
+ ],
+ "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I build an ADU in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The Reno City Council adopted an ADU ordinance on 8 October 2025, allowing one ADU anywhere single-family homes are allowed. Before that, Reno was the only large jurisdiction in Nevada that did not permit them.\"}},{\"@type\":\"Question\",\"name\":\"What are the requirements for an ADU in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The main standards: a minimum lot size of 5,000 sq. ft.; one ADU per lot; one designated on-site parking space; the ADU may not exceed the height of the existing home; both attached and detached ADUs must meet the same setbacks as the principal structure; and a detached ADU must be subordinate to the main house and architecturally compatible with it, matching exterior materials, trim and roof pitch.\"}},{\"@type\":\"Question\",\"name\":\"How large can my ADU be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Maximum size depends on your zoning district. In SF-3, an ADU is capped at 1,600 sq. ft. or 50% of the principal structure, whichever is less. We check your zoning on the first call.\"}},{\"@type\":\"Question\",\"name\":\"Can I build two ADUs or a duplex ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Reno permits one ADU per lot.\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reno allows both long-term and short-term rental of ADUs. A 28-day minimum stay was proposed during drafting but was removed from the final ordinance; council indicated it would address short-term rentals separately for all structures. Short-term rental rules can change, so confirm current requirements before building a business case around nightly rentals.\"}},{\"@type\":\"Question\",\"name\":\"What permits do I need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A building permit through the City of Reno. The Building &amp; Safety Division classifies an ADU as a One- or Two-Family Dwelling under the adopted International Residential Code, depending on whether it is detached or attached, and it must meet all applicable IRC provisions. Applications are submitted online through the city&#8217;s permitting portal. IMKAT prepares and submits the full package for you.\"}},{\"@type\":\"Question\",\"name\":\"What does the permit cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Building fees are based on valuation and construction type, plus these city fees:  FeeAmountRegional Road Impact Fee~$3,700Park Fee~$800 to $1,000Police Impact Fee$100 to $140Sewer Connection Fee$8,744 to $13,235The sewer connection fee varies with ADU size, attached versus detached, and your existing sewer fixtures. All figures are from the city&#8217;s ADU guide and are subject to change. Verify at the time of permit.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs need separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Coordination runs through Truckee Meadows Water Authority for water and NV Energy for power. Whether the ADU gets its own meters depends on your design and existing service; we walk through the options during design.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in Reno?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Use the calculator above for a ballpark, then book a free consultation for a figure based on your actual lot, access and utility locations.\"}}]}"
+}

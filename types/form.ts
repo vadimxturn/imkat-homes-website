@@ -27,6 +27,8 @@ export type FormField =
   | (FieldBase & { type: 'textarea'; label?: LabelHtml; rows: number; placeholder?: string })
   /** Options: the text shown (as written) and the value sent */
   | (FieldBase & { type: 'radio'; label?: LabelHtml; options: { label: LabelHtml; value: string }[] })
+  /** A drop-down list: the text shown and the value sent */
+  | (FieldBase & { type: 'select'; label?: LabelHtml; options: { label: string; value: string }[] })
   /** A box to tick, with its text as written */
   | (FieldBase & { type: 'acceptance'; text: LabelHtml })
   | (FieldBase & { type: 'upload'; label?: LabelHtml })

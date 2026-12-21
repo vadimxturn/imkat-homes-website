@@ -56,8 +56,9 @@ def elementor_root(html):
 
 
 EXTRA = json.loads((ROOT / 'content/extra/pages.json').read_text())  # pages added later, with their own file
-PACKAGES = json.loads((ROOT / 'content/extra/packages.json').read_text())  # drawn from data until now (lib/packages)
+PACKAGES = json.loads((ROOT / 'content/package-pages.json').read_text())['pages']  # drawn from this file, not from the copy
 OFFICE_CITIES = json.loads((ROOT / 'content/extra/cities.json').read_text())
+CLIENT_DESIGN = json.loads((ROOT / 'content/client-design.json').read_text())['pages']  # never copied from live
 OFFICES = ['bay-area', 'sacramento', 'san-jose', 'walnut-creek']
 
 
@@ -76,6 +77,8 @@ def office_source(path):
 
 def recapture(path):
     """Copy `path` again from live; returns (stored file, live path it came from)."""
+    if path in CLIENT_DESIGN:
+        raise ValueError(f'{path}: the client keeps his own design here (content/client-design.json), not the live page')
     page = PAGES.get(path)
     source = path
     if page:
@@ -128,16 +131,20 @@ def main():
         sys.exit(__doc__)
     paths = Path(args[1]).read_text().split() if args[0] == '--list' else args
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
+    copied = 0
     for p in paths:
         try:
             out, source = recapture(p)
             print(p, '->', out)
+            copied += 1
             index[p] = {'captured': datetime.date.today().isoformat(), 'from': LIVE + source, 'file': str(out)}
             INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=1) + '\n')
         except ValueError as e:
             print('SKIPPED', e)
     INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=1) + '\n')
-    subprocess.run([sys.executable, str(ROOT / 'tools/fix_adu_count.py'), str(ROOT)], check=True)
+    # the count fix is for the pages just copied: nothing copied, nothing to fix
+    if copied:
+        subprocess.run([sys.executable, str(ROOT / 'tools/fix_adu_count.py'), str(ROOT)], check=True)
 
 
 if __name__ == '__main__':

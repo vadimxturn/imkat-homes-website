@@ -592,7 +592,7 @@
   }
 
 
-  /* ------------------------------------------------------------------ projects page: "Load more" button + bedroom filter (CMS feed when present, card list otherwise) */
+  /* ------------------------------------------------------------------ projects page: "Load more" button + bedroom filter, from the card list */
   function initProjectsPage() {
     var list = document.querySelector('.projects-listing-wrapper');
     if (!list) return;
@@ -600,8 +600,7 @@
     var sentinel = box.querySelector('.projects-sentinel');
     if (sentinel) sentinel.remove();
     Array.prototype.forEach.call(box.querySelectorAll('.projects-loader, .projects-load-more-mobile-wrap, .projects-wrapper-mobile, .load-more-mg-wrap'), function (el) { el.style.display = 'none'; });
-    var site = wpBase().split('/')[2] || 'main';
-    var PER = 9, page = 1, bedroom = '', feed = null, total = null;
+    var PER = 9, bedroom = '';
     var wrap = document.createElement('div');
     wrap.className = 'imk-more imk-more--projects';
     wrap.innerHTML = '<button type="button" class="imk-more__btn">Load more projects</button>';
@@ -617,12 +616,6 @@
     var cards = function () {
       return cardsP || (cardsP = fetch(wpBase() + '/cards.json').then(function (r) { return r.json(); }).then(function (d) { return d.projects || []; }).catch(function () { return []; }));
     };
-    var feedOk = function () {
-      if (feed !== null) return Promise.resolve(feed);
-      return fetch('/cms-feed/' + site + '/projects/?page=1').then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (j) { feed = !!(j && j.success); if (feed) total = j.data.total_pages; return feed; })
-        .catch(function () { feed = false; return false; });
-    };
     var fromCards = function (reset) {
       return cards().then(function (all) {
         var have = reset ? {} : shown();
@@ -634,20 +627,9 @@
         if (reset && !next.length) list.innerHTML = '<p class="imk-empty">No projects in this category yet.</p>';
       });
     };
-    var fromFeed = function (reset) {
-      var want = reset ? 1 : page + 1;
-      return fetch('/cms-feed/' + site + '/projects/?page=' + want + '&bedroom=' + encodeURIComponent(bedroom)).then(function (r) { return r.json(); }).then(function (j) {
-        var d = (j && j.data) || {};
-        if (reset) list.innerHTML = d.html_desktop || '<p class="imk-empty">No projects in this category yet.</p>';
-        else list.insertAdjacentHTML('beforeend', d.html_desktop || '');
-        page = want; total = d.total_pages || page;
-        wrap.hidden = page >= total;
-      });
-    };
     var load = function (reset) {
       btn.disabled = true;
-      return feedOk().then(function (ok) { return ok ? fromFeed(reset) : fromCards(reset); })
-        .catch(function () { return fromCards(reset); })
+      return fromCards(reset).catch(function () {})
         .then(function () { btn.disabled = false; });
     };
     btn.addEventListener('click', function () { load(false); });
@@ -659,11 +641,10 @@
       e.stopImmediatePropagation();
       Array.prototype.forEach.call(box.querySelectorAll('.filter-btn'), function (b) { b.classList.toggle('active', b === f); });
       bedroom = String(f.getAttribute('data-bedroom') || '');
-      page = 0;
       load(true);
     }, true);
     // show or hide the button for the first page
-    feedOk().then(function (ok) { if (ok) wrap.hidden = page >= (total || 1); else cards().then(function (all) { var have = shown(); wrap.hidden = !all.some(function (c) { return !have[c.href]; }); }); });
+    cards().then(function (all) { var have = shown(); wrap.hidden = !all.some(function (c) { return !have[c.href]; }); });
   }
 
 
@@ -845,32 +826,49 @@
       if (holder) $all('.step_first', holder).forEach(function (c) { c.classList.toggle('active', c === card); });
     });
 
+    // the site's phone number, written on <main> by components/WpPage.tsx from content/settings/sites.json
+    var phone = (document.getElementById('content') || document.body).getAttribute('data-phone') || '(916) 702-7802';
+    var say = function (form, ok, text) {
+      var div = document.createElement('div');
+      div.className = 'elementor-message elementor-message-' + (ok ? 'success' : 'danger');
+      div.setAttribute('role', 'alert');
+      div.textContent = text;
+      form.appendChild(div);
+    };
     $all('form.elementor-form').forEach(function (form) {
       var stepper = buildSteps(form);
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         if (!form.checkValidity()) { form.reportValidity(); return; }
-        var data = { form: form.getAttribute('name') || form.id || 'form', page: location.href };
+        // a form with a file (job application) goes as multipart, so the résumé arrives with it
+        var job = !!form.querySelector('input[type="file"]');
+        var data = { form: job ? 'Job application' : form.getAttribute('name') || form.id || 'form', page: location.href };
+        var body = job ? new FormData() : null;
+        if (job) { body.append('form', data.form); body.append('page', data.page); }
         new FormData(form).forEach(function (v, k) {
-          var m = k.match(/^form_fields\[(.+)\]/);
+          var m = k.match(/^form_fields\[(.+?)\]/);
           var key = m ? m[1] : k;
           if (/^(post_id|form_id|referer_title|queried_id|referrer)$/.test(key)) return;
-          data[key] = data[key] ? data[key] + ', ' + v : v;
+          if (job) body.append(v instanceof File ? 'resume' : key, v);
+          else data[key] = data[key] ? data[key] + ', ' + v : v;
         });
         var btn = form.querySelector('[type="submit"]');
         if (btn) btn.disabled = true;
         $all('.elementor-message', form).forEach(function (m) { m.remove(); });
-        fetch('/api/lead/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-          .then(function (r) { if (!r.ok) throw new Error('fail'); return r.json(); })
+        var sent = job ? fetch('/api/lead/', { method: 'POST', body: body })
+          : fetch('/api/lead/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+        sent
+          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw { status: r.status, error: j.error }; }); })
           .then(function () {
-            form.insertAdjacentHTML('beforeend', '<div class="elementor-message elementor-message-success" role="alert">Your submission was successful.</div>');
+            say(form, true, job ? 'Your application was sent. Thank you.' : 'Your submission was successful.');
             form.reset();
             if (stepper) stepper.reset();
             $all('.step_first.active', form).forEach(function (c) { c.classList.remove('active'); });
-            if (window.dataLayer) window.dataLayer.push({ event: 'imkat_lead', form: data.form });
+            if (window.dataLayer && !job) window.dataLayer.push({ event: 'imkat_lead', form: data.form });
           })
-          .catch(function () {
-            form.insertAdjacentHTML('beforeend', '<div class="elementor-message elementor-message-danger" role="alert">An error occurred. Please call (916) 347-5679.</div>');
+          .catch(function (x) {
+            if (job && x && (x.status === 413 || x.status === 415)) say(form, false, x.error || 'Please attach a PDF or Word file under 3 MB.');
+            else say(form, false, job ? 'Your application was not sent. Please call ' + phone + '.' : 'An error occurred. Please call ' + phone + '.');
           })
           .then(function () { if (btn) btn.disabled = false; });
       });
@@ -1045,15 +1043,8 @@
         send: function (headers, done) {
           var p = {};
           String(opts.data || '').split('&').forEach(function (kv) { var a = kv.split('='); if (a[0]) p[decodeURIComponent(a[0])] = decodeURIComponent((a[1] || '').replace(/\+/g, ' ')); });
-          // projects page: infinite scroll + bedroom filter come from the CMS
-          if (p.action === 'load_more_projects') {
-            var site = wpBase().split('/')[2] || 'main';
-            fetch('/cms-feed/' + site + '/projects/?page=' + encodeURIComponent(p.page || 1) + '&bedroom=' + encodeURIComponent(p.bedroom || ''))
-              .then(function (r) { return r.text(); })
-              .then(function (t) { done(200, 'success', { text: t }, 'Content-Type: application/json'); })
-              .catch(function () { done(200, 'success', { text: '{"success":false}' }, 'Content-Type: application/json'); });
-            return;
-          }
+          // projects page: initProjectsPage loads more from cards.json; the theme's own call gets "nothing more"
+          if (p.action === 'load_more_projects') { done(200, 'success', { text: '{"success":false}' }, 'Content-Type: application/json'); return; }
           var key = [p.action, p.bedroom || '', p.bathroom || '', p.sqft || '', p.category || '', p.count || ''].join('|');
           loadAjaxMap().then(function (map) {
             var body = map[key];
@@ -1242,7 +1233,7 @@
     var data = null;
     var load = function (term) {
       if (overlay) overlay.style.display = 'flex';
-      (data || (data = fetch('/cms-feed/' + (wpBase().split('/')[2] || 'main') + '/').then(function (r) { if (!r.ok) throw r; return r.json(); }).catch(function () { return fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); }); })))
+      (data || (data = fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); })))
         .then(function (map) { results.innerHTML = unlazy(map[term] || map.all || ''); })
         .catch(function () {})
         .then(function () { if (overlay) overlay.style.display = 'none'; });

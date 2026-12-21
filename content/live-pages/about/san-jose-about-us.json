@@ -1,0 +1,62 @@
+{
+ "path": "/san-jose/about-us/",
+ "like": "/about-us/",
+ "sections": {
+  "milestones": {
+   "title": {
+    "html": "<span style=\"color: var(--Foundation-Primary-primary-500, #D7B285);font-family: Montserrat;font-size: 32px;font-style: italic;font-weight: 500;line-height: 132%;letter-spacing: -0.64px\"> 250+ </span> ADUs Completed. Design to Keys, In House."
+   }
+  },
+  "hero": {
+   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU). By the end of 2021, we committed to ADUs full time, and we now design and build across California, including San Jose and Santa Clara County.</p>"
+  },
+  "mission": {
+   "title4": {
+    "html": "Our mission is simple: to make quality housing accessible and effortless for California homeowners. We combine design, engineering, and craftsmanship under one roof to deliver backyard homes that add comfort, value, and peace of mind."
+   },
+   "title6": {
+    "html": "ADUs designed &amp; built"
+   }
+  },
+  "numbers": {
+   "button": {
+    "href": "/san-jose/adu-models/"
+   }
+  },
+  "people": {
+   "eyebrow": "<p>Why IMKAT</p>",
+   "text": "<p>Our success comes from teamwork, transparency, and a shared standard for quality. Every IMKAT project reflects the people behind it.</p>"
+  },
+  "scrollStory": {
+   "html": "<div class=\"sticky-wrapper\" id=\"wrapper\">\n<div class=\"custom-fixed-section\" id=\"section\">\n<div class=\"custom-inner\">\n<div class=\"left-col\">\n<div class=\"left-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small team to one of California's busiest ADU builders, every milestone reflects our dedication to quality, trust, and innovation.</p>\n</div>\n</div>\n<div class=\"right-col\">\n<div class=\"image-track\" id=\"track\">\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062553/Group-4-1.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062527/Group-4-2.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062530/Group-4-3.png\"/></div>\n<div class=\"image-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062532/Group-4-4.png\"/></div>\n</div>\n</div>\n<div class=\"mobile-col\">\n<div class=\"mobile-track\" id=\"mobileTrack\">\n<div class=\"mobile-block\">\n<div class=\"left-card mobile-card\">\n<span>The IMKAT Story</span>\n<h2>Our Journey So Far</h2>\n<p>From a small team to one of California's busiest ADU builders, every milestone reflects our dedication to quality, trust, and innovation.</p>\n</div>\n</div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080514/Group-4-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080508/Group-4-5-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080511/Group-4-3-1-1.svg\"/></div>\n<div class=\"mobile-block\"><img decoding=\"async\" loading=\"lazy\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080510/Group-4-4-1-1.svg\"/></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<script type=\"text/imkat-inline\">\n(() => {\n  const wrapper = document.getElementById('wrapper');\n  const track = document.getElementById('track');          // desktop\n  const mobileTrack = document.getElementById('mobileTrack'); // mobile\n\n  function getAlignTop(trackEl) {\n    // mobile track uses larger offset\n    if (trackEl === mobileTrack) return 280;\n\n    // desktop track\n    return 163;\n  }\n\n  function animate(trackEl) {\n    if (!trackEl) return;\n\n    const ALIGN_TOP = getAlignTop(trackEl);\n\n    const blocks = trackEl.children;\n    const rect = wrapper.getBoundingClientRect();\n    const viewport = window.innerHeight;\n    const totalScroll = wrapper.offsetHeight - viewport;\n    const scrolled = Math.min(Math.max(-rect.top, 0), totalScroll);\n    const progress = scrolled / totalScroll;\n\n    const lastBlock = blocks[blocks.length - 1];\n    const maxTranslate = lastBlock.offsetTop - ALIGN_TOP;\n\n    trackEl.style.transform =\n      `translateY(${-Math.min(progress * maxTranslate, maxTranslate)}px)`;\n  }\n\n  function update() {\n    animate(track);        // desktop\n    animate(mobileTrack);  // mobile\n  }\n\n  window.addEventListener('scroll', update);\n  window.addEventListener('resize', update);\n})();\n</script>"
+  },
+  "reviewsWall": {
+   "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
+  },
+  "recentProjects": {
+   "text": "<p>A few of our recently built ADUs across California, designed for comfort, privacy, and long-term value.</p>"
+  },
+  "faq": {
+   "head": {
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": {
+    "$items": {
+     "0": {
+      "answerHtml": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU). By the end of 2021 we committed to ADUs full time, and we now design and build across California, including San Jose.</p>"
+     },
+     "1": {
+      "answerHtml": "<p>IMKAT Homes has designed and built more than 250 ADUs across California, and we complete new projects every month. Our in-house design, permitting, and construction teams let us build more ADUs, faster, and with fewer delays than builders who subcontract each stage. That volume is also why our models are proven rather than theoretical: every layout we offer has been permitted and built.</p>"
+     },
+     "2": {
+      "answerHtml": "<p>Three reasons. We run design, engineering, permitting, and construction under one roof, so nobody hands your project off. We price fixed, with no vague allowances. And we publish our Google reviews unfiltered, including the critical ones, because a builder willing to show you the hard feedback is the one worth checking references on.</p>"
+     }
+    }
+   }
+  }
+ }
+}

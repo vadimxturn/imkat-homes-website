@@ -1,0 +1,382 @@
+{
+ "path": "/garage-conversion-cost-сalifornia/",
+ "root": {
+  "id": "29692",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-29692"
+ },
+ "order": [
+  "centeredHero",
+  "costTable",
+  "modelTabs",
+  "twoWays",
+  "costFactors",
+  "cityPrices",
+  "waysToSave",
+  "worthIt",
+  "buildBanner"
+ ],
+ "classes": {
+  "104ac44": "elementor-hidden-mobile elementor-widget elementor-widget-text-editor",
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
+ "ids": {
+  "645fd075": "21b6d7b",
+  "1795f01b": "c12d888",
+  "71fd9b5d": "4ac41a8",
+  "30ed0ea3": "b448700",
+  "68c27822": "bead7ba",
+  "104ac44": "08767fc",
+  "68ef8a01": "62fe22d",
+  "712f4dbc": "72c5558",
+  "3be8c51a": "87da84e",
+  "289c25c7": "3cc6efe",
+  "676f973c": "49d1f09",
+  "4415c9ea": "f743b61",
+  "3bde9319": "5d52369",
+  "7b90d887": "95dbb33",
+  "6928a8cb": "bb7ce84",
+  "6c873ec": "0d0730e",
+  "2331a1c6": "03de0b6",
+  "4702979d": "6bd7adf",
+  "5700ce52": "aaaadde",
+  "99a1909": "472eed1",
+  "5be6849a": "a86737b",
+  "50ef5589": "e17d9d3",
+  "ac808d6": "84831a3",
+  "3289684": "2c7fa76",
+  "f7a6ccd": "43b9efc",
+  "b34f8ee": "ce7960d",
+  "75b2a66": "0244466",
+  "8870ea9": "cdeea47",
+  "48d5ed4": "9e82ba8",
+  "852ab35": "0796bfb",
+  "dc9a262": "35e94a5",
+  "e6ce0b7": "05e155e",
+  "5b6a0ec": "b424dfe",
+  "fda14ae": "f6ca3d9",
+  "39a6b9a": "628093e",
+  "ecfe4e5": "67ba81c",
+  "86a41e4": "fe1cead",
+  "870e570": "b6678e1",
+  "e2575c6": "dba1c5f",
+  "30605ef": "49fe9b6",
+  "58b1705": "6c512ed",
+  "aa2dfec": "da01e47",
+  "7ad5ad8": "f9419db",
+  "7001fce": "d7be762",
+  "334e90c": "40e4914",
+  "5e97c90": "2e8ccda",
+  "c69c450": "add4256",
+  "cc9418a": "b2d87c3",
+  "84dbe51": "d29e92e",
+  "0333ac9": "3fd60f8"
+ },
+ "sections": {
+  "centeredHero": {
+   "eyebrow": "<p>CALIFORNIA COST GUIDE</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Garage Conversion Cost in California (2026 Guide)"
+   },
+   "text": "<div><div>Most California homeowners pay between $20,000 and $80,000 for a garage conversion, depending on the scope of work. A simple conversion to living space tends to sit toward the lower end. A full garage conversion ADU cost runs higher once you add plumbing and a kitchen. Several factors shape your final number, and the biggest one is what you’re actually converting the space into.</div></div>",
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get a Free ROI Estimate"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list2": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     },
+     {
+      "html": "Trusted by 250+ homeowners"
+     }
+    ]
+   },
+   "text3": "<p>CALIFORNIA COST GUIDE</p>",
+   "title2": {
+    "tag": "h2",
+    "html": "Garage Conversion Cost in California (2026 Guide)"
+   },
+   "text4": "<div><div>`Most California homeowners pay between $20,000 and $80,000 for a garage conversion, depending on the scope of work. A simple conversion to living space tends to sit toward the lower end. A full garage conversion ADU cost runs higher once you add plumbing and a kitchen. Several factors shape your final number, and the biggest one is what you’re actually converting the space into.</div></div>",
+   "list3": {
+    "inline": true,
+    "items": [
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     },
+     {
+      "html": ""
+     }
+    ]
+   },
+   "photo2": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01061323/Frame-19.png",
+     "alt": "Icons Frame",
+     "width": 104,
+     "height": 32,
+     "className": "attachment-large size-large wp-image-7732",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "list4": {
+    "inline": true,
+    "items": [
+     {
+      "html": "4.9 Google"
+     },
+     {
+      "html": "100+ Reviews"
+     }
+    ]
+   }
+  },
+  "costTable": {
+   "eyebrow": "<p>COST RANGES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "How Much Does a Garage Conversion Cost in California?"
+   },
+   "text": "<div><div>Pricing scales with size and finish level. A single-car garage costs less to convert than a two-car garage, and turning the space into a legal ADU costs more than a basic room addition. Here’s a quick breakdown of typical pricing across the state:</div></div>",
+   "html": "<div class=\"imkat-cost-table\">\n<div class=\"imkat-cost-table__scroll\">\n<table>\n<thead>\n<tr>\n<th>Conversion Type</th>\n<th>Low</th>\n<th>Typical</th>\n<th>High</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1-car garage (living space)</td>\n<td>$15,000</td>\n<td>$30,000</td>\n<td>$45,000</td>\n</tr>\n<tr>\n<td>2-car garage (living space)</td>\n<td>$25,000</td>\n<td>$45,000</td>\n<td>$65,000</td>\n</tr>\n<tr>\n<td>Full ADU conversion</td>\n<td>$60,000</td>\n<td>$90,000</td>\n<td>$150,000</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>",
+   "text2": "<div><div>These ranges answer the most common question homeowners ask us: how much does a garage conversion cost before they even request a quote. Your actual number depends on permits, utility work, and the finishes you choose.</div></div>"
+  },
+  "modelTabs": {
+   "eyebrow": "<p>WHERE YOUR MONEY GOES</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Cost Breakdown: What You're Paying For"
+   },
+   "text": "<div><div>Design and permitting fees come first, followed by framing and insulation to bring the space up to livable standards. Drywall, flooring, and electrical work add up next. HVAC installation is often required to keep the space comfortable year-round. Most older garages need upgraded windows and doors. If you’re converting to an ADU, kitchen and bathroom installation make up a large share of your garage ADU conversion cost.</div></div>"
+  },
+  "twoWays": {
+   "eyebrow": "CONVERSION OPTIONS",
+   "title": {
+    "tag": "h2",
+    "html": "Two Ways to Convert Your Garage"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05080421/Adu-Seminar-Sketching-1.svg",
+     "alt": "",
+     "width": 754,
+     "height": 326,
+     "className": "attachment-full size-full wp-image-7862",
+     "decoding": "async",
+     "loading": "lazy"
+    }
+   },
+   "items": [
+    {
+     "card": {
+      "icon": "@icon/56af61dc",
+      "titleTag": "h3",
+      "title": "Garage-to-ADU (Kitchen &amp; Bath):",
+      "description": "A legal ADU conversion costs more because it requires a kitchen, a bathroom, a separate entrance, and its own utility connections. In California, converting a garage to an ADU typically costs between $60,000 and $150,000, depending on plumbing complexity and finish quality. This route makes sense if you plan to rent the unit or house family members long-term."
+     }
+    },
+    {
+     "card": {
+      "icon": "@icon/b169ab15",
+      "titleTag": "h3",
+      "title": "Garage-to-Living-Space or Bedroom:",
+      "description": "Converting your garage into a bedroom, office, or family room skips the kitchen and plumbing work entirely. The cost to convert a garage to a bedroom or general living space usually falls between $15,000 and $45,000. It's a faster, more affordable project for homeowners who just need extra square footage."
+     }
+    }
+   ]
+  },
+  "costFactors": {
+   "eyebrow": "<p>KEY FACTORS</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Factors That Change Your Cost"
+   },
+   "text": "<div><div>A few key factors drive your cost of garage conversion up or down:</div></div>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/e7b7ec84",
+      "html": "Size, since larger garages need more materials and labor"
+     },
+     {
+      "icon": "@icon/e7b7ec84",
+      "html": "Permit fees, which vary by city"
+     },
+     {
+      "icon": "@icon/e7b7ec84",
+      "html": "Utility upgrades, especially adding a water line for a bathroom or kitchen"
+     },
+     {
+      "icon": "@icon/e7b7ec84",
+      "html": "Foundation or slab repairs, sometimes necessary in older homes"
+     },
+     {
+      "icon": "@icon/e7b7ec84",
+      "html": "Insulation and Title 24 energy compliance, required by the state"
+     },
+     {
+      "icon": "@icon/e7b7ec84",
+      "html": "Finish level, which can swing your final price by tens of thousands of dollars"
+     }
+    ]
+   },
+   "text2": "<div><div>This is where your ADU garage conversion cost can climb fastest, so it’s worth pricing out finish choices early.</div></div>",
+   "button": {
+    "href": "/adu-finance/",
+    "target": "_blank",
+    "icon": "@icon/0fbc9784",
+    "label": "Check Financing Eligibility"
+   }
+  },
+  "cityPrices": {
+   "eyebrow": "PRICING BY REGION",
+   "title": {
+    "tag": "h2",
+    "html": "Garage Conversion Cost by California City"
+   },
+   "text": "<div><div>Location plays a real role in your budget. In the Sacramento area, a typical garage conversion cost runs on the lower end compared to coastal markets. Bay Area projects cost noticeably more due to higher labor rates and stricter permitting. Los Angeles falls somewhere in between, though certain neighborhoods push costs higher. If you’re trying to convert a garage to living space cost-effectively, building in a lower-cost region helps stretch your budget further.</div></div>",
+   "button": {
+    "href": "/adu-builder-bay-area/",
+    "target": "_blank",
+    "icon": "@icon/0fbc9784",
+    "label": "Get Your Local Estimate"
+   }
+  },
+  "waysToSave": {
+   "eyebrow": "BUDGET TIPS",
+   "title": {
+    "tag": "h2",
+    "html": "Ways to Save on a Garage Conversion"
+   },
+   "text": "<div><div>Keeping plumbing close to your existing lines reduces rerouting costs. Reusing the existing slab instead of pouring new concrete saves thousands. Choosing budget-friendly finishes without sacrificing durability helps control the total. Working with a design-build contractor avoids the extra fees of hiring separate architects and builders. Pre-approved ADU plans can also speed up permitting and reduce design costs. Our garage conversion cost calculator gives you a starting estimate based on your specific garage size and goals.</div></div>",
+   "calculator": {
+    "size": 0,
+    "presets": [
+     {
+      "label": "Studio",
+      "size": 350
+     },
+     {
+      "label": "1 Bed",
+      "size": 600
+     },
+     {
+      "label": "2 Bed",
+      "size": 750
+     },
+     {
+      "label": "3 Bed",
+      "size": 1200
+     }
+    ],
+    "counties": [
+     "Alameda",
+     "Amador",
+     "Butte",
+     "Calaveras",
+     "Colusa",
+     "Contra Costa",
+     "Jackson",
+     "El Dorado",
+     "Glenn",
+     "Marin",
+     "Napa",
+     "Nevada County",
+     "Placer",
+     "Sacramento",
+     "San Francisco",
+     "San Joaquin",
+     "San Mateo",
+     "Santa Clara",
+     "Solano",
+     "Sonoma",
+     "Stanislaus",
+     "Sutter",
+     "Yolo",
+     "Washoe",
+     "Carson City",
+     "Storey",
+     "Douglas",
+     "Lyon"
+    ],
+    "head": {
+     "eyebrow": "Cost Calculator",
+     "title": "Estimate your ADU cost in seconds.",
+     "text": "Pick a size and county. No email needed."
+    },
+    "county": "Sacramento"
+   }
+  },
+  "worthIt": {
+   "eyebrow": "RETURN ON INVESTMENT",
+   "title": {
+    "tag": "h2",
+    "html": "Is a Garage Conversion Worth It? ROI &amp; Rent"
+   },
+   "text": "<div><div>A converted garage adds real value to your property, and a rentable ADU can bring in steady monthly income. In most California markets, a garage conversion ADU cost pays for itself within several years with consistent rental income. Even without renting, the added square footage boosts resale value. For homeowners weighing the investment, the math usually works in your favor.</div></div>",
+   "button": {
+    "href": "/adu-finance/",
+    "target": "_blank",
+    "icon": "@icon/0fbc9784",
+    "label": "Check Financing Eligibility"
+   }
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Get a Free Garage Conversion Quote from IMKAT Homes"
+   },
+   "text": "<div><div>IMKAT Homes designs and builds garage conversions across Sacramento and the Bay Area. Our team handles permits, design, and construction from start to finish. Request a free, itemized quote today and get a clear number for your project before you commit to anything.</div></div>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get a Free Garage Conversion Quote from IMKAT Homes"
+   },
+   "text2": "<div><div>IMKAT Homes designs and builds garage conversions across Sacramento and the Bay Area. Our team handles permits, design, and construction from start to finish. Request a free, itemized quote today and get a clear number for your project before you commit to anything.</div></div>"
+  }
+ }
+}

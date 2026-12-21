@@ -1,1 +1,90 @@
 /* admin tweaks */
+
+/* IMKAT colours (the website's: dark #0F0F0F, gold #D1A773, cream #FAF8F3) on Payload's own theme variables, so every
+   screen follows. The CMS is light only (admin.theme in payload.config.ts). */
+:root {
+  --imk-gold: #b8894f; /* the site's gold, darkened enough for white text and links (4.5:1) */
+  --imk-gold-soft: #f3e7d6;
+  --imk-dark: #0f0f0f;
+  --imk-cream: #faf8f3;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+html[data-theme='light'] {
+  --theme-bg: var(--imk-cream);
+  --theme-elevation-0: var(--imk-cream);
+  --theme-input-bg: #fff;
+}
+html { font-size: 15px; }
+
+/* the logo: white, on the site's dark colour */
+.imk-logo { display: inline-flex; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 10px; background: var(--imk-dark); color: #fff; font-weight: 600; letter-spacing: 0.02em; }
+.imk-logo img { display: block; height: auto; }
+.imk-logo--small { padding: 4px 8px; border-radius: 6px; }
+/* the home link at the top left is a 16px box in Payload: make room for the logo */
+.step-nav__home { width: auto !important; height: auto !important; }
+.step-nav__home .imk-logo--small img { width: 62px; height: 22px; }
+.imk-login-help { font-size: 16px; color: var(--theme-elevation-650); margin: 0 0 8px; }
+
+/* the main button (Publish, Create new, Log in) in gold; the second one (Save draft) outlined */
+.btn--style-primary { background: var(--imk-gold) !important; color: #fff !important; border-color: var(--imk-gold) !important; }
+.btn--style-primary:hover:not(:disabled) { background: #9c7240 !important; }
+.btn { border-radius: 8px !important; font-weight: 600; }
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--imk-gold); outline-offset: 2px; }
+
+/* the menu: groups as quiet headings, bigger links, the open section marked in gold */
+.nav { background: #fff; border-right: 1px solid var(--theme-elevation-100); }
+.nav-group__toggle { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--theme-elevation-500); }
+.nav__link { font-size: 15px; padding: 6px 10px; border-radius: 6px; }
+.nav__link:hover { background: var(--imk-gold-soft); }
+.nav__link.active, .nav__link[aria-current='page'] { background: var(--imk-gold-soft); font-weight: 600; box-shadow: inset 3px 0 0 var(--imk-gold); }
+
+/* lists: roomier rows, a light row highlight, the title column as the link to open */
+.table table td, .table table th { padding-top: 12px; padding-bottom: 12px; }
+.table tbody tr:hover td { background: var(--imk-gold-soft); }
+.collection-list__sub-header, .view-description { font-size: 15px; color: var(--theme-elevation-650); max-width: 70ch; }
+
+/* edit screen: field labels a little stronger, help text easier to read */
+.field-label { font-weight: 600; font-size: 14px; }
+.field-description { font-size: 13px; color: var(--theme-elevation-600); }
+.tabs-field__tab-button { font-weight: 600; }
+
+/* the site picker at the top of every screen */
+.imk-site-picker { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.imk-site-picker select { font: inherit; padding: 8px 12px; border: 2px solid var(--imk-gold); border-radius: 8px; background: var(--theme-input-bg); color: var(--theme-text); min-width: 200px; cursor: pointer; }
+
+/* the home screen */
+.imk-home { padding-top: 32px; padding-bottom: 48px; }
+.imk-home h1 { margin-bottom: 4px; }
+.imk-home h2 { margin-top: 8px; }
+.imk-home__lead { font-size: 18px; color: var(--theme-elevation-650); margin-bottom: 20px; }
+.imk-home__steps { display: flex; flex-wrap: wrap; gap: 12px 24px; list-style: none; padding: 16px 20px; margin: 0 0 28px; border-radius: 10px; background: var(--imk-gold-soft); font-size: 15px; }
+.imk-home__steps li { display: flex; align-items: center; gap: 10px; }
+.imk-home__steps b { display: inline-grid; place-items: center; width: 26px; height: 26px; flex: none; border-radius: 50%; background: var(--imk-gold); color: #fff; font-size: 13px; }
+.imk-home__steps em { font-style: normal; font-weight: 600; }
+.imk-home__buttons { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin-bottom: 40px; }
+.imk-home__button { display: flex; flex-direction: column; gap: 6px; padding: 22px; border: 1px solid var(--theme-elevation-150); border-radius: 12px; background: var(--theme-elevation-50); color: var(--theme-text); text-decoration: none; transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+html[data-theme='light'] .imk-home__button { background: #fff; }
+.imk-home__button:hover, .imk-home__button:focus-visible { border-color: var(--imk-gold); box-shadow: 0 6px 20px rgb(0 0 0 / 0.08); transform: translateY(-2px); }
+.imk-home__icon { font-size: 28px; line-height: 1; margin-bottom: 4px; }
+.imk-home__button strong { font-size: 20px; }
+.imk-home__button span { color: var(--theme-elevation-650); }
+.imk-home__button small { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 600; color: var(--imk-gold); }
+.imk-home__recent { list-style: none; padding: 0; margin: 0; border: 1px solid var(--theme-elevation-150); border-radius: 12px; background: var(--theme-elevation-50); overflow: hidden; }
+html[data-theme='light'] .imk-home__recent { background: #fff; }
+.imk-home__recent li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 14px 18px; border-bottom: 1px solid var(--theme-elevation-100); }
+.imk-home__recent li:last-child { border-bottom: 0; }
+.imk-home__recent a { font-weight: 600; }
+.imk-home__recent span { color: var(--theme-elevation-650); }
+.imk-home__empty { color: var(--theme-elevation-650); }
+.imk-badge { display: inline-block; margin-left: 6px; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-style: normal; font-weight: 600; background: #e3f3e6; color: #1d6b2f; }
+.imk-badge--draft { background: #fdf0d5; color: #8a5a00; }
+
+@media (max-width: 768px) {
+  .imk-site-picker span { display: none; }
+  .imk-site-picker select { min-width: 0; max-width: 160px; }
+  .imk-home__steps { flex-direction: column; }
+  .imk-home__buttons { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .imk-home__button { padding: 14px; }
+  .imk-home__button strong { font-size: 16px; }
+  .imk-home__button > span:not(.imk-home__icon) { display: none; }
+}

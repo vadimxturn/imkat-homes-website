@@ -1,0 +1,242 @@
+{
+ "path": "/san-jose/permits/",
+ "like": "/permits/",
+ "sections": {
+  "hero": {
+   "eyebrow": "<p>ADU Permitting Services in San Jose</p>",
+   "title": {
+    "html": "San Jose ADU Permitting From Application to Approval"
+   },
+   "text": "<p>Permitting is often the slowest step of an ADU build, yet it does not have to stall your project. Our team prepares complete submittals, files directly with San Jose or your local Santa Clara County jurisdiction, resolves plan-check comments, and manages every review until your permit is issued.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "1": {
+       "html": "Experienced with San Jose &amp; Santa Clara County jurisdictions"
+      },
+      "2": {
+       "html": "Complete plan-check management from start to finish"
+      },
+      "3": {
+       "html": "Code-accurate submittals that prevent review delays"
+      }
+     }
+    }
+   }
+  },
+  "intro": {
+   "title": {
+    "html": "Permits Decide How Fast Your<br/>San Jose ADU Breaks Ground"
+   },
+   "text": "<p>ADU permitting is far more than paperwork. It is a multi-department city review that controls your project timeline, fee structure, and construction start date. San Jose and surrounding South Bay jurisdictions enforce strict zoning rules, fire access standards, and submittal checklists where one missing detail can trigger weeks of review delays. IMKAT prepares every sheet, form, and revision accurately from day one.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Incomplete applications or formatting errors can add months of extra review cycles to your San Jose ADU timeline.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Faster Sign-Off With Complete Submittals"
+      },
+      "text": "<p>Coordinated architectural, structural, and Title 24 packets reduce city redlines and prevent initial intake rejections.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Meet Local &amp; State ADU Codes"
+      },
+      "text": "<p>Every submittal complies with California ADU law, Title 24 energy rules, property setbacks, fire ratings, and local zoning.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Direct Communication With City Reviewers"
+      },
+      "text": "<p>Our permitting specialists handle all portal uploads, reviewer emails, phone calls, and status checks for you.</p>"
+     }
+    }
+   }
+  },
+  "cardsAndPhoto": {
+   "text": "We manage every step of the municipal approval process by compiling submittal packages, filing with your local building department, clearing reviewer comments, and securing final sign-off. You get a predictable, guided path without chasing city staff.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "title": "City Filing &amp; Portal Setup",
+       "description": "We prepare all application forms, checklists, and plan files and submit them directly to San Jose or your local jurisdiction."
+      }
+     },
+     "1": {
+      "card": {
+       "title": "Full Plan-Check Coordination",
+       "description": "We monitor routing across planning, building, public works, and fire reviewers while handling every department inquiry."
+      }
+     },
+     "2": {
+      "card": {
+       "title": "Plan-Check Corrections &amp; Revisions",
+       "description": "Our in-house designers and engineers address city redlines and update plan sheets quickly to satisfy every reviewer comment."
+      }
+     },
+     "3": {
+      "card": {
+       "title": "Resubmittals &amp; Active Follow-Ups",
+       "description": "Updated drawings and itemized response letters are uploaded promptly and tracked until every review desk signs off."
+      }
+     },
+     "4": {
+      "card": {
+       "title": "Complete Stamped Permit Packet",
+       "description": "You receive a city-stamped, construction-ready package combining architectural drawings, structural engineering, and Title 24 reports."
+      }
+     },
+     "5": {
+      "card": {
+       "title": "Final Building Permit Issued",
+       "description": "We guide your application from initial intake to final fee clearance so your site is ready to break ground."
+      }
+     }
+    }
+   },
+   "title3": {
+    "html": "Your San Jose ADU clears plan check faster when one in-house team manages every drawing, revision, and city response."
+   }
+  },
+  "reasons": {
+   "title": {
+    "html": "Why San Jose Homeowners Trust IMKAT With ADU Permitting<br/>"
+   },
+   "text": "Your city approval moves faster and with far less stress when an experienced in-house permitting team coordinates every step for you.<br/>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Complete First-Time Submittals"
+      },
+      "text": "<p>Applications are filed with every required sheet, calculation, and checklist, preventing intake rejections at the permit counter.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Shorter Plan-Check Timelines"
+      },
+      "text": "<p>Submitting code-accurate plans the first time reduces review rounds and speeds up your overall permit approval timeline.</p>"
+     }
+    }
+   },
+   "title3": {
+    "html": "Clear Fee &amp; Utility Guidance"
+   },
+   "text2": "<p>We help you navigate city review fees, school district thresholds, and utility requirements with full transparency from day one.</p>",
+   "title4": {
+    "html": "Local Zoning &amp; Setback Expertise"
+   },
+   "text3": "<p>We verify San Jose and Santa Clara County setbacks, height limits, easements, and fire access rules before filing.</p>",
+   "text4": "<p>You never have to call the building department, chase routing updates, or decode technical city comments on your own.</p>",
+   "title6": {
+    "html": "Fast In-House Plan Revisions"
+   },
+   "text5": "<p>Because our architects and engineers work under one roof, city redlines are resolved in days rather than weeks.</p>"
+  },
+  "nextSteps": {
+   "title": {
+    "html": "Complete ADU Pre-Construction Under<br/>One Roof"
+   },
+   "text": "<p>Permitting is just one milestone in a successful ADU build. Keep your project moving with one IMKAT team that coordinates every phase from initial design to final construction.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "text": "<p>Custom floor plans, site layouts, exterior elevations, and 3D renderings designed around your lot and household needs.</p>",
+      "button": {
+       "href": "/san-jose/adu-design/"
+      }
+     },
+     "1": {
+      "text": "<p>Stamped structural calculations, seismic framing plans, foundation details, and Title 24 energy reports prepared in-house.</p>",
+      "button": {
+       "href": "/san-jose/engineering/"
+      }
+     }
+    }
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Get Your San Jose ADU Permit Approved Without the Hassle"
+   },
+   "text": "<p>Skip the plan-check delays, confusing city forms, and rejected submittals. Let our in-house permitting team manage your ADU approval from initial filing to final permit issuance.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; property zoning assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible ADU financing options available"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Get Your San Jose ADU Permit Approved Without the Hassle"
+   },
+   "text2": "<p>Skip the plan-check delays, confusing city forms, and rejected submittals. Let our in-house permitting team manage your ADU approval from initial filing to final permit issuance.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free consultation &amp; property zoning assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      },
+      "2": {
+       "html": "Flexible ADU financing options available"
+      }
+     }
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "text": "Everything you need to know about permitting, city review timelines, and zoning rules for your San Jose ADU with IMKAT. Whether you are just starting or ready to submit plans, these answers cover the essentials.",
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What city fees are involved in permitting an ADU in San Jose?",
+     "answerHtml": "<ul><li><p>City building and plan-check fees for reviewing and approving your ADU submittal package</p></li><li><p>Municipal impact and parkland fees, which are waived under California law for ADUs under 750 sq ft</p></li><li><p>Utility connection or meter upgrade charges for water, sewer, electric, or gas service</p></li><li><p>School district fees, which only apply to ADUs over 500 sq ft</p></li><li><p>Field inspection fees covering required city inspections during construction</p></li></ul>"
+    },
+    {
+     "question": "What are the zoning requirements for ADUs in San Jose?",
+     "answerHtml": "<ul><li><p><strong>Setbacks:</strong> Detached and attached ADUs require just 4-foot side and rear yard setbacks under state and local rules</p></li><li><p><strong>Size limits:</strong> San Jose allows detached ADUs up to 1,000 or 1,200 sq ft depending on lot size, plus Junior ADUs up to 500 sq ft</p></li><li><p><strong>Height limits:</strong> Detached ADUs can reach 16 to 25 feet depending on roof pitch, transit proximity, and two-story allowances</p></li><li><p><strong>Fire &amp; utility rules:</strong> Your layout must meet local fire hydrant distance, sprinkler, and utility easement clearances</p></li></ul>"
+    },
+    {
+     "question": "Do you handle the San Jose ADU permitting process?",
+     "answerHtml": "<p>Yes. IMKAT has a dedicated in-house permitting team that manages your entire ADU approval from start to finish. We prepare your submittal package, file with the City of San Jose or County of Santa Clara, respond to plan-check comments, and coordinate with every reviewing department until your building permit is issued.</p>"
+    },
+    {
+     "question": "What happens after permits are approved?",
+     "answerHtml": "<p>Once approved, your project moves into construction and the build schedule is finalized.</p>"
+    },
+    {
+     "question": "How long does ADU permitting take in San Jose?",
+     "answerHtml": "<p>In San Jose and surrounding Santa Clara County cities, most ADU permits take approximately 2 to 4 months from submittal to approval. While California mandates a 60-day city review window for completed applications, total turnaround depends on plan-check revision rounds, fire or public works clearances, and whether your property permits through an incorporated city or unincorporated Santa Clara County. Our in-house team files complete, code-compliant packages upfront to minimize revisions.</p>"
+    },
+    {
+     "question": "Do you offer pre-approved ADU plans to speed up permitting?",
+     "answerHtml": "<p>Yes. IMKAT offers pre-engineered ADU model plans alongside custom designs, and we also navigate local fast-track programs where applicable. Because pre-engineered plans already meet structural and energy codes upfront, they can significantly shorten city review times compared to custom builds. Availability depends on your jurisdiction and lot conditions, and our team will let you know if a pre-engineered model is the right fit for your property.</p>"
+    }
+   ]
+  }
+ }
+}

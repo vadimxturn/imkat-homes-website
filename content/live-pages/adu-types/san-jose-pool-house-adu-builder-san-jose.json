@@ -1,0 +1,191 @@
+{
+ "path": "/san-jose/pool-house-adu-builder-san-jose/",
+ "like": "/pool-house-adu-builder-sacramento/",
+ "sections": {
+  "client/svcHero": {
+   "head": {
+    "eyebrow": "Pool House Builder in San Jose",
+    "title": "Pool House ADU Builder in San Jose",
+    "text": "Create a resort-style retreat steps from your back door. IMKAT builds custom pool house ADUs that blend indoor-outdoor living, guest comfort, and Silicon Valley rental value."
+   },
+   "ctas": {
+    "$items": {
+     "1": {
+      "href": "/san-jose/adu-projects/"
+     }
+    }
+   },
+   "checks": [
+    "Custom layouts tailored to poolside lots",
+    "Ideal for guests, entertaining, or workouts",
+    "Adds property equity and rental income",
+    "Turnkey permitting across Santa Clara County"
+   ],
+   "chip": {
+    "text": "Fully permitted in San Jose"
+   }
+  },
+  "paymentPlans": {
+   "title": {
+    "html": "Your San Jose Backyard, Reimagined With a Pool House ADU"
+   },
+   "text": "<p>A Pool House ADU (Accessory Dwelling Unit) is a permitted, standalone living suite built beside your swimming pool for year-round enjoyment and versatility. It functions as a private guest cottage, poolside lounge, executive home office, or income-producing rental unit right in your San Jose backyard.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Private living suite with bath and compact kitchen"
+      },
+      "1": {
+       "html": "Built for overnight guests and poolside entertaining"
+      },
+      "2": {
+       "html": "Boosts everyday livability and South Bay resale value"
+      }
+     }
+    }
+   }
+  },
+  "client/photoList": {
+   "head": {
+    "title": "Why San Jose Homeowners Love Pool House ADUs",
+    "text": "In San Jose’s sunny climate, a pool house ADU turns your rear yard into a private retreat that also works as a high-value housing asset."
+   },
+   "cards": {
+    "$items": {
+     "0": {
+      "title": "Guest & rental ready",
+      "text": "Host visiting family in private comfort or lease your unit for 30+ day corporate and long-term stays."
+     },
+     "1": {
+      "title": "Pool-safe & code compliant",
+      "text": "Engineered with tempered poolside safety glazing, compliant door alarms, and Title 24 energy efficiency."
+     },
+     "2": {
+      "title": "Multi-use flex space",
+      "text": "Use your poolside build as a sunlit work-from-home office, private fitness studio, or media lounge."
+     },
+     "3": {
+      "title": "Indoor-outdoor pool living",
+      "text": "Add a dedicated post-swim shower, shaded patio overhang, and folding glass doors beside your deck."
+     }
+    }
+   }
+  },
+  "useCases": {
+   "eyebrow": "<p>San Jose’s Modern ADU &amp; Pool House Specialists</p>",
+   "text": "<p>San Jose’s Pool House Specialists</p>",
+   "text2": "<p>From initial site layout to final pool-safety inspection, IMKAT Homes brings clear pricing and skilled craftsmanship to every build.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "San Jose Permitting Experts"
+      },
+      "text": "<p>We navigate City of San Jose pool setbacks, equipotential bonding rules, and fire access clearances.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "Turnkey Design-Build Service"
+      },
+      "text": "<p>Our in-house team handles 3D architectural design, structural engineering, permits, trenching, and full construction.</p>"
+     }
+    }
+   },
+   "title2": {
+    "html": "Title 24 Energy Efficiency"
+   },
+   "text3": "<p>Every pool house features high-performance insulation, dual-pane tempered glass, and efficient mini-split HVAC systems.</p>",
+   "text4": "<p>We hold California CSLB License #1094866 and carry full bonding and liability insurance.</p>",
+   "title4": {
+    "html": "Transparent Pricing &amp; Schedules"
+   },
+   "text5": "<p>Detailed scopes of work, tracked weekly build milestones, and zero surprise change orders.</p>"
+  },
+  "client/split": {
+   "head": {
+    "title": "Finance Your Pool House ADU With Ease",
+    "text": "IMKAT Homes connects you with flexible lending options so you can build your poolside retreat without draining savings. Tap your existing South Bay home equity or borrow against future post-build value."
+   },
+   "cta": {
+    "href": "/san-jose/adu-finance/"
+   }
+  },
+  "buildBanner": {
+   "title": {
+    "html": "Let’s Build Your San Jose Pool House Together"
+   },
+   "text": "<p>From the first site plan to the final poolside tile, IMKAT Homes delivers custom Pool House ADUs tailored to your lot.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free on-site pool setback &amp; lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      }
+     }
+    }
+   },
+   "title2": {
+    "html": "Let’s Build Your San Jose Pool House Together"
+   },
+   "text2": "<p>From the first site plan to the final poolside tile, IMKAT Homes delivers custom Pool House ADUs tailored to your lot.</p>",
+   "list2": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "Free on-site pool setback &amp; lot assessment"
+      },
+      "1": {
+       "html": "Licensed &amp; insured San Jose ADU builders"
+      }
+     }
+    }
+   }
+  },
+  "client/projectRow": {
+   "head": {
+    "title": "Explore Our Completed ADU Builds",
+    "text": "From poolside guest retreats to income-generating backyard cottages, a few of our completed builds across Northern California.",
+    "link": {
+     "href": "/san-jose/adu-projects/"
+    }
+   }
+  },
+  "faq": {
+   "head": {
+    "title": "Frequently Asked Questions About Pool House ADUs",
+    "text": "Everything you need to know about designing, permitting, and building a pool house ADU in San Jose with IMKAT.",
+    "help": {
+     "link": {
+      "href": "/san-jose/contact-us/"
+     }
+    }
+   },
+   "items": [
+    {
+     "question": "What is a pool house ADU?",
+     "answerHtml": "<p>A pool house ADU is a fully permitted, independent secondary dwelling built beside your backyard swimming pool. Unlike an unconditioned pool cabana or storage shed, a pool house ADU includes a permanent kitchen, full bathroom, sleeping area, and climate control so it can legally house overnight guests or long-term tenants.</p>"
+    },
+    {
+     "question": "Can a pool house ADU be built next to an existing pool in San Jose?",
+     "answerHtml": "<p>Yes, provided the structure meets foundation setback, glazing, and pool-barrier safety codes. Typically, an ADU foundation must sit at least 5 to 6 feet from the pool water’s edge (or use engineered deep footings so the structure does not surcharge the pool shell), and any windows or glass doors within 5 feet of the water require tempered safety glass.</p>"
+    },
+    {
+     "question": "Do pool houses require different permits than standard ADUs?",
+     "answerHtml": "<p>A pool house ADU goes through the same City of San José ADU building permit review, but plans must also satisfy the California Swimming Pool Safety Act (CRC Appendix AX). If the ADU’s doors or windows open directly into the pool enclosure without a separate 60-inch barrier fence between them, the city requires audible exit alarms or self-closing, self-latching door hardware mounted at least 54 inches high, plus equipotential bonding for metal within 5 feet of the pool.</p>"
+    },
+    {
+     "question": "Can a pool house ADU have a full kitchen or just a kitchenette?",
+     "answerHtml": "<p>To be permitted as a legal ADU in California, your pool house must include permanent cooking facilities (a cooktop or range, sink, refrigerator space, and food prep counters). If you only want a wet bar, sink, and under-counter fridge without a stove, the structure is permitted as an accessory pool cabana rather than a residential ADU.</p>"
+    },
+    {
+     "question": "Does an existing swimming pool reduce the ADU size I can build in San Jose?",
+     "answerHtml": "<p>In most cases, no. Swimming pools are excluded from the 40% rear yard coverage calculation for detached ADUs, and California state law guarantees the right to build up to an 800 square foot ADU regardless of rear yard coverage. As long as your lot has space to meet pool, main-house, and property-line clearances, you can still build a generous poolside unit.</p>"
+    }
+   ]
+  }
+ }
+}
