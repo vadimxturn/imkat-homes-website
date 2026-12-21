@@ -19,12 +19,12 @@ for fp in files:
         continue
     s = BeautifulSoup(raw, "html.parser")
     for sel in s.select(".adu_county_check"):
-        w = sel.find_parent(attrs={"data-widget_type": True})
+        root = sel.find_parent(class_="adu_max_container")  # the calculator only, never its whole widget
+        if not root:
+            continue
         options = [(o.get_text(strip=True), o.get("value", "0")) for o in sel.find_all("option")]
-        html = ns["calc_html"](options, "Estimate Your ADU Cost" in str(w), False).replace(ns["ESTIMATE"], ALT)
-        target = w.select_one(".elementor-shortcode") or w
-        target.clear()
-        target.append(BeautifulSoup(html, "html.parser"))
+        html = ns["calc_html"](options, "Estimate Your ADU Cost" in str(root), False).replace(ns["ESTIMATE"], ALT)
+        root.replace_with(BeautifulSoup(html, "html.parser"))
         done += 1
     open(fp, "w").write(str(s))
 print({"landing calculators": done})

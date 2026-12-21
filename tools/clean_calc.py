@@ -59,14 +59,13 @@ for sub in ("", "reno"):
             continue
         s = BeautifulSoup(raw, "html.parser")
         for sel in s.select(".adu_county_check"):
-            w = sel.find_parent(attrs={"data-widget_type": True})
-            if not w:
+            # replace only the calculator itself: clearing its widget emptied /what-is-a-casita/, whose article holds it
+            root = sel.find_parent(class_="adu_max_container")
+            if not root:
                 continue
             options = [(o.get_text(strip=True), o.get("value", "0")) for o in sel.find_all("option")]
-            with_head = "Estimate Your ADU Cost" in str(w)
-            target = w.select_one(".elementor-shortcode") or w
-            target.clear()
-            target.append(BeautifulSoup(calc_html(options, with_head, bool(sub)), "html.parser"))
+            with_head = "Estimate Your ADU Cost" in str(root)
+            root.replace_with(BeautifulSoup(calc_html(options, with_head, bool(sub)), "html.parser"))
             done += 1
         open(fp, "w").write(str(s))
 print({"calculators": done})

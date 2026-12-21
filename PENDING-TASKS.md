@@ -40,7 +40,6 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 | R4 | Phone fixes at 375px still open: contact page email breaks inside ".com", `/blog/` hero label under the header, filter tabs cut off | Claude 1 | `docs/phone-check.md`; check each one is still there |
 | R5 | Error phone number (916) 347-5679 and the career form résumé, fixed at the source in `public/wp/js/app.js` | Not taken | Works today through `site-extra.js`; change both together |
 | R6 | Project grids ask `/cms-feed/…` first and get a 404 in the console | Not taken | Harmless (falls back to `cards.json`); `app.js` `feedOk` |
-| R7 | Stop `tools/clean_calc.py` from emptying an article that holds a calculator | Not taken | It emptied `/what-is-a-casita/` once |
 
 ## 5. Waiting for the owner or the client
 
