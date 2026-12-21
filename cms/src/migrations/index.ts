@@ -5,6 +5,7 @@ import * as migration_20261218_055741_add_city_layouts from './20261218_055741_a
 import * as migration_20261218_060958_add_seo_role from './20261218_060958_add_seo_role';
 import * as migration_20261218_072249_add_seo_pages from './20261218_072249_add_seo_pages';
 import * as migration_20261219_062106_project_pages from './20261219_062106_project_pages';
+import * as migration_20261221_060445_client_city_pages from './20261221_060445_client_city_pages';
 
 export const migrations = [
   {
@@ -40,6 +41,11 @@ export const migrations = [
   {
     up: migration_20261219_062106_project_pages.up,
     down: migration_20261219_062106_project_pages.down,
-    name: '20261219_062106_project_pages'
+    name: '20261219_062106_project_pages',
+  },
+  {
+    up: migration_20261221_060445_client_city_pages.up,
+    down: migration_20261221_060445_client_city_pages.down,
+    name: '20261221_060445_client_city_pages'
   },
 ];

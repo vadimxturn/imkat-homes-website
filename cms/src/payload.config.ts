@@ -8,6 +8,7 @@ import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob';
 import sharp from 'sharp';
 import { Users } from './collections/Users';
 import { CityPages } from './collections/CityPages';
+import { ClientCityPages } from './collections/ClientCityPages';
 import { Media } from './collections/Media';
 import { Posts } from './collections/Posts';
 import { Projects } from './collections/Projects';
@@ -55,7 +56,7 @@ export default buildConfig({
     meta: { titleSuffix: ' | IMKAT CMS' },
     importMap: { baseDir: path.resolve(dirname) },
   },
-  collections: [CityPages, SeoPages, Projects, Events, Models, Posts, Media, Users],
+  collections: [ClientCityPages, CityPages, SeoPages, Projects, Events, Models, Posts, Media, Users],
   globals: [SiteSettings, CityLayouts],
   plugins,
   editor: lexicalEditor(),

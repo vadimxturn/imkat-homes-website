@@ -14,14 +14,14 @@ const NOT_FROM_CMS = ['/cities/'];
 export const CityPages: CollectionConfig = {
   slug: 'city-pages',
   dbName: 'city',
-  labels: { singular: 'City page', plural: 'City pages' },
+  labels: { singular: 'City page (live copy, not shown)', plural: 'City pages (live copy, not shown)' },
   admin: {
     useAsTitle: 'name',
     group: 'Pages',
     defaultColumns: ['name', 'path', 'layout', '_status', 'updatedAt'],
     listSearchableFields: ['name', 'path'],
     description:
-      'The city pages as on imkatconstruction.com. Save keeps a draft; Publish writes the page into the site’s files and the site rebuilds in a few minutes.',
+      'The city pages as copied from imkatconstruction.com (content/city-pages/). The website no longer shows these: since December 19 it shows the client’s design, edited in “City pages (client design)”. Changes here do not reach the website.',
     preview: (doc) => `${process.env.SITE_URL || 'https://imkat-homes-website.vercel.app'}${doc.path as string}`,
   },
   versions: { drafts: true, maxPerDoc: 50 },

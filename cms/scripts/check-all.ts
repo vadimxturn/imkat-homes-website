@@ -1,4 +1,4 @@
-// Verify SiteSettings, Posts, Projects, Events, and Models read back from Postgres with 0 changes.
+// Verify SiteSettings, Posts, Projects, Events, Models and the client's city pages read back from Postgres with 0 changes.
 // Run: npx payload run scripts/check-all.ts
 import { getPayload } from 'payload';
 import config from '@payload-config';
@@ -11,6 +11,7 @@ import { MODEL_STYLES_FILE, modelStylesJsonFromEdit } from '../src/contentTypes/
 import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
+import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityValues } from '../src/contentTypes/clientCities';
 
 const payload = await getPayload({ config });
 const store = contentStore();
@@ -65,8 +66,19 @@ for (const d of seoRes.docs) {
   if (raw && seoPagesJsonFromEdit(raw, d.path, { title: d.title ?? '', description: d.description ?? '', ogImage: d.ogImage ?? '', robots: d.robots ?? '' }).changed) bad.push(`seo ${d.site}:${d.path}`);
 }
 
-console.log(`Checked: 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${bad.length} would change`);
+const cityRes = await payload.find({ collection: 'client-city-pages', limit: 1000, depth: 0 });
+const cityRaw: Record<string, string> = {};
+for (const source of CLIENT_CITY_SOURCES) {
+  const f = await store.read(CLIENT_CITY_FILES[source]);
+  if (f) cityRaw[source] = f.text;
+}
+for (const d of cityRes.docs) {
+  const raw = cityRaw[d.source];
+  if (raw && clientCitiesJsonFromEdit(d.source, raw, d.path, clientCityValues(d)).changed) bad.push(`client city ${d.key}`);
+}
+
+console.log(`Checked: ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${bad.length} would change`);
 if (bad.length) console.log(bad.slice(0, 20).join('\n'));
-const empty = [seoRes, postsRes, projRes, evRes, modRes].some((r) => !r.docs.length);
+const empty = [cityRes, seoRes, postsRes, projRes, evRes, modRes].some((r) => !r.docs.length);
 if (empty) console.log('A collection is empty: run npm run import:all first');
 process.exit(bad.length || empty ? 1 : 0);

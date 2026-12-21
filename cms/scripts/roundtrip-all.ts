@@ -11,6 +11,7 @@ import { EVENTS_DIR, EVENT_SITES, eventFileFromEdit, eventFromFile } from '../sr
 import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
+import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityEntries, clientCityFromEntry, clientCityValues } from '../src/contentTypes/clientCities';
 
 const ROOT = path.resolve(process.cwd(), '..');
 const read = (f: string) => fs.readFile(path.join(ROOT, f), 'utf8');
@@ -109,3 +110,20 @@ assert.deepEqual(mergeValues(L, loaded, { title: 'Old', description: 'Mine' }, {
 assert.deepEqual(mergeValues(L, loaded, { title: 'Mine', description: 'D' }, { title: 'Newer', description: 'D' }).clash, ['title']);
 assert.deepEqual(mergeValues(L, loaded, { title: '', description: 'D' }, loaded).values.title, '');
 console.log('a newer value on the site is kept, or the publish is refused');
+
+// 9. The client's city pages: every city written back unchanged; an edit changes only its own line
+let clientCount = 0;
+for (const source of CLIENT_CITY_SOURCES) {
+  const raw = await read(CLIENT_CITY_FILES[source]);
+  for (const [pathKey, entry] of clientCityEntries(source, raw)) {
+    // as Payload gives it back: array rows carry an id
+    const rec = clientCityFromEntry(source, pathKey, entry);
+    for (const k of ['options', 'stats', 'hero_checks', 'nearby']) if (Array.isArray(rec[k])) rec[k] = rec[k].map((r: any, i: number) => ({ id: `row${i}`, ...r }));
+    const values = clientCityValues(rec);
+    assert.equal(clientCitiesJsonFromEdit(source, raw, pathKey, values).text, raw, `client city roundtrip mismatch on ${source}:${pathKey}`);
+    const edited = clientCitiesJsonFromEdit(source, raw, pathKey, { ...values, h_hero: 'Edited heading' }).text.split('\n');
+    assert.equal(raw.split('\n').filter((l, i) => l !== edited[i]).length, 1, `client city edit touches more than one line on ${source}:${pathKey}`);
+    clientCount++;
+  }
+}
+console.log(`${clientCount} client city pages: written back unchanged`);

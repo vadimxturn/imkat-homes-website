@@ -27,6 +27,24 @@ and its Next.js version are not touched. The old `cms` branch (MongoDB, renderin
   Publish changed exactly that one line of `content/city-pages/pages/cities-alameda-adu-builder.json` (reverted after).
 - `src/migrations/20261217_101033_initial.ts`: first migration, created from the schema above (not yet run on a server).
 
+## City pages (client design), added 2026-12-21
+
+Since December 19 the site shows the client's design on all 258 city pages (V4a in `HANDOFF.md`), drawn from
+`content/cities/cities.json` (91 main), `content/extra/cities.json` (141 office-site cities) and
+`content/extra/reno-cities.json` (26 Reno). The **City pages (client design)** collection
+(`src/collections/ClientCityPages.ts`, `src/contentTypes/clientCities.ts`) edits those entries: texts, headings, the hero
+photo (address or upload), the ADU options, stats row, hero check marks and nearby cities. A field shows only when the
+city's file has it. Publish writes the city's entry back into its file; every other entry and key stays byte for byte,
+a value changed on the site since import is kept or the publish is refused, authors only save drafts. Search title and
+description of main-site cities stay in **SEO Pages** (`content/wp/pages.json`). The old **City pages** collection is
+relabelled "live copy, not shown": its files no longer reach the site.
+
+- Load: `npm run import:all -- client-cities` (after the deploy has run migration `20261221_060445_client_city_pages`).
+- Checks: `npm run roundtrip:all` (258 cities written back unchanged, an edit changes one line) and
+  `npx payload run scripts/check-all.ts` (all 258 read back from the database unchanged).
+- Tested locally on 2026-12-21: published edits on a main, an office and a Reno city changed only the edited lines and
+  showed on the pages; an author's publish was refused (403).
+
 ## Run it locally
 
 ```bash

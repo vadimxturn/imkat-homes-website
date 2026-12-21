@@ -19,8 +19,7 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| C1 | The CMS City pages editor no longer reaches the client's city pages (V4a). Connect it to his data (`content/cities/`, `content/extra/cities.json`, `content/extra/reno-cities.json`) | Claude 1 | The user chose this on 2026-12-19 |
-| C2 | CMS event edits no longer reach the client's event pages (V4b): `lib/html/eventFields.mjs` reads only the live layout. Teach it his event markup | Claude 1 | After C1 |
+| C2 | CMS event edits no longer reach the client's event pages (V4b): `lib/html/eventFields.mjs` reads only the live layout. Teach it his event markup | Claude 1 | Next |
 | C3 | Refresh the CMS imports: the casita post has no sections, the webinar event has no intro | Claude 1 | Session A list, "Restored by session B" row |
 | C4 | CMS user roles | Owner first | Build nothing until the client's list of roles arrives (`docs/rebuild-plan.md`, "User roles") |
 
@@ -28,7 +27,7 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D1 | After the CMS deploy: `npm run import:all -- projects` on the online database | Owner (needs the database login) | CMS3, `docs/cms.md` |
+| D1 | After the CMS deploy: `npm run import:all -- projects client-cities` on the online database (the deploy runs the new migration by itself) | Owner (needs the database login) | CMS3 and C1, `docs/cms.md` |
 | D2 | Add the Dec 18 Duplex ADU Open House as an event in the CMS | Owner (needs the admin login) | Session A list |
 
 ## 4. Re-work and design changes

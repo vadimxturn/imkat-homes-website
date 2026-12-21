@@ -1,4 +1,4 @@
-// Loads SiteSettings, Posts, Projects, Events, Models, CityLayouts and SeoPages from content/ into Postgres. An entry with
+// Loads SiteSettings, Posts, Projects, Events, Models, CityLayouts, SeoPages and the client's city pages from content/ into Postgres. An entry with
 // an unpublished draft is left alone and listed, unless `force`. City pages have their own script (scripts/import.ts).
 // Run: npm run import:all [-- events seo-pages] [-- force]   (payload run drops --flags, so it is a plain word)
 import { getPayload } from 'payload';
@@ -12,12 +12,13 @@ import { MODEL_STYLES_FILE, modelStyleFromEntry } from '../src/contentTypes/cmsL
 import { LAYOUTS, layoutKey, layoutToEdit, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry } from '../src/contentTypes/seoPages';
+import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCityEntries, clientCityFromEntry } from '../src/contentTypes/clientCities';
 
 const payload = await getPayload({ config });
 const store = contentStore();
 const ctx = { importing: true };
 const force = process.argv.includes('force');
-const PARTS = ['site-settings', 'posts', 'projects', 'events', 'models', 'city-layouts', 'seo-pages'];
+const PARTS = ['site-settings', 'posts', 'projects', 'events', 'models', 'city-layouts', 'seo-pages', 'client-cities'];
 const asked = process.argv.slice(2).filter((a) => a !== 'force');
 const unknown = asked.filter((a) => !PARTS.includes(a));
 if (unknown.length) {
@@ -28,7 +29,7 @@ const want = (part: string) => !asked.length || asked.includes(part);
 const kept: string[] = [];
 payload.logger.info(`importing from ${store.name} into ${new URL(process.env.DATABASE_URL!).hostname}`);
 
-type Entries = 'posts' | 'projects' | 'events' | 'models' | 'seo-pages';
+type Entries = 'posts' | 'projects' | 'events' | 'models' | 'seo-pages' | 'client-city-pages';
 async function save(collection: Entries, field: 'slug' | 'key', data: Record<string, any>) {
   const { docs } = await payload.find({ collection, where: { [field]: { equals: data[field] } }, limit: 1, depth: 0, draft: true });
   const doc = docs[0];
@@ -142,6 +143,20 @@ if (want('seo-pages')) {
     }
   }
   payload.logger.info(`read ${seoTotal} SEO pages`);
+}
+
+// 8. The client's city pages (content/cities/cities.json, content/extra/cities.json, content/extra/reno-cities.json)
+if (want('client-cities')) {
+  let cityTotal = 0;
+  for (const source of CLIENT_CITY_SOURCES) {
+    const file = await store.read(CLIENT_CITY_FILES[source]);
+    if (!file) continue;
+    for (const [pathKey, entry] of clientCityEntries(source, file.text)) {
+      await save('client-city-pages', 'key', { ...clientCityFromEntry(source, pathKey, entry), fileSha: file.sha, _status: 'published' as const });
+      cityTotal++;
+    }
+  }
+  payload.logger.info(`read ${cityTotal} client city pages`);
 }
 
 if (kept.length) payload.logger.warn(`not refreshed, unpublished draft (add "-- force" to drop it): ${kept.join(', ')}`);

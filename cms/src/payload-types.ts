@@ -67,6 +67,7 @@ export interface Config {
   };
   blocks: {};
   collections: {
+    'client-city-pages': ClientCityPage;
     'city-pages': CityPage;
     'seo-pages': SeoPage;
     projects: Project;
@@ -82,6 +83,7 @@ export interface Config {
   };
   collectionsJoins: {};
   collectionsSelect: {
+    'client-city-pages': ClientCityPagesSelect<false> | ClientCityPagesSelect<true>;
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
     'seo-pages': SeoPagesSelect<false> | SeoPagesSelect<true>;
     projects: ProjectsSelect<false> | ProjectsSelect<true>;
@@ -136,7 +138,102 @@ export interface UserAuthOperations {
   };
 }
 /**
- * The city pages as on imkatconstruction.com. Save keeps a draft; Publish writes the page into the site’s files and the site rebuilds in a few minutes.
+ * The city pages the website shows today (main site, office-site cities and Reno), in the client’s design. Save keeps a draft; Publish writes the city into the site’s files and the site rebuilds in a few minutes. Search title and description of main-site cities: SEO Pages.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "client-city-pages".
+ */
+export interface ClientCityPage {
+  id: number;
+  key: string;
+  fileSha: string;
+  keys?: string | null;
+  source: 'main' | 'office' | 'reno';
+  path: string;
+  name?: string | null;
+  county?: string | null;
+  region?: string | null;
+  title?: string | null;
+  description?: string | null;
+  h_hero?: string | null;
+  intro?: string | null;
+  heroMedia?: (number | null) | Media;
+  hero?: string | null;
+  heroAlt?: string | null;
+  hero_checks?:
+    | {
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  h_trusted?: string | null;
+  trusted?: string | null;
+  h_rules?: string | null;
+  regulations?: string | null;
+  rules?: string | null;
+  h_areas?: string | null;
+  areas?: string | null;
+  h_options?: string | null;
+  options_lead?: string | null;
+  options?:
+    | {
+        title?: string | null;
+        text?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  opt_detached?: string | null;
+  opt_attached?: string | null;
+  opt_garage?: string | null;
+  h_estimate?: string | null;
+  estimate?: string | null;
+  h_process?: string | null;
+  process?: string | null;
+  h_reasons?: string | null;
+  reasons?: string | null;
+  projects_text?: string | null;
+  h_cta?: string | null;
+  cta?: string | null;
+  stats?:
+    | {
+        value?: string | null;
+        label?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  nearby?:
+    | {
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media".
+ */
+export interface Media {
+  id: number;
+  alt?: string | null;
+  prefix?: string | null;
+  _objectKey?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+}
+/**
+ * The city pages as copied from imkatconstruction.com (content/city-pages/). The website no longer shows these: since December 19 it shows the client’s design, edited in “City pages (client design)”. Changes here do not reach the website.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "city-pages".
@@ -1785,27 +1882,6 @@ export interface CityPage {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "media".
- */
-export interface Media {
-  id: number;
-  alt?: string | null;
-  prefix?: string | null;
-  _objectKey?: string | null;
-  updatedAt: string;
-  createdAt: string;
-  url?: string | null;
-  thumbnailURL?: string | null;
-  filename?: string | null;
-  mimeType?: string | null;
-  filesize?: number | null;
-  width?: number | null;
-  height?: number | null;
-  focalX?: number | null;
-  focalY?: number | null;
-}
-/**
  * Page SEO metadata (title, meta description, ogImage, robots) in content/wp/pages*.json. Editable by Admin, Editor, and SEO roles.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -2045,6 +2121,10 @@ export interface PayloadLockedDocument {
   id: number;
   document?:
     | ({
+        relationTo: 'client-city-pages';
+        value: number | ClientCityPage;
+      } | null)
+    | ({
         relationTo: 'city-pages';
         value: number | CityPage;
       } | null)
@@ -2117,6 +2197,77 @@ export interface PayloadMigration {
   batch?: number | null;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "client-city-pages_select".
+ */
+export interface ClientCityPagesSelect<T extends boolean = true> {
+  key?: T;
+  fileSha?: T;
+  keys?: T;
+  source?: T;
+  path?: T;
+  name?: T;
+  county?: T;
+  region?: T;
+  title?: T;
+  description?: T;
+  h_hero?: T;
+  intro?: T;
+  heroMedia?: T;
+  hero?: T;
+  heroAlt?: T;
+  hero_checks?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  h_trusted?: T;
+  trusted?: T;
+  h_rules?: T;
+  regulations?: T;
+  rules?: T;
+  h_areas?: T;
+  areas?: T;
+  h_options?: T;
+  options_lead?: T;
+  options?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        id?: T;
+      };
+  opt_detached?: T;
+  opt_attached?: T;
+  opt_garage?: T;
+  h_estimate?: T;
+  estimate?: T;
+  h_process?: T;
+  process?: T;
+  h_reasons?: T;
+  reasons?: T;
+  projects_text?: T;
+  h_cta?: T;
+  cta?: T;
+  stats?:
+    | T
+    | {
+        value?: T;
+        label?: T;
+        id?: T;
+      };
+  nearby?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
