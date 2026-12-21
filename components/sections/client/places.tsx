@@ -94,11 +94,9 @@ export const Coverage = ({ s, c }: SectionProps<CoverageData>) => (
             <p className="imk-cov__office-addr">{office.addr}</p>
             <p className="imk-cov__office-serves">{office.serves}</p>
             <p className="imk-cov__office-links">
+              {/* owner, 2026-12-21: one button, "Visit Website"; no Directions link */}
               <a href={c.hrefOf(office.url)}>
-                Office page <span aria-hidden="true">→</span>
-              </a>
-              <a href={office.directions} rel="noopener" target="_blank">
-                Directions
+                Visit Website <span aria-hidden="true">→</span>
               </a>
             </p>
           </article>
