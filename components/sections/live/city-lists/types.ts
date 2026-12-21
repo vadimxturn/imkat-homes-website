@@ -36,6 +36,8 @@ export interface EstimateBannerData {
   title: HeadingData;
   text: Html;
   button: ButtonData;
+  /** 'card': the estimate card of components/ui/EstimateCta (owner, 2026-12-21; /cities/ only) */
+  design?: 'card';
 }
 
 export interface FindCityData {

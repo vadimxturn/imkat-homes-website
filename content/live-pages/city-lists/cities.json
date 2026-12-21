@@ -686,11 +686,12 @@
     "tag": "h2",
     "html": "Get a Free Estimate for Your Property"
    },
-   "text": "<p>Free, no-obligation quote — usually back to you within 24 hours. As the <b>adu company near me</b> homeowners trust, we’ll price your project honestly and clearly, before you ever sign a thing.</p>",
+   "text": "<p>Free, no-obligation quote, usually back to you within 24 hours. We’ll price your project honestly and clearly, before you ever sign a thing.</p>",
    "button": {
     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
     "label": "Get a Free Estimate"
-   }
+   },
+   "design": "card"
   }
  }
 }
