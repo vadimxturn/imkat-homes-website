@@ -66,48 +66,11 @@
   }
   function when(card) { return +new Date(card.querySelector('.event-date p').textContent.replace(/\s+/g, ' ').trim()) || Infinity; }
 
-  /* ---------- forms with a file: send the file itself (app.js sends JSON, which loses it) ---------- */
-  function message(form, ok, text) {
-    $all('.elementor-message', form).forEach(function (m) { m.remove(); });
-    var div = document.createElement('div');
-    div.className = 'elementor-message elementor-message-' + (ok ? 'success' : 'danger');
-    div.setAttribute('role', 'alert');
-    div.textContent = text;
-    form.appendChild(div);
-  }
-  document.addEventListener('submit', function (e) {
-    var form = e.target;
-    if (!form.matches || !form.matches('form.elementor-form') || !form.querySelector('input[type="file"]')) return;
-    e.preventDefault();
-    e.stopImmediatePropagation();
-    if (!form.checkValidity()) { form.reportValidity(); return; }
-    var data = new FormData();
-    data.append('form', 'Job application');
-    data.append('page', location.href);
-    new FormData(form).forEach(function (v, k) {
-      var m = k.match(/^form_fields\[(.+?)\]/);
-      var key = m ? m[1] : k;
-      if (/^(post_id|form_id|referer_title|queried_id|referrer)$/.test(key)) return;
-      data.append(v instanceof File ? 'resume' : key, v);
-    });
-    var btn = form.querySelector('[type="submit"]');
-    if (btn) btn.disabled = true;
-    fetch('/api/lead/', { method: 'POST', body: data })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { r: r, j: j }; }); })
-      .then(function (x) {
-        if (x.r.ok) { message(form, true, 'Your application was sent. Thank you.'); form.reset(); return; }
-        message(form, false, x.r.status === 413 || x.r.status === 415 ? x.j.error || 'Please attach a PDF or Word file under 3 MB.' : 'Your application was not sent. Please call ' + PHONE + '.');
-      })
-      .catch(function () { message(form, false, 'Your application was not sent. Please call ' + PHONE + '.'); })
-      .then(function () { if (btn) btn.disabled = false; });
-  }, true);
-
-  /* ---------- after app.js sends a form: right phone number on errors, brochure page on success ---------- */
+  /* ---------- after app.js sends a brochure form: go to the brochure page ---------- */
   new MutationObserver(function (list) {
     list.forEach(function (m) {
       [].forEach.call(m.addedNodes, function (n) {
-        if (n.classList && n.classList.contains('elementor-message-danger') && n.textContent.indexOf('347-5679') > -1) n.textContent = n.textContent.replace('(916) 347-5679', PHONE);
-        /* the brochures (popups 5650 and 6880) are on the thank-you page, as on the old site */
+        // the brochures (popups 5650 and 6880) are on the thank-you page, as on the old site
         if (n.classList && n.classList.contains('elementor-message-success') && n.closest('#elementor-popup-modal-5650, #elementor-popup-modal-6880')) {
           setTimeout(function () { location.href = (/^\/reno(\/|$)/.test(location.pathname) ? '/reno' : '') + '/brochure-thank-you/'; }, 600);
         }

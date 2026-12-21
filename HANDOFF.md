@@ -365,6 +365,7 @@ Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it r
 
 Merged into `main` by session B on 2026-12-12. These files are unlocked, but please keep the behaviour:
 
+- R5 and R6 (Claude 3, 2026-12-21), `public/wp/js/app.js`: job applications (forms with a file) go to `/api/lead/` as multipart with the file as `resume`, and form errors show the site's own phone (`data-phone` on `<main>`), both in `initForms`; `site-extra.js` no longer patches either. Project grids, the theme's `load_more_projects` call and the blog filter read `cards.json` / `blog.json` only: main has no `/cms-feed/` route (only the old `cms` branch had one), so the 404s are gone
 - `public/wp/js/site-extra.js` (2026-12-14): past events disappear by themselves, the home page ticket shows the next one, brochure requests open `/brochure-thank-you/`, job applications send their file. Event dates must stay readable, like "December 18, 2026"
 - Own titles and descriptions: in the page records, `content/wp/pages.json` and `pages-reno.json` (edited in the CMS, SEO Pages). `OWN_META` and `buyerMeta` are gone since 2026-12-18: do not override them in code. Running `tools/build_wp.py` again would put WordPress's titles back, so keep the ones in these files. Standard share picture: `SHARE_IMAGE` in `lib/content.js`. Names for logo and photo links: `nameLinks()` in `lib/seo.js`
 - Redirects for 44 dead links: add new ones to `redirects.mjs`

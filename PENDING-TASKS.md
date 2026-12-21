@@ -6,6 +6,7 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 **Who is who**
 - **Claude 1**: session "Imkat pending work list" (made this list)
 - **Claude 2**: session "HTML code progress" (branch `claude/convert-pages`)
+- **Claude 3**: session "Non-blocking pending tasks" (branch `claude/non-blocking-pending-tasks-9d24fc`)
 - **Owner**: Harshik or the client (Vadim). A Claude session cannot finish these alone.
 
 ## 1. In progress
@@ -38,8 +39,6 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 | R2 | `/reno/project/` misses 3 live sections ("adu builders in your city", "ADU MODELS", "Popular ADU models…") | Claude 1 | Check against live first |
 | R3 | Branch `fix/phone-375-design`: one CSS rule for the `/cities/` checklist at 375px, never merged | Claude 1 | `/cities/` is now the owner's design: check it is still needed |
 | R4 | Phone fixes at 375px still open: contact page email breaks inside ".com", `/blog/` hero label under the header, filter tabs cut off | Claude 1 | `docs/phone-check.md`; check each one is still there |
-| R5 | Error phone number (916) 347-5679 and the career form résumé, fixed at the source in `public/wp/js/app.js` | Not taken | Works today through `site-extra.js`; change both together |
-| R6 | Project grids ask `/cms-feed/…` first and get a 404 in the console | Not taken | Harmless (falls back to `cards.json`); `app.js` `feedOk` |
 
 ## 5. Waiting for the owner or the client
 
