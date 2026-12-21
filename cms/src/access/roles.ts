@@ -4,7 +4,7 @@
 // - SEO editor: reads the entries of their franchises, edits and publishes only SEO Pages there.
 // Access is checked on the server for every request (lists, single entries, versions, publish).
 import { APIError, type Access, type PayloadRequest } from 'payload';
-import { siteOfPath, type SiteId } from './sites';
+import { siteOfPath } from './sites';
 
 export type Role = 'super_admin' | 'franchise_admin' | 'seo_editor';
 export const ROLES: { label: string; value: Role }[] = [
@@ -13,12 +13,14 @@ export const ROLES: { label: string; value: Role }[] = [
   { label: 'SEO editor (search titles and descriptions of their franchises)', value: 'seo_editor' },
 ];
 
-type CmsUser = { role?: Role; sites?: SiteId[] | null };
+// `sites`: the user's franchises (relationship to Franchises, whose ids are their names: reno, bay-area …)
+type CmsUser = { role?: Role; sites?: (string | { id: string })[] | null };
 const userOf = (req: PayloadRequest) => req.user as CmsUser | null;
 export const roleOf = (req: PayloadRequest): Role | undefined => userOf(req)?.role;
 export const isSuper = (req: PayloadRequest) => roleOf(req) === 'super_admin';
 /** The franchises of a user who is not a super admin; never the main site */
-export const sitesOf = (req: PayloadRequest): SiteId[] => (userOf(req)?.sites ?? []).filter((s) => s !== 'main');
+export const sitesOf = (req: PayloadRequest): string[] =>
+  (userOf(req)?.sites ?? []).map((s) => (typeof s === 'string' ? s : s?.id)).filter((s): s is string => Boolean(s) && s !== 'main');
 
 export const loggedIn: Access = ({ req }) => Boolean(req.user);
 export const superOnly: Access = ({ req }) => isSuper(req);
@@ -49,9 +51,13 @@ export const siteAccess = (edit: Access = editOwnSites) => ({
 export function assertCanPublish(req: PayloadRequest, doc: { franchise?: unknown; path?: unknown }, seo = false) {
   if (isSuper(req)) return;
   const role = roleOf(req);
-  const site = (doc.franchise as SiteId | undefined) ?? siteOfPath(doc.path);
+  const site = (doc.franchise as string | undefined) ?? siteOfPath(doc.path);
   const allowed = role === 'franchise_admin' || (seo && role === 'seo_editor');
   if (!allowed || !sitesOf(req).includes(site)) {
     throw new APIError(seo ? 'You can publish only the pages of your own franchises.' : 'You can publish only the pages of your own franchises. SEO editors publish under SEO Pages.', 403, null, true);
   }
 }
+
+/** Franchises: all for a super admin, the user's own for the others */
+export const readOwnFranchises: Access = ({ req }) => (isSuper(req) ? true : Boolean(req.user) && sitesOf(req).length > 0 && { id: { in: sitesOf(req) } });
+export const editOwnFranchises: Access = ({ req }) => (isSuper(req) ? true : roleOf(req) === 'franchise_admin' && sitesOf(req).length > 0 && { id: { in: sitesOf(req) } });

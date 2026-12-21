@@ -12,13 +12,15 @@ import { MODEL_STYLES_FILE, modelStyleFromEntry } from '../src/contentTypes/cmsL
 import { LAYOUTS, layoutKey, layoutToEdit, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry } from '../src/contentTypes/seoPages';
+import { franchiseIds, readFranchiseFile } from '../src/collections/Franchises';
+import { OWN_PAGES, pageFromFile, settingsFromFile } from '../src/contentTypes/franchises';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCityEntries, clientCityFromEntry } from '../src/contentTypes/clientCities';
 
 const payload = await getPayload({ config });
 const store = contentStore();
 const ctx = { importing: true };
 const force = process.argv.includes('force');
-const PARTS = ['site-settings', 'posts', 'projects', 'events', 'models', 'city-layouts', 'seo-pages', 'client-cities'];
+const PARTS = ['site-settings', 'posts', 'projects', 'events', 'models', 'city-layouts', 'seo-pages', 'client-cities', 'franchises'];
 const asked = process.argv.slice(2).filter((a) => a !== 'force');
 const unknown = asked.filter((a) => !PARTS.includes(a));
 if (unknown.length) {
@@ -29,7 +31,7 @@ const want = (part: string) => !asked.length || asked.includes(part);
 const kept: string[] = [];
 payload.logger.info(`importing from ${store.name} into ${new URL(process.env.DATABASE_URL!).hostname}`);
 
-type Entries = 'posts' | 'projects' | 'events' | 'models' | 'seo-pages' | 'client-city-pages';
+type Entries = 'posts' | 'projects' | 'events' | 'models' | 'seo-pages' | 'client-city-pages' | 'franchise-pages';
 async function save(collection: Entries, field: 'slug' | 'key', data: Record<string, any>) {
   const { docs } = await payload.find({ collection, where: { [field]: { equals: data[field] } }, limit: 1, depth: 0, draft: true });
   const doc = docs[0];
@@ -157,6 +159,31 @@ if (want('client-cities')) {
     }
   }
   payload.logger.info(`read ${cityTotal} client city pages`);
+}
+
+// 9. Franchises (content/franchises/<id>.json, or content/local/ until CMS5 moves them) and their pages; Reno, which
+// has its own pages, as an entry without a file
+if (want('franchises')) {
+  const sites = await store.read(SITES_FILE);
+  const reno = sites ? JSON.parse(sites.text).reno : null;
+  const entries: Record<string, any>[] = OWN_PAGES.map((id) => ({ id, name: id === 'reno' ? 'Reno' : id, phone: reno?.phone?.display ?? '', kind: 'own' }));
+  let pageTotal = 0;
+  for (const id of await franchiseIds()) {
+    const file = (await readFranchiseFile(id))!;
+    const data = JSON.parse(file.text);
+    entries.push({ id, ...settingsFromFile(data), kind: 'office', file: file.path, fileSha: file.sha, pageCount: Object.keys(data.pages ?? {}).length });
+    for (const [path, page] of Object.entries(data.pages ?? {})) {
+      await save('franchise-pages', 'key', { ...pageFromFile(id, path, page as Record<string, any>), fileSha: file.sha, _status: 'published' as const });
+      pageTotal++;
+    }
+  }
+  for (const e of entries) {
+    const doc = await payload.findByID({ collection: 'franchises', id: e.id, depth: 0, draft: true, disableErrors: true });
+    if (!doc) await payload.create({ collection: 'franchises', data: { ...e, _status: 'published' } as any, context: ctx });
+    else if (doc._status === 'draft' && !force) kept.push(`franchise ${e.id}`);
+    else await payload.update({ collection: 'franchises', id: e.id, data: { ...e, _status: 'published' } as any, context: ctx });
+  }
+  payload.logger.info(`read ${entries.length} franchises, ${pageTotal} franchise pages`);
 }
 
 if (kept.length) payload.logger.warn(`not refreshed, unpublished draft (add "-- force" to drop it): ${kept.join(', ')}`);

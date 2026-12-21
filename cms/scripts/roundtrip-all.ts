@@ -8,9 +8,11 @@ import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from 
 import { mergeValues } from '../src/contentTypes/mergePublish';
 import { PROJECTS_DIR, PROJECT_SITES, projectFileFromEdit, projectFromFile } from '../src/contentTypes/projects';
 import { EVENTS_DIR, EVENT_SITES, eventFileFromEdit, eventFromFile } from '../src/contentTypes/events';
+import { same } from '../src/cityPages/convert';
 import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
+import { copyFranchise, fileWithPage, fileWithSettings, pageFromFile, pagePartsFromEdit, pagePartsOfFile, settingsFromFile, settingsToFile } from '../src/contentTypes/franchises';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityEntries, clientCityFromEntry, clientCityValues } from '../src/contentTypes/clientCities';
 
 const ROOT = path.resolve(process.cwd(), '..');
@@ -127,3 +129,27 @@ for (const source of CLIENT_CITY_SOURCES) {
   }
 }
 console.log(`${clientCount} client city pages: written back unchanged`);
+
+// 9. Franchises: the office files read into the CMS and written back give the same files; a copy has its own addresses
+{
+  const dir = (await fs.readdir(path.join(ROOT, 'content/franchises')).catch(() => [] as string[])).length ? 'content/franchises' : 'content/local';
+  const files = (await fs.readdir(path.join(ROOT, dir))).filter((f) => f.endsWith('.json'));
+  let pages = 0;
+  for (const f of files) {
+    const raw = await read(`${dir}/${f}`);
+    const data = JSON.parse(raw);
+    const id = f.replace(/\.json$/, '');
+    assert.equal(fileWithSettings(raw, settingsToFile(settingsFromFile(data))).changed, false, `${f} settings`);
+    for (const [p, page] of Object.entries(data.pages as Record<string, any>)) {
+      const edit = pageFromFile(id, p, page);
+      assert.ok(same(pagePartsFromEdit(edit), pagePartsOfFile(page)), `${p} parts`);
+      assert.equal(fileWithPage(raw, p, pagePartsFromEdit(edit)).changed, false, `${p} written back`);
+      pages++;
+    }
+    const copy = copyFranchise(data, { id: 'test-town', name: 'Test Town', phone: '(555) 010-2030', county: 'Test', areaServed: ['Test Town, CA'], address: null, directions: '' });
+    const out = JSON.stringify(copy);
+    assert.ok(Object.keys(copy.pages).every((p) => p.startsWith('/test-town/')), `${f} copy addresses`);
+    assert.ok(!out.includes(`/${id}/`) && !out.includes(data.phone), `${f} copy keeps /${id}/ or its phone`);
+  }
+  console.log(`${files.length} franchises, ${pages} franchise pages: written back unchanged; copies get their own addresses and phone`);
+}

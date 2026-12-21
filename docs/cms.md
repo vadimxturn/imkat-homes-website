@@ -208,3 +208,29 @@ Plan: `docs/cms-franchise-plan.md`. Code: `src/access/roles.ts`, `src/access/sit
 - **Today the CMS holds only main-site and Reno entries.** The office sites (Sacramento, Bay Area, Walnut Creek,
   San Jose) are not in the CMS yet: their pages come with CMS5 and CMS6. Their city pages at `/cities/…` are main-site
   pages, so a super admin edits them.
+
+## Franchises (CMS6, 2026-12-21)
+
+File format: `docs/cms-franchise-plan.md`, "File format shared by CMS5 and CMS6". Code: `src/collections/Franchises.ts`,
+`src/collections/FranchisePages.ts`, `src/contentTypes/franchises.ts`.
+
+- **Franchises**: one entry per franchise; its id is its address name (`bay-area`). Office franchises read and write
+  `content/franchises/<id>.json`, or `content/local/<id>.json` while CMS5 has not moved it. Reno is an entry without a
+  file (its pages are its own; its settings are under Site settings).
+- **Add franchise** (super admin, "Create new" under Franchises): address name, name, phone, county, areas, address,
+  and the franchise to start from. Publish writes `content/franchises/<id>.json` with every page of that franchise at
+  `/<id>/…`, its name, county, phone and addresses replaced, and adds the pages under Franchise pages. **The texts
+  still need reading**: the swap does not know local facts or grammar. Refused: a name already used by a franchise or
+  a website page, a bad phone, no source. Never a licence field, so no Nevada licence.
+- **Franchise pages**: the office pages, one entry each. Tabs: search fields; Texts (each main-site line and the
+  franchise's line; empty removes it); Sections (offer, FAQ, cities, regions, city cards). Publish writes only that
+  page, with the same three-way check as SEO Pages. SEO editors change only the search tab.
+- A super admin hides a franchise (the file gets `hidden: true`) or removes a page other than its home page.
+- Users' franchises are now a link to Franchises, so a new franchise can be given to users at once.
+- **The website builds a franchise from its file only once CMS5 is merged.** Until then an added franchise exists in
+  the files and the CMS, not on the site.
+- Migrations: `…_sites_as_text` (site values become plain text, users' franchises kept aside) and `…_franchises` (new
+  tables, the five franchises, users' franchises back). After the deploy: `npm run import:all -- franchises`.
+- Field names: a list called `texts` breaks Payload's Postgres queries (it uses `<collection>_texts` itself), so the
+  lines list is called `lines`.
+- Fixed from CMS4: a user created by a script (nobody logged in) became super admin; now only the first user does.

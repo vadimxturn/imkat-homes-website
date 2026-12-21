@@ -67,6 +67,8 @@ export interface Config {
   };
   blocks: {};
   collections: {
+    franchises: Franchise;
+    'franchise-pages': FranchisePage;
     'client-city-pages': ClientCityPage;
     'city-pages': CityPage;
     'seo-pages': SeoPage;
@@ -83,6 +85,8 @@ export interface Config {
   };
   collectionsJoins: {};
   collectionsSelect: {
+    franchises: FranchisesSelect<false> | FranchisesSelect<true>;
+    'franchise-pages': FranchisePagesSelect<false> | FranchisePagesSelect<true>;
     'client-city-pages': ClientCityPagesSelect<false> | ClientCityPagesSelect<true>;
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
     'seo-pages': SeoPagesSelect<false> | SeoPagesSelect<true>;
@@ -138,6 +142,146 @@ export interface UserAuthOperations {
   };
 }
 /**
+ * Each franchise site (/reno/, /bay-area/ …). Publish writes the settings into the website’s files. A super admin adds a new franchise with “Create new”: its pages are copied from an existing franchise, then edited under Franchise pages.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "franchises".
+ */
+export interface Franchise {
+  /**
+   * The franchise’s address on the website: fresno makes imkatconstruction.com/fresno/. Lower-case letters, digits and “-”. Cannot be changed later.
+   */
+  id: string;
+  /**
+   * As written in the texts, such as “Walnut Creek”
+   */
+  name: string;
+  /**
+   * (916) 702-7802
+   */
+  phone: string;
+  county?: string | null;
+  areaServed?:
+    | {
+        /**
+         * Such as “Fresno, CA”
+         */
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  address?: {
+    streetAddress?: string | null;
+    addressLocality?: string | null;
+    addressRegion?: string | null;
+    postalCode?: string | null;
+    addressCountry?: string | null;
+  };
+  /**
+   * A Google Maps link to the office, if it has one
+   */
+  directions?: string | null;
+  /**
+   * A new franchise gets every page of this franchise, with its name, county, phone and addresses replaced. Read the texts afterwards under Franchise pages: local facts stay as they were. Sacramento has 5 pages, Bay Area 29.
+   */
+  copyFrom?: (string | null) | Franchise;
+  /**
+   * The website builds no page of a hidden franchise. Its texts stay here.
+   */
+  hidden?: boolean | null;
+  kind?: ('office' | 'own') | null;
+  pageCount?: number | null;
+  file?: string | null;
+  fileSha?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * The pages of each franchise site. Each one is a main-site page with the franchise’s own texts. Save keeps a draft; Publish writes the page into the website’s files.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "franchise-pages".
+ */
+export interface FranchisePage {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  path: string;
+  mainPath?: string | null;
+  parts?: string | null;
+  fileSha?: string | null;
+  title?: string | null;
+  description?: string | null;
+  canonical?: string | null;
+  robots?: string | null;
+  lines?:
+    | {
+        from?: string | null;
+        to?: string | null;
+        list?:
+          | {
+              value?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+        isList?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  offer?: {
+    eyebrow?: string | null;
+    cta?: string | null;
+    title?: string | null;
+    text?: string | null;
+  };
+  faqHead?: {
+    title?: string | null;
+    text?: string | null;
+  };
+  faq?:
+    | {
+        q?: string | null;
+        a?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  areasHead?: {
+    title?: string | null;
+    text?: string | null;
+  };
+  cities?:
+    | {
+        name?: string | null;
+        href?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  regions?:
+    | {
+        title?: string | null;
+        cities?:
+          | {
+              name?: string | null;
+              href?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  cityCards?:
+    | {
+        name?: string | null;
+        text?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
  * The city pages the website shows today (main site, office-site cities and Reno), in the client’s design. Save keeps a draft; Publish writes the city into the site’s files and the site rebuilds in a few minutes. Search title and description of main-site cities: SEO Pages.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -145,7 +289,7 @@ export interface UserAuthOperations {
  */
 export interface ClientCityPage {
   id: number;
-  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
+  franchise?: string | null;
   key: string;
   fileSha: string;
   keys?: string | null;
@@ -241,7 +385,7 @@ export interface Media {
  */
 export interface CityPage {
   id: number;
-  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
+  franchise?: string | null;
   name: string;
   path: string;
   layout: '7699' | '29170' | '29183';
@@ -1891,7 +2035,7 @@ export interface CityPage {
  */
 export interface SeoPage {
   id: number;
-  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
+  franchise?: string | null;
   key: string;
   site: 'main' | 'reno';
   path: string;
@@ -1917,7 +2061,7 @@ export interface SeoPage {
  */
 export interface Project {
   id: number;
-  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
+  franchise?: string | null;
   key: string;
   site: 'main' | 'reno';
   slug: string;
@@ -1973,7 +2117,7 @@ export interface Project {
  */
 export interface Event {
   id: number;
-  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
+  franchise?: string | null;
   key: string;
   site: 'main' | 'reno';
   slug: string;
@@ -2019,7 +2163,7 @@ export interface Event {
  */
 export interface Model {
   id: number;
-  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
+  franchise?: string | null;
   slug: string;
   fileSha: string;
   mode: 'keep' | 'swap';
@@ -2041,7 +2185,7 @@ export interface Model {
  */
 export interface Post {
   id: number;
-  franchise?: ('main' | 'reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose') | null;
+  franchise?: string | null;
   slug: string;
   path: string;
   fileSha: string;
@@ -2086,7 +2230,7 @@ export interface User {
   /**
    * The franchises this user works on. A super admin works on all of them and on the main site.
    */
-  sites?: ('reno' | 'sacramento' | 'bay-area' | 'walnut-creek' | 'san-jose')[] | null;
+  sites?: (string | Franchise)[] | null;
   updatedAt: string;
   createdAt: string;
   email: string;
@@ -2131,6 +2275,14 @@ export interface PayloadKv {
 export interface PayloadLockedDocument {
   id: number;
   document?:
+    | ({
+        relationTo: 'franchises';
+        value: string | Franchise;
+      } | null)
+    | ({
+        relationTo: 'franchise-pages';
+        value: number | FranchisePage;
+      } | null)
     | ({
         relationTo: 'client-city-pages';
         value: number | ClientCityPage;
@@ -2208,6 +2360,128 @@ export interface PayloadMigration {
   batch?: number | null;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "franchises_select".
+ */
+export interface FranchisesSelect<T extends boolean = true> {
+  id?: T;
+  name?: T;
+  phone?: T;
+  county?: T;
+  areaServed?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  address?:
+    | T
+    | {
+        streetAddress?: T;
+        addressLocality?: T;
+        addressRegion?: T;
+        postalCode?: T;
+        addressCountry?: T;
+      };
+  directions?: T;
+  copyFrom?: T;
+  hidden?: T;
+  kind?: T;
+  pageCount?: T;
+  file?: T;
+  fileSha?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "franchise-pages_select".
+ */
+export interface FranchisePagesSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  path?: T;
+  mainPath?: T;
+  parts?: T;
+  fileSha?: T;
+  title?: T;
+  description?: T;
+  canonical?: T;
+  robots?: T;
+  lines?:
+    | T
+    | {
+        from?: T;
+        to?: T;
+        list?:
+          | T
+          | {
+              value?: T;
+              id?: T;
+            };
+        isList?: T;
+        id?: T;
+      };
+  offer?:
+    | T
+    | {
+        eyebrow?: T;
+        cta?: T;
+        title?: T;
+        text?: T;
+      };
+  faqHead?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+      };
+  faq?:
+    | T
+    | {
+        q?: T;
+        a?: T;
+        id?: T;
+      };
+  areasHead?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+      };
+  cities?:
+    | T
+    | {
+        name?: T;
+        href?: T;
+        id?: T;
+      };
+  regions?:
+    | T
+    | {
+        title?: T;
+        cities?:
+          | T
+          | {
+              name?: T;
+              href?: T;
+              id?: T;
+            };
+        id?: T;
+      };
+  cityCards?:
+    | T
+    | {
+        name?: T;
+        text?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

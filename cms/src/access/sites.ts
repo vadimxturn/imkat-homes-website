@@ -1,5 +1,8 @@
 // The sites the CMS edits: the main site and the franchises (docs/cms-franchise-plan.md). Every entry belongs to one,
 // worked out from its address: /reno/…, /bay-area/… belong to that franchise, everything else to the main site.
+// The franchises themselves are the Franchises collection; this list holds the five there were when the CMS got roles,
+// which is enough for the collections whose entries come from addresses (a new franchise's pages are Franchise pages,
+// which carry their franchise).
 import type { Field } from 'payload';
 
 export const SITES = [
@@ -23,6 +26,8 @@ export const SITE_OF = {
   byPath: (d: Doc) => siteOfPath(d.path),
   bySite: (d: Doc) => (d.site === 'reno' ? 'reno' : 'main') as SiteId,
   main: () => 'main' as SiteId,
+  /** Franchise pages carry their franchise */
+  own: (d: Doc) => d.franchise as SiteId,
 };
 
 /**
@@ -32,8 +37,7 @@ export const SITE_OF = {
 export const siteField = (of: (d: Doc) => SiteId): Field => ({
   name: 'franchise',
   label: 'Site',
-  type: 'select',
-  options: [...SITES],
+  type: 'text',
   index: true,
   admin: { readOnly: true, position: 'sidebar' },
   hooks: { beforeChange: [({ originalDoc, siblingData }) => of((originalDoc as Doc | undefined) ?? (siblingData as Doc))] },
