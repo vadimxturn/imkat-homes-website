@@ -717,6 +717,15 @@
         m.bindPopup('<strong>IMKAT ' + esc(o.name) + ' Office</strong><br>' + esc(o.addr) +
           '<br><a href="' + esc(o.url) + '">Office page</a> · <a href="https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(o.addr) + '" target="_blank" rel="noopener">Directions</a>', { className: 'imk-off-pop' });
         bounds.extend([o.lat, o.lng]);
+        // hovering or focusing an office card lights up its pin (cards in .imk-cov__offices, matched by name)
+        $all('.imk-cov__office').forEach(function (card) {
+          var h = card.querySelector('h3');
+          if (!h || h.textContent.trim() !== o.name) return;
+          var on = function () { var e = m.getElement(); if (e) e.classList.add('is-hot'); m.setZIndexOffset(2000); };
+          var off = function () { var e = m.getElement(); if (e) e.classList.remove('is-hot'); m.setZIndexOffset(1000); };
+          card.addEventListener('mouseenter', on); card.addEventListener('mouseleave', off);
+          card.addEventListener('focusin', on); card.addEventListener('focusout', off);
+        });
       });
       var wide = el.clientWidth > 900;
       map.fitBounds(bounds, { paddingTopLeft: [wide ? Math.min(520, el.clientWidth * .42) : 10, 10], paddingBottomRight: [10, 10] });
