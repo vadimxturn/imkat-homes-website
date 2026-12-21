@@ -17,7 +17,8 @@ Rules are in `CLAUDE.md`. Short version: **do not touch anything under LOCKED.**
 > `content/wp/html/cities.html` by `WpPage` (`OWNER_DESIGN` in `lib/content.js`), with the home page's city boxes instead
 > of photo cards and the five offices on its map (`tools/cities_list.py`); its record in the CMS does not change this page.
 > (5) `/adu-process/`: the phases are one journey, a curved line through all 11 steps (`tools/process_journey.py`,
-> `initJourney` in `app.js`). (6) The calculator has its own desktop layout (custom.css). Please don't undo these.
+> `initJourney` in `app.js`). (6) The calculator has its own desktop layout (custom.css). (7) About Us "Our Journey So
+> Far" is a text timeline, not pictures (`tools/about_story.py`, `initStory`). Please don't undo these.
 
 > **CLIENT (Vadim), December 19, 2026, overrides rule 0 for his own design changes only:** keep the **project and
 > model cards** as he designed them on Dec 11–12 (photo cards with the title on the photo: 5b416e2, 0797566, 758fbf8,

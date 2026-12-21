@@ -588,84 +588,19 @@
 </div>
 <div class="elementor-element elementor-element-874c199 e-con-full e-flex e-con e-parent e-lazyloaded" data-e-type="container" data-element_type="container" data-id="874c199" data-wpr-lazyrender="1">
 <div class="elementor-element elementor-element-4bcb194 elementor-widget elementor-widget-html" data-e-type="widget" data-element_type="widget" data-id="4bcb194" data-widget_type="html.default">
-<div class="sticky-wrapper" id="wrapper">
-<div class="custom-fixed-section" id="section">
-<div class="custom-inner">
-<div class="left-col">
-<div class="left-card">
-<span>The IMKAT Story</span>
-<h2>Our Journey So Far</h2>
-<p>From a small Sacramento team to one of California’s leading ADU builders — every milestone reflects our dedication to quality, trust, and innovation.</p>
+<section class="imk-story" data-imk-story aria-labelledby="imk-story-title">
+<div class="imk-story__inner">
+<div class="imk-story__intro">
+<p class="imk-eyebrow">The IMKAT Story</p>
+<h2 class="imk-story__heading" id="imk-story-title">Our Journey So Far</h2>
+<p class="imk-story__lead">From a small Sacramento team to one of California’s leading ADU builders — every milestone reflects our dedication to quality, trust, and innovation.</p>
+<div class="imk-story__stats"><div><strong>2016</strong><span>founded</span></div><div><strong>250+</strong><span>ADUs built</span></div><div><strong>5</strong><span>offices</span></div></div>
+</div>
+<div class="imk-story__track"><span class="imk-story__line" aria-hidden="true"><span class="imk-story__fill"></span></span>
+<ol class="imk-story__list"><li class="imk-story__item"><span class="imk-story__dot" aria-hidden="true"></span><p class="imk-story__year">2016</p><h3 class="imk-story__title">Founded in Sacramento</h3><p class="imk-story__text">Brothers Ivan and Vitaly Katrenyak start IMKAT as a water restoration and drywall repair company.</p></li><li class="imk-story__item"><span class="imk-story__dot" aria-hidden="true"></span><p class="imk-story__year">2019</p><h3 class="imk-story__title">Into general contracting</h3><p class="imk-story__text">We grow into home remodels, new construction and commercial projects.</p></li><li class="imk-story__item"><span class="imk-story__dot" aria-hidden="true"></span><p class="imk-story__year">2020</p><h3 class="imk-story__title">Our first ADU</h3><p class="imk-story__text">We design and build our first custom accessory dwelling unit in Sacramento.</p></li><li class="imk-story__item"><span class="imk-story__dot" aria-hidden="true"></span><p class="imk-story__year">2021</p><h3 class="imk-story__title">All in on ADUs</h3><p class="imk-story__text">We commit to one thing: becoming Sacramento’s leading ADU builder, known for high-quality, functional homes.</p></li><li class="imk-story__item"><span class="imk-story__dot" aria-hidden="true"></span><p class="imk-story__year">Today</p><h3 class="imk-story__title">250+ ADUs and five offices</h3><p class="imk-story__text">Homeowners across Northern California and Reno build with us, from offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno.</p></li></ol>
 </div>
 </div>
-<div class="right-col">
-<div class="image-track" id="track">
-<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062553/Group-4-1.png"/></div>
-<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062527/Group-4-2.png"/></div>
-<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062530/Group-4-3.png"/></div>
-<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062532/Group-4-4.png"/></div>
-</div>
-</div>
-<div class="mobile-col">
-<div class="mobile-track" id="mobileTrack">
-<div class="mobile-block">
-<div class="left-card mobile-card">
-<span>The IMKAT Story</span>
-<h2>Our Journey So Far</h2>
-<p>From a small Sacramento team to one of California’s leading ADU builders — every milestone reflects our dedication to quality, trust, and innovation.</p>
-</div>
-</div>
-<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080514/Group-4-1-1.svg"/></div>
-<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080508/Group-4-5-1.svg"/></div>
-<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080511/Group-4-3-1-1.svg"/></div>
-<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080510/Group-4-4-1-1.svg"/></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<script type="text/imkat-inline">
-(() => {
-  const wrapper = document.getElementById('wrapper');
-  const track = document.getElementById('track');          // desktop
-  const mobileTrack = document.getElementById('mobileTrack'); // mobile
-
-  function getAlignTop(trackEl) {
-    // mobile track uses larger offset
-    if (trackEl === mobileTrack) return 280;
-
-    // desktop track
-    return 163;
-  }
-
-  function animate(trackEl) {
-    if (!trackEl) return;
-
-    const ALIGN_TOP = getAlignTop(trackEl);
-
-    const blocks = trackEl.children;
-    const rect = wrapper.getBoundingClientRect();
-    const viewport = window.innerHeight;
-    const totalScroll = wrapper.offsetHeight - viewport;
-    const scrolled = Math.min(Math.max(-rect.top, 0), totalScroll);
-    const progress = scrolled / totalScroll;
-
-    const lastBlock = blocks[blocks.length - 1];
-    const maxTranslate = lastBlock.offsetTop - ALIGN_TOP;
-
-    trackEl.style.transform =
-      `translateY(${-Math.min(progress * maxTranslate, maxTranslate)}px)`;
-  }
-
-  function update() {
-    animate(track);        // desktop
-    animate(mobileTrack);  // mobile
-  }
-
-  window.addEventListener('scroll', update);
-  window.addEventListener('resize', update);
-})();
-</script></div>
+</section></div>
 </div>
 <section aria-labelledby="imk-rev-title" class="imk-rev">
 <div class="imk-rev__intro">

@@ -323,6 +323,26 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------ About Us "Our Journey So Far": the line fills and
+     each milestone lights up as the visitor scrolls (owner, 2026-12-21; tools/about_story.py) */
+  function initStory() {
+    $all('[data-imk-story]').forEach(function (sec) {
+      if (sec.__story) return; sec.__story = true;
+      var track = sec.querySelector('.imk-story__track'), fill = sec.querySelector('.imk-story__fill');
+      var items = $all('.imk-story__item', sec);
+      var tick = function () {
+        var mid = window.innerHeight * .62, r = track.getBoundingClientRect();
+        var p = Math.max(0, Math.min(1, (mid - r.top) / Math.max(1, r.height)));
+        if (fill) fill.style.height = (p * 100).toFixed(1) + '%';
+        items.forEach(function (it) { var b = it.getBoundingClientRect(); it.classList.toggle('is-on', b.top + 30 < mid); });
+      };
+      window.addEventListener('scroll', tick, { passive: true });
+      window.addEventListener('resize', tick);
+      tick();
+    });
+  }
+
   /* ------------------------------------------------------------------ event page sticky RSVP bar (phones) */
   function initEventBar() {
     var bar = document.querySelector('.imk-ev__bar');
@@ -1459,6 +1479,7 @@
     try { initImkCalc(); } catch (e) { console.error(e); }
     try { initZipSteps(); } catch (e) { console.error(e); }
     try { initJourney(); } catch (e) { console.error(e); }
+    try { initStory(); } catch (e) { console.error(e); }
     whenJQ(function ($) {
       try { jqParts($); } catch (e) { console.error(e); }
       try { runInlineScripts(); } catch (e) { console.error(e); }
