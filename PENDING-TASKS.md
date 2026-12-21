@@ -8,6 +8,7 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 - **Claude 2**: session "HTML code progress" (branch `claude/convert-pages`)
 - **Claude 3**: session "Non-blocking pending tasks" (branch `claude/non-blocking-pending-tasks-9d24fc`)
 - **Claude 4**: new session on `main`, from 2026-12-21 (took R3 and R4 from Claude 1, owner's choice)
+- **CMS-A**: the CMS session (CMS1 to CMS3); **CMS-B**: a second session for the CMS plan
 - **Owner**: Harshik or the client (Vadim). A Claude session cannot finish these alone.
 
 ## 1. In progress
@@ -23,7 +24,7 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 |---|------|-----|-------|
 | C2 | CMS event edits no longer reach the client's event pages (V4b): `lib/html/eventFields.mjs` reads only the live layout. Teach it his event markup | Claude 1 | Next |
 | C3 | Refresh the CMS imports: the casita post has no sections, the webinar event has no intro | Claude 1 | Session A list, "Restored by session B" row |
-| C4 | CMS user roles | Owner first | Build nothing until the client's list of roles arrives (`docs/rebuild-plan.md`, "User roles") |
+| C4 | CMS roles, site-wise admin, franchises, simpler screens: CMS4 to CMS8 in `docs/cms-franchise-plan.md` (roles from the owner, 2026-12-21: super admin, franchise admin, SEO editor) | CMS-A and CMS-B | Phase 1: CMS4 (CMS-A) and CMS5 (CMS-B) in parallel |
 
 ## 3. Database work (online CMS database)
 
