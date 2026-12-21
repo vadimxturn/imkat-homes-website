@@ -1,0 +1,1152 @@
+{
+ "path": "/bay-area-fb/",
+ "root": {
+  "id": "25521",
+  "postType": "page",
+  "type": "wp-page",
+  "cls": "elementor elementor-25521"
+ },
+ "order": [
+  "logoBar3",
+  "logoBar2",
+  "bayAreaHero",
+  "customersChoose",
+  "familyOwned",
+  "designOnline",
+  "turnkeyServiceBuild",
+  "costCalculator",
+  "ongoingJobs",
+  "startProcessToday",
+  "trustedFamiliesAcross",
+  "modelEveryBackyard",
+  "financeLittleMonth",
+  "endlessPossibilities",
+  "seeWhatsPossible",
+  "frequentlyAskedQuestions"
+ ],
+ "ids": {
+  "319f6bd": "6f7a6e9f",
+  "242c37a": "20dd4ac9",
+  "df01a5b": "3bc7eb46",
+  "aa262d9": "731e01dc",
+  "6227f71": "41ae914b",
+  "fff0b36": "6c18dcef",
+  "6682126": "5f0ad915",
+  "b690caa": "707d6292",
+  "97cea44": "46da4f1a",
+  "7d21c72": "30fe19e0",
+  "1155319": "1074f27f",
+  "ce65a18": "4b29c6f9",
+  "4a5d5c3": "acee3b4",
+  "deecb33": "0110156",
+  "ae40125": "123d587",
+  "e0ffa02": "bd3bc71",
+  "27e6f21": "12e1a73",
+  "148b49c": "ae917f1",
+  "11d3922": "ca1f700",
+  "e8f209a": "bc96303",
+  "3bef90f": "e846a05",
+  "d255ab6": "69aff70",
+  "1d682fe": "27ae1b05",
+  "877c727": "795172d",
+  "624656e": "3408ecd",
+  "7fbe41a": "80c874a",
+  "87cab50": "219d40d",
+  "8e5771e": "556116f8",
+  "0248f0e": "1a8d9df9",
+  "2b08607": "7d169524",
+  "9c00d74": "4fea5946",
+  "3cb9047": "657be67",
+  "c823dc3": "9729d7a",
+  "c888476": "91459ec",
+  "0745bbf": "403ebd3",
+  "98cb233": "be000de",
+  "426a4a6": "817cb60",
+  "842c544": "d3da7be",
+  "d6db95a": "61de582",
+  "2bc240b": "2016526",
+  "16cc441": "342d45",
+  "fc43452": "67b51162",
+  "51bf433": "62fa7747",
+  "429c8de": "768440f",
+  "123f3757": "1a64babc",
+  "35a06f02": "290cb9cc"
+ },
+ "sections": {
+  "logoBar3": {
+   "link": {
+    "href": "/"
+   },
+   "photo": {
+    "svg": "@icon/6ee56898"
+   },
+   "button": {
+    "href": "tel:415-592-6960",
+    "label": "Call Us"
+   }
+  },
+  "logoBar2": {
+   "link": {
+    "href": "/"
+   },
+   "photo": {
+    "svg": "@icon/6ee56898"
+   },
+   "button": {
+    "href": "tel:415-592-6960",
+    "label": "Call Us"
+   }
+  },
+  "bayAreaHero": {
+   "eyebrow": "<p>👉🏼 Bay Area ADU Builder</p>",
+   "title": {
+    "tag": "h1",
+    "html": "Build a Second Home in Your Backyard"
+   },
+   "text": "<p data-end=\"494\" data-start=\"323\">Add extra room for family, income, or lifestyle. We design and build custom ADUs in the Bay Area</p>",
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get My Free Quote"
+   },
+   "icon": {
+    "svg": "@icon/facc9aef"
+   },
+   "rating": {
+    "rating": 5,
+    "scale": 5,
+    "worst": 0,
+    "icon": "<i aria-hidden=\"true\" class=\"eicon-star\"></i>"
+   },
+   "text2": "<p>5.0 Rating</p>",
+   "icon2": {
+    "svg": "<i aria-hidden=\"true\" class=\"fas fa-user-friends\"></i>"
+   },
+   "text3": "<p>250+ ADUs Built</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188-1024x576.webp",
+     "alt": "",
+     "width": 1024,
+     "height": 576,
+     "className": "attachment-large size-large wp-image-25526",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188.webp 1920w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async"
+    }
+   }
+  },
+  "customersChoose": {
+   "title": {
+    "tag": "h2",
+    "html": "Why Customers Choose<br/> Imkat Homes?"
+   },
+   "text": "<p>You’ve probably seen dozens of ADU companies pop up overnight promising the world, only to underdeliver. At IMKAT, we’ve proven time and time again that experience, integrity, and results matter most. With hundreds of successful ADUs across California, our team delivers what others only promise—on time, on budget, and with craftsmanship you can count on. We don’t just talk, we build.</p>",
+   "projects": {
+    "cards": [
+     {
+      "href": "/project/attached-adu-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+       "alt": "",
+       "width": 800,
+       "height": 600,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w",
+       "sizes": "(max-width: 800px) 100vw, 800px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+       "alt": "",
+       "width": 800,
+       "height": 600,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w",
+       "sizes": "(max-width: 800px) 100vw, 800px",
+       "decoding": "async"
+      },
+      "title": "Attached ADU",
+      "location": "Elk Grove",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "600"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/736-sqft-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+       "alt": "",
+       "width": 1299,
+       "height": 866,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w",
+       "sizes": "(max-width: 1299px) 100vw, 1299px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+       "alt": "",
+       "width": 1299,
+       "height": 866,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w",
+       "sizes": "(max-width: 1299px) 100vw, 1299px",
+       "decoding": "async"
+      },
+      "title": "736 SQFT ADU",
+      "location": "Rocklin",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "736"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/burnett-duplex-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+       "alt": "",
+       "width": 1000,
+       "height": 562,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w",
+       "sizes": "(max-width: 1000px) 100vw, 1000px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+       "alt": "",
+       "width": 1000,
+       "height": 562,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w",
+       "sizes": "(max-width: 1000px) 100vw, 1000px",
+       "decoding": "async"
+      },
+      "title": "Burnett Duplex ADU",
+      "location": "Sacramento",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "1,150"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     },
+     {
+      "href": "/project/orchard-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-768x512.jpg 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg",
+       "alt": "",
+       "width": 1200,
+       "height": 800,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-768x512.jpg 768w",
+       "sizes": "(max-width: 1200px) 100vw, 1200px",
+       "decoding": "async"
+      },
+      "title": "Orchard ADU",
+      "location": "Alamo",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "500"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     },
+     {
+      "href": "/project/943-sqft-spanish-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg",
+       "alt": "",
+       "width": 1920,
+       "height": 1002,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg",
+       "alt": "",
+       "width": 1920,
+       "height": 1002,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w",
+       "sizes": "(max-width: 1920px) 100vw, 1920px",
+       "decoding": "async"
+      },
+      "title": "943 SQFT Spanish ADU",
+      "location": "Elk Grove",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "943"
+       },
+       {
+        "kind": "bedroom",
+        "text": "2 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "2 Bathrooms"
+       }
+      ]
+     },
+     {
+      "href": "/project/auburn-adu-2/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png",
+       "alt": "",
+       "width": 1535,
+       "height": 1024,
+       "className": "attachment-full size-full wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w",
+       "sizes": "(max-width: 1535px) 100vw, 1535px",
+       "decoding": "async"
+      },
+      "hover": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png",
+       "alt": "",
+       "width": 1535,
+       "height": 1024,
+       "className": "hover-image wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w",
+       "sizes": "(max-width: 1535px) 100vw, 1535px",
+       "decoding": "async"
+      },
+      "title": "Auburn ADU",
+      "location": "Citrus Heights",
+      "facts": [
+       {
+        "kind": "project-area",
+        "text": "700"
+       },
+       {
+        "kind": "bedroom",
+        "text": "1 Bedroom"
+       },
+       {
+        "kind": "bathroom",
+        "text": "1 Bathroom"
+       }
+      ]
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/2c0a379c",
+     "location": "@icon/0054043d",
+     "project-area": "@icon/400c8c67",
+     "bedroom": "@icon/fdef5ffc",
+     "bathroom": "@icon/65d394d6"
+    },
+    "phone": {
+     "initialCount": "6",
+     "page": "1",
+     "perPage": "6",
+     "total": "57",
+     "listId": "projects-mobile-grid-list",
+     "buttonId": "load-more-mg-btn",
+     "button": "Load more",
+     "cards": [
+      {
+       "href": "/project/attached-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "alt": "",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Attached ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "600",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/736-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "736 SQFT ADU",
+       "location": "Rocklin",
+       "facts": [
+        "736",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/burnett-duplex-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Burnett Duplex ADU",
+       "location": "Sacramento",
+       "facts": [
+        "1,150",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/project/orchard-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg 1200w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Orchard ADU",
+       "location": "Alamo",
+       "facts": [
+        "500",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/943-sqft-spanish-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 157,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "943 SQFT Spanish ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "943",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/project/auburn-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+       },
+       "title": "Auburn ADU",
+       "location": "Citrus Heights",
+       "facts": [
+        "700",
+        "1",
+        "1"
+       ]
+      }
+     ],
+     "icons": {
+      "arrow": "@icon/37b39f22",
+      "arrowLabel": "View project",
+      "location": "@icon/c6da0902",
+      "facts": [
+       "@icon/1e72c4fb",
+       "@icon/6d40bc83",
+       "@icon/dbb64322"
+      ]
+     }
+    }
+   },
+   "counters": [
+    {
+     "counter": {
+      "title": "Projects Completed",
+      "prefix": "",
+      "from": "0",
+      "to": "250",
+      "duration": "2000",
+      "delimiter": ",",
+      "shown": "0",
+      "suffix": "+"
+     }
+    },
+    {
+     "counter": {
+      "title": "Faster Completion",
+      "prefix": "",
+      "from": "0",
+      "to": "20",
+      "duration": "2000",
+      "delimiter": ",",
+      "shown": "0",
+      "suffix": "%"
+     }
+    },
+    {
+     "counter": {
+      "title": "Star Client Rating",
+      "prefix": "",
+      "from": "0",
+      "to": "5",
+      "duration": "2000",
+      "delimiter": ",",
+      "shown": "0",
+      "suffix": "⭐️"
+     }
+    }
+   ]
+  },
+  "familyOwned": {
+   "title": {
+    "tag": "h2",
+    "html": "Family Owned"
+   },
+   "text": "<p>IMKAT is a family-run ADU builder that treats every project like it’s our own, licensed, trusted, and proudly serving California.</p>",
+   "button": {
+    "href": "/about-us/",
+    "icon": "<i aria-hidden=\"true\" class=\"fas fa-arrow-circle-right\"></i>",
+    "label": "Learn More"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-01-22T173310.820-1024x576.webp",
+     "alt": "",
+     "width": 1024,
+     "height": 576,
+     "className": "attachment-large size-large wp-image-25528",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-01-22T173310.820-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-01-22T173310.820-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-01-22T173310.820-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-01-22T173310.820-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-01-22T173310.820.webp 1920w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async"
+    }
+   }
+  },
+  "designOnline": {
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Design Your ADU Online"
+     },
+     "text": "<p data-pm-slice=\"1 1 []\">Use our interactive tool to customize your floor plan, interior, and exterior in minutes.</p>",
+     "button": {
+      "href": "/customize-adu/",
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-arrow-circle-right\"></i>",
+      "label": "Design Now"
+     },
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054608/IFP-scaled-1-1024x576.png",
+       "alt": "",
+       "width": 1024,
+       "height": 576,
+       "className": "attachment-large size-large wp-image-25529",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054608/IFP-scaled-1-1024x576.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054608/IFP-scaled-1-300x169.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054608/IFP-scaled-1-768x432.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054608/IFP-scaled-1-1536x863.png 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054608/IFP-scaled-1-2048x1151.png 2048w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054608/IFP-scaled-1.png 1920w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      }
+     }
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "Get Approved for Financing"
+     },
+     "text": "<p data-pm-slice=\"1 1 []\">See what loan options you qualify for and calculate your monthly payment with our lending partners.</p>",
+     "button": {
+      "href": "/adu-finance/",
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-arrow-circle-right\"></i>",
+      "label": "Learn More"
+     },
+     "photo": {
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-1024x576.webp",
+       "alt": "",
+       "width": 1024,
+       "height": 576,
+       "className": "attachment-large size-large wp-image-25530",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5.webp 1920w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      }
+     }
+    }
+   ]
+  },
+  "turnkeyServiceBuild": {
+   "eyebrow": "<p>What’s Included</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054559/Imkat-Edit.png",
+     "alt": "",
+     "width": 762,
+     "height": 440,
+     "className": "attachment-large size-large wp-image-25531",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054559/Imkat-Edit.png 762w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054559/Imkat-Edit-300x173.png 300w",
+     "sizes": "(max-width: 762px) 100vw, 762px",
+     "decoding": "async"
+    }
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Turnkey Service to Build Your New ADU"
+   },
+   "cards": [
+    {
+     "card": {
+      "icon": "<i aria-hidden=\"true\" class=\"far fa-check-square\"></i>",
+      "titleTag": "h3",
+      "title": "Design &amp; Floorplans",
+      "description": "We help you choose the right layout or customize one that fits your property, budget, and goals."
+     }
+    },
+    {
+     "card": {
+      "icon": "<i aria-hidden=\"true\" class=\"far fa-check-square\"></i>",
+      "titleTag": "h3",
+      "title": "Permits &amp; Approvals",
+      "description": "We handle all city paperwork, zoning research, and code compliance—no red tape for you to worry about."
+     }
+    },
+    {
+     "card": {
+      "icon": "<i aria-hidden=\"true\" class=\"far fa-check-square\"></i>",
+      "titleTag": "h3",
+      "title": "Construction Management",
+      "description": "Our licensed team builds your ADU with high-quality craftsmanship, clear communication, and reliable timelines."
+     }
+    },
+    {
+     "card": {
+      "icon": "<i aria-hidden=\"true\" class=\"far fa-check-square\"></i>",
+      "titleTag": "h3",
+      "title": "Interior Design &amp; Finishes",
+      "description": "Choose from curated design packages or personalize every detail from cabinets to countertops to paint colors."
+     }
+    }
+   ],
+   "link": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get an ADU Quote"
+   },
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "html": "Free Estimate"
+     },
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-circle\"></i>",
+      "html": "In 30 seconds"
+     }
+    ]
+   }
+  },
+  "costCalculator": {
+   "calculator": {
+    "size": 0,
+    "presets": [
+     {
+      "label": "Studio",
+      "size": 350
+     },
+     {
+      "label": "1 Bed",
+      "size": 600
+     },
+     {
+      "label": "2 Bed",
+      "size": 750
+     },
+     {
+      "label": "3 Bed",
+      "size": 1200
+     }
+    ],
+    "counties": [
+     "Alameda",
+     "Amador",
+     "Butte",
+     "Calaveras",
+     "Colusa",
+     "Contra Costa",
+     "Jackson",
+     "El Dorado",
+     "Glenn",
+     "Marin",
+     "Napa",
+     "Nevada County",
+     "Placer",
+     "Sacramento",
+     "San Francisco",
+     "San Joaquin",
+     "San Mateo",
+     "Santa Clara",
+     "Solano",
+     "Sonoma",
+     "Stanislaus",
+     "Sutter",
+     "Yolo",
+     "Washoe",
+     "Carson City",
+     "Storey",
+     "Douglas",
+     "Lyon"
+    ],
+    "head": {
+     "eyebrow": "Cost Calculator",
+     "title": "Estimate your ADU cost in seconds.",
+     "text": "Pick a size and county. No email needed."
+    },
+    "county": "Alameda"
+   }
+  },
+  "ongoingJobs": {
+   "title": {
+    "tag": "h2",
+    "html": "100s of On-Going Jobs <br/> in Northern CA"
+   },
+   "text": "<p><em>💡 Real Jobs from Buildertrend</em></p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054556/Job-maps-scaled-e1750980677357-1024x816.png",
+     "alt": "",
+     "width": 1024,
+     "height": 816,
+     "className": "attachment-large size-large wp-image-25532",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054556/Job-maps-scaled-e1750980677357-1024x816.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054556/Job-maps-scaled-e1750980677357-300x239.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054556/Job-maps-scaled-e1750980677357-768x612.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054556/Job-maps-scaled-e1750980677357-1536x1224.png 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054556/Job-maps-scaled-e1750980677357.png 1356w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async"
+    }
+   }
+  },
+  "startProcessToday": {
+   "title": {
+    "tag": "h2",
+    "html": "Start your ADU <br/> Process Today"
+   },
+   "text": "<p>Start building a 2nd home in your backyard</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/f59380ad",
+      "html": "Perfect for Retirement"
+     },
+     {
+      "icon": "@icon/f59380ad",
+      "html": "Create Extra Space"
+     },
+     {
+      "icon": "@icon/f59380ad",
+      "html": "Earn Rental Income"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Request Free Estimate"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1.png",
+     "alt": "",
+     "width": 864,
+     "height": 1080,
+     "className": "attachment-full size-full wp-image-25534",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1.png 864w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-240x300.png 240w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-819x1024.png 819w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-768x960.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-1229x1536.png 1229w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054550/Ivan-Katrenyak-3-1-scaled-1-1638x2048.png 1638w",
+     "sizes": "(max-width: 864px) 100vw, 864px",
+     "decoding": "async"
+    }
+   }
+  },
+  "trustedFamiliesAcross": {
+   "title": {
+    "tag": "h2",
+    "html": "Trusted by Families Across California"
+   },
+   "text": "<p data-end=\"487\" data-start=\"416\">See why our clients refer their friends, neighbors, and family.</p>",
+   "reviews": {}
+  },
+  "modelEveryBackyard": {
+   "title": {
+    "tag": "h2",
+    "html": "A Model for Every Backyard"
+   },
+   "text": "<p data-end=\"543\" data-start=\"403\">Choose from modern, pre-designed ADUs built for comfort, rental income, or multigenerational living—ready to personalize.</p>",
+   "models": {
+    "count": "6",
+    "tabs": [
+     {
+      "bedroom": "",
+      "label": "All Products",
+      "active": true
+     },
+     {
+      "bedroom": "1",
+      "label": "01 Bedroom",
+      "active": false
+     },
+     {
+      "bedroom": "2",
+      "label": "02 Bedroom",
+      "active": false
+     },
+     {
+      "bedroom": "3",
+      "label": "03 Bedroom",
+      "active": false
+     },
+     {
+      "bedroom": "4",
+      "label": "Duplex",
+      "active": false
+     }
+    ]
+   }
+  },
+  "financeLittleMonth": {
+   "title": {
+    "tag": "h2",
+    "html": "Finance your ADU for as Little as $1500/month"
+   },
+   "text": "<p>Flexible options to make your dream ADU affordable</p>",
+   "link": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Get an ADU Quote"
+   },
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "html": "Free Estimate"
+     },
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-circle\"></i>",
+      "html": "In 30 seconds"
+     }
+    ]
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-1024x576.webp",
+     "alt": "",
+     "width": 1024,
+     "height": 576,
+     "className": "attachment-large size-large wp-image-25530",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074702/FINANCING-5.webp 1920w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async"
+    }
+   }
+  },
+  "endlessPossibilities": {
+   "title": {
+    "tag": "h2",
+    "html": "Endless Possibilities with an Imkat ADU"
+   },
+   "tabs": {
+    "number": "1147502776",
+    "titles": [
+     "Retirement",
+     "Rental",
+     "Office",
+     "Guest Home",
+     "Extra Space",
+     "Pool House"
+    ]
+   },
+   "items": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "IMKAT RETIREMENT"
+     },
+     "title2": {
+      "tag": "h2",
+      "html": "Keep Loved Ones Close — With Privacy"
+     },
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-570\" dir=\"auto\"> <div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"> <div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"> <div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"> <div class=\"relative flex-col gap-1 md:gap-3\"> <div class=\"flex max-w-full flex-col grow\"> <div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"b1fcc609-cff5-40a3-95e5-108668ff78fa\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"> <div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"> <div class=\"markdown prose dark:prose-invert w-full break-words dark\"> <p data-end=\"145\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\">Build an ADU to keep family close—perfect for aging parents or adult kids. It’s a private, affordable alternative to adu-retirement homes or rentals.</p></div></div></div></div></div></div></div></div></article>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "RENTAL INCOME"
+     },
+     "title2": {
+      "tag": "h2",
+      "html": "Turn Your Backyard Into a Cash-Flowing Asset"
+     },
+     "text": "<p>A backyard ADU can earn $2,000–$3,000/month and pay for itself fast—making it a smart way to turn unused space into income.</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "OFFICE"
+     },
+     "title2": {
+      "tag": "h2",
+      "html": "Create a Quiet, Focused Space That’s All Yours"
+     },
+     "text": "<p>Need space to focus? An ADU makes the perfect office, studio, or gym—private, quiet, and just steps from home.</p>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "GUEST HOME"
+     },
+     "title2": {
+      "tag": "h2",
+      "html": "Welcome Guests With Comfort and Privacy"
+     },
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-578\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"77f2d680-2076-4b66-84ec-0075bce30ba5\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"402\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"188\">An ADU is the perfect guest house—offering friends or family their own private space without crowding your main home. Whether it’s for holidays, long visits, or occasional stays, you’ll always be ready.</p></div></div></div></div></div></div></div></div></article>"
+    }
+   ],
+   "items2": [
+    {
+     "title": {
+      "tag": "h2",
+      "html": "EXTAR SPACE"
+     },
+     "title2": {
+      "tag": "h2",
+      "html": "Get the Space You Need—Without Moving"
+     },
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-580\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"363c090f-bb11-49e6-a464-b1132418ca4b\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"350\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"151\">Whether you need storage, a hobby room, or a quiet retreat, an ADU gives you the extra space your main home can’t. Build the breathing room your lifestyle deserves—right in your backyard.</p></div></div></div></div></div></div></div></div></article>"
+    },
+    {
+     "title": {
+      "tag": "h2",
+      "html": "POOL HOUSE"
+     },
+     "title2": {
+      "tag": "h2",
+      "html": "Upgrade Your Backyard With a Private Pool House"
+     },
+     "text": "<article class=\"text-token-text-primary w-full\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-582\" dir=\"auto\"><div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto flex max-w-(--thread-content-max-width) flex-1 text-base gap-4 md:gap-5 lg:gap-6 group/turn-messages focus-visible:outline-hidden\" tabindex=\"-1\"><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"relative flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col grow\"><div class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"8e6a1918-dba2-4e2f-a537-98531be5d64f\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose dark:prose-invert w-full break-words dark\"><p data-end=\"358\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"162\">Turn your ADU into a stylish poolside retreat—complete with a bathroom, lounge, or guest suite. Perfect for entertaining, rinsing off, or relaxing in comfort just steps from the water.</p></div></div></div></div></div></div></div></div></article>"
+    }
+   ],
+   "text": "<p>Top Rated ADU Builder in CA</p>",
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074657/rating-imkat-1024x180.webp",
+     "alt": "",
+     "width": 1024,
+     "height": 180,
+     "className": "attachment-large size-large wp-image-25542",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074657/rating-imkat-1024x180.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074657/rating-imkat-300x53.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074657/rating-imkat-768x135.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074657/rating-imkat-1536x270.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074657/rating-imkat.webp 1920w",
+     "sizes": "(max-width: 1024px) 100vw, 1024px",
+     "decoding": "async"
+    }
+   }
+  },
+  "seeWhatsPossible": {
+   "title": {
+    "tag": "h2",
+    "html": "See What’s Possible In Your Backyard"
+   },
+   "list": {
+    "inline": true,
+    "items": [
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-check-circle\"></i>",
+      "html": "Free ADU Consultation"
+     },
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-check-circle\"></i>",
+      "html": "Transparent Pricing &amp; Timeline"
+     },
+     {
+      "icon": "<i aria-hidden=\"true\" class=\"fas fa-check-circle\"></i>",
+      "html": "Full Design-to-Build Service"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "label": "Get My Free Quote"
+   }
+  },
+  "frequentlyAskedQuestions": {
+   "eyebrow": "<p>FAQ</p>",
+   "title": {
+    "tag": "h2",
+    "html": "Frequently Asked Questions About ADUs"
+   },
+   "text": "<div class=\"elementor-element elementor-element-47dea466 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"47dea466\" data-settings='{\"ekit_we_effect_on\":\"none\"}' data-widget_type=\"text-editor.default\"><div class=\"elementor-widget-container\"><p><span style=\"color: #000000;\">Everything You Need to Know About Building an ADU: Costs, Permits, Benefits, and More</span></p></div></div>",
+   "questions": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "1970",
+      "open": false,
+      "question": "What are the benefits of building an ADU?",
+      "container": "10f6033",
+      "widget": "d504c90",
+      "answer": "<p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul>"
+     },
+     {
+      "item": "1971",
+      "open": false,
+      "question": "Do ADUs require separate utility connections?",
+      "container": "121a1e9",
+      "widget": "e874ec6",
+      "answer": "<p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p>"
+     },
+     {
+      "item": "1972",
+      "open": false,
+      "question": "How much does it cost to build an ADU in California?",
+      "container": "3d60b79",
+      "widget": "f95dc9b",
+      "answer": "<p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p>"
+     },
+     {
+      "item": "1973",
+      "open": false,
+      "question": "What permits are required for an ADU in California?",
+      "container": "1316a96",
+      "widget": "d2af599",
+      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div>"
+     },
+     {
+      "item": "1974",
+      "open": false,
+      "question": "How long does ADU construction take?",
+      "container": "2b2b96f",
+      "widget": "e6b09f1",
+      "answer": "<div class=\"flex max-w-full flex-col flex-grow\"><div class=\"min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words text-start [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"1f199a2f-a417-4661-aa9b-a4811d3fdfd5\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose w-full break-words dark:prose-invert dark\"><p>The entire ADU process typically takes 6 to 12 months, with construction lasting around 3-4 months.</p><ul><li>Permitting &amp; Design: 3-6 months</li><li>Construction: 3-4 months</li></ul><p>Our team will help navigate permits and ensure a smooth, efficient build</p></div></div></div></div>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   },
+   "questions2": {
+    "label": "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys",
+    "items": [
+     {
+      "item": "1100",
+      "open": false,
+      "question": "Can I rent out my ADU?",
+      "container": "292bc7a",
+      "widget": "bd1abe2",
+      "answer": "<p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p>"
+     },
+     {
+      "item": "1101",
+      "open": false,
+      "question": "What are California’s size limits for ADUs?",
+      "container": "8bbef07",
+      "widget": "800da89",
+      "answer": "<ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p>"
+     },
+     {
+      "item": "1102",
+      "open": false,
+      "question": "Can I sell an ADU separately from my home?",
+      "container": "266db19",
+      "widget": "dd64c8f",
+      "answer": "<p>Generally, <strong>no</strong>—ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
+     },
+     {
+      "item": "1103",
+      "open": false,
+      "question": "How do ADUs impact property taxes?",
+      "container": "54d48b3",
+      "widget": "b095e46",
+      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p></div></div></div>"
+     },
+     {
+      "item": "1104",
+      "open": false,
+      "question": "Do you provide financing?",
+      "container": "50fdf9d",
+      "widget": "048f9a3",
+      "answer": "<div class=\"flex max-w-full flex-col flex-grow\"><div class=\"min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words text-start [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"1f199a2f-a417-4661-aa9b-a4811d3fdfd5\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose w-full break-words dark:prose-invert dark\"><div class=\"flex-shrink-0 flex flex-col relative items-end\"><div><div class=\"pt-0\"><div class=\"gizmo-bot-avatar flex h-8 w-8 items-center justify-center overflow-hidden rounded-full\"> </div></div></div></div><div class=\"group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn\"><div class=\"flex-col gap-1 md:gap-3\"><div class=\"flex max-w-full flex-col flex-grow\"><div class=\"min-h-8 text-message flex w-full flex-col items-end gap-2 whitespace-normal break-words text-start [.text-message+&amp;]:mt-5\" data-message-author-role=\"assistant\" data-message-id=\"64073674-33ff-4946-9c72-00ca0a38fdea\" data-message-model-slug=\"gpt-4o\" dir=\"auto\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[3px]\"><div class=\"markdown prose w-full break-words dark:prose-invert dark\"><p>Yes! We partner with <a href=\"https://www.renofi.com/\" rel=\"noopener\" target=\"_blank\"><strong>RenoFi</strong></a> to offer financing options for your ADU project.</p><p><a href=\"/financing-2/\">Learn More Here</a></p></div></div></div></div></div></div></div></div></div></div>"
+     }
+    ],
+    "icons": {
+     "opened": "@icon/843a8f59",
+     "closed": "@icon/843a8f59"
+    }
+   }
+  }
+ }
+}

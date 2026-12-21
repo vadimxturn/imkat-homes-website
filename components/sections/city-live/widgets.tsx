@@ -2,7 +2,7 @@
 // classes, ids and settings exactly as on https://imkatconstruction.com, so its page styles apply unchanged.
 // Each widget draws its inside from the page's data (lib/render/cityWidgets.ts) and gets the fixes every page body
 // gets (links, photo sizes, lazy photos, the site's Google rating, the Nevada copy): CityPageContext.polish.
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import * as draw from '@/lib/render/cityWidgets';
 import { formHtml } from '@/lib/render/form';
 import type {
@@ -36,19 +36,24 @@ interface BoxProps {
   /** The container's id attribute, which links on the page point to (#events) */
   anchor?: string;
   to?: LinkTo;
+  /** A class Elementor puts before its own ones (the open tab's "e-active") */
+  lead?: string;
+  /** Attributes a container has as part of something bigger (a tab of tabs) */
+  more?: Record<string, string | CSSProperties>;
   children?: ReactNode;
 }
 
 /** An Elementor container; a "boxed" one holds its content in an inner box; with `to` it is a link */
-export function Box({ id, cls, settings, anchor, to, children }: BoxProps) {
+export function Box({ id, cls, settings, anchor, to, lead, more, children }: BoxProps) {
   const boxed = cls.split(' ').includes('e-con-boxed');
   const attrs = {
-    className: `elementor-element elementor-element-${id} ${cls}`,
+    className: `${lead ? `${lead} ` : ''}elementor-element elementor-element-${id} ${cls}`,
     'data-e-type': 'container',
     'data-element_type': 'container',
     'data-id': id,
     'data-settings': settings,
     id: anchor,
+    ...more,
   };
   const inside = boxed ? <div className="e-con-inner">{children}</div> : children;
   return to ? (
@@ -67,15 +72,18 @@ export interface WidgetProps<D> {
   /** Elementor's widget type, when not the usual one of the component */
   wt?: string;
   settings?: string;
+  /** The widget's id attribute, which links on the page point to (#adu-cost) */
+  anchor?: string;
   /** How many of the widget's photos load at once (the first four of the page do) */
   eager?: number;
   d: D;
   c: CityPageContext;
 }
 
-export function widget(type: string, inner: string, { id, cls, wt, settings, eager = 0, c }: WidgetProps<unknown>) {
+export function widget(type: string, inner: string, { id, cls, wt, settings, anchor, eager = 0, c }: WidgetProps<unknown>) {
   return (
     <div
+      id={anchor}
       className={c.classOf(id) ?? `elementor-element elementor-element-${id} ${cls}`}
       data-e-type="widget"
       data-element_type="widget"

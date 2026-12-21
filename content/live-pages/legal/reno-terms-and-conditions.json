@@ -12,6 +12,9 @@
   "liveReviews",
   "buildBanner"
  ],
+ "classes": {
+  "fda14ae": "elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit elementor-widget elementor-widget-button"
+ },
  "ids": {
   "ac808d6": "3d42669",
   "3289684": "146c9a4",

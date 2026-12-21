@@ -55,7 +55,7 @@ export default function LegalText({ s, c }: SectionProps<LegalTextData>) {
           {s.title5 && (
             <Box id="9e5f794" c={c}>
               <Heading id="5757f64" d={s.title5} c={c} />
-              {s.text5 && <Text id="59874a9" d={s.text5} c={c} />}
+              {s.text5 !== undefined && <Text id="59874a9" d={s.text5} c={c} />}
             </Box>
           )}
           <Box id="fc6cec3" anchor="security" c={c}>

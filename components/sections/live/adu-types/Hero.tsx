@@ -10,10 +10,10 @@ export default function Hero({ s, c }: SectionProps<HeroData>) {
         <Box id="c9ff161" c={c}>
           <Text id="c946b2e" cls="elementor-hidden-mobile" d={s.eyebrow} c={c} />
           {s.title && <Heading id="2f494df" d={s.title} c={c} />}
-          {s.text && <Text id="c8d0622" cls="elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet" d={s.text} c={c} />}
+          {s.text !== undefined && <Text id="c8d0622" cls="elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet" d={s.text} c={c} />}
           {s.title2 && <Heading id="b2065a9" d={s.title2} c={c} />}
-          {s.text2 && <Text id="e699bbb" cls="elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet" d={s.text2} c={c} />}
-          {s.text3 && <Text id="9120b30" d={s.text3} c={c} />}
+          {s.text2 !== undefined && <Text id="e699bbb" cls="elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet" d={s.text2} c={c} />}
+          {s.text3 !== undefined && <Text id="9120b30" d={s.text3} c={c} />}
           <Text id="3a5016d" d={s.text4} c={c} />
           <IconList id="e1ffbe9" cls="elementor-hidden-mobile elementor-icon-list--layout-traditional elementor-list-item-link-full_width" d={s.list} c={c} />
           <Button id="7355937" cls="elementor-align-left elementor-mobile-align-justify" d={s.button} c={c} />

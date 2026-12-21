@@ -25,11 +25,19 @@
    "text": "<div><div>Design and permitting come first, followed by framing, insulation and the structural work needed to bring the space up to habitable standards. Drywall, flooring and electrical add up next. HVAC is required to keep the space comfortable year-round, and most older Bay Area garages need new windows and doors to meet egress and energy requirements.</div></div>"
   },
   "twoWays": {
-   "card": {
-    "description": "A legal ADU conversion costs more because it needs a kitchen, a bathroom, a separate entrance and its own utility connections. In the Bay Area this typically runs $110,000 to $250,000, depending on plumbing complexity, electrical capacity and finish level. This is the route if you plan to rent the unit or house family long-term — and at Bay Area rents, it is the one that produces income."
-   },
-   "card2": {
-    "description": "Converting the garage into a bedroom, office or family room skips the kitchen and most of the plumbing. In the Bay Area this usually falls between $25,000 and $100,000 depending on garage size. It is faster and considerably cheaper for homeowners who just need the square footage — but the space stays part of your house and cannot be rented as an independent unit."
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "A legal ADU conversion costs more because it needs a kitchen, a bathroom, a separate entrance and its own utility connections. In the Bay Area this typically runs $110,000 to $250,000, depending on plumbing complexity, electrical capacity and finish level. This is the route if you plan to rent the unit or house family long-term — and at Bay Area rents, it is the one that produces income."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Converting the garage into a bedroom, office or family room skips the kitchen and most of the plumbing. In the Bay Area this usually falls between $25,000 and $100,000 depending on garage size. It is faster and considerably cheaper for homeowners who just need the square footage — but the space stays part of your house and cannot be rented as an independent unit."
+      }
+     }
+    }
    }
   },
   "costFactors": {

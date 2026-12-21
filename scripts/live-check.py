@@ -13,7 +13,8 @@ qa/live-sections-known.json lists the pages that differ from live today (the red
 by the F tasks in HANDOFF.md). `compare` fails if a page outside that list differs, or a listed page differs more.
 Not compared: the pages in content/client-design.json (the client's own designs, CLAUDE.md).
 Ignored: the live mega menu, the footer, project/model card names (their order comes from the CMS), "200"/"250",
-the Google rating 4.8/4.9 (one rating site-wide from content/reviews.json, lib/seo.js oneRating; live mixes both).
+the Google rating 4.8/4.9 (one rating site-wide from content/reviews.json, lib/seo.js oneRating; live mixes both),
+a live h2 that our page has as its h1 (same text and look; the h1 is kept for SEO, qa/seo-baseline.json).
 """
 import concurrent.futures as cf, html, json, re, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -50,6 +51,10 @@ def headings(page):
         if x and x not in FOOTER and x not in out:
             out.append(x)
     return out
+
+
+def h1s(page):
+    return [norm(x) for x in re.findall(r'<h1[^>]*>(.*?)</h1>', page, flags=re.S)]
 
 
 def key(x):  # spacing, case and punctuation are not a design change; nor is the Google rating (4.8/4.9)
@@ -94,6 +99,7 @@ def diff(base):
         _, body = fetch(base.rstrip('/') + urllib.parse.quote(p, safe='/%'))
         ours = [x for x in headings(body) if x not in ign]
         lk, ok = {key(x) for x in live}, {key(x) for x in ours}
+        ok |= {key(x) for x in h1s(body)}  # the same heading made the page's h1 (SEO, qa/seo-baseline.json) is no change
         gone = [x for x in live if key(x) not in ok and not card(x)]
         new = [x for x in ours if key(x) not in lk and not card(x)]
         return p, {'removed': gone, 'added': new}

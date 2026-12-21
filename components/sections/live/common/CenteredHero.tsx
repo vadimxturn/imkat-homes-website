@@ -11,7 +11,7 @@ export default function CenteredHero({ s, c }: SectionProps<CenteredHeroData>) {
           <Text id="30ed0ea3" cls="elementor-widget__width-auto" d={s.eyebrow} c={c} />
           <Heading id="68c27822" d={s.title} c={c} />
           <Text id="104ac44" cls="elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile" d={s.text} c={c} />
-          {s.text2 && <Text id="73c0d5f3" cls="elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile" d={s.text2} c={c} />}
+          {s.text2 !== undefined && <Text id="73c0d5f3" cls="elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile" d={s.text2} c={c} />}
           <IconList id="68ef8a01" cls="elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width" d={s.list} c={c} />
           <Button id="712f4dbc" cls="elementor-align-center elementor-mobile-align-justify elementor-widget__width-auto" d={s.button} c={c} />
           <Box id="3be8c51a" c={c}>

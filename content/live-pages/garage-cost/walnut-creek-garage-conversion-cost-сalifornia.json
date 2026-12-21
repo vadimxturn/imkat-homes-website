@@ -28,11 +28,19 @@
    "title": {
     "html": "Two Ways to Convert Your Walnut Creek Garage"
    },
-   "card": {
-    "description": "A legal ADU conversion requires a significantly higher investment because it needs a full kitchen, a dedicated bathroom, a separate entrance, and independent utility connections. In the East Bay, converting a garage into an ADU typically costs between $100,000 and $180,000, depending on plumbing complexity and finish quality. This route is the smartest choice if you plan to generate rental income or house aging parents long-term."
-   },
-   "card2": {
-    "description": "Converting your garage into a detached bedroom, home office, or family room skips the kitchen and major plumbing work entirely. The cost to convert a garage into general living space in Walnut Creek usually falls between $30,000 and $85,000. It is a faster, more affordable project for growing families who simply need extra square footage without the full ADU requirements."
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "A legal ADU conversion requires a significantly higher investment because it needs a full kitchen, a dedicated bathroom, a separate entrance, and independent utility connections. In the East Bay, converting a garage into an ADU typically costs between $100,000 and $180,000, depending on plumbing complexity and finish quality. This route is the smartest choice if you plan to generate rental income or house aging parents long-term."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Converting your garage into a detached bedroom, home office, or family room skips the kitchen and major plumbing work entirely. The cost to convert a garage into general living space in Walnut Creek usually falls between $30,000 and $85,000. It is a faster, more affordable project for growing families who simply need extra square footage without the full ADU requirements."
+      }
+     }
+    }
    }
   },
   "costFactors": {

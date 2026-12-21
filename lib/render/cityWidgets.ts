@@ -10,6 +10,8 @@ import type {
   ButtonData,
   CalculatorData,
   CardIcons,
+  CityCard,
+  Html,
   CityDirectoryData,
   CityProjectsData,
   CounterData,
@@ -126,7 +128,10 @@ export function iconBox(d: IconBoxData): string {
   return `<div class="elementor-icon-box-wrapper">${icon}<div class="elementor-icon-box-content">${title}${text}</div></div>`;
 }
 
-export const icon = (d: IconData): string => `<div class="elementor-icon-wrapper"><div class="elementor-icon">${d.svg}</div></div>`;
+export const icon = (d: IconData): string => {
+  const tag = d.to ? 'a' : 'div';
+  return `<div class="elementor-icon-wrapper"><${tag} class="elementor-icon"${d.to ? linkAttrs(d.to) : ''}>${d.svg}</${tag}></div>`;
+};
 
 export const shortcode = (html: string) => `<div class="elementor-shortcode">${html}</div>`;
 
@@ -223,18 +228,20 @@ export const calculator = (d: CalculatorData): string =>
     }),
   );
 
+/** A city card of a list: `cls` its classes, `extra` the one of the cards a "Show more" button shows */
+export function cityCard(c: CityCard, arrow: Html, cls: string, extra: string): string {
+  return (
+    `<div class="${cls}${c.extra ? ` ${extra}` : ''}"${attrs([['data-city', c.city]])}>${c.photo ? `<div class="model-city-image">${photo(c.photo)}</div>` : ''}` +
+    `<div class="model-city-meta"><div class="model-city-title-wrapper"><h3 class="model-city-title">${esc(c.title)}</h3>` +
+    `<div class="model-city-link-wrapper"><a${attrs([['aria-label', c.label]])} href="${esc(c.href)}">${c.arrow ?? arrow}</a></div></div>` +
+    (c.description === undefined ? '' : `<div class="model-city-description">${c.description}</div>`) +
+    '</div></div>'
+  );
+}
+
 export function cityDirectory(d: CityDirectoryData): string {
   const i = d.icons;
-  const cards = d.cards
-    .map(
-      (c) =>
-        `<div class="model-city-item adu-cities-dir__card${c.extra ? ' is-extra' : ''}" data-city="${esc(c.city)}">${c.photo ? `<div class="model-city-image">${photo(c.photo)}</div>` : ''}` +
-        `<div class="model-city-meta"><div class="model-city-title-wrapper"><h3 class="model-city-title">${esc(c.title)}</h3>` +
-        `<div class="model-city-link-wrapper"><a aria-label="${esc(c.label)}" href="${esc(c.href)}">${i.arrow}</a></div></div>` +
-        (c.description === undefined ? '' : `<div class="model-city-description">${c.description}</div>`) +
-        '</div></div>',
-    )
-    .join('');
+  const cards = d.cards.map((c) => cityCard(c, i.arrow, 'model-city-item adu-cities-dir__card', 'is-extra')).join('');
   const m = d.more;
   return shortcode(
     `<div class="adu-cities-dir adu-cities-dir--cards"><div class="adu-cities-dir__searchwrap"><label class="adu-cities-dir__search">${i.search}` +

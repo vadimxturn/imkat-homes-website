@@ -28,7 +28,3 @@ export interface ExploreModelsData {
   text: Html;
   plans: FloorPlansData;
 }
-
-export interface JourneyScrollData {
-  html: Html;
-}

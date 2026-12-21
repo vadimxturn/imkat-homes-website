@@ -38,26 +38,33 @@ export default function FaqSection({ head, items, answer, t, href, polish }: Pro
             </a>
           </div>
         </div>
-        <div className="imk-faq__list">
-          {items.map((item, i) => (
-            <details className="imk-faq__item" name="imk-faq-0" open={i === 0} key={item.question}>
-              <summary>
-                <span>{item.question}</span>
-                <i aria-hidden="true" className="imk-faq__icon" />
-              </summary>
-              {answer === 'html' ? (
-                <div className="imk-faq__a" dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
-              ) : (
-                <div className="imk-faq__a">
-                  <div className="elementor-widget-text-editor">
-                    <p dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
-                  </div>
-                </div>
-              )}
-            </details>
-          ))}
-        </div>
+        <FaqList items={items} answer={answer} polish={polish} />
       </div>
     </section>
+  );
+}
+
+/** The questions alone, the first one open; also inside an Elementor accordion on the office questions pages */
+export function FaqList({ items, answer, polish }: Pick<Props, 'items' | 'answer' | 'polish'>) {
+  return (
+    <div className="imk-faq__list">
+      {items.map((item, i) => (
+        <details className="imk-faq__item" name="imk-faq-0" open={i === 0} key={item.question}>
+          <summary>
+            <span>{item.question}</span>
+            <i aria-hidden="true" className="imk-faq__icon" />
+          </summary>
+          {answer === 'html' ? (
+            <div className="imk-faq__a" dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
+          ) : (
+            <div className="imk-faq__a">
+              <div className="elementor-widget-text-editor">
+                <p dangerouslySetInnerHTML={{ __html: polish(item.answerHtml) }} />
+              </div>
+            </div>
+          )}
+        </details>
+      ))}
+    </div>
   );
 }

@@ -1,0 +1,340 @@
+{
+ "path": "/reno/what-is-a-casita/",
+ "root": {
+  "id": "2068",
+  "postType": "elementor_library",
+  "type": "single-post",
+  "cls": "elementor elementor-2068 elementor-location-single post-24738 post type-post status-publish format-standard has-post-thumbnail hentry category-guide"
+ },
+ "order": [
+  "postHeader",
+  "postArticle",
+  "moreArticlesGuide",
+  "liveReviews",
+  "buildBanner",
+  "liveFaq"
+ ],
+ "ids": {
+  "ac808d6": "03f0ac8",
+  "3289684": "64ae0f3",
+  "f7a6ccd": "32eecaa",
+  "b34f8ee": "8e46b9a",
+  "75b2a66": "5ddd1d1",
+  "8870ea9": "ec29607",
+  "658d873": "83b1a66",
+  "48d5ed4": "7583563",
+  "852ab35": "acb4d0b",
+  "dc9a262": "e780407",
+  "e6ce0b7": "54aa963",
+  "5b6a0ec": "fa38649",
+  "d45848d": "500197f",
+  "fda14ae": "a7e3541"
+ },
+ "sections": {
+  "postHeader": {
+   "note": {
+    "text": "Guide",
+    "className": "post-badge category",
+    "tag": "span"
+   },
+   "info": {
+    "items": [
+     {
+      "id": "cd562bf",
+      "itemprop": "datePublished",
+      "type": "date",
+      "icon": "@icon/c880d49c",
+      "html": "<time>October 21, 2026</time>"
+     }
+    ]
+   },
+   "title": {
+    "tag": "h1",
+    "html": "What Is a Casita? Everything You Need to Know About Backyard Home"
+   },
+   "photo": {
+    "photo": {
+     "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074742/image-24-1.webp",
+     "alt": "",
+     "width": 1920,
+     "height": 1080,
+     "className": "attachment-full size-full wp-image-25375",
+     "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074742/image-24-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074742/image-24-1-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074742/image-24-1-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074742/image-24-1-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074742/image-24-1-1536x864.webp 1536w",
+     "sizes": "(max-width: 1920px) 100vw, 1920px"
+    }
+   }
+  },
+  "postArticle": {
+   "article": {
+    "nav": [
+     {
+      "anchor": "section-0",
+      "label": "What Is a Casita? Everything You Need to Know About This Backyard Living Trend"
+     },
+     {
+      "anchor": "section-1",
+      "label": "What Is a Casita?"
+     },
+     {
+      "anchor": "section-2",
+      "label": "Casita vs ADU: Are They the Same?"
+     },
+     {
+      "anchor": "section-3",
+      "label": "Why Homeowners Are Building Casitas"
+     },
+     {
+      "anchor": "section-4",
+      "label": "How Big Is a Casita?"
+     },
+     {
+      "anchor": "section-5",
+      "label": "How Much Does a Casita Cost?"
+     },
+     {
+      "anchor": "section-6",
+      "label": "Can I Build a Casita on My Property?"
+     },
+     {
+      "anchor": "section-7",
+      "label": "Ready to Build a Casita?"
+     }
+    ],
+    "bodyHtml": "<section class=\"adu-blog-section\" id=\"section-0\"> <h2 class=\"blog-section-title\">What Is a Casita? Everything You Need to Know About This Backyard Living Trend</h2> <div class=\"section-text\"> <p>With housing prices rising and families needing more flexible living space, one term keeps popping up in real estate and home design: casita. But what exactly is a casita, and why is it gaining popularity across the U.S.?</p> <p> </p> <p>In this article, we’ll break it down in simple terms. Whether you’re a homeowner, investor, or just curious, here’s everything you need to know about casitas.</p> </div> </section> <section class=\"adu-blog-section\" id=\"section-1\"> <h2 class=\"blog-section-title\">What Is a Casita?</h2> <div class=\"section-text\"> <p>The word casita comes from Spanish and literally means “little house.” In homebuilding and architecture, a casita refers to a small, detached structure located on the same lot as a main home.</p> <p> </p> <p>It’s basically a backyard guest house, but with more style and function.</p> <p> </p> <p>Most casitas include:</p> <p> </p> <ul> <li>A bedroom or studio-style living space</li> <li>A bathroom</li> <li>A kitchenette or full kitchen</li> <li>Separate entrance</li> <li>Heating, cooling, and plumbing</li> </ul> <p> </p> <p>Some casitas are built from the ground up, while others are prefab units or converted garages.</p> <p> </p> <p><img alt=\"\" class=\"alignnone wp-image-25377 size-full\" height=\"683\" src=\"https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074741/image-25-1.webp\" width=\"1024\"/></p> </div> </section> <section class=\"adu-blog-section\" id=\"section-2\"> <h2 class=\"blog-section-title\">Casita vs ADU: Are They the Same?</h2> <div class=\"section-text\"> <p>Short answer: <em>Sometimes.</em></p> <p> </p> <p>A casita is often considered a type of ADU (Accessory Dwelling Unit), but not all ADUs are called casitas.</p> <table style=\"width: 100%;border-collapse: collapse;margin: 30px 0;font-family: inherit\"> <thead> <tr> <th style=\"border: 1px solid #e5e5e5;padding: 15px;background: #f7f7f7;text-align: left\">Casitas</th> <th style=\"border: 1px solid #e5e5e5;padding: 15px;background: #f7f7f7;text-align: left\">ADUs</th> </tr> </thead> <tbody> <tr> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Spanish term meaning “little house”</td> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Official zoning/legal term used by cities</td> </tr> <tr> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Typically detached</td> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Can be attached, above garage, or basement</td> </tr> <tr> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Often for guests or family</td> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Can be rented or used for passive income</td> </tr> <tr> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Stylish, livable design</td> <td style=\"border: 1px solid #e5e5e5;padding: 15px\">Must meet building code and city approval</td> </tr> </tbody> </table> <p> </p> <p>So, while a casita <em data-end=\"1921\" data-start=\"1916\">can</em> be an ADU, the term “casita” usually refers to a more livable, personal space, often with a cozy or luxurious touch.</p> </div> </section> <section class=\"adu-blog-section\" id=\"section-3\"> <h2 class=\"blog-section-title\">Why Homeowners Are Building Casitas</h2> <div class=\"section-text\"> <p>Casitas offer more than just extra space. Here are some of the top reasons people build them:</p> <p> </p> <p><strong>1. Guest House</strong><br/> Perfect for visiting family and friends who want privacy and comfort.</p> <p> </p> <p><strong>2. Rental Income</strong><br/> Turn your backyard into a passive income stream by renting it out short- or long-term.</p> <p> </p> <p><strong>3. Multi-Generational Living</strong><br/> Ideal for aging parents or adult children who need independence but want to stay close.</p> <p> </p> <p><strong>4. Home Office or Studio</strong><br/> Create a peaceful, separate space to work, create, or unwind.</p> <p> </p> <p><strong>5. Retirement Planning</strong><br/> Live in your casita and rent out your main home for income.</p> <p> </p> </div> </section> <section class=\"adu-blog-section\" id=\"section-4\"> <h2 class=\"blog-section-title\">How Big Is a Casita?</h2> <div class=\"section-text\"> <p>Most casitas range from 300 to 1,200 square feet. The size depends on:</p> <p> </p> <ul> <li>Your lot size</li> <li>Local zoning rules</li> <li>Your intended use (guest space vs rental unit)</li> </ul> <p> </p> <p>Even a small 400-square-foot casita can feel spacious with smart design and an open floor plan.</p> </div> </section> <section class=\"adu-blog-section\" id=\"section-5\"> <h2 class=\"blog-section-title\">How Much Does a Casita Cost?</h2> <div class=\"section-text\"> <p>Prices vary widely depending on location, size, and design.</p> <table style=\"width:100%;border-collapse:collapse;margin:30px 0;font-family:inherit\"> <thead> <tr> <th style=\"border:1px solid #e5e5e5;padding:15px;background:#f7f7f7;text-align:left\"> Type </th> <th style=\"border:1px solid #e5e5e5;padding:15px;background:#f7f7f7;text-align:left\"> Cost </th> </tr> </thead> <tbody> <tr> <td style=\"border:1px solid #e5e5e5;padding:15px\"> Garage Conversion </td> <td style=\"border:1px solid #e5e5e5;padding:15px\"> $60,000 to $100,000 </td> </tr> <tr> <td style=\"border:1px solid #e5e5e5;padding:15px\"> Prefab Casita </td> <td style=\"border:1px solid #e5e5e5;padding:15px\"> $80,000 to $150,000 </td> </tr> <tr> <td style=\"border:1px solid #e5e5e5;padding:15px\"> Custom-Built Casita </td> <td style=\"border:1px solid #e5e5e5;padding:15px\"> $150,000 to $300,000+ </td> </tr> <tr> <td style=\"border:1px solid #e5e5e5;padding:15px\"> Stylish, livable design </td> <td style=\"border:1px solid #e5e5e5;padding:15px\"> $150,000 to $300,000+ </td> </tr> </tbody> </table> <div class=\"adu_max_container\"> <div class=\"adu_new_turkey_wrap\"> <!-- Left Column: Controls --> <div class=\"adu_calc_left_col\"> <div class=\"adu_new_turkey_title\"> <div class=\"adun_ter_subhead\">Cost Calculator</div><h2>Estimate Your ADU Cost in Minutes</h2> <p>Pick a size and your county. See your estimated total and monthly payment instantly, no email required.</p> </div> <div class=\"adu_size_section\"> <div class=\"adu_size_header\"> <div class=\"adu_new_controllers_title\">Choose ADU Size</div> <div class=\"buttons\"> <button aria-label=\"Decrease ADU size\" class=\"adu_step_btn adu_btn_less\" id=\"less\" type=\"button\"> <svg fill=\"none\" height=\"16\" viewbox=\"0 0 24 24\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M5 12H19\" stroke=\"#8C7355\" stroke-linecap=\"round\" stroke-width=\"2\"></path> </svg> </button> <div class=\"calculate_input_show\" id=\"calculate_input\"> <span class=\"adu_size_val_text\" id=\"adu_size_val\">600</span> <span class=\"adu_sf_unit\">SF</span> </div> <button aria-label=\"Increase ADU size\" class=\"adu_step_btn adu_btn_more\" id=\"more\" type=\"button\"> <svg fill=\"none\" height=\"16\" viewbox=\"0 0 24 24\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M12 5V19M5 12H19\" stroke=\"#8C7355\" stroke-linecap=\"round\" stroke-width=\"2\"></path> </svg> </button> </div> </div> <div class=\"adu_slider_container\"> <div class=\"adu_custom_slider\" id=\"adu_custom_slider\"> <div class=\"adu_slider_track\"> <div class=\"adu_slider_fill\" id=\"adu_slider_fill\"></div> </div> <div class=\"adu_slider_thumb\" id=\"adu_slider_thumb\"></div> </div> <div class=\"adu_slider_labels\"> <span>300 SF</span> <span>1,200 SF</span> </div> </div> <div class=\"adu_preset_pills\"> <div class=\"adu_pill\" data-size=\"350\" role=\"button\" tabindex=\"0\"> <span class=\"adu_pill_title\">Studio</span> <span class=\"adu_pill_sub\">350 SF</span> </div> <div class=\"adu_pill active\" data-size=\"600\" role=\"button\" tabindex=\"0\"> <span class=\"adu_pill_title\">1 Bed</span> <span class=\"adu_pill_sub\">600 SF</span> </div> <div class=\"adu_pill\" data-size=\"750\" role=\"button\" tabindex=\"0\"> <span class=\"adu_pill_title\">2 Bed</span> <span class=\"adu_pill_sub\">750 SF</span> </div> <div class=\"adu_pill\" data-size=\"1200\" role=\"button\" tabindex=\"0\"> <span class=\"adu_pill_title\">3 Bed</span> <span class=\"adu_pill_sub\">1,200 SF</span> </div> </div> </div> <div class=\"adu_divider\"></div> <div class=\"adu_county_wrapper\"> <div class=\"adu_new_cutom-field__title\">County</div> <div class=\"adu_new_cutom-field__check\" id=\"adu-country-select\"> <svg fill=\"none\" height=\"18\" viewbox=\"0 0 24 24\" width=\"18\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M6 9L12 15L18 9\" stroke=\"#8C7355\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path> </svg> <select aria-label=\"Select county\" class=\"calculate_input_show adu_county_check\" name=\"county\"> <option value=\"0\">Select County</option> <option value=\"30\">Alameda</option> <option value=\"5\">Amador</option> <option value=\"10\">Butte</option> <option value=\"7\">Calaveras</option> <option value=\"5\">Colusa</option> <option value=\"18\">Contra Costa</option> <option value=\"5\">Jackson</option> <option value=\"0\">El Dorado</option> <option value=\"10\">Glenn</option> <option value=\"80\">Marin</option> <option value=\"25\">Napa</option> <option value=\"15\">Nevada County</option> <option value=\"12\">Placer</option> <option value=\"0\">Sacramento</option> <option value=\"150\">San Francisco</option> <option value=\"5\">San Joaquin</option> <option value=\"65\">San Mateo</option> <option value=\"45\">Santa Clara</option> <option value=\"10\">Solano</option> <option value=\"45\">Sonoma</option> <option value=\"15\">Stanislaus</option> <option value=\"0\">Sutter</option> <option value=\"0\">Yolo</option> <option value=\"-8\">Washoe</option> <option value=\"-8\">Carson City</option> <option value=\"-8\">Storey</option> <option value=\"-8\">Douglas</option> <option value=\"-8\">Lyon</option> </select> </div> <p class=\"adu_county_helper\">Labor and material rates vary by county. This adjusts your estimate.</p> </div> </div> <div class=\"adu_calc_right_col\"> <div class=\"adu_summary_top\"> <div class=\"adu_est_total_label\">Estimated Total</div> <div class=\"adu_new_total-price\"> $<span class=\"adu_total_price_text\" id=\"total-price\">179,361</span> </div> <div class=\"adu_typical_range\"> Typical range $<span class=\"adu_range_low_text\" id=\"range-low\">165,012</span> to $<span class=\"adu_range_high_text\" id=\"range-high\">193,710</span> </div> <div class=\"adu_monthly_card\"> <div class=\"adu_monthly_title\">Monthly</div> <div class=\"adu_monthly_sub\">Estimated · your rate depends on credit and lender</div> <div class=\"adu_monthly_price_wrap\"> $<span class=\"adu_monthly_price_text\" id=\"monthly-price\">1,256</span><span class=\"adu_mo_suffix\">/mo</span> </div> </div> <div class=\"adu_included_box\"> <div class=\"adu_included_title\">Included in your estimate</div> <ul class=\"adu_included_list\"> <li> <svg fill=\"none\" height=\"16\" viewbox=\"0 0 24 24\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M20 6L9 17L4 12\" stroke=\"#9B7E56\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path> </svg> Design &amp; engineering </li> <li> <svg fill=\"none\" height=\"16\" viewbox=\"0 0 24 24\" width=\"16\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M20 6L9 17L4 12\" stroke=\"#9B7E56\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path> </svg> Construction &amp; finishes </li> </ul> <p class=\"adu_included_note\">Permits and utility connections are quoted separately, as they vary by property.</p> </div> </div> <div class=\"adu_new_cost_calc__bottom\"> <button class=\"btn adu_cta_btn\" id=\"check__address__button\" type=\"button\"> Get Your Free ADU Estimate <svg fill=\"none\" height=\"18\" viewbox=\"0 0 24 24\" width=\"18\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M5 12H19M19 12L13 6M19 12L13 18\" stroke=\"#0F0F0F\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path> </svg> </button> <div class=\"adu_cta_subtext\">Free consultation · No obligation</div> </div> </div> </div> </div> </div> </section> <section class=\"adu-blog-section\" id=\"section-6\"> <h2 class=\"blog-section-title\">Can I Build a Casita on My Property?</h2> <div class=\"section-text\"> <p>If you want:</p> <p> </p> <ul> <li>More living space</li> <li>Extra income</li> <li>A better work-from-home setup</li> <li>A way to support aging family</li> </ul> <p> </p> <p>…then building a casita might be one of the smartest investments you can make</p> <p> </p> <p>Explore our models and find an ADU that fits your needs. <a href=\"https://imkatconstruction.com/reno/adu-models/\">Click Here</a></p> </div> </section> <section class=\"adu-blog-section\" id=\"section-7\"> <h2 class=\"blog-section-title\">Ready to Build a Casita?</h2> <div class=\"section-text\"> <p>If you’re thinking about adding a casita to your property, talk with a builder who specializes in custom backyard homes or ADUs. A good builder will walk you through zoning, permits, design, and construction, making the whole process stress-free.</p> <p> </p> <p>👉 Want help getting started? Book a free consultation today and find out if your property qualifies for a casita.</p> </div> </section>"
+   }
+  },
+  "moreArticlesGuide": {
+   "eyebrow": "<p>ADU Insights &amp; Resources</p>",
+   "title": {
+    "tag": "h2",
+    "html": "More ADU Articles to Guide Your Build"
+   },
+   "text": "<p>From financing options to modern design trends, explore more posts that help Sacramento homeowners make informed, cost-smart building decisions.</p>",
+   "posts": {
+    "posts": [
+     {
+      "href": "https://imkatconstruction.com/reno/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1024x576.jpg",
+       "alt": "",
+       "width": 1024,
+       "height": 576,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1024x576.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-1536x864.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062544/32ccd6aa0f46f6466332919930021bedf8324a97-2048x1152.jpg 2048w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "category": "Guide",
+      "title": "Tiny Homes vs. ADUs vs. Prefab Homes What’s the Difference?",
+      "date": "October 21, 2026"
+     },
+     {
+      "href": "https://imkatconstruction.com/reno/best-sacramento-neighborhoods-for-building-an-adu/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw.png",
+       "alt": "",
+       "width": 800,
+       "height": 500,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw-300x188.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055932/Screenshot-2025-09-09-at-4.51.20-PM-rcl3gy2i63xbi5hcc41swej9kefqzuc8ybu29gc5mw-768x480.png 768w",
+       "sizes": "(max-width: 800px) 100vw, 800px",
+       "decoding": "async"
+      },
+      "category": "Uncategorized",
+      "title": "Best Sacramento Neighborhoods for Building an ADU",
+      "date": "October 21, 2026"
+     },
+     {
+      "href": "https://imkatconstruction.com/reno/how-to-choose-the-right-adu-builder/",
+      "photo": {
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-1024x683.png",
+       "alt": "ADU Builder",
+       "width": 1024,
+       "height": 683,
+       "className": "attachment-large size-large wp-post-image",
+       "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01055909/ChatGPT-Image-Dec-8-2025-from-ADU-Builder-Blog-1.png 1536w",
+       "sizes": "(max-width: 1024px) 100vw, 1024px",
+       "decoding": "async"
+      },
+      "category": "Uncategorized",
+      "title": "How to Choose the Right ADU Builder in Sacramento: A Homeowner’s Guide",
+      "date": "October 21, 2026"
+     }
+    ],
+    "icons": {
+     "arrow": "@icon/5ae78d71",
+     "date": "@icon/95ba4333"
+    },
+    "className": "latest-posts-except-current"
+   }
+  },
+  "liveReviews": {
+   "ids": {
+    "section": "dc41cf3",
+    "widget": "9c8335c"
+   },
+   "text": "<p data-lfile-container=\"145c1ba8-b555-4449-a36b-0453e9f58b8e\" data-pm-slice=\"1 1 []\">With hundreds of completed ADU projects, IMKAT is one of the most trusted ADU builders in the West. Here is what homeowners say about working with us.</p>",
+   "filled": true
+  },
+  "buildBanner": {
+   "photo": {
+    "svg": "@icon/244ed237"
+   },
+   "title": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text": "<p>You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners.</p>",
+   "list": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "250+ ADUs built in California"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   },
+   "button": {
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
+    "icon": "@icon/0fbc9784",
+    "label": "Book a Free Consultation"
+   },
+   "title2": {
+    "tag": "h2",
+    "html": "Let’s Build Your Dream ADU Together"
+   },
+   "text2": "<p>You’ve read the tips. Now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for homeowners.</p>",
+   "list2": {
+    "inline": false,
+    "items": [
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Free consultation &amp; on-site assessment"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "250+ ADUs built in California"
+     },
+     {
+      "icon": "@icon/3c17ca52",
+      "html": "Flexible financing available"
+     }
+    ]
+   }
+  },
+  "liveFaq": {
+   "ids": {
+    "section": "7594abb",
+    "aside": "38eb933",
+    "card": "c2e9360",
+    "title": "9ea0eda",
+    "text": "2c87a55",
+    "contact": "d24c155",
+    "button": "cb9ba1c",
+    "list": "3a3a808",
+    "accordion": "3ce1dd5",
+    "items": [
+     [
+      "6380",
+      "c83bf98",
+      "7bc6c42"
+     ],
+     [
+      "6381",
+      "4adc193",
+      "adeaea3"
+     ],
+     [
+      "6382",
+      "bd25508",
+      "a0541ce"
+     ],
+     [
+      "6383",
+      "d6aea41",
+      "3c40da0"
+     ],
+     [
+      "6384",
+      "1f128b8",
+      "5789e91"
+     ],
+     [
+      "6385",
+      "b73b6ef",
+      "22e4ab7"
+     ],
+     [
+      "6386",
+      "c58a56b",
+      "c9f66e8"
+     ],
+     [
+      "6387",
+      "560eb3a",
+      "8f87ec1"
+     ],
+     [
+      "6388",
+      "c31a34a",
+      "8237785"
+     ]
+    ]
+   },
+   "faq": {
+    "title": "Frequently Asked<br/>Questions About ADUs",
+    "text": "<p>Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.</p>",
+    "contact": "<p>Didn’t find your answer?</p>",
+    "button": "Talk to an ADU Expert",
+    "questions": [
+     {
+      "question": "What are the benefits of building an ADU?",
+      "answer": "<p>ADUs offer several advantages:</p><ul><li><p><strong>Affordable Housing:</strong> They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.</p></li><li><p><strong>Additional Income:</strong> Homeowners can generate rental income by leasing the ADU.</p></li><li><p><strong>Family Flexibility:</strong> ADUs allow extended families to live close together while maintaining privacy.</p></li><li><p><strong>Efficient Use of Space:</strong> They make use of underutilized spaces, enhancing property value and utility.</p></li></ul>"
+     },
+     {
+      "question": "Do ADUs require separate utility connections?",
+      "answer": "<p>ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.</p>"
+     },
+     {
+      "question": "How much does it cost to build an ADU in California?",
+      "answer": "<p>Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.</p><p>View some of our models and consult with our ADU specialists for pricing. </p><p>Our pricing does not include utilities and permits as they vary by property.</p>"
+     },
+     {
+      "question": "What permits are required for an ADU in California?",
+      "answer": "<div class=\"card-wrapper expand\"><div class=\"card-expand\" id=\"expand-9e6ad04\"><div class=\"card-body\"><p>Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.</p></div></div></div><div class=\"card-wrapper\"><div class=\"card-header\"> </div></div>"
+     },
+     {
+      "question": "Can I rent out my ADU?",
+      "answer": "<p>Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.</p>"
+     },
+     {
+      "question": "What are California’s size limits for ADUs?",
+      "answer": "<ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><ul><li><strong>Detached ADUs:</strong> Up to <strong>1,200 sq. ft.</strong></li><li><strong>Attached ADUs:</strong> Up to <strong>50% of the primary home’s size</strong> (or 800 sq. ft., whichever is larger).</li><li><strong>JADUs:</strong> Max <strong>500 sq. ft.</strong></li></ul><p>Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.</p>"
+     },
+     {
+      "question": "Can I sell an ADU separately from my home?",
+      "answer": "<p>Generally, <strong>no</strong>. ADUs are part of the main property. However, California’s <strong>SB 9 law</strong> allows lot splits in certain cases, which may enable separate ADU ownership.</p><p>For more details, check with your local planning department or contractor.</p>"
+     },
+     {
+      "question": "How do ADUs impact property taxes?",
+      "answer": "<p>In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1% to 1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K to $3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.</p>"
+     },
+     {
+      "question": "Do you provide financing?",
+      "answer": "<p>Yes! We partner with <strong>RenoFi</strong> to offer financing options for your ADU project.</p><p><a href=\"https://imkatconstruction.com/reno/adu-finance/\">Learn More Here</a></p>"
+     }
+    ],
+    "schema": "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are the benefits of building an ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs offer several advantages:Affordable Housing:\\u00a0They provide an affordable housing option without the need for purchasing additional land or major new infrastructure.Additional Income:\\u00a0Homeowners can generate rental income by leasing the ADU.Family Flexibility:\\u00a0ADUs allow extended families to live close together while maintaining privacy.Efficient Use of Space:\\u00a0They make use of underutilized spaces, enhancing property value and utility.\"}},{\"@type\":\"Question\",\"name\":\"Do ADUs require separate utility connections?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ADUs can share utilities with the main home or have separate meters. Some cities require separate sewer and water connections. Our ADU consultants will assess your electrical panel to determine if it can support your ADU or if an upgrade is needed.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to build an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Our costs range from $125,000 to $300,000+, depending on size, location, and materials. Garage conversions are typically the cheapest, while detached ADUs are the most expensive.View some of our models and consult with our ADU specialists for pricing.\\u00a0Our pricing does not include utilities and permits as they vary by property.\"}},{\"@type\":\"Question\",\"name\":\"What permits are required for an ADU in California?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.\\u00a0\"}},{\"@type\":\"Question\",\"name\":\"Can I rent out my ADU?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! ADUs can be rented long-term (30+ days). Short-term rentals (Airbnb) may be restricted based on city rules.\"}},{\"@type\":\"Question\",\"name\":\"What are California\\u2019s size limits for ADUs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Detached ADUs:\\u00a0Up to\\u00a01,200 sq. ft.Attached ADUs:\\u00a0Up to\\u00a050% of the primary home&#8217;s size\\u00a0(or 800 sq. ft., whichever is larger).JADUs:\\u00a0Max\\u00a0500 sq. ft.Detached ADUs:\\u00a0Up to\\u00a01,200 sq. ft.Attached ADUs:\\u00a0Up to\\u00a050% of the primary home&#8217;s size\\u00a0(or 800 sq. ft., whichever is larger).JADUs:\\u00a0Max\\u00a0500 sq. ft.Be aware that ADU size limits may vary by county and are subject to local zoning regulations. For exact requirements, consult your county officials or speak with one of our representatives for more information.\"}},{\"@type\":\"Question\",\"name\":\"Can I sell an ADU separately from my home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Generally,\\u00a0no. ADUs are part of the main property. However, California\\u2019s SB 9 law\\u00a0allows lot splits in certain cases, which may enable separate ADU ownership.For more details, check with your local planning department or contractor.\"}},{\"@type\":\"Question\",\"name\":\"How do ADUs impact property taxes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1% to 1.5% of the ADU\\u2019s assessed value. For a $200K ADU, expect an annual increase of $2K to $3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.\"}},{\"@type\":\"Question\",\"name\":\"Do you provide financing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes! We partner with\\u00a0RenoFi\\u00a0to offer financing options for your ADU project.Learn More Here\"}}]}"
+   },
+   "href": "https://imkatconstruction.com/reno/contact-us/"
+  }
+ }
+}

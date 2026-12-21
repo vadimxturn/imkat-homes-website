@@ -30,7 +30,7 @@ export default function BedroomComparison({ s, c }: SectionProps<BedroomComparis
                   {s.text2 && (
                     <Box id="744bb8e4" cls="e-con-full adu-compare-stat e-flex e-con e-child" c={c}>
                       <Text id="213fbc82" cls="adu-compare-stat__value" d={s.text2} c={c} />
-                      {s.text3 && <Text id="385f8d10" cls="adu-compare-stat__label" d={s.text3} c={c} />}
+                      {s.text3 !== undefined && <Text id="385f8d10" cls="adu-compare-stat__label" d={s.text3} c={c} />}
                     </Box>
                   )}
                   <Box id="5f815a40" cls="e-con-full adu-compare-stat e-flex e-con e-child" c={c}>
@@ -77,7 +77,7 @@ export default function BedroomComparison({ s, c }: SectionProps<BedroomComparis
                   {s.text8 && (
                     <Box id="637202b4" cls="e-con-full adu-compare-stat e-flex e-con e-child" c={c}>
                       <Text id="3e7b0af5" cls="adu-compare-stat__value" d={s.text8} c={c} />
-                      {s.text3 && <Text id="39964851" cls="adu-compare-stat__label" d={s.text3} c={c} />}
+                      {s.text3 !== undefined && <Text id="39964851" cls="adu-compare-stat__label" d={s.text3} c={c} />}
                     </Box>
                   )}
                   <Box id="76b1b389" cls="e-con-full adu-compare-stat e-flex e-con e-child" c={c}>

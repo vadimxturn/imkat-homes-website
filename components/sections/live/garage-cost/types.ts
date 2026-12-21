@@ -1,13 +1,5 @@
 // What each section holds (what a garage conversion costs). Written by scripts/live-pages.py.
-import type { ButtonData, CalculatorData, HeadingData, Html, IconBoxData, IconListData, ImageData } from '@/types/cityPageWidgets';
-
-export interface TwoWaysData {
-  eyebrow: Html;
-  title: HeadingData;
-  photo: ImageData;
-  card: IconBoxData;
-  card2: IconBoxData;
-}
+import type { ButtonData, CalculatorData, HeadingData, Html, IconListData } from '@/types/cityPageWidgets';
 
 export interface CostFactorsData {
   eyebrow: Html;

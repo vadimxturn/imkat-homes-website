@@ -20,7 +20,7 @@ export default function BuildBanner({ s, c }: SectionProps<BuildBannerData>) {
         <Heading id="e6ce0b7" d={s.title2} c={c} />
         <Text id="5b6a0ec" d={s.text2} c={c} />
         {s.list2 && <IconList id="d45848d" cls="elementor-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width" d={s.list2} c={c} />}
-        <Button id="fda14ae" cls="elementor-align-left elementor-mobile-align-justify elementor-widget__width-inherit" d={s.button} c={c} />
+        <Button id="fda14ae" cls="elementor-align-left elementor-mobile-align-left elementor-widget__width-inherit" d={s.button} c={c} />
       </Box>
     </Box>
   );

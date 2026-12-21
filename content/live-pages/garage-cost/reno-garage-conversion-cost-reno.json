@@ -62,11 +62,19 @@
      "loading": null
     }
    },
-   "card": {
-    "description": "Typically $85,000 to $210,000 all-in, around $150 to $300 per sq. ft. A permitted ADU conversion costs more because it needs a kitchen, a bathroom, a separate entrance and its own utility connections. In Reno it is also subject to the full ADU ordinance: one ADU per lot, a lot of at least 5,000 sq. ft., a designated on-site parking space, principal-structure setbacks, and the city's impact and sewer fees. This is the route if you plan to rent the unit or house family long-term."
-   },
-   "card2": {
-    "description": "Typically $18,000 to $68,000, around $65 to $120 per sq. ft. Converting into a bedroom, office or family room skips the kitchen and most of the plumbing, and it does not carry the ADU impact and sewer fees. Faster and substantially cheaper."
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "Typically $85,000 to $210,000 all-in, around $150 to $300 per sq. ft. A permitted ADU conversion costs more because it needs a kitchen, a bathroom, a separate entrance and its own utility connections. In Reno it is also subject to the full ADU ordinance: one ADU per lot, a lot of at least 5,000 sq. ft., a designated on-site parking space, principal-structure setbacks, and the city's impact and sewer fees. This is the route if you plan to rent the unit or house family long-term."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Typically $18,000 to $68,000, around $65 to $120 per sq. ft. Converting into a bedroom, office or family room skips the kitchen and most of the plumbing, and it does not carry the ADU impact and sewer fees. Faster and substantially cheaper."
+      }
+     }
+    }
    }
   },
   "costFactors": {

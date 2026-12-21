@@ -1,4 +1,4 @@
-// Elementor section 19eeda29 (the second home page). Written by scripts/live-pages.py; its content: content/live-pages/.
+// Elementor section 19eeda29 (sections of several page types). Written by scripts/live-pages.py; its content: content/live-pages/.
 import { Box, HtmlBlock } from '@/components/sections/live/widgets';
 import type { SectionProps } from '@/components/sections/live/context';
 import type { JourneyScrollData } from './types';

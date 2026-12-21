@@ -93,6 +93,8 @@ export interface IconBoxData {
 
 export interface IconData {
   svg: Html;
+  /** The icon is a link */
+  to?: LinkTo;
 }
 
 /** The empty slot under "Homeowners Love Building With IMKAT." that the live site fills with its Google reviews */
@@ -193,10 +195,22 @@ export interface CalculatorData {
 }
 
 /** The city cards of /cities/ and /reno/cities/, with the search box and "Show more" */
+/** A city card: `extra` on the cards a "Show more" button shows; `arrow` where it has another than the list's */
+export interface CityCard {
+  city?: string;
+  photo?: Photo;
+  title: string;
+  href: string;
+  label?: string;
+  description?: Html;
+  extra?: boolean;
+  arrow?: Html;
+}
+
 export interface CityDirectoryData {
   search: { label: string; placeholder: string };
   region: string;
-  cards: { city: string; photo?: Photo; title: string; href: string; label: string; description?: Html; extra?: boolean }[];
+  cards: CityCard[];
   more: { label: string; more: string; less: string };
   empty: Html;
   icons: { search: Html; arrow: Html; more: Html };

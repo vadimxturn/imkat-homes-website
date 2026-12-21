@@ -32,7 +32,9 @@ W.PHOTO_ATTRS.append('fetchpriority')
 FAMILIES = json.loads((ROOT / 'scripts/livepages/families.json').read_text())
 COMPONENTS = ROOT / 'components/sections/live'
 NAMES = ROOT / 'scripts/livepages/sections.json'
-CONTAINERS = ('box', 'carousel', 'template')
+CONTAINERS = ('box', 'carousel', 'template', 'section', 'column', 'offCanvas', 'tabs')
+# the component of each container kind but the plain box
+CONTAINER = {'carousel': 'Carousel', 'template': 'Template', 'section': 'Section', 'column': 'Column', 'offCanvas': 'OffCanvas', 'tabs': 'Tabs'}
 SITES = ['', 'reno', 'walnut-creek', 'san-jose', 'sacramento', 'bay-area']
 REVIEWS_TEMPLATE = '1442'
 COMPONENT = {'heading': 'Heading', 'text': 'Text', 'image': 'Image', 'button': 'Button', 'iconList': 'IconList', 'counter': 'Counter', 'iconBox': 'IconBox',
@@ -41,7 +43,8 @@ COMPONENT = {'heading': 'Heading', 'text': 'Text', 'image': 'Image', 'button': '
 BOX = 'e-con-full e-flex e-con e-child'
 DEFAULT_WT = {'Heading': 'heading', 'Text': 'text-editor', 'Image': 'image', 'Button': 'button', 'IconList': 'icon-list', 'Counter': 'counter',
               'IconBox': 'icon-box', 'Icon': 'icon', 'HtmlBlock': 'html', 'Accordion': 'nested-accordion'}
-WIDGET_CLASS = {c: DEFAULT_WT.get(c, 'shortcode') for c in COMPONENT.values()} | {'Accordion': 'n-accordion'}
+DEFAULT_WT['FaqList'] = 'nested-accordion'
+WIDGET_CLASS = {c: DEFAULT_WT.get(c, 'shortcode') for c in COMPONENT.values()} | {'Accordion': 'n-accordion', 'FaqList': 'n-accordion'}
 TS_TYPE = {'heading': 'HeadingData', 'text': 'Html', 'image': 'ImageData', 'button': 'ButtonData', 'iconList': 'IconListData', 'counter': 'CounterData',
            'iconBox': 'IconBoxData', 'icon': 'IconData', 'html': 'Html', 'reviews': 'ReviewsData', 'models': 'ModelsData', 'projectGrid': 'ProjectGridData',
            'cityProjects': 'CityProjectsData', 'accordion': 'AccordionData', 'calculator': 'CalculatorData', 'cityDirectory': 'CityDirectoryData'}
@@ -50,11 +53,14 @@ NAME = {'heading': 'title', 'text': 'text', 'image': 'photo', 'button': 'button'
         'calculator': 'calculator', 'cityDirectory': 'cities'}
 
 TS_TYPE['link'], NAME['link'] = 'LinkTo', 'link'
+# what a container holds of its own: the link of a box, the label of a slide-in panel, the titles of tabs
+TS_TYPE['offCanvas'], NAME['offCanvas'] = 'OffCanvasData', 'panel'
+TS_TYPE['tabs'], NAME['tabs'] = 'TabsData', 'tabs'
 for _kind, (_read, _component, _type, _field) in blocks.BLOCKS.items():
     W.KINDS[_kind], COMPONENT[_kind], TS_TYPE[_kind], NAME[_kind] = (_read, None), _component, _type, _field
     WIDGET_CLASS.setdefault(_component, 'shortcode')
-for _component, _type in (('GoogleMap', 'google_maps'), ('Divider', 'divider'), ('CityLinks', 'posts')):
-    WIDGET_CLASS[_component] = DEFAULT_WT[_component] = _type
+for _type, _kind in blocks.WIDGETS.items():
+    WIDGET_CLASS[blocks.BLOCKS[_kind][1]] = DEFAULT_WT[blocks.BLOCKS[_kind][1]] = _type
 
 
 def stop(msg):
@@ -65,6 +71,28 @@ class Unreadable(Exception):
     """A page holds something no reader knows yet: it stays drawn from its stored copy"""
 
 
+TABS_LABEL = 'Tabs. Open items with Enter or Space, close with Escape and navigate using the Arrow keys.'
+SECTION_INNER = {'section': 'elementor-container elementor-column-gap-default', 'column': 'elementor-widget-wrap elementor-element-populated'}
+# the classes Elementor puts before a section's or column's id; a column's width (elementor-col-N) stays in its own ones
+SECTION_LEAD = {'section': ['elementor-section', 'elementor-top-section'], 'column': ['elementor-column', None, 'elementor-top-column']}
+
+
+def own_classes(el, page):
+    """An element's classes after "elementor-element elementor-element-<id>", in its order; a column's width first"""
+    cls = [c for c in el['class'] if c != 'e-lazyloaded']  # a class the page script adds as a section comes near (components/WpPage.tsx)
+    lead = SECTION_LEAD.get(el.get('data-element_type'), [])
+    width = []
+    for i, want in enumerate(lead):
+        if want is None and cls[i].startswith('elementor-col-'):
+            width = [cls[i]]
+        elif cls[i] != want:
+            raise Unreadable(f'{page}: {el["data-id"]} has the classes {" ".join(cls)}')
+    rest = cls[len(lead):]
+    if rest[:2] != ['elementor-element', f'elementor-element-{el["data-id"]}']:
+        raise Unreadable(f'{page}: {el["data-id"]} has the classes {" ".join(cls)}')
+    return ' '.join(width + rest[2:])
+
+
 # ---------- reading ----------
 class Node:
     """One container, carousel or widget of a section: on one page, or of all pages together (see merge)"""
@@ -72,25 +100,79 @@ class Node:
     def __init__(self, el, page):
         self.id = el['data-id']
         self.wt = el.get('data-widget_type')
-        # a class the page script adds as a section comes near (components/WpPage.tsx)
-        self.cls = ' '.join(c for c in el['class'] if c != 'e-lazyloaded')[len(f'elementor-element elementor-element-{self.id} '):]
+        self.cls = own_classes(el, page)
         self.settings = el.get('data-settings')
-        self.anchor = el.get('id') if not self.wt else None
+        self.anchor = el.get('id')  # what links on the page point to (#financing)
         self.anchors = {page: self.anchor}
-        self.attrs = {k: v for k, v in el.attrs.items() if k not in ('class', *(() if self.wt else ('id',)), 'alt', *(('href', 'target', 'rel') if el.name == 'a' else ()), 'data-id', 'data-settings', 'data-widget_type', 'data-e-type', 'data-element_type', 'data-wpr-lazyrender')}
-        if 'style' in self.attrs:
-            raise Unreadable(f'{page}: container {self.id} has a style of its own')
+        self.attrs = {k: v for k, v in el.attrs.items() if k not in ('class', 'id', 'alt', *(('href', 'target', 'rel') if el.name == 'a' else ()), 'data-id', 'data-settings', 'data-widget_type', 'data-e-type', 'data-element_type', 'data-wpr-lazyrender')}
+        # a container's own look (a drawing as its background); a page can have another (content/live-pages "styles")
+        self.style = self.attrs.pop('style', None)
+        self.styles = {page: self.style}
+        if self.style and self.wt:
+            raise Unreadable(f'{page}: widget {self.id} has a style of its own')
         self.pages = {page}
         self.classes = {page: self.cls}
         self.set = {page: self.settings}
         self.values, self.children, self.images = {}, [], {page: el._images} if hasattr(el, '_images') else {}
         self.template, self.boxed = None, False  # a saved block's number, and whether it is in Elementor's older inner box
         self.video = None  # the empty box Elementor puts a background video in
+        self.bare = False
         self.order = {}  # page -> the ids of the children, in its order
         if self.wt == 'nested-carousel.default':
             self.kind = 'carousel'
             for s in el.select('.swiper-wrapper > .swiper-slide'):
                 self.children.append(Node(W.only(s), page))
+        elif self.wt == 'off-canvas.default':
+            # a panel that slides in (Elementor's off-canvas): its label is the page's
+            self.kind = 'offCanvas'
+            box = W.only(el, 'div', 'e-off-canvas')
+            if {k: v for k, v in box.attrs.items() if k != 'aria-label'} != {'aria-hidden': 'true', 'aria-modal': 'true', 'class': ['e-off-canvas'], 'data-delay-child-handlers': 'true', 'id': f'off-canvas-{self.id}', 'inert': '', 'role': 'dialog'}:
+                raise Unreadable(f'{page}: panel {self.id} has other options')
+            overlay, main = W.kids(box)
+            if overlay['class'] != ['e-off-canvas__overlay'] or W.kids(overlay):
+                raise Unreadable(f'{page}: panel {self.id} without its overlay')
+            if main.attrs != {'class': ['e-off-canvas__main']}:
+                raise Unreadable(f'{page}: panel {self.id} without its main box')
+            self.values[page] = {'label': box['aria-label']}
+            self.children = [Node(c, page) for c in W.kids(W.only(main, 'div', 'e-off-canvas__content'))]
+        elif self.wt == 'nested-tabs.default':
+            # Elementor's tabs: the titles and the number Elementor gave the widget are the page's; one container per tab
+            self.kind = 'tabs'
+            box = W.only(el, 'div', 'e-n-tabs')
+            number = box['data-widget-number']
+            if box.attrs != {'aria-label': TABS_LABEL, 'class': ['e-n-tabs'], 'data-widget-number': number}:
+                raise Unreadable(f'{page}: tabs {self.id} have other options')
+            head, body = W.kids(box)
+            if head.attrs != {'class': ['e-n-tabs-heading'], 'role': 'tablist'} or body.attrs != {'class': ['e-n-tabs-content']}:
+                raise Unreadable(f'{page}: tabs {self.id} parts')
+            titles = []
+            for i, b in enumerate(W.kids(head), 1):
+                tab = f'{number}{i}'
+                if b.attrs != {'aria-controls': f'e-n-tab-content-{tab}', 'aria-selected': 'true' if i == 1 else 'false', 'class': ['e-n-tab-title'], 'data-tab-index': str(i),
+                               'data-tab-title-id': f'e-n-tab-title-{tab}', 'id': f'e-n-tab-title-{tab}', 'role': 'tab', 'style': f'--n-tabs-title-order: {i};', 'tabindex': '0' if i == 1 else '-1'}:
+                    raise Unreadable(f'{page}: tab title {i} of {self.id}')
+                titles.append(blocks.text_of(W.only(b, 'span', 'e-n-tab-title-text')))
+            panels = W.kids(body)
+            if len(panels) != len(titles):
+                raise Unreadable(f'{page}: tabs {self.id} without a container per title')
+            for i, c in enumerate(panels, 1):
+                tab = f'{number}{i}'
+                want = {'aria-labelledby': f'e-n-tab-title-{tab}', 'data-tab-index': str(i), 'id': f'e-n-tab-content-{tab}', 'role': 'tabpanel', 'style': f'--n-tabs-title-order: {i};'}
+                if {k: c.get(k) for k in want} != want or (c['class'][0] == 'e-active') != (i == 1):
+                    raise Unreadable(f'{page}: tab {i} of {self.id}')
+                for k in want:
+                    del c[k]  # drawn by the tabs (components/sections/live/widgets.tsx)
+                if i == 1:
+                    c['class'] = c['class'][1:]
+            self.values[page] = {'number': number, 'titles': titles}
+            self.children = [Node(c, page) for c in panels]
+        elif el.get('data-element_type') in ('section', 'column'):
+            # Elementor's older layout: a section of columns, each in its fixed inner boxes
+            self.kind = el['data-element_type']
+            inner = W.only(el, 'div', SECTION_INNER[self.kind])
+            self.children = [Node(c, page) for c in W.kids(inner)]
+            if self.kind == 'section' and any(c.kind != 'column' for c in self.children):
+                raise Unreadable(f'{page}: section {self.id} holds more than columns')
         elif self.wt == 'template.default':
             # a block saved in WordPress and shown on several pages
             self.kind = 'template'
@@ -103,6 +185,10 @@ class Node:
             self.children = [Node(c, page) for c in W.kids(root)]
         elif self.wt:
             self.kind = blocks.kind_of(el)
+            if self.kind == 'faqList':
+                # the client's questions in the widget that holds Elementor's own accordion on other pages: another part
+                # of the section, drawn with the same Elementor id (the page's id ends at "-")
+                self.id += '-list'
             if self.kind not in W.KINDS:
                 raise Unreadable(f'{page}: widget {self.id} is {self.kind}')
             parse, render = W.KINDS[self.kind]
@@ -117,6 +203,8 @@ class Node:
             self.kind = 'box'
             if el.name == 'a':
                 self.values[page] = W.parse_link(el)
+                # a link with no words is named after the page it opens (lib/seo.js nameLinks, as on the stored pages)
+                self.bare = not el.get_text().strip() and not re.search(r'\balt="[^"]+"|aria-label|<title>', W.raw_inner(el))
             elif el.name != 'div':
                 raise Unreadable(f'{page}: container {self.id} is a <{el.name}>')
             inside = W.kids(el)
@@ -136,7 +224,7 @@ class Node:
 
     def shape(self):
         """What makes two nodes the same drawing, whatever their ids and content"""
-        return (self.kind, self.wt, self.template, self.video, self.anchor, self.cls, strip_ids(self.settings), tuple(sorted(self.attrs)), tuple(c.shape() for c in self.children))
+        return (self.kind, self.wt, self.template, self.video, self.bare, self.anchor, self.cls, strip_ids(self.settings), tuple(sorted(self.attrs)), tuple(c.shape() for c in self.children))
 
     def walk(self):
         yield self
@@ -154,6 +242,7 @@ def merge(all_, one):
     all_.pages |= one.pages
     all_.classes.update(one.classes)
     all_.anchors.update(one.anchors)
+    all_.styles.update(one.styles)
     all_.set.update(one.set)
     all_.values.update(one.values)
     all_.images.update(one.images)
@@ -174,6 +263,7 @@ def settle(node):
     """The class and settings most pages have are the component's; the others are the page's own"""
     node.cls = collections.Counter(node.classes.values()).most_common(1)[0][0]
     node.anchor = collections.Counter(node.anchors.values()).most_common(1)[0][0]
+    node.style = collections.Counter(node.styles.values()).most_common(1)[0][0]
     node.settings = collections.Counter(node.set.values()).most_common(1)[0][0]
     for c in node.children:
         settle(c)
@@ -231,7 +321,7 @@ def live_questions(sec):
     ids['items'] = [[i['item'], i['container'], i['widget']] for i in d['items']]
     faq = {'title': W.p_heading(n[3])['html'], 'text': W.inner(n[4]), 'contact': W.inner(n[5]), 'button': button['label'],
            'questions': [{'question': i['question'], 'answer': i['answer']} for i in d['items']], 'schema': d.get('schema', '')}
-    return {'ids': ids, 'faq': faq, 'href': button['href'], **({'newTab': True} if button.get('target') == '_blank' else {})}
+    return {'ids': ids, 'faq': faq, 'href': button['href'], **({'newTab': True} if button.get('target') == '_blank' else {}), **({'settings': sec['data-settings']} if sec.get('data-settings') else {})}
 
 
 def reviews_block(sec):
@@ -297,6 +387,9 @@ def read_pages():
                 own = client.read(sec)
                 if own:
                     rec['tree'].append(own)
+                    continue
+                if sec.name == 'script' and sec.attrs == {'type': 'text/imkat-inline'}:
+                    rec['tree'].append(('script', {'code': sec.string}))  # the page's own script, run by the site's script loader
                     continue
                 if not sec.get('data-id'):
                     raise Unreadable(f'{path}: a section of its own: <{sec.name} class="{" ".join(sec.get("class", []))}">')
@@ -486,8 +579,9 @@ class Scope:
             self.plan[first.id] = twin
             return
         if first.values:
-            field = self.name('link')
-            self.fields[field] = ('widget', 'link', nodes)
+            kind = 'link' if first.kind == 'box' else first.kind
+            field = self.name(kind)
+            self.fields[field] = ('widget', kind, nodes)
             self.plan['link ' + first.id] = field
         groups = []
         at = 0
@@ -546,7 +640,7 @@ class Writer:
         if node.kind == 'box':
             if node.cls != BOX:
                 out.append(f'cls="{node.cls}"')
-        elif node.kind in ('carousel', 'template'):
+        elif node.kind in CONTAINER:
             out.append(f'cls="{node.cls}"')
         else:
             usual = f'elementor-widget elementor-widget-{WIDGET_CLASS[COMPONENT[node.kind]]}'
@@ -557,6 +651,8 @@ class Writer:
         if node.settings is not None:
             quoted = f"'{node.settings}'" if "'" not in node.settings else f'{{{js(node.settings)}}}'
             out.append(f'settings={quoted}')
+        if node.anchor:
+            out.append(f'anchor="{node.anchor}"')
         return out
 
     def node(self, node, scope, depth, ref, ids):
@@ -583,14 +679,18 @@ class Writer:
                     props.append('copy')
                 self.titles.append(value)
             line = f'<{comp} {" ".join(props)} d={{{value}}} c={{c}} />'
-            return [f'{pad}{{{value} && {line}}}' if optional and value not in self.known else f'{pad}{line}']
-        comp = {'carousel': 'Carousel', 'template': 'Template'}.get(node.kind, 'Box')
+            # an HTML block can be empty ('') and is drawn all the same
+            test = f'{value} !== undefined' if TS_TYPE[node.kind] == 'Html' else value
+            return [f'{pad}{{{test} && {line}}}' if optional and value not in self.known else f'{pad}{line}']
+        comp = CONTAINER.get(node.kind, 'Box')
         self.used.add(comp)
         props = self.props(node, ids)
         if 'link ' + node.id in scope.plan:
-            props.append(f'to={{{ref}.{scope.plan["link " + node.id]}}}')
-        if node.anchor:
-            props.append(f'anchor="{node.anchor}"')
+            props.append(f'{"to" if node.kind == "box" else "d"}={{{ref}.{scope.plan["link " + node.id]}}}')
+        if node.bare:
+            props.append('bare')
+        if node.style:
+            props.append(f'css={js(node.style)}' if '"' not in node.style else f'css={{{js(node.style)}}}')
         if node.attrs:
             stop(f'container {node.id} has attributes {node.attrs}')
         if node.template:
@@ -711,6 +811,9 @@ def generate(scopes, union, home):
             w = Writer(scope, union[sid].pages)
             comp = sname[0].upper() + sname[1:]
             lines, u = ts_fields(scope, union[sid].pages, '  ')
+            if comp in w.used or f'{comp}Data' in u:
+                # the component imports the widgets and their data types by their names
+                stop(f'section {sname} ({folder}) has the name of a widget it holds: give it another in scripts/livepages/sections.json')
             used |= u
             types.append(f'export interface {comp}Data {{\n' + '\n'.join(lines) + '\n}\n' if lines else f'export type {comp}Data = Record<string, never>;\n')
             index.append((sname, comp))
@@ -721,7 +824,7 @@ def generate(scopes, union, home):
                 "import type { SectionProps } from '@/components/sections/live/context';", f"import type {{ {comp}Data }} from './types';", '',
                 *([x + '\n' for x in w.consts]),
                 f'export default function {comp}({args}: SectionProps<{comp}Data>) {{', '  return (', *w.lines, '  );', '}', ''])
-        own = {b[2] for b in blocks.BLOCKS.values()} - blocks.SHARED_TYPES
+        own = ({b[2] for b in blocks.BLOCKS.values()} | {TS_TYPE['offCanvas'], TS_TYPE['tabs']}) - blocks.SHARED_TYPES
         imports = ''.join(f"import type {{ {', '.join(sorted(names))} }} from '{file}';\n" for names, file in ((used - own, '@/types/cityPageWidgets'), (used & own, '@/types/liveBlocks')) if names)
         files[f'{folder}/types.ts'] = f'// What each section holds ({about}). Written by scripts/live-pages.py.\n{imports}\n' + '\n'.join(types)
         files[f'{folder}/index.ts'] = (f'// The sections by the names the page data uses ({about}). Written by scripts/live-pages.py.\n' +
@@ -798,7 +901,7 @@ def write_data(pages, scopes, union, home):
         old.unlink()
     full = {}
     for path, rec in pages.items():
-        sections, classes, settings, moved, anchors, parts = {}, {}, {}, {}, {}, []
+        sections, classes, settings, moved, anchors, styles, parts = {}, {}, {}, {}, {}, {}, []
         times = collections.Counter()
         for key, node in rec['tree']:
             name = home[key][1] if isinstance(node, Node) else key
@@ -820,12 +923,14 @@ def write_data(pages, scopes, union, home):
                         parts.append(n.id)
                     if n.anchors[path] != n.anchor:
                         anchors[n.id] = n.anchors[path] or ''
+                    if n.styles[path] != n.style:
+                        styles[n.id] = n.styles[path] or ''
                     if strip_ids(n.set[path]) != strip_ids(n.settings):
-                        settings[n.id] = n.set[path]
+                        settings[n.id] = n.set[path] or ''  # '': none on this page
                     if n.children and n.order.get(path, []) != [c.id for c in n.children if path in c.pages]:
                         moved[n.id] = n.order.get(path, [])
         doc = {'path': path, 'root': rec['root'], 'order': list(sections)}
-        for k, v in (('classes', classes), ('settings', settings), ('moved', moved), ('anchors', anchors), ('parts', parts), ('ids', rec.get('ids'))):
+        for k, v in (('classes', classes), ('settings', settings), ('moved', moved), ('anchors', anchors), ('styles', styles), ('parts', parts), ('ids', rec.get('ids'))):
             if v:
                 doc[k] = v
         doc['sections'] = sections

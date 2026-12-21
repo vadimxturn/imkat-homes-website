@@ -28,11 +28,19 @@
    "title": {
     "html": "Two Ways to Convert Your San Jose Garage"
    },
-   "card": {
-    "description": "A permitted ADU conversion turns a 1-car or 2-car garage into an independent residence with a private entry, full kitchen, bathroom, laundry hookups, and dedicated utilities. In San Jose, full garage-to-ADU conversions typically run $100,000 to $165,000 (or $75,000 to $120,000 for an attached Junior ADU under 500 sq ft). This path delivers the highest ROI, generating $2,400 to $3,000+ per month in Silicon Valley rental income."
-   },
-   "card2": {
-    "description": "Converting an attached garage into a family room, home office, gym, or extra bedroom skips kitchen cabinetry and sewer trenching. In the South Bay, permitted living-space conversions typically range from $45,000 to $75,000. It is a faster, lower-cost option when you want extra conditioned square footage connected directly to your main house."
+   "items": {
+    "$items": {
+     "0": {
+      "card": {
+       "description": "A permitted ADU conversion turns a 1-car or 2-car garage into an independent residence with a private entry, full kitchen, bathroom, laundry hookups, and dedicated utilities. In San Jose, full garage-to-ADU conversions typically run $100,000 to $165,000 (or $75,000 to $120,000 for an attached Junior ADU under 500 sq ft). This path delivers the highest ROI, generating $2,400 to $3,000+ per month in Silicon Valley rental income."
+      }
+     },
+     "1": {
+      "card": {
+       "description": "Converting an attached garage into a family room, home office, gym, or extra bedroom skips kitchen cabinetry and sewer trenching. In the South Bay, permitted living-space conversions typically range from $45,000 to $75,000. It is a faster, lower-cost option when you want extra conditioned square footage connected directly to your main house."
+      }
+     }
+    }
    }
   },
   "costFactors": {

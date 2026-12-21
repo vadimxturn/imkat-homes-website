@@ -11,7 +11,7 @@ export default function PhotoHero({ s, c }: SectionProps<PhotoHeroData>) {
           <Box id="a5f2717" cls="e-con-full elementor-hidden-mobile e-flex e-con e-child" settings='{"position":"absolute"}' c={c}>
             <Text id="24c678c" cls="elementor-widget__width-auto" d={s.eyebrow} c={c} />
             {s.title && <Heading id="088a391" cls="elementor-hidden-mobile" d={s.title} c={c} />}
-            {s.text && <Text id="e3ba8ba" d={s.text} c={c} />}
+            {s.text !== undefined && <Text id="e3ba8ba" d={s.text} c={c} />}
             {s.button && (
               <Box id="ff68624" c={c}>
                 <Button id="b7836b5" cls="elementor-align-left elementor-mobile-align-justify" d={s.button} c={c} />
@@ -29,7 +29,7 @@ export default function PhotoHero({ s, c }: SectionProps<PhotoHeroData>) {
           <Box id="60bab91" c={c}>
             <Text id="3b2e8f9" cls="elementor-widget__width-auto" d={s.text2} c={c} />
             {s.title2 && <Heading id="7992b84" d={s.title2} c={c} />}
-            {s.text3 && <Text id="0839269" d={s.text3} c={c} />}
+            {s.text3 !== undefined && <Text id="0839269" d={s.text3} c={c} />}
           </Box>
         )}
         {s.button2 && (
@@ -44,7 +44,7 @@ export default function PhotoHero({ s, c }: SectionProps<PhotoHeroData>) {
           <Box id="8a1fee5" c={c}>
             <Text id="af7bec0" cls="elementor-widget__width-auto" d={s.eyebrow} c={c} />
             {s.title3 && <Heading id="b9d47c8" cls="elementor-hidden-widescreen elementor-hidden-desktop" d={s.title3} c={c} />}
-            {s.text && <Text id="cb3d264" d={s.text} c={c} />}
+            {s.text !== undefined && <Text id="cb3d264" d={s.text} c={c} />}
           </Box>
           {s.button4 && (
             <Box id="4ecc23b" c={c}>

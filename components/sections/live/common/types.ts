@@ -140,14 +140,23 @@ export interface BuildBannerData {
   list2?: IconListData;
 }
 
+export interface TwoWaysData {
+  eyebrow: Html;
+  title: HeadingData;
+  photo: ImageData;
+  items: {
+    card: IconBoxData;
+  }[];
+}
+
 export interface NoTemplateBuildsData {
   eyebrow: Html;
   title: HeadingData;
   text: Html;
   list: IconListData;
   button: ButtonData;
-  text2: Html;
-  icon: IconData;
+  text2?: Html;
+  icon?: IconData;
 }
 
 export interface RecentProjectsData {
@@ -181,20 +190,20 @@ export interface PaymentPlansData {
   button: ButtonData;
 }
 
-export interface PhotoPanelData {
-  eyebrow: Html;
-  title: HeadingData;
-  text: Html;
-  list: IconListData;
-  button?: ButtonData;
-}
-
 export interface LatestCardsData {
   eyebrow: Html;
   title: HeadingData;
   text: Html;
   projects?: ProjectGridData;
   posts?: PostsData;
+}
+
+export interface PhotoPanelData {
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  list: IconListData;
+  button?: ButtonData;
 }
 
 export interface ModelTabsData {
@@ -227,4 +236,8 @@ export interface ScrollStoryData {
 
 export interface FinanceCalculatorData {
   calculator: CalculatorData;
+}
+
+export interface JourneyScrollData {
+  html: Html;
 }

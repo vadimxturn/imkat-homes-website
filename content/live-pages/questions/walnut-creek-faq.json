@@ -1,0 +1,105 @@
+{
+ "path": "/walnut-creek/faq/",
+ "like": "/faq/",
+ "sections": {
+  "questionGroups": {
+   "title": {
+    "html": "Frequently Asked Questions About Building an ADU in Walnut Creek"
+   },
+   "text": "<p>Quick answers to the questions homeowners ask us most. If yours is not here, book a free consultation and we will go through your property together.</p>",
+   "questions": {
+    "items": [
+     {
+      "question": "How long does IMKAT take to build an ADU?",
+      "answerHtml": "<p>Most IMKAT ADUs take about 4 to 6 months to build once permits are approved. Timelines vary with the scope of the project, site conditions, and how much you customize.</p>"
+     },
+     {
+      "question": "Do you handle permits and engineering?",
+      "answerHtml": "<p>Yes. IMKAT coordinates design, engineering, and permit submission. Our team prepares the plans, submits them to the City of Walnut Creek, and works through plan check revisions until your permit is issued.</p>"
+     },
+     {
+      "question": "Can you help me understand what size ADU I can build?",
+      "answerHtml": "<p>Yes. We review your lot size, zoning, and city requirements to find the largest ADU allowed on your property, then guide you through design and planning. Walnut Creek’s limits depend on lot size and ADU type.</p>"
+     },
+     {
+      "question": "Do I need to be present during construction?",
+      "answerHtml": "<p>No. We manage the construction process and keep you updated along the way, so you do not need to be on site. You are always welcome to visit.</p>"
+     },
+     {
+      "question": "How much does an ADU typically cost?",
+      "answerHtml": "<p>Cost depends on size, finishes, and site conditions. After we review your property and design preferences, you receive a written estimate.</p>"
+     },
+     {
+      "question": "Do you offer financing?",
+      "answerHtml": "<p>We can connect you with financing partners that offer loan options for ADU projects. Availability and terms depend on your eligibility.</p>"
+     },
+     {
+      "question": "Does choosing a finish package affect cost?",
+      "answerHtml": "<p>Yes. Each package includes different materials and upgrades, which can change the total cost. We explain pricing up front so you can choose what fits your budget.</p>"
+     },
+     {
+      "question": "Are there hidden fees?",
+      "answerHtml": "<p>We aim for clear, upfront pricing. Your agreement spells out what is included, and any change is discussed and approved before extra costs are added. Site conditions found during construction, such as unexpected utility or soil issues, can affect cost, and we review those with you first.</p>"
+     },
+     {
+      "question": "Can I customize the interior design?",
+      "answerHtml": "<p>Yes. You can choose one of our curated packages, mix and match materials, or go with a fully custom design.</p>"
+     },
+     {
+      "question": "Do finishes impact permitting?",
+      "answerHtml": "<p>Usually not. Permits are based on the design and structure rather than finish materials, but major changes to the plans may need revisions and city review.</p>"
+     },
+     {
+      "question": "Can I change my selections after choosing a package?",
+      "answerHtml": "<p>Yes. Changes are possible after you pick a package, though they may affect cost or timeline. We review and confirm any update with you first.</p>"
+     },
+     {
+      "question": "Do you offer 3D renderings or design previews?",
+      "answerHtml": "<p>Yes. We provide design previews and layout drawings, and in many cases 3D renderings, so you can see how your ADU will look before construction starts.</p>"
+     },
+     {
+      "question": "How do I know if my property qualifies for an ADU?",
+      "answerHtml": "<p>Most single-family lots in California can have at least one ADU under state law. We confirm zoning, setbacks, utility access, and available space during your consultation.</p>"
+     },
+     {
+      "question": "Do I need additional parking for an ADU?",
+      "answerHtml": "<p>Often not. State law removes parking requirements in several cases, such as ADUs near public transit and garage conversions, but rules depend on your property. We check the requirements for your address before design starts.</p>"
+     },
+     {
+      "question": "Can an ADU replace my garage?",
+      "answerHtml": "<p>Often yes. A garage can usually be converted into an ADU, or torn down and replaced with one, subject to local rules. We check zoning and permit requirements before starting the design.</p>"
+     },
+     {
+      "question": "Can I rent out my ADU?",
+      "answerHtml": "<p>Yes, in most cases. California requires ADU rentals to be longer than 30 days, so short-term vacation rentals are generally not allowed. Local rules vary, and we help you understand what applies to your property.</p>"
+     },
+     {
+      "question": "What’s included in your construction service?",
+      "answerHtml": "<p>Our construction service covers the work of building your ADU: foundation, framing, roofing, plumbing, electrical, HVAC, insulation, drywall, finishes, and final inspection. Your agreement lists exactly what is included.</p>"
+     },
+     {
+      "question": "Do you provide a warranty?",
+      "answerHtml": "<p>Yes. We provide a construction warranty and go over its coverage and terms with you before the project begins.</p>"
+     },
+     {
+      "question": "How do inspections work?",
+      "answerHtml": "<p>The city inspects the work at several stages of construction. We schedule the inspections and coordinate with the inspector, so work continues once each stage passes.</p>"
+     },
+     {
+      "question": "What if something changes during construction?",
+      "answerHtml": "<p>If a change comes up, we review it with you first. We explain any effect on cost or timeline and proceed only once you approve.</p>"
+     }
+    ]
+   },
+   "questions2": null,
+   "title3": null,
+   "questions3": null,
+   "title4": null,
+   "questions4": null,
+   "title5": null,
+   "questions5": null,
+   "title6": null,
+   "questions6": null
+  }
+ }
+}
