@@ -14967,6 +14967,12 @@
           "primaryKey": false,
           "notNull": false
         },
+        "created": {
+          "name": "created",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
         "title": {
           "name": "title",
           "type": "varchar",
@@ -15041,6 +15047,18 @@
         },
         "tour3d_url": {
           "name": "tour3d_url",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "search_title": {
+          "name": "search_title",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "search_description": {
+          "name": "search_description",
           "type": "varchar",
           "primaryKey": false,
           "notNull": false
@@ -15461,6 +15479,12 @@
           "primaryKey": false,
           "notNull": false
         },
+        "version_created": {
+          "name": "version_created",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
         "version_title": {
           "name": "version_title",
           "type": "varchar",
@@ -15535,6 +15559,18 @@
         },
         "version_tour3d_url": {
           "name": "version_tour3d_url",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "version_search_title": {
+          "name": "version_search_title",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "version_search_description": {
+          "name": "version_search_description",
           "type": "varchar",
           "primaryKey": false,
           "notNull": false
@@ -15785,6 +15821,12 @@
           "primaryKey": false,
           "notNull": false
         },
+        "created": {
+          "name": "created",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
         "title": {
           "name": "title",
           "type": "varchar",
@@ -15841,6 +15883,18 @@
         },
         "intro_html": {
           "name": "intro_html",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "search_title": {
+          "name": "search_title",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "search_description": {
+          "name": "search_description",
           "type": "varchar",
           "primaryKey": false,
           "notNull": false
@@ -16034,6 +16088,12 @@
           "primaryKey": false,
           "notNull": false
         },
+        "version_created": {
+          "name": "version_created",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
         "version_title": {
           "name": "version_title",
           "type": "varchar",
@@ -16090,6 +16150,18 @@
         },
         "version_intro_html": {
           "name": "version_intro_html",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "version_search_title": {
+          "name": "version_search_title",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "version_search_description": {
+          "name": "version_search_description",
           "type": "varchar",
           "primaryKey": false,
           "notNull": false
@@ -33432,6 +33504,6 @@
     "tables": {},
     "columns": {}
   },
-  "id": "fe7c49d5-495c-4f73-a0b4-d58c54f8fbbd",
+  "id": "1513ea42-111e-4dc4-8535-469500155509",
   "prevId": "00000000-0000-0000-0000-000000000000"
 }

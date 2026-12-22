@@ -3,11 +3,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
-import { BLOG_DIR, blogPath, CATEGORIES, guideFilesFromEdit, POST_SITES, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem, postSeoText, postValues, slugFrom, type PostValues } from '../src/contentTypes/posts';
+import { BLOG_DIR, blogPath, CATEGORIES, guideFilesFromEdit, POST_SITES, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem, postSeoText, postValues, type PostValues } from '../src/contentTypes/posts';
 import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from '../src/contentTypes/cmsLists';
+import type { ContentStore } from '../src/cityPages/store';
 import { mergeValues } from '../src/contentTypes/mergePublish';
-import { PROJECTS_DIR, PROJECT_SITES, projectFileFromEdit, projectFromFile } from '../src/contentTypes/projects';
-import { EVENTS_DIR, EVENT_SITES, eventFileFromEdit, eventFromFile } from '../src/contentTypes/events';
+import { PROJECTS_DIR, PROJECT_SITES, newProjectFile, newProjectProblem, projectFile, projectFileFromEdit, projectFromFile, projectProblem } from '../src/contentTypes/projects';
+import { addressTaken, pathOf, slugFrom, slugProblem } from '../src/contentTypes/newEntry';
+import { EVENTS_DIR, EVENT_SITES, dayEnd, eventFile, eventFileFromEdit, eventFromFile, eventProblem, newEventFile, newEventProblem } from '../src/contentTypes/events';
 import { same } from '../src/cityPages/convert';
 import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
@@ -128,6 +130,58 @@ for (const site of EVENT_SITES) {
   }
 }
 console.log(`${evCount} events: written back unchanged`);
+
+// 4b. A project and an event made in the CMS ("Create new"): their file, read back and written again, stays the same;
+// bad addresses and values are refused
+{
+  const now = '2026-12-22T00:00:00.000Z';
+  const photo = { url: 'https://example.com/a.jpg', alt: 'ADU' };
+  const project = {
+    title: 'Oak ADU, 612 sq. ft.', location: 'Davis, CA', area: '612', bedrooms: '1', bathrooms: '1.5', descriptionHtml: 'A bright one bedroom ADU with a full kitchen & a covered porch.',
+    featuredPhotos: Array(5).fill(photo), gallery: [photo],
+  };
+  const event = { title: 'Open House', date: 'January 23, 2027', startTime: '11:00 am', locationName: 'Oak Park', heroImageUrl: photo.url, introHtml: 'Come and see a finished ADU & meet the team.\n\nCoffee is free.' };
+  for (const site of ['main', 'reno'] as const) {
+    const pFile = projectFile(site, 'oak-adu');
+    const p = newProjectFile(site, 'oak-adu', project, now);
+    const e = newEventFile(site, 'open-house', event, now);
+    assert.equal(newProjectProblem(JSON.parse(p)), null);
+    assert.equal(newEventProblem(JSON.parse(e)), null);
+    const pForm = projectFromFile(site, pFile, p);
+    const eForm = eventFromFile(site, eventFile(site, 'open-house'), e);
+    assert.equal(projectFileFromEdit(p, pForm).text, p, `new ${site} project roundtrip mismatch`);
+    assert.equal(eventFileFromEdit(e, eForm).text, e, `new ${site} event roundtrip mismatch`);
+    const p2 = projectFileFromEdit(p, { ...pForm, location: 'Woodland, CA' }).text;
+    assert.equal(JSON.parse(p2).location, 'Woodland, CA');
+    assert.equal(projectProblem(p, p2), null);
+    const e2 = eventFileFromEdit(e, { ...eForm, startTime: '9:15 am' }).text;
+    assert.equal(JSON.parse(e2).startTime, '9:15 am');
+    assert.equal(eventProblem(e, e2), null);
+  }
+  const badProject = (edit: Record<string, any>, site = 'main') => newProjectProblem(JSON.parse(newProjectFile(site, 'x', { ...project, ...edit }, now)));
+  for (const edit of [{ title: '' }, { area: '612 sq ft' }, { bedrooms: 'two' }, { featuredPhotos: [photo] }, { gallery: [] }, { gallery: [{ url: 'a.jpg' }] }, { videoUrl: 'https://vimeo.com/1' }]) assert(badProject(edit), `not refused: ${JSON.stringify(edit)}`);
+  assert(badProject({ highlightsHtml: 'Our Nevada contractor license #12345' }, 'reno'), 'a Nevada licence is refused');
+  const badEvent = (edit: Record<string, any>) => newEventProblem(JSON.parse(newEventFile('main', 'x', { ...event, ...edit }, now)));
+  for (const edit of [{ date: '' }, { date: 'February 30, 2027' }, { startTime: '25:00' }, { introHtml: '<p>Hi <b>there</p>' }, { heroImageUrl: '' }]) assert(badEvent(edit), `not refused: ${JSON.stringify(edit)}`);
+  assert.equal(dayEnd('January 23, 2027')?.toISOString(), '2027-01-24T07:59:59.000Z');
+
+  assert.equal(slugFrom('L-Shaped ADU, 640 sq. ft.'), 'l-shaped-adu-640-sq-ft');
+  for (const slug of ['', 'Oak Park', 'oak--park', '-oak', 'oak/park', 'page']) assert(slugProblem(slug), `not refused: ${slug}`);
+  let redirects = await read('redirects.mjs');
+  const store = {
+    read: async (path: string) => {
+      const text = path === 'redirects.mjs' ? redirects : await read(path).catch(() => null);
+      return text === null ? null : { path, text, sha: '' };
+    },
+  } as ContentStore;
+  const taken = (site: string, slug: string) => addressTaken(store, pathOf('project', site, slug), projectFile(site, slug));
+  assert(await taken('main', '393-sqft-adu'));
+  assert(await taken('reno', '393-sqft-adu'));
+  assert.equal(await taken('main', 'an-address-nobody-uses'), null);
+  redirects += "\n  ...both('/project/an-old-address/', '/project/393-sqft-adu/', true),";
+  for (const site of ['main', 'reno']) assert(await taken(site, 'an-old-address'), 'an old address is refused');
+}
+console.log('new project and event: written, read back and written again unchanged; bad ones refused');
 
 // 5. Models (model-styles.json)
 const modRaw = await read(MODEL_STYLES_FILE);

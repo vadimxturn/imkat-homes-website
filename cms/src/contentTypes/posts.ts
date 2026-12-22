@@ -189,6 +189,5 @@ export function postProblem(kind: PostKind, path: string, was: PostValues | null
 
 // ---- the address of a new post
 
-export const slugFrom = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80).replace(/-+$/, '');
-/** Folders of the website, addresses it redirects (redirects.mjs) and pages built in its code */
+/** Folders of the website, and pages built in its code */
 export const RESERVED = ['admin', 'api', 'wp', 'wp-css', 'wp-data', 'wp-svg', 'wp-admin', 'wp-content', 'wp-json', 'sitemap', 'robots', 'feed', 'cities', 'city', 'category', 'author', 'packages', 'promo', 'project', 'projects', 'blog', 'events', 'event', 'models', 'model-category', 'contact', 'financing-2', 'garage-conversion', 'reno', 'main', 'imkhome'];

@@ -8,8 +8,9 @@ import { ConflictError, contentStore, type StoredFile } from '../cityPages/store
 import { mergeValues } from '../contentTypes/mergePublish';
 import {
   blogFile, blogPath, guideFilesFromEdit, POST_LABELS, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem,
-  postSeoText, postValues, RESERVED, slugFrom, type PostKind, type PostSite, type PostValues,
+  postSeoText, postValues, RESERVED, type PostKind, type PostSite, type PostValues,
 } from '../contentTypes/posts';
+import { addressTaken as takenByPage, slugFrom } from '../contentTypes/newEntry';
 import { SEO_FILES } from '../contentTypes/seoPages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 
@@ -54,12 +55,14 @@ async function addressTaken(site: PostSite, slug: string): Promise<boolean> {
   const path = blogPath(site, slug);
   if (RESERVED.includes(slug)) return true;
   const store = contentStore();
+  // the copied pages, and old addresses that lead to another page
+  if (await takenByPage(store, path, blogFile(site, slug))) return true;
   const read = async (file: string) => { const f = await store.read(file); return f ? JSON.parse(f.text) : null; };
   if (site === 'main' && (await store.list('content/franchises')).includes(`content/franchises/${slug}.json`)) return true;
-  const [main, reno, extra, services, guides, moved, ...landing] = await Promise.all(
-    [SEO_FILES.main, SEO_FILES.reno, 'content/extra/pages.json', 'content/extra/reno-services.json', POSTS_FILE, 'content/landing/redirects.json', 'content/landing/city-pages.json', 'content/landing/general-pages.json', 'content/landing/single-pages.json'].map(read),
+  const [services, guides, moved, ...landing] = await Promise.all(
+    ['content/extra/reno-services.json', POSTS_FILE, 'content/landing/redirects.json', 'content/landing/city-pages.json', 'content/landing/general-pages.json', 'content/landing/single-pages.json'].map(read),
   );
-  return [main, reno, extra, services].some((pages) => pages && path in pages) || (guides ?? []).some((p: Obj) => p.path === path) || (moved ?? []).some((r: Obj) => r.source === path) || landing.some((l) => (l ?? []).some((p: Obj) => p.path === path));
+  return path in (services ?? {}) || (guides ?? []).some((p: Obj) => p.path === path) || (moved ?? []).some((r: Obj) => r.source === path) || landing.some((l) => (l ?? []).some((p: Obj) => p.path === path));
 }
 
 /** Google results (SEO) has its own entry for a copied post: it shows the same texts */

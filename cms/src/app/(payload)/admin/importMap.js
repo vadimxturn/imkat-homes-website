@@ -1,6 +1,7 @@
 import { PageEditor as PageEditor_82abc6a6a9e3e1909b994c8b06451091 } from '../../../components/PageEditor'
 import { SiteCell as SiteCell_b016ae6d863a576591047f8f1dd3aee4 } from '../../../components/cells'
 import { SuperOnlyField as SuperOnlyField_e4860db4ddbe7ebb17cc6dcbacaf3e50 } from '../../../components/SuperOnlyField'
+import { NewEntryField as NewEntryField_e4860db4ddbe7ebb17cc6dcbacaf3e50 } from '../../../components/SuperOnlyField'
 import { PostPhoto as PostPhoto_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
 import { PostBody as PostBody_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
 import { PostCategory as PostCategory_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
@@ -19,6 +20,7 @@ export const importMap = {
   "/components/PageEditor#PageEditor": PageEditor_82abc6a6a9e3e1909b994c8b06451091,
   "/components/cells#SiteCell": SiteCell_b016ae6d863a576591047f8f1dd3aee4,
   "/components/SuperOnlyField#SuperOnlyField": SuperOnlyField_e4860db4ddbe7ebb17cc6dcbacaf3e50,
+  "/components/SuperOnlyField#NewEntryField": NewEntryField_e4860db4ddbe7ebb17cc6dcbacaf3e50,
   "/components/PostFields#PostPhoto": PostPhoto_d1fd4807f39abe50d6c98815d814ff65,
   "/components/PostFields#PostBody": PostBody_d1fd4807f39abe50d6c98815d814ff65,
   "/components/PostFields#PostCategory": PostCategory_d1fd4807f39abe50d6c98815d814ff65,
