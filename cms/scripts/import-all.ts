@@ -5,7 +5,7 @@ import { getPayload } from 'payload';
 import config from '@payload-config';
 import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesFromJson } from '../src/contentTypes/sites';
-import { POSTS_FILE, postFromEntry, postHtmlFile } from '../src/contentTypes/posts';
+import { BLOG_DIR, blogPath, isoDay, POST_SITES, POSTS_FILE, postFromFile, postFromGuide, postHtmlFile } from '../src/contentTypes/posts';
 import { EVENTS_DIR, EVENT_SITES, eventFromFile } from '../src/contentTypes/events';
 import { PROJECTS_DIR, PROJECT_SITES, projectFromFile } from '../src/contentTypes/projects';
 import { MODEL_STYLES_FILE, modelStyleFromEntry } from '../src/contentTypes/cmsLists';
@@ -58,18 +58,30 @@ if (want('site-settings')) {
   }
 }
 
-// 2. Posts
+// 2. Posts: the posts copied from live and the ones made here (content/blog-posts/), then the Reno guide articles
 if (want('posts')) {
+  let total = 0;
+  for (const site of POST_SITES) {
+    const seo = JSON.parse((await store.read(SEO_FILES[site]))!.text) as Record<string, any>;
+    const files = (await store.list(`${BLOG_DIR}/${site}`)).filter((f) => f.endsWith('.json'));
+    for (const file of files) {
+      const slug = file.split('/').pop()!.replace(/\.json$/, '');
+      const f = (await store.read(file))!;
+      const p = postFromFile(site, slug, f.text, seo[blogPath(site, slug)]);
+      await save('posts', 'path', { ...p, isoDate: isoDay(p.date), fileSha: f.sha, _status: 'published' as const });
+      total++;
+    }
+  }
+  payload.logger.info(`read ${total} blog posts`);
   const postsFile = await store.read(POSTS_FILE);
   if (postsFile) {
     const entries = JSON.parse(postsFile.text) as Array<Record<string, any>>;
     for (const entry of entries) {
       const htmlFile = await store.read(postHtmlFile(entry.id));
-      const f = postFromEntry(entry, htmlFile?.text ?? '');
-      const data = { ...f, fileSha: postsFile.sha, htmlSha: htmlFile?.sha ?? '', htmlSource: htmlFile?.text ?? '', _status: 'published' as const };
-      await save('posts', 'slug', data);
+      if (!htmlFile) throw new Error(`Missing ${postHtmlFile(entry.id)}`);
+      await save('posts', 'path', { ...postFromGuide(entry, htmlFile.text), isoDate: entry.isoDate, fileSha: postsFile.sha, _status: 'published' as const });
     }
-    payload.logger.info(`read ${entries.length} posts`);
+    payload.logger.info(`read ${entries.length} Reno guide articles`);
   }
 }
 

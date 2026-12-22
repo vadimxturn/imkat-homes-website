@@ -1,4 +1,4 @@
-import { APIError, type CollectionConfig } from 'payload';
+import { APIError, type CollectionConfig, type PayloadRequest } from 'payload';
 import { assertCanPublish, editSeoOwnSites, siteAccess } from '../access/roles';
 import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
@@ -6,6 +6,14 @@ import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../contentTypes/seoPages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
+
+/** A blog post copied from live shows the same texts on its Google tab */
+async function sameInPost(doc: { path: string; title?: string | null; description?: string | null }, req: PayloadRequest) {
+  const { docs } = await req.payload.find({ collection: 'posts', where: { and: [{ path: { equals: doc.path } }, { kind: { equals: 'wordpress' } }] }, limit: 1, depth: 0, draft: true, overrideAccess: true, req });
+  const p = docs[0];
+  if (p && p._status !== 'draft' && (p.title !== doc.title || p.description !== doc.description))
+    await req.payload.update({ collection: 'posts', id: p.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true }, depth: 0, overrideAccess: true, req });
+}
 
 export const SeoPages: CollectionConfig = {
   slug: 'seo-pages',
@@ -52,7 +60,15 @@ export const SeoPages: CollectionConfig = {
           if (e instanceof ConflictError) throw new APIError(`${e.message}. Re-import before editing.`, 409, null, true);
           throw e;
         }
+        // on req: the reads above replaced its context
+        req.context.seoPublished = true;
         return data;
+      },
+    ],
+    afterChange: [
+      async ({ doc, req }) => {
+        if (req.context.seoPublished) await sameInPost(doc, req);
+        return doc;
       },
     ],
   },

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
-import { POSTS_FILE, postFromEntry, postHtmlFile, postsJsonFromEdit } from '../src/contentTypes/posts';
+import { BLOG_DIR, blogPath, CATEGORIES, guideFilesFromEdit, POST_SITES, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem, postSeoText, postValues, slugFrom, type PostValues } from '../src/contentTypes/posts';
 import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from '../src/contentTypes/cmsLists';
 import { mergeValues } from '../src/contentTypes/mergePublish';
 import { PROJECTS_DIR, PROJECT_SITES, projectFileFromEdit, projectFromFile } from '../src/contentTypes/projects';
@@ -26,16 +26,77 @@ const sitesOut = sitesToJson(sitesRaw, sitesForm);
 assert.equal(sitesOut.text, sitesRaw, 'sites.json roundtrip mismatch');
 console.log('sites.json: written back unchanged');
 
-// 2. Posts (20 Reno guides)
-const postsRaw = await read(POSTS_FILE);
-const postsArr = JSON.parse(postsRaw) as Array<Record<string, any>>;
-for (const entry of postsArr) {
-  const html = await read(postHtmlFile(entry.id));
-  const form = postFromEntry(entry, html);
-  const out = postsJsonFromEdit(postsRaw, entry.id, form);
-  assert.equal(out.text, postsRaw, `posts roundtrip mismatch on ${entry.id}`);
+// 2. Blog posts: every one written back unchanged; an edit changes only its own line, part or file
+{
+  // as Postgres gives a JSON field back: keys in its own order
+  const db = <T,>(v: T): T => JSON.parse(JSON.stringify(v, (_, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.entries(x).sort(([p], [q]) => p.length - q.length || (p < q ? -1 : 1))) : x)));
+  const lines = (before: string, after: string) => { const n = after.split('\n'); return before.split('\n').filter((l, i) => l !== n[i]).length; };
+  let total = 0;
+  for (const site of POST_SITES) {
+    const seoRaw = await read(SEO_FILES[site]);
+    const seo = JSON.parse(seoRaw) as Record<string, any>;
+    const names = await fs.readdir(path.join(ROOT, BLOG_DIR, site));
+    for (const name of names) {
+      const raw = await read(`${BLOG_DIR}/${site}/${name}`);
+      const slug = name.replace(/\.json$/, '');
+      const at = blogPath(site, slug);
+      const p = postFromFile(site, slug, raw, seo[at]);
+      const v = postValues(db(p));
+      assert.equal(p.path, at);
+      assert.ok(postFileText(raw, at, v, p).text === raw, `${at}: not written back unchanged`);
+      if (p.kind === 'wordpress') assert.ok(!postSeoText(seoRaw, at, v).changed, `${at}: search texts not written back unchanged`);
+      assert.equal(postProblem(p.kind, at, v, v), null);
+      const edit = (change: Partial<PostValues>) => postFileText(raw, at, { ...v, ...change }, p).text;
+      assert.equal(lines(raw, edit({ h1: 'Edited title' })), 1, `${at}: title`);
+      assert.equal(lines(raw, edit({ date: 'January 2, 2027' })), 1, `${at}: date`);
+      const last = v.body.length - 1;
+      assert.equal(lines(raw, edit({ body: v.body.map((x, i) => (i === last ? { ...x, html: '<p>Edited</p>' } : x)) })), 1, `${at}: a part`);
+      const next = JSON.parse(edit({ photo: 'https://example.com/a.webp' }));
+      assert.equal(next.photo.url, 'https://example.com/a.webp');
+      total++;
+    }
+    // the search texts of one post change only that record
+    const one = names[0]!.replace(/\.json$/, '');
+    const p = postFromFile(site, one, await read(`${BLOG_DIR}/${site}/${names[0]}`), seo[blogPath(site, one)]);
+    assert.equal(lines(seoRaw, postSeoText(seoRaw, blogPath(site, one), { ...postValues(p), title: 'Edited' }).text), 1);
+  }
+  console.log(`${total} blog posts: written back unchanged`);
+
+  const json = await read(POSTS_FILE);
+  const guides = JSON.parse(json) as Record<string, any>[];
+  for (const e of guides) {
+    const html = await read(postHtmlFile(e.id));
+    const v = postValues(db(postFromGuide(e, html)));
+    const same = guideFilesFromEdit(json, html, e.id, v);
+    assert.ok(same.json === json && same.html === html && !same.changed, `${e.path}: not written back unchanged`);
+    const again = (w: PostValues) => { const f = guideFilesFromEdit(json, html, e.id, w); return { ...f, v: postValues(postFromGuide(JSON.parse(f.json).find((x: any) => x.id === e.id), f.html)) }; };
+    const edited = again({ ...v, body: v.body.map((x, i) => (i === 1 ? { ...x, html: '<p>Edited</p>' } : x)) });
+    assert.equal(edited.json, json);
+    assert.ok(edited.html.startsWith(html.slice(0, html.indexOf('id="section-2"'))) || v.body[1]!.id !== 'section-2');
+    // a part added at the top and the last removed: the rest reads the same
+    const body = [{ id: 'section-99', title: 'New & old', html: '<p>New</p>' }, ...v.body.slice(0, -1)];
+    assert.deepEqual(again({ ...v, body }).v.body, body, `${e.path}: parts`);
+  }
+  console.log(`${guides.length} Reno guide articles: written back unchanged`);
+
+  // a new post, and what is refused
+  const v: PostValues = { h1: 'A new post', category: CATEGORIES[0]!, date: 'December 22, 2026', photo: 'https://example.com/a.webp', photoAlt: 'A house', body: [{ id: 'section-0', title: '', html: '<p>Hello</p>' }, { id: 'section-1', title: 'One', html: '<p>Text</p>' }], title: 'A new post', description: 'What this post is about, in a sentence that is long enough.', approved: true, hidden: false };
+  assert.equal(postProblem('new', '/a-new-post/', null, v), null);
+  const { text } = postFileText(null, '/a-new-post/', v, {});
+  const back = postFromFile('main', 'a-new-post', text);
+  assert.equal(back.kind, 'new');
+  assert.deepEqual(postValues(back), v);
+  assert.ok(!postFileText(text, '/a-new-post/', postValues(back), back).changed);
+  assert.equal(JSON.parse(postFileText(text, '/a-new-post/', { ...v, hidden: true }, {}).text).hidden, true);
+  const body = (x: object) => ({ body: [v.body[0]!, { ...v.body[1]!, ...x }] });
+  for (const [change, at] of [
+    [{ h1: '' }], [{ h1: '<b>x</b>' }], [{ category: 'Other' }], [{ date: '2026-12-22' }], [{ date: 'February 31, 2026' }], [{ photo: '' }], [{ photo: '/api/media/a.png' }], [{ description: 'Short' }], [{ body: [] }],
+    [body({ title: '' })], [body({ html: '' })], [body({ html: '<p onclick="x">a</p>' })], [body({ html: '<iframe src="x"></iframe>' })], [body({ id: 'section-0' })], [body({ html: '<p>We are licensed in Nevada.</p>' }), '/reno/a/'],
+  ] as [Partial<PostValues>, string?][]) assert.ok(postProblem('new', at ?? '/a/', null, { ...v, ...change }), `not refused: ${JSON.stringify(change)}`);
+  assert.ok(postProblem('wordpress', '/a/', v, { ...v, hidden: true }));
+  assert.equal(slugFrom('What’s New: ADU Rules & Costs (2027)?'), 'whats-new-adu-rules-and-costs-2027');
+  console.log('a new post is written and read back; bad values are refused');
 }
-console.log(`${postsArr.length} posts: written back unchanged`);
 
 // 3. Projects (main + reno)
 let projCount = 0;

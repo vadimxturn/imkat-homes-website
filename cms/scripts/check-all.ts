@@ -4,7 +4,7 @@ import { getPayload } from 'payload';
 import config from '@payload-config';
 import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesToJson } from '../src/contentTypes/sites';
-import { POSTS_FILE, postsJsonFromEdit } from '../src/contentTypes/posts';
+import { blogFile, blogPath, guideFilesFromEdit, POSTS_FILE, postFileText, postHtmlFile, postSeoText, postValues, type PostSite } from '../src/contentTypes/posts';
 import { eventFile, eventFileFromEdit } from '../src/contentTypes/events';
 import { projectFile, projectFileFromEdit } from '../src/contentTypes/projects';
 import { MODEL_STYLES_FILE, modelStylesJsonFromEdit } from '../src/contentTypes/cmsLists';
@@ -26,10 +26,18 @@ if (sitesFile && sitesToJson(sitesFile.text, sitesDoc as any).changed) bad.push(
 
 const postsFile = await store.read(POSTS_FILE);
 const postsRes = await payload.find({ collection: 'posts', limit: 500 });
-if (postsFile) {
-  for (const d of postsRes.docs) {
-    if (postsJsonFromEdit(postsFile.text, d.slug, d as any).changed) bad.push(`post ${d.slug}`);
+const postSeo = { main: (await store.read(SEO_FILES.main))!.text, reno: (await store.read(SEO_FILES.reno))!.text };
+for (const d of postsRes.docs as Record<string, any>[]) {
+  const values = postValues(d);
+  const site = d.site as PostSite;
+  if (d.kind === 'guide') {
+    const html = await store.read(postHtmlFile(d.slug));
+    if (!postsFile || !html || guideFilesFromEdit(postsFile.text, html.text, d.slug, values).changed) bad.push(`post ${d.path}`);
+    continue;
   }
+  if (d.kind === 'new' && !d.fileSha) continue; // a draft that is not on the website yet
+  const f = await store.read(blogFile(site, d.slug));
+  if (!f || postFileText(f.text, d.path, values, d).changed || (d.kind === 'wordpress' && postSeoText(postSeo[site], blogPath(site, d.slug), values).changed)) bad.push(`post ${d.path}`);
 }
 
 const projRes = await payload.find({ collection: 'projects', limit: 500 });

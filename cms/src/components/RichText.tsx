@@ -2,7 +2,7 @@
 // A text with bold, links and lists, edited as it reads instead of as HTML. The page's own markup around the text stays:
 // the browser edits the same elements the website draws. Pasted text comes in without its styles.
 import { useEffect, useRef, useState } from 'react';
-import { Bold, Link2, List, Unlink } from 'lucide-react';
+import { Bold, Heading3, Link2, List, Unlink } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 
@@ -15,10 +15,29 @@ function inert(html: string): string {
   return doc.body.innerHTML;
 }
 
-export function RichText({ label, value, onChange, block }: { label: string; value: string; onChange: (html: string) => void; /** a new text starts as a paragraph */ block?: boolean }) {
+const isLoose = (n: ChildNode) => (n instanceof Element ? !/^(P|DIV|UL|OL|H[1-6]|TABLE|FIGURE|BLOCKQUOTE|ARTICLE|SECTION|HR)$/.test(n.tagName) : n.nodeType === Node.TEXT_NODE && Boolean(n.textContent?.trim()));
+const hasLoose = (el: Element) => [...el.childNodes].some(isLoose);
+/** The browser leaves the first line typed into an empty box without its <p> */
+function wrapLoose(el: Element) {
+  let p: HTMLParagraphElement | null = null;
+  for (const n of [...el.childNodes]) {
+    if (n instanceof Element && !isLoose(n)) p = null;
+    else if (p) p.append(n);
+    else if (isLoose(n)) {
+      p = document.createElement('p');
+      n.replaceWith(p);
+      p.append(n);
+    }
+  }
+  el.querySelectorAll(':scope > p').forEach((q) => !q.textContent?.trim() && !q.querySelector('img') && q.remove());
+}
+
+export function RichText({ label, value, onChange, block, headings }: { label: string; value: string; onChange: (html: string) => void; /** a new text starts as a paragraph */ block?: boolean; /** small headings inside the text (blog articles) */ headings?: boolean }) {
   const box = useRef<HTMLDivElement>(null);
   const last = useRef<string | null>(null);
   const range = useRef<Range | null>(null);
+  /** the text came with every line in a block (or empty): typed lines get one too; other stored text stays as it is */
+  const inBlocks = useRef(true);
   const [link, setLink] = useState<string | null>(null);
   const lists = block || BLOCK.test(value);
 
@@ -26,6 +45,7 @@ export function RichText({ label, value, onChange, block }: { label: string; val
   useEffect(() => {
     if (box.current && value !== last.current) {
       box.current.innerHTML = inert(value);
+      inBlocks.current = !hasLoose(box.current);
       last.current = value;
     }
   }, [value]);
@@ -65,6 +85,7 @@ export function RichText({ label, value, onChange, block }: { label: string; val
           <button type="button" className={tool} aria-label="Link" title="Link" onClick={openLink}><Link2 size={15} /></button>
           <button type="button" className={tool} aria-label="Remove link" title="Remove link" onClick={() => (keep(), run('unlink'))}><Unlink size={15} /></button>
           {lists && <button type="button" className={tool} aria-label="List" title="List" onClick={() => (keep(), run('insertUnorderedList'))}><List size={15} /></button>}
+          {headings && <button type="button" className={tool} aria-label="Small heading" title="Small heading" onClick={() => (keep(), run('formatBlock', document.queryCommandValue('formatBlock') === 'h3' ? '<p>' : '<h3>'))}><Heading3 size={15} /></button>}
         </div>
         {link !== null && (
           <div className="flex items-end gap-2 border-b border-border bg-subtle p-2">
@@ -98,8 +119,8 @@ export function RichText({ label, value, onChange, block }: { label: string; val
           onClick={(e) => (e.target as Element).closest('a') && e.preventDefault()}
           onBlur={() => {
             const el = box.current!;
-            if (block && el.textContent?.trim() && !BLOCK.test(el.innerHTML)) {
-              el.innerHTML = `<p>${el.innerHTML}</p>`;
+            if (block && inBlocks.current && hasLoose(el)) {
+              wrapLoose(el);
               emit();
             }
           }}

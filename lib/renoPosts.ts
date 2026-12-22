@@ -1,8 +1,9 @@
-// Page records of the new Reno articles (content/extra/reno-posts.json, task C8, docs/reno-blog.md). Their pages are
+// Page records of the posts made in the CMS (content/blog-posts/, lib/data/postEdits.ts) and of the new Reno articles (content/extra/reno-posts.json, task C8, docs/reno-blog.md). Their pages are
 // drawn by components/templates/PostTemplate.tsx from lib/data/posts.ts. Each article stays noindex and out of
 // /sitemap.xml while approved === false.
 import renoGuides from '@/content/extra/reno-posts.json';
-import { allPosts, RENO_GUIDE_FRAME } from '@/lib/data/posts';
+import { allPosts, getPost, newPostFrame, RENO_GUIDE_FRAME } from '@/lib/data/posts';
+import { addedPosts, isoDay } from '@/lib/data/postEdits';
 import { plain } from '@/lib/html/elements';
 import type { PageRecord } from '@/types/content';
 import type { Post } from '@/types/post';
@@ -58,6 +59,29 @@ export function buildRenoPosts(captured: Record<string, PageRecord>): Record<str
       robots: m.approved ? 'index, follow' : 'nofollow, noindex',
       schema: faq ? [articleSchema(post, m), faq] : [articleSchema(post, m)],
     };
+  }
+  return pages;
+}
+
+/** The posts made in the CMS: a stored post's page record with their own search texts and data */
+export function buildNewPosts(captured: Record<string, PageRecord>): Record<string, PageRecord> {
+  const pages: Record<string, PageRecord> = {};
+  for (const site of ['main', 'reno'] as const) {
+    const frame = captured[newPostFrame(site)]!;
+    for (const p of addedPosts(site)) {
+      if (captured[p.path]) throw new Error(`content/blog-posts: ${p.path} is already a page of the site`);
+      const meta = { path: p.path, title: p.searchTitle!, description: p.description ?? '', isoDate: isoDay(p.date), approved: p.approved !== false };
+      pages[p.path] = {
+        ...frame,
+        id: `extra:${p.path}`,
+        title: meta.title,
+        description: meta.description,
+        ogImage: p.photo.url,
+        robots: meta.approved ? 'index, follow' : 'nofollow, noindex',
+        // the common questions stand under every post
+        schema: [articleSchema(getPost(p.path)!, meta), ...frame.schema.filter((s) => s.includes('"FAQPage"'))],
+      };
+    }
   }
   return pages;
 }

@@ -2134,40 +2134,55 @@ export interface Event {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * The Reno guide articles. Publish puts the change on the website.
+ * Every blog post. “Create new” makes a post: Publish puts it on the website and in the blog list.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "posts".
  */
 export interface Post {
   id: number;
-  franchise?: string | null;
-  slug: string;
-  path: string;
-  fileSha: string;
-  htmlSha: string;
-  htmlSource: string;
-  category?: string | null;
-  date?: string | null;
-  isoDate?: string | null;
-  approved?: boolean | null;
-  title: string;
+  /**
+   * The large title on the page, and on its card in the blog list
+   */
   h1?: string | null;
-  description?: string | null;
-  media?: (number | null) | Media;
   photo?: string | null;
-  photoAlt?: string | null;
-  sections?:
+  body?:
     | {
-        sectionId?: string | null;
-        title?: string | null;
-        id?: string | null;
-      }[]
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
     | null;
   /**
-   * Article HTML body (content/extra/reno-posts/<slug>.html)
+   * What Google shows as the title. Empty: the title of the post. Best under 60 characters.
    */
-  articleHtml?: string | null;
+  title?: string | null;
+  /**
+   * One or two sentences, 50 to 160 characters.
+   */
+  description?: string | null;
+  approved?: boolean | null;
+  franchise?: string | null;
+  /**
+   * Cannot be changed after the first save
+   */
+  site?: ('main' | 'reno') | null;
+  category?: string | null;
+  date?: string | null;
+  slug?: string | null;
+  /**
+   * Tick and publish: the page and its card disappear. The post stays here.
+   */
+  hidden?: boolean | null;
+  path?: string | null;
+  kind?: ('wordpress' | 'guide' | 'new') | null;
+  photoAlt?: string | null;
+  photoWidth?: number | null;
+  photoHeight?: number | null;
+  isoDate?: string | null;
+  fileSha?: string | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
@@ -3992,30 +4007,25 @@ export interface EventsSelect<T extends boolean = true> {
  * via the `definition` "posts_select".
  */
 export interface PostsSelect<T extends boolean = true> {
+  h1?: T;
+  photo?: T;
+  body?: T;
+  title?: T;
+  description?: T;
+  approved?: T;
   franchise?: T;
-  slug?: T;
-  path?: T;
-  fileSha?: T;
-  htmlSha?: T;
-  htmlSource?: T;
+  site?: T;
   category?: T;
   date?: T;
-  isoDate?: T;
-  approved?: T;
-  title?: T;
-  h1?: T;
-  description?: T;
-  media?: T;
-  photo?: T;
+  slug?: T;
+  hidden?: T;
+  path?: T;
+  kind?: T;
   photoAlt?: T;
-  sections?:
-    | T
-    | {
-        sectionId?: T;
-        title?: T;
-        id?: T;
-      };
-  articleHtml?: T;
+  photoWidth?: T;
+  photoHeight?: T;
+  isoDate?: T;
+  fileSha?: T;
   updatedAt?: T;
   createdAt?: T;
   _status?: T;

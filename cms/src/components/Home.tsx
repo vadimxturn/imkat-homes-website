@@ -11,7 +11,7 @@ const BUTTONS: Omit<HomeCard, 'total'>[] = [
   { slug: 'client-city-pages', label: 'City pages', hint: 'The page of each city', unit: 'cities', group: 'Website' },
   { slug: 'projects', label: 'Projects', hint: 'Finished homes, their photos and facts', unit: 'projects', group: 'Website' },
   { slug: 'events', label: 'Events', hint: 'Open houses and seminars', unit: 'events', group: 'Website' },
-  { slug: 'posts', label: 'Blog', hint: 'Guide articles', unit: 'articles', group: 'Website' },
+  { slug: 'posts', label: 'Blog', hint: 'Every post, and new ones', unit: 'posts', group: 'Website' },
   { slug: 'media', label: 'Photos', hint: 'Upload and find photos', unit: 'photos', group: 'Website' },
   { slug: 'seo-pages', label: 'Google results', hint: 'The title and description Google shows', unit: 'pages', group: 'Settings' },
   { slug: 'franchise-pages', label: 'Office pages on Google', hint: 'The same for the office sites', unit: 'pages', group: 'Settings' },
@@ -26,7 +26,7 @@ const RECENT: { slug: CollectionSlug; label: string; title: string }[] = [
   { slug: 'projects', label: 'Project', title: 'title' },
   { slug: 'events', label: 'Event', title: 'title' },
   { slug: 'seo-pages', label: 'SEO', title: 'path' },
-  { slug: 'posts', label: 'Post', title: 'title' },
+  { slug: 'posts', label: 'Post', title: 'h1' },
 ];
 
 // the collections with a Site field (the others are not narrowed by the site picker)

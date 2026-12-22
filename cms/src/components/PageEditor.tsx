@@ -165,17 +165,18 @@ function PlainText({ f, v, set }: { f: PageField; v: string; set: (v: string) =>
   return (f.now as string).length > 80 ? <Textarea {...props} minRows={2} /> : <Input {...props} />;
 }
 
-function Photo({ v, now, set, page }: { v: PhotoValue; now: PhotoValue; set: (v: PhotoValue) => void; page: string }) {
+/** Also on the blog post form (PostFields.tsx) */
+export function Photo({ v, now, set, page }: { v: PhotoValue; now: PhotoValue; set: (v: PhotoValue) => void; page: string }) {
   const [ListDrawer, , { closeDrawer, openDrawer }] = useListDrawer({ collectionSlugs: ['media'], selectedCollection: 'media' });
   const [byAddress, setByAddress] = useState(false);
   // a photo of the website itself (/wp/img/…) is shown from there
   const src = v.src.startsWith('/') ? `https://imkat-homes-website.vercel.app${v.src}` : v.src;
   return (
     <div className="flex flex-col gap-3 rounded-xl bg-surface p-3 shadow-[var(--shadow-hairline)] sm:flex-row">
-      <img src={src} alt="" loading="lazy" className="h-28 w-40 shrink-0 rounded-lg bg-muted object-cover" />
+      {src ? <img src={src} alt="" loading="lazy" className="h-28 w-40 shrink-0 rounded-lg bg-muted object-cover" /> : <div className="grid h-28 w-40 shrink-0 place-items-center rounded-lg bg-muted text-fg-subtle"><ImageIcon size={22} aria-hidden /></div>}
       <div className="flex min-w-0 flex-1 flex-col gap-2">
         <div className="flex flex-wrap gap-2">
-          <Button type="button" size="sm" variant="outline" leadingIcon={<ImageIcon />} onClick={openDrawer}>Choose another photo</Button>
+          <Button type="button" size="sm" variant="outline" leadingIcon={<ImageIcon />} onClick={openDrawer}>{src ? 'Choose another photo' : 'Choose a photo'}</Button>
           <Button type="button" size="sm" variant="ghost" onClick={() => setByAddress(!byAddress)}>{byAddress ? 'Hide address' : 'Use a photo address'}</Button>
         </div>
         {byAddress && <Input size="sm" label="Photo address" value={v.src} onValueChange={(t) => set(t.trim() === now.src ? { ...now, alt: v.alt } : { src: t.trim(), alt: v.alt })} />}

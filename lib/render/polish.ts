@@ -6,6 +6,7 @@ import { responsive, lazyImages } from '@/lib/images';
 import { lightInline } from '@/lib/backgrounds';
 import { postList } from '@/lib/blogList';
 import { withProjectCards } from '@/lib/data/projectEdits';
+import { withPostCards } from '@/lib/data/postEdits';
 import { restoreCalculators } from '@/lib/calculator/fromCompact';
 
 // left over from the old WordPress cache plugin: it gives whole sections no height until they are drawn, so the page jumps
@@ -42,7 +43,7 @@ export interface PolishOptions {
 }
 
 export function polishHtml(html: string, { site, wpBase, reno, eager = 4 }: PolishOptions): string {
-  let out: string = fixCopy(localMedia(postList(restoreCalculators(withProjectCards(html)), wpBase)));
+  let out: string = fixCopy(localMedia(postList(restoreCalculators(withPostCards(withProjectCards(html))), wpBase)));
   out = singleH1(localLinks(withAlt(out), pathSet()));
   out = named(lazyImages(responsive(out), eager));
   if (!reno) out = oneRating(out);

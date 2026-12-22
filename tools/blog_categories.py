@@ -5,6 +5,7 @@ categories (its path without /reno/). This writes them everywhere a post's categ
   - every post card in the stored pages (<span class="post-category">)
   - the blog filter: public/wp/blog.json and public/wp/reno/blog.json, one list per category, and the filter buttons
     of /blog/ and /reno/blog/ (content/live-pages/blog/*.json)
+  - the CMS's file of each copied post (content/blog-posts/), unless its category was changed in the CMS: that one stays
 A featured post keeps its "Featured" badge. Safe to re-run. usage: blog_categories.py REPO
 """
 import glob, json, os, re, sys
@@ -34,12 +35,19 @@ for fp in sorted(set(glob.glob(J("content/wp/html/**/*.html"), recursive=True) +
     new = card.sub(lambda m: m.group(1) + esc(CATS.get(key(m.group(2)), m.group(3).replace("&amp;", "&"))) + m.group(4), html)
     open(fp, "w").write(new) if new != html else None
     changed += new != html
+posts = {json.load(open(f))["path"]: f for f in glob.glob(J("content/blog-posts/*/*.json"))}
 for p, pid in ids.items():
     cat = CATS.get(key(p))
     fp = J("content/wp/html", pid + ".html")
     if not cat or not os.path.exists(fp):
         continue
     html = open(fp).read()
+    was = re.search(r'<span class="post-badge category">([^<]*)</span>', html)
+    if p in posts and was:
+        raw = open(posts[p]).read(); d = json.loads(raw)
+        if d["category"] == was.group(1).replace("&amp;", "&") != cat:
+            d["category"] = cat
+            write(posts[p], raw, json.dumps(d, ensure_ascii=False, indent=2) + "\n")
     new = re.sub(r'<span class="post-badge category">[^<]*</span>', f'<span class="post-badge category">{esc(cat)}</span>', html, count=1)
     head = re.match(r"\s*<div\b[^>]*>", new).group(0)
     cls = re.sub(r"\bcategory-(?!featured\b)[a-z0-9-]+", "", head)

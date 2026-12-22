@@ -1,5 +1,6 @@
 // The blocks of types/liveBlocks.ts, drawn with the live markup so the live page styles and scripts apply. The widget
 // around each one is a component (components/sections/live/widgets.tsx).
+import { withPostSlide } from '@/lib/data/postEdits';
 import { attrs, card, cityCard, esc, phoneCard, photo, shortcode } from '@/lib/render/cityWidgets';
 import { homeReviews } from '@/lib/reviews';
 import type {
@@ -187,7 +188,7 @@ export function events(d: EventsData): string {
 }
 
 export function blogSlider(d: BlogSliderData): string {
-  const slides = d.slides.map(
+  const slides = d.slides.map(withPostSlide).map(
     (p) =>
       `<div class="slide-item"><div class="slide-bg" style="background: url('${esc(p.photo)}') center / cover no-repeat,#FBF7F3;"><div class="slide-overlay"></div><div class="slide-content">` +
       `<div class="post-meta-details"><div class="featured-badge"><span>${esc(p.badge)}</span></div><div class="slide-date">${d.dateIcon}<span>${esc(p.date)}</span></div></div>` +

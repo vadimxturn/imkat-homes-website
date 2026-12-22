@@ -1,5 +1,7 @@
 // Every blog post in one shape (types/post.ts):
 //   captured WordPress posts of the main site and of /reno/ (content/wp/pages*.json + content/wp/html/)
+//     with the values edited in the CMS (content/blog-posts/, lib/data/postEdits.ts) in place of the stored ones
+//   the posts made in the CMS (content/blog-posts/, files without a stored page)
 //   the new Reno articles written as data (content/extra/reno-posts.json + content/extra/reno-posts/<id>.html)
 // A captured post is read only when its layout is the shared post layout; any other stays a captured page.
 import fs from 'node:fs';
@@ -8,6 +10,9 @@ import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
 import renoGuides from '@/content/extra/reno-posts.json';
 import { copies, PAGE } from '@/lib/images';
+import { addedPosts, postEdit, type PostFile } from '@/lib/data/postEdits';
+import { articleOf, navOf } from '@/lib/html/postFields.mjs';
+import { postPageTemplate } from '@/lib/templates/postPage';
 import { attr, byDataId, byOpening, inner, plain } from '@/lib/html/elements';
 import { list, pagePath, record, text } from '@/lib/data/validate';
 import { nevadaText } from '@/lib/text/nevada';
@@ -67,6 +72,55 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Post & { so
     bodyHtml: inner(content).trim(),
     afterArticleHtml: after.trim() || undefined,
     related: [...related.matchAll(/<article>\s*<a href="([^"]+)"/g)].map((m) => m[1] as PagePath),
+  };
+}
+
+/** A stored post with the values changed in the CMS */
+function edited<P extends Post>(post: P): P {
+  const e = postEdit(post.path);
+  if (!e) return post;
+  const { now, changed } = e;
+  const t = post.site === 'reno' ? nevadaText : (s: string) => s;
+  const out = { ...post };
+  if (changed.includes('title')) out.title = t(now.title);
+  if (changed.includes('date')) out.dateLabel = now.date;
+  if (changed.includes('category')) {
+    out.category = t(now.category);
+    if (out.badge.kind === 'category') out.badge = { ...out.badge, label: out.category };
+  }
+  if (changed.includes('photo')) out.image = now.photo.url === post.image.src ? { ...post.image, alt: t(now.photo.alt) } : photoOf(now.photo, t);
+  if (changed.includes('parts')) {
+    out.nav = navOf(now.parts).map((n) => ({ ...n, label: t(n.label) }));
+    out.bodyHtml = articleOf(now.parts);
+  }
+  return out;
+}
+
+const photoOf = (p: PostFile['photo'], t: (s: string) => string): PostImage => ({
+  src: p.url, alt: t(p.alt), ...GUIDE_PHOTO, ...(p.width && p.height ? { width: p.width, height: p.height } : {}), srcSet: copies(p.url) || undefined, sizes: PAGE,
+});
+
+/** The stored post a post made in the CMS takes its page record (header, styles) and shared blocks from */
+export const newPostFrame = (site: SiteId): string => postPageTemplate(site).sharedFrom!;
+
+/** A post made in the CMS: the layout of its site's other posts */
+function fromNew(p: PostFile, site: SiteId, rootClass: string): Post & { sourceId: string } {
+  const t = site === 'reno' ? nevadaText : (s: string) => s;
+  const category = t(p.category);
+  return {
+    sourceId: `extra:${p.path}`,
+    path: p.path,
+    site,
+    layout: site,
+    rootClass,
+    badge: { kind: 'category', label: category },
+    category,
+    dateLabel: p.date,
+    title: t(p.title),
+    image: photoOf(p.photo, t),
+    nav: navOf(p.parts).map((n) => ({ ...n, label: t(n.label) })),
+    bodyHtml: articleOf(p.parts),
+    related: [],
   };
 }
 
@@ -133,12 +187,24 @@ function posts() {
     for (const [p, page] of Object.entries(pages)) {
       if (!isPost(page)) continue;
       const post = fromCaptured(pagePath(p, `content/wp/pages ${p}`), page, site);
-      if (post) cache.set(post.path, post);
+      if (post) cache.set(post.path, edited(post));
     }
   }
   fillCategories(cache);
   const frame = cache.get(RENO_GUIDE_FRAME);
   if (!frame) throw new Error(`lib/data/posts.ts: the frame of the new Reno articles, ${RENO_GUIDE_FRAME}, is not a readable post`);
+  for (const site of ['main', 'reno'] as const) {
+    const like = cache.get(newPostFrame(site) as PagePath);
+    if (!like) throw new Error(`lib/data/posts.ts: ${newPostFrame(site)} is not a readable post`);
+    const added = addedPosts(site).map((p) => fromNew(p, site, like.rootClass));
+    for (const post of added) {
+      if (cache.has(post.path)) throw new Error(`Post ${post.path} is defined twice`);
+      cache.set(post.path, post);
+    }
+    // "More articles": the newest others, as WordPress showed them
+    const newest = [...cache.values()].filter((p) => p.site === site).sort((a, b) => Date.parse(b.dateLabel) - Date.parse(a.dateLabel)).map((p) => p.path);
+    for (const post of added) post.related = newest.filter((p) => p !== post.path).slice(0, 3);
+  }
   (renoGuides as unknown[]).forEach((g, i) => {
     const post = fromGuide(g, i, frame.rootClass);
     if (cache!.has(post.path)) throw new Error(`Post ${post.path} is defined twice`);
