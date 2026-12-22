@@ -3,6 +3,12 @@
 Only unfinished work. Updated 2026-12-22. When a task is finished, delete its row here and move it to "Done" in
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
+**Start here (checked 2026-12-22 against the code, git and the test site)**
+- In progress: nothing. No session has open work and every branch in use is merged.
+- Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
+- **A Claude session can start now, in this order: CMS12, then L1, then Z1.** Put your name in "Who" and push first.
+- Waiting for the owner: CMS13, L2 to L6. Waiting for the client's answers: section 5.
+
 **Who is who**
 - **Claude 1**: session "Imkat pending work list" (made this list)
 - **Claude 2**: session "HTML code progress" (branch `claude/convert-pages`)
@@ -50,12 +56,31 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 | O6 | `/garage-conversion/`: live sends it to the home page, we show a page | `docs/pages-vs-live.md` |
 | O7 | `/detached-adu/`: our real detached page or live's home-addition page | Row 21 |
 | O8 | SEO tags that differ from live on 434 pages: keep ours or go back to live | `docs/seo-vs-live.md` |
-| O9 | One Google rating: some pages say 4.9, most say 4.8 | Row 36, V3 |
+| O9 | One Google rating: some pages say 4.9, most say 4.8 | Row 36, V3. On the test site 2026-12-22, sitemap pages only: 4.9 is on 44 pages (the first ones listed are all Reno), 4.8 on 491 |
 | O10 | `/reno/detached-adu/`: both "Ready to Build…" headings say "Attached ADU in Reno" | `docs/pages-vs-live.md` |
 | O11 | Thank-you pages (`/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`): keep session A's Dec 14 design or go back to live | `qa/live-sections-known.json` |
 | O12 | ADU rules not confirmed in 5 places (state site was down) | `docs/city-details-check.md` |
 | O13 | `/cities/` at 375px: the first checklist line ("30+ years of combined experience") wraps to two centred lines next to a left icon. It is the client's design, so we left it. Fix it (one CSS rule, branch `fix/phone-375-design`) or keep it? | Was R3, checked by Claude 4 on 2026-12-21 |
 | O14 | 3 ad landing pages fix spelling that live has wrong: `/fairfield-meta/` ("Fairfield build" -> "Fairfield homeowners build"), `/freemont-lp-v1/` (Freemont -> Fremont), `/south-san-fransisco-lp-v1/` (Fransisco -> Francisco). Keep the fixes or go back to live? | Found by Claude 2 during R1, 2026-12-21; listed in `qa/live-sections-known.json` |
 | O15 | "Our Journey So Far" on the About pages of Sacramento, San Jose and Walnut Creek: still the milestone pictures; the main and Bay Area pages have the new text timeline. Timeline on these three too? | Then remove `PICTURE_STORY` in `lib/localSites.js` and `content/local/about-story.html`, run `live-pages.py extract` |
-| O16 | The estimate card on the Reno pages says "Licensed, bonded and insured", but IMKAT has only the California licence. Keep, or take "Licensed" off on Reno? | `components/ui/EstimateCta.tsx` |
+| O16 | The estimate card on the Reno pages says "Licensed, bonded and insured", but IMKAT has only the California licence. Keep, or take "Licensed" off on Reno? | `components/ui/EstimateCta.tsx`. On the test site 2026-12-22: 27 Reno pages, `/reno/cities/` and Reno city pages. **Settle before launch** |
 | O17 | 5 pages no other page links to since the client designs came back: `/cities/travis-afb-adu-builder/`, `/project/duplex-adu/`, `/project/office-adu/`, `/project/studio-adu/`, `/project/u-st-adu/` (they work and are in the sitemap; projects still show with "Load more"). Add links, or fine? | Found during R9, 2026-12-22 |
+
+## 6. Launch
+
+| # | Task | Who | Notes |
+|---|------|-----|-------|
+| L1 | Run the pre-launch checks again: the full one is from 2026-12-14 (`docs/launch-check.md`) | Open (Claude) | Already seen 2026-12-22: all 679 sitemap pages open on the test site. Left: old addresses, links and files, titles, search data, forms, page speed. Repeat the quick parts after the last change before launch |
+| L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Owner | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day |
+| L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress. After O16 is settled |
+| L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Owner, Claude can check the files | After L2 and L3 |
+| L5 | Send one test of every form and confirm it arrives | Owner, with Claude | After L3 |
+| L6 | Check the old addresses again on the real domain | Claude | After L3 |
+
+## 7. Later (not needed for launch)
+
+| # | Task | Who | Notes |
+|---|------|-----|-------|
+| Z1 | Convert the remaining HTML pages to components: 50 event pages in the client's design, and some one-off pages | Open (Claude) | The design must stay exactly as it is (`content/client-design.json`). The live-layout `EventTemplate` does not fit them: `lib/content.js` skips it for these pages |
+| Z2 | Move project, model and blog content out of `content/wp/html/`, then delete those files | Open (Claude) | After Z1. Started: values edited in the CMS are in `content/project-pages/` and `content/blog-posts/`, but `lib/data/projects.ts`, `models.ts` and `posts.ts` still read the HTML |
+| Z3 | Remove the leftover WordPress code and styles | Open (Claude) | Last, after Z2 |
