@@ -40,6 +40,8 @@ OFFICES = [
      "serves": "Pleasanton, Dublin, Livermore, Fremont and the Tri-Valley"},
     {"name": "Walnut Creek", "lat": 37.9101, "lng": -122.0652, "addr": "Walnut Creek, CA", "url": "/walnut-creek/",
      "serves": "Walnut Creek, Concord, Lafayette, Danville and the East Bay"},
+    {"name": "Stockton", "lat": 37.9577, "lng": -121.2908, "addr": "Stockton, CA", "url": "/cities/stockton-adu-builder/",
+     "serves": "Stockton, Lodi, Manteca, Tracy, Lathrop and San Joaquin County"},
     {"name": "San Jose", "lat": 37.3382, "lng": -121.8863, "addr": "San Jose, CA", "url": "/san-jose/",
      "serves": "San Jose, Santa Clara, Cupertino, Palo Alto, Santa Cruz and Gilroy"},
     {"name": "Reno", "lat": 39.5296, "lng": -119.8138, "addr": "Reno, NV", "url": "/reno/",
@@ -49,16 +51,16 @@ s = BeautifulSoup(open(fp).read(), "html.parser")
 cov = s.select_one("section.imk-cov")
 if cov is not None and not cov.select_one(".imk-cov__offices"):
     m = cov.select_one("#imk-cov-map")
-    m["aria-label"] = "Map of IMKAT Homes offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno, and the cities each one serves"
+    m["aria-label"] = "Map of IMKAT Homes offices in Sacramento, Pleasanton, Walnut Creek, Stockton, San Jose and Reno, and the cities each one serves"
     m["data-offices"] = _json.dumps([{k: o[k] for k in ("name", "lat", "lng", "addr", "url")} for o in OFFICES], separators=(",", ":"))
     card = cov.select_one(".imk-cov__card")
     card.select_one(".imk-eyebrow").string = "Our offices"
-    card.select_one(".imk-cov__title").string = "Five Local Offices, One Team"
+    card.select_one(".imk-cov__title").string = "Six Local Offices, One Team"
     t = card.select_one(".imk-cov__text"); t.clear()
-    t.append("We design and build ADUs from five local offices: Sacramento, Pleasanton, Walnut Creek, San Jose and Reno. "
+    t.append("We design and build ADUs from six local offices: Sacramento, Pleasanton, Walnut Creek, Stockton, San Jose and Reno. "
              "Each one covers the cities around it, so your project is run by a team that knows your city's rules.")
     card.select_one(".imk-cov__stats").replace_with(BeautifulSoup(
-        '<div class="imk-cov__stats"><div><strong>5</strong><span>local offices</span></div>'
+        '<div class="imk-cov__stats"><div><strong>6</strong><span>local offices</span></div>'
         '<div><strong>90+</strong><span>cities served</span></div><div><strong>250+</strong><span>ADUs built</span></div></div>', "html.parser"))
     cards = "".join(
         f'<article class="imk-cov__office"><p class="imk-cov__office-tag">Office</p><h3>{_e(o["name"])}</h3>'

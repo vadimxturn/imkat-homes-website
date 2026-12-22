@@ -737,7 +737,7 @@
       });
       OFFICES.forEach(function (o) {
         var esc = function (t) { return String(t).replace(/[&<>"]/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]; }); };
-        var left = o.name === 'San Jose' || o.name === 'Pleasanton';
+        var left = o.name === 'San Jose' || o.name === 'Pleasanton' || o.name === 'Walnut Creek'; // Walnut Creek's label would run into the Stockton pin
         var m = L.marker([o.lat, o.lng], {
           icon: L.divIcon({ className: 'imk-cov__pin is-major imk-cov__office-pin', html: '<span></span><b' + (left ? ' class="is-left"' : '') + '>' + esc(o.name) + '</b>', iconSize: [16, 16], iconAnchor: [8, 8] }),
           title: o.name + ' office', zIndexOffset: 1000

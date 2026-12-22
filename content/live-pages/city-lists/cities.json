@@ -118,13 +118,13 @@
    "head": {
     "id": "imk-cov-title",
     "eyebrow": "Our offices",
-    "title": "Five Local Offices, One Team",
-    "text": "We design and build ADUs from five local offices: Sacramento, Pleasanton, Walnut Creek, San Jose and Reno. Each one covers the cities around it, so your project is run by a team that knows your city's rules."
+    "title": "Six Local Offices, One Team",
+    "text": "We design and build ADUs from six local offices: Sacramento, Pleasanton, Walnut Creek, Stockton, San Jose and Reno. Each one covers the cities around it, so your project is run by a team that knows your city's rules."
    },
-   "label": "Map of IMKAT Homes offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno, and the cities each one serves",
+   "label": "Map of IMKAT Homes offices in Sacramento, Pleasanton, Walnut Creek, Stockton, San Jose and Reno, and the cities each one serves",
    "stats": [
     {
-     "value": "5",
+     "value": "6",
      "label": "local offices"
     },
     {
@@ -160,6 +160,14 @@
      "addr": "Walnut Creek, CA",
      "url": "/walnut-creek/",
      "serves": "Serves Walnut Creek, Concord, Lafayette, Danville and the East Bay."
+    },
+    {
+     "name": "Stockton",
+     "lat": 37.9577,
+     "lng": -121.2908,
+     "addr": "Stockton, CA",
+     "url": "/cities/stockton-adu-builder/",
+     "serves": "Serves Stockton, Lodi, Manteca, Tracy, Lathrop and San Joaquin County."
     },
     {
      "name": "San Jose",
