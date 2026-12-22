@@ -111,7 +111,7 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 - A description that is empty or under 50 characters is not used: the site writes one from the page's text.
 - Two records do not reach their page: `/detached-adu/` (its text is in `content/extra/main-copy.json`) and
   `/reno/project/` (shows the record of `/reno/adu-projects/`). The office sites, landing pages and new Reno articles
-  are not in SEO Pages; the Reno articles are edited under Posts.
+  are not in SEO Pages; the Reno articles are edited under Blog posts.
 - **After this change, run `npm run import:all` against the CMS database before anyone edits SEO Pages.** A record
   imported earlier still has the old title, and publishing it would put that title on the site.
 
@@ -342,3 +342,34 @@ Not tested: choosing an uploaded photo in the page editor (the test database had
 - Check: `npm run roundtrip:all` also writes and reads a new project and event for both sites.
 
 Not tested: a new entry with an uploaded photo (uploads need the Blob store, CMS13; photo addresses work).
+
+## Blog posts (CMS10, 2026-12-22)
+
+**Blog posts** (`src/collections/Posts.ts`, `src/contentTypes/posts.ts`, `src/components/PostFields.tsx`) holds all 215
+posts and makes new ones. One form for every post: title, photo, article, category, date, Google title and description.
+
+- **After the deploy, run once on the online database: `npm run import:all -- posts`** (see "Importing into the online
+  database"), then `check:all`. Until then only the 20 Reno guide articles are there; the migration
+  `20261222_070822_blog_posts` keeps them, their versions and their unpublished drafts.
+- **Three kinds, stored apart**: the 195 posts copied from live and the new ones in
+  `content/blog-posts/<main|reno>/<slug>.json`; the 20 Reno guides stay in `content/extra/reno-posts.json` and
+  `reno-posts/`. The search texts of a copied post stay in `content/wp/pages*.json`: Google results (SEO) shows the same
+  ones, and a change in one place shows in the other.
+- **The article** is a list of parts, each with a heading (it is also in "In this article"). Parts can be added, moved and
+  removed. Only text, bold, links, lists and small headings; code and a Nevada licence on Reno are refused.
+- **An edited copied post** changes its page and its cards on every page and in the blog lists. The website compares the
+  file with the stored page (`lib/data/postEdits.ts`, `lib/html/postFields.mjs`): no difference, no change.
+- **A new post** ("Create new"): the super admin for both blogs, a franchise admin who has Reno for Reno only. The address
+  comes from the title and is fixed after the first Publish. Refused: an address the website uses or redirects. The page
+  has the design of the others; the post is in the blog list, its category, the newest posts, the sitemap.
+- **To remove a new post** tick "Take off the website" and publish: page and card go, the entry stays. A draft that was
+  never published can be deleted. Copied posts cannot be deleted.
+- **Publish** compares each value with the website (see "Publishing over a newer value"): a clash is refused (409).
+- Not followed: other posts' "More articles" keep their own three posts, so a new post is not added there. The headline in
+  a copied post's search data (JSON-LD) stays as copied when its Google title changes.
+- `/reno/what-is-a-casita/` has a layout of its own: it is under Website pages, not here.
+- After copying a post from live again: `node scripts/extract-blog-posts.mjs --check` lists the posts whose file differs
+  from the copy, `--reset <path>` takes the live text. `tools/blog_categories.py` keeps a category changed in the CMS.
+- Check: `npm run roundtrip:all` writes every post back unchanged, and a new post for both blogs.
+
+Not tested: a post with an uploaded photo (CMS13; photo addresses work).

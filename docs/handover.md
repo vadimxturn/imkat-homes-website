@@ -52,7 +52,7 @@ already in `package.json` (`npm install --no-save --no-package-lock` restores th
 |------|-------|
 | Stages 0 and 1: SEO baseline and checks, screenshots, TypeScript, page renderer split into components, permanent redirects for old office-site articles | commit bdeddbe |
 | **City template**: 258 city pages (91 main, 141 office-site, 26 Reno) | `components/templates/CityTemplate.tsx`, `content/templates/city-page.json`, `lib/data/cities.ts`, `components/sections/city/` |
-| **Blog post template**: 215 posts (107 main, 87 captured Reno, 20 new Reno articles) | `components/templates/PostTemplate.tsx`, `content/templates/post-page.json`, `lib/data/posts.ts`, `components/sections/post/` |
+| **Blog post template**: 215 posts (107 main, 87 captured Reno, 20 new Reno articles) | `components/templates/PostTemplate.tsx`, `content/templates/post-page.json`, `lib/data/posts.ts`, `components/sections/post/`; edits and new posts from the CMS: `content/blog-posts/`, `lib/data/postEdits.ts` (`docs/cms.md`, Blog posts) |
 | **Project template**: 110 project pages (57 main, 53 Reno) in the live layout (Elementor 7233) | `components/templates/ProjectTemplate.tsx`, `content/templates/project-page.json`, `lib/data/projects.ts`, `components/sections/project/`; values edited in the CMS in `content/project-pages/` |
 | **Header from data** (stage 2): top strip, logo, nav, mega-menu panels; read from the captured shells, redrawn and checked at build | `types/header.ts`, `lib/data/header.ts`, `lib/render/header.ts` |
 | **Footer from data** (stage 2): read from the captured shells, redrawn and checked at build | `types/footer.ts`, `lib/data/footer.ts`, `lib/render/footer.ts` |
