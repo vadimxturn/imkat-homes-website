@@ -6,8 +6,8 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 **Start here (checked 2026-12-22 against the code, git and the test site)**
 - In progress: Z1 (Claude 5, session cms12-editors). Nothing else.
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: nothing, Z1 is taken; Z2 and Z3 follow it.** Put your name in "Who" and push first.
-- Waiting for the owner: CMS13, L2 to L6. Waiting for the client's answers: section 5.
+- **A Claude session can start now: M1 to M7 (section 4), needed before launch.** Z1 is taken; Z2 and Z3 follow it. Put your name in "Who" and push first.
+- Waiting for the owner: CMS13, D5, L2 to L6 and section 5. Nothing waits for the client.
 
 **Who is who**
 - **Claude 1**: session "Imkat pending work list" (made this list)
@@ -38,42 +38,41 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 |---|------|-----|-------|
 | D5 | After the CMS12 deploy: load the new screens on the online database. In `cms/`, with the online `DATABASE_URL`: `npm run import:all -- landing-pages model-pages package-pages faq-sets google-reviews`, then `npm run check:all` (must say 0 would change), then set the local address back | Owner | Open. Until then Models, Interior packages, City ad pages, Shared questions and Google reviews are empty in the CMS; the website is not affected |
 
-## 4. Re-work and design changes
+## 4. Match the live site (owner's decision, 2026-12-22)
+
+**The owner's answer to the open questions (O1 to O17): "keep same as the live site". Do not send them to the client.**
+Live was checked on 2026-12-22. Open the live page again before each change. Finish M1 to M7 before launch.
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| | None open | | |
+| M1 (O9) | Google rating **4.9** everywhere, also in the search data | Open (Claude) | Live says 4.9 on the pages checked, and 4.8 on none. We say 4.8 on most. `content/reviews.json` has 4.8, `content/settings/sites.json` has 4.9, and about 290 content and code files contain "4.8" (not all of them are the rating). Only the number changes, also on the client's pages |
+| M2 (O6) | `/garage-conversion/` redirects to `/`, as on live | Open (Claude) | Page: `app/(site)/garage-conversion/`. Take it out of the sitemap and check the links that lead to it |
+| M3 (O7) | `/detached-adu/`: live's page back | Open (Claude) | Ours comes from `content/extra/main-copy.json`. Not in `content/client-design.json`. Check the office versions against their own live page |
+| M4 (O10) | `/reno/detached-adu/`: of the two "Ready to Build Your…" headings, one says "Attached" and one "Detached", in live's order | Open (Claude) | Ours says "Attached" twice (`lib/renoCopy.js:11` changes both). Live says "in Sacramento" there; keep "in Reno" |
+| M5 (O11) | `/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`: live's design back | Open (Claude) | Not in `content/client-design.json`. The forms must still lead there |
+| M6 (O14) | `/fairfield-meta/`, `/freemont-lp-v1/`, `/south-san-fransisco-lp-v1/`: live's text back, with its spelling | Open (Claude) | Then update `qa/live-sections-known.json` for the three |
+| M7 (O8, O18) | SEO tags as on live (434 pages, `docs/seo-vs-live.md`) | Open (Claude) | Title, description, share title and picture, structured data. Where live has no value, ours stays. Compare again first, the list is from 2026-12-17. Then record `qa/seo-baseline.json` again. After M1 to M6 |
 
-## 5. Waiting for the owner or the client
+Decided, nothing to do:
+- O1: live shows the same Package 3 flooring text as we do. O2: no new city photos.
+- O3: no new model pictures. The style buttons that showed another plan stay off (bug fix of 2026-12-16).
+- O12: the ADU rules text stays. O17: no new links.
+- O13, O15: `/cities/` and the About timelines stay: the client's design, or the owner's request of December 18.
+- O16, O19: live's Reno pages also say "Licensed, bonded & insured" and "stamped by a Nevada-licensed engineer", so both
+  stay. Still never write that IMKAT is licensed in Nevada.
 
-| # | Question or material needed | Notes |
-|---|-----------------------------|-------|
-| O1 | Main flooring for interior Package 3 | HANDOFF row 11 |
-| O2 | Photos for 41 city pages | C4 (list of names in HANDOFF) |
-| O3 | Style pictures: L-1 Spanish, Modern, Farmhouse; B2 Classic; B3 Modern | Rows 45, E6 |
-| O4 | Approve the 20 new Reno articles | C8 |
-| O5 | Keep or drop the ~11 city pages and 151 `/cities/` addresses live does not have | F3, `docs/missing-pages.md` |
-| O6 | `/garage-conversion/`: live sends it to the home page, we show a page | `docs/pages-vs-live.md` |
-| O7 | `/detached-adu/`: our real detached page or live's home-addition page | Row 21 |
-| O8 | SEO tags that differ from live on 434 pages: keep ours or go back to live | `docs/seo-vs-live.md` |
-| O9 | One Google rating: some pages say 4.9, most say 4.8 | Row 36, V3. On the test site 2026-12-22, sitemap pages only: 4.9 is on 44 pages (the first ones listed are all Reno), 4.8 on 491 |
-| O10 | `/reno/detached-adu/`: both "Ready to Build…" headings say "Attached ADU in Reno" | `docs/pages-vs-live.md` |
-| O11 | Thank-you pages (`/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`): keep session A's Dec 14 design or go back to live | `qa/live-sections-known.json` |
-| O12 | ADU rules not confirmed in 5 places (state site was down) | `docs/city-details-check.md` |
-| O13 | `/cities/` at 375px: the first checklist line ("30+ years of combined experience") wraps to two centred lines next to a left icon. It is the client's design, so we left it. Fix it (one CSS rule, branch `fix/phone-375-design`) or keep it? | Was R3, checked by Claude 4 on 2026-12-21 |
-| O14 | 3 ad landing pages fix spelling that live has wrong: `/fairfield-meta/` ("Fairfield build" -> "Fairfield homeowners build"), `/freemont-lp-v1/` (Freemont -> Fremont), `/south-san-fransisco-lp-v1/` (Fransisco -> Francisco). Keep the fixes or go back to live? | Found by Claude 2 during R1, 2026-12-21; listed in `qa/live-sections-known.json` |
-| O15 | "Our Journey So Far" on the About pages of Sacramento, San Jose and Walnut Creek: still the milestone pictures; the main and Bay Area pages have the new text timeline. Timeline on these three too? | Then remove `PICTURE_STORY` in `lib/localSites.js` and `content/local/about-story.html`, run `live-pages.py extract` |
-| O16 | The estimate card on the Reno pages says "Licensed, bonded and insured", but IMKAT has only the California licence. Keep, or take "Licensed" off on Reno? | `components/ui/EstimateCta.tsx`. On the test site 2026-12-22: 27 Reno pages, `/reno/cities/` and Reno city pages. **Settle before launch** |
-| O17 | 5 pages no other page links to since the client designs came back: `/cities/travis-afb-adu-builder/`, `/project/duplex-adu/`, `/project/office-adu/`, `/project/studio-adu/`, `/project/u-st-adu/` (they work and are in the sitemap; projects still show with "Load more"). Add links, or fine? | Found during R9, 2026-12-22 |
-| O18 | Google descriptions: `/cities/sacramento-adu-builder/` has none (live neither), and 28 are used on two pages, mostly a page and its Reno copy; `/reno/terms-and-conditions/` has the text of the privacy policy. Write own ones, or keep as on live | L1, `docs/launch-check.md` |
-| O19 | `/reno/engineering/`, `/reno/permits/`, `/reno/pre-construction/` and `/reno/faq/` say plans are "stamped by a Nevada-licensed engineer" (or design professional). That is about the engineer, not IMKAT. Confirm that you work with one | L1; belongs with O16 |
+## 5. Waiting for the owner
+
+| # | Question | Notes |
+|---|----------|-------|
+| O4, O5 | Take off what live does not have? The 20 new Reno articles, and the 151 `/cities/` addresses | **Remove nothing until the owner says so.** 140 of the 151 are on the client's design list (`content/client-design.json`). Many exist on live at an office address (`/bay-area/cities/albany-adu-builder/`), which we redirect to `/cities/…` |
 
 ## 6. Launch
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
 | L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Owner | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day |
-| L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress. After O16 is settled |
+| L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress. After M1 to M7 |
 | L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Owner, Claude can check the files | After L2 and L3 |
 | L5 | Send one test of every form and confirm it arrives | Owner, with Claude | After L3 |
 | L6 | Check the old addresses again on the real domain | Claude | After L3 |
