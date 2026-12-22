@@ -48,11 +48,9 @@
     }
    }
   },
-  "estimateBanner": {
-   "title": {
-    "html": "Get Your Free ADU Estimate"
-   },
-   "text": "<p>Request a free, no-obligation quote. We aim to get back to you within one business day. We will price your project clearly before you sign anything. <b></b></p>"
+  "client/estimateCard": {
+   "title": "Get Your Free ADU Estimate",
+   "text": "Request a free, no-obligation quote. We aim to get back to you within one business day. We will price your project clearly before you sign anything."
   }
  }
 }

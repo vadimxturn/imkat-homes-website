@@ -4,7 +4,7 @@
   "id": "2068",
   "postType": "elementor_library",
   "type": "single-post",
-  "cls": "elementor elementor-2068 elementor-location-single post-24738 post type-post status-publish format-standard has-post-thumbnail hentry category-guide"
+  "cls": "elementor elementor-2068 elementor-location-single post-24738 post type-post status-publish format-standard has-post-thumbnail hentry category-planning-building"
  },
  "order": [
   "postHeader",
@@ -33,7 +33,7 @@
  "sections": {
   "postHeader": {
    "note": {
-    "text": "Guide",
+    "text": "Planning & Building",
     "className": "post-badge category",
     "tag": "span"
    },
@@ -124,7 +124,7 @@
        "sizes": "(max-width: 1024px) 100vw, 1024px",
        "decoding": "async"
       },
-      "category": "Guide",
+      "category": "Design & Floor Plans",
       "title": "Tiny Homes vs. ADUs vs. Prefab Homes What’s the Difference?",
       "date": "October 21, 2026"
      },
@@ -140,7 +140,7 @@
        "sizes": "(max-width: 800px) 100vw, 800px",
        "decoding": "async"
       },
-      "category": "Uncategorized",
+      "category": "Planning & Building",
       "title": "Best Sacramento Neighborhoods for Building an ADU",
       "date": "October 21, 2026"
      },
@@ -156,7 +156,7 @@
        "sizes": "(max-width: 1024px) 100vw, 1024px",
        "decoding": "async"
       },
-      "category": "Uncategorized",
+      "category": "Planning & Building",
       "title": "How to Choose the Right ADU Builder in Sacramento: A Homeowner’s Guide",
       "date": "October 21, 2026"
      }

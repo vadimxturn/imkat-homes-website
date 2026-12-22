@@ -23,6 +23,7 @@ export const CLIENT: Record<string, ComponentType<never>> = {
   officeList: places.OfficeList,
   coverage: places.Coverage,
   cityAreas: places.CityAreas,
+  estimateCard: places.EstimateCard,
   contact: places.Contact,
   intro: home.Intro,
   openHouse: home.OpenHouse,

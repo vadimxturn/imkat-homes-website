@@ -58,11 +58,9 @@
     }
    }
   },
-  "estimateBanner": {
-   "title": {
-    "html": "Get Your Free San Jose ADU Estimate Today"
-   },
-   "text": "<p>Request a free, no-obligation feasibility review and project quote, typically returned within 24 hours. As a trusted San Jose and Santa Clara County ADU builder, we price your build clearly and honestly before you sign a contract. <b></b></p>"
+  "client/estimateCard": {
+   "title": "Get Your Free San Jose ADU Estimate Today",
+   "text": "Request a free, no-obligation feasibility review and project quote, typically returned within 24 hours. As a trusted San Jose and Santa Clara County ADU builder, we price your build clearly and honestly before you sign a contract."
   }
  }
 }

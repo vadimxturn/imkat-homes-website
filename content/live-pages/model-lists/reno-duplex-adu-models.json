@@ -253,15 +253,6 @@
   },
   "paymentPlans": {
    "text": "Building a duplex ADU is one of the smartest property investments you can make, and IMKAT’s simple, flexible financing options make it even easier. Whether you’re adding dual rental units, creating multigenerational living, or boosting long-term equity, our financing plans help you start sooner while keeping payments manageable.",
-   "list": {
-    "items": {
-     "$items": {
-      "2": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\">Fast Loan Approval:</span> Get pre-qualified quickly so you can move forward without delays, perfect for homeowners planning a high-ROI duplex."
-      }
-     }
-    }
-   },
    "button": {
     "href": "/reno/adu-finance/"
    }

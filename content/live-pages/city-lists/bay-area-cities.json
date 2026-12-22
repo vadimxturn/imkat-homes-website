@@ -38,10 +38,8 @@
     }
    }
   },
-  "estimateBanner": {
-   "title": {
-    "html": "Get Your Free ADU Estimate"
-   }
+  "client/estimateCard": {
+   "title": "Get Your Free ADU Estimate"
   }
  }
 }

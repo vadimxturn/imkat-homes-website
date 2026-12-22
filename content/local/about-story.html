@@ -1,0 +1,78 @@
+<div class="sticky-wrapper" id="wrapper">
+<div class="custom-fixed-section" id="section">
+<div class="custom-inner">
+<div class="left-col">
+<div class="left-card">
+<span>The IMKAT Story</span>
+<h2>Our Journey So Far</h2>
+<p>From a small Sacramento team to one of California’s leading ADU builders: every milestone reflects our dedication to quality, trust, and innovation.</p>
+</div>
+</div>
+<div class="right-col">
+<div class="image-track" id="track">
+<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062553/Group-4-1.png"/></div>
+<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062527/Group-4-2.png"/></div>
+<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062530/Group-4-3.png"/></div>
+<div class="image-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062532/Group-4-4.png"/></div>
+</div>
+</div>
+<div class="mobile-col">
+<div class="mobile-track" id="mobileTrack">
+<div class="mobile-block">
+<div class="left-card mobile-card">
+<span>The IMKAT Story</span>
+<h2>Our Journey So Far</h2>
+<p>From a small Sacramento team to one of California’s leading ADU builders: every milestone reflects our dedication to quality, trust, and innovation.</p>
+</div>
+</div>
+<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080514/Group-4-1-1.svg"/></div>
+<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080508/Group-4-5-1.svg"/></div>
+<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080511/Group-4-3-1-1.svg"/></div>
+<div class="mobile-block"><img decoding="async" loading="lazy" src="https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05080510/Group-4-4-1-1.svg"/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script type="text/imkat-inline">
+(() => {
+  const wrapper = document.getElementById('wrapper');
+  const track = document.getElementById('track');          // desktop
+  const mobileTrack = document.getElementById('mobileTrack'); // mobile
+
+  function getAlignTop(trackEl) {
+    // mobile track uses larger offset
+    if (trackEl === mobileTrack) return 280;
+
+    // desktop track
+    return 163;
+  }
+
+  function animate(trackEl) {
+    if (!trackEl) return;
+
+    const ALIGN_TOP = getAlignTop(trackEl);
+
+    const blocks = trackEl.children;
+    const rect = wrapper.getBoundingClientRect();
+    const viewport = window.innerHeight;
+    const totalScroll = wrapper.offsetHeight - viewport;
+    const scrolled = Math.min(Math.max(-rect.top, 0), totalScroll);
+    const progress = scrolled / totalScroll;
+
+    const lastBlock = blocks[blocks.length - 1];
+    const maxTranslate = lastBlock.offsetTop - ALIGN_TOP;
+
+    trackEl.style.transform =
+      `translateY(${-Math.min(progress * maxTranslate, maxTranslate)}px)`;
+  }
+
+  function update() {
+    animate(track);        // desktop
+    animate(mobileTrack);  // mobile
+  }
+
+  window.addEventListener('scroll', update);
+  window.addEventListener('resize', update);
+})();
+</script>

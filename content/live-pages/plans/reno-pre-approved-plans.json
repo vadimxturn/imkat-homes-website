@@ -16,7 +16,6 @@
    }
   },
   "fromPlanToBuild": {
-   "text": "<p>Our streamlined process helps you move from selecting a plan to starting construction with clarity and confidence, without unnecessary delays.</p>",
    "items": {
     "$items": {
      "0": {
@@ -46,7 +45,6 @@
      "loading": null
     }
    },
-   "text3": "<p>Once approved, construction begins, often in as little as 45 days.</p>",
    "items2": {
     "$items": {
      "0": {
@@ -61,8 +59,7 @@
        "photo": {
         "loading": null
        }
-      },
-      "text": "<p>Once approved, construction begins, often in as little as 45 days.</p>"
+      }
      }
     }
    }

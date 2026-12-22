@@ -220,15 +220,6 @@
     "html": "Finance Your Home Extension Simple, Flexible, Affordable"
    },
    "text": "<p data-lfile-container=\"2765ec10-ccce-45cb-bb25-98f964e69d80\" data-pm-slice=\"1 1 []\">We work with lending partners to offer financing that fits your project and your timeline.</p>",
-   "list": {
-    "items": {
-     "$items": {
-      "3": {
-       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Transparent Terms: </span> No hidden fees, no surprises, just honest financing."
-      }
-     }
-    }
-   },
    "button": {
     "href": "/reno/adu-finance/"
    }

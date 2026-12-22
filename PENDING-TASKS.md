@@ -33,8 +33,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| R8 | `python3 scripts/live-pages.py extract` stops on `/cities/` and the four office `cities/` pages: c98b9d5 changed `EstimateBanner.tsx` and `Reasons.tsx` by hand, the script does not know the new design. Until fixed, a changed stored page of ANY live-pages family does not reach the site through `extract`. Do not run `generate` before that: it may write the old design back | Claude 4 | Found 2026-12-22 |
-| R9 | `qa/seo-baseline.json` is from Dec 17, before the client designs came back: 60 "critical" differences (52 are only "builders" -> "Builders" in city h1s) hide real ones. Check the other 8, then record it again | Claude 4 | `node scripts/seo-check.mjs` |
+| | None open | | |
 
 ## 5. Waiting for the owner or the client
 
@@ -54,3 +53,6 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 | O12 | ADU rules not confirmed in 5 places (state site was down) | `docs/city-details-check.md` |
 | O13 | `/cities/` at 375px: the first checklist line ("30+ years of combined experience") wraps to two centred lines next to a left icon. It is the client's design, so we left it. Fix it (one CSS rule, branch `fix/phone-375-design`) or keep it? | Was R3, checked by Claude 4 on 2026-12-21 |
 | O14 | 3 ad landing pages fix spelling that live has wrong: `/fairfield-meta/` ("Fairfield build" -> "Fairfield homeowners build"), `/freemont-lp-v1/` (Freemont -> Fremont), `/south-san-fransisco-lp-v1/` (Fransisco -> Francisco). Keep the fixes or go back to live? | Found by Claude 2 during R1, 2026-12-21; listed in `qa/live-sections-known.json` |
+| O15 | "Our Journey So Far" on the About pages of Sacramento, San Jose and Walnut Creek: still the milestone pictures; the main and Bay Area pages have the new text timeline. Timeline on these three too? | Then remove `PICTURE_STORY` in `lib/localSites.js` and `content/local/about-story.html`, run `live-pages.py extract` |
+| O16 | The estimate card on the Reno pages says "Licensed, bonded and insured", but IMKAT has only the California licence. Keep, or take "Licensed" off on Reno? | `components/ui/EstimateCta.tsx` |
+| O17 | 5 pages no other page links to since the client designs came back: `/cities/travis-afb-adu-builder/`, `/project/duplex-adu/`, `/project/office-adu/`, `/project/studio-adu/`, `/project/u-st-adu/` (they work and are in the sitemap; projects still show with "Load more"). Add links, or fine? | Found during R9, 2026-12-22 |

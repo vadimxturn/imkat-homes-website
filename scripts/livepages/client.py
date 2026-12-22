@@ -7,7 +7,7 @@ from citypages.widgets import Mismatch, inner, kids, parse_photo
 from livepages import blocks
 from livepages.blocks import classes, need, text_of
 
-TEMPLATE_WORDS = ['→', '★', '+', '*', 'Office', 'Office page', 'Directions', 'cities served', 'Don’t see your city?', 'Ask us', ', we may still build there.',
+TEMPLATE_WORDS = ['→', '★', '+', '*', 'Office', 'Visit Website', 'cities served', 'Don’t see your city?', 'Ask us', ', we may still build there.',
                   'Show all cities', 'On this page']  # drawn by the components
 
 
@@ -168,9 +168,9 @@ def r_coverage(s):
     need(len(pins) == len(offices), 'offices of the map and the list')
     out = []
     for pin, o in zip(pins, offices):
-        page, way = o.select('.imk-cov__office-links > a')
+        page, = o.select('.imk-cov__office-links > a')
         need((pin['name'], pin['addr'], pin['url']) == (text_of(o.h3) if o.h3 else None, text_of(o.select_one('.imk-cov__office-addr')), page['href']), f'office {pin["name"]} on the map and in the list')
-        out.append({**pin, 'serves': text_of(o.select_one('.imk-cov__office-serves')), 'directions': way['href']})
+        out.append({**pin, 'serves': text_of(o.select_one('.imk-cov__office-serves'))})
     return {'head': head(s, text='.imk-cov__text'), 'label': box['aria-label'], 'stats': stats(s.select('.imk-cov__stats > div')), 'offices': out}
 
 
@@ -261,6 +261,13 @@ def r_thank_you(s):
             'ctas': [cta(a) for a in s.select('.imk-svc__ctas > a')], 'photo': photo(figure.img), 'caption': own(figure.figcaption)}
 
 
+def r_estimate_card(s):
+    """The estimate banner of the city lists: the stored copies keep live's Elementor section, the site draws the owner's card"""
+    words_, title, a = s.select('.elementor-widget-text-editor'), s.select('h2'), s.select('a')
+    need((len(words_), len(title), len(a)) == (2, 1, 1), 'estimate banner')
+    return {'eyebrow': text_of(words_[0]), 'title': text_of(title[0]), 'text': text_of(words_[1]), 'button': cta(a[0])}
+
+
 def in_section(read):
     """A section body under the usual head"""
     def whole(s):
@@ -270,6 +277,8 @@ def in_section(read):
     return whole
 
 
+# Elementor sections the owner had redesigned: drawn by a component of the client's sections instead of the live look
+BY_ID = {'243c93d': ('estimateCard', r_estimate_card)}  # owner, 2026-12-21
 # what a section holds -> (its name in the page data, its reader); the first that fits
 BY_CLASS = {'imk-svc-hero': ('svcHero', r_svc_hero), 'imk-svc-cta': ('svcCta', r_svc_cta), 'imk-intro': ('intro', r_intro), 'imk-oh': ('openHouse', r_open_house), 'imk-int': ('interior', r_interior),
             'imk-fin': ('financing', r_financing), 'imk-areas': ('cityAreas', r_areas), 'imk-cov': ('coverage', r_coverage), 'imk-jrn': ('journey', r_journey), 'imk-contact': ('contact', r_contact),
@@ -307,7 +316,7 @@ def strings(value):
 
 def read(sec):
     """(name, data) of one of the client's sections; None when it is none of them"""
-    found = next((BY_CLASS[c] for c in reversed(sec.get('class', [])) if c in BY_CLASS), None)
+    found = BY_ID.get(sec.get('data-id')) or next((BY_CLASS[c] for c in reversed(sec.get('class', [])) if c in BY_CLASS), None)
     if not found and 'imk-svc-sec' in sec.get('class', []):
         found = next((v for sel, v in BY_BODY.items() if sec.select_one(sel)), None)
     if not found:

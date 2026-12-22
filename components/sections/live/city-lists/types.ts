@@ -1,5 +1,5 @@
 // What each section holds (the city lists of the offices). Written by scripts/live-pages.py.
-import type { ButtonData, CityDirectoryData, HeadingData, Html, ImageData } from '@/types/cityPageWidgets';
+import type { CityDirectoryData, HeadingData, Html, ImageData } from '@/types/cityPageWidgets';
 
 export interface ReasonsData {
   eyebrow: Html;
@@ -29,15 +29,6 @@ export interface CityCardsData {
     title: HeadingData;
     text: Html;
   }[];
-}
-
-export interface EstimateBannerData {
-  eyebrow: Html;
-  title: HeadingData;
-  text: Html;
-  button: ButtonData;
-  /** 'card': the estimate card of components/ui/EstimateCta (owner, 2026-12-21; /cities/ only) */
-  design?: 'card';
 }
 
 export interface FindCityData {

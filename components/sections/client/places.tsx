@@ -1,8 +1,10 @@
 // Where IMKAT works: the office map and list, the cities, the contact page
 import Areas from '@/components/sections/shared/Areas';
+import EstimateCta from '@/components/ui/EstimateCta';
 import Eyebrow from '@/components/ui/Eyebrow';
 import type { SectionProps } from '@/components/sections/live/context';
-import type { AreasData, ContactData, CoverageData, OfficeListData, OfficeMapData } from '@/types/clientSections';
+import type { getSite } from '@/lib/data/sites';
+import type { AreasData, ContactData, CoverageData, EstimateCardData, OfficeListData, OfficeMapData } from '@/types/clientSections';
 import { Ctas, LineEyebrow } from './parts';
 
 /** The map itself is drawn by the page script from `data-offices` */
@@ -186,3 +188,8 @@ export function Contact({ s, c }: SectionProps<ContactData>) {
     </section>
   );
 }
+
+/** The estimate card at the bottom of the city lists (owner, 2026-12-21), with the phone number of the page's own site */
+export const EstimateCard = ({ s, c, site }: SectionProps<EstimateCardData> & { site: ReturnType<typeof getSite> }) => (
+  <EstimateCta id="cities-cta" eyebrow={s.eyebrow} title={s.title} text={s.text} href={c.hrefOf(s.button.href)} label={s.button.label} phone={site.phone} />
+);

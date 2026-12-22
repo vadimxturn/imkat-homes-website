@@ -12,7 +12,7 @@
   "client/cityAreas",
   "reasons",
   "oneTeam",
-  "estimateBanner"
+  "client/estimateCard"
  ],
  "sections": {
   "centeredHero": {
@@ -143,8 +143,7 @@
      "lng": -121.515,
      "addr": "1300 National Dr #120, Sacramento, CA",
      "url": "/sacramento/",
-     "serves": "Serves Sacramento, Elk Grove, Roseville, Folsom, Davis and up to Yuba City.",
-     "directions": "https://www.google.com/maps/dir/?api=1&destination=1300+National+Dr+#120,+Sacramento,+CA"
+     "serves": "Serves Sacramento, Elk Grove, Roseville, Folsom, Davis and up to Yuba City."
     },
     {
      "name": "Pleasanton",
@@ -152,8 +151,7 @@
      "lng": -121.887,
      "addr": "415 Boulder Ct STE 200, Pleasanton, CA 94566",
      "url": "/bay-area/",
-     "serves": "Serves Pleasanton, Dublin, Livermore, Fremont and the Tri-Valley.",
-     "directions": "https://www.google.com/maps/dir/?api=1&destination=415+Boulder+Ct+STE+200,+Pleasanton,+CA+94566"
+     "serves": "Serves Pleasanton, Dublin, Livermore, Fremont and the Tri-Valley."
     },
     {
      "name": "Walnut Creek",
@@ -161,8 +159,7 @@
      "lng": -122.0652,
      "addr": "Walnut Creek, CA",
      "url": "/walnut-creek/",
-     "serves": "Serves Walnut Creek, Concord, Lafayette, Danville and the East Bay.",
-     "directions": "https://www.google.com/maps/dir/?api=1&destination=Walnut+Creek,+CA"
+     "serves": "Serves Walnut Creek, Concord, Lafayette, Danville and the East Bay."
     },
     {
      "name": "San Jose",
@@ -170,8 +167,7 @@
      "lng": -121.8863,
      "addr": "San Jose, CA",
      "url": "/san-jose/",
-     "serves": "Serves San Jose, Santa Clara, Cupertino, Palo Alto, Santa Cruz and Gilroy.",
-     "directions": "https://www.google.com/maps/dir/?api=1&destination=San+Jose,+CA"
+     "serves": "Serves San Jose, Santa Clara, Cupertino, Palo Alto, Santa Cruz and Gilroy."
     },
     {
      "name": "Reno",
@@ -179,8 +175,7 @@
      "lng": -119.8138,
      "addr": "Reno, NV",
      "url": "/reno/",
-     "serves": "Serves Reno, Sparks, Carson City and Northern Nevada.",
-     "directions": "https://www.google.com/maps/dir/?api=1&destination=Reno,+NV"
+     "serves": "Serves Reno, Sparks, Carson City and Northern Nevada."
     }
    ]
   },
@@ -680,18 +675,14 @@
     }
    ]
   },
-  "estimateBanner": {
-   "eyebrow": "<p>Free Feasibility Review</p>",
-   "title": {
-    "tag": "h2",
-    "html": "Get a Free Estimate for Your Property"
-   },
-   "text": "<p>Free, no-obligation quote, usually back to you within 24 hours. We’ll price your project honestly and clearly, before you ever sign a thing.</p>",
+  "client/estimateCard": {
+   "eyebrow": "Free Feasibility Review",
+   "title": "Get a Free Estimate for Your Property",
+   "text": "Free, no-obligation quote, usually back to you within 24 hours. We’ll price your project honestly and clearly, before you ever sign a thing.",
    "button": {
-    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
-    "label": "Get a Free Estimate"
-   },
-   "design": "card"
+    "label": "Get a Free Estimate",
+    "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+   }
   }
  }
 }

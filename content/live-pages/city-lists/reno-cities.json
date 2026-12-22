@@ -7,7 +7,7 @@
   "findCity",
   "reasons",
   "oneTeam",
-  "estimateBanner"
+  "client/estimateCard"
  ],
  "classes": {
   "73c0d5f3": "elementor-widget elementor-widget-text-editor"
@@ -514,8 +514,8 @@
     }
    }
   },
-  "estimateBanner": {
-   "text": "<p data-lfile-container=\"ba2d903c-4f3d-4e9b-9fd3-875885e79bcb\" data-pm-slice=\"1 1 []\">Free, no-obligation quote, usually back to you within 24 hours. Tell us your address and we will tell you which jurisdiction you fall under, what size you can build, and what it will cost, honestly and clearly, before you sign anything.</p>"
+  "client/estimateCard": {
+   "text": "Free, no-obligation quote, usually back to you within 24 hours. Tell us your address and we will tell you which jurisdiction you fall under, what size you can build, and what it will cost, honestly and clearly, before you sign anything."
   },
   "client/coverage": null,
   "client/cityAreas": null

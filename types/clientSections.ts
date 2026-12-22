@@ -147,7 +147,15 @@ export interface CoverageData {
   head: Head;
   label: string;
   stats: { value: string; label: string }[];
-  offices: (OfficePin & { serves: string; directions: string })[];
+  offices: (OfficePin & { serves: string })[];
+}
+
+/** The estimate card at the bottom of the city lists (components/ui/EstimateCta) */
+export interface EstimateCardData {
+  eyebrow: string;
+  title: string;
+  text: string;
+  button: Cta;
 }
 
 export interface AreasData {
