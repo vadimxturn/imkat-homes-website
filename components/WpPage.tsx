@@ -99,10 +99,12 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const header = named(responsive(shell.parts[page.header] || shell.parts.h959 || '', MENU)).replace(/\bshe-header-yes\b(?! she-header-transparent-yes)/g, 'she-header-yes she-header-transparent-yes');
   const footer = lightInline(lazyImages(named(linkSvgs(shell.parts[page.footer] || shell.parts.f759 || '')), 0));
   // only the popups this page can open, like the live WordPress page
-  const popups = (page.popups || Object.keys(shell.popups))
-    .filter((id) => shell.popups[id])
-    .map((id) => popupMarkup(id.split(':').pop()!, linkSvgs(reno ? officeNumber(shell.popups[id]!) : shell.popups[id]!)))
-    .join('');
+  const popups = named(
+    (page.popups || Object.keys(shell.popups))
+      .filter((id) => shell.popups[id])
+      .map((id) => popupMarkup(id.split(':').pop()!, linkSvgs(reno ? officeNumber(shell.popups[id]!) : shell.popups[id]!)))
+      .join(''),
+  );
   return (
     <>
       <PageAssets heroPhone={heroPhone} heroDesktop={heroDesktop} css={page.css} globalCss={globalCss} bodyClass={page.bodyClass} />

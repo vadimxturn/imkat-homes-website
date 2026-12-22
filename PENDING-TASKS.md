@@ -4,9 +4,9 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: L1 (Claude 5, session cms12-editors). Nothing else.
+- In progress: nothing. L1 is done (`docs/launch-check.md`); Z1 is next (Claude 5, session cms12-editors).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: nothing, L1 is taken and Z1 follows it.** Put your name in "Who" and push first.
+- **A Claude session can start now: Z1.** Put your name in "Who" and push first.
 - Waiting for the owner: CMS13, L2 to L6. Waiting for the client's answers: section 5.
 
 **Who is who**
@@ -14,7 +14,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 - **Claude 2**: session "HTML code progress" (branch `claude/convert-pages`)
 - **Claude 3**: session "Non-blocking pending tasks" (branch `claude/non-blocking-pending-tasks-9d24fc`)
 - **Claude 4**: new session on `main`, from 2026-12-21 (took R3 and R4 from Claude 1, owner's choice)
-- **Claude 5**: session cms12-editors, from 2026-12-22 (L1, then Z1, Z2, Z3; owner's choice)
+- **Claude 5**: session cms12-editors, from 2026-12-22 (Z1, then Z2, Z3; owner's choice)
 - **CMS-A**: the CMS session (CMS1 to CMS3); **CMS-B**: a second session for the CMS plan
 - **Owner**: Harshik or the client (Vadim). A Claude session cannot finish these alone.
 
@@ -65,12 +65,13 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 | O15 | "Our Journey So Far" on the About pages of Sacramento, San Jose and Walnut Creek: still the milestone pictures; the main and Bay Area pages have the new text timeline. Timeline on these three too? | Then remove `PICTURE_STORY` in `lib/localSites.js` and `content/local/about-story.html`, run `live-pages.py extract` |
 | O16 | The estimate card on the Reno pages says "Licensed, bonded and insured", but IMKAT has only the California licence. Keep, or take "Licensed" off on Reno? | `components/ui/EstimateCta.tsx`. On the test site 2026-12-22: 27 Reno pages, `/reno/cities/` and Reno city pages. **Settle before launch** |
 | O17 | 5 pages no other page links to since the client designs came back: `/cities/travis-afb-adu-builder/`, `/project/duplex-adu/`, `/project/office-adu/`, `/project/studio-adu/`, `/project/u-st-adu/` (they work and are in the sitemap; projects still show with "Load more"). Add links, or fine? | Found during R9, 2026-12-22 |
+| O18 | Google descriptions: `/cities/sacramento-adu-builder/` has none (live neither), and 28 are used on two pages, mostly a page and its Reno copy; `/reno/terms-and-conditions/` has the text of the privacy policy. Write own ones, or keep as on live | L1, `docs/launch-check.md` |
+| O19 | `/reno/engineering/`, `/reno/permits/`, `/reno/pre-construction/` and `/reno/faq/` say plans are "stamped by a Nevada-licensed engineer" (or design professional). That is about the engineer, not IMKAT. Confirm that you work with one | L1; belongs with O16 |
 
 ## 6. Launch
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| L1 | Run the pre-launch checks again: the full one is from 2026-12-14 (`docs/launch-check.md`) | Claude 5 (session cms12-editors), in progress since 2026-12-22 | Already seen 2026-12-22: all 679 sitemap pages open on the test site. Left: old addresses, links and files, titles, search data, forms, page speed. Repeat the quick parts after the last change before launch |
 | L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Owner | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day |
 | L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress. After O16 is settled |
 | L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Owner, Claude can check the files | After L2 and L3 |
