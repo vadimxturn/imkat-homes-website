@@ -4,9 +4,9 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: nothing. CMS12 is done; L1 is next (Claude 5, session cms12-editors).
+- In progress: L1 (Claude 5, session cms12-editors). Nothing else.
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now, in this order: L1, then Z1.** Put your name in "Who" and push first.
+- **A Claude session can start now: nothing, L1 is taken and Z1 follows it.** Put your name in "Who" and push first.
 - Waiting for the owner: CMS13, L2 to L6. Waiting for the client's answers: section 5.
 
 **Who is who**
@@ -70,7 +70,7 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| L1 | Run the pre-launch checks again: the full one is from 2026-12-14 (`docs/launch-check.md`) | Open (Claude) | Already seen 2026-12-22: all 679 sitemap pages open on the test site. Left: old addresses, links and files, titles, search data, forms, page speed. Repeat the quick parts after the last change before launch |
+| L1 | Run the pre-launch checks again: the full one is from 2026-12-14 (`docs/launch-check.md`) | Claude 5 (session cms12-editors), in progress since 2026-12-22 | Already seen 2026-12-22: all 679 sitemap pages open on the test site. Left: old addresses, links and files, titles, search data, forms, page speed. Repeat the quick parts after the last change before launch |
 | L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Owner | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day |
 | L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress. After O16 is settled |
 | L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Owner, Claude can check the files | After L2 and L3 |
