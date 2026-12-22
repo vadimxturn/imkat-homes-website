@@ -2439,3 +2439,24 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   .imk-rules__tab { width: auto; flex: 0 0 auto; white-space: nowrap !important; }
   .imk-rules__glance { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* /faq/ spacing (owner, 2026-12-22): one centred column, more air around the hero, the tabs and between topics; tabs scroll on phones */
+.elementor-26900 .elementor-element-0a02fba { padding: 124px 24px 112px !important; }
+.elementor-26900 .elementor-element-0d01b4d { max-width: 1000px; margin: 0 auto; gap: 18px !important; }
+.elementor-26900 .elementor-element-958e4ac p { max-width: 620px; margin: 0 auto !important; line-height: 1.65 !important; }
+.elementor-26900 .elementor-element-5bc4747 { margin: 36px auto 0 !important; max-width: 100%; }
+.elementor-26900 .elementor-element-6115893 { max-width: 100%; overflow-x: auto; flex-wrap: nowrap !important; scrollbar-width: none; }
+.elementor-26900 .elementor-element-6115893::-webkit-scrollbar { display: none; }
+.elementor-26900 .elementor-element-6115893 > * { flex: 0 0 auto; }
+.elementor-26900 .elementor-element-b676514 { max-width: 880px; width: 100% !important; margin: 80px auto 0 !important; }
+.elementor-26900 .elementor-element-b676514 > div { gap: 72px !important; }
+.elementor-26900 .elementor-element-b676514 .scroll { gap: 20px !important; scroll-margin-top: 110px; }
+.elementor-26900 .e-n-accordion-item-title { padding-top: 22px !important; padding-bottom: 22px !important; gap: 24px; }
+.elementor-26900 .e-n-accordion-item > [role="region"], .elementor-26900 .e-n-accordion-item > .e-con { padding-bottom: 22px !important; }
+@media (max-width: 767px) {
+  .elementor-26900 .elementor-element-0a02fba { padding: 104px 16px 72px !important; }
+  .elementor-26900 .elementor-element-5bc4747 { margin-top: 28px !important; }
+  .elementor-26900 .elementor-element-6115893 { justify-content: flex-start !important; }
+  .elementor-26900 .elementor-element-b676514 { margin-top: 48px !important; }
+  .elementor-26900 .elementor-element-b676514 > div { gap: 52px !important; }
+  .elementor-26900 .e-n-accordion-item-title { padding-top: 18px !important; padding-bottom: 18px !important; }
+}
