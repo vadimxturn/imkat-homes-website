@@ -4,7 +4,7 @@
 The office sites are WordPress sub-sites with their own pages (like /reno/), but they were never captured: until
 2026-12-16 we drew them as main-site pages with swapped text (lib/localSites.js). This reads the live page and keeps:
   content/local/pages/<site>/<slug>.html   the page body (the Elementor "wp-page" root), inline scripts stored as
-                                           <script type="text/imkat-inline"> like tools/insert_scripts.py does
+                                           <script type="text/imkat-inline">
   public/wp/<site>/css/<slug>.css          the page's own Elementor CSS (uploads/sites/<n>/elementor/css/post-<id>.css)
   content/local/pages/index.json           which pages are captured, their CSS, WordPress page id and capture date
 Taken out: the Trustindex reviews script (an outside script; lib/reviews.js fills that slot with our copy of the same

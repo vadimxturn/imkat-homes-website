@@ -143,10 +143,6 @@ export type CitySection =
 
 export type CitySectionType = CitySection['type'];
 
-export interface PageTemplate<S> {
-  sections: S[];
-}
-
 // ---- blog posts (content/templates/post-page.json)
 
 export interface PostHeaderSection {

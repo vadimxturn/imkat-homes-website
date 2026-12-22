@@ -168,7 +168,6 @@ Set the local address back after an import.
   and `npm run import:all -- projects`.
 - The videos of 37 Reno projects were missing in the CMS (the form showed them empty); they are in the files since Z2. Run
   `npm run import:all -- projects` on the online database, or publishing one of these 37 is refused.
-- `content/cms/import-projects-*.json` is no longer in the CMS; `tools/feature_projects.py` still reads it for card order.
 - **After the deploy of this change run `npm run import:all -- projects` once on the online database.** Until then the
   online entries hold the old data, and publishing one is refused.
 

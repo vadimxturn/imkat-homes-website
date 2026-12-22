@@ -14,16 +14,6 @@ import type { ProjectCopy } from '@/types/pageCopy';
 import type { Project, ProjectFact } from '@/types/project';
 import recaptured from '@/content/wp/recaptured.json';
 
-// Elementor ids of the facts of the overview grid
-export const FACT_VALUE: Record<ProjectFact, string> = {
-  location: '98cd508',
-  area: 'eb56a7e',
-  bedrooms: '8b58e6d',
-  year: '27e7683',
-  style: '94266c2',
-  bathrooms: '337637a',
-};
-
 function fromFiles(e: ProjectFile, copy: ProjectCopy, site: SiteId): Project & { sourceId: string } {
   const p = pagePath(e.path, `content/project-pages ${e.path}`);
   // a page copied again from live (content/wp/recaptured.json) keeps live's text as it is; in the older copies slips are

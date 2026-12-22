@@ -41,4 +41,3 @@ function landings() {
 }
 
 export const getLanding = (path: string): CityLanding | undefined => landings().get(path);
-export const allLandings = (): CityLanding[] => [...landings().values()];

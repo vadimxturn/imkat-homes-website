@@ -175,6 +175,16 @@ Waiting on others, do not start:
 - Never submit forms on the live site, and send no test leads. Test the lead form only with a local receiver.
 - Do not add tracking scripts.
 
+## 8b. Styles copied from WordPress (Z3, 2026-12-22)
+
+The stylesheets in `public/wp/` hold only rules that can apply to a page. `scripts/prune-css.py` took the others out: it
+keeps a rule when every class in it is on a built page or is written anywhere in the code, the content or the scripts.
+- A page copied again from live, or a class typed for the first time in a CMS text, may need a rule that is gone. If
+  something looks unstyled, look for the rule in the older file: `git show a8ac269:public/wp/css/global.css`.
+- The old WordPress build (`tools/build_all.sh` and its steps) is gone (git history has it). Still here in
+  `tools/`: `recapture.py`, `capture_office.py`, `build_cities.py`, `menu_links.py`, `fix_adu_count.py`, `blog_categories.py`,
+  `cities_list.py`, `clean_calc.py`, `landing_calc.py`, `estimate_form.py`, `about_story.py`, `process_journey.py`.
+
 ## 9. Things that bit us (so they don't bite you)
 
 - **Vercel applies redirects in a different order than `next start`.** After any change to `redirects.mjs`, run the SEO

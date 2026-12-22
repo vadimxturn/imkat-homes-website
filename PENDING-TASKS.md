@@ -4,10 +4,11 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: Z3 (Claude 5, session cms12-editors).
+- In progress: nothing.
+- Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
 - Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: nothing, Z3 is taken.** Put your name in "Who" and push first.
+- **A Claude session can start now: nothing, all that is left waits for the owner.**
 - Waiting for the owner: CMS13, D5, L2 to L6. Nothing waits for the client.
 
 **Who is who**
@@ -15,7 +16,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 - **Claude 2**: session "HTML code progress" (branch `claude/convert-pages`)
 - **Claude 3**: session "Non-blocking pending tasks" (branch `claude/non-blocking-pending-tasks-9d24fc`)
 - **Claude 4**: new session on `main`, from 2026-12-21 (took R3 and R4 from Claude 1, owner's choice)
-- **Claude 5**: session cms12-editors, from 2026-12-22 (Z3; owner's choice)
+- **Claude 5**: session cms12-editors, from 2026-12-22 (CMS12, L1, Z1 to Z3; owner's choice)
 - **Claude 6**: session match-live, from 2026-12-22 (M1 to M7; branch `claude/match-live`)
 - **CMS-A**: the CMS session (CMS1 to CMS3); **CMS-B**: a second session for the CMS plan
 - **Owner**: Harshik or the client (Vadim). A Claude session cannot finish these alone.
@@ -73,4 +74,3 @@ Decided, nothing to do:
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| Z3 | Remove the leftover WordPress code and styles | Claude 5 (session cms12-editors), in progress since 2026-12-22 | Last, after Z2 |

@@ -101,11 +101,6 @@ export interface CityPageData extends CityTextBase {
   stats: unknown[];
 }
 
-/** The 141 city pages that came from the office sites (`content/extra/cities.json`), keyed by path. */
-export interface ExtraCityData extends CityTextBase {
-  heroAlt?: string;
-}
-
 /** "What You Can Build in <city>": the local ADU rules (`content/extra/city-details.json`), keyed by path. */
 export interface CityRules {
   permit: string;
@@ -117,4 +112,3 @@ export interface CityRules {
   fees: string;
   steps: string;
 }
-export type CityRulesKey = keyof CityRules;

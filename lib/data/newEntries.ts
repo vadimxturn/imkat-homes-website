@@ -119,7 +119,7 @@ export function buildNewPages(): Record<string, PageRecord> {
 export const newPageId = (p: string): string => `${ID}${p}`;
 
 // --- their cards in the lists ---
-/** Where new projects stand in a site's list: on the main site after the six featured ones (tools/feature_projects.py) */
+/** Where new projects stand in a site's list: on the main site after the six featured ones */
 export const NEW_PROJECTS_AT: Record<SiteId, number> = { main: 6, reno: 0 };
 const cardPhoto = (photo: { url: string; alt: string }, title: string, className: string): Photo => ({ src: photo.url, alt: photo.alt || title, className, loading: 'lazy' });
 

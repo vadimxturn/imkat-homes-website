@@ -1,6 +1,6 @@
 """One ADU count across the site: every "150+ / 200+ / over 200 ADUs ..." claim becomes 250 (owner, 2026-12-13).
 
-Runs in tools/build_all.sh right after the pages are rebuilt, and can be run on its own.
+Run it after a page was copied again from live.
 Only ADU counts change; project counts ("4,500+ projects") and review counts stay as written.
 Skips files locked by another session (see HANDOFF.md).
 Usage: python3 tools/fix_adu_count.py <repo>
@@ -64,9 +64,9 @@ def fix_counters(s):
 
 patterns = [
     "content/wp/html/**/*.html", "content/wp/*.json", "content/cities/*", "content/custom/**/*.html", "content/overrides/**/*.html",
-    "content/extra/*.json", "content/local/**/*", "content/landing/**/*", "content/cms/*.json",
+    "content/extra/*.json", "content/local/**/*", "content/landing/**/*",
     "public/wp/cards.json", "public/wp/reno/cards.json", "public/wp/blog.json", "public/wp/reno/blog.json",
-    "lib/moreCities.js", "tools/extract_cities.py",
+    "lib/moreCities.js",
 ]
 total, files = 0, 0
 for pat in patterns:

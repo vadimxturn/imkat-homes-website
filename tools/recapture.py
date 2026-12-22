@@ -5,7 +5,7 @@ Between 2026-12-10 and 12-14 the stored copies of many pages (content/wp/html/<i
 designs, so the stored copy is no longer the live page. This puts the live page back: it reads the live page and
 replaces the stored body with the same Elementor root (same data-elementor-type and id as the stored copy, e.g. the
 "single-post" city template 29170 or a "wp-page"), inline scripts kept as <script type="text/imkat-inline"> like
-tools/insert_scripts.py does, the Trustindex script taken out (lib/reviews.js fills that slot). Then
+the old build did, the Trustindex script taken out (lib/reviews.js fills that slot). Then
 tools/fix_adu_count.py runs (agreed count "250+"). Links, uploads and the calculator are turned into ours at render
 time (lib/seo.js, lib/calculator/fromCompact.ts), as for every stored page. The page's CSS files are not touched.
 content/wp/recaptured.json lists the pages copied again; lib/content.js draws them from the copy, not a template.
@@ -16,7 +16,6 @@ kept in front of the body. Note: the city pages are drawn by components from dat
 Projects, models and blog posts are kept as data only: run `node scripts/extract-copies.mjs` after copying one again; it
 turns the HTML into data and removes it.
 
-Do NOT run tools/build_all.sh afterwards to "clean" these pages: some of its steps are not repeatable (project cards).
 
 City pages that are on live only under an office site (content/extra/cities.json, e.g. /cities/alamo-adu-builder/ is
 https://imkatconstruction.com/bay-area/cities/alamo-adu-builder/) are copied from there into
