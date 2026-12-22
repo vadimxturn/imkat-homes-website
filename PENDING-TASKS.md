@@ -33,8 +33,8 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| R8 | `python3 scripts/live-pages.py extract` stops on `/cities/` and the four office `cities/` pages: c98b9d5 changed `EstimateBanner.tsx` and `Reasons.tsx` by hand, the script does not know the new design. Until fixed, a changed stored page of ANY live-pages family does not reach the site through `extract`. Do not run `generate` before that: it may write the old design back | No one yet | Found 2026-12-22 |
-| R9 | `qa/seo-baseline.json` is from Dec 17, before the client designs came back: 60 "critical" differences (52 are only "builders" -> "Builders" in city h1s) hide real ones. Check the other 8, then record it again | No one yet | `node scripts/seo-check.mjs` |
+| R8 | `python3 scripts/live-pages.py extract` stops on `/cities/` and the four office `cities/` pages: c98b9d5 changed `EstimateBanner.tsx` and `Reasons.tsx` by hand, the script does not know the new design. Until fixed, a changed stored page of ANY live-pages family does not reach the site through `extract`. Do not run `generate` before that: it may write the old design back | Claude 4 | Found 2026-12-22 |
+| R9 | `qa/seo-baseline.json` is from Dec 17, before the client designs came back: 60 "critical" differences (52 are only "builders" -> "Builders" in city h1s) hide real ones. Check the other 8, then record it again | Claude 4 | `node scripts/seo-check.mjs` |
 
 ## 5. Waiting for the owner or the client
 
