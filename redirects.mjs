@@ -33,6 +33,7 @@ const californiaCities = ['san-jose', 'sacramento', 'elk-grove', 'san-francisco'
 const misc = [
   ...both('/contact/', '/contact-us/', true),
   ...both('/financing-2/', '/adu-finance/', true),
+  ...both('/garage-conversion/', '/', true), // as on the live site; the guide is /garage-conversion-cost-…/
   { source: '/reno/imkhome/', destination: '/reno/', permanent: true }, // an old copy of the Sacramento home page
   // the main-site URL has a Cyrillic "с" in "сalifornia"; the Reno guide has its own address
   { source: '/reno/garage-conversion-cost-%D1%81alifornia/', destination: '/reno/garage-conversion-cost-reno/', permanent: true },

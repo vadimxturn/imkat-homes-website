@@ -113,6 +113,7 @@ export function landingBlock(block: Block, entry: CityLanding, line: (name: 'fam
   if (pill && layout.pills) {
     html = html.replace(new RegExp(`<div class="elementor-element elementor-element-${pill} [\\s\\S]*?</div>\\s*</div>\\n?`), () => (pills as Record<string, string>)[pill]!);
   }
+  if (block === 'reasons' && layout.shortReasons) html = html.replace('{{CITY}} homeowners ', '{{CITY}} ');
   if (block === 'process' && layout.longEstimateForm) html = html.replace(SHORT_FORM, LONG_FORM);
   return html
     .replaceAll('{{CITY}}', () => esc(entry.city))

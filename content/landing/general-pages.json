@@ -3,36 +3,40 @@
     "path": "/general-landing/",
     "id": "general-landing",
     "postId": "8248",
-    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "title": "Sac General Landing - ADU Builder in Sacramento | Imkat Homes",
     "description": "Build a second home (ADU) on your Sacramento property. 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "follow, noindex",
-    "css": "/wp/landing/css/post-8248.css"
+    "css": "/wp/landing/css/post-8248.css",
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044350/Untitled-design-2026-04-27T171820.556.png"
   },
   {
     "path": "/bay-general-landing/",
     "id": "bay-general-landing",
     "postId": "26725",
-    "title": "ADU Builder in the Bay Area, CA | IMKAT Homes",
+    "title": "Bay General Landing - ADU Builder in Sacramento | Imkat Homes",
     "description": "Build a second home (ADU) on your Bay Area property. 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "follow, noindex",
-    "css": "/wp/landing/css/post-26725.css"
+    "css": "/wp/landing/css/post-26725.css",
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044350/Untitled-design-2026-04-27T171820.556.png"
   },
   {
     "path": "/walnut-creek-general-landing/",
     "id": "walnut-creek-general-landing",
     "postId": "26884",
-    "title": "ADU Builder in Walnut Creek, CA | IMKAT Homes",
+    "title": "Walnut Creek General Landing - ADU Builder in Sacramento | Imkat Homes",
     "description": "Build a second home (ADU) on your Walnut Creek property. 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "follow, noindex",
-    "css": "/wp/landing/css/post-26884.css"
+    "css": "/wp/landing/css/post-26884.css",
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044350/Untitled-design-2026-04-27T171820.556.png"
   },
   {
     "path": "/san-jose-general-landing/",
     "id": "san-jose-general-landing",
     "postId": "26879",
-    "title": "ADU Builder in San Jose, CA | IMKAT Homes",
+    "title": "San Jose General Landing - ADU Builder in Sacramento | Imkat Homes",
     "description": "Build a second home (ADU) on your San Jose property. 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "follow, noindex",
-    "css": "/wp/landing/css/post-26879.css"
+    "css": "/wp/landing/css/post-26879.css",
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044350/Untitled-design-2026-04-27T171820.556.png"
   }
 ]

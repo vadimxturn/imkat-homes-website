@@ -22,6 +22,8 @@ export interface CityLanding {
   city: string;
   title: string;
   description: string;
+  /** The picture of a shared link; left out, the map */
+  ogImage?: string;
   robots?: string;
   /** The service area map, as WordPress sized it */
   mapImage: { class: string; src: string; srcset?: string; sizes: string; width: number; height: number; alt: string };
@@ -38,5 +40,7 @@ export interface CityLanding {
     hideBadges?: { team?: 'phone' | 'all'; license?: 'phone' };
     /** The "How it works" button opens the long estimate form (popup 30852) */
     longEstimateForm?: boolean;
+    /** The reasons heading as Fairfield's live page has it: "4 reasons Fairfield build an ADU." */
+    shortReasons?: boolean;
   };
 }

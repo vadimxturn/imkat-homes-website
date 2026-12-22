@@ -3,7 +3,7 @@
     "path": "/investment-landing/",
     "id": "investment-landing",
     "postId": "8525",
-    "title": "ADU Investment Guide | IMKAT Homes",
+    "title": "Investment Landing - ADU Builder in Sacramento | Imkat Homes",
     "description": "Turn unused space into predictable monthly rental income with a custom ADU. 250+ ADUs built. Design, permits and construction from one team.",
     "robots": "follow, noindex",
     "header": "empty",
@@ -19,13 +19,14 @@
       "/wp/landing/css/widget-divider.min.css",
       "/wp/landing/css/custom-widget-accordion.min.css",
       "/wp/landing/css/post-8525.css"
-    ]
+    ],
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062453/Mask-group.png"
   },
   {
     "path": "/seminar-landing-page/",
     "id": "seminar-landing-page",
     "postId": "1817",
-    "title": "Free ADU Seminar | IMKAT Homes",
+    "title": "Seminar Landing Page - ADU Builder in Sacramento | Imkat Homes",
     "description": "Learn how to build an ADU and boost your property value at our free seminar. Reserve your seat with IMKAT Homes.",
     "robots": "follow, noindex",
     "header": "empty",
@@ -37,13 +38,14 @@
       "/wp/landing/css/custom-widget-accordion.min.css",
       "/wp/landing/css/widget-countdown.min.css",
       "/wp/landing/css/post-1817.css"
-    ]
+    ],
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062550/Adu-Seminar-Sketching-1.png"
   },
   {
     "path": "/landing-new/",
     "id": "landing-new",
     "postId": "25988",
-    "title": "Win $30K Towards Your ADU | IMKAT Homes",
+    "title": "Landing New - ADU Builder in Sacramento | Imkat Homes",
     "description": "Enter to win $30K toward your custom ADU project with IMKAT Homes. Design, engineering, permits and construction from one team.",
     "robots": "follow, noindex",
     "header": "empty",
@@ -59,13 +61,14 @@
       "/wp/landing/css/widget-countdown.min.css",
       "/wp/landing/css/post-25988.css",
       "/wp/landing/css/post-26482.css"
-    ]
+    ],
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045530/image-7-1.png"
   },
   {
     "path": "/google-ads-lp-bay-area/",
     "id": "google-ads-lp-bay-area",
     "postId": "25970",
-    "title": "ADU Builder in the Bay Area, CA | IMKAT Homes",
+    "title": "Google ADs LP Bay Area - ADU Builder in Sacramento | Imkat Homes",
     "description": "Bay Area ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "follow, noindex",
     "header": "empty",
@@ -88,7 +91,7 @@
     "path": "/adu-sacramento-landing-page-2/",
     "id": "adu-sacramento-landing-page-2",
     "postId": "25887",
-    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "title": "ADU Sacramento Landing Page 2 - ADU Builder in Sacramento | Imkat Homes",
     "description": "Sacramento ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "follow, noindex",
     "header": "empty",
@@ -111,7 +114,7 @@
     "path": "/adu-builder-sacramento-google/",
     "id": "adu-builder-sacramento-google",
     "postId": "25937",
-    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "title": "Google ADs Landing Page sacramento - ADU Builder in Sacramento | Imkat Homes",
     "description": "Build a second home in your Sacramento backyard. 250+ ADUs built. Design, engineering, permits and construction from one team.",
     "robots": "follow, noindex",
     "header": "empty",
@@ -129,14 +132,15 @@
       "/wp/landing/css/motion-fx.min.css",
       "/wp/landing/css/custom-widget-nested-tabs.min.css",
       "/wp/landing/css/post-25937.css"
-    ]
+    ],
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188-1024x576.webp"
   },
   {
     "path": "/bay-area-fb/",
     "id": "bay-area-fb",
     "postId": "25521",
-    "title": "ADU Builder in the Bay Area, CA | IMKAT Homes",
-    "description": "Build a second home in your Bay Area backyard. 250+ ADUs built. Design, engineering, permits and construction from one team.",
+    "title": "Bay Area ADU Builder FB - ADU Builder in Sacramento | Imkat Homes",
+    "description": "Unlock the Best ADU Builder the Bay Area - Expert ADU Contractor - Transform Your Property Today with Sacramento's #1 ADU Builders.",
     "robots": "follow, noindex",
     "header": "empty",
     "footer": "empty",
@@ -157,14 +161,15 @@
       "/wp/landing/css/fadeIn.min.css",
       "/wp/landing/css/custom-widget-nested-tabs.min.css",
       "/wp/landing/css/post-25521.css"
-    ]
+    ],
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074703/Untitled-design-2025-06-26T114439.188-1024x576.webp"
   },
   {
     "path": "/solar-promo/",
     "id": "solar-promo",
     "postId": "25974",
-    "title": "Free Solar with Your ADU | IMKAT Homes",
-    "description": "Get free solar with your custom ADU from IMKAT Homes. Design, engineering, permits and construction from one team.",
+    "title": "Solar Promotion - ADU Builder in Sacramento | Imkat Homes",
+    "description": "Build a custom ADU with IMKAT and we’ll cover the cost of your solar system. Offer valid until September 30th, 2025",
     "robots": "follow, noindex",
     "header": "h88",
     "footer": "f759",
@@ -180,13 +185,14 @@
       "/wp/landing/css/slideInUp.min.css",
       "/wp/landing/css/motion-fx.min.css",
       "/wp/landing/css/post-25974.css"
-    ]
+    ],
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/01045604/Solar-Home-Stock-Photo-scaled-1.jpeg"
   },
   {
     "path": "/thank-you/",
     "id": "thank-you",
     "postId": "5386",
-    "title": "Thank You | IMKAT Homes",
+    "title": "Thank You - ADU Builder in Sacramento | Imkat Homes",
     "description": "Thank you for reaching out to IMKAT Homes. Our team will be in touch shortly.",
     "robots": "follow, noindex",
     "header": "h959",
@@ -205,7 +211,7 @@
     "path": "/finance-thank-you/",
     "id": "finance-thank-you",
     "postId": "7318",
-    "title": "Thank You | IMKAT Homes",
+    "title": "Finance Thank You - ADU Builder in Sacramento | Imkat Homes",
     "description": "Thank you for reaching out to IMKAT Homes about ADU financing. Our team will be in touch shortly.",
     "robots": "follow, noindex",
     "header": "h959",
@@ -224,7 +230,7 @@
     "path": "/event-thank-you/",
     "id": "event-thank-you",
     "postId": "1008",
-    "title": "You’re All Set for the Event | IMKAT Homes",
+    "title": "Event Thank You - ADU Builder in Sacramento | Imkat Homes",
     "description": "Thank you for registering for an IMKAT Homes event. We look forward to seeing you there.",
     "robots": "follow, noindex",
     "header": "h959",

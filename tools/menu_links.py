@@ -4,8 +4,7 @@ Usage: python3 tools/menu_links.py <repo>
 import json, os, sys
 
 REPO = sys.argv[1]
-SWAPS = {'href="/garage-conversion-cost-%d1%81alifornia/"': 'href="/garage-conversion/"',
-         'href="/garage-conversion-cost-сalifornia/"': 'href="/garage-conversion/"'}
+SWAPS = {}  # /garage-conversion/ goes to the home page, as on live (2026-12-22): the menu leads to the cost guide again
 for fn in ("shell.json", "shell-reno.json"):
     fp = os.path.join(REPO, "content", "wp", fn)
     sh = json.load(open(fp))

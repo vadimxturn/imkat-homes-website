@@ -25,6 +25,16 @@ export interface CatalogData {
   }[];
 }
 
+export interface Hero2Data {
+  photo: ImageData;
+  eyebrow: Html;
+  title: HeadingData;
+  text: Html;
+  button: ButtonData;
+  button2: ButtonData;
+  button3?: ButtonData;
+}
+
 export interface ThanksData {
   title: HeadingData;
   text: Html;

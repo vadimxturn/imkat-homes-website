@@ -33,7 +33,7 @@ body main .event-card .event-image img { position: absolute !important; inset: 0
 body main .event-card .event-content { position: static !important; transform: none !important; }
 
 /* Estimate popup: the same Google rating as the reviews section (content/reviews.json) */
-body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free ADU Estimate\A\A✓  No cost, no obligation\A✓  Six quick questions\A✓  An ADU specialist follows up with exact pricing\A\A Rated 4.8 on Google · 110 reviews"; }
+body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free ADU Estimate\A\A✓  No cost, no obligation\A✓  Six quick questions\A✓  An ADU specialist follows up with exact pricing\A\A Rated 4.9 on Google · 110 reviews"; }
 
 /* Solutions menu: nine tiles in two rows of five, the estimate tile takes two columns */
 @media (min-width: 1025px) {
@@ -45,6 +45,12 @@ body #elementor-popup-modal-6531 [data-id="49ded42e"]::after { content: "Free AD
 .page-id-3394 .elementor-element.elementor-element-4454807 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: linear-gradient(rgba(15,15,15,.32), rgba(15,15,15,.32)), url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075456/DJI_0377-scaled-1.webp") !important; }
 .page-id-3394 .elementor-element.elementor-element-f96d2f5:not(.elementor-motion-effects-element-type-background),
 .page-id-3394 .elementor-element.elementor-element-f96d2f5 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp") !important; }
+
+/* The main /detached-adu/ keeps the photos of the live site (owner, 2026-12-22); the class is in its record in pages.json */
+.imk-live-photos.page-id-3394 .elementor-element.elementor-element-4454807:not(.elementor-motion-effects-element-type-background),
+.imk-live-photos.page-id-3394 .elementor-element.elementor-element-4454807 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09085607/Triff-Ct-optimized-1.webp") !important; }
+.imk-live-photos.page-id-3394 .elementor-element.elementor-element-f96d2f5:not(.elementor-motion-effects-element-type-background),
+.imk-live-photos.page-id-3394 .elementor-element.elementor-element-f96d2f5 > .elementor-motion-effects-container > .elementor-motion-effects-layer { background-image: url("https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/06/09100551/105-Triff-Ct-IMKAT-Marketing-scaled-opt.webp") !important; }
 
 /* Reno inner pages: the header has a dark logo and dark menu text, so it gets a white bar (like the main site) */
 .wp-header .elementor-element-35da468.she-header-yes,

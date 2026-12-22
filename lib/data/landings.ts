@@ -18,10 +18,11 @@ function check(entry: CityLanding): CityLanding {
     if (!LINES.includes(line as (typeof LINES)[number])) fail(`"lines.${line}" is not a line a city can change (${LINES.join(', ')})`);
     if (!text?.trim()) fail(`"lines.${line}" is empty: leave it out to use the template's line`);
   }
-  const { pills, familyEyebrow, fullHeadingsOnPhone = [], hideBadges = {}, longEstimateForm, ...unknown } = entry.layout;
+  const { pills, familyEyebrow, fullHeadingsOnPhone = [], hideBadges = {}, longEstimateForm, shortReasons, ...unknown } = entry.layout;
   if (Object.keys(unknown).length) fail(`unknown layout setting "${Object.keys(unknown)[0]}"`);
   if (pills !== undefined && pills !== true) fail('"layout.pills" is true or left out');
   if (longEstimateForm !== undefined && longEstimateForm !== true) fail('"layout.longEstimateForm" is true or left out');
+  if (shortReasons !== undefined && shortReasons !== true) fail('"layout.shortReasons" is true or left out');
   if (familyEyebrow !== undefined && familyEyebrow !== 'phone') fail('"layout.familyEyebrow" is "phone" or left out');
   if (fullHeadingsOnPhone.some((h) => !HEADINGS.includes(h))) fail(`"layout.fullHeadingsOnPhone" lists only ${HEADINGS.join(', ')}`);
   if (!['phone', 'all', undefined].includes(hideBadges.team) || !['phone', undefined].includes(hideBadges.license)) fail('"layout.hideBadges": team is "phone" or "all", license is "phone"');

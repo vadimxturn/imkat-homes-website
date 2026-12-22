@@ -1147,7 +1147,8 @@
       "faqHead": {
         "title": "Frequently Asked Questions About IMKAT",
         "text": "Who we are, how we work, and what it is like to build with us in Walnut Creek."
-      }
+      },
+      "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062608/Rectangle-2355.png"
     },
     "/walnut-creek/adu-models/": {
       "mainPath": "/adu-models/",
@@ -1917,7 +1918,7 @@
     },
     "/walnut-creek/cities/": {
       "mainPath": "/cities/",
-      "title": "Cities We Serve Around Walnut Creek | IMKAT Homes ADU Builder",
+      "title": "Cities We Serve | IMKAT Homes ADU Builder",
       "description": "IMKAT designs, permits and builds ADUs in Walnut Creek and nearby Contra Costa County cities. Find your city for local permit notes and allowed sizes.",
       "canonical": "/walnut-creek/cities/",
       "robots": "follow, index",

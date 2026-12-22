@@ -50,7 +50,8 @@
       }
     ],
     "lines": {},
-    "layout": {}
+    "layout": {},
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/santa-cruz/",
@@ -106,14 +107,15 @@
     "layout": {
       "pills": true,
       "familyEyebrow": "phone"
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/adu-sacramento/",
     "id": "adu-sacramento",
     "postId": "30874",
     "city": "Sacramento",
-    "title": "ADU Builder in Sacramento, CA | IMKAT Homes",
+    "title": "Sacramento - Meta - ADU Builder in Sacramento | Imkat Homes",
     "description": "Sacramento ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
@@ -218,7 +220,8 @@
         "license": "phone"
       },
       "longEstimateForm": true
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/davis-meta/",
@@ -295,14 +298,15 @@
         "models",
         "projects"
       ]
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/fairfield-meta/",
     "id": "fairfield-meta",
     "postId": "31017",
     "city": "Fairfield",
-    "title": "ADU Builder in Fairfield, CA | IMKAT Homes",
+    "title": "Fairfield - Meta - ADU Builder in Sacramento | Imkat Homes",
     "description": "Fairfield ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
@@ -349,16 +353,18 @@
       "fullHeadingsOnPhone": [
         "models",
         "projects"
-      ]
-    }
+      ],
+      "shortReasons": true
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/freemont-lp-v1/",
     "id": "freemont-lp-v1",
     "postId": "31299",
-    "city": "Fremont",
-    "title": "ADU Builder in Fremont, CA | IMKAT Homes",
-    "description": "Fremont ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "city": "Freemont",
+    "title": "ADU Builder in Freemont, CA | IMKAT Homes",
+    "description": "Freemont ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
@@ -374,7 +380,7 @@
     "areas": [
       {
         "id": "5cccc655",
-        "name": "Fremont"
+        "name": "Freemont"
       },
       {
         "id": "1058ce3e",
@@ -403,20 +409,21 @@
       }
     ],
     "lines": {
-      "team": "one Fremont team",
-      "projectsText": "From Fremont to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
+      "team": "one Freemont team",
+      "projectsText": "From Freemont to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value."
     },
     "layout": {
       "pills": true,
       "familyEyebrow": "phone"
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/hayward-meta/",
     "id": "hayward-meta",
     "postId": "31044",
     "city": "Hayward",
-    "title": "ADU Builder in Hayward, CA | IMKAT Homes",
+    "title": "Hayward - Meta - ADU Builder in Sacramento | Imkat Homes",
     "description": "Hayward ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
@@ -468,7 +475,8 @@
         "models",
         "projects"
       ]
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/marin-county-lp-v1/",
@@ -521,14 +529,15 @@
       }
     ],
     "lines": {},
-    "layout": {}
+    "layout": {},
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/napa-meta/",
     "id": "napa-meta",
     "postId": "31010",
     "city": "Napa",
-    "title": "ADU Builder in Napa, CA | IMKAT Homes",
+    "title": "Napa ADU Builder",
     "description": "Napa ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
@@ -581,7 +590,8 @@
         "models",
         "projects"
       ]
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/pleasanton-meta/",
@@ -644,7 +654,8 @@
         "models",
         "projects"
       ]
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/san-jose-lpv12/",
@@ -716,15 +727,16 @@
     "layout": {
       "pills": true,
       "familyEyebrow": "phone"
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/south-san-fransisco-lp-v1/",
     "id": "south-san-fransisco-lp-v1",
     "postId": "31381",
-    "city": "South San Francisco",
-    "title": "ADU Builder in South San Francisco, CA | IMKAT Homes",
-    "description": "South San Francisco ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
+    "city": "South San Fransisco",
+    "title": "ADU Builder in South San Fransisco, CA | IMKAT Homes",
+    "description": "South San Fransisco ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
     "tel": "9167027802",
@@ -740,7 +752,7 @@
     "areas": [
       {
         "id": "5cccc655",
-        "name": "South San Francisco"
+        "name": "South San Fransisco"
       },
       {
         "id": "1058ce3e",
@@ -769,12 +781,13 @@
       }
     ],
     "lines": {
-      "team": "one South San Francisco team"
+      "team": "one South San Fransisco team"
     },
     "layout": {
       "pills": true,
       "familyEyebrow": "phone"
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/vacaville-lp-v1/",
@@ -833,14 +846,15 @@
     "layout": {
       "pills": true,
       "familyEyebrow": "phone"
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   },
   {
     "path": "/vallejo-meta/",
     "id": "vallejo-meta",
     "postId": "30994",
     "city": "Vallejo",
-    "title": "ADU Builder in Vallejo, CA | IMKAT Homes",
+    "title": "Vallejo - Meta - ADU Builder in Sacramento | Imkat Homes",
     "description": "Vallejo ADU builder · 250+ ADUs built. Design, engineering, permits and construction from one team. Free estimate.",
     "robots": "nofollow, noindex",
     "phone": "(916) 702-7802",
@@ -902,6 +916,7 @@
       "hideBadges": {
         "team": "all"
       }
-    }
+    },
+    "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/11/22044242/2cd23695-35bf-49d8-9cd2-b50a9178df14-1.png"
   }
 ]

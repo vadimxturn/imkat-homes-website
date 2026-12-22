@@ -58,6 +58,7 @@
    }
   },
   "useCases": {
+   "eyebrow": "<p>Why Detached</p>",
    "title": {
     "html": "Unlock Your Backyard's Full Potential Without Moving."
    },
@@ -148,6 +149,9 @@
       }
      }
     }
+   },
+   "button": {
+    "label": "Start Your Detached ADU"
    }
   },
   "photoPanel": {
@@ -197,13 +201,177 @@
    "text": "Hundreds of completed ADUs across California. Every review below is pulled live from Google, the good and the critical."
   },
   "latestCards": {
-   "title": {
-    "html": "Explore Our Latest ADU Builds"
-   },
-   "text": "<p>See how IMKAT Homes designs modern, ADUs that maximize comfort, privacy, and backyard potential.</p>"
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/project/larch-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+        "width": 1374,
+        "height": 916
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+        "width": 1374,
+        "height": 916
+       },
+       "title": "Larch ADU",
+       "location": "Sacramento CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "795"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/project/ascolano-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
+        "alt": "",
+        "width": 1536,
+        "height": 1024
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
+        "alt": "",
+        "width": 1536,
+        "height": 1024
+       },
+       "title": "Ascolano ADU",
+       "location": "Fair Oaks",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "952"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "cards": [
+      {
+       "href": "/project/736-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "736 SQFT ADU",
+       "location": "Rocklin",
+       "facts": [
+        "736",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/burnett-duplex-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Burnett Duplex ADU",
+       "location": "Sacramento",
+       "facts": [
+        "1,150",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/project/orchard-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg 1200w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Orchard ADU",
+       "location": "Alamo",
+       "facts": [
+        "500",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/943-sqft-spanish-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 157,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "943 SQFT Spanish ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "943",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/project/auburn-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Auburn ADU",
+       "location": "Citrus Heights",
+       "facts": [
+        "700",
+        "1",
+        "1"
+       ]
+      }
+     ]
+    }
+   }
   },
   "faq": {
    "head": {
+    "title": "Frequently Asked Questions About Detached ADUs",
     "text": "Everything you need to know about sizing, setbacks, permitting, and building your detached backyard ADU in San Jose with IMKAT.",
     "help": {
      "link": {
@@ -217,8 +385,25 @@
       "question": "How big can a detached ADU be in San Jose?",
       "answerHtml": "<p>A detached ADU on a single-family lot up to 9,000 square feet can be up to 1,000 square feet. On lots of 9,000 square feet or larger, you can build up to 1,200 square feet, subject to 40% rear yard coverage (with at least 800 square feet guaranteed by state law).</p>"
      },
+     "1": {
+      "question": "What is a detached ADU?",
+      "answerHtml": "<p>A detached ADU is a separate building on the same lot as your house. It has its own foundation, roof, entrance, kitchen and bathroom, and shares no walls with the main home.</p>"
+     },
+     "2": {
+      "question": "Where on my lot can a detached ADU go?",
+      "answerHtml": "<p>Most are built in the rear yard, at least 4 feet from the side and rear property lines. Utility easements, trees, slope, access for equipment and the distance to your sewer line all affect the final spot. We check each of these during the site visit.</p>"
+     },
      "3": {
+      "question": "How much does a detached ADU cost?",
       "answerHtml": "<p>In San Jose and Santa Clara County, most detached ADUs run from $250,000 to $450,000. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
+     },
+     "4": {
+      "question": "How long does it take to build a detached ADU?",
+      "answerHtml": "<p>Construction usually takes 6 to 9 months after the permit is approved. Design and permitting come first and commonly add 2 to 6 months, depending on your city.</p>"
+     },
+     "5": {
+      "question": "Is a detached ADU better than an attached one?",
+      "answerHtml": "<p>A detached unit gives more privacy, can be larger when the main house is small, and usually rents for more. An attached unit shares a wall and utility connections, so it is often cheaper and keeps more of the yard open. See <a href=\"/attached-adu/\">attached ADUs</a> if your lot is tight.</p>"
      }
     }
    }

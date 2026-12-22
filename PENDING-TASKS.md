@@ -4,9 +4,10 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: Z3 (Claude 5, session cms12-editors); M1 to M7 (Claude 6, session match-live).
+- In progress: Z3 (Claude 5, session cms12-editors).
+- Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: nothing, Z3 and M1 to M7 are taken.** Put your name in "Who" and push first.
+- **A Claude session can start now: nothing, Z3 is taken.** Put your name in "Who" and push first.
 - Waiting for the owner: CMS13, D5, L2 to L6. Nothing waits for the client.
 
 **Who is who**
@@ -37,22 +38,12 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D5 | After the CMS12 deploy: load the new screens on the online database. In `cms/`, with the online `DATABASE_URL`: `npm run import:all -- landing-pages model-pages package-pages faq-sets google-reviews projects`, then `npm run check:all` (must say 0 would change), then set the local address back | Owner | Open. Until then Models, Interior packages, City ad pages, Shared questions and Google reviews are empty in the CMS, and 37 Reno projects (their videos were missing) cannot be published; the website is not affected |
+| D5 | After the CMS12 deploy: load the new screens on the online database. In `cms/`, with the online `DATABASE_URL`: `npm run import:all` (everything: M1 to M7 also changed titles, live pages, offices and the rating), then `npm run check:all` (must say 0 would change), then set the local address back | Owner | Open. Until then Models, Interior packages, City ad pages, Shared questions and Google reviews are empty in the CMS, and 37 Reno projects (their videos were missing) cannot be published; the website is not affected |
 
 ## 4. Match the live site (owner's decision, 2026-12-22)
 
 **The owner's answer to the open questions (O1 to O17): "keep same as the live site". Do not send them to the client.**
-Live was checked on 2026-12-22. Open the live page again before each change. Finish M1 to M7 before launch.
-
-| # | Task | Who | Notes |
-|---|------|-----|-------|
-| M1 (O9) | Google rating **4.9** everywhere, also in the search data | Claude 6, in progress | Live says 4.9 on the pages checked, and 4.8 on none. We say 4.8 on most. `content/reviews.json` has 4.8, `content/settings/sites.json` has 4.9, and about 290 content and code files contain "4.8" (not all of them are the rating). Only the number changes, also on the client's pages |
-| M2 (O6) | `/garage-conversion/` redirects to `/`, as on live | Claude 6, in progress | Page: `app/(site)/garage-conversion/`. Take it out of the sitemap and check the links that lead to it |
-| M3 (O7) | `/detached-adu/`: live's page back | Claude 6, in progress | Ours comes from `content/extra/main-copy.json`. Not in `content/client-design.json`. Check the office versions against their own live page |
-| M4 (O10) | `/reno/detached-adu/`: of the two "Ready to Build Your…" headings, one says "Attached" and one "Detached", in live's order | Claude 6, in progress | Ours says "Attached" twice (`lib/renoCopy.js:11` changes both). Live says "in Sacramento" there; keep "in Reno" |
-| M5 (O11) | `/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`: live's design back | Claude 6, in progress | Not in `content/client-design.json`. The forms must still lead there |
-| M6 (O14) | `/fairfield-meta/`, `/freemont-lp-v1/`, `/south-san-fransisco-lp-v1/`: live's text back, with its spelling | Claude 6, in progress | Then update `qa/live-sections-known.json` for the three |
-| M7 (O8, O18) | SEO tags as on live (434 pages, `docs/seo-vs-live.md`) | Claude 6, in progress | Title, description, share title and picture, structured data. Where live has no value, ours stays. Compare again first, the list is from 2026-12-17. Then record `qa/seo-baseline.json` again. After M1 to M6 |
+M1 to M7 are done (2026-12-22).
 
 Decided, nothing to do:
 - O1: live shows the same Package 3 flooring text as we do. O2: no new city photos.
@@ -73,7 +64,7 @@ Decided, nothing to do:
 | # | Task | Who | Notes |
 |---|------|-----|-------|
 | L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Owner | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day |
-| L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress. After M1 to M7 |
+| L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress |
 | L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Owner, Claude can check the files | After L2 and L3 |
 | L5 | Send one test of every form and confirm it arrives | Owner, with Claude | After L3 |
 | L6 | Check the old addresses again on the real domain | Claude | After L3 |

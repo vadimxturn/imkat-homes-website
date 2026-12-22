@@ -1364,7 +1364,8 @@
       "faqHead": {
         "title": "Frequently Asked Questions About ADUs",
         "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all."
-      }
+      },
+      "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062608/Rectangle-2355.png"
     },
     "/san-jose/adu-models/": {
       "mainPath": "/adu-models/",
@@ -2215,7 +2216,7 @@
     "/san-jose/contact-us/": {
       "mainPath": "/contact-us/",
       "title": "Contact IMKAT Homes | San Jose ADU Builder",
-      "description": "Contact IMKAT Homes about an ADU in San Jose. Ask a question, request an estimate, or talk through design, permits and construction with our team.",
+      "description": "Contact IMKAT Homes today to discuss your ADU project, request a consultation, and get expert guidance on design, permits, and construction.",
       "canonical": "/san-jose/contact-us/",
       "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
       "text": {

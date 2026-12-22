@@ -3,12 +3,126 @@
  "like": "/detached-adu/",
  "sections": {
   "hero": {
+   "eyebrow": "<p>Your Backyard. Your Second Home.</p>",
+   "text": "<p>Your Backyard. Your Second Home.</p>",
    "title2": {
     "html": "Detached ADU Builders in Walnut Creek"
+   },
+   "text4": "<p>A separate backyard home with its own entrance, kitchen and bathroom. One team designs it for your lot, gets the permits and builds it.</p>",
+   "list": {
+    "items": {
+     "$items": {
+      "0": {
+       "html": "A separate building with no shared walls"
+      },
+      "1": {
+       "html": "Design, permits and construction by one team"
+      },
+      "2": {
+       "html": "Up to 1,200 sq. ft. under California law"
+      },
+      "3": {
+       "html": "Room for family, guests or a tenant"
+      }
+     }
+    }
    }
   },
   "features": {
-   "text": "<p>From a compact studio to a three-bedroom home, we design and build detached ADUs in Walnut Creek and across Contra Costa County. The same building can change its job as your family changes.</p>"
+   "eyebrow": "<p>Ways to Use It</p>",
+   "title": {
+    "html": "One Backyard Home, Many Uses"
+   },
+   "text": "<p>From a compact studio to a three-bedroom home, we design and build detached ADUs in Walnut Creek and across Contra Costa County. The same building can change its job as your family changes.</p>",
+   "items3": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "A Home for Family"
+      },
+      "text": "<p>Parents or adult children live a few steps away, with their own front door, kitchen and bathroom.</p>"
+     },
+     "1": {
+      "title": {
+       "html": "A Rental Unit"
+      },
+      "text": "<p>Tenants pay for privacy. A separate building with its own entrance and yard path usually rents for more than an attached unit.</p>"
+     },
+     "2": {
+      "title": {
+       "html": "A Studio or Guest House"
+      },
+      "text": "<p>A quiet place to work or host guests now, and a full rental or family home later, because the kitchen and bathroom are already there.</p>"
+     }
+    }
+   }
+  },
+  "useCases": {
+   "eyebrow": "<p>Why Detached</p>",
+   "title": {
+    "html": "Keep Your House. Add Another One."
+   },
+   "text2": "<p>A detached ADU puts a second home on land you already own. Your main house stays as it is, and both homes keep their privacy.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "No Land to Buy"
+      },
+      "text": "<p>The lot is already yours. There are no agent fees or closing costs on a second property, and you keep the mortgage you have.</p>"
+     },
+     "1": {
+      "text": "<p>Same street, same schools, same neighbors, with a second home in the backyard.</p>"
+     }
+    }
+   },
+   "title2": {
+    "html": "Your House Stays Livable"
+   },
+   "text3": "<p>The work happens in the yard. No walls come down in your home, so you can live there while we build.</p>",
+   "text4": "<p>The floor plan, roofline and finishes are drawn for your lot, your main house and the people who will live there.</p>",
+   "title5": {
+    "html": "Two homes on one lot: more room today, more options later."
+   }
+  },
+  "stepCards": {
+   "title": {
+    "html": "From Lot Check to Move-In"
+   },
+   "text": "<p>A second home is a real construction project, with a foundation, utilities and inspections. One team runs every step and you always know what comes next.</p>",
+   "items": {
+    "$items": {
+     "0": {
+      "title": {
+       "html": "Consultation &amp; Site Visit"
+      },
+      "text": "<p>We walk the yard and check setbacks, slope, trees, equipment access and the distance to your sewer, water and power.</p>"
+     },
+     "1": {
+      "text": "<p>We draw the plans and the engineering, submit them to your city and answer the plan-check comments.</p>"
+     }
+    }
+   },
+   "items2": {
+    "$items": {
+     "0": {
+      "text": "<p>Foundation, framing, utilities, insulation and finishes, with quality checks and city inspections along the way.</p>"
+     },
+     "1": {
+      "text": "<p>The city signs off, we walk the finished home with you, and you get the keys.</p>"
+     }
+    }
+   },
+   "items3": {
+    "$items": {
+     "0": {
+      "text": "<p>Foundation, framing, utilities, insulation and finishes, with quality checks and city inspections along the way.</p>"
+     },
+     "1": {
+      "text": "<p>The city signs off, we walk the finished home with you, and you get the keys.</p>"
+     }
+    }
+   }
   },
   "paymentPlans": {
    "title": {
@@ -18,37 +132,247 @@
    "list": {
     "items": {
      "$items": {
+      "0": {
+       "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Licensed &amp; Insured Professionals: </span> California license #1094866, bonded and insured."
+      },
       "2": {
        "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> 250+ ADUs Completed: </span> Finished projects across the East Bay and Northern California."
       }
      }
     }
+   },
+   "button": {
+    "label": "Start Your Detached ADU"
    }
   },
   "photoPanel": {
+   "title": {
+    "html": "Finance Your Detached ADU"
+   },
+   "text": "<p>Few people pay for a second home out of savings. We work with lenders who know ADU projects, so you can compare options before you commit to a design.</p>",
    "button": {
     "href": "/walnut-creek/adu-finance/"
    }
+  },
+  "modelTabs": {
+   "title": {
+    "html": "Detached ADU Floor Plans"
+   },
+   "text": "<p>Start from one of our models or a blank page. Every plan can be adjusted to your lot, your main house and your budget.</p>"
   },
   "buildBanner": {
    "title": {
     "html": "Ready to Build Your Detached ADU in Walnut Creek?"
    },
+   "text": "<p>Tell us about your lot and what you need. We will tell you what fits, what it is likely to cost and how long it takes.</p>",
    "title2": {
     "html": "Ready to Build Your Detached ADU in Walnut Creek?"
+   },
+   "text2": "<p>Tell us about your lot and what you need. We will tell you what fits, what it is likely to cost and how long it takes.</p>"
+  },
+  "latestCards": {
+   "title": {
+    "html": "Backyard Homes We Have Built"
+   },
+   "text": "<p>Finished ADUs from across Northern California, with their size and layout.</p>",
+   "projects": {
+    "cards": {
+     "$items": {
+      "0": {
+       "href": "/project/larch-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+        "width": 1374,
+        "height": 916
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+        "width": 1374,
+        "height": 916
+       },
+       "title": "Larch ADU",
+       "location": "Sacramento CA",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "795"
+         }
+        }
+       }
+      },
+      "1": {
+       "href": "/project/ascolano-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
+        "alt": "",
+        "width": 1536,
+        "height": 1024
+       },
+       "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
+        "alt": "",
+        "width": 1536,
+        "height": 1024
+       },
+       "title": "Ascolano ADU",
+       "location": "Fair Oaks",
+       "facts": {
+        "$items": {
+         "0": {
+          "text": "952"
+         },
+         "1": {
+          "text": "2 Bedroom"
+         },
+         "2": {
+          "text": "2 Bathrooms"
+         }
+        }
+       }
+      }
+     }
+    },
+    "phone": {
+     "cards": [
+      {
+       "href": "/project/736-sqft-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "736 SQFT ADU",
+       "location": "Rocklin",
+       "facts": [
+        "736",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/burnett-duplex-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 169,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Burnett Duplex ADU",
+       "location": "Sacramento",
+       "facts": [
+        "1,150",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/project/orchard-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09062506/F02A9853.jpg 1200w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Orchard ADU",
+       "location": "Alamo",
+       "facts": [
+        "500",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "href": "/project/943-sqft-spanish-adu/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg",
+        "alt": "",
+        "width": 300,
+        "height": 157,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "943 SQFT Spanish ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "943",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "href": "/project/auburn-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png",
+        "alt": "",
+        "width": 300,
+        "height": 200,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Auburn ADU",
+       "location": "Citrus Heights",
+       "facts": [
+        "700",
+        "1",
+        "1"
+       ]
+      }
+     ]
+    }
    }
   },
   "faq": {
    "head": {
+    "title": "Frequently Asked Questions About Detached ADUs",
     "text": "Size, placement, cost and timing for a detached backyard home in Walnut Creek."
    },
    "items": {
     "$items": {
      "0": {
-      "question": "How big can a detached ADU be in Walnut Creek?"
+      "question": "How big can a detached ADU be in Walnut Creek?",
+      "answerHtml": "<p>California law allows a detached ADU of up to 1,200 square feet, whatever the size of your main house. Your city may set limits on lot coverage, height and placement, but it cannot use lot coverage to block a unit of up to 800 square feet that meets the basic height and setback rules.</p>"
+     },
+     "1": {
+      "question": "What is a detached ADU?",
+      "answerHtml": "<p>A detached ADU is a separate building on the same lot as your house. It has its own foundation, roof, entrance, kitchen and bathroom, and shares no walls with the main home.</p>"
+     },
+     "2": {
+      "question": "Where on my lot can a detached ADU go?",
+      "answerHtml": "<p>Most are built in the rear yard, at least 4 feet from the side and rear property lines. Utility easements, trees, slope, access for equipment and the distance to your sewer line all affect the final spot. We check each of these during the site visit.</p>"
      },
      "3": {
+      "question": "How much does a detached ADU cost?",
       "answerHtml": "<p>In the Bay Area, including Walnut Creek, most detached ADUs run from $250,000 to $450,000. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
+     },
+     "4": {
+      "question": "How long does it take to build a detached ADU?",
+      "answerHtml": "<p>Construction usually takes 6 to 9 months after the permit is approved. Design and permitting come first and commonly add 2 to 6 months, depending on your city.</p>"
+     },
+     "5": {
+      "question": "Is a detached ADU better than an attached one?",
+      "answerHtml": "<p>A detached unit gives more privacy, can be larger when the main house is small, and usually rents for more. An attached unit shares a wall and utility connections, so it is often cheaper and keeps more of the yard open. See <a href=\"/attached-adu/\">attached ADUs</a> if your lot is tight.</p>"
      }
     }
    }

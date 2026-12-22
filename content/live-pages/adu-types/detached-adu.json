@@ -53,31 +53,31 @@
  },
  "sections": {
   "hero": {
-   "eyebrow": "<p>Your Backyard. Your Second Home.</p>",
-   "text": "<p>Your Backyard. Your Second Home.</p>",
+   "eyebrow": "<p>Add Space Without Moving</p>",
+   "text": "<p>Add Space Without Moving</p>",
    "title2": {
     "tag": "h1",
-    "html": "Detached ADU Builders in Sacramento"
+    "html": "Home Extension Contractors in Sacramento"
    },
-   "text4": "<p>A separate backyard home with its own entrance, kitchen and bathroom. One team designs it for your lot, gets the permits and builds it.</p>",
+   "text4": "<p>Our design-build experts create seamless home additions that blend perfectly with your existing structure, expanding your living space while boosting property value.</p>",
    "list": {
     "inline": false,
     "items": [
      {
       "icon": "@icon/3c17ca52",
-      "html": "A separate building with no shared walls"
+      "html": "Cost-effective alternative to moving"
      },
      {
       "icon": "@icon/3c17ca52",
-      "html": "Design, permits and construction by one team"
+      "html": "Full-service design &amp; construction team"
      },
      {
       "icon": "@icon/3c17ca52",
-      "html": "Up to 1,200 sq. ft. under California law"
+      "html": "Completed in weeks, not months"
      },
      {
       "icon": "@icon/3c17ca52",
-      "html": "Room for family, guests or a tenant"
+      "html": "Adds long-term property appreciation"
      }
     ]
    },
@@ -138,19 +138,19 @@
    }
   },
   "features": {
-   "eyebrow": "<p>Ways to Use It</p>",
+   "eyebrow": "<p>Simple 3-Step Process</p>",
    "title": {
     "tag": "h2",
-    "html": "One Backyard Home, Many Uses"
+    "html": "Build the Space You’ve Been Dreaming Of"
    },
-   "text": "<p>From a compact studio to a three-bedroom home, we design and build detached ADUs across Sacramento and Northern California. The same building can change its job as your family changes.</p>",
+   "text": "<p>From new bedrooms to full second stories, IMKAT Homes delivers seamless home extensions that add space, comfort, and value, built right here in Sacramento.</p>",
    "items3": [
     {
      "title": {
       "tag": "h3",
-      "html": "A Home for Family"
+      "html": "Room Additions"
      },
-     "text": "<p>Parents or adult children live a few steps away, with their own front door, kitchen and bathroom.</p>",
+     "text": "<p>Expand your home with an extra bedroom, office, or family room, designed to match your existing layout perfectly.</p>",
      "icon": {
       "svg": "@icon/c5e4140b"
      }
@@ -158,9 +158,9 @@
     {
      "title": {
       "tag": "h3",
-      "html": "A Rental Unit"
+      "html": "Second-Story Additions"
      },
-     "text": "<p>Tenants pay for privacy. A separate building with its own entrance and yard path usually rents for more than an attached unit.</p>",
+     "text": "<p>Double your living space without changing your address. Our engineers ensure structural strength and style alignment.</p>",
      "icon": {
       "svg": "@icon/f539b1dc"
      }
@@ -168,9 +168,9 @@
     {
      "title": {
       "tag": "h3",
-      "html": "A Studio or Guest House"
+      "html": "Kitchen Extensions"
      },
-     "text": "<p>A quiet place to work or host guests now, and a full rental or family home later, because the kitchen and bathroom are already there.</p>",
+     "text": "<p>Turn your kitchen into the heart of your home with open layouts, natural light, and modern finishes.</p>",
      "icon": {
       "svg": "@icon/39cb854c"
      }
@@ -178,50 +178,50 @@
    ]
   },
   "useCases": {
-   "eyebrow": "<p>Why Detached</p>",
+   "eyebrow": "<p>Smarter Than Moving</p>",
    "title": {
     "tag": "h2",
-    "html": "Keep Your House. Add Another One."
+    "html": "Love Your Home? Just Make It Bigger."
    },
-   "text2": "<p>A detached ADU puts a second home on land you already own. Your main house stays as it is, and both homes keep their privacy.</p>",
+   "text2": "<p>Moving can be stressful, expensive, and unnecessary. With IMKAT Homes, you can expand your space, enhance your lifestyle, and increase your home’s value, all without changing your address.</p>",
    "items": [
     {
      "title": {
       "tag": "h3",
-      "html": "No Land to Buy"
+      "html": "Save Big on Costs"
      },
-     "text": "<p>The lot is already yours. There are no agent fees or closing costs on a second property, and you keep the mortgage you have.</p>"
+     "text": "<p>Avoid realtor fees, closing costs, and new mortgage rates extensions are far more affordable than buying a new home.</p>"
     },
     {
      "title": {
       "tag": "h3",
       "html": "Stay in the Neighborhood You Love"
      },
-     "text": "<p>Same street, same schools, same neighbors, with a second home in the backyard.</p>"
+     "text": "<p>Keep your favorite community, school district, and friends, just add space for your growing needs.</p>"
     }
    ],
    "title2": {
     "tag": "h3",
-    "html": "Your House Stays Livable"
+    "html": "Less Stress, Faster Results"
    },
-   "text3": "<p>The work happens in the yard. No walls come down in your home, so you can live there while we build.</p>",
+   "text3": "<p>Skip the moving chaos. Most home additions are completed within weeks, not months.</p>",
    "title3": {
     "tag": "h3",
     "html": "Designed Around You"
    },
-   "text4": "<p>The floor plan, roofline and finishes are drawn for your lot, your main house and the people who will live there.</p>",
+   "text4": "<p>Each addition is custom-built to match your existing home, lifestyle, and family requirements.</p>",
    "title5": {
     "tag": "h3",
-    "html": "Two homes on one lot: more room today, more options later."
+    "html": "Every square foot you add pays off increasing comfort now and resale value later."
    }
   },
   "stepCards": {
    "eyebrow": "<p>How It Works</p>",
    "title": {
     "tag": "h2",
-    "html": "From Lot Check to Move-In"
+    "html": "From First Idea to Final Nail We Handle It All"
    },
-   "text": "<p>A second home is a real construction project, with a foundation, utilities and inspections. One team runs every step and you always know what comes next.</p>",
+   "text": "<p>We believe home additions should be exciting, not overwhelming. That’s why our process is transparent, structured, and stress-free, from concept to completion.</p>",
    "items": [
     {
      "photo": {
@@ -237,9 +237,9 @@
      },
      "title": {
       "tag": "h3",
-      "html": "Consultation &amp; Site Visit"
+      "html": "Consultation &amp; Site Visiting"
      },
-     "text": "<p>We walk the yard and check setbacks, slope, trees, equipment access and the distance to your sewer, water and power.</p>"
+     "text": "<p>We listen to your goals, inspect your property, and discuss ideas, layout, and budget.</p>"
     },
     {
      "photo": {
@@ -257,7 +257,7 @@
       "tag": "h3",
       "html": "Design &amp;<br/> Permitting"
      },
-     "text": "<p>We draw the plans and the engineering, submit them to your city and answer the plan-check comments.</p>"
+     "text": "<p>Our in-house team designs a rental-ready ADU and handles all city approvals.</p>"
     }
    ],
    "items2": [
@@ -277,7 +277,7 @@
       "tag": "h3",
       "html": "Construction &amp; Quality Checks"
      },
-     "text": "<p>Foundation, framing, utilities, insulation and finishes, with quality checks and city inspections along the way.</p>"
+     "text": "<p>Licensed experts handle every phase, using durable materials and ensuring daily quality checks.</p>"
     },
     {
      "photo": {
@@ -295,7 +295,7 @@
       "tag": "h3",
       "html": "Final Walkthrough &amp; Handoff"
      },
-     "text": "<p>The city signs off, we walk the finished home with you, and you get the keys.</p>"
+     "text": "<p>We finish strong with a full inspection and handover, ensuring your new space exceeds expectations.</p>"
     }
    ],
    "items3": [
@@ -315,7 +315,7 @@
       "tag": "h3",
       "html": "Construction &amp; Quality Checks"
      },
-     "text": "<p>Foundation, framing, utilities, insulation and finishes, with quality checks and city inspections along the way.</p>"
+     "text": "<p>Licensed experts handle every phase, using durable materials and ensuring daily quality checks.</p>"
     },
     {
      "photo": {
@@ -333,7 +333,7 @@
       "tag": "h3",
       "html": "Final Walkthrough &amp; Handoff"
      },
-     "text": "<p>The city signs off, we walk the finished home with you, and you get the keys.</p>"
+     "text": "<p>We finish strong with a full inspection and handover, ensuring your new space exceeds expectations.</p>"
     }
    ]
   },
@@ -341,15 +341,15 @@
    "eyebrow": "<p>Why Homeowners Choose IMKAT</p>",
    "title": {
     "tag": "h2",
-    "html": "Detached ADU Builders for Sacramento Homeowners"
+    "html": "Sacramento’s Most Trusted Home Addition Experts"
    },
-   "text": "<p>Our designers, engineers and builders work in one company. The people who draw your backyard home talk to the people who build it, and you have one contract and one point of contact from the first visit to the final inspection.</p>",
+   "text": "<p>For years, IMKAT Homes has helped Sacramento families expand their living spaces with confidence. We handle every step, from design to permits to construction, so you can enjoy a seamless experience and a home you’ll love even more.</p>",
    "list": {
     "inline": false,
     "items": [
      {
       "icon": "@icon/8f65b551",
-      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Licensed &amp; Insured Professionals: </span> California license #1094866, bonded and insured."
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> Licensed &amp; Insured Professionals: </span> Fully certified and bonded for your peace of mind."
      },
      {
       "icon": "@icon/3e841509",
@@ -357,7 +357,7 @@
      },
      {
       "icon": "@icon/1ae35603",
-      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> 250+ ADUs Completed: </span> Finished projects across Sacramento, its suburbs and the Bay Area."
+      "html": "<span style=\"color: var(--Foundation-Dark-dark-500, #0F0F0F);font-family: Montserrat;font-size: 16px;font-style: normal;font-weight: 600;line-height: 160%\"> 300+ Projects Completed: </span> Proven expertise across Sacramento and Bay Area."
      },
      {
       "icon": "@icon/1cc36261",
@@ -368,7 +368,7 @@
    "button": {
     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
     "icon": "@icon/0fbc9784",
-    "label": "Start Your Detached ADU"
+    "label": "Start Your Home Addition Project"
    }
   },
   "marquee": {
@@ -378,9 +378,9 @@
    "eyebrow": "<p>Financing Options</p>",
    "title": {
     "tag": "h2",
-    "html": "Finance Your Detached ADU"
+    "html": "Finance Your Home Extension Simple, Flexible, Affordable"
    },
-   "text": "<p>Few people pay for a second home out of savings. We work with lenders who know ADU projects, so you can compare options before you commit to a design.</p>",
+   "text": "<p>We make expanding your home stress-free and budget-friendly. IMKAT Homes partners with trusted lenders to offer financing solutions that fit your goals and timeline.</p>",
    "list": {
     "inline": false,
     "items": [
@@ -412,9 +412,9 @@
    "eyebrow": "<p>Custom-Built Backyard Living</p>",
    "title": {
     "tag": "h2",
-    "html": "Detached ADU Floor Plans"
+    "html": "ADUs That Add Freedom, Family &amp; Flexibility"
    },
-   "text": "<p>Start from one of our models or a blank page. Every plan can be adjusted to your lot, your main house and your budget.</p>",
+   "text": "<p>Your backyard can do more. IMKAT Homes creates attached ADUs that adapt to your lifestyle: a place for family, passive income, or peace of mind. Beautifully designed, expertly built, and fully permitted across California.</p>",
    "models": {
     "count": "“3”",
     "tabs": [
@@ -452,9 +452,9 @@
    },
    "title": {
     "tag": "h2",
-    "html": "Ready to Build Your Detached ADU in Sacramento?"
+    "html": "Ready to Build Your Attached ADU in Sacramento?"
    },
-   "text": "<p>Tell us about your lot and what you need. We will tell you what fits, what it is likely to cost and how long it takes.</p>",
+   "text": "<p>Let IMKAT Homes turn your backyard into a private, profitable living space. From design to permits, we handle it all, on time and within budget.</p>",
    "button": {
     "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D",
     "icon": "@icon/0fbc9784",
@@ -464,7 +464,7 @@
     "tag": "h2",
     "html": "Ready to Build Your Detached ADU in Sacramento?"
    },
-   "text2": "<p>Tell us about your lot and what you need. We will tell you what fits, what it is likely to cost and how long it takes.</p>"
+   "text2": "<p>Let IMKAT Homes turn your backyard into a private, profitable living space. From design to permits, we handle it all, on time and within budget.</p>"
   },
   "reviewsWall": {
    "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
@@ -473,35 +473,35 @@
    "eyebrow": "<p>Our Projects</p>",
    "title": {
     "tag": "h2",
-    "html": "Backyard Homes We Have Built"
+    "html": "Explore Our Latest ADU Builds"
    },
-   "text": "<p>Finished ADUs from across Northern California, with their size and layout.</p>",
+   "text": "<p>See how IMKAT Homes designs modern, ADUs that maximize comfort, privacy, and backyard potential.</p>",
    "projects": {
     "cards": [
      {
-      "href": "/project/larch-adu-2/",
+      "href": "/project/attached-adu-2/",
       "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
        "alt": "",
-       "width": 1374,
-       "height": 916,
+       "width": 800,
+       "height": 600,
        "className": "attachment-full size-full wp-post-image",
        "loading": "lazy"
       },
       "hover": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/04/01044611/Larch-Ln-exterior-edit.jpg",
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
        "alt": "",
-       "width": 1374,
-       "height": 916,
+       "width": 800,
+       "height": 600,
        "className": "hover-image wp-post-image",
        "loading": "lazy"
       },
-      "title": "Larch ADU",
-      "location": "Sacramento CA",
+      "title": "Attached ADU",
+      "location": "Elk Grove",
       "facts": [
        {
         "kind": "project-area",
-        "text": "795"
+        "text": "600"
        },
        {
         "kind": "bedroom",
@@ -514,37 +514,37 @@
       ]
      },
      {
-      "href": "/project/ascolano-adu/",
+      "href": "/project/attached-adu/",
       "photo": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
-       "alt": "",
-       "width": 1536,
-       "height": 1024,
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+       "alt": "Attached ADU",
+       "width": 1920,
+       "height": 1080,
        "className": "attachment-full size-full wp-post-image",
        "loading": "lazy"
       },
       "hover": {
-       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/07/01031423/Ascolano-EXT.jpg",
-       "alt": "",
-       "width": 1536,
-       "height": 1024,
+       "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060436/DJI_0884-scaled-1.jpg",
+       "alt": "Attached ADU",
+       "width": 1920,
+       "height": 1080,
        "className": "hover-image wp-post-image",
        "loading": "lazy"
       },
-      "title": "Ascolano ADU",
-      "location": "Fair Oaks",
+      "title": "Attached ADU",
+      "location": "Folsom",
       "facts": [
        {
         "kind": "project-area",
-        "text": "952"
+        "text": "460"
        },
        {
         "kind": "bedroom",
-        "text": "2 Bedroom"
+        "text": "1 Bedroom"
        },
        {
         "kind": "bathroom",
-        "text": "2 Bathrooms"
+        "text": "1 Bathroom"
        }
       ]
      },
@@ -706,6 +706,27 @@
      "button": "Load more",
      "cards": [
       {
+       "href": "/project/attached-adu-2/",
+       "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "alt": "",
+        "width": 300,
+        "height": 225,
+        "className": "attachment-medium size-medium wp-post-image",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async",
+        "loading": "lazy"
+       },
+       "title": "Attached ADU",
+       "location": "Elk Grove",
+       "facts": [
+        "600",
+        "1",
+        "1"
+       ]
+      },
+      {
        "href": "/project/736-sqft-adu/",
        "photo": {
         "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
@@ -827,8 +848,8 @@
   "faq": {
    "head": {
     "eyebrow": "FAQ",
-    "title": "Frequently Asked Questions About Detached ADUs",
-    "text": "Size, placement, cost and timing for a detached backyard home in Sacramento.",
+    "title": "Frequently Asked Questions About Attached ADUs",
+    "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you’re just starting or ready to build these answers cover it all.",
     "help": {
      "title": "Didn’t find your answer?",
      "text": "Our team is happy to walk you through it.",
@@ -840,28 +861,28 @@
    },
    "items": [
     {
-     "question": "How big can a detached ADU be in Sacramento?",
-     "answerHtml": "<p>California law allows a detached ADU of up to 1,200 square feet, whatever the size of your main house. Your city may set limits on lot coverage, height and placement, but it cannot use lot coverage to block a unit of up to 800 square feet that meets the basic height and setback rules.</p>"
+     "question": "How big can an attached ADU be?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9a4d165 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9a4d165\" data-widget_type=\"text-editor.default\"> Attached ADUs are typically allowed up to 50 percent of the primary home’s living area, with a maximum of 1,200 square feet, depending on city regulations. </div>"
     },
     {
-     "question": "What is a detached ADU?",
-     "answerHtml": "<p>A detached ADU is a separate building on the same lot as your house. It has its own foundation, roof, entrance, kitchen and bathroom, and shares no walls with the main home.</p>"
+     "question": "What is an attached ADU (also known as a home extension)?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-ff3972b elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"ff3972b\" data-widget_type=\"text-editor.default\"> An attached ADU, also known as a home extension, is a fully independent living unit that is physically connected to the main home. Even though it is attached, it functions as its own unit with a separate entrance, kitchen, bathroom, and living space. </div>"
     },
     {
-     "question": "Where on my lot can a detached ADU go?",
-     "answerHtml": "<p>Most are built in the rear yard, at least 4 feet from the side and rear property lines. Utility easements, trees, slope, access for equipment and the distance to your sewer line all affect the final spot. We check each of these during the site visit.</p>"
+     "question": "Where are attached ADUs usually built?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-9ef7972 elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"9ef7972\" data-widget_type=\"text-editor.default\"> Attached ADUs are commonly added to the side or rear of the existing home or created by converting and expanding existing space. </div>"
     },
     {
-     "question": "How much does a detached ADU cost?",
-     "answerHtml": "<p>Detached ADUs usually run from $150,000 to $350,000 in the Sacramento area, and more in the Bay Area. Size, finishes, site work and the length of the utility trenches move the number most. You get a written price for your project after we have seen the lot.</p>"
+     "question": "What is the difference between an attached ADU and a home extension?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-8fbfdde elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"8fbfdde\" data-widget_type=\"text-editor.default\"> An attached ADU is a fully permitted, independent living unit that happens to be connected to the main home. A standard home extension may simply add space to the existing house, while an attached ADU is legally classified as a separate dwelling with its own entrance, kitchen, and bathroom. </div>"
     },
     {
-     "question": "How long does it take to build a detached ADU?",
-     "answerHtml": "<p>Construction usually takes 6 to 9 months after the permit is approved. Design and permitting come first and commonly add 2 to 6 months, depending on your city.</p>"
+     "question": "Can an attached ADU share walls but still be a separate unit?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-e48d1ec elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"e48d1ec\" data-widget_type=\"text-editor.default\"> Yes. Sharing one or more walls with the main home is what defines an attached ADU. Despite this, it remains its own permitted unit with independent living facilities. </div>"
     },
     {
-     "question": "Is a detached ADU better than an attached one?",
-     "answerHtml": "<p>A detached unit gives more privacy, can be larger when the main house is small, and usually rents for more. An attached unit shares a wall and utility connections, so it is often cheaper and keeps more of the yard open. See <a href=\"/attached-adu/\">attached ADUs</a> if your lot is tight.</p>"
+     "question": "Are attached ADUs cheaper than detached ADUs?",
+     "answerHtml": "<div class=\"elementor-element elementor-element-3ad700d elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"3ad700d\" data-widget_type=\"text-editor.default\"> <p>Generally, attached ADUs can be more cost effective since they may share walls, foundations, or utilities. However, costs vary based on site conditions and structural complexity. In some cases, demolition, retrofitting, or structural upgrades to the existing home may be required, which can reduce or eliminate the cost savings compared to a detached ADU.</p> </div>"
     }
    ]
   }

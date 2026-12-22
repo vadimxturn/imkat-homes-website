@@ -423,7 +423,8 @@
       "faqHead": {
         "title": "Frequently Asked Questions About ADUs",
         "text": "Everything you need to know about our history, experience, and building your backyard ADU in Sacramento."
-      }
+      },
+      "ogImage": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062608/Rectangle-2355.png"
     },
     "/sacramento/adu-process/": {
       "mainPath": "/adu-process/",
@@ -541,7 +542,7 @@
     },
     "/sacramento/cities/": {
       "mainPath": "/cities/",
-      "title": "Cities We Serve Around Sacramento | IMKAT Homes ADU Builder",
+      "title": "Cities We Serve | IMKAT Homes ADU Builder",
       "description": "IMKAT designs, permits and builds ADUs in Sacramento and cities across the region. Find your city for local permit notes and allowed sizes.",
       "canonical": "/sacramento/cities/",
       "robots": "follow, index",

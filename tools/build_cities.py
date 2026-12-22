@@ -51,7 +51,7 @@ ICONS = [
 def option_link(title):
     t = title.lower()
     if "garage" in t:
-        return "/garage-conversion/", "Learn more →"
+        return "/garage-conversion-cost-сalifornia/", "Learn more →"
     if "detached" in t or "cottage" in t:
         return "/detached-adu/", "Learn more →"
     return "/adu-models/", "See models →"

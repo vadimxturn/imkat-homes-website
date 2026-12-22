@@ -106,11 +106,10 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 ## SEO Pages: what reaches the site (2026-12-18)
 
 - The site shows the title and description of `content/wp/pages*.json`, the files SEO Pages edits. The overrides in code
-  (`OWN_META`, `buyerMeta`) were moved into those files. The model descriptions name a typical cost taken from the
-  calculator: when the calculator's prices change, edit those descriptions too.
+  (`OWN_META`, `buyerMeta`) were moved into those files. Titles and descriptions follow the live site
+  (owner, 2026-12-22). Some model descriptions still name a typical cost from the calculator: edit them when prices change.
 - A description that is empty or under 50 characters is not used: the site writes one from the page's text.
-- Two records do not reach their page: `/detached-adu/` (its text is in `content/extra/main-copy.json`) and
-  `/reno/project/` (shows the record of `/reno/adu-projects/`). The office sites, landing pages and new Reno articles
+- One record does not reach its page: `/reno/project/` (shows the record of `/reno/adu-projects/`). The office sites, landing pages and new Reno articles
   are not in SEO Pages; the Reno articles are edited under Blog posts.
 - **After this change, run `npm run import:all` against the CMS database before anyone edits SEO Pages.** A record
   imported earlier still has the old title, and publishing it would put that title on the site.
