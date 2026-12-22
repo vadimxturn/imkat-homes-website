@@ -1,10 +1,10 @@
-// Byte-for-byte round-trip check (no database) for SiteSettings, Posts, Projects, Events, and Models.
+// Byte-for-byte round-trip check (no database) for every content type.
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
 import { BLOG_DIR, blogPath, CATEGORIES, guideFilesFromEdit, POST_SITES, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem, postSeoText, postValues, type PostValues } from '../src/contentTypes/posts';
-import { MODEL_STYLES_FILE, modelStyleFromEntry, modelStylesJsonFromEdit } from '../src/contentTypes/cmsLists';
+import { cleanValues, faqSets, googleReviews, landingPages, modelPages, packagePages, VALUE_TYPES, type ValueType } from '../src/contentTypes/valueTypes';
 import type { ContentStore } from '../src/cityPages/store';
 import { mergeValues } from '../src/contentTypes/mergePublish';
 import { PROJECTS_DIR, PROJECT_SITES, newProjectFile, newProjectProblem, projectFile, projectFileFromEdit, projectFromFile, projectProblem } from '../src/contentTypes/projects';
@@ -183,18 +183,64 @@ console.log(`${evCount} events: written back unchanged`);
 }
 console.log('new project and event: written, read back and written again unchanged; bad ones refused');
 
-// 5. Models (model-styles.json)
-const modRaw = await read(MODEL_STYLES_FILE);
-const modObj = JSON.parse(modRaw) as Record<string, any>;
-let modCount = 0;
-for (const [slug, val] of Object.entries(modObj)) {
-  if (slug.startsWith('_')) continue;
-  const f = modelStyleFromEntry(slug, val);
-  const out = modelStylesJsonFromEdit(modRaw, f.slug, f.mode as 'keep' | 'swap', f.styles);
-  assert.equal(out.text, modRaw, `model roundtrip mismatch on ${slug}`);
-  modCount++;
+// 5. City ad pages, models, packages, shared questions, reviews (src/contentTypes/valueTypes.ts)
+{
+  const store = { read: async (f: string) => ({ text: await read(f) }), list: async (d: string) => (await fs.readdir(path.join(ROOT, d))).sort().map((f) => `${d}/${f}`) } as unknown as ContentStore;
+  for (const type of VALUE_TYPES) {
+    const entries = await type.entries(store);
+    let edits = 0;
+    for (const e of entries) {
+      const texts = await Promise.all(type.files(e).map(read));
+      const was = type.read(texts, e)!;
+      const where = `${type.slug} ${e.key}`;
+      // as the database hands it back: other key order, row ids, null for an empty field
+      const stored = (v: any): any => (Array.isArray(v) ? v.map((x, i) => ({ id: `r${i}`, ...stored(x) })) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).reverse().map(([k, x]) => [k, stored(x)])) : v === '' ? null : v);
+      assert.deepEqual(cleanValues(type, stored(was)), was, `${where}: values after the database`);
+      assert.deepEqual(type.write(texts, e, cleanValues(type, stored(was))), texts, `${where}: not written back unchanged`);
+      assert.equal(type.problem(was, e, was), null, `${where}: refused as it is`);
+      // each value changed alone comes back, and nothing else differs
+      for (const k of Object.keys(type.labels)) {
+        const v = was[k];
+        const fact: Record<string, unknown> = { area: '900 sq', bedrooms: '5 Bedroom', bathrooms: '3 Bathroom', closets: '7 Closet', designerUrl: 'https://contradovip.com/x/' };
+        const last = Array.isArray(v) ? v.at(-1) : null;
+        const next = fact[k] ?? (typeof v === 'number' ? v - 1 : last ? [...v.slice(0, -1), { ...last, [last.answer ? 'answer' : last.title ? 'title' : 'name']: last.answer ? '<p>New <strong>answer</strong></p>' : 'New name' }] : /^https:/.test(v) ? 'https://example.com/new.webp' : 'New text');
+        const edit = { ...was, [k]: next };
+        assert.equal(type.problem(edit, e, was), null, `${where} ${k}`);
+        const out = type.write(texts, e, edit);
+        assert.deepEqual(type.read(out, e), edit, `${where} ${k}: not read back, or another value changed`);
+        // the other entries of a shared file stay as they were
+        for (const o of entries) if (o !== e && !o.base && type.files(o)[0] === type.files(e)[0]) assert.deepEqual(type.read(out, o), type.read(texts, o), `${where} ${k} changed ${o.key}`);
+        edits++;
+      }
+    }
+    console.log(`${entries.length} ${type.slug}: written back unchanged; ${edits} single edits, each only itself`);
+  }
+  // refused
+  const no = async (type: ValueType, key: string, change: (v: any) => object) => {
+    const e = (await type.entries(store)).find((x) => x.key === key)!;
+    const was = type.read(await Promise.all(type.files(e).map(read)), e)!;
+    assert.ok(type.problem({ ...was, ...change(structuredClone(was)) }, e, was), `not refused: ${type.slug} ${key} ${JSON.stringify(change(was)).slice(0, 80)}`);
+  };
+  await no(landingPages, '/stockton/', (v) => ({ areas: v.areas.slice(1) }));
+  await no(landingPages, '/stockton/', () => ({ city: '' }));
+  await no(landingPages, '/stockton/', () => ({ mapUrl: '/api/media/a.png' }));
+  await no(modelPages, 'main:model-a1', () => ({ area: 'big' }));
+  await no(modelPages, 'main:model-a1', () => ({ styles: [] }));
+  await no(modelPages, 'main:model-a1', () => ({ introHtml: '<p>open' }));
+  await no(modelPages, 'main:model-a1', () => ({ introHtml: '<script>1</script>' }));
+  await no(modelPages, 'reno:model-a1', () => ({ introHtml: 'We are licensed in Nevada' }));
+  await no(modelPages, 'main:model-a1', () => ({ designerUrl: 'https://example.com/' }));
+  await no(packagePages, '1', (v) => ({ finishes: v.finishes.slice(1) }));
+  await no(packagePages, '1', () => ({ renoOverview: 'Our Nevada license covers it' }));
+  await no(faqSets, 'common', (v) => ({ questions: v.questions.slice(1) }));
+  await no(faqSets, 'packages', (v) => ({ questions: [{ ...v.questions[0], question: 'Other?' }, ...v.questions.slice(1)] }));
+  await no(faqSets, 'reno', (v) => ({ questions: [{ ...v.questions[0], answer: '<p>IMKAT is licensed in Nevada.</p>' }, ...v.questions.slice(1)] }));
+  await no(googleReviews, 'google', () => ({ rating: 6 }));
+  await no(googleReviews, 'google', (v) => ({ reviews: v.reviews.slice(0, 4) }));
+  // a set that builds on another keeps its own answer when the question is reworded
+  const [base, own] = [JSON.parse(await read('content/faq/common.json')), JSON.parse(await read('content/faq/packages.json'))];
+  for (const id of Object.keys(own.answers)) assert.ok(base.questions.some((q: any) => q.id === id), `packages.json: no question ${id}`);
 }
-console.log(`${modCount} model style rules: written back unchanged`);
 
 // 6. CityLayouts (3 layouts)
 for (const id of LAYOUTS) {

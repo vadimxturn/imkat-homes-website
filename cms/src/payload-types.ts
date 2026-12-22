@@ -69,6 +69,11 @@ export interface Config {
   collections: {
     'site-pages': SitePage;
     'client-city-pages': ClientCityPage;
+    'landing-pages': LandingPage;
+    'model-pages': ModelPage;
+    'package-pages': PackagePage;
+    'faq-sets': FaqSet;
+    'google-reviews': GoogleReview;
     'franchise-pages': FranchisePage;
     'city-pages': CityPage;
     projects: Project;
@@ -77,7 +82,6 @@ export interface Config {
     'seo-pages': SeoPage;
     media: Media;
     franchises: Franchise;
-    models: Model;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -88,6 +92,11 @@ export interface Config {
   collectionsSelect: {
     'site-pages': SitePagesSelect<false> | SitePagesSelect<true>;
     'client-city-pages': ClientCityPagesSelect<false> | ClientCityPagesSelect<true>;
+    'landing-pages': LandingPagesSelect<false> | LandingPagesSelect<true>;
+    'model-pages': ModelPagesSelect<false> | ModelPagesSelect<true>;
+    'package-pages': PackagePagesSelect<false> | PackagePagesSelect<true>;
+    'faq-sets': FaqSetsSelect<false> | FaqSetsSelect<true>;
+    'google-reviews': GoogleReviewsSelect<false> | GoogleReviewsSelect<true>;
     'franchise-pages': FranchisePagesSelect<false> | FranchisePagesSelect<true>;
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
     projects: ProjectsSelect<false> | ProjectsSelect<true>;
@@ -96,7 +105,6 @@ export interface Config {
     'seo-pages': SeoPagesSelect<false> | SeoPagesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     franchises: FranchisesSelect<false> | FranchisesSelect<true>;
-    models: ModelsSelect<false> | ModelsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -295,6 +303,251 @@ export interface Media {
   height?: number | null;
   focalX?: number | null;
   focalY?: number | null;
+}
+/**
+ * The 14 pages Google and Facebook ads lead to, such as /stockton/. Search engines do not list them. The rest of their text is shared by all 14.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "landing-pages".
+ */
+export interface LandingPage {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  path?: string | null;
+  /**
+   * In the large heading and the texts of the page
+   */
+  city?: string | null;
+  title?: string | null;
+  description?: string | null;
+  mapUrlMedia?: (number | null) | Media;
+  mapUrl?: string | null;
+  /**
+   * Read aloud to people who cannot see the map
+   */
+  mapAlt?: string | null;
+  /**
+   * The page has a place for each of these names: change them, the number stays the same.
+   */
+  areas?:
+    | {
+        name?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Shared text: “one CA team”
+   */
+  team?: string | null;
+  /**
+   * Shared text: “is a CA family business”
+   */
+  family?: string | null;
+  /**
+   * Shared text: “Local team”
+   */
+  localTeam?: string | null;
+  /**
+   * Shared text: “Every IMKAT project reflects craftsmanship, trust, and long-term value.”
+   */
+  projectsText?: string | null;
+  /**
+   * Shared text: “Serving” and the city
+   */
+  areasTitle?: string | null;
+  /**
+   * Shared text: “We build across the (city) region”
+   */
+  areasText?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * The ADU plans. Publish changes the model’s page and its cards on the other pages. The main site and Reno have their own page of each model. Prices come from the cost calculator, and follow the size.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "model-pages".
+ */
+export interface ModelPage {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  path?: string | null;
+  name?: string | null;
+  area?: string | null;
+  bedrooms?: string | null;
+  bathrooms?: string | null;
+  closets?: string | null;
+  introHtml?: string | null;
+  heroPhotoMedia?: (number | null) | Media;
+  /**
+   * Behind the top of the page, and on the model’s cards
+   */
+  heroPhoto?: string | null;
+  planUrlMedia?: (number | null) | Media;
+  planUrl?: string | null;
+  /**
+   * Read aloud to people who cannot see the plan
+   */
+  planAlt?: string | null;
+  /**
+   * The tabs with a photo of each style. The first is open when the page loads.
+   */
+  styles?:
+    | {
+        name?: string | null;
+        urlMedia?: (number | null) | Media;
+        url?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Where “Build This Model” leads
+   */
+  designerUrl?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * The four interior packages. The finishes are written once and show on both the main and the Reno page. The cards on the Interior page are changed under Website pages.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "package-pages".
+ */
+export interface PackagePage {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  path?: string | null;
+  name?: string | null;
+  photoMedia?: (number | null) | Media;
+  /**
+   * At the top of the page, and on the other packages’ pages
+   */
+  photo?: string | null;
+  /**
+   * Under the package on the other packages’ pages
+   */
+  summary?: string | null;
+  overview?: string | null;
+  renoOverview?: string | null;
+  finishes?:
+    | {
+        title?: string | null;
+        items?:
+          | {
+              /**
+               * Such as “Countertop”
+               */
+              label?: string | null;
+              /**
+               * Such as “White quartz”
+               */
+              value?: string | null;
+              images?:
+                | {
+                    urlMedia?: (number | null) | Media;
+                    url?: string | null;
+                    id?: string | null;
+                  }[]
+                | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  title?: string | null;
+  renoTitle?: string | null;
+  description?: string | null;
+  renoDescription?: string | null;
+  shareImageMedia?: (number | null) | Media;
+  /**
+   * Shown when the page is shared in a message or post
+   */
+  shareImage?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * Questions written once and shown on many pages. City, event, blog and office pages have their own copies, which do not change here; the questions of the other pages are under Website pages.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "faq-sets".
+ */
+export interface FaqSet {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  site?: string | null;
+  base?: string | null;
+  ownQuestions?: boolean | null;
+  name?: string | null;
+  usedOn?: string | null;
+  /**
+   * A new line here is a new line on the page
+   */
+  title?: string | null;
+  text?: string | null;
+  contact?: string | null;
+  button?: string | null;
+  /**
+   * The pages have a place for each question: change them or their order, the number stays the same. In a link, {site} is the site’s own address.
+   */
+  questions?:
+    | {
+        key?: string | null;
+        question?: string | null;
+        answer?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * The rating and the moving wall of reviews, on every page that shows them.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "google-reviews".
+ */
+export interface GoogleReview {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  name?: string | null;
+  /**
+   * As Google shows it today
+   */
+  rating?: number | null;
+  count?: number | null;
+  url?: string | null;
+  /**
+   * Copy each review word for word from Google, five stars only: the page shows five stars on every card. The first half moves in the upper row, the second half in the lower one.
+   */
+  reviews?:
+    | {
+        name?: string | null;
+        /**
+         * As on Google, such as “2 weeks ago”
+         */
+        date?: string | null;
+        text?: string | null;
+        /**
+         * The reviewer’s picture on Google. Empty: the first letter of the name
+         */
+        photo?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
 }
 /**
  * What Google shows for each office page, and the texts of the office home pages. All other texts are under Website pages.
@@ -2303,28 +2556,6 @@ export interface Franchise {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * Which style photos each model page shows. Publish writes the rules into the website.
- *
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "models".
- */
-export interface Model {
-  id: number;
-  franchise?: string | null;
-  slug: string;
-  fileSha: string;
-  mode: 'keep' | 'swap';
-  styles?:
-    | {
-        style?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  updatedAt: string;
-  createdAt: string;
-  _status?: ('draft' | 'published') | null;
-}
-/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -2392,6 +2623,26 @@ export interface PayloadLockedDocument {
         value: number | ClientCityPage;
       } | null)
     | ({
+        relationTo: 'landing-pages';
+        value: number | LandingPage;
+      } | null)
+    | ({
+        relationTo: 'model-pages';
+        value: number | ModelPage;
+      } | null)
+    | ({
+        relationTo: 'package-pages';
+        value: number | PackagePage;
+      } | null)
+    | ({
+        relationTo: 'faq-sets';
+        value: number | FaqSet;
+      } | null)
+    | ({
+        relationTo: 'google-reviews';
+        value: number | GoogleReview;
+      } | null)
+    | ({
         relationTo: 'franchise-pages';
         value: number | FranchisePage;
       } | null)
@@ -2422,10 +2673,6 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'franchises';
         value: string | Franchise;
-      } | null)
-    | ({
-        relationTo: 'models';
-        value: number | Model;
       } | null)
     | ({
         relationTo: 'users';
@@ -2559,6 +2806,164 @@ export interface ClientCityPagesSelect<T extends boolean = true> {
     | T
     | {
         value?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "landing-pages_select".
+ */
+export interface LandingPagesSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  path?: T;
+  city?: T;
+  title?: T;
+  description?: T;
+  mapUrlMedia?: T;
+  mapUrl?: T;
+  mapAlt?: T;
+  areas?:
+    | T
+    | {
+        name?: T;
+        id?: T;
+      };
+  team?: T;
+  family?: T;
+  localTeam?: T;
+  projectsText?: T;
+  areasTitle?: T;
+  areasText?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "model-pages_select".
+ */
+export interface ModelPagesSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  path?: T;
+  name?: T;
+  area?: T;
+  bedrooms?: T;
+  bathrooms?: T;
+  closets?: T;
+  introHtml?: T;
+  heroPhotoMedia?: T;
+  heroPhoto?: T;
+  planUrlMedia?: T;
+  planUrl?: T;
+  planAlt?: T;
+  styles?:
+    | T
+    | {
+        name?: T;
+        urlMedia?: T;
+        url?: T;
+        id?: T;
+      };
+  designerUrl?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "package-pages_select".
+ */
+export interface PackagePagesSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  path?: T;
+  name?: T;
+  photoMedia?: T;
+  photo?: T;
+  summary?: T;
+  overview?: T;
+  renoOverview?: T;
+  finishes?:
+    | T
+    | {
+        title?: T;
+        items?:
+          | T
+          | {
+              label?: T;
+              value?: T;
+              images?:
+                | T
+                | {
+                    urlMedia?: T;
+                    url?: T;
+                    id?: T;
+                  };
+              id?: T;
+            };
+        id?: T;
+      };
+  title?: T;
+  renoTitle?: T;
+  description?: T;
+  renoDescription?: T;
+  shareImageMedia?: T;
+  shareImage?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "faq-sets_select".
+ */
+export interface FaqSetsSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  site?: T;
+  base?: T;
+  ownQuestions?: T;
+  name?: T;
+  usedOn?: T;
+  title?: T;
+  text?: T;
+  contact?: T;
+  button?: T;
+  questions?:
+    | T
+    | {
+        key?: T;
+        question?: T;
+        answer?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "google-reviews_select".
+ */
+export interface GoogleReviewsSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  name?: T;
+  rating?: T;
+  count?: T;
+  url?: T;
+  reviews?:
+    | T
+    | {
+        name?: T;
+        date?: T;
+        text?: T;
+        photo?: T;
         id?: T;
       };
   updatedAt?: T;
@@ -4140,25 +4545,6 @@ export interface FranchisesSelect<T extends boolean = true> {
   pageCount?: T;
   file?: T;
   fileSha?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  _status?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "models_select".
- */
-export interface ModelsSelect<T extends boolean = true> {
-  franchise?: T;
-  slug?: T;
-  fileSha?: T;
-  mode?: T;
-  styles?:
-    | T
-    | {
-        style?: T;
-        id?: T;
-      };
   updatedAt?: T;
   createdAt?: T;
   _status?: T;

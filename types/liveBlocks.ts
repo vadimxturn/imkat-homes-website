@@ -46,7 +46,7 @@ export interface ModelCardsData {
   icons: { arrow: Html; location: Html; facts: Html[] };
 }
 
-/** The moving wall of Google reviews in the widget's own slot (content/reviews-wall.html): nothing to fill in */
+/** The moving wall of Google reviews in the widget's own slot (content/reviews.json): nothing to fill in */
 export type LandingReviewsData = Record<string, never>;
 
 /** All models, with bedroom tabs and a bathroom filter; the site's script fills the list */

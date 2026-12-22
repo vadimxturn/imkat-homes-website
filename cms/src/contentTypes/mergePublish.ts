@@ -1,4 +1,4 @@
-// Publishing one entry of a file that holds many (SEO Pages, Posts, Models). The file's git id cannot tell whether this
+// Publishing one entry of a file that holds many (SEO Pages, Posts). The file's git id cannot tell whether this
 // entry changed, so each value is compared three ways: as it was loaded into the CMS (the published record), as the
 // editor left it, and as the site has it now.
 //   not touched by the editor          the site's value stays, also when it is newer than the CMS
@@ -22,7 +22,7 @@ export function mergeValues(labels: Record<string, string>, loaded: Obj, edit: O
   return { values, clash };
 }
 
-export async function mergePublish(req: PayloadRequest, collection: 'seo-pages' | 'posts' | 'models', id: number | string, labels: Record<string, string>, edit: Obj, site: Obj): Promise<Obj> {
+export async function mergePublish(req: PayloadRequest, collection: 'seo-pages' | 'posts', id: number | string, labels: Record<string, string>, edit: Obj, site: Obj): Promise<Obj> {
   // without the draft: what was last imported or published
   const loaded = await req.payload.findByID({ collection, id, depth: 0, draft: false, overrideAccess: true, req });
   const { values, clash } = mergeValues(labels, loaded as Obj, edit, site);

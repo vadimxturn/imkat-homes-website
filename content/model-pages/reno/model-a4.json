@@ -1,0 +1,34 @@
+{
+  "path": "/reno/models/model-a4/",
+  "file": "content/wp/html/reno/reno-models-model-a4.html",
+  "name": "Model A4",
+  "area": "730 sq",
+  "bedrooms": "1 Bedroom",
+  "bathrooms": "1 Bathroom",
+  "closets": "2 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-a4/",
+  "introHtml": "Our A4 one-bedroom accessory dwelling unit is thoughtfully crafted to maximize every square foot, blending smart layout design with modern comfort. With an efficient layout, stylish finishes, and an inviting atmosphere, the A4 is perfect for use as a long-term rental, guest house, or private residence, all without compromising on quality or aesthetics.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074616/MODEL-A4-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075543/A4-Classic-818x1024-1.webp",
+    "alt": "A4 Classic"
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075543/A-4-Classic-Mifflr.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075542/A-4-Spanish-Middle-1536x864-1.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075541/AD-4-Modern-Middle-1536x864-1.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075541/A-4-Farmhouse-Middle-1536x864-1.webp"
+    }
+  ]
+}

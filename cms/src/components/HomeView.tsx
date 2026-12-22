@@ -1,7 +1,7 @@
 'use client';
 // The home screen's parts, with the free UI Stacks components (components/ui/)
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, BookOpenText, Building2, CalendarDays, FilePen, House, Image, MapPin, PanelsTopLeft, Search, Store, Users, type LucideIcon } from 'lucide-react';
+import { ArrowRight, BookOpenText, Building2, CalendarDays, CircleHelp, FilePen, House, Image, MapPin, Megaphone, PanelsTopLeft, Ruler, Search, Sofa, Star, Store, Users, type LucideIcon } from 'lucide-react';
 import { Badge } from './ui/badge';
 import { EmptyState } from './ui/empty-state';
 import { SearchInput } from './ui/search-input';
@@ -14,6 +14,7 @@ interface Props { name: string; admin: string; site?: string; cards: HomeCard[];
 
 const ICONS: Record<string, LucideIcon> = {
   'site-pages': PanelsTopLeft, 'client-city-pages': MapPin, projects: House, events: CalendarDays, posts: BookOpenText, media: Image,
+  'model-pages': Ruler, 'package-pages': Sofa, 'faq-sets': CircleHelp, 'google-reviews': Star, 'landing-pages': Megaphone,
   'seo-pages': Search, 'franchise-pages': Store, franchises: Building2, users: Users,
 };
 const day = (iso: string) => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });

@@ -3,6 +3,7 @@ import path from 'node:path';
 import WpPage from '@/components/WpPage';
 import { getPage, allPaths, metadataFor, SITE_URL } from '@/lib/content';
 import { getSite } from '@/lib/data/sites';
+import { reviewsSection } from '@/lib/reviews';
 
 // Garage Conversion service page (replaces the cost guide in the Services menu; the guide stays live and is linked).
 export const dynamic = 'force-static';
@@ -26,7 +27,7 @@ function faqSchema(html) {
 function build() {
   const base = getPage(allPaths().find((p) => p.startsWith('/garage-conversion-cost')) || '/adu-retirement/') || getPage('/adu-retirement/');
   const html = read('content/custom/garage-conversion.html')
-    .replace('{{REVIEWS}}', read('content/overrides/_global/reviews.html'))
+    .replace('{{REVIEWS}}', reviewsSection)
     .replace('{{FINANCE}}', read('content/overrides/_global/finance.html').replaceAll('{{PREFIX}}', ''));
   const service = {
     '@context': 'https://schema.org',

@@ -1,0 +1,34 @@
+{
+  "path": "/models/l-1-model/",
+  "file": "content/wp/html/models-l-1-model.html",
+  "name": "Model L-1",
+  "area": "738 sq",
+  "bedrooms": "2 Bedroom",
+  "bathrooms": "2 Bathroom",
+  "closets": "2 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-l1/",
+  "introHtml": "Our L-1 ADU model features two bedrooms and two bathrooms in a smart, 738 sq. ft. L-shaped layout designed for comfort and convenience. Perfect for small families, guests, or rental use, the L-1 combines functional living space with contemporary design in a compact footprint.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074613/MODEL-L1-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075532/L1-Classic-1024x873-1.webp",
+    "alt": "ADU L1 Classic"
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075531/L-1-Classic-Middle.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075530/A-1-Spanish-Middle-1.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075530/A-1-Modern-Middle-1-1.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075539/B-2-Farmhouse-Middle.webp"
+    }
+  ]
+}

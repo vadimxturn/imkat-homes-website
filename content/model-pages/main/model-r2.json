@@ -1,0 +1,34 @@
+{
+  "path": "/models/model-r2/",
+  "file": "content/wp/html/models-model-r2.html",
+  "name": "Model R2",
+  "area": "835 sq",
+  "bedrooms": "2 Bedroom",
+  "bathrooms": "1 Bathroom",
+  "closets": "2 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-r2/",
+  "introHtml": "This adu-retirement ADU is a perfect alternative to a adu-retirement home, offering independence and comfort in a private setting. The R2 boasts 835 SQFT of well-designed living space and a 50 SQFT porch, ideal for enjoying fresh air and quiet moments. With two bedrooms and one bathroom, it’s a practical and stylish solution for aging in place.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074612/MODEL-R2-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075519/R2-Classic-796x1024-1.webp",
+    "alt": "ADU R2 Classic"
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01060726/R-2-Classic-Middle.png"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075519/R-2-Spanish-Middle.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075517/R-2-Modern-Middle.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075518/R-2-Farmhouse-Middle.webp"
+    }
+  ]
+}

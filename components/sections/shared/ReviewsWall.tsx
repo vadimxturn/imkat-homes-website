@@ -1,5 +1,5 @@
 // "Homeowners Love Building With IMKAT." in the site's own design: the rating and the moving wall of Google reviews
-// (content/reviews-wall.html, built from content/reviews.json by tools/build_reviews.py)
+// (content/reviews.json, lib/reviews.js)
 import reviews from '@/content/reviews.json';
 import { reviewsWall } from '@/lib/reviews';
 

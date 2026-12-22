@@ -67,13 +67,13 @@ export function textsProblem(texts: [label: string, value: string, kind: 'text' 
 export const isPhotoUrl = (url: unknown) => typeof url === 'string' && /^https:\/\/[^\s"<>]+$/.test(url);
 
 const ALLOWED = new Set(['p', 'br', 'b', 'strong', 'i', 'em', 'u', 'ul', 'ol', 'li', 'a', 'h3', 'h4', 'span']);
-/** A text with tags: only simple ones, each closed, or the rest of the page would be drawn wrong */
-export function tagsProblem(html: string): string | null {
+/** A text with tags: only simple ones (and `also`), each closed, or the rest of the page would be drawn wrong */
+export function tagsProblem(html: string, also: string[] = []): string | null {
   const open: string[] = [];
   for (const [, close, name] of html.matchAll(/<(\/?)([a-z][a-z0-9]*)\b[^>]*>/gi)) {
     const tag = name!.toLowerCase();
-    if (!ALLOWED.has(tag)) return `cannot hold <${tag}>. Bold, links, lists and paragraphs are allowed`;
-    if (tag === 'br') continue;
+    if (!ALLOWED.has(tag) && !also.includes(tag)) return `cannot hold <${tag}>. Bold, links, lists and paragraphs are allowed`;
+    if (tag === 'br' || tag === 'col' || tag === 'img' || tag === 'hr') continue;
     if (!close) open.push(tag);
     else if (open.pop() !== tag) return `has a </${tag}> that closes nothing`;
   }

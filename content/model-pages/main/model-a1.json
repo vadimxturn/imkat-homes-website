@@ -1,0 +1,34 @@
+{
+  "path": "/models/model-a1/",
+  "file": "content/wp/html/models-model-a1.html",
+  "name": "Model A1",
+  "area": "462 sq",
+  "bedrooms": "1 Bedroom",
+  "bathrooms": "1 Bathroom",
+  "closets": "1 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-a1/",
+  "introHtml": "Our A1 ADU Model is the epitome of modern luxury living.This one-bedroom, one-bath unit is thoughtfully designed to provide optimal living space without compromising on comfort or style. With its open-concept layout, high-end finishes, and abundant natural light, the A1 offers a spacious feel in a compact footprint",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05061033/ModelA1-floor-bg-remove.webp",
+    "alt": ""
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062404/ClassicA1.png"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062356/SpanishA1.png"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062350/ModernA1.png"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075548/A-1-Modern-Middle-1.webp"
+    }
+  ]
+}

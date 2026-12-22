@@ -1,0 +1,34 @@
+{
+  "path": "/models/b-3-model/",
+  "file": "content/wp/html/models-b-3-model.html",
+  "name": "Model B3",
+  "area": "702 sq",
+  "bedrooms": "2 Bedroom",
+  "bathrooms": "1 Bathroom",
+  "closets": "2 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-b3/",
+  "introHtml": "Our B-3 ADU model features 2 bedrooms and 1 bathroom in a well-balanced, functional layout. Designed for comfort and versatility, it’s perfect for small families, guests, or rental use. With a modern design and efficient use of space, the B-3 offers everything you need for practical everyday living.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074615/MODEL-B3-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075537/B3-Classic-1024x422-1.webp",
+    "alt": "ADU B3 Classic"
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075536/B-3-Classic-Middle.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075535/B-3-Spanish-Middle.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075534/R3-ADU-Modern-Middle.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075535/B-3-Farmhouse-Middle.webp"
+    }
+  ]
+}

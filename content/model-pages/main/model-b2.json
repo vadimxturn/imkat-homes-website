@@ -1,0 +1,34 @@
+{
+  "path": "/models/model-b2/",
+  "file": "content/wp/html/models-model-b2.html",
+  "name": "Model B2",
+  "area": "692 sq",
+  "bedrooms": "2 Bedroom",
+  "bathrooms": "1 Bathroom",
+  "closets": "2 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-b2/",
+  "introHtml": "One of our most popular floor plans, introducing the B-2 ADU, featuring 692 SQFT of total living space and a 62 SQFT porch. This two-bedroom, one-bathroom unit offers a spacious and functional layout, perfect for small families, guests, or rental income. Designed for comfort and convenience, the B-2 combines modern aesthetics with efficient use of space.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/13074142/MODEL-B2-2.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075540/B2-Classic-1-1024x860-1.webp",
+    "alt": "ADU B2 Classic Variant"
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075652/B-1-Classic-MIddle.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075538/B-2-Spanish-Middle.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075539/B-2-Modern-Middle.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075539/B-2-Farmhouse-Middle.webp"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "path": "/models/model-a2-494-sqft-adu-1br-1ba/",
+  "file": "content/wp/html/models-model-a2-494-sqft-adu-1br-1ba.html",
+  "name": "Model A2",
+  "area": "494 sq",
+  "bedrooms": "1 Bedroom",
+  "bathrooms": "1 Bathroom",
+  "closets": "1 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-a2/",
+  "introHtml": "Our one-bedroom ADU is designed to maximize small spaces while offering a comfortable and spacious living experience. The open floor plan creates a feeling of openness, and the living room and kitchen area are generously sized, providing plenty of space!",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05061212/A2-Classic-bg-remove.webp",
+    "alt": ""
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075656/A-2-Classic-Middle.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075655/A-2-Spanish-Middle.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01062151/A-2-Modern-Middle.png"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075654/A-2-Farmhouse-Middle.webp"
+    }
+  ]
+}

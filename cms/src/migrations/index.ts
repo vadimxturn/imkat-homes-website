@@ -12,6 +12,7 @@ import * as migration_20261221_102551_franchises from './20261221_102551_franchi
 import * as migration_20261222_063503_site_pages from './20261222_063503_site_pages';
 import * as migration_20261222_070219_new_entries from './20261222_070219_new_entries';
 import * as migration_20261222_070822_blog_posts from './20261222_070822_blog_posts';
+import * as migration_20261222_080309_cms12_editors from './20261222_080309_cms12_editors';
 
 export const migrations = [
   {
@@ -83,5 +84,10 @@ export const migrations = [
     up: migration_20261222_070822_blog_posts.up,
     down: migration_20261222_070822_blog_posts.down,
     name: '20261222_070822_blog_posts',
+  },
+  {
+    up: migration_20261222_080309_cms12_editors.up,
+    down: migration_20261222_080309_cms12_editors.down,
+    name: '20261222_080309_cms12_editors'
   },
 ];

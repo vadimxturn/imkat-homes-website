@@ -146,8 +146,8 @@ Set the local address back after an import.
 - A new event is made with **Create new** (CMS11, below). Only to copy one from live again: `tools/recapture.py`, then
   `node scripts/extract-event-pages.mjs` (with `--check`, and `--reset <path>` where the live text is the one to keep)
   and `npm run import:all -- events`.
-- `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, models,
-  city-layouts, seo-pages).
+- `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, city-layouts, seo-pages,
+  client-cities, franchises, site-pages, landing-pages, model-pages, package-pages, faq-sets, google-reviews).
 - **The client's event pages (C2, 2026-12-21).** 50 of the 51 events are in his own design (`content/client-design.json`,
   stored pages, not the components above). Publish reaches them too: `lib/html/eventFields.mjs` reads and writes his
   `imk-ev` markup (same data-ids: title, photo, both date/time/place lists, intro, map, form title), and
@@ -174,7 +174,7 @@ Set the local address back after an import.
 
 ## Publishing over a newer value (2026-12-19)
 
-SEO Pages, Posts and Models each share one file, so the file's id cannot tell whether an entry is out of date. Publish now
+SEO Pages and Posts each share one file (so do the city ad pages, packages and reviews of CMS12), so the file's id cannot tell whether an entry is out of date. Publish now
 compares every value with what was loaded into the CMS and with the site (`src/contentTypes/mergePublish.ts`): a value the
 editor did not touch keeps the site's newer text; a value changed on both sides is refused, and the message shows the
 site's text. To go on, put that text in the field and publish, then make the change.
@@ -266,7 +266,7 @@ collection, the `admin` block of `payload.config.ts`, styles in `src/app/(payloa
   still decides what a user may see at all: the picker only narrows.
 - **Home screen** (`admin.components.views.dashboard`): big buttons (Pages, City pages, Projects, Events, SEO, Photos,
   Franchises, Users), each shown only when the user has entries there, and "Recently changed" for the picked site.
-- **Menu**: groups Pages, Projects and events, Blog, SEO, Photos, Settings. Users, Site settings, City layouts, Models
+- **Menu**: groups Pages, Projects and events, Blog, SEO, Photos, Settings. Users, Site settings, City layouts
   and the old City pages copy: super admin only (`admin.hidden`). Projects, Events, Blog, City pages and SEO hold only
   main-site and Reno entries, so office-franchise users do not get them.
 - **Technical fields** (file, path, layout, key, slug, page address, kind) are drawn only for the super admin
@@ -373,3 +373,53 @@ posts and makes new ones. One form for every post: title, photo, article, catego
 - Check: `npm run roundtrip:all` writes every post back unchanged, and a new post for both blogs.
 
 Not tested: a post with an uploaded photo (CMS13; photo addresses work).
+
+## Models, packages, city ad pages, shared questions, reviews (CMS12, 2026-12-22)
+
+Five screens that work the same way. `src/contentTypes/valueTypes.ts` says for each kind which files it reads and writes and
+what it refuses; `src/collections/publishValues.ts` publishes them all; the fields are in `src/collections/ValuePages.ts`.
+
+- **After the deploy, run once on the online database:
+  `npm run import:all -- landing-pages model-pages package-pages faq-sets google-reviews`**, then `check:all`. Until then
+  the five screens are empty. The migration `20261222_080309_cms12_editors` makes the tables.
+
+| Screen | Entries | File | Who |
+|---|---|---|---|
+| Models | 30 (15 main, 15 Reno) | `content/model-pages/<main\|reno>/<slug>.json` | Super admin; Reno's admin for the Reno ones |
+| Interior packages | 4, each for the main and the Reno page | `content/extra/packages.json`, `content/package-pages.json` | Super admin |
+| City ad pages | 14 | `content/landing/city-pages.json` | Super admin |
+| Shared questions | 4 sets | `content/faq/` | Super admin; Reno's admin for the two Reno sets |
+| Google reviews | 1 | `content/reviews.json` | Super admin |
+
+- **Nothing can be added or deleted**, only changed. Lists the page has fixed places for (areas, questions, groups of
+  finishes) keep their number; styles, finishes, photos and reviews (at least 10) can be added and removed.
+- **Models.** The website compares the file with the stored page (`lib/data/modelEdits.ts`, `lib/html/modelFields.mjs`): no
+  difference, no change. An edit also changes the plan's cards on other pages. Prices follow the size (cost calculator).
+  The size filter of the plan list keeps the old groups. This screen replaces the old one with the style rules: the three
+  rules are now part of the values, so `scripts/extract-model-pages.mjs --check` lists `/reno/models/l-1-model/`, `model-a1`
+  and `model-b2` as edited. After copying a page from live again, `--reset <path>` takes the live values.
+- **Packages.** What a visitor sees comes from `content/extra/packages.json` (the client's design); the search title,
+  description and share picture from `content/package-pages.json`. Publish writes both. The `finishes` in the second file
+  belong to the live layout, which no page shows, and are not changed.
+- **City ad pages.** An empty line in "This city's own wording" shows the text all 14 share (`content/templates/landing-page.json`).
+  `phone` and `tel` in the file are not read by the website, so the screen does not have them.
+- **Shared questions.** Where each set shows:
+
+  | Set | Pages |
+  |---|---|
+  | `common` | All project pages (main and Reno), the main site's model pages, main-site events in the standard layout |
+  | `reno` | The Reno model pages |
+  | `events-reno` (builds on `common`) | Reno events in the standard layout |
+  | `packages` (builds on `common`) | None now: the package pages have the client's design |
+
+  City, event (client's design), blog and office pages have **their own copies** of these questions: they do not change here.
+  A set that builds on another has only the answers that differ, by question `id`; a change in the base shows in it.
+  After the first Publish the file has `"edited": true`, and the search data is made from the questions (`lib/data/faq.ts`).
+- **Reviews.** `content/reviews.json` is the only source: every wall and rating badge is drawn from it, also the ones inside
+  stored pages (`lib/reviews.js`). `content/reviews-wall.html` and `tools/build_reviews.py` are gone. The pages where the
+  text itself says 4.9 are not changed by it (O9 in `PENDING-TASKS.md`).
+- **Refused on Publish**: an empty text, code, an unclosed tag, a Nevada licence (Reno pages, packages, questions), a photo
+  without a public address, a style name used twice, a design link to another website.
+- Check: `npm run roundtrip:all` writes every entry back unchanged, changes each value alone and reads it back.
+
+Not tested: a photo upload (CMS13; photo addresses work).

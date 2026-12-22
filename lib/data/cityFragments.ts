@@ -3,6 +3,7 @@
 // components of their own when their page types are converted (docs/rebuild-plan.md).
 import fs from 'node:fs';
 import path from 'node:path';
+import { reviewsSection } from '@/lib/reviews';
 import mainCards from '@/public/wp/cards.json';
 import renoCards from '@/public/wp/reno/cards.json';
 import { allCities } from '@/lib/data/cities';
@@ -40,7 +41,7 @@ export function sharedPieces(): Shared {
   shared = {
     models: cut(page, '<div class="models-wrapper models-grid city-models">', '</section>', 'models').replace(closeWrapper, ''),
     faq: page.match(/<section[^>]*class="imk-faq"[\s\S]*?<\/section>/)?.[0] ?? '',
-    reviews: read('overrides', '_global', 'reviews.html').trim(),
+    reviews: reviewsSection(),
   };
   return shared;
 }

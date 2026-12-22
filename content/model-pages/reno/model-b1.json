@@ -1,0 +1,34 @@
+{
+  "path": "/reno/models/model-b1/",
+  "file": "content/wp/html/reno/reno-models-model-b1.html",
+  "name": "Model B1",
+  "area": "748 sq",
+  "bedrooms": "2 Bedroom",
+  "bathrooms": "2 Bathroom",
+  "closets": "3 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-b1/",
+  "introHtml": "Our most popular 2-bedroom ADU model offers 748 sq. ft. of well-designed living space, complete with two spacious bedrooms and an open-concept layout. It also features a 59 sq. ft. front porch and an 81 sq. ft. rear porch, perfect for indoor-outdoor living and entertaining.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05074616/MODEL-B1-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061220/B1-Classic-1-bg-remove.png",
+    "alt": ""
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075652/B-1-Classic-MIddle.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075652/B-1-Spanish-Middle.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075650/B-1-Modern-Middle.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075650/B-1-Farmhouse-Middle.webp"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "path": "/models/y-1-model/",
+  "file": "content/wp/html/models-y-1-model.html",
+  "name": "Model Y-1",
+  "area": "1,200 sq",
+  "bedrooms": "4 Bedroom",
+  "bathrooms": "2 Bathroom",
+  "closets": "4 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-y1/",
+  "introHtml": "The Y-1 Duplex is a modern two-story ADU featuring two separate units, each with 2 bedrooms and 1 bathroom. Thoughtfully designed for style and efficiency, it’s perfect for investors looking to turn their backyard into a high-performing rental property or multi-generational living space.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05074610/MODEL-Y1-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/01061234/Y1-Classic-First-floor-bg.png",
+    "alt": ""
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075645/Y-1-Classic-Middle.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075644/Y-1-Spanish-Middle.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075643/Y-1-Modern-Middle.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/01/05075643/Y-1-Farmhouse-Middle.webp"
+    }
+  ]
+}

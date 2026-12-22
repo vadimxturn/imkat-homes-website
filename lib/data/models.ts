@@ -1,5 +1,5 @@
 // Every model plan page of the main site (/models/…/) and of /reno/models/…/ in one shape (types/model.ts), read from
-// the captured WordPress pages. A page whose HTML is not the shared model layout stays a captured page.
+// the captured WordPress pages with the values edited in the CMS (content/model-pages/). A page whose HTML is not the shared model layout stays a captured page.
 import fs from 'node:fs';
 import path from 'node:path';
 import mainPages from '@/content/wp/pages.json';
@@ -16,8 +16,8 @@ import { readImg } from '@/lib/data/photos';
 import { readModelCards } from '@/lib/data/modelCards';
 import { sameMarkup } from '@/lib/html/sameMarkup';
 import { floorPlanImg, modelRowInner } from '@/lib/render/modelParts';
-import type { Model, ModelStyle } from '@/types/model';
-import styleFixes from '@/content/extra/model-styles.json';
+import { withModelEdits } from '@/lib/data/modelEdits';
+import type { Model } from '@/types/model';
 import recaptured from '@/content/wp/recaptured.json';
 
 // Elementor ids of the model layout (WordPress template 2347). The hero is drawn twice: wide screens and phones.
@@ -37,7 +37,7 @@ const LAYOUT = 'elementor-2347';
 const IS_MODEL = /^(\/reno)?\/models\/[a-z0-9-]+\/$/;
 const DESIGNER = /https:\/\/contradovip\.com\/[^"]+/g;
 
-const read = (id: string) => fs.readFileSync(path.join(process.cwd(), 'content', 'wp', 'html', `${id}.html`), 'utf8');
+const read = (id: string) => withModelEdits(`wp/html/${id}.html`, fs.readFileSync(path.join(process.cwd(), 'content', 'wp', 'html', `${id}.html`), 'utf8'));
 const items = (html: string | undefined) => [...(html ?? '').matchAll(/<span class="elementor-icon-list-text">([\s\S]*?)<\/span>/g)].map((m) => plain(m[1]!));
 
 function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { sourceId: string }) | undefined {
@@ -76,7 +76,6 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { s
   if (slides.some((slide) => !slide.src)) fail('a style photo without an address');
   const active = plain(styles!.match(/<div class="active-style-name">([\s\S]*?)<\/div>/)?.[1] ?? '');
   if (!tabs.length || tabs.join('|') !== slides.map((s) => s.name).join('|') || active !== tabs[0]) fail('style tabs that do not match their photos');
-  const styles_ = live ? slides : fixStyles(p, slides, fail);
   const [area, bedrooms, bathrooms, closets] = features as [string, string, string, string];
   const planTag = inner(floorPlan!).trim();
   const mediaId = Number(attr(planTag, 'class')?.match(/\bwp-image-(\d+)\b/)?.[1]);
@@ -100,25 +99,9 @@ function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Model & { s
     designerHref: decode(designers[0]!),
     floorPlan: plan,
     introHtml: inner(intro!),
-    styles: styles_,
+    styles: slides,
     related: cards,
   };
-}
-
-// content/extra/model-styles.json: pictures the captured page shows for the wrong style or the wrong plan
-function fixStyles(p: string, slides: ModelStyle[], fail: (what: string) => never): ModelStyle[] {
-  const fix = (styleFixes as Record<string, { keep?: string[]; swap?: string[] }>)[p.split('/').filter(Boolean).pop()!];
-  if (!fix) return slides;
-  const names = slides.map((s) => s.name);
-  if (fix.swap && fix.swap.length !== 2) fail('model-styles.json: swap needs exactly two styles');
-  for (const n of [...(fix.keep ?? []), ...(fix.swap ?? [])]) if (!names.includes(n)) fail(`model-styles.json names a style "${n}" the page does not have`);
-  let out = slides;
-  if (fix.swap) {
-    const [a, b] = fix.swap.map((n) => slides.find((s) => s.name === n)!);
-    out = out.map((s) => (s === a ? { ...s, src: b!.src } : s === b ? { ...s, src: a!.src } : s));
-  }
-  if (fix.keep) out = out.filter((s) => fix.keep!.includes(s.name));
-  return out;
 }
 
 let cache: Map<PagePath, Model & { sourceId: string }> | undefined;

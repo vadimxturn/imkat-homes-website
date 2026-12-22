@@ -9,9 +9,14 @@ import { HomeView, type HomeCard } from './HomeView';
 const BUTTONS: Omit<HomeCard, 'total'>[] = [
   { slug: 'site-pages', label: 'Website pages', hint: 'Home, About, Services, Contact, FAQ and more', unit: 'pages', group: 'Website' },
   { slug: 'client-city-pages', label: 'City pages', hint: 'The page of each city', unit: 'cities', group: 'Website' },
+  { slug: 'model-pages', label: 'Models', hint: 'The ADU plans, their photos and facts', unit: 'models', group: 'Website' },
+  { slug: 'package-pages', label: 'Interior packages', hint: 'Finishes of the four packages', unit: 'packages', group: 'Website' },
   { slug: 'projects', label: 'Projects', hint: 'Finished homes, their photos and facts', unit: 'projects', group: 'Website' },
   { slug: 'events', label: 'Events', hint: 'Open houses and seminars', unit: 'events', group: 'Website' },
   { slug: 'posts', label: 'Blog', hint: 'Every post, and new ones', unit: 'posts', group: 'Website' },
+  { slug: 'faq-sets', label: 'Shared questions', hint: 'Questions shown on many pages', unit: 'sets', group: 'Website' },
+  { slug: 'google-reviews', label: 'Google reviews', hint: 'The rating and the wall of reviews', unit: 'list', group: 'Website' },
+  { slug: 'landing-pages', label: 'City ad pages', hint: 'The pages ads lead to', unit: 'pages', group: 'Website' },
   { slug: 'media', label: 'Photos', hint: 'Upload and find photos', unit: 'photos', group: 'Website' },
   { slug: 'seo-pages', label: 'Google results', hint: 'The title and description Google shows', unit: 'pages', group: 'Settings' },
   { slug: 'franchise-pages', label: 'Office pages on Google', hint: 'The same for the office sites', unit: 'pages', group: 'Settings' },
@@ -27,10 +32,15 @@ const RECENT: { slug: CollectionSlug; label: string; title: string }[] = [
   { slug: 'events', label: 'Event', title: 'title' },
   { slug: 'seo-pages', label: 'SEO', title: 'path' },
   { slug: 'posts', label: 'Post', title: 'h1' },
+  { slug: 'model-pages', label: 'Model', title: 'name' },
+  { slug: 'package-pages', label: 'Interior package', title: 'name' },
+  { slug: 'landing-pages', label: 'City ad page', title: 'city' },
+  { slug: 'faq-sets', label: 'Shared questions', title: 'name' },
+  { slug: 'google-reviews', label: 'Reviews', title: 'name' },
 ];
 
 // the collections with a Site field (the others are not narrowed by the site picker)
-const SITE_FIELD: string[] = ['site-pages', 'franchise-pages', 'client-city-pages', 'projects', 'events', 'seo-pages', 'posts'];
+const SITE_FIELD: string[] = ['site-pages', 'franchise-pages', 'client-city-pages', 'projects', 'events', 'seo-pages', 'posts', 'model-pages', 'package-pages', 'landing-pages', 'faq-sets', 'google-reviews'];
 
 
 export async function Home({ initPageResult, permissions, user }: AdminViewServerProps & { permissions: { collections?: Record<string, { read?: boolean }> } }) {
@@ -94,7 +104,7 @@ export async function Home({ initPageResult, permissions, user }: AdminViewServe
         cards={buttons}
         drafts={entries.filter((e) => e.status === 'draft').slice(0, 6)}
         recent={entries.filter((e) => e.status !== 'draft').slice(0, 8)}
-        searchIn={RECENT.filter((r) => can(r.slug)).map(({ slug, label, title }) => ({ slug, label, title, byPath: slug !== 'projects' && slug !== 'events' }))}
+        searchIn={RECENT.filter((r) => can(r.slug)).map(({ slug, label, title }) => ({ slug, label, title, byPath: !['projects', 'events', 'faq-sets', 'google-reviews'].includes(slug) }))}
       />
     </Gutter>
   );

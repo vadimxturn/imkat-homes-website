@@ -1,0 +1,34 @@
+{
+  "path": "/models/model-c2/",
+  "file": "content/wp/html/models-model-c2.html",
+  "name": "Model C2",
+  "area": "1,035 sq",
+  "bedrooms": "3 Bedroom",
+  "bathrooms": "2 Bathroom",
+  "closets": "4 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-c2/",
+  "introHtml": "Our three-bedroom, two-bathroom C2 ADU features a fresh farmhouse-inspired design with modern touches throughout.An open-plan living, kitchen, and dining area creates a spacious feel that’s perfect for everyday living or entertaining guests, while the thoughtful layout offers both comfort and functionality for families or long-term stays.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05074614/MODEL-C2-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061226/C2-Classic-bg-remove.png",
+    "alt": ""
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075527/C-2-Classic-Middle.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075527/C-2-Spanish-Middle.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075525/C-2-Modern-Middle.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05075526/C-2-Farmhouse-Middle.webp"
+    }
+  ]
+}

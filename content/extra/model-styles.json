@@ -1,6 +1,0 @@
-{
-  "_note": "Style pictures the captured model pages got wrong, fixed for the main and Reno copy of each plan. 'keep' lists the only styles with a real render of this plan (the others showed another plan); 'swap' exchanges the pictures of two styles. Checked by eye on 2026-12-16.",
-  "l-1-model": { "keep": ["Classic"] },
-  "model-b2": { "keep": ["Spanish", "Modern", "Farmhouse"] },
-  "model-a1": { "swap": ["Modern", "Farmhouse"] }
-}

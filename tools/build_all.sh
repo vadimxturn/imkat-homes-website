@@ -12,8 +12,6 @@ python3 -I tools/build_wp.py $T/design.json . $T/extra.json
 python3 tools/fix_adu_count.py .
 python3 tools/remove_sections.py .
 python3 tools/insert_scripts.py $T/scripts.json .
-# REDESIGN, off: reviews wall instead of the live reviews section
-# python3 tools/build_reviews.py .
 # REDESIGN, off: swaps in redesigned home intro, open house, interior, finance, reviews
 # python3 tools/apply_overrides.py .
 python3 tools/clean_mega.py .   # F6: menu redesign, off once the original menus are back

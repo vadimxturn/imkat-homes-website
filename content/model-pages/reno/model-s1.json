@@ -1,0 +1,34 @@
+{
+  "path": "/reno/models/model-s1/",
+  "file": "content/wp/html/reno/reno-models-model-s1.html",
+  "name": "Model S1",
+  "area": "328 sq",
+  "bedrooms": "1 Bedroom",
+  "bathrooms": "1 Bathroom",
+  "closets": "1 Closet",
+  "designerUrl": "https://contradovip.com/imkat-homes/model-s1/",
+  "introHtml": "The Studio ADU Model is a compact, efficient 328 sq. ft. space designed for ultimate flexibility. With an open-concept layout, full kitchen, and modern bathroom, this unit is perfect for guest stays, short-term rentals, or a private workspace, all while keeping a sleek, minimalist feel.",
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074611/MODEL-S1-1.webp",
+  "floorPlan": {
+    "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075511/S1-Classic-1-1-1024x860-1.webp",
+    "alt": "ADU S1 Classic"
+  },
+  "styles": [
+    {
+      "name": "Classic",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075510/S1-Classic-Middle-1-1.webp"
+    },
+    {
+      "name": "Spanish",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075507/S-1-Spanish-Middle-1-1.webp"
+    },
+    {
+      "name": "Modern",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075506/S-1-Modern-Middle-1-1.webp"
+    },
+    {
+      "name": "Farmhouse",
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075507/S-1-Farmhouse-MIddle-1.webp"
+    }
+  ]
+}

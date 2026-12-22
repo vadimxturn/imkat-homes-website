@@ -1,4 +1,4 @@
-// Loads SiteSettings, Posts, Projects, Events, Models, CityLayouts, SeoPages and the client's city pages from content/ into Postgres. An entry with
+// Loads SiteSettings, Posts, Projects, Events, CityLayouts, SeoPages, the client's city pages, the models, packages, ad pages, questions and reviews from content/ into Postgres. An entry with
 // an unpublished draft is left alone and listed, unless `force`. City pages have their own script (scripts/import.ts).
 // Run: npm run import:all [-- events seo-pages] [-- force]   (payload run drops --flags, so it is a plain word)
 import { getPayload } from 'payload';
@@ -8,7 +8,7 @@ import { SITES_FILE, sitesFromJson } from '../src/contentTypes/sites';
 import { BLOG_DIR, blogPath, isoDay, POST_SITES, POSTS_FILE, postFromFile, postFromGuide, postHtmlFile } from '../src/contentTypes/posts';
 import { EVENTS_DIR, EVENT_SITES, eventFromFile } from '../src/contentTypes/events';
 import { PROJECTS_DIR, PROJECT_SITES, projectFromFile } from '../src/contentTypes/projects';
-import { MODEL_STYLES_FILE, modelStyleFromEntry } from '../src/contentTypes/cmsLists';
+import { VALUE_TYPES } from '../src/contentTypes/valueTypes';
 import { LAYOUTS, layoutKey, layoutToEdit, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry } from '../src/contentTypes/seoPages';
@@ -22,7 +22,7 @@ const payload = await getPayload({ config });
 const store = contentStore();
 const ctx = { importing: true };
 const force = process.argv.includes('force');
-const PARTS = ['site-settings', 'posts', 'projects', 'events', 'models', 'city-layouts', 'seo-pages', 'client-cities', 'franchises', 'site-pages'];
+const PARTS = ['site-settings', 'posts', 'projects', 'events', 'city-layouts', 'seo-pages', 'client-cities', 'franchises', 'site-pages', ...VALUE_TYPES.map((t) => t.slug)];
 const asked = process.argv.slice(2).filter((a) => a !== 'force');
 const unknown = asked.filter((a) => !PARTS.includes(a));
 if (unknown.length) {
@@ -33,7 +33,7 @@ const want = (part: string) => !asked.length || asked.includes(part);
 const kept: string[] = [];
 payload.logger.info(`importing from ${store.name} into ${new URL(process.env.DATABASE_URL!).hostname}`);
 
-type Entries = 'posts' | 'projects' | 'events' | 'models' | 'seo-pages' | 'client-city-pages' | 'franchise-pages' | 'site-pages';
+type Entries = 'posts' | 'projects' | 'events' | 'seo-pages' | 'client-city-pages' | 'franchise-pages' | 'site-pages' | (typeof VALUE_TYPES)[number]['slug'];
 async function save(collection: Entries, field: 'slug' | 'key' | 'path', data: Record<string, any>) {
   const { docs } = await payload.find({ collection, where: { [field]: { equals: data[field] } }, limit: 1, depth: 0, draft: true });
   const doc = docs[0];
@@ -109,23 +109,6 @@ if (want('events')) {
     }
   }
   payload.logger.info(`read ${evTotal} events`);
-}
-
-// 5. Models
-if (want('models')) {
-  const modFile = await store.read(MODEL_STYLES_FILE);
-  if (modFile) {
-    const obj = JSON.parse(modFile.text) as Record<string, any>;
-    let modTotal = 0;
-    for (const [slug, val] of Object.entries(obj)) {
-      if (slug.startsWith('_')) continue;
-      const f = modelStyleFromEntry(slug, val);
-      const data = { slug, fileSha: modFile.sha, mode: f.mode as 'keep' | 'swap', styles: f.styles, _status: 'published' as const };
-      await save('models', 'slug', data);
-      modTotal++;
-    }
-    payload.logger.info(`read ${modTotal} model style rules`);
-  }
 }
 
 // 6. CityLayouts global
@@ -222,6 +205,17 @@ if (want('site-pages') || want('franchises')) {
   for (const d of docs) {
     if (Boolean(d.textsElsewhere) !== livePaths.has(d.path)) await payload.update({ collection: 'franchise-pages', id: d.id, data: { textsElsewhere: livePaths.has(d.path) }, draft: d._status === 'draft', context: ctx });
   }
+}
+
+// 11. City ad pages, model plans, interior packages, shared questions, Google reviews (src/contentTypes/valueTypes.ts)
+for (const type of VALUE_TYPES) {
+  if (!want(type.slug)) continue;
+  const entries = await type.entries(store);
+  for (const e of entries) {
+    const texts = await Promise.all(type.files(e).map(async (f) => (await store.read(f))!.text));
+    await save(type.slug, 'key', { ...e, ...type.read(texts, e), _status: 'published' as const });
+  }
+  payload.logger.info(`read ${entries.length} ${type.slug}`);
 }
 
 if (kept.length) payload.logger.warn(`not refreshed, unpublished draft (add "-- force" to drop it): ${kept.join(', ')}`);

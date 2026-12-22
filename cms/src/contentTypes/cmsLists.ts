@@ -1,8 +1,4 @@
-// Convert and byte-for-byte round-trip helpers for:
-//   content/extra/model-styles.json
-
-export const MODEL_STYLES_FILE = 'content/extra/model-styles.json';
-
+// Writing content files back as they were: Python's spacing, and one entry with only its changed values
 type Obj = Record<string, any>;
 
 /** Format JSON like Python's default json.dumps(..., ensure_ascii=True/False) with ": " and ", " */
@@ -24,41 +20,4 @@ export function listItemFromEdit(orig: Obj, edit: Obj, fields: string[]): Obj {
     }
   }
   return out;
-}
-
-export function modelStyleFromEntry(slug: string, val: Obj) {
-  const mode = Array.isArray(val.keep) ? 'keep' : 'swap';
-  const styles = (val.keep ?? val.swap ?? []).map((style: string) => ({ style }));
-  return { slug, mode, styles };
-}
-
-export function modelStylesJsonFromEdit(
-  source: string,
-  slug: string,
-  mode: 'keep' | 'swap',
-  styles: Array<{ style?: string | null }>,
-): { text: string; changed: boolean } {
-  const obj = JSON.parse(source) as Obj;
-  const list = styles.map((s) => s.style).filter(Boolean) as string[];
-  const next: Obj = {};
-  for (const k of Object.keys(obj)) {
-    if (k === slug) {
-      next[k] = { [mode]: list };
-    } else {
-      next[k] = obj[k];
-    }
-  }
-  if (!(slug in next)) next[slug] = { [mode]: list };
-  if (JSON.stringify(next) === JSON.stringify(obj)) return { text: source, changed: false };
-  const eol = source.endsWith('\n') ? '\n' : '';
-  const lines = ['{'];
-  const keys = Object.keys(next);
-  keys.forEach((k, i) => {
-    const comma = i < keys.length - 1 ? ',' : '';
-    const v = next[k];
-    const valStr = typeof v === 'string' ? JSON.stringify(v) : pyJsonStringify(v);
-    lines.push(`  ${JSON.stringify(k)}: ${valStr}${comma}`);
-  });
-  lines.push('}');
-  return { text: lines.join('\n') + eol, changed: true };
 }

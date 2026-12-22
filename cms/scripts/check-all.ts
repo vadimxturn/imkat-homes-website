@@ -1,4 +1,4 @@
-// Verify SiteSettings, Posts, Projects, Events, Models and the client's city pages read back from Postgres with 0 changes.
+// Verify every collection and global read back from Postgres with 0 changes.
 // Run: npx payload run scripts/check-all.ts
 import { getPayload } from 'payload';
 import config from '@payload-config';
@@ -7,7 +7,7 @@ import { SITES_FILE, sitesToJson } from '../src/contentTypes/sites';
 import { blogFile, blogPath, guideFilesFromEdit, POSTS_FILE, postFileText, postHtmlFile, postSeoText, postValues, type PostSite } from '../src/contentTypes/posts';
 import { eventFile, eventFileFromEdit } from '../src/contentTypes/events';
 import { projectFile, projectFileFromEdit } from '../src/contentTypes/projects';
-import { MODEL_STYLES_FILE, modelStylesJsonFromEdit } from '../src/contentTypes/cmsLists';
+import { cleanValues, VALUE_TYPES } from '../src/contentTypes/valueTypes';
 import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPages/convert';
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
@@ -50,14 +50,6 @@ const evRes = await payload.find({ collection: 'events', limit: 500 });
 for (const d of evRes.docs) {
   const f = await store.read(eventFile(d.site, d.slug ?? ''));
   if (!f || eventFileFromEdit(f.text, d as any).changed) bad.push(`event ${d.key}`);
-}
-
-const modFile = await store.read(MODEL_STYLES_FILE);
-const modRes = await payload.find({ collection: 'models', limit: 500 });
-if (modFile) {
-  for (const d of modRes.docs) {
-    if (modelStylesJsonFromEdit(modFile.text, d.slug, d.mode, d.styles ?? []).changed) bad.push(`model ${d.slug}`);
-  }
 }
 
 const layoutsDoc = (await payload.findGlobal({ slug: 'city-layouts' })) as Record<string, any>;
@@ -112,8 +104,23 @@ for (const d of spRes.docs as Record<string, any>[]) {
   if (!chain || !equal(outlineOf(chain), d.outline) || pageWithValues(chain, d.values).changed.length) bad.push(`website page ${d.path}`);
 }
 
-console.log(`Checked: ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${bad.length} would change`);
+// ad pages, models, packages, questions, reviews: every entry of the website is here, and unchanged
+const counts: string[] = [];
+let missing = false;
+for (const type of VALUE_TYPES) {
+  const { docs } = await payload.find({ collection: type.slug, limit: 500, depth: 0 });
+  const entries = await type.entries(store);
+  counts.push(`${docs.length} ${type.slug}`);
+  if (!docs.length) missing = true;
+  for (const e of entries) {
+    const d = docs.find((x) => x.key === e.key);
+    const texts = await Promise.all(type.files(e).map(async (f) => (await store.read(f))!.text));
+    if (!d || type.write(texts, e, cleanValues(type, d)).some((t, i) => t !== texts[i])) bad.push(`${type.slug} ${e.key}`);
+  }
+}
+
+console.log(`Checked: ${counts.join(', ')}, ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events; ${bad.length} would change`);
 if (bad.length) console.log(bad.slice(0, 20).join('\n'));
-const empty = [spRes, cityRes, seoRes, postsRes, projRes, evRes, modRes].some((r) => !r.docs.length);
+const empty = [spRes, cityRes, seoRes, postsRes, projRes, evRes].some((r) => !r.docs.length) || missing;
 if (empty) console.log('A collection is empty: run npm run import:all first');
 process.exit(bad.length || empty ? 1 : 0);

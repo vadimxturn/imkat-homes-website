@@ -6,6 +6,8 @@ import { responsive, lazyImages } from '@/lib/images';
 import { lightInline } from '@/lib/backgrounds';
 import { postList } from '@/lib/blogList';
 import { withProjectCards } from '@/lib/data/projectEdits';
+import { withModelCards } from '@/lib/data/modelEdits';
+import { storedReviews } from '@/lib/reviews';
 import { withPostCards } from '@/lib/data/postEdits';
 import { restoreCalculators } from '@/lib/calculator/fromCompact';
 
@@ -43,7 +45,7 @@ export interface PolishOptions {
 }
 
 export function polishHtml(html: string, { site, wpBase, reno, eager = 4 }: PolishOptions): string {
-  let out: string = fixCopy(localMedia(postList(restoreCalculators(withPostCards(withProjectCards(html))), wpBase)));
+  let out: string = fixCopy(localMedia(postList(restoreCalculators(withPostCards(withModelCards(withProjectCards(storedReviews(html))))), wpBase)));
   out = singleH1(localLinks(withAlt(out), pathSet()));
   out = named(lazyImages(responsive(out), eager));
   if (!reno) out = oneRating(out);

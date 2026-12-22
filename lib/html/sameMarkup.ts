@@ -1,6 +1,6 @@
 // The check that keeps captured HTML and data in step while pages move to data: markup built from the data must equal
 // the captured markup, apart from what does not change the page: comments, the spacing around tags, the order of a
-// tag's attributes, the case of their names, how a value is quoted and escaped, and the "/" that closes an empty tag.
+// tag's attributes, the case of their names, how a value or text is quoted and escaped, and the "/" that closes an empty tag.
 import { decode } from '@/lib/html/elements';
 
 const value = (v: string) => decode(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -24,6 +24,8 @@ const markup = (html: string) =>
     .replace(/<!--[\s\S]*?-->/g, '')
     // a drawing's shapes may be closed either way
     .replace(/<(path|rect|circle|ellipse|line|polygon|polyline|use|stop)\b([^>]*)\/>/g, '<$1$2></$1>')
+    // text: a sign may be written as itself or as its code (" and &quot;)
+    .replace(/(^|>)([^<>]*&[^<>]*|[^<>]*"[^<>]*)(?=<|$)/g, (_, end: string, s: string) => end + value(s))
     .replace(/\s*(<[^>]+>)\s*/g, (_, t: string) => (t.startsWith('</') ? t : tag(t)))
     .replace(/\s+/g, ' ')
     .trim();
