@@ -39,7 +39,7 @@ export const siteField = (of: (d: Doc) => SiteId): Field => ({
   label: 'Site',
   type: 'text',
   index: true,
-  admin: { readOnly: true, position: 'sidebar' },
+  admin: { readOnly: true, position: 'sidebar', components: { Cell: '/components/cells#SiteCell' } },
   // on create Payload passes an empty originalDoc (no id): then the entry's own data decides
   hooks: { beforeChange: [({ originalDoc, siblingData }) => of((originalDoc as Doc | undefined)?.id ? (originalDoc as Doc) : (siblingData as Doc))] },
 });

@@ -17,6 +17,7 @@ import { Models } from './collections/Models';
 import { SeoPages } from './collections/SeoPages';
 import { Franchises } from './collections/Franchises';
 import { FranchisePages } from './collections/FranchisePages';
+import { SitePages } from './collections/SitePages';
 import { SiteSettings } from './globals/SiteSettings';
 import { CityLayouts } from './globals/CityLayouts';
 import { isLocalDb } from './localDb';
@@ -58,6 +59,7 @@ export default buildConfig({
     meta: { titleSuffix: ' | IMKAT CMS' },
     // one look for everyone, in the website's colours (custom.css)
     theme: 'light',
+    dateFormat: 'MMM d, yyyy, h:mm a',
     importMap: { baseDir: path.resolve(dirname) },
     // the simpler screens (CMS7): the site picker at the top, a home screen with big buttons
     components: {
@@ -71,7 +73,7 @@ export default buildConfig({
   i18n: { translations: { en: { version: { preview: 'View on website' } } } },
   // in menu order: Pages, Projects and events, Blog, SEO, Photos, Settings
   // no "API" tab on the edit screens: it shows raw data editors do not need
-  collections: [FranchisePages, ClientCityPages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Models, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
+  collections: [SitePages, ClientCityPages, FranchisePages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Models, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
   globals: [SiteSettings, CityLayouts],
   plugins,
   editor: lexicalEditor(),

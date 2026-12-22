@@ -1,0 +1,103 @@
+/* UI Stacks (https://uistacks.dev, MIT License): the design tokens and the Tailwind classes its components use.
+   No Tailwind reset: it would change Payload's own screens. The few rules the components need apply inside .uis only. */
+@layer payload-default, payload, theme, uis, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@source '../../components';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-canvas: var(--canvas);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-subtle: var(--subtle);
+  --color-muted: var(--muted);
+  --color-track: var(--track);
+  --color-track-strong: var(--track-strong);
+  --color-border: var(--border);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-text: var(--success-text);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-text: var(--warning-text);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-text: var(--danger-text);
+  --color-select: var(--select);
+  --color-select-soft: var(--select-soft);
+  --color-select-text: var(--select-text);
+  --color-inverse: var(--inverse);
+  --color-inverse-fg: var(--inverse-fg);
+}
+
+:root {
+  --bg: #ffffff;
+  --canvas: #f4f4f5;
+  --fg: #18181b;
+  --fg-muted: #535358;
+  --fg-subtle: #67676c;
+  --surface: #ffffff;
+  --raised: #ffffff;
+  --subtle: #f4f4f5;
+  --muted: #eaeaec;
+  --track: #e4e4e7;
+  --track-strong: #d4d4d8;
+  --border: #e4e4e7;
+  --success: #12a150;
+  --success-soft: #12a1501a;
+  --success-text: #0d7a3d;
+  --warning: #c27803;
+  --warning-soft: #c278031a;
+  --warning-text: #946200;
+  --danger: #e5484d;
+  --danger-soft: #e5484d1a;
+  --danger-text: #c42f35;
+  --select: #1e6af1;
+  --select-soft: #eef5ff;
+  --select-text: #1a52d2;
+  --inverse: #2b2b30;
+  --inverse-fg: #ffffff;
+  --border-soft: #00000014;
+  --edge: #0000000f;
+  --shadow-card: 0 0 0 1px rgb(0 0 0 / 0.115), 0 1px 2px rgb(0 0 0 / 0.05), 0 4px 12px rgb(0 0 0 / 0.05), 0 12px 24px rgb(0 0 0 / 0.05);
+  --shadow-control: 0 0 0 1px var(--border);
+  --shadow-overlay: 0 0 0 1px var(--edge), 0 1px 1px rgb(0 0 0 / 0.06), 0 3px 3px rgb(0 0 0 / 0.06), 0 6px 6px rgb(0 0 0 / 0.06), 0 12px 12px rgb(0 0 0 / 0.06), 0 24px 24px rgb(0 0 0 / 0.04), 0 16px 48px rgb(0 0 0 / 0.12);
+  --shadow-hairline: 0 0 0 1px var(--edge);
+  --shadow-btn-secondary: 0 0 0 1px rgb(0 0 0 / 0.06), 0 8px 8px -3px rgb(0 0 0 / 0.04), 0 3px 3px -1.5px rgb(0 0 0 / 0.04), 0 2px 2px -1px rgb(0 0 0 / 0.03), 0 1px 1px -0.5px rgb(0 0 0 / 0.04), 0 0.5px 0.5px rgb(0 0 0 / 0.04);
+  --shadow-btn-primary: inset 0 1px 2px -0.5px rgb(255 255 255 / 0.12), inset 0 0.5px 0.5px rgb(255 255 255 / 0.22), inset 0 8px 24px -4px rgb(255 255 255 / 0.08), 0 8px 8px -3px rgb(9 1 20 / 0.06), 0 5px 5px -2.5px rgb(9 1 20 / 0.06), 0 3px 3px -1.5px rgb(9 1 20 / 0.06), 0 2px 2px -1px rgb(9 1 20 / 0.06), 0 1px 1px -0.5px rgb(9 1 20 / 0.08), 0 0.5px 0.5px rgb(9 1 20 / 0.1);
+  --grad-primary: linear-gradient(180deg, #2b2b30 0%, #2b2b30 100%);
+  --series-1: #1e6af1;
+  --series-3: #697385;
+  --danger-solid: #dd2631;
+  --feature: #1e1e22;
+  --on-feature: #ffffff;
+  --scrim: rgb(0 0 0 / 0.4);
+}
+
+/* IMKAT on the tokens: gold for what is selected or in focus, the site's near-black for the main button */
+:root {
+  --spacing: 4px;
+  --canvas: #f7f5f1;
+  --select: #a8773d;
+  --select-soft: #f6eee2;
+  --select-text: #80551f;
+  --series-1: #a8773d;
+}
+
+@layer uis {
+  .uis, .uis *, .uis *::before, .uis *::after { box-sizing: border-box; border: 0 solid; }
+  .uis :where(h1, h2, h3, h4, p, ul, ol, dl, dd, figure) { margin: 0; padding: 0; font: inherit; letter-spacing: inherit; }
+  .uis :where(ul, ol) { list-style: none; }
+  .uis :where(button, input, select, textarea) { margin: 0; padding: 0; font: inherit; letter-spacing: inherit; color: inherit; background-color: transparent; border-radius: 0; }
+  .uis :where(button) { cursor: pointer; }
+  .uis :where(a) { color: inherit; text-decoration: inherit; }
+  .uis :where(img, svg) { display: block; vertical-align: middle; }
+  .uis :where(img) { max-width: 100%; height: auto; }
+  .uis { font-size: 14px; line-height: 1.5; color: var(--fg); }
+}

@@ -281,3 +281,37 @@ collection, the `admin` block of `payload.config.ts`, styles in `src/app/(payloa
 - Known, not from CMS7: on Windows, `roundtrip:all` stops at `sites.json` and `check:all` reports every client city
   page, post and the site settings as changed. Both compare against text with `\r\n` line ends; the same happens on
   main before CMS5.
+
+## Website pages and UI Stacks screens (CMS9, 2026-12-22)
+
+**Website pages** (`src/collections/SitePages.ts`, slug `site-pages`; data model in `src/contentTypes/sitePages.ts`): one
+entry per file of `content/live-pages/` (183: home, about, services, FAQ, contact, ADU types, office copies). Before
+this no screen could change them.
+
+- The editor (`src/components/PageEditor.tsx`) finds every text, link, photo and question of a page by itself and groups
+  them by section. Only texts, links, photos and questions can change; layout and classes cannot. Undo per field.
+- **Publish** writes only the places that changed, onto the file as it is on the site now. A place changed on both sides
+  is refused (409).
+- **Office and Reno pages follow the main page** (`like`): a text changed on the main page also changes there, unless
+  that page has its own. The editor shows which pages follow. A page that had differences inside a list which changes on
+  the main page gets the whole list as its own, so its answers stay with their questions: a question added to the main
+  page then has to be added there by hand.
+- Refused: an empty text, code, a broken link, a photo that is not https, the same question twice, a Nevada licence on
+  `/reno/`.
+- After questions change, the file gets `faqEdited: true` and `lib/content.js` writes the page's FAQ data for Google
+  from the questions on the page.
+- `scripts/live-pages.py` keeps pages that have a commit starting with `CMS: ` (it says which). `drop-cms-edits` writes
+  over them.
+- **Franchise pages, a fix**: 82 of the 86 office pages are drawn from `content/live-pages/`, so edits in their Texts and
+  Sections tabs never reached the website. Those tabs are now hidden there (`textsElsewhere`), with a pointer to
+  Website pages. Their search fields still work.
+- Migration `20261222_063503_site_pages` runs with the deploy. It only adds. **Then run once against the online
+  database** (see "Importing into the online database"): `npm run import:all -- site-pages franchises`. Until then
+  Website pages is empty and the old franchise tabs still show.
+
+**Look**: the free UI Stacks components (uistacks.dev, MIT, licence in `src/components/ui/LICENSE`) with Tailwind 4, used
+in the home screen and the page editor. Colours are in `src/app/(payload)/ui.css`; Payload's own screens get the same
+look from `custom.css`. Tailwind's reset works only inside `.uis`, so Payload's screens are not affected. This is the
+CMS only; the website's design is not touched.
+
+Not tested: choosing an uploaded photo in the page editor (the test database had none).

@@ -13,6 +13,7 @@ import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from 
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 import { copyFranchise, fileWithPage, fileWithSettings, pageFromFile, pagePartsFromEdit, pagePartsOfFile, settingsFromFile, settingsToFile } from '../src/contentTypes/franchises';
+import { chainOf, equal, fieldsOf, followerWithOwnLists, keysOf, LIVE_PAGES_DIR, mergePlaces, outlineOf, pageText, pageWithValues, valueProblem, valuesOf, wholePage, type FamilyFile } from '../src/contentTypes/sitePages';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityEntries, clientCityFromEntry, clientCityValues } from '../src/contentTypes/clientCities';
 
 const ROOT = path.resolve(process.cwd(), '..');
@@ -152,4 +153,93 @@ console.log(`${clientCount} client city pages: written back unchanged`);
     assert.ok(!out.includes(`/${id}/`) && !out.includes(data.phone), `${f} copy keeps /${id}/ or its phone`);
   }
   console.log(`${files.length} franchises, ${pages} franchise pages: written back unchanged; copies get their own addresses and phone`);
+}
+
+// 10. Website pages (content/live-pages/): written back unchanged; an edit of every text, link and photo lands in its own
+// place and nowhere else; undone, the page is the same again; questions can be added, moved and removed
+{
+  let pages = 0;
+  let places = 0;
+  const at = (page: any, place: string) => keysOf(place).reduce((v, k) => v?.[k], page.sections);
+  const photoOnly = /"(src|alt|srcset|sizes|width|height)":/;
+  for (const dir of (await fs.readdir(path.join(ROOT, LIVE_PAGES_DIR))).filter((f) => !f.includes('.'))) {
+    const family: FamilyFile[] = [];
+    for (const f of await fs.readdir(path.join(ROOT, LIVE_PAGES_DIR, dir))) {
+      const raw = await read(`${LIVE_PAGES_DIR}/${dir}/${f}`);
+      family.push({ file: f, sha: '', text: raw, page: JSON.parse(raw) });
+      assert.ok(pageText(JSON.parse(raw), raw) === raw, `${f}: not written back unchanged`);
+    }
+    for (const { page: own, text } of family) {
+      const chain = chainOf(family, own.path).map((f) => f.page);
+      const outline = outlineOf(chain);
+      const values = valuesOf(outline);
+      const fields = fieldsOf(outline);
+      assert.ok(fields.length, `${own.path}: nothing to edit`);
+      const back = pageWithValues(chain, JSON.parse(JSON.stringify(values)));
+      assert.equal(back.changed.length, 0, `${own.path} changed without an edit`);
+      assert.ok(pageText(back.page, text) === text, `${own.path}: not written back unchanged`);
+      // one edited text of the page's own changes one line of its file
+      const one = fields.find((f) => f.kind === 'text' && f.own && !f.also);
+      if (one) {
+        const lines = pageText(pageWithValues(chain, { [one.at]: 'One edited text' }).page, text).split('\n');
+        assert.equal(text.split('\n').filter((l, i) => l !== lines[i]).length, 1, `${own.path} ${one.at}: more than one line changed`);
+      }
+
+      // every text, link and photo at once
+      const edit: Record<string, any> = {};
+      fields.forEach((f, i) => {
+        if (f.kind === 'text') edit[f.at] = `Edited text number ${i}`;
+        else if (f.kind === 'rich') edit[f.at] = `<p>Edited <strong>text</strong> number ${i}</p>`;
+        else if (f.kind === 'link') edit[f.at] = `/edited-${i}/`;
+        else if (f.kind === 'photo') edit[f.at] = { src: `https://example.com/${i}.webp`, alt: `Photo ${i}` };
+        else edit[f.at] = f.now;
+        assert.equal(valueProblem(f, edit[f.at], own.path), null, `${own.path} ${f.at}`);
+      });
+      const next = pageWithValues(chain, edit).page;
+      const before = wholePage(chain);
+      const after = wholePage([next, ...chain.slice(1)]);
+      for (const f of fields)
+        for (const place of [f.at, ...(f.also ?? [])]) {
+          const v = at(after, place);
+          if (f.kind === 'photo') assert.ok(v.src === edit[f.at].src && v.alt === edit[f.at].alt && v.srcset === undefined && v.width === undefined, `${own.path} ${place}`);
+          else assert.deepEqual(v, edit[f.at], `${own.path} ${place}`);
+          places++;
+        }
+      // with the edited places put back by hand, nothing else differs
+      for (const f of fields) for (const place of [f.at, ...(f.also ?? [])]) {
+        const keys = keysOf(place);
+        const last = keys.pop()!;
+        keys.reduce((v, k) => v[k], after.sections)[last] = at(before, place);
+      }
+      assert.ok(equal(after, before), `${own.path}: an edit changed another place`);
+      // undone through the CMS: the texts are the page's again (a photo's smaller copies are not)
+      const undone = wholePage([pageWithValues([next, ...chain.slice(1)], { ...values }).page, ...chain.slice(1)]);
+      const strip = (v: unknown) => JSON.stringify(v, (k, x) => (/^(srcset|sizes|width|height)$/.test(k) ? undefined : x));
+      assert.ok(equal(JSON.parse(strip(undone)), JSON.parse(strip(before))), `${own.path}: not the same after an undo`);
+
+      // questions: one added at the top, the last one removed
+      const faq = fields.find((f) => f.kind === 'questions');
+      if (faq) {
+        const list = [{ question: 'A new question?', answerHtml: '<p>Its answer.</p>' }, ...(faq.now as any[]).slice(0, -1)];
+        const withNew = pageWithValues(chain, { [faq.at]: list }).page;
+        assert.deepEqual(at(wholePage([withNew, ...chain.slice(1)]), faq.at), list, `${own.path} questions`);
+        assert.equal(withNew.faqEdited, true);
+        // the pages that follow it keep their own answers with their own questions
+        for (const f of family.filter((x) => x.page.like === own.path)) {
+          const theirs = followerWithOwnLists(f.page, wholePage(chain), wholePage([withNew, ...chain.slice(1)]));
+          if (theirs) assert.deepEqual(at(wholePage([theirs, withNew, ...chain.slice(1)]), faq.at), at(wholePage([f.page, ...chain]), faq.at), `${f.page.path} lost its own questions`);
+        }
+      }
+      pages++;
+    }
+  }
+  // refused: gaps, code, broken links, a Nevada licence on Reno pages
+  const f = (kind: any, now: any) => ({ at: '/x', kind, label: 'x', now, own: true });
+  for (const [field, v, page] of [
+    [f('text', 'Hi'), '', '/'], [f('text', 'Hi'), 'a <b>c', '/'], [f('rich', '<p>a</p>'), '<p>a</p><script>1</script>', '/'], [f('rich', '<p>a</p>'), '<p onclick="x">a</p>', '/'],
+    [f('rich', '<p>a</p>'), '<a href="javascript:x">a</a>', '/'], [f('link', '/a/'), 'javascript:alert(1)', '/'], [f('link', '/a/'), '//evil.com', '/'], [f('photo', { src: '/wp/a.png', alt: '' }), { src: '/api/media/a.png', alt: '' }, '/'],
+    [f('text', 'Hi'), 'We are licensed in Nevada', '/reno/'], [f('questions', []), [{ question: 'A?', answerHtml: 'b' }, { question: 'A?', answerHtml: 'c' }], '/'],
+  ] as const) assert.ok(valueProblem(field, v, page), `not refused: ${JSON.stringify(v)}`);
+  assert.deepEqual(mergePlaces({ a: '1', b: '1', c: '1' }, { a: '1', b: '2', c: '2' }, { a: '9', b: '1', c: '9' }), { values: { a: '9', b: '2' }, clash: ['c'], gone: [] });
+  console.log(`${pages} website pages: written back unchanged; ${places} places edited, each only itself`);
 }

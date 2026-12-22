@@ -12,7 +12,8 @@ import { readFranchiseFile } from './Franchises';
 import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
 
 type Obj = Record<string, any>;
-const has = (part: string) => (data: Obj) => String(data?.parts ?? '').split(' ').includes(part);
+const textsHere = (data: Obj) => !data?.textsElsewhere;
+const has = (part: string) => (data: Obj) => textsHere(data) && String(data?.parts ?? '').split(' ').includes(part);
 /** Page texts: franchise admins and super admins; SEO editors only read them */
 const contentEditor = ({ req }: { req: PayloadRequest }) => ['super_admin', 'franchise_admin'].includes(roleOf(req) ?? '');
 const content = (f: Field): Field => ({ ...f, access: { update: contentEditor } } as Field);
@@ -27,7 +28,7 @@ export const FranchisePages: CollectionConfig = {
     group: 'Pages',
     defaultColumns: ['path', 'title', 'franchise', '_status'],
     listSearchableFields: ['path', 'title'],
-    description: 'The pages of each franchise site, with the franchise’s own texts. Save keeps a draft; Publish puts it on the website.',
+    description: 'What Google shows for each office page, and the texts of the office home pages. All other texts are under Website pages.',
     preview: (doc) => onWebsite(doc.path),
     baseFilter: bySite(),
   },
@@ -51,6 +52,8 @@ export const FranchisePages: CollectionConfig = {
         if (clash.length) throw new APIError(`Not published, someone changed this on the website after it was loaded here: ${clash.map((k) => labels[k]).join(', ')}. Put the website's text in the field and publish, then make your change.`, 409, null, true);
         const problem = pageProblem(values);
         if (problem) throw new APIError(problem, 400, null, true);
+        if (originalDoc.textsElsewhere && parts.some((k) => !['title', 'description', 'canonical', 'robots'].includes(k) && JSON.stringify(values[k]) !== JSON.stringify(pagePartsOfFile(page)[k])))
+          throw new APIError('The website does not show these texts from here. Change them under Website pages; here only the search title and description.', 400, null, true);
         const { text, changed } = fileWithPage(cur.text, originalDoc.path, values);
         if (!changed) return data;
         try {
@@ -79,6 +82,8 @@ export const FranchisePages: CollectionConfig = {
     { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'mainPath', label: 'Main-site page it follows', type: 'text', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'parts', type: 'text', admin: { hidden: true } },
+    // the site draws this page from content/live-pages/: its texts are edited under Website pages, here only the search fields
+    { name: 'textsElsewhere', type: 'checkbox', defaultValue: false, access: { update: () => false }, admin: { hidden: true } },
     { name: 'fileSha', type: 'text', admin: { hidden: true } },
     {
       type: 'tabs',
@@ -93,13 +98,14 @@ export const FranchisePages: CollectionConfig = {
         },
         {
           label: 'Texts',
+          admin: { condition: textsHere },
           description: 'Left: the line on the main-site page. Right: what this franchise shows instead. An empty line removes it.',
           fields: [
             content({
               name: 'lines',
               label: false,
               type: 'array',
-              admin: { initCollapsed: false },
+              admin: { initCollapsed: false, condition: textsHere },
               fields: [
                 { name: 'from', label: 'Main site', type: 'textarea', admin: { readOnly: true } },
                 { name: 'to', label: 'This franchise', type: 'textarea', admin: { condition: (_, row) => !row?.isList } },
@@ -111,6 +117,7 @@ export const FranchisePages: CollectionConfig = {
         },
         {
           label: 'Sections',
+          admin: { condition: textsHere },
           fields: [
             content({ name: 'offer', type: 'group', admin: { condition: has('offer') }, fields: [{ type: 'row', fields: [{ name: 'eyebrow', type: 'text' }, { name: 'cta', label: 'Button', type: 'text' }] }, { name: 'title', type: 'text' }, { name: 'text', type: 'textarea' }] }),
             content({ name: 'faqHead', label: 'FAQ heading', type: 'group', admin: { condition: has('faqHead') }, fields: [{ name: 'title', type: 'text' }, { name: 'text', type: 'textarea' }] }),

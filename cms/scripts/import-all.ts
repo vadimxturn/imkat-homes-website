@@ -14,13 +14,15 @@ import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry } from '../src/contentTypes/seoPages';
 import { franchiseIds, readFranchiseFile } from '../src/collections/Franchises';
 import { OWN_PAGES, pageFromFile, settingsFromFile } from '../src/contentTypes/franchises';
+import { LIVE_PAGES_DIR, sitePageFromFamily, type FamilyFile } from '../src/contentTypes/sitePages';
+import { siteOfPath } from '../src/access/sites';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCityEntries, clientCityFromEntry } from '../src/contentTypes/clientCities';
 
 const payload = await getPayload({ config });
 const store = contentStore();
 const ctx = { importing: true };
 const force = process.argv.includes('force');
-const PARTS = ['site-settings', 'posts', 'projects', 'events', 'models', 'city-layouts', 'seo-pages', 'client-cities', 'franchises'];
+const PARTS = ['site-settings', 'posts', 'projects', 'events', 'models', 'city-layouts', 'seo-pages', 'client-cities', 'franchises', 'site-pages'];
 const asked = process.argv.slice(2).filter((a) => a !== 'force');
 const unknown = asked.filter((a) => !PARTS.includes(a));
 if (unknown.length) {
@@ -31,8 +33,8 @@ const want = (part: string) => !asked.length || asked.includes(part);
 const kept: string[] = [];
 payload.logger.info(`importing from ${store.name} into ${new URL(process.env.DATABASE_URL!).hostname}`);
 
-type Entries = 'posts' | 'projects' | 'events' | 'models' | 'seo-pages' | 'client-city-pages' | 'franchise-pages';
-async function save(collection: Entries, field: 'slug' | 'key', data: Record<string, any>) {
+type Entries = 'posts' | 'projects' | 'events' | 'models' | 'seo-pages' | 'client-city-pages' | 'franchise-pages' | 'site-pages';
+async function save(collection: Entries, field: 'slug' | 'key' | 'path', data: Record<string, any>) {
   const { docs } = await payload.find({ collection, where: { [field]: { equals: data[field] } }, limit: 1, depth: 0, draft: true });
   const doc = docs[0];
   if (!doc) await payload.create({ collection, data: data as any, context: ctx });
@@ -184,6 +186,30 @@ if (want('franchises')) {
     else await payload.update({ collection: 'franchises', id: e.id, data: { ...e, _status: 'published' } as any, context: ctx });
   }
   payload.logger.info(`read ${entries.length} franchises, ${pageTotal} franchise pages`);
+}
+
+// 10. Website pages (content/live-pages/<family>/<page>.json); this also tells which franchise pages the site draws from there
+const livePaths = new Set<string>();
+if (want('site-pages') || want('franchises')) {
+  let total = 0;
+  for (const dir of (await store.list(LIVE_PAGES_DIR)).filter((f) => !f.split('/').pop()!.includes('.'))) {
+    const family: FamilyFile[] = [];
+    for (const file of await store.list(dir)) {
+      const f = (await store.read(file))!;
+      family.push({ file, sha: f.sha, text: f.text, page: JSON.parse(f.text) });
+    }
+    for (const { page } of family) {
+      livePaths.add(page.path);
+      if (!want('site-pages')) continue;
+      await save('site-pages', 'path', { ...sitePageFromFamily(family, page.path, siteOfPath(page.path)), _status: 'published' as const });
+      total++;
+    }
+  }
+  if (total) payload.logger.info(`read ${total} website pages`);
+  const { docs } = await payload.find({ collection: 'franchise-pages', limit: 1000, depth: 0, draft: true });
+  for (const d of docs) {
+    if (Boolean(d.textsElsewhere) !== livePaths.has(d.path)) await payload.update({ collection: 'franchise-pages', id: d.id, data: { textsElsewhere: livePaths.has(d.path) }, draft: d._status === 'draft', context: ctx });
+  }
 }
 
 if (kept.length) payload.logger.warn(`not refreshed, unpublished draft (add "-- force" to drop it): ${kept.join(', ')}`);

@@ -897,8 +897,13 @@ def write_icons():
 
 def write_data(pages, scopes, union, home):
     out = ROOT / 'content' / 'live-pages'
+    # pages edited in the CMS (Website pages, cms/src/collections/SitePages.ts) are no longer what the stored copies say:
+    # they stay as they are, unless `drop-cms-edits` is given
+    log = subprocess.run(['git', '-c', 'core.quotePath=false', 'log', '--format=', '--name-only', '--grep=^CMS: ', '--', 'content/live-pages'], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    edited = {ROOT / f for f in log.split('\n') if f} if 'drop-cms-edits' not in sys.argv else set()
     for old in out.glob('*/*.json'):
-        old.unlink()
+        if old not in edited:
+            old.unlink()
     full = {}
     for path, rec in pages.items():
         sections, classes, settings, moved, anchors, styles, parts = {}, {}, {}, {}, {}, {}, []
@@ -944,14 +949,17 @@ def write_data(pages, scopes, union, home):
             doc = {'path': path, 'like': like, **({} if d is SAME else d)}
         file = out / rec['family'] / ((path.strip('/').replace('/', '-') or 'home') + '.json')
         file.parent.mkdir(parents=True, exist_ok=True)
+        if file in edited and file.exists():
+            print(f'kept, edited in the CMS: {path}')
+            continue
         file.write_text(json.dumps(with_icons(doc), indent=1, ensure_ascii=False) + '\n')
     write_icons()
     print(f'{len(full)} pages, {len(union)} sections')
 
 
 def main():
-    if sys.argv[1:] not in (['generate'], ['extract']):
-        stop('generate or extract')
+    if [a for a in sys.argv[1:] if a != 'drop-cms-edits'] not in (['generate'], ['extract']) or sys.argv[1] == 'drop-cms-edits':
+        stop('generate or extract (then drop-cms-edits, to write over pages edited in the CMS)')
     pages = read_pages()
     union, users = unions(pages)
     home = name_sections(union, users, pages)

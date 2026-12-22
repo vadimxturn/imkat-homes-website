@@ -13,6 +13,8 @@ export interface LivePage {
   order: string[];
   /** What each holds: the types are the family's (components/sections/<family>/types.ts) */
   sections: Record<string, unknown>;
+  /** The questions were changed in the CMS: the page's search data is made from them (lib/content.js) */
+  faqEdited?: boolean;
   /** Where the page differs from the components, by the id they use: classes, Elementor settings, the ids themselves */
   classes?: Record<string, string>;
   settings?: Record<string, string>;

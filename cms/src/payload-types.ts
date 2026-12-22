@@ -67,8 +67,9 @@ export interface Config {
   };
   blocks: {};
   collections: {
-    'franchise-pages': FranchisePage;
+    'site-pages': SitePage;
     'client-city-pages': ClientCityPage;
+    'franchise-pages': FranchisePage;
     'city-pages': CityPage;
     projects: Project;
     events: Event;
@@ -85,8 +86,9 @@ export interface Config {
   };
   collectionsJoins: {};
   collectionsSelect: {
-    'franchise-pages': FranchisePagesSelect<false> | FranchisePagesSelect<true>;
+    'site-pages': SitePagesSelect<false> | SitePagesSelect<true>;
     'client-city-pages': ClientCityPagesSelect<false> | ClientCityPagesSelect<true>;
+    'franchise-pages': FranchisePagesSelect<false> | FranchisePagesSelect<true>;
     'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
     projects: ProjectsSelect<false> | ProjectsSelect<true>;
     events: EventsSelect<false> | EventsSelect<true>;
@@ -142,85 +144,56 @@ export interface UserAuthOperations {
   };
 }
 /**
- * The pages of each franchise site, with the franchise’s own texts. Save keeps a draft; Publish puts it on the website.
+ * Home, About, Services, Contact, FAQ and the other pages. Change their texts, links, photos and questions.
  *
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "franchise-pages".
+ * via the `definition` "site-pages".
  */
-export interface FranchisePage {
+export interface SitePage {
   id: number;
+  values?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
   franchise?: string | null;
-  key: string;
+  name: string;
   path: string;
-  mainPath?: string | null;
-  parts?: string | null;
+  kind?: ('Main pages' | 'Services' | 'Lists' | 'Ad pages' | 'Thank-you pages' | 'Legal') | null;
+  follows?: string | null;
+  file: string;
+  followFiles?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  followers?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  outline?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
   fileSha?: string | null;
-  title?: string | null;
-  description?: string | null;
-  canonical?: string | null;
-  robots?: string | null;
-  lines?:
-    | {
-        from?: string | null;
-        to?: string | null;
-        list?:
-          | {
-              value?: string | null;
-              id?: string | null;
-            }[]
-          | null;
-        isList?: boolean | null;
-        id?: string | null;
-      }[]
-    | null;
-  offer?: {
-    eyebrow?: string | null;
-    cta?: string | null;
-    title?: string | null;
-    text?: string | null;
-  };
-  faqHead?: {
-    title?: string | null;
-    text?: string | null;
-  };
-  faq?:
-    | {
-        q?: string | null;
-        a?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  areasHead?: {
-    title?: string | null;
-    text?: string | null;
-  };
-  cities?:
-    | {
-        name?: string | null;
-        href?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  regions?:
-    | {
-        title?: string | null;
-        cities?:
-          | {
-              name?: string | null;
-              href?: string | null;
-              id?: string | null;
-            }[]
-          | null;
-        id?: string | null;
-      }[]
-    | null;
-  cityCards?:
-    | {
-        name?: string | null;
-        text?: string | null;
-        id?: string | null;
-      }[]
-    | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
@@ -322,6 +295,91 @@ export interface Media {
   height?: number | null;
   focalX?: number | null;
   focalY?: number | null;
+}
+/**
+ * What Google shows for each office page, and the texts of the office home pages. All other texts are under Website pages.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "franchise-pages".
+ */
+export interface FranchisePage {
+  id: number;
+  franchise?: string | null;
+  key: string;
+  path: string;
+  mainPath?: string | null;
+  parts?: string | null;
+  textsElsewhere?: boolean | null;
+  fileSha?: string | null;
+  title?: string | null;
+  description?: string | null;
+  canonical?: string | null;
+  robots?: string | null;
+  lines?:
+    | {
+        from?: string | null;
+        to?: string | null;
+        list?:
+          | {
+              value?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+        isList?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  offer?: {
+    eyebrow?: string | null;
+    cta?: string | null;
+    title?: string | null;
+    text?: string | null;
+  };
+  faqHead?: {
+    title?: string | null;
+    text?: string | null;
+  };
+  faq?:
+    | {
+        q?: string | null;
+        a?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  areasHead?: {
+    title?: string | null;
+    text?: string | null;
+  };
+  cities?:
+    | {
+        name?: string | null;
+        href?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  regions?:
+    | {
+        title?: string | null;
+        cities?:
+          | {
+              name?: string | null;
+              href?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  cityCards?:
+    | {
+        name?: string | null;
+        text?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
 }
 /**
  * The city pages as copied from the old website. The website no longer shows them: it shows “City pages”. Changes here do not reach the website.
@@ -2278,12 +2336,16 @@ export interface PayloadLockedDocument {
   id: number;
   document?:
     | ({
-        relationTo: 'franchise-pages';
-        value: number | FranchisePage;
+        relationTo: 'site-pages';
+        value: number | SitePage;
       } | null)
     | ({
         relationTo: 'client-city-pages';
         value: number | ClientCityPage;
+      } | null)
+    | ({
+        relationTo: 'franchise-pages';
+        value: number | FranchisePage;
       } | null)
     | ({
         relationTo: 'city-pages';
@@ -2365,6 +2427,98 @@ export interface PayloadMigration {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-pages_select".
+ */
+export interface SitePagesSelect<T extends boolean = true> {
+  values?: T;
+  franchise?: T;
+  name?: T;
+  path?: T;
+  kind?: T;
+  follows?: T;
+  file?: T;
+  followFiles?: T;
+  followers?: T;
+  outline?: T;
+  fileSha?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "client-city-pages_select".
+ */
+export interface ClientCityPagesSelect<T extends boolean = true> {
+  franchise?: T;
+  key?: T;
+  fileSha?: T;
+  keys?: T;
+  source?: T;
+  path?: T;
+  name?: T;
+  county?: T;
+  region?: T;
+  title?: T;
+  description?: T;
+  h_hero?: T;
+  intro?: T;
+  heroMedia?: T;
+  hero?: T;
+  heroAlt?: T;
+  hero_checks?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  h_trusted?: T;
+  trusted?: T;
+  h_rules?: T;
+  regulations?: T;
+  rules?: T;
+  h_areas?: T;
+  areas?: T;
+  h_options?: T;
+  options_lead?: T;
+  options?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        id?: T;
+      };
+  opt_detached?: T;
+  opt_attached?: T;
+  opt_garage?: T;
+  h_estimate?: T;
+  estimate?: T;
+  h_process?: T;
+  process?: T;
+  h_reasons?: T;
+  reasons?: T;
+  projects_text?: T;
+  h_cta?: T;
+  cta?: T;
+  stats?:
+    | T
+    | {
+        value?: T;
+        label?: T;
+        id?: T;
+      };
+  nearby?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "franchise-pages_select".
  */
 export interface FranchisePagesSelect<T extends boolean = true> {
@@ -2373,6 +2527,7 @@ export interface FranchisePagesSelect<T extends boolean = true> {
   path?: T;
   mainPath?: T;
   parts?: T;
+  textsElsewhere?: T;
   fileSha?: T;
   title?: T;
   description?: T;
@@ -2444,78 +2599,6 @@ export interface FranchisePagesSelect<T extends boolean = true> {
     | {
         name?: T;
         text?: T;
-        id?: T;
-      };
-  updatedAt?: T;
-  createdAt?: T;
-  _status?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "client-city-pages_select".
- */
-export interface ClientCityPagesSelect<T extends boolean = true> {
-  franchise?: T;
-  key?: T;
-  fileSha?: T;
-  keys?: T;
-  source?: T;
-  path?: T;
-  name?: T;
-  county?: T;
-  region?: T;
-  title?: T;
-  description?: T;
-  h_hero?: T;
-  intro?: T;
-  heroMedia?: T;
-  hero?: T;
-  heroAlt?: T;
-  hero_checks?:
-    | T
-    | {
-        value?: T;
-        id?: T;
-      };
-  h_trusted?: T;
-  trusted?: T;
-  h_rules?: T;
-  regulations?: T;
-  rules?: T;
-  h_areas?: T;
-  areas?: T;
-  h_options?: T;
-  options_lead?: T;
-  options?:
-    | T
-    | {
-        title?: T;
-        text?: T;
-        id?: T;
-      };
-  opt_detached?: T;
-  opt_attached?: T;
-  opt_garage?: T;
-  h_estimate?: T;
-  estimate?: T;
-  h_process?: T;
-  process?: T;
-  h_reasons?: T;
-  reasons?: T;
-  projects_text?: T;
-  h_cta?: T;
-  cta?: T;
-  stats?:
-    | T
-    | {
-        value?: T;
-        label?: T;
-        id?: T;
-      };
-  nearby?:
-    | T
-    | {
-        value?: T;
         id?: T;
       };
   updatedAt?: T;

@@ -12,6 +12,7 @@ import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPa
 import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityValues } from '../src/contentTypes/clientCities';
+import { chainOf, outlineOf, pageWithValues, equal, type FamilyFile } from '../src/contentTypes/sitePages';
 import { readFranchiseFile } from '../src/collections/Franchises';
 import { fileWithPage, fileWithSettings, pagePartsFromEdit, settingsToFile } from '../src/contentTypes/franchises';
 
@@ -92,8 +93,19 @@ for (const d of fpRes.docs) {
   if (!frRaw[d.franchise!] || fileWithPage(frRaw[d.franchise!], d.path, pagePartsFromEdit(d)).changed) bad.push(`franchise page ${d.key}`);
 }
 
-console.log(`Checked: ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${bad.length} would change`);
+const spRes = await payload.find({ collection: 'site-pages', limit: 1000, depth: 0 });
+for (const d of spRes.docs as Record<string, any>[]) {
+  const family: FamilyFile[] = [];
+  for (const file of [d.file, ...((d.followFiles as string[] | null) ?? [])]) {
+    const f = await store.read(file);
+    if (f) family.push({ file, sha: f.sha, text: f.text, page: JSON.parse(f.text) });
+  }
+  const chain = family.length ? chainOf(family, d.path).map((f) => f.page) : null;
+  if (!chain || !equal(outlineOf(chain), d.outline) || pageWithValues(chain, d.values).changed.length) bad.push(`website page ${d.path}`);
+}
+
+console.log(`Checked: ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events, ${modRes.docs.length} models; ${bad.length} would change`);
 if (bad.length) console.log(bad.slice(0, 20).join('\n'));
-const empty = [cityRes, seoRes, postsRes, projRes, evRes, modRes].some((r) => !r.docs.length);
+const empty = [spRes, cityRes, seoRes, postsRes, projRes, evRes, modRes].some((r) => !r.docs.length);
 if (empty) console.log('A collection is empty: run npm run import:all first');
 process.exit(bad.length || empty ? 1 : 0);
