@@ -31,7 +31,7 @@ CMS4 to CMS9 and CMS11 are done, see `HANDOFF.md`.
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D3 | Import the changed texts into the online CMS database: the em dashes were removed (0194970) and the sentences that broke were fixed (2026-12-22) in the files, not in the database. Run `check:all` first to see what differs, then `import:all`. **Also loads the new Website pages (CMS9), which are empty online until then;** wait for the CMS deploy first, it adds their tables | Owner (needs the database login) | `docs/cms.md` |
+| | None open | | |
 
 ## 4. Re-work and design changes
 
