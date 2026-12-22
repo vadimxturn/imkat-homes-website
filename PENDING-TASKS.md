@@ -4,9 +4,9 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: nothing. L1 is done (`docs/launch-check.md`); Z1 is next (Claude 5, session cms12-editors).
+- In progress: Z1 (Claude 5, session cms12-editors). Nothing else.
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: Z1.** Put your name in "Who" and push first.
+- **A Claude session can start now: nothing, Z1 is taken; Z2 and Z3 follow it.** Put your name in "Who" and push first.
 - Waiting for the owner: CMS13, L2 to L6. Waiting for the client's answers: section 5.
 
 **Who is who**
@@ -82,6 +82,6 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| Z1 | Convert the remaining HTML pages to components: 50 event pages in the client's design, and some one-off pages | Open (Claude) | The design must stay exactly as it is (`content/client-design.json`). The live-layout `EventTemplate` does not fit them: `lib/content.js` skips it for these pages |
+| Z1 | Convert the remaining HTML pages to components: 50 event pages in the client's design, and some one-off pages | Claude 5 (session cms12-editors), in progress since 2026-12-22 | The design must stay exactly as it is (`content/client-design.json`). The live-layout `EventTemplate` does not fit them: `lib/content.js` skips it for these pages |
 | Z2 | Move project, model and blog content out of `content/wp/html/`, then delete those files | Open (Claude) | After Z1. Started: values edited in the CMS are in `content/project-pages/` and `content/blog-posts/`, but `lib/data/projects.ts`, `models.ts` and `posts.ts` still read the HTML |
 | Z3 | Remove the leftover WordPress code and styles | Open (Claude) | Last, after Z2 |
