@@ -12,8 +12,9 @@ landing/). A page copied again from live may need a rule that is gone: take it b
 import glob, html, os, re, sys
 
 OWN = {'custom.css', 'site-extra.css', 'fixes.css', 'buyer.css', 'packages.css'}
-# classes that public/wp/js/app.js, or a browser script written like it, puts together from pieces
-MADE = re.compile(r'(slick|swiper|e-form|e-|elementor-(message|popup|lightbox|slideshow|animated|animation|invisible|sticky|active|field|error|widget-form)|dialog|animated|fade|zoom|slide|bounce|imk|she-|is-(?!layout)|leaflet|flatpickr)')
+# classes that public/wp/js/app.js, or a browser script written like it, puts together from pieces, and those of widgets
+# loaded from elsewhere in the browser (ti-: the Instagram strip in the footer, cdn.trustindex.io)
+MADE = re.compile(r'(slick|swiper|e-form|e-|elementor-(message|popup|lightbox|slideshow|animated|animation|invisible|sticky|active|field|error|widget-form)|dialog|animated|fade|zoom|slide|bounce|imk|she-|is-(?!layout)|leaflet|flatpickr|ti-)')
 WORD = re.compile(r'[A-Za-z_][\w-]*')
 CODE = ('.ts', '.tsx', '.js', '.jsx', '.mjs', '.json', '.html')
 check = '--check' in sys.argv
