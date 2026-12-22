@@ -4,7 +4,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: nothing. No session has open work and every branch in use is merged.
+- In progress: CMS12 (Claude 5, session cms12-editors). Nothing else.
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
 - **A Claude session can start now, in this order: CMS12, then L1, then Z1.** Put your name in "Who" and push first.
 - Waiting for the owner: CMS13, L2 to L6. Waiting for the client's answers: section 5.
@@ -14,6 +14,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 - **Claude 2**: session "HTML code progress" (branch `claude/convert-pages`)
 - **Claude 3**: session "Non-blocking pending tasks" (branch `claude/non-blocking-pending-tasks-9d24fc`)
 - **Claude 4**: new session on `main`, from 2026-12-21 (took R3 and R4 from Claude 1, owner's choice)
+- **Claude 5**: session cms12-editors, from 2026-12-22 (CMS12, then L1, Z1, Z2, Z3; owner's choice)
 - **CMS-A**: the CMS session (CMS1 to CMS3); **CMS-B**: a second session for the CMS plan
 - **Owner**: Harshik or the client (Vadim). A Claude session cannot finish these alone.
 
@@ -27,7 +28,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| CMS12 | Editors for the 14 city ad landing pages, the 30 model pages, the package pages, reviews and the shared questions in `content/faq/` | Open | |
+| CMS12 | Editors for the 14 city ad landing pages, the 30 model pages, the package pages, reviews and the shared questions in `content/faq/` | Claude 5 (session cms12-editors) | In progress since 2026-12-22, files in `HANDOFF.md` (CMS12) |
 | CMS13 | Photo uploads online: connect a Vercel Blob store, if not done yet, to the CMS project (`BLOB_READ_WRITE_TOKEN`), then try choosing an uploaded photo in Website pages | Owner | `docs/cms.md`, Deployment |
 
 CMS4 to CMS11 are done, see `HANDOFF.md`.
