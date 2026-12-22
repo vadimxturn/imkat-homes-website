@@ -1,9 +1,9 @@
-// Loads the city page files into the CMS: new pages are added, pages whose file changed since (re-copied from live,
-// edited in git) are refreshed. A page with an unpublished draft is left alone and listed, unless `force`.
+// Loads the city page files into the CMS: new pages are added, pages whose file or layout changed since (re-copied from
+// live, edited in git) are refreshed. A page with an unpublished draft is left alone and listed, unless `force`.
 // Run: npm run import [-- force]   (payload run drops --flags, so it is a plain word)
 import { getPayload } from 'payload';
 import config from '@payload-config';
-import { DIR, docFromFile } from '../src/cityPages/files';
+import { DIR, docFromFile, fileFromDoc } from '../src/cityPages/files';
 import { contentStore } from '../src/cityPages/store';
 
 const force = process.argv.includes('force');
@@ -20,7 +20,7 @@ for (const file of files) {
   if (!doc) {
     await payload.create({ collection: 'city-pages', data: { ...data, _status: 'published' }, context: { importing: true }, overrideAccess: true });
     count.added++;
-  } else if (doc.fileSha === data.fileSha) count.same++;
+  } else if (doc.fileSha === data.fileSha && !(await fileFromDoc(doc as never, store)).changed.length) count.same++; // not the same when its layout changed
   else if (doc._status === 'draft' && !force) count.kept.push(data.path);
   else {
     await payload.update({ collection: 'city-pages', id: doc.id, data: { ...data, _status: 'published' }, context: { importing: true }, overrideAccess: true });
