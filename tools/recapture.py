@@ -13,6 +13,8 @@ content/wp/recaptured.json lists the pages copied again; lib/content.js draws th
 Live's page-specific style block (<style id="elementor-frontend-inline-css">, e.g. a template page's hero photo) is
 kept in front of the body. Note: the city pages are drawn by components from data extracted from their copies
 (scripts/extract-city-pages.py, F3b); re-run that script after copying a city page again.
+Projects, models and blog posts are kept as data only: run `node scripts/extract-copies.mjs` after copying one again; it
+turns the HTML into data and removes it.
 
 Do NOT run tools/build_all.sh afterwards to "clean" these pages: some of its steps are not repeatable (project cards).
 
@@ -75,6 +77,11 @@ def office_source(path):
     raise ValueError(f'{path}: on no live office site')
 
 
+def data_root(path):
+    kind = re.match(r'(?:/reno)?/(project|models)/', path)
+    return {'project': ('single-page', '7233'), 'models': ('single-post', '2347')}[kind[1]] if kind else ('single-post', '2068')
+
+
 def recapture(path):
     """Copy `path` again from live; returns (stored file, live path it came from)."""
     if path in CLIENT_DESIGN:
@@ -83,7 +90,8 @@ def recapture(path):
     source = path
     if page:
         out = ROOT / 'content/wp/html' / f"{page['id']}.html"
-        root = elementor_root(out.read_text())
+        # projects, models and blog posts are kept as data (content/page-copies/), not as HTML
+        root = elementor_root(out.read_text()) if out.exists() else data_root(path)
     elif path in PACKAGES:  # live template 25011; lib/extra.js draws the copy with that template's CSS
         out = ROOT / 'content/extra/packages' / (path.strip('/').replace('/', '-') + '.html')
         out.parent.mkdir(exist_ok=True)

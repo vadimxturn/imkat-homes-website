@@ -1,0 +1,332 @@
+{
+  "path": "/reno/project/auburn-adu-2/",
+  "id": "reno/reno-project-auburn-adu-2",
+  "rootClass": "elementor elementor-7233 elementor-location-single post-29574 project type-project status-publish has-post-thumbnail hentry project_type-sacramento",
+  "was": {
+    "title": "Auburn ADU",
+    "location": "Citrus Heights",
+    "area": "700",
+    "bedrooms": "1",
+    "bathrooms": "1"
+  },
+  "cover": {
+    "settings": "{\"columns\":2,\"aspect_ratio\":\"1:1\",\"columns_mobile\":4,\"columns_tablet\":4,\"gallery_layout\":\"grid\",\"gap\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_widescreen\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"gap_tablet\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_mobile\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"link_to\":\"file\",\"content_hover_animation\":\"fade-in\"}",
+    "photos": [
+      {
+        "id": 29579,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8863",
+        "alt": ""
+      },
+      {
+        "id": 29580,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8866",
+        "alt": ""
+      },
+      {
+        "id": 29581,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8877",
+        "alt": ""
+      },
+      {
+        "id": 29575,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom.png",
+        "width": 1536,
+        "height": 1024,
+        "title": "Auburn Bathroom",
+        "alt": ""
+      }
+    ]
+  },
+  "slider": {
+    "slides": [
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-1536x1024.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863.jpg 1920w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-1536x1024.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866.jpg 1920w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-1536x1024.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877.jpg 1920w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom-1024x683.png",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom-768x512.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom.png 1536w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      }
+    ],
+    "thumbs": [
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png",
+        "width": 1535,
+        "height": 1024,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png 1535w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext-768x512.png 768w",
+        "sizes": "(max-width: 1535px) 100vw, 1535px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863-1536x1024.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866-1536x1024.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877-1536x1024.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom.png",
+        "width": 1536,
+        "height": 1024,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom.png 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom-300x200.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom-1024x683.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom-768x512.png 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      }
+    ]
+  },
+  "gallery": {
+    "settings": "{\"columns\":3,\"aspect_ratio\":\"1:1\",\"columns_mobile\":2,\"gallery_layout\":\"grid\",\"columns_tablet\":2,\"gap\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_widescreen\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"gap_tablet\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_mobile\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"link_to\":\"file\",\"overlay_background\":\"yes\",\"content_hover_animation\":\"fade-in\"}",
+    "photos": [
+      {
+        "id": 29583,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020426/F02A8892.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8892",
+        "alt": ""
+      },
+      {
+        "id": 29582,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020419/F02A8880.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8880",
+        "alt": ""
+      },
+      {
+        "id": 29581,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020411/F02A8877.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8877",
+        "alt": ""
+      },
+      {
+        "id": 29580,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020402/F02A8866.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8866",
+        "alt": ""
+      },
+      {
+        "id": 29579,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020354/F02A8863.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8863",
+        "alt": ""
+      },
+      {
+        "id": 29578,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26020218/F02A8853-1.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "F02A8853",
+        "alt": ""
+      },
+      {
+        "id": 29576,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015035/Auburn-Blvd-Ext.png",
+        "width": 1535,
+        "height": 1024,
+        "title": "Auburn Blvd Ext",
+        "alt": ""
+      },
+      {
+        "id": 29575,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/08/26015025/Auburn-Bathroom.png",
+        "width": 1536,
+        "height": 1024,
+        "title": "Auburn Bathroom",
+        "alt": ""
+      }
+    ]
+  },
+  "planCard": {
+    "href": "/reno/models/model-b2/",
+    "name": "Model B2",
+    "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/13074527/MODEL-B2-300x200.webp",
+      "alt": "Model B2"
+    },
+    "area": "692 sq",
+    "bedrooms": "2 Bedroom",
+    "bathrooms": "1 Bathroom"
+  },
+  "related": [
+    {
+      "href": "/reno/project/490-sqft-adu/",
+      "name": "490 SQFT ADU",
+      "location": "Sacramento, CA",
+      "area": "490",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "width": 1536,
+        "height": 1150,
+        "alt": "490 SQFT ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+        "width": 1536,
+        "height": 1150,
+        "alt": "490 SQFT ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp",
+        "width": 300,
+        "height": 225,
+        "alt": "490 SQFT ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp 1536w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    },
+    {
+      "href": "/reno/project/model-b1-adu/",
+      "name": "Model B1 ADU",
+      "location": "Citrus Heights, CA",
+      "area": "750",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "width": 1920,
+        "height": 1280,
+        "alt": "Model B1 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp",
+        "width": 1920,
+        "height": 1280,
+        "alt": "Model B1 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp",
+        "width": 300,
+        "height": 200,
+        "alt": "Model B1 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075329/DSC2484-1-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    },
+    {
+      "href": "/reno/project/model-b2-adu/",
+      "name": "Model B2 ADU",
+      "location": "Sacramento, CA",
+      "area": "750",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "width": 1920,
+        "height": 1438,
+        "alt": "Model B2 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp",
+        "width": 1920,
+        "height": 1438,
+        "alt": "Model B2 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp",
+        "width": 300,
+        "height": 225,
+        "alt": "Model B2 ADU",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-300x225.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1024x767.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-768x575.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1-1536x1150.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075313/DJI_0505-min-scaled-1.webp 1920w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    }
+  ]
+}

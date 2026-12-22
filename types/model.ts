@@ -28,6 +28,8 @@ export interface Model {
   live: boolean;
   /** The photo behind the top of the page; the older copies have it in their page styles */
   heroPhoto?: string;
+  /** The CMS changed that photo: it is not the one in the page styles */
+  newHero?: boolean;
   /** Classes WordPress put on the page's root (post id) */
   rootClass: string;
   name: string;

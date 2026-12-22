@@ -1,0 +1,32 @@
+{
+  "path": "/adu-warranty-and-maintenance/",
+  "id": "adu-warranty-and-maintenance",
+  "rootClass": "elementor elementor-2068 elementor-location-single post-30607 post type-post status-publish format-standard has-post-thumbnail hentry category-planning-building",
+  "was": {
+    "title": "ADU Warranty and Maintenance: What Happens After Move-In",
+    "category": "Planning & Building",
+    "date": "October 29, 2026",
+    "photo": {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003345/1-ADU-Warranty-and-Maintenance-After-Move-In.webp",
+      "alt": "ADU-Warranty-Maintenance"
+    }
+  },
+  "badge": {
+    "kind": "category",
+    "label": "Planning & Building"
+  },
+  "image": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003345/1-ADU-Warranty-and-Maintenance-After-Move-In.webp",
+    "alt": "ADU-Warranty-Maintenance",
+    "width": 1376,
+    "height": 768,
+    "srcSet": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003345/1-ADU-Warranty-and-Maintenance-After-Move-In.webp 1376w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003345/1-ADU-Warranty-and-Maintenance-After-Move-In-300x167.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003345/1-ADU-Warranty-and-Maintenance-After-Move-In-1024x572.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29003345/1-ADU-Warranty-and-Maintenance-After-Move-In-768x429.webp 768w",
+    "sizes": "(max-width: 1376px) 100vw, 1376px",
+    "className": "attachment-full size-full wp-image-30608"
+  },
+  "related": [
+    "/city-of-sacramento-vs-sacramento-county-adu-rules/",
+    "/owner-builder-adu-california/",
+    "/adu-soundproofing-fire-separation/"
+  ]
+}

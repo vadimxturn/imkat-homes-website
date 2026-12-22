@@ -1,0 +1,88 @@
+{
+  "path": "/models/model-c2/",
+  "id": "models-model-c2",
+  "rootClass": "elementor elementor-2347 elementor-location-single post-62 models type-models status-publish has-post-thumbnail hentry model_category-3-bedroom-adu-model",
+  "was": {
+    "name": "Model C2",
+    "area": "1,035 sq",
+    "bedrooms": "3 Bedroom",
+    "bathrooms": "2 Bathroom",
+    "closets": "4 Closet",
+    "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05074614/MODEL-C2-1.webp"
+  },
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05074614/MODEL-C2-1.webp",
+  "category": {
+    "label": "3 Bedroom ADU Model",
+    "href": "/model_category/3-bedroom-adu-model/"
+  },
+  "floorPlan": {
+    "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061226/C2-Classic-bg-remove.png",
+      "width": 1280,
+      "height": 1127,
+      "alt": "",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061226/C2-Classic-bg-remove.png 1280w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061226/C2-Classic-bg-remove-300x264.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061226/C2-Classic-bg-remove-1024x902.png 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/01061226/C2-Classic-bg-remove-768x676.png 768w",
+      "sizes": "(max-width: 1280px) 100vw, 1280px"
+    },
+    "mediaId": 7987
+  },
+  "related": [
+    {
+      "href": "/models/model-a1/",
+      "name": "Model A1",
+      "area": "462 sq",
+      "bedrooms": "1 Bedroom",
+      "bathrooms": "1 Bathroom",
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "model A1",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-768x512.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp"
+      }
+    },
+    {
+      "href": "/models/model-a2-494-sqft-adu-1br-1ba/",
+      "name": "Model A2",
+      "area": "494 sq",
+      "bedrooms": "1 Bedroom",
+      "bathrooms": "1 Bathroom",
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "MODEL A2",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1-768x512.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp"
+      }
+    },
+    {
+      "href": "/models/model-a3/",
+      "name": "Model A3",
+      "area": "600 sq",
+      "bedrooms": "1 Bedroom",
+      "bathrooms": "1 Bathroom",
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-768x512.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074617/MODEL-A3-1-1.webp"
+      }
+    }
+  ]
+}

@@ -6,10 +6,12 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+const STAND_IN = new URL('./copied-pages.mjs', import.meta.url).href;
 registerHooks({
   resolve(spec, ctx, next) {
-    // the pages are read from the stored copies, not from the data this tool is about to write
-    if (spec === '@/lib/data/livePages') return { url: 'data:text/javascript,export const getLivePage = () => undefined;', shortCircuit: true };
+    // the pages are read from the stored copies, not from the data the live-page tools are about to write; a tool that
+    // needs the site as it is imports "site-imports.mjs?live"
+    if (!import.meta.url.endsWith('?live') && spec === '@/lib/data/livePages' && ctx.parentURL !== STAND_IN) return { url: STAND_IN, shortCircuit: true };
     const base = spec.startsWith('@/') ? path.join(ROOT, spec.slice(2)) : spec.startsWith('.') && ctx.parentURL && !ctx.parentURL.includes('node_modules') ? path.resolve(path.dirname(fileURLToPath(ctx.parentURL)), spec) : null;
     const file = base && ['', '.js', '.ts', '.mjs', '.json'].map((e) => base + e).find((f) => fs.existsSync(f) && fs.statSync(f).isFile());
     return file ? { url: pathToFileURL(file).href, shortCircuit: true } : next(spec, ctx);

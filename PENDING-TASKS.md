@@ -4,9 +4,9 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: Z2 (Claude 5, session cms12-editors); M1 to M7 (Claude 6, session match-live).
+- In progress: Z3 (Claude 5, session cms12-editors); M1 to M7 (Claude 6, session match-live).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: nothing, Z2 and M1 to M7 are taken; Z3 follows Z2.** Put your name in "Who" and push first.
+- **A Claude session can start now: nothing, Z3 and M1 to M7 are taken.** Put your name in "Who" and push first.
 - Waiting for the owner: CMS13, D5, L2 to L6. Nothing waits for the client.
 
 **Who is who**
@@ -14,7 +14,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 - **Claude 2**: session "HTML code progress" (branch `claude/convert-pages`)
 - **Claude 3**: session "Non-blocking pending tasks" (branch `claude/non-blocking-pending-tasks-9d24fc`)
 - **Claude 4**: new session on `main`, from 2026-12-21 (took R3 and R4 from Claude 1, owner's choice)
-- **Claude 5**: session cms12-editors, from 2026-12-22 (Z2, then Z3; owner's choice)
+- **Claude 5**: session cms12-editors, from 2026-12-22 (Z3; owner's choice)
 - **Claude 6**: session match-live, from 2026-12-22 (M1 to M7; branch `claude/match-live`)
 - **CMS-A**: the CMS session (CMS1 to CMS3); **CMS-B**: a second session for the CMS plan
 - **Owner**: Harshik or the client (Vadim). A Claude session cannot finish these alone.
@@ -37,7 +37,7 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D5 | After the CMS12 deploy: load the new screens on the online database. In `cms/`, with the online `DATABASE_URL`: `npm run import:all -- landing-pages model-pages package-pages faq-sets google-reviews`, then `npm run check:all` (must say 0 would change), then set the local address back | Owner | Open. Until then Models, Interior packages, City ad pages, Shared questions and Google reviews are empty in the CMS; the website is not affected |
+| D5 | After the CMS12 deploy: load the new screens on the online database. In `cms/`, with the online `DATABASE_URL`: `npm run import:all -- landing-pages model-pages package-pages faq-sets google-reviews projects`, then `npm run check:all` (must say 0 would change), then set the local address back | Owner | Open. Until then Models, Interior packages, City ad pages, Shared questions and Google reviews are empty in the CMS, and 37 Reno projects (their videos were missing) cannot be published; the website is not affected |
 
 ## 4. Match the live site (owner's decision, 2026-12-22)
 
@@ -82,5 +82,4 @@ Decided, nothing to do:
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| Z2 | Move project, model and blog content out of `content/wp/html/`, then delete those files | Claude 5 (session cms12-editors), in progress since 2026-12-22 | Started: values edited in the CMS are in `content/project-pages/` and `content/blog-posts/`, but `lib/data/projects.ts`, `models.ts` and `posts.ts` still read the HTML |
-| Z3 | Remove the leftover WordPress code and styles | Open (Claude) | Last, after Z2 |
+| Z3 | Remove the leftover WordPress code and styles | Claude 5 (session cms12-editors), in progress since 2026-12-22 | Last, after Z2 |

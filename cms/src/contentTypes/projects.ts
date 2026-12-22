@@ -1,5 +1,5 @@
-// Project pages: content/project-pages/<main|reno>/<slug>.json, one file per project (scripts/extract-project-pages.mjs
-// writes them from the stored pages, lib/data/projectEdits.ts puts them into the site).
+// Project pages: content/project-pages/<main|reno>/<slug>.json, one file per project (scripts/extract-copies.mjs
+// writes them from pages copied from live, lib/data/projects.ts draws them).
 import { same } from '../cityPages/convert';
 import { listItemFromEdit } from './cmsLists';
 import { isPhotoUrl, pathOf, searchFromFile, searchProblem, searchToFile, shorten, textsProblem } from './newEntry';

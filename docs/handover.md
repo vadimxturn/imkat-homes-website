@@ -22,8 +22,11 @@ On the board, call yourself a session (for example "session D"), not by the name
 - Next.js 15 (App Router) + React 19 + TypeScript 5.9 (strict, JavaScript still allowed). `trailingSlash: true`.
 - Six sites in one project: the main site at `/`, the Reno site at `/reno/`, and four local office sites `/sacramento/`,
   `/san-jose/`, `/bay-area/` and `/walnut-creek/`. The owner calls the office sites the **"multi-site"**.
-- Most pages are still **captured WordPress/Elementor HTML** (`content/wp/html/`, records in `content/wp/pages.json`
-  and `pages-reno.json`), drawn by `components/WpPage.tsx` after a chain of string fixes (`lib/render/polish.ts`).
+- Every page is drawn by components from data (`components/WpPage.tsx` picks the template; page records in
+  `content/wp/pages.json` and `pages-reno.json`). Projects, models and blog posts have no stored HTML any more: what an
+  editor changes is in `content/project-pages/`, `model-pages/` and `blog-posts/`, the rest in `content/page-copies/`
+  (`types/pageCopy.ts`). The HTML left in `content/wp/html/` (one-off pages, events, cities) is read by the office sites,
+  for page descriptions and by the extract scripts.
 - **The rebuild** (`docs/rebuild-plan.md`, read its "Templates" section and the task list) turns each repeated page type
   into a template built from typed data, one type at a time, **behind the same URLs, with the same design, SEO first**.
 

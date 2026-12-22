@@ -1,6 +1,6 @@
 import type { Post } from '@/types/post';
 import type { SiteSettings } from '@/types/site';
-import type { PostShared } from '@/lib/data/postFragments';
+import type { PostShared } from '@/types/pageCopy';
 
 /** What every post section gets besides its own settings */
 export interface PostContext {

@@ -1,15 +1,17 @@
 // The blog post values edited in the CMS (content/blog-posts/<site>/<slug>.json), and the posts made in the CMS: a file
-// there without a stored page. The posts themselves are read in lib/data/posts.ts; this puts the values into the cards of
-// a post on other pages, into the blog lists and into the page's search data. A post whose values are those of its stored
-// page changes nothing.
+// there without "file". The posts themselves are drawn from them in lib/data/posts.ts; this puts the values into the cards
+// of a post on other pages, into the blog lists and into the page's search data, where they are others than the ones
+// copied from live ("was" in content/page-copies/posts/).
 import fs from 'node:fs';
 import path from 'node:path';
-import { cardsIn, postChanges, readPost, writePostCard, writePostCards, type PostFields } from '@/lib/html/postFields.mjs';
+import { cardsIn, postChanges, writePostCard, writePostCards, type PostFields } from '@/lib/html/postFields.mjs';
+import { pageCopies } from '@/lib/data/pageCopies';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
+import type { PostCopy } from '@/types/pageCopy';
 
 export interface PostFile extends PostFields {
   path: PagePath;
-  /** The stored page the values belong to; none for a post made in the CMS */
+  /** The page the values were copied from, removed since; none for a post made in the CMS */
   file?: string;
   /** A post made in the CMS: its search title and description, whether search engines may show it, taken off the site */
   searchTitle?: string;
@@ -34,7 +36,14 @@ function load(site: SiteId): PostFile[] {
   });
 }
 
-interface Loaded { edits: Map<string, PostEdit>; added: Record<SiteId, PostFile[]>; dates: Map<string, number> }
+/** A post's values as they were copied from live, which its cards on other pages show */
+function wasOf(p: PagePath): PostCopy['was'] {
+  const copy = pageCopies('posts', p.startsWith('/reno/') ? 'reno' : 'main').get(p);
+  if (!copy) throw new Error(`${p}: no file in content/page-copies/posts/ (scripts/extract-copies.mjs)`);
+  return copy.was;
+}
+
+interface Loaded { copied: Record<SiteId, Map<string, PostFile>>; edits: Map<string, PostEdit>; added: Record<SiteId, PostFile[]>; dates: Map<string, number> }
 let loaded: Loaded | undefined;
 function all(): Loaded {
   if (loaded) return loaded;
@@ -42,20 +51,22 @@ function all(): Loaded {
   const edits = new Map<string, PostEdit>();
   for (const now of [...files.main, ...files.reno]) {
     if (!now.file) continue;
-    const was = readPost(fs.readFileSync(path.join(process.cwd(), now.file), 'utf8'));
-    if (!was) throw new Error(`${now.file}: not a blog post of the live layout (node scripts/extract-blog-posts.mjs)`);
+    const was = wasOf(now.path);
     // the badge of a featured post hides its category, so that one cannot be compared: it counts as edited where a card
     // shows another (writePostCard writes the same text again otherwise)
     const changed = [...postChanges(was, now), ...(was.category ? [] : ['category'])];
     if (changed.length) edits.set(now.path, { now, changed });
   }
   const added = (site: SiteId) => files[site].filter((p) => !p.file && !p.hidden);
-  loaded = { edits, added: { main: added('main'), reno: added('reno') }, dates: new Map([...files.main, ...files.reno].map((p) => [p.path, Date.parse(p.date)])) };
+  const copied = (site: SiteId) => new Map(files[site].filter((p) => p.file).map((p) => [p.path as string, p]));
+  loaded = { copied: { main: copied('main'), reno: copied('reno') }, edits, added: { main: added('main'), reno: added('reno') }, dates: new Map([...files.main, ...files.reno].map((p) => [p.path, Date.parse(p.date)])) };
   return loaded;
 }
 
 /** The changed values of a stored post, if any */
 export const postEdit = (p: string): PostEdit | undefined => all().edits.get(p);
+/** The posts copied from live, by address */
+export const copiedPosts = (site: SiteId): Map<string, PostFile> => all().copied[site];
 /** The posts made in the CMS */
 export const addedPosts = (site: SiteId): PostFile[] => all().added[site];
 
@@ -64,8 +75,7 @@ function cardValues(p: string): Parameters<typeof writePostCard>[1] | null {
   const e = postEdit(p);
   if (!e) return null;
   const pick = <T,>(k: string, v: T) => (e.changed.includes(k) ? v : undefined);
-  const was = e.changed.includes('photo') ? readPost(fs.readFileSync(path.join(process.cwd(), e.now.file!), 'utf8')) : null;
-  return { title: pick('title', e.now.title), category: pick('category', e.now.category), date: pick('date', e.now.date), photo: pick('photo', e.now.photo), sameFile: was?.photo.url === e.now.photo.url };
+  return { title: pick('title', e.now.title), category: pick('category', e.now.category), date: pick('date', e.now.date), photo: pick('photo', e.now.photo), sameFile: wasOf(e.now.path).photo.url === e.now.photo.url };
 }
 
 /** Post cards with the same values as the posts */
@@ -116,7 +126,7 @@ export function withBlogPosts(lists: Record<string, string>, site: SiteId): Reco
 export function withPostRecord(p: string, page: PageRecord): PageRecord {
   const e = postEdit(p);
   if (!e) return page;
-  const was = readPost(fs.readFileSync(path.join(process.cwd(), e.now.file!), 'utf8'))!;
+  const was = wasOf(e.now.path);
   let { ogImage, schema } = page;
   if (was.photo.url !== e.now.photo.url) {
     if (ogImage === was.photo.url) ogImage = e.now.photo.url;

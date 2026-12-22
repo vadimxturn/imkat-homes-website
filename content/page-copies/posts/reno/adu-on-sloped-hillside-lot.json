@@ -1,0 +1,32 @@
+{
+  "path": "/reno/adu-on-sloped-hillside-lot/",
+  "id": "reno/reno-adu-on-sloped-hillside-lot",
+  "rootClass": "elementor elementor-2068 elementor-location-single post-30137 post type-post status-publish format-standard has-post-thumbnail hentry category-planning-building",
+  "was": {
+    "title": "Building an ADU on a Sloped Lot: Engineering, Grading and Real Costs",
+    "category": "Planning & Building",
+    "date": "October 21, 2026",
+    "photo": {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212518/1-Building-an-ADU-on-a-Sloped-or-Hillside-Lot.webp",
+      "alt": "ADU-Sloped-Lot"
+    }
+  },
+  "badge": {
+    "kind": "category",
+    "label": "Planning & Building"
+  },
+  "image": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212518/1-Building-an-ADU-on-a-Sloped-or-Hillside-Lot.webp",
+    "alt": "ADU-Sloped-Lot",
+    "width": 1376,
+    "height": 768,
+    "srcSet": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212518/1-Building-an-ADU-on-a-Sloped-or-Hillside-Lot.webp 1376w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212518/1-Building-an-ADU-on-a-Sloped-or-Hillside-Lot-300x167.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212518/1-Building-an-ADU-on-a-Sloped-or-Hillside-Lot-1024x572.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/29212518/1-Building-an-ADU-on-a-Sloped-or-Hillside-Lot-768x429.webp 768w",
+    "sizes": "(max-width: 1376px) 100vw, 1376px",
+    "className": "attachment-full size-full wp-image-30138"
+  },
+  "related": [
+    "/reno/tiny-homes-vs-adus-vs-prefab-homes-whats-the-difference/",
+    "/reno/best-sacramento-neighborhoods-for-building-an-adu/",
+    "/reno/how-to-choose-the-right-adu-builder/"
+  ]
+}

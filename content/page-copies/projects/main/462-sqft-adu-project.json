@@ -1,0 +1,359 @@
+{
+  "path": "/project/462-sqft-adu-project/",
+  "id": "project-462-sqft-adu-project",
+  "rootClass": "elementor elementor-7233 elementor-location-single post-25503 project type-project status-publish has-post-thumbnail hentry project_type-sacramento",
+  "was": {
+    "title": "462 SQFT ADU",
+    "location": "Citrus Heights",
+    "area": "462",
+    "bedrooms": "1",
+    "bathrooms": "1"
+  },
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-scaled.webp",
+  "cover": {
+    "settings": "{\"columns\":2,\"aspect_ratio\":\"1:1\",\"columns_mobile\":4,\"columns_tablet\":4,\"gallery_layout\":\"grid\",\"gap\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_widescreen\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"gap_tablet\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_mobile\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"link_to\":\"file\",\"content_hover_animation\":\"fade-in\"}",
+    "photos": [
+      {
+        "id": 25505,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "title": "JPG to WEBP A7405355",
+        "alt": ""
+      },
+      {
+        "id": 25507,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "title": "JPG to WEBP A7405361",
+        "alt": ""
+      },
+      {
+        "id": 25509,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "title": "JPG to WEBP A7405366",
+        "alt": ""
+      },
+      {
+        "id": 25513,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-scaled.webp",
+        "width": 2560,
+        "height": 1440,
+        "title": "DJI_20260122122025_0095_D",
+        "alt": ""
+      }
+    ]
+  },
+  "slider": {
+    "slides": [
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-1024x576.webp",
+        "width": 1024,
+        "height": 576,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-2048x1152.webp 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "first": true,
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-1024x683.webp",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-2048x1366.webp 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-1024x683.webp",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-2048x1365.webp 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-1024x683.webp",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-2048x1365.webp 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-1024x576.webp",
+        "width": 1024,
+        "height": 576,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-2048x1152.webp 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      }
+    ],
+    "thumbs": [
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-scaled.webp",
+        "width": 2560,
+        "height": 1440,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-scaled.webp 2560w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074713/DJI_20260122121546_0079_D-2048x1152.webp 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-scaled.webp 2560w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-2048x1366.webp 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-scaled.webp 2560w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-2048x1365.webp 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-scaled.webp 2560w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-768x512.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-1536x1024.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-2048x1365.webp 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-scaled.webp",
+        "width": 2560,
+        "height": 1440,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-scaled.webp 2560w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-1536x864.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-2048x1152.webp 2048w",
+        "sizes": "(max-width: 2560px) 100vw, 2560px",
+        "decoding": "async"
+      }
+    ]
+  },
+  "gallery": {
+    "settings": "{\"columns\":3,\"aspect_ratio\":\"1:1\",\"columns_mobile\":2,\"gallery_layout\":\"grid\",\"columns_tablet\":2,\"gap\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_widescreen\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"gap_tablet\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_mobile\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"link_to\":\"file\",\"overlay_background\":\"yes\",\"content_hover_animation\":\"fade-in\"}",
+    "photos": [
+      {
+        "id": 25511,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074712/DJI_20260122121554_0080_D-scaled.webp",
+        "width": 1440,
+        "height": 2560,
+        "title": "DJI_20260122121554_0080_D",
+        "alt": ""
+      },
+      {
+        "id": 25514,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074705/DJI_20260122122046_0096_D-scaled.webp",
+        "width": 2560,
+        "height": 1440,
+        "title": "DJI_20260122122046_0096_D",
+        "alt": ""
+      },
+      {
+        "id": 25513,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074707/DJI_20260122122025_0095_D-scaled.webp",
+        "width": 2560,
+        "height": 1440,
+        "title": "DJI_20260122122025_0095_D",
+        "alt": ""
+      },
+      {
+        "id": 25516,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054841/A7405401-scaled.jpg",
+        "width": 2560,
+        "height": 1707,
+        "title": "A7405401",
+        "alt": ""
+      },
+      {
+        "id": 25517,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054814/A7405379-scaled.jpg",
+        "width": 2560,
+        "height": 1707,
+        "title": "A7405379",
+        "alt": ""
+      },
+      {
+        "id": 25518,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054744/A7405382-scaled.jpg",
+        "width": 2560,
+        "height": 1707,
+        "title": "A7405382",
+        "alt": ""
+      },
+      {
+        "id": 25519,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054715/A7405388-scaled.jpg",
+        "width": 2560,
+        "height": 1707,
+        "title": "A7405388",
+        "alt": ""
+      },
+      {
+        "id": 25505,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074719/JPG-to-WEBP-A7405355-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "title": "JPG to WEBP A7405355",
+        "alt": ""
+      },
+      {
+        "id": 25509,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074714/JPG-to-WEBP-A7405366-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "title": "JPG to WEBP A7405366",
+        "alt": ""
+      },
+      {
+        "id": 25507,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074717/JPG-to-WEBP-A7405361-scaled.webp",
+        "width": 2560,
+        "height": 1707,
+        "title": "JPG to WEBP A7405361",
+        "alt": ""
+      },
+      {
+        "id": 25515,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/01054913/A7405404-scaled.jpg",
+        "width": 2560,
+        "height": 1707,
+        "title": "A7405404",
+        "alt": ""
+      }
+    ]
+  },
+  "videoCoverId": 25513,
+  "planCard": {
+    "href": "https://imkatconstruction.com/models/model-a1/",
+    "name": "Model A1",
+    "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-300x200.webp",
+      "alt": "Model A1"
+    },
+    "area": "462 sq",
+    "bedrooms": "1 Bedroom",
+    "bathrooms": "1 Bathroom"
+  },
+  "related": [
+    {
+      "href": "https://imkatconstruction.com/project/attached-adu-2/",
+      "name": "Attached ADU",
+      "location": "Elk Grove",
+      "area": "600",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+        "width": 800,
+        "height": 600,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+        "width": 800,
+        "height": 600,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "width": 300,
+        "height": 225,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    },
+    {
+      "href": "https://imkatconstruction.com/project/736-sqft-adu/",
+      "name": "736 SQFT ADU",
+      "location": "Rocklin",
+      "area": "736",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+        "width": 1299,
+        "height": 866,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w",
+        "sizes": "(max-width: 1299px) 100vw, 1299px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+        "width": 1299,
+        "height": 866,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w",
+        "sizes": "(max-width: 1299px) 100vw, 1299px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "width": 300,
+        "height": 200,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    },
+    {
+      "href": "https://imkatconstruction.com/project/burnett-duplex-adu/",
+      "name": "Burnett Duplex ADU",
+      "location": "Sacramento",
+      "area": "1,150",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+        "width": 1000,
+        "height": 562,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+        "width": 1000,
+        "height": 562,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "width": 300,
+        "height": 169,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    }
+  ]
+}

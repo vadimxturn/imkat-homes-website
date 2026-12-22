@@ -1,99 +1,55 @@
 // Every blog post in one shape (types/post.ts):
-//   captured WordPress posts of the main site and of /reno/ (content/wp/pages*.json + content/wp/html/)
-//     with the values edited in the CMS (content/blog-posts/, lib/data/postEdits.ts) in place of the stored ones
-//   the posts made in the CMS (content/blog-posts/, files without a stored page)
+//   the posts copied from live, main site and /reno/: text and photo from content/blog-posts/ (edited in the CMS), photo
+//     sizes, related posts and classes from content/page-copies/posts/
+//   the posts made in the CMS (content/blog-posts/, files without "file")
 //   the new Reno articles written as data (content/extra/reno-posts.json + content/extra/reno-posts/<id>.html)
-// A captured post is read only when its layout is the shared post layout; any other stays a captured page.
 import fs from 'node:fs';
 import path from 'node:path';
-import mainPages from '@/content/wp/pages.json';
-import renoPages from '@/content/wp/pages-reno.json';
 import renoGuides from '@/content/extra/reno-posts.json';
 import { copies, PAGE } from '@/lib/images';
-import { addedPosts, postEdit, type PostFile } from '@/lib/data/postEdits';
-import { articleOf, navOf } from '@/lib/html/postFields.mjs';
+import { addedPosts, copiedPosts, type PostFile } from '@/lib/data/postEdits';
+import { articleOf, navOf, partsOf } from '@/lib/html/postFields.mjs';
 import { postPageTemplate } from '@/lib/templates/postPage';
-import { attr, byDataId, byOpening, inner, plain } from '@/lib/html/elements';
+import { pageCopies } from '@/lib/data/pageCopies';
 import { list, pagePath, record, text } from '@/lib/data/validate';
 import { nevadaText } from '@/lib/text/nevada';
-import type { PageRecord, PagePath, SiteId } from '@/types/content';
+import type { PagePath, SiteId } from '@/types/content';
+import type { PostCopy } from '@/types/pageCopy';
 import type { Post, PostImage } from '@/types/post';
 
-// Elementor ids of the parts of the shared post layout (WordPress template 2068)
-const PART = { badge: '04d5c97', date: '0fd5869', title: 'e3557eb', image: 'c95e554', article: '38afeb2', related: 'b7c9339' } as const;
 // The captured Reno post the new Reno articles take their page record (header, styles) from
 export const RENO_GUIDE_FRAME = '/reno/adu-construction-contract-checklist/';
 // New articles have one photo size
 const GUIDE_PHOTO = { width: 1376, height: 768, className: 'attachment-full size-full' };
 
 const read = (...parts: string[]) => fs.readFileSync(path.join(process.cwd(), 'content', ...parts), 'utf8');
-const isPost = (page: PageRecord) => /\bsingle-post\b/.test(page.bodyClass);
 
-function imageFrom(tag: string): PostImage | undefined {
-  const src = attr(tag, 'src');
-  const width = Number(attr(tag, 'width'));
-  const height = Number(attr(tag, 'height'));
-  if (!src || !width || !height) return undefined;
-  return { src, alt: plain(attr(tag, 'alt') ?? ''), width, height, srcSet: attr(tag, 'srcset'), sizes: attr(tag, 'sizes'), className: attr(tag, 'class') ?? '' };
-}
-
-/** A captured post, or undefined when its HTML is not the shared post layout */
-function fromCaptured(p: PagePath, page: PageRecord, site: SiteId): (Post & { sourceId: string }) | undefined {
-  const html = read('wp', 'html', `${page.id}.html`);
-  const rootClass = attr(html.match(/^\s*<div\b[^>]*>/)?.[0] ?? '', 'class');
-  const badge = byDataId(html, PART.badge)?.match(/<span class="post-badge (category|featured)">([^<]*)<\/span>/);
-  const dateLabel = byDataId(html, PART.date)?.match(/<time>([^<]+)<\/time>/)?.[1];
-  const title = byDataId(html, PART.title)?.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1];
-  const imageTag = byDataId(html, PART.image)?.match(/<img\b[^>]*>/)?.[0];
-  const article = byDataId(html, PART.article);
-  const shortcode = article && byOpening(article, /<div class="elementor-shortcode">/);
-  const wrapper = shortcode && byOpening(shortcode, /<div class="adu-blog-content-wrapper">/);
-  // the wrapper comes first; anything after it (the cost calculator on one post) is kept as it is
-  const [before, after] = shortcode && wrapper ? inner(shortcode).split(wrapper) : [];
-  if (before?.trim() || after === undefined) return undefined;
-  const nav = article && byOpening(article, /<div class="adu-blog-nav">/);
-  const content = article && byOpening(article, /<div class="adu-blog-content">/);
-  const related = byDataId(html, PART.related);
-  const image = imageTag && imageFrom(imageTag);
-  if (!rootClass || !badge || !dateLabel || !title || !image || !nav || !content || !related) return undefined;
+/** A post copied from live: its values as they are now, and the rest as it was copied. `e` is missing for a post drawn
+ *  from content/live-pages/, whose cards on other posts still need it */
+function fromFiles(copy: PostCopy, e: PostFile | undefined, site: SiteId): Post & { sourceId: string } {
   const t = site === 'reno' ? nevadaText : (s: string) => s;
+  const { was, badge, image } = copy;
+  const category = t(e ? e.category : copy.only!.category);
+  const photo = e?.photo ?? was.photo;
+  const nav = e ? navOf(e.parts) : copy.only!.nav;
+  const { bodyHtml } = copy;
+  const asCopied = bodyHtml !== undefined && (!e || JSON.stringify(partsOf(bodyHtml, nav)) === JSON.stringify(e.parts));
   return {
-    sourceId: page.id,
-    path: p,
+    sourceId: copy.id,
+    path: copy.path,
     site,
     layout: site,
-    rootClass,
-    badge: { kind: badge[1] as 'category' | 'featured', label: t(plain(badge[2]!)) },
-    category: badge[1] === 'category' ? t(plain(badge[2]!)) : '',
-    dateLabel: plain(dateLabel),
-    title: t(plain(title)),
-    image: { ...image, alt: t(image.alt) },
-    nav: [...nav.matchAll(/<a href="#([^"]+)">([\s\S]*?)<\/a>/g)].map((m) => ({ anchor: m[1]!, label: t(plain(m[2]!)) })),
-    bodyHtml: inner(content).trim(),
-    afterArticleHtml: after.trim() || undefined,
-    related: [...related.matchAll(/<article>\s*<a href="([^"]+)"/g)].map((m) => m[1] as PagePath),
+    rootClass: copy.rootClass,
+    badge: badge.kind === 'category' ? { ...badge, label: category } : { ...badge, label: t(badge.label) },
+    category,
+    dateLabel: e?.date ?? was.date,
+    title: t(e?.title ?? was.title),
+    image: photo.url === image.src ? { ...image, alt: t(photo.alt) } : photoOf(photo, t),
+    nav: nav.map((n) => ({ ...n, label: t(n.label) })),
+    bodyHtml: asCopied ? bodyHtml : articleOf(e!.parts),
+    afterArticleHtml: copy.afterArticleHtml,
+    related: copy.related,
   };
-}
-
-/** A stored post with the values changed in the CMS */
-function edited<P extends Post>(post: P): P {
-  const e = postEdit(post.path);
-  if (!e) return post;
-  const { now, changed } = e;
-  const t = post.site === 'reno' ? nevadaText : (s: string) => s;
-  const out = { ...post };
-  if (changed.includes('title')) out.title = t(now.title);
-  if (changed.includes('date')) out.dateLabel = now.date;
-  if (changed.includes('category')) {
-    out.category = t(now.category);
-    if (out.badge.kind === 'category') out.badge = { ...out.badge, label: out.category };
-  }
-  if (changed.includes('photo')) out.image = now.photo.url === post.image.src ? { ...post.image, alt: t(now.photo.alt) } : photoOf(now.photo, t);
-  if (changed.includes('parts')) {
-    out.nav = navOf(now.parts).map((n) => ({ ...n, label: t(n.label) }));
-    out.bodyHtml = articleOf(now.parts);
-  }
-  return out;
 }
 
 const photoOf = (p: PostFile['photo'], t: (s: string) => string): PostImage => ({
@@ -158,39 +114,18 @@ function fromGuide(value: unknown, i: number, frameClass: string): Post & { sour
   };
 }
 
-// A featured post's badge hides its category; WordPress named it in the root classes ("category-guide"), and the
-// posts that show that category give its label
-function fillCategories(found: Map<PagePath, Post>): void {
-  const label = new Map<string, string>();
-  const slugs = (post: Post) => [...post.rootClass.matchAll(/\bcategory-([a-z0-9-]+)/g)].map((m) => m[1]!).filter((s) => s !== 'featured');
-  for (const post of found.values()) {
-    const [slug] = slugs(post);
-    if (post.badge.kind === 'category' && slug) label.set(slug, post.category);
-  }
-  for (const post of found.values()) {
-    if (post.category) continue;
-    const named = slugs(post).map((s) => label.get(s)).find(Boolean);
-    if (!named) throw new Error(`lib/data/posts.ts: no category label for ${post.path} (${post.rootClass})`);
-    post.category = named;
-  }
-}
-
 let cache: Map<PagePath, Post & { sourceId: string }> | undefined;
 function posts() {
   if (cache) return cache;
   cache = new Map();
-  const captured: [Record<string, PageRecord>, SiteId][] = [
-    [mainPages as Record<string, PageRecord>, 'main'],
-    [renoPages as Record<string, PageRecord>, 'reno'],
-  ];
-  for (const [pages, site] of captured) {
-    for (const [p, page] of Object.entries(pages)) {
-      if (!isPost(page)) continue;
-      const post = fromCaptured(pagePath(p, `content/wp/pages ${p}`), page, site);
-      if (post) cache.set(post.path, edited(post));
+  for (const site of ['main', 'reno'] as const) {
+    const files = copiedPosts(site);
+    for (const copy of pageCopies('posts', site).values()) {
+      const e = files.get(copy.path);
+      if (!e && !copy.only) throw new Error(`content/page-copies/posts/${site}/: ${copy.path} has no file in content/blog-posts/`);
+      cache.set(copy.path, fromFiles(copy, e, site));
     }
   }
-  fillCategories(cache);
   const frame = cache.get(RENO_GUIDE_FRAME);
   if (!frame) throw new Error(`lib/data/posts.ts: the frame of the new Reno articles, ${RENO_GUIDE_FRAME}, is not a readable post`);
   for (const site of ['main', 'reno'] as const) {

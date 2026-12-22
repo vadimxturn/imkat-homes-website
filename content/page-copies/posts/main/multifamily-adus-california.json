@@ -1,0 +1,32 @@
+{
+  "path": "/multifamily-adus-california/",
+  "id": "multifamily-adus-california",
+  "rootClass": "elementor elementor-2068 elementor-location-single post-30065 post type-post status-publish format-standard has-post-thumbnail hentry category-rental-investment",
+  "was": {
+    "title": "Multifamily ADUs in California: How Many You Can Add and How",
+    "category": "Rental & Investment",
+    "date": "September 28, 2026",
+    "photo": {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214332/1-Multifamily-ADUs-Adding-Units-to-Duplexes-and-Apartment-Buildings.webp",
+      "alt": "Multifamily-ADUs-California"
+    }
+  },
+  "badge": {
+    "kind": "category",
+    "label": "Rental & Investment"
+  },
+  "image": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214332/1-Multifamily-ADUs-Adding-Units-to-Duplexes-and-Apartment-Buildings.webp",
+    "alt": "Multifamily-ADUs-California",
+    "width": 1376,
+    "height": 768,
+    "srcSet": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214332/1-Multifamily-ADUs-Adding-Units-to-Duplexes-and-Apartment-Buildings.webp 1376w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214332/1-Multifamily-ADUs-Adding-Units-to-Duplexes-and-Apartment-Buildings-300x167.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214332/1-Multifamily-ADUs-Adding-Units-to-Duplexes-and-Apartment-Buildings-1024x572.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/28214332/1-Multifamily-ADUs-Adding-Units-to-Duplexes-and-Apartment-Buildings-768x429.webp 768w",
+    "sizes": "(max-width: 1376px) 100vw, 1376px",
+    "className": "attachment-full size-full wp-image-30066"
+  },
+  "related": [
+    "/city-of-sacramento-vs-sacramento-county-adu-rules/",
+    "/owner-builder-adu-california/",
+    "/adu-soundproofing-fire-separation/"
+  ]
+}

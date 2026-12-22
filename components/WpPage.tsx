@@ -26,7 +26,7 @@ import { landingHeroSource } from '@/lib/data/landingFragments';
 import { getSite } from '@/lib/data/sites';
 import { getCityPage } from '@/lib/data/cityPages';
 import { isClientDesign } from '@/lib/clientDesign';
-import { getModel } from '@/lib/data/models';
+import { getModel, modelHeroSource } from '@/lib/data/models';
 import { phoneDashed, phonePatterns } from '@/lib/text/phone';
 import type { PageTemplateRef } from '@/types/content';
 
@@ -91,9 +91,10 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const html = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
   const globalCss = page.globalCss || '/wp/css/global.css';
   // most templates' hero is a real <img> that the browser finds by itself. The hero of a live city or model page is a
-  // background in its post styles: found in its copy from live, the source of its data
-  const liveCopy = (template?.type === 'city' && !isClientDesign(template.path) && getCityPage(template.path)) || (template?.type === 'model' && getModel(template.path)?.live) || template?.type === 'live';
-  const heroSource = liveCopy
+  // background in its post styles
+  const liveCopy = (template?.type === 'city' && !isClientDesign(template.path) && getCityPage(template.path)) || template?.type === 'live';
+  const model = template?.type === 'model' ? getModel(template.path) : undefined;
+  const heroSource = model?.live ? modelHeroSource(model) : liveCopy
     ? polishHtml(pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno })
     : template ? HERO_SOURCE[template.type]?.(template.path) : html;
   const [heroPhone, heroDesktop] = heroSource ? heroPhotos([globalCss, ...page.css, '/wp/css/custom.css', '/wp/css/site-extra.css'], heroSource, page.bodyClass) : [];

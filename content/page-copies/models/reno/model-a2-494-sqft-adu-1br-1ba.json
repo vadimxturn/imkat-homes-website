@@ -1,0 +1,87 @@
+{
+  "path": "/reno/models/model-a2-494-sqft-adu-1br-1ba/",
+  "id": "reno/reno-models-model-a2-494-sqft-adu-1br-1ba",
+  "rootClass": "elementor elementor-2347 elementor-location-single post-55 models type-models status-publish has-post-thumbnail hentry model_category-1-bedroom-adu-model",
+  "was": {
+    "name": "Model A2",
+    "area": "494 sq",
+    "bedrooms": "1 Bedroom",
+    "bathrooms": "1 Bathroom",
+    "closets": "1 Closet",
+    "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044728/Luxury-ADU-Visualization-Mar-10-2026-1.webp"
+  },
+  "category": {
+    "label": "1 Bedroom ADU Model",
+    "href": "/reno/model_category/1-bedroom-adu-model/"
+  },
+  "floorPlan": {
+    "photo": {
+      "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05061212/A2-Classic-bg-remove.webp",
+      "width": 982,
+      "height": 1080,
+      "alt": "",
+      "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05061212/A2-Classic-bg-remove.webp 982w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05061212/A2-Classic-bg-remove-273x300.webp 273w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05061212/A2-Classic-bg-remove-931x1024.webp 931w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/05061212/A2-Classic-bg-remove-768x845.webp 768w",
+      "sizes": "(max-width: 982px) 100vw, 982px"
+    },
+    "mediaId": 27978
+  },
+  "related": [
+    {
+      "href": "/reno/models/model-a1/",
+      "name": "Model A1",
+      "area": "462 sq",
+      "bedrooms": "1 Bedroom",
+      "bathrooms": "1 Bathroom",
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "model A1",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026-768x512.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2025/12/02044449/Luxury-ADU-Visualization-Mar-10-2026.webp"
+      }
+    },
+    {
+      "href": "/reno/models/model-a3/",
+      "name": "Model A3",
+      "area": "600 sq",
+      "bedrooms": "1 Bedroom",
+      "bathrooms": "1 Bathroom",
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13071816/MODEL-A3-768x512.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074617/MODEL-A3-1-1.webp"
+      }
+    },
+    {
+      "href": "/reno/models/model-a4/",
+      "name": "Model A4",
+      "area": "730 sq",
+      "bedrooms": "1 Bedroom",
+      "bathrooms": "1 Bathroom",
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13072852/MODEL-A4.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13072852/MODEL-A4.webp 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13072852/MODEL-A4-300x200.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13072852/MODEL-A4-1024x683.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/05/13072852/MODEL-A4-768x512.webp 768w",
+        "sizes": "(max-width: 1536px) 100vw, 1536px",
+        "decoding": "async"
+      },
+      "hover": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074616/MODEL-A4-1.webp"
+      }
+    }
+  ]
+}

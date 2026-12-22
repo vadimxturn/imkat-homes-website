@@ -1,6 +1,6 @@
 // Blog posts. Three kinds, one form (collections/Posts.ts):
-//   wordpress  a post copied from the live site: content/blog-posts/<main|reno>/<slug>.json (scripts/extract-blog-posts.mjs
-//              writes them, lib/data/postEdits.ts puts them into the site); its search title, description and share photo
+//   wordpress  a post copied from the live site: content/blog-posts/<main|reno>/<slug>.json (scripts/extract-copies.mjs
+//              writes them, lib/data/posts.ts draws them); its search title, description and share photo
 //              are in content/wp/pages*.json, as for every copied page (SEO Pages edits the same record)
 //   new        a post made in the CMS: the same file without "file", with its own search texts
 //   guide      the 20 Reno guide articles: content/extra/reno-posts.json + content/extra/reno-posts/<id>.html

@@ -1,0 +1,32 @@
+{
+  "path": "/tiny-homes-vs-adus-vs-prefab-adus/",
+  "id": "tiny-homes-vs-adus-vs-prefab-adus",
+  "rootClass": "elementor elementor-2068 elementor-location-single post-24744 post type-post status-publish format-standard has-post-thumbnail hentry category-design-floor-plans",
+  "was": {
+    "title": "Tiny Homes vs. ADUs vs. Prefab ADUs",
+    "category": "Design & Floor Plans",
+    "date": "February 23, 2026",
+    "photo": {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074740/image-26.webp",
+      "alt": ""
+    }
+  },
+  "badge": {
+    "kind": "category",
+    "label": "Design & Floor Plans"
+  },
+  "image": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074740/image-26.webp",
+    "alt": "",
+    "width": 1024,
+    "height": 574,
+    "srcSet": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074740/image-26.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074740/image-26-300x168.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074740/image-26-768x431.webp 768w",
+    "sizes": "(max-width: 1024px) 100vw, 1024px",
+    "className": "attachment-full size-full wp-image-25428"
+  },
+  "related": [
+    "/city-of-sacramento-vs-sacramento-county-adu-rules/",
+    "/owner-builder-adu-california/",
+    "/adu-soundproofing-fire-separation/"
+  ]
+}

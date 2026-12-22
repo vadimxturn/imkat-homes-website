@@ -158,15 +158,17 @@ Set the local address back after an import.
 
 - **Projects are live.** Publish writes `content/project-pages/<main|reno>/<slug>.json` (110 pages: title, location, area,
   bedrooms, bathrooms, year, style, both texts, video and its cover, 3D tour link, top photos, gallery). The site
-  (`lib/data/projectEdits.ts`, `lib/html/projectFields.mjs`) puts a value into the stored page only where it differs, and
-  into the project's cards on every page. An unedited page is unchanged.
+  draws the page from this file (`lib/data/projects.ts`) and `content/page-copies/projects/` (photo sizes, related cards),
+  and changes the project's cards on other pages where a value is not the copied one (`lib/data/projectEdits.ts`).
 - The first top photo is the main one: large on computers, first in the phone slider, and on the cards. The number of top
   photos is fixed; the gallery can grow and shrink, and "VIEW ALL n PHOTOS" follows.
 - The main and the Reno page of one project are two entries: edit both. Not followed: a project's name in running text,
   and the search title and description (SEO Pages).
 - A new project is made with **Create new** (CMS11, below). Only to copy one from live again: `tools/recapture.py`, then
-  `node scripts/extract-project-pages.mjs` (with `--check`, and `--reset <path>` where the live text is the one to keep)
+  `node scripts/extract-copies.mjs` (`--check` first; `--reset <path>` where the live text is the one to keep)
   and `npm run import:all -- projects`.
+- The videos of 37 Reno projects were missing in the CMS (the form showed them empty); they are in the files since Z2. Run
+  `npm run import:all -- projects` on the online database, or publishing one of these 37 is refused.
 - `content/cms/import-projects-*.json` is no longer in the CMS; `tools/feature_projects.py` still reads it for card order.
 - **After the deploy of this change run `npm run import:all -- projects` once on the online database.** Until then the
   online entries hold the old data, and publishing one is refused.
@@ -356,8 +358,9 @@ posts and makes new ones. One form for every post: title, photo, article, catego
   ones, and a change in one place shows in the other.
 - **The article** is a list of parts, each with a heading (it is also in "In this article"). Parts can be added, moved and
   removed. Only text, bold, links, lists and small headings; code and a Nevada licence on Reno are refused.
-- **An edited copied post** changes its page and its cards on every page and in the blog lists. The website compares the
-  file with the stored page (`lib/data/postEdits.ts`, `lib/html/postFields.mjs`): no difference, no change.
+- **An edited copied post** changes its page and its cards on every page and in the blog lists. The website draws
+  the page from this file and `content/page-copies/posts/` (`lib/data/posts.ts`); cards change where a value is not the
+  copied one (`lib/data/postEdits.ts`).
 - **A new post** ("Create new"): the super admin for both blogs, a franchise admin who has Reno for Reno only. The address
   comes from the title and is fixed after the first Publish. Refused: an address the website uses or redirects. The page
   has the design of the others; the post is in the blog list, its category, the newest posts, the sitemap.
@@ -367,8 +370,8 @@ posts and makes new ones. One form for every post: title, photo, article, catego
 - Not followed: other posts' "More articles" keep their own three posts, so a new post is not added there. The headline in
   a copied post's search data (JSON-LD) stays as copied when its Google title changes.
 - `/reno/what-is-a-casita/` has a layout of its own: it is under Website pages, not here.
-- After copying a post from live again: `node scripts/extract-blog-posts.mjs --check` lists the posts whose file differs
-  from the copy, `--reset <path>` takes the live text. `tools/blog_categories.py` keeps a category changed in the CMS.
+- After copying a post from live again: `node scripts/extract-copies.mjs --check` lists what differs from live,
+  `--reset <path>` takes the live text. `tools/blog_categories.py` keeps a category changed in the CMS.
 - Check: `npm run roundtrip:all` writes every post back unchanged, and a new post for both blogs.
 
 Not tested: a post with an uploaded photo (CMS13; photo addresses work).
@@ -392,10 +395,9 @@ what it refuses; `src/collections/publishValues.ts` publishes them all; the fiel
 
 - **Nothing can be added or deleted**, only changed. Lists the page has fixed places for (areas, questions, groups of
   finishes) keep their number; styles, finishes, photos and reviews (at least 10) can be added and removed.
-- **Models.** The website compares the file with the stored page (`lib/data/modelEdits.ts`, `lib/html/modelFields.mjs`): no
-  difference, no change. An edit also changes the plan's cards on other pages. Prices follow the size (cost calculator).
+- **Models.** The website draws the page from this file and `content/page-copies/models/` (`lib/data/models.ts`). An edit also changes the plan's cards on other pages. Prices follow the size (cost calculator).
   The size filter of the plan list keeps the old groups. This screen replaces the old one with the style rules: the three
-  rules are now part of the values, so `scripts/extract-model-pages.mjs --check` lists `/reno/models/l-1-model/`, `model-a1`
+  rules are now part of the values, so after copying these again `scripts/extract-copies.mjs --check` lists `/reno/models/l-1-model/`, `model-a1`
   and `model-b2` as edited. After copying a page from live again, `--reset <path>` takes the live values.
 - **Packages.** What a visitor sees comes from `content/extra/packages.json` (the client's design); the search title,
   description and share picture from `content/package-pages.json`. Publish writes both. The `finishes` in the second file

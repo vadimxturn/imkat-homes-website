@@ -1,0 +1,379 @@
+{
+  "path": "/project/943-sqft-spanish-adu/",
+  "id": "project-943-sqft-spanish-adu",
+  "rootClass": "elementor elementor-7233 elementor-location-single post-29914 project type-project status-publish has-post-thumbnail hentry project_type-sacramento",
+  "was": {
+    "title": "943 SQFT Spanish ADU",
+    "location": "Elk Grove",
+    "area": "943",
+    "bedrooms": "2",
+    "bathrooms": "2"
+  },
+  "heroPhoto": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg",
+  "cover": {
+    "settings": "{\"columns\":2,\"aspect_ratio\":\"1:1\",\"columns_mobile\":4,\"columns_tablet\":4,\"gallery_layout\":\"grid\",\"gap\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_widescreen\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"gap_tablet\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_mobile\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"link_to\":\"file\",\"content_hover_animation\":\"fade-in\"}",
+    "photos": [
+      {
+        "id": 29925,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5.jpg",
+        "width": 1200,
+        "height": 674,
+        "title": "penion-ct-adu_5",
+        "alt": ""
+      },
+      {
+        "id": 29929,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_10",
+        "alt": ""
+      },
+      {
+        "id": 29937,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_24",
+        "alt": ""
+      },
+      {
+        "id": 29931,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_17",
+        "alt": ""
+      }
+    ]
+  },
+  "slider": {
+    "slides": [
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg",
+        "width": 1024,
+        "height": 534,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "first": true,
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5-1024x575.jpg",
+        "width": 1024,
+        "height": 575,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5-768x431.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5.jpg 1200w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10.jpg 1200w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24.jpg 1200w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2.jpg 1200w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px",
+        "decoding": "async"
+      }
+    ],
+    "thumbs": [
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg",
+        "width": 1920,
+        "height": 1002,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3.jpg 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-300x157.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1024x534.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-768x401.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045529/penion-ct-adu_3-1536x802.jpg 1536w",
+        "sizes": "(max-width: 1920px) 100vw, 1920px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5.jpg",
+        "width": 1200,
+        "height": 674,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5.jpg 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5-1024x575.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050751/penion-ct-adu_5-768x431.jpg 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10.jpg 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10-768x512.jpg 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24.jpg 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24-768x512.jpg 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "decoding": "async"
+      },
+      {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2.jpg 1200w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050827/penion-ct-adu_17-2-768x512.jpg 768w",
+        "sizes": "(max-width: 1200px) 100vw, 1200px",
+        "decoding": "async"
+      }
+    ]
+  },
+  "gallery": {
+    "settings": "{\"columns\":3,\"aspect_ratio\":\"1:1\",\"columns_mobile\":2,\"gallery_layout\":\"grid\",\"columns_tablet\":2,\"gap\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_widescreen\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"gap_tablet\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"gap_mobile\":{\"unit\":\"px\",\"size\":10,\"sizes\":[]},\"link_to\":\"file\",\"overlay_background\":\"yes\",\"content_hover_animation\":\"fade-in\"}",
+    "photos": [
+      {
+        "id": 29926,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050758/penion-ct-adu_6-1.jpg",
+        "width": 1920,
+        "height": 1079,
+        "title": "penion-ct-adu_6",
+        "alt": ""
+      },
+      {
+        "id": 29923,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050734/penion-ct-adu_1-1.jpg",
+        "width": 1920,
+        "height": 1079,
+        "title": "penion-ct-adu_1",
+        "alt": ""
+      },
+      {
+        "id": 29928,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050812/penion-ct-adu_9.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_9",
+        "alt": ""
+      },
+      {
+        "id": 29929,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050817/penion-ct-adu_10.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_10",
+        "alt": ""
+      },
+      {
+        "id": 29919,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045316/penion-ct-adu_20.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "penion-ct-adu_20",
+        "alt": ""
+      },
+      {
+        "id": 29918,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045304/penion-ct-adu_18.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "penion-ct-adu_18",
+        "alt": ""
+      },
+      {
+        "id": 29917,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03045251/penion-ct-adu_17.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "penion-ct-adu_17",
+        "alt": ""
+      },
+      {
+        "id": 29938,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050921/penion-ct-adu_26.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_26",
+        "alt": ""
+      },
+      {
+        "id": 29937,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050916/penion-ct-adu_24.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_24",
+        "alt": ""
+      },
+      {
+        "id": 29936,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050911/penion-ct-adu_22.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_22",
+        "alt": ""
+      },
+      {
+        "id": 29935,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050906/penion-ct-adu_21.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_21",
+        "alt": ""
+      },
+      {
+        "id": 29934,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050858/penion-ct-adu_20-1.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "penion-ct-adu_20",
+        "alt": ""
+      },
+      {
+        "id": 29933,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050846/penion-ct-adu_19.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_19",
+        "alt": ""
+      },
+      {
+        "id": 29932,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050838/penion-ct-adu_18-2.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "penion-ct-adu_18",
+        "alt": ""
+      },
+      {
+        "id": 29930,
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/09/03050822/penion-ct-adu_13.jpg",
+        "width": 1200,
+        "height": 800,
+        "title": "penion-ct-adu_13",
+        "alt": ""
+      }
+    ]
+  },
+  "related": [
+    {
+      "href": "https://imkatconstruction.com/project/attached-adu-2/",
+      "name": "Attached ADU",
+      "location": "Elk Grove",
+      "area": "600",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+        "width": 800,
+        "height": 600,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png",
+        "width": 800,
+        "height": 600,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w",
+        "sizes": "(max-width: 800px) 100vw, 800px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png",
+        "width": 300,
+        "height": 225,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-300x225.png 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2-768x576.png 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09092659/Deepdale-Drone-2.png 800w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    },
+    {
+      "href": "https://imkatconstruction.com/project/736-sqft-adu/",
+      "name": "736 SQFT ADU",
+      "location": "Rocklin",
+      "area": "736",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+        "width": 1299,
+        "height": 866,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w",
+        "sizes": "(max-width: 1299px) 100vw, 1299px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+        "width": 1299,
+        "height": 866,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w",
+        "sizes": "(max-width: 1299px) 100vw, 1299px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg",
+        "width": 300,
+        "height": 200,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-300x200.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-1024x683.jpg 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093-768x512.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg 1299w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    },
+    {
+      "href": "https://imkatconstruction.com/project/burnett-duplex-adu/",
+      "name": "Burnett Duplex ADU",
+      "location": "Sacramento",
+      "area": "1,150",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "photo": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+        "width": 1000,
+        "height": 562,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "decoding": "async"
+      },
+      "hoverPhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg",
+        "width": 1000,
+        "height": 562,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w",
+        "sizes": "(max-width: 1000px) 100vw, 1000px",
+        "decoding": "async"
+      },
+      "phonePhoto": {
+        "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg",
+        "width": 300,
+        "height": 169,
+        "alt": "",
+        "srcset": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-300x169.jpg 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo-768x432.jpg 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09064831/dji_fly_20261109_163320_0002_1794428308074_photo.jpg 1000w",
+        "sizes": "(max-width: 300px) 100vw, 300px",
+        "decoding": "async"
+      }
+    }
+  ]
+}

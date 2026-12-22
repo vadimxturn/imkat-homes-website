@@ -1,48 +1,58 @@
-// The project values edited in the CMS (content/project-pages/<site>/<slug>.json), put into the stored project pages and
-// into the project's cards on every other page. A page whose values are those of its stored copy is not changed at all.
+// The values of the finished projects (content/project-pages/<site>/<slug>.json, edited in the CMS), and the project's
+// cards on other pages: a card copied from live is written again where the project has another value by now.
 import fs from 'node:fs';
 import path from 'node:path';
-import { isNew } from '@/lib/data/newEntries';
-import { projectChanges, readProject, writeProject, writeProjectCards, type ProjectFields } from '@/lib/html/projectFields.mjs';
+import { isNew, newProjects } from '@/lib/data/newEntries';
+import { pageCopies } from '@/lib/data/pageCopies';
+import { projectChanges, writeProjectCards, type CardFields, type ProjectFields } from '@/lib/html/projectFields.mjs';
+import type { SiteId } from '@/types/content';
 
-interface ProjectFile extends ProjectFields {
+export interface ProjectFile extends ProjectFields {
   path: string;
-  /** The stored page the values belong to */
-  file: string;
 }
 const DIR = path.join(process.cwd(), 'content', 'project-pages');
 
-function load(): ProjectFile[] {
-  return ['main', 'reno'].flatMap((site) =>
-    fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).flatMap((f) => {
+const files = new Map<SiteId, ProjectFile[]>();
+/** The projects copied from live; those made in the CMS are in lib/data/newEntries.ts */
+export function projectFiles(site: SiteId): ProjectFile[] {
+  let found = files.get(site);
+  if (!found) {
+    found = fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).flatMap((f) => {
       const e = JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')) as ProjectFile;
-      if (isNew(e)) return []; // made in the CMS: no stored page (lib/data/newEntries.ts)
-      const photos = [e.topPhotos, e.gallery];
-      if (!e.path || !e.file || !e.title || !photos.every((l) => Array.isArray(l) && l.length && l.every((p) => p.url)))
-        throw new Error(`content/project-pages/${site}/${f}: path, file, title and photos with an address are needed`);
+      if (isNew(e)) return [];
+      if (!e.path || !e.title || ![e.topPhotos, e.gallery].every((l) => Array.isArray(l) && l.length && l.every((p) => p.url)))
+        throw new Error(`content/project-pages/${site}/${f}: path, title and photos with an address are needed`);
       return e;
-    }),
-  );
+    });
+    files.set(site, found);
+  }
+  return found;
 }
 
-let edits: Map<string, { file: string; was: ProjectFields; now: ProjectFile }> | undefined;
-/** The projects whose values are not those of their stored page, by address */
+/** The values of the project at this address, copied from live or made in the CMS */
+export function projectValues(p: string): ProjectFields {
+  const found = projectFiles(p.startsWith('/reno/') ? 'reno' : 'main').find((e) => e.path === p) ?? newProjects().get(p);
+  if (!found) throw new Error(`${p}: no file in content/project-pages/`);
+  return found;
+}
+
+const cardFields = (e: CardFields): CardFields => ({ title: e.title, location: e.location, area: e.area, bedrooms: e.bedrooms, bathrooms: e.bathrooms, topPhotos: e.topPhotos.slice(0, 1) });
+
+let edits: Map<string, { was: CardFields; now: CardFields }> | undefined;
+/** The projects whose cards have another value than the copied ones, by address */
 function edited() {
   if (edits) return edits;
   edits = new Map();
-  for (const now of load()) {
-    const was = readProject(fs.readFileSync(path.join(process.cwd(), now.file), 'utf8'));
-    if (!was) throw new Error(`${now.file}: not a project page of the live layout (node scripts/extract-project-pages.mjs)`);
-    if (projectChanges(was, now).length) edits.set(now.path, { file: now.file, was, now });
-  }
+  for (const site of ['main', 'reno'] as const)
+    for (const e of projectFiles(site)) {
+      const copy = pageCopies('projects', site).get(e.path);
+      if (!copy) throw new Error(`${e.path}: no file in content/page-copies/projects/${site}/ (scripts/extract-copies.mjs)`);
+      const { slides, thumbs } = copy.slider;
+      const was = { ...copy.was, topPhotos: [{ url: thumbs[0]!.src, alt: slides[0]!.alt }] };
+      const now = cardFields(e);
+      if (projectChanges(was, now).length) edits.set(e.path, { was, now });
+    }
   return edits;
-}
-
-/** A stored page (its file under content/) with its project's values */
-export function withProjectEdits(file: string, html: string): string {
-  if (!/\/(?:reno-)?project-/.test(file)) return html;
-  const e = [...edited().values()].find((x) => x.file === `content/${file}`);
-  return e ? writeProject(html, e.now) : html;
 }
 
 /** Project cards with the same values as the project pages */

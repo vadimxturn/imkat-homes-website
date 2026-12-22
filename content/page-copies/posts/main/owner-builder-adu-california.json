@@ -1,0 +1,32 @@
+{
+  "path": "/owner-builder-adu-california/",
+  "id": "owner-builder-adu-california",
+  "rootClass": "elementor elementor-2068 elementor-location-single post-30623 post type-post status-publish format-standard has-post-thumbnail hentry category-planning-building",
+  "was": {
+    "title": "Owner-Builder ADU in California: What You Save and What You Risk",
+    "category": "Planning & Building",
+    "date": "October 29, 2026",
+    "photo": {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings.webp",
+      "alt": "Owner-Builder-ADU"
+    }
+  },
+  "badge": {
+    "kind": "category",
+    "label": "Planning & Building"
+  },
+  "image": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings.webp",
+    "alt": "Owner-Builder-ADU",
+    "width": 1376,
+    "height": 768,
+    "srcSet": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings.webp 1376w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings-300x167.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings-1024x572.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/10/29004511/1-Owner-Builder-ADU-Risks-and-Real-Savings-768x429.webp 768w",
+    "sizes": "(max-width: 1376px) 100vw, 1376px",
+    "className": "attachment-full size-full wp-image-30624"
+  },
+  "related": [
+    "/city-of-sacramento-vs-sacramento-county-adu-rules/",
+    "/adu-soundproofing-fire-separation/",
+    "/adu-near-protected-trees/"
+  ]
+}

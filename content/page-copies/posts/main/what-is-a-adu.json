@@ -1,0 +1,32 @@
+{
+  "path": "/what-is-a-adu/",
+  "id": "what-is-a-adu",
+  "rootClass": "elementor elementor-2068 elementor-location-single post-24732 post type-post status-publish format-standard has-post-thumbnail hentry category-planning-building",
+  "was": {
+    "title": "What is a ADU? A Guide for California Homeowners",
+    "category": "Planning & Building",
+    "date": "February 23, 2026",
+    "photo": {
+      "url": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742.webp",
+      "alt": "What is a ADU?"
+    }
+  },
+  "badge": {
+    "kind": "category",
+    "label": "Planning & Building"
+  },
+  "image": {
+    "src": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742.webp",
+    "alt": "What is a ADU?",
+    "width": 1920,
+    "height": 1080,
+    "srcSet": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742.webp 1920w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742-300x169.webp 300w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742-1024x576.webp 1024w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742-768x432.webp 768w, https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05074737/Untitled-design-2025-06-25T170626.742-1536x864.webp 1536w",
+    "sizes": "(max-width: 1920px) 100vw, 1920px",
+    "className": "attachment-full size-full wp-image-25451"
+  },
+  "related": [
+    "/city-of-sacramento-vs-sacramento-county-adu-rules/",
+    "/owner-builder-adu-california/",
+    "/adu-soundproofing-fire-separation/"
+  ]
+}
