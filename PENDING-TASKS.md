@@ -1,6 +1,6 @@
 # IMKAT: tasks not done yet
 
-Only unfinished work. Updated 2026-12-21. When a task is finished, delete its row here and move it to "Done" in
+Only unfinished work. Updated 2026-12-22. When a task is finished, delete its row here and move it to "Done" in
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Who is who**
@@ -15,25 +15,26 @@ Only unfinished work. Updated 2026-12-21. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| P2 | Featured projects first in the project grids (`tools/feature_projects.py`) | Session A (cloud) | Started before Dec 16, no news since |
+| | None open | | |
 
 ## 2. CMS work
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| C4 | CMS roles, site-wise admin, franchises, simpler screens: CMS4 to CMS8 in `docs/cms-franchise-plan.md` (roles from the owner, 2026-12-21: super admin, franchise admin, SEO editor) | CMS-A and CMS-B | CMS4 and CMS6 done 2026-12-21. Open: CMS5 (CMS-B; the site builds an added franchise only then), CMS7 (CMS-B) |
+| | None open (CMS4 to CMS8 are done, see `HANDOFF.md`) | | |
 
 ## 3. Database work (online CMS database)
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| | None open | | |
+| D3 | Import the changed texts into the online CMS database: the em dashes were removed (0194970) and the sentences that broke were fixed (2026-12-22) in the files, not in the database. Run `check:all` first to see what differs, then `import:all` | Owner (needs the database login) | `docs/cms.md` |
 
 ## 4. Re-work and design changes
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| R2 | `/reno/project/` misses 3 live sections ("adu builders in your city", "ADU MODELS", "Popular ADU models…") | Claude 1 | Check against live first |
+| R8 | `python3 scripts/live-pages.py extract` stops on `/cities/` and the four office `cities/` pages: c98b9d5 changed `EstimateBanner.tsx` and `Reasons.tsx` by hand, the script does not know the new design. Until fixed, a changed stored page of ANY live-pages family does not reach the site through `extract`. Do not run `generate` before that: it may write the old design back | No one yet | Found 2026-12-22 |
+| R9 | `qa/seo-baseline.json` is from Dec 17, before the client designs came back: 60 "critical" differences (52 are only "builders" -> "Builders" in city h1s) hide real ones. Check the other 8, then record it again | No one yet | `node scripts/seo-check.mjs` |
 
 ## 5. Waiting for the owner or the client
 

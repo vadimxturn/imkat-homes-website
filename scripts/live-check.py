@@ -58,7 +58,8 @@ def h1s(page):
 
 
 def key(x):  # spacing, case and punctuation are not a design change; nor is the Google rating (4.8/4.9)
-    return re.sub(r'[^a-z0-9]+', '', re.sub(r'\b4\.[89]\b', 'R', x).lower())
+    # norm() cuts at 90 characters, so a changed dash ("ADU — built" / "ADU: built") moves the cut: compare the first 64 letters
+    return re.sub(r'[^a-z0-9]+', '', re.sub(r'\b4\.[89]\b', 'R', x).lower())[:64]
 
 
 def card(x):  # names on project/model cards: order comes from the CMS, not a design change
