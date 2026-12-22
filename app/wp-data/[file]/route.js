@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { responsiveData } from '@/lib/images';
+import { withNewProjects } from '@/lib/data/projectCards';
 import { withProjectCards } from '@/lib/data/projectEdits';
 
 // Serves the generated card data in public/wp/ with phone-size photos added.
@@ -21,5 +22,7 @@ export async function GET(_req, { params }) {
   const raw = fs.readFileSync(path.join(process.cwd(), 'public', 'wp', ...FILES[file]), 'utf8');
   // project cards with the values edited in the CMS
   const data = JSON.parse(raw, (_key, value) => (typeof value === 'string' ? withProjectCards(value) : value));
+  // and the projects made in the CMS
+  if (file.endsWith('cards.json')) data.projects = withNewProjects(data.projects, file.startsWith('reno-') ? 'reno' : 'main');
   return Response.json(responsiveData(data));
 }

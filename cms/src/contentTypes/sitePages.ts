@@ -92,7 +92,7 @@ const LABELS: Record<string, string> = {
 const LINK_KEYS = new Set(['href', 'url', 'contactHref', 'directions']);
 const CODE = /<(script|style|iframe|form|input|svg|object|embed)\b/i;
 const HEX_ID = /^[0-9a-f]{6,8}$/;
-const plain = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;/g, '’').replace(/\s+/g, ' ').trim();
+export const plain = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;/g, '’').replace(/\s+/g, ' ').trim();
 
 export const sectionLabel = (name: string) => {
   const words = name.replace(/^client\//, '').replace(/-?(\d+)$/, ' $1').replace(/([a-z])([A-Z])/g, '$1 $2').toLowerCase();
@@ -189,7 +189,7 @@ const count = (s: string, re: RegExp) => (s.match(re) ?? []).length;
 const UNSAFE = [/<\/?(script|style|iframe|object|embed|form|input|svg|link|meta)\b/gi, /<[^>]*\son[a-z]+\s*=/gi, /javascript\s*:/gi];
 const NEVADA = /(licen[sc]ed?[^.]{0,40}\bnevada\b|\bnevada\b[^.]{0,40}licen[sc])/i;
 
-function textProblem(v: unknown, before: string, kind: 'text' | 'rich', path: string): string | null {
+export function textProblem(v: unknown, before: string, kind: 'text' | 'rich', path: string): string | null {
   if (typeof v !== 'string' || !plain(v)) return 'is empty. The page would show a gap there';
   if (v.startsWith('@icon/') || v.startsWith('$')) return 'cannot start like that';
   if (kind === 'text' && /[<>]/.test(v) && !/[<>]/.test(before)) return 'cannot hold the signs < and >';

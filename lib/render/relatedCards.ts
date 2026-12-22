@@ -17,7 +17,8 @@ export interface CardLabels {
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
-function large(card: RelatedCard, words: CardLabels): string {
+/** A project's large card, also in the card lists (lib/data/projectCards.ts) */
+export function largeCard(card: RelatedCard, words: CardLabels): string {
   const href = esc(card.href);
   return (
     `<div class="project-item"><div class="project-image"><a href="${href}">` +
@@ -50,7 +51,7 @@ function small(card: RelatedCard, words: CardLabels): string {
 export function relatedCardsInner(cards: RelatedCard[], words: CardLabels): string {
   return (
     '<div class="elementor-shortcode">' +
-    `<div class="projects-wrapper related-projects-wrapper">${cards.map((c) => large(c, words)).join('')}</div>` +
+    `<div class="projects-wrapper related-projects-wrapper">${cards.map((c) => largeCard(c, words)).join('')}</div>` +
     `<div class="projects-wrapper-new layout-mobile-grid related-projects-wrapper-mobile">${cards.map((c) => small(c, words)).join('')}</div>` +
     '</div>'
   );

@@ -143,9 +143,9 @@ Set the local address back after an import.
 - The search title and description are under SEO Pages. Not for the two events kept in `content/extra/pages.json`
   (`/events/duplex-adu-open-house/`, `/events/748-sqft-adu-open-house/`): their search texts, which name the date, are
   edited in that file.
-- A new event is not made in the CMS: copy it from live with `tools/recapture.py`, then run
-  `node scripts/extract-event-pages.mjs` and `npm run import:all -- events`. After copying an existing event again, run the
-  script with `--check`, and with `--reset <path>` where the live text is the one to keep.
+- A new event is made with **Create new** (CMS11, below). Only to copy one from live again: `tools/recapture.py`, then
+  `node scripts/extract-event-pages.mjs` (with `--check`, and `--reset <path>` where the live text is the one to keep)
+  and `npm run import:all -- events`.
 - `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, models,
   city-layouts, seo-pages).
 - **The client's event pages (C2, 2026-12-21).** 50 of the 51 events are in his own design (`content/client-design.json`,
@@ -165,9 +165,9 @@ Set the local address back after an import.
   photos is fixed; the gallery can grow and shrink, and "VIEW ALL n PHOTOS" follows.
 - The main and the Reno page of one project are two entries: edit both. Not followed: a project's name in running text,
   and the search title and description (SEO Pages).
-- A new project is not made in the CMS: copy it from live with `tools/recapture.py`, then
-  `node scripts/extract-project-pages.mjs` and `npm run import:all -- projects`. After copying an existing one again: the
-  script with `--check`, and `--reset <path>` where the live text is the one to keep.
+- A new project is made with **Create new** (CMS11, below). Only to copy one from live again: `tools/recapture.py`, then
+  `node scripts/extract-project-pages.mjs` (with `--check`, and `--reset <path>` where the live text is the one to keep)
+  and `npm run import:all -- projects`.
 - `content/cms/import-projects-*.json` is no longer in the CMS; `tools/feature_projects.py` still reads it for card order.
 - **After the deploy of this change run `npm run import:all -- projects` once on the online database.** Until then the
   online entries hold the old data, and publishing one is refused.
@@ -315,3 +315,30 @@ look from `custom.css`. Tailwind's reset works only inside `.uis`, so Payload's 
 CMS only; the website's design is not touched.
 
 Not tested: choosing an uploaded photo in the page editor (the test database had none).
+
+## New projects and events (CMS11, 2026-12-22)
+
+**Create new** works in Projects and Events, for the main site and Reno. The office sites show the main site's lists.
+
+- **Who**: the super admin (both sites), and a franchise admin who has Reno (Reno only). A draft can be deleted until
+  its first Publish; after that nobody can delete the entry, and its address is fixed.
+- **Address**: made from the title, or typed in "Address name". Refused: other signs than a-z, 0-9 and single "-", an
+  address the website, another entry or an unpublished draft has, and an old address that redirects.
+- **Needed for a project**: title, place, area, bedrooms, bathrooms, details, exactly 5 top photos, at least 1 gallery
+  photo. The video must be on YouTube. **For an event**: title, a date still to come, start time, place, text, photo.
+  Without a map address the page has no map. Text with unclosed tags and a Nevada licence are refused.
+- **Search title and description** are on the entry itself (not under Google results), and are filled in when empty.
+- **The file** is the same as for the other entries (`content/project-pages/<site>/<slug>.json`,
+  `content/event-pages/<site>/<slug>.json`) with `path`, `created` (this marks it as new) and `search`. The website
+  makes the rest from it (`lib/data/newEntries.ts`): the page in the same design as the others, sitemap, search data,
+  cards. A file with a mistake stops the website's build, so the old website stays up.
+- **Cards**: a new project comes after the six featured ones on the main site, and first on Reno; the list still shows
+  the same number, the rest is under "Load more". It can also be a related project of others. An event stands by its
+  date and leaves the lists after its day. The first Reno event replaces "No events found".
+- **Google and Reno**: a new Reno project is hidden from Google only when the main site has one with the same address
+  (it is a copy then); otherwise Google may show it. Main and Reno are two entries, made one by one.
+- To take a published page down, delete its file in GitHub (and add a redirect); the entry stays in the CMS.
+- Migration `20261222_070219_new_entries` runs with the deploy. It only adds columns; no import is needed.
+- Check: `npm run roundtrip:all` also writes and reads a new project and event for both sites.
+
+Not tested: a new entry with an uploaded photo (uploads need the Blob store, CMS13; photo addresses work).

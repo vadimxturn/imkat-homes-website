@@ -2032,7 +2032,7 @@ export interface CityPage {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * Finished projects. Publish changes the project page and its cards on the other pages. Search titles are under SEO.
+ * Finished projects. Publish changes the project page and its cards on the other pages. “Create new” makes a new page: it is on the website about 10 minutes after Publish.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "projects".
@@ -2040,12 +2040,22 @@ export interface CityPage {
 export interface Project {
   id: number;
   franchise?: string | null;
-  key: string;
+  key?: string | null;
+  /**
+   * Where the page is made. Cannot be changed after the first save.
+   */
   site: 'main' | 'reno';
-  slug: string;
+  /**
+   * The last part of the page’s address, such as oak-park-adu. Empty: made from the title. Fixed once published.
+   */
+  slug?: string | null;
   wpPath?: string | null;
-  fileSha: string;
+  fileSha?: string | null;
+  created?: string | null;
   title: string;
+  /**
+   * Such as “Davis, CA”
+   */
   location?: string | null;
   area?: string | null;
   bedrooms?: string | null;
@@ -2062,7 +2072,7 @@ export interface Project {
    */
   tour3dUrl?: string | null;
   /**
-   * The first is the main photo, also on the project cards. Replace or reorder; the number stays the same.
+   * The first is the main photo, also on the project cards. The page shows exactly 5: replace or reorder them.
    */
   featuredPhotos?:
     | {
@@ -2083,12 +2093,20 @@ export interface Project {
         id?: string | null;
       }[]
     | null;
+  /**
+   * What Google shows as the title, about 60 characters. Empty: made from the title.
+   */
+  searchTitle?: string | null;
+  /**
+   * What Google shows under it, 50 to 155 characters. Empty: made from the text.
+   */
+  searchDescription?: string | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
 }
 /**
- * Open houses and seminars. Publish changes the event page and its card on the events list. Search titles are under SEO.
+ * Open houses and seminars. Publish changes the event page and its card on the events list. “Create new” makes a new page: it is on the website about 10 minutes after Publish.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "events".
@@ -2096,11 +2114,18 @@ export interface Project {
 export interface Event {
   id: number;
   franchise?: string | null;
-  key: string;
+  key?: string | null;
+  /**
+   * Where the page is made. Cannot be changed after the first save.
+   */
   site: 'main' | 'reno';
-  slug: string;
+  /**
+   * The last part of the page’s address, such as 750-sqft-open-house. Empty: made from the title. Fixed once published.
+   */
+  slug?: string | null;
   wpPath?: string | null;
-  fileSha: string;
+  fileSha?: string | null;
+  created?: string | null;
   title: string;
   /**
    * Like "December 18, 2026"
@@ -2119,16 +2144,24 @@ export interface Event {
    */
   locationName?: string | null;
   /**
-   * What the map shows, and the place on the event card
+   * What the map shows, and the place on the event card. A new event without one has no map
    */
   address?: string | null;
   heroMedia?: (number | null) | Media;
   heroImageUrl?: string | null;
   heroImageAlt?: string | null;
   /**
-   * HTML as on the live page: keep the tags
+   * Plain text for a new event, with an empty line between paragraphs. If the text has <tags>, keep them.
    */
   introHtml?: string | null;
+  /**
+   * What Google shows as the title, about 60 characters. Empty: made from the title.
+   */
+  searchTitle?: string | null;
+  /**
+   * What Google shows under it, 50 to 155 characters. Empty: made from the text.
+   */
+  searchDescription?: string | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
@@ -3929,6 +3962,7 @@ export interface ProjectsSelect<T extends boolean = true> {
   slug?: T;
   wpPath?: T;
   fileSha?: T;
+  created?: T;
   title?: T;
   location?: T;
   area?: T;
@@ -3958,6 +3992,8 @@ export interface ProjectsSelect<T extends boolean = true> {
         alt?: T;
         id?: T;
       };
+  searchTitle?: T;
+  searchDescription?: T;
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
@@ -3973,6 +4009,7 @@ export interface EventsSelect<T extends boolean = true> {
   slug?: T;
   wpPath?: T;
   fileSha?: T;
+  created?: T;
   title?: T;
   date?: T;
   startTime?: T;
@@ -3983,6 +4020,8 @@ export interface EventsSelect<T extends boolean = true> {
   heroImageUrl?: T;
   heroImageAlt?: T;
   introHtml?: T;
+  searchTitle?: T;
+  searchDescription?: T;
   updatedAt?: T;
   createdAt?: T;
   _status?: T;

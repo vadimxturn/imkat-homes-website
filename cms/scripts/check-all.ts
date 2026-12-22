@@ -34,13 +34,13 @@ if (postsFile) {
 
 const projRes = await payload.find({ collection: 'projects', limit: 500 });
 for (const d of projRes.docs) {
-  const f = await store.read(projectFile(d.site, d.slug));
+  const f = await store.read(projectFile(d.site, d.slug ?? ''));
   if (!f || projectFileFromEdit(f.text, d as any).changed) bad.push(`project ${d.key}`);
 }
 
 const evRes = await payload.find({ collection: 'events', limit: 500 });
 for (const d of evRes.docs) {
-  const f = await store.read(eventFile(d.site, d.slug));
+  const f = await store.read(eventFile(d.site, d.slug ?? ''));
   if (!f || eventFileFromEdit(f.text, d as any).changed) bad.push(`event ${d.key}`);
 }
 

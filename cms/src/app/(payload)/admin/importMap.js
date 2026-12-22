@@ -1,6 +1,7 @@
 import { PageEditor as PageEditor_82abc6a6a9e3e1909b994c8b06451091 } from '../../../components/PageEditor'
 import { SiteCell as SiteCell_b016ae6d863a576591047f8f1dd3aee4 } from '../../../components/cells'
 import { SuperOnlyField as SuperOnlyField_e4860db4ddbe7ebb17cc6dcbacaf3e50 } from '../../../components/SuperOnlyField'
+import { NewEntryField as NewEntryField_e4860db4ddbe7ebb17cc6dcbacaf3e50 } from '../../../components/SuperOnlyField'
 import { Icon as Icon_42af45a2e169122dea8a98337d41efda } from '../../../components/Brand'
 import { Logo as Logo_42af45a2e169122dea8a98337d41efda } from '../../../components/Brand'
 import { SitePicker as SitePicker_47a06e7d65887e64db217cab48e8bfa8 } from '../../../components/SitePicker'
@@ -14,6 +15,7 @@ export const importMap = {
   "/components/PageEditor#PageEditor": PageEditor_82abc6a6a9e3e1909b994c8b06451091,
   "/components/cells#SiteCell": SiteCell_b016ae6d863a576591047f8f1dd3aee4,
   "/components/SuperOnlyField#SuperOnlyField": SuperOnlyField_e4860db4ddbe7ebb17cc6dcbacaf3e50,
+  "/components/SuperOnlyField#NewEntryField": NewEntryField_e4860db4ddbe7ebb17cc6dcbacaf3e50,
   "/components/Brand#Icon": Icon_42af45a2e169122dea8a98337d41efda,
   "/components/Brand#Logo": Logo_42af45a2e169122dea8a98337d41efda,
   "/components/SitePicker#SitePicker": SitePicker_47a06e7d65887e64db217cab48e8bfa8,

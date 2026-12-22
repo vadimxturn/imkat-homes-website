@@ -7,6 +7,7 @@ import renoPages from '@/content/wp/pages-reno.json';
 import { attr, byDataId, decode, inner, plain } from '@/lib/html/elements';
 import { pagePath } from '@/lib/data/validate';
 import { withProjectEdits } from '@/lib/data/projectEdits';
+import { BASE, newPageId, newProjects, type NewProject } from '@/lib/data/newEntries';
 import { heroPhoto } from '@/lib/html/projectFields.mjs';
 import { readGallery, readImg, readSlider } from '@/lib/data/photos';
 import { sameMarkup } from '@/lib/html/sameMarkup';
@@ -174,7 +175,52 @@ function projects() {
       if (project) cache.set(project.path, project);
     }
   }
+  for (const p of newProjects().values()) cache.set(p.path, fromCms(p, cache));
   return cache;
+}
+
+const NO_SIZE = { width: 1600, height: 1200 }; // the galleries are square grids: the size of a photo changes nothing there
+/** A project made in the CMS: its own values in the shared layout, whose settings are those of the base page */
+function fromCms(p: NewProject, all: Map<PagePath, Project>): Project & { sourceId: string } {
+  const base = all.get(BASE.project[p.site]);
+  if (!base) throw new Error(`lib/data/newEntries.ts: BASE names ${BASE.project[p.site]}, which is not a project page`);
+  const photo = ({ url, alt }: { url: string; alt: string }) => ({ src: url, alt: alt || p.title });
+  const gallery = (settings: string, photos: { url: string; alt: string }[]) => ({
+    settings,
+    photos: photos.map((x) => ({ id: 0, ...photo(x), ...NO_SIZE, title: decodeURIComponent(x.url.split('/').pop()!.replace(/\.\w+$/, '').replace(/%(?![0-9a-f]{2})/gi, '')) })),
+  });
+  // the three homes closest in size, as the related projects of a Reno page (the main site chooses them itself)
+  const size = (area: string | undefined) => Number(area?.replace(/\D/g, '')) || 0;
+  const near = [...all.values()]
+    .filter((x) => x.site === p.site && x.path !== p.path && x.facts.area && x.facts.bedrooms && x.facts.bathrooms)
+    .sort((a, b) => Math.abs(size(a.facts.area) - size(p.area)) - Math.abs(size(b.facts.area) - size(p.area)))
+    .slice(0, 3);
+  const youtubeUrl = p.videoUrl;
+  return {
+    sourceId: newPageId(p.path),
+    path: p.path,
+    site: p.site,
+    live: p.site === 'main', // as the other pages of its site
+    rootClass: base.rootClass.replace(/ post-\d+\b/, '').replace(/ project_type-[\w-]+/g, ''),
+    title: p.title,
+    photoCount: p.gallery.length,
+    mainPhoto: p.topPhotos[0]!.url,
+    cover: gallery(base.cover.settings, p.topPhotos.slice(1)),
+    slider: { slides: p.topPhotos.map(photo), thumbs: p.topPhotos.map(photo) },
+    facts: { location: p.location, area: p.area, bedrooms: p.bedrooms, ...(p.yearBuilt && { year: p.yearBuilt }), ...(p.style && { style: p.style }), bathrooms: p.bathrooms },
+    details: p.details,
+    ...(p.tourUrl && { tourHref: p.tourUrl }),
+    highlights: {
+      title: p.highlightTitle || undefined,
+      text: p.highlightText || undefined,
+      ...(youtubeUrl && { video: { youtubeUrl, ...(p.videoCover && { cover: { id: 0, src: p.videoCover } }) } }),
+      gallery: gallery(base.highlights.gallery.settings, p.gallery),
+    },
+    related: near.map((x) => {
+      const image = { src: x.mainPhoto ?? x.slider.thumbs[0]!.src, alt: x.slider.thumbs[0]!.alt || x.title, loading: 'lazy' as const };
+      return { href: x.path, name: x.title, location: x.facts.location ?? '', area: x.facts.area!, bedrooms: Number(x.facts.bedrooms), bathrooms: Number(x.facts.bathrooms), photo: image, hoverPhoto: image, phonePhoto: image };
+    }),
+  };
 }
 
 /** The project drawn at this address, if `recordId` is the page record it was read from */

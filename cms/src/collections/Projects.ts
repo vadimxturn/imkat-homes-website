@@ -1,10 +1,10 @@
 import { APIError, type CollectionConfig, type Field } from 'payload';
-import { assertCanPublish, siteAccess } from '../access/roles';
-import { SITE_OF, siteField } from '../access/sites';
+import { assertCanPublish } from '../access/roles';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
-import { projectFile, projectFileFromEdit, projectProblem } from '../contentTypes/projects';
-import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { projectFile, newProjectFile, newProjectProblem, projectFileFromEdit, projectFromFile, projectProblem } from '../contentTypes/projects';
+import { bySite, noOwnPages, onWebsite } from '../admin/plain';
+import { addressFields, createAccess, isPublished, newEntryAddress, publishNew, searchFields } from './newEntries';
 
 const photoFields: Field[] = [
   { name: 'media', label: 'Upload photo (optional)', type: 'upload', relationTo: 'media' },
@@ -19,23 +19,19 @@ export const Projects: CollectionConfig = {
     group: 'Projects and events',
     defaultColumns: ['title', 'location', 'franchise', '_status'],
     listSearchableFields: ['title', 'slug', 'location', 'wpPath'],
-    description: 'Finished projects. Publish changes the project page and its cards on the other pages. Search titles are under SEO.',
-    preview: (doc) => onWebsite(doc.wpPath),
+    description: 'Finished projects. Publish changes the project page and its cards on the other pages. “Create new” makes a new page: it is on the website about 10 minutes after Publish.',
+    preview: (doc) => (isPublished(doc) ? onWebsite(doc.wpPath) : null),
     baseFilter: bySite(),
     hidden: noOwnPages,
   },
   versions: { drafts: true },
-  access: siteAccess(),
+  access: createAccess(),
   hooks: {
+    beforeValidate: [newEntryAddress('projects', 'project', projectFile)],
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
-        if (context.importing || data._status !== 'published' || !originalDoc) return data;
-        assertCanPublish(req, originalDoc);
-
-        const file = projectFile(originalDoc.site, originalDoc.slug);
-        const store = contentStore();
-        const cur = await store.read(file);
-        if (!cur) throw new APIError(`Missing ${file}`, 500, null, true);
+        if (context.importing || data._status !== 'published') return data;
+        if (isPublished(originalDoc)) assertCanPublish(req, originalDoc);
 
         // an uploaded photo takes the place of the address
         for (const photo of [...(data.featuredPhotos ?? []), ...(data.gallery ?? [])] as { media?: unknown; url?: string; alt?: string }[]) {
@@ -44,6 +40,21 @@ export const Projects: CollectionConfig = {
           photo.url = m.url;
           if (!photo.alt && m.alt) photo.alt = m.alt;
         }
+        if (!isPublished(originalDoc)) {
+          const doc = { ...originalDoc, ...data };
+          const file = projectFile(doc.site, doc.slug);
+          const text = newProjectFile(doc.site, doc.slug, doc, new Date().toISOString());
+          const problem = newProjectProblem(JSON.parse(text));
+          if (problem) throw new APIError(problem, 400, null, true);
+          // the values as they are on the page, with the empty search fields filled; the photos keep their uploads
+          const { featuredPhotos: _top, gallery: _gallery, ...values } = projectFromFile(doc.site, file, text);
+          return { ...data, ...values, fileSha: await publishNew('project', req, doc, file, text) };
+        }
+
+        const file = projectFile(originalDoc.site, originalDoc.slug);
+        const store = contentStore();
+        const cur = await store.read(file);
+        if (!cur) throw new APIError(`Missing ${file}`, 500, null, true);
         const { text, changed } = projectFileFromEdit(cur.text, { ...originalDoc, ...data });
         if (!changed) {
           data.fileSha = cur.sha;
@@ -64,19 +75,15 @@ export const Projects: CollectionConfig = {
     ],
   },
   fields: [
-    siteField(SITE_OF.bySite),
-    { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
-    { name: 'site', type: 'select', required: true, options: ['main', 'reno'], admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
-    { name: 'slug', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
-    { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
-    { name: 'fileSha', type: 'text', required: true, admin: { hidden: true } },
+    ...addressFields('oak-park-adu'),
     { name: 'title', type: 'text', required: true },
-    { type: 'row', fields: [{ name: 'location', type: 'text' }, { name: 'area', label: 'Area (sq ft)', type: 'text' }, { name: 'bedrooms', type: 'text' }, { name: 'bathrooms', type: 'text' }, { name: 'yearBuilt', type: 'text' }, { name: 'style', type: 'text' }] },
+    { type: 'row', fields: [{ name: 'location', type: 'text', admin: { description: 'Such as “Davis, CA”' } }, { name: 'area', label: 'Area (sq ft)', type: 'text' }, { name: 'bedrooms', type: 'text' }, { name: 'bathrooms', type: 'text' }, { name: 'yearBuilt', type: 'text' }, { name: 'style', type: 'text' }] },
     { name: 'descriptionHtml', label: 'Project details', type: 'textarea', admin: { rows: 5 } },
     { name: 'highlightTitle', type: 'text' },
     { name: 'highlightsHtml', label: 'Highlight text', type: 'textarea', admin: { rows: 5 } },
     { type: 'row', fields: [{ name: 'videoUrl', label: 'Video (YouTube address)', type: 'text' }, { name: 'videoCover', label: 'Video cover photo URL', type: 'text' }, { name: 'tour3dUrl', label: '3D tour link', type: 'text', admin: { description: 'Empty: the button is hidden' } }] },
-    { name: 'featuredPhotos', label: 'Top photos', type: 'array', admin: { initCollapsed: true, description: 'The first is the main photo, also on the project cards. Replace or reorder; the number stays the same.' }, fields: photoFields },
+    { name: 'featuredPhotos', label: 'Top photos', type: 'array', defaultValue: () => [{}, {}, {}, {}, {}], admin: { initCollapsed: true, description: 'The first is the main photo, also on the project cards. The page shows exactly 5: replace or reorder them.' }, fields: photoFields },
     { name: 'gallery', type: 'array', admin: { initCollapsed: true, description: 'The gallery under the highlights: add, remove, reorder.' }, fields: photoFields },
+    ...searchFields,
   ],
 };

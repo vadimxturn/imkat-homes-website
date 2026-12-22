@@ -5,8 +5,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ContentError } from '@/lib/data/validate';
+import { withNewCards } from '@/lib/data/newEntries';
 import { getSite, siteOf, withSiteRating } from '@/lib/data/sites';
 import type { HeadingData } from '@/types/cityPageWidgets';
+import type { EventsData } from '@/types/liveBlocks';
 import type { LivePage } from '@/types/livePage';
 
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
@@ -76,6 +78,8 @@ function allPages(): Map<string, LivePage> {
   pages = new Map();
   if (!fs.existsSync(DIR)) return pages;
   const icons = read('icons.json');
+  // the drawings of an event card, for a list that had no events (Reno)
+  const eventIcons = (withIcons(read('events-list', 'events.json'), icons, 'events.json') as unknown as { sections: { allEvents: { events: EventsData } } }).sections.allEvents.events.icons;
   for (const family of fs.readdirSync(DIR).filter((f) => !f.includes('.'))) {
     const byPath = new Map<string, Entry>();
     for (const file of fs.readdirSync(path.join(DIR, family))) {
@@ -95,7 +99,7 @@ function allPages(): Map<string, LivePage> {
       const missing = page.order?.filter((s) => !page.sections?.[s]);
       if (!page.path || !page.root || !page.order?.length || missing.length) throw new ContentError(`${where}: path, root and the content of every section in "order" are needed ${missing?.join(', ')}`);
       pageRules(page);
-      pages.set(page.path, { ...page, family });
+      pages.set(page.path, { ...page, sections: withNewCards(page.sections, siteOf(page.path) === 'reno' ? 'reno' : 'main', eventIcons), family });
     }
   }
   return pages;

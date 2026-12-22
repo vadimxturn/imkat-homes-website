@@ -3,6 +3,7 @@
 // A page whose values are those of its copy is not changed at all.
 import fs from 'node:fs';
 import path from 'node:path';
+import { isNew } from '@/lib/data/newEntries';
 import { eventChanges, readEvent, writeEvent, writeEventCards, type EventFields } from '@/lib/html/eventFields.mjs';
 
 interface EventFile extends EventFields {
@@ -14,9 +15,10 @@ const DIR = path.join(process.cwd(), 'content', 'event-pages');
 
 function load(): EventFile[] {
   return ['main', 'reno'].flatMap((site) =>
-    fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).map((f) => {
+    fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).flatMap((f) => {
       const where = `content/event-pages/${site}/${f}`;
       const e = JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')) as EventFile;
+      if (isNew(e)) return []; // made in the CMS: no copy of live (lib/data/newEntries.ts)
       if (!e.path || !e.file || !e.title || !e.photo?.url) throw new Error(`${where}: path, file, title and photo are needed`);
       if (e.date && isNaN(Date.parse(e.date))) throw new Error(`${where}: "${e.date}" is not a date like "December 18, 2026"`);
       return e;

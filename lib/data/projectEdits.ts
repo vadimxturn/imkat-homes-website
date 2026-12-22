@@ -2,6 +2,7 @@
 // into the project's cards on every other page. A page whose values are those of its stored copy is not changed at all.
 import fs from 'node:fs';
 import path from 'node:path';
+import { isNew } from '@/lib/data/newEntries';
 import { projectChanges, readProject, writeProject, writeProjectCards, type ProjectFields } from '@/lib/html/projectFields.mjs';
 
 interface ProjectFile extends ProjectFields {
@@ -13,8 +14,9 @@ const DIR = path.join(process.cwd(), 'content', 'project-pages');
 
 function load(): ProjectFile[] {
   return ['main', 'reno'].flatMap((site) =>
-    fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).map((f) => {
+    fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).flatMap((f) => {
       const e = JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')) as ProjectFile;
+      if (isNew(e)) return []; // made in the CMS: no stored page (lib/data/newEntries.ts)
       const photos = [e.topPhotos, e.gallery];
       if (!e.path || !e.file || !e.title || !photos.every((l) => Array.isArray(l) && l.length && l.every((p) => p.url)))
         throw new Error(`content/project-pages/${site}/${f}: path, file, title and photos with an address are needed`);
