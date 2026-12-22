@@ -8,8 +8,9 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 - Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
 - Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: nothing, all that is left waits for the owner.**
-- Waiting for the owner: CMS13, D5, L2 to L6. Nothing waits for the client.
+- **A Claude session can start now: nothing.**
+- D5 done by the owner on 2026-12-22. CMS13 not needed (owner, 2026-12-22): editors paste a photo's web address, uploads are not kept online.
+- **The code part is finished.** Only the launch (section 6) is left; the client does it.
 
 **Who is who**
 - **Claude 1**: session "Imkat pending work list" (made this list)
@@ -31,15 +32,15 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| CMS13 | Photo uploads online: connect a Vercel Blob store, if not done yet, to the CMS project (`BLOB_READ_WRITE_TOKEN`), then try choosing an uploaded photo in Website pages | Owner | `docs/cms.md`, Deployment |
+| | None open | | |
 
-CMS4 to CMS11 are done, see `HANDOFF.md`.
+CMS4 to CMS12 are done, see `HANDOFF.md`.
 
 ## 3. Database work (online CMS database)
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D5 | After the CMS12 deploy: load the new screens on the online database. In `cms/`, with the online `DATABASE_URL`: `npm run import:all` (everything: M1 to M7 also changed titles, live pages, offices and the rating), then `npm run check:all` (must say 0 would change), then set the local address back | Owner | Open. Until then Models, Interior packages, City ad pages, Shared questions and Google reviews are empty in the CMS, and 37 Reno projects (their videos were missing) cannot be published; the website is not affected |
+| | None open | | |
 
 ## 4. Match the live site (owner's decision, 2026-12-22)
 
@@ -64,11 +65,14 @@ Decided, nothing to do:
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Owner | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day |
-| L3 | Point the domain to Vercel | Owner | Not done: the domain still shows WordPress |
-| L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Owner, Claude can check the files | After L2 and L3 |
-| L5 | Send one test of every form and confirm it arrives | Owner, with Claude | After L3 |
+| L1b | Set `LEAD_WEBHOOK_URL` in Vercel (production) to the address that receives the forms, if it is not set yet | Client | Not checked from here. Without it every form shows an error and no lead arrives (`app/api/lead/route.js`) |
+| L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Client | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day, then deploy again |
+| L3 | Point the domain to Vercel | Client | Not done: the domain still shows WordPress |
+| L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Client, Claude can check the files | After L2 and L3 |
+| L5 | Send one test of every form and confirm it arrives | Client, with Claude | After L3 |
 | L6 | Check the old addresses again on the real domain | Claude | After L3 |
+
+Keep the WordPress site running until L5 and L6 pass.
 
 ## 7. Later (not needed for launch)
 
