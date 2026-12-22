@@ -72,3 +72,15 @@ export interface EventPage {
   sends: { pageTitle: string; title: string };
   shared: EventShared;
 }
+
+/** An event page in the client's own design (content/client-design.json): the same event, drawn by components/sections/event-client/ */
+export interface ClientEventPage extends Pick<EventPage, 'path' | 'site' | 'title' | 'date' | 'startTime' | 'endTime' | 'place' | 'mapAddress' | 'photo' | 'host' | 'sends'> {
+  /** WordPress's number; an event made in the CMS has none */
+  postId?: number;
+  /** What the form names the event by: that number, or the last part of the page's address */
+  formId: string;
+  introHtml: Html;
+  /** "What you'll learn" */
+  learn?: Html[];
+  shared: Pick<EventShared, 'benefits' | 'projects'>;
+}

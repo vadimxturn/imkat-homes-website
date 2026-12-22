@@ -148,12 +148,11 @@ Set the local address back after an import.
   and `npm run import:all -- events`.
 - `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, city-layouts, seo-pages,
   client-cities, franchises, site-pages, landing-pages, model-pages, package-pages, faq-sets, google-reviews).
-- **The client's event pages (C2, 2026-12-21).** 50 of the 51 events are in his own design (`content/client-design.json`,
-  stored pages, not the components above). Publish reaches them too: `lib/html/eventFields.mjs` reads and writes his
-  `imk-ev` markup (same data-ids: title, photo, both date/time/place lists, intro, map, form title), and
-  `withEventEdits` puts the values into his stored page. `extract-event-pages.mjs` reads his pages for the values only.
-  The 19 files that still held the live intro were reset to his text; after that deploy run
-  `npm --prefix cms run import:all -- events` on the online database, then `npm --prefix cms run check:all`.
+- **The client's event pages.** 50 of the 51 events are in his own design (`content/client-design.json`). Since 2026-12-22
+  (Z1) they are components too, drawn from the same files: `components/templates/ClientEventTemplate.tsx`,
+  `components/sections/event-client/`, `lib/data/clientEvents.ts`. What else is an event's own (form titles, "What you'll
+  learn", host, photo sizes) is in `content/event-layout/client.json`, written by `extract-event-pages.mjs`. New events use
+  the same design. The questions are the shared sets, so a change under Shared questions shows on the event pages.
 
 ## Projects (2026-12-19)
 
@@ -407,12 +406,12 @@ what it refuses; `src/collections/publishValues.ts` publishes them all; the fiel
 
   | Set | Pages |
   |---|---|
-  | `common` | All project pages (main and Reno), the main site's model pages, main-site events in the standard layout |
+  | `common` | All project pages (main and Reno), the main site's model pages, the main site's event pages |
   | `reno` | The Reno model pages |
-  | `events-reno` (builds on `common`) | Reno events in the standard layout |
-  | `packages` (builds on `common`) | None now: the package pages have the client's design |
+  | `events-reno` (builds on `common`) | The Reno event pages |
+  | `packages` (builds on `common`) | None now: the package pages show the questions of the Interior page |
 
-  City, event (client's design), blog and office pages have **their own copies** of these questions: they do not change here.
+  City, blog and office pages have **their own copies** of these questions: they do not change here.
   A set that builds on another has only the answers that differ, by question `id`; a change in the base shows in it.
   After the first Publish the file has `"edited": true`, and the search data is made from the questions (`lib/data/faq.ts`).
 - **Reviews.** `content/reviews.json` is the only source: every wall and rating badge is drawn from it, also the ones inside

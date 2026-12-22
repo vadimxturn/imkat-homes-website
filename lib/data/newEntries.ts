@@ -3,7 +3,7 @@
 // "created" (when it was first published) tells it from the others, which name their stored page in "file". What all
 // pages of the kind share (styles, header, popups, the questions' search data) comes from the page named in BASE.
 //   { "path": "/project/oak-park-adu/", "created": "2026-12-22T…", "search": { "title", "description" }, …values }
-// lib/content.js adds the pages, lib/data/projects.ts and newEventHtml() draw them, withNewCards() and
+// lib/content.js adds the pages, lib/data/projects.ts and lib/data/clientEvents.ts give their data, withNewCards() and
 // lib/data/projectCards.ts put their cards into the lists.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,7 +11,7 @@ import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
 import { ContentError, pagePath, record, text } from '@/lib/data/validate';
 import { isOver } from '@/lib/events';
-import { inside, writeEvent, type EventFields } from '@/lib/html/eventFields.mjs';
+import type { EventFields } from '@/lib/html/eventFields.mjs';
 import type { ProjectFields } from '@/lib/html/projectFields.mjs';
 import type { PagePath, PageRecord, SiteId } from '@/types/content';
 import type { Photo } from '@/types/cityPageWidgets';
@@ -117,33 +117,6 @@ export function buildNewPages(): Record<string, PageRecord> {
 }
 
 export const newPageId = (p: string): string => `${ID}${p}`;
-
-/** The body of a new event's page (`id`: its page record's), or undefined for another page */
-export function newEventHtml(id: string): string | undefined {
-  const e = id.startsWith(ID) ? newEvents().get(id.slice(ID.length)) : undefined;
-  if (!e) return undefined;
-  const base = RECORDS[e.site][BASE.event[e.site]]!;
-  let html = fs.readFileSync(path.join(process.cwd(), 'content', 'wp', 'html', `${base.id}.html`), 'utf8');
-  const post = html.match(/elementor-location-single post-(\d+) /)?.[1];
-  if (!post) throw new ContentError(`${base.id}.html: no post number, so it cannot be the base of new events`);
-  html = writeEvent(html, e)
-    .replace(`elementor-location-single post-${post} `, 'elementor-location-single ')
-    .replace(/ data-rocket-location-hash="[^"]*"/g, '')
-    // the forms name the event they are sent for: by its address, as it has no WordPress number
-    .replace(/<input\b[^>]*\bname="(?:queried_id|form_fields\[event_id\])"[^>]*>/g, (tag) => tag.replace(`value="${post}"`, `value="${e.path.split('/').at(-2)}"`));
-  // without a map address there is no map
-  return e.address ? html : withoutMap(html, base.id);
-}
-
-function withoutMap(html: string, id: string): string {
-  const start = html.indexOf('<div class="imk-ev__block"><h2 class="imk-ev__h2">Where it is</h2>');
-  const map = inside(html, '249c4e3');
-  if (start < 0 || !map) throw new ContentError(`${id}.html: no map block, so it cannot be the base of new events`);
-  // the block closes after the map's own div and its frame
-  const end = /^<\/div>\s*<\/div>\s*<\/div>/.exec(html.slice(map[1]));
-  if (!end) throw new ContentError(`${id}.html: the map block does not end as expected`);
-  return html.slice(0, start) + html.slice(map[1] + end[0].length);
-}
 
 // --- their cards in the lists ---
 /** Where new projects stand in a site's list: on the main site after the six featured ones (tools/feature_projects.py) */

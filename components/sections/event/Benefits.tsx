@@ -1,8 +1,8 @@
 // "The Benefits of an ADU" (live event layout 1175).
 import { Box, Heading, Image, Text } from '@/components/sections/city-live/widgets';
-import type { EventSectionProps } from './context';
+import type { SharedSectionProps } from './context';
 
-export default function EventBenefits({ e, c }: EventSectionProps) {
+export default function EventBenefits({ e, c }: SharedSectionProps<'benefits'>) {
   const s = e.shared.benefits;
   return (
     <Box id="8f9bdeb" cls="e-con-full e-flex e-con e-parent">

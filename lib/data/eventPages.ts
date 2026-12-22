@@ -22,7 +22,7 @@ const LAYOUT = 'content/event-layout/pages.json';
 const SECTIONS: (keyof EventShared)[] = ['details', 'benefits', 'packages', 'projects'];
 const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-function sharedOf(site: SiteId): EventShared {
+export function sharedOf(site: SiteId): EventShared {
   const { main, reno } = sharedFile as unknown as { main: EventShared; reno: Partial<EventShared> };
   const out = Object.fromEntries(SECTIONS.map((s) => [s, { ...main[s], ...(site === 'reno' ? reno[s] : undefined) }]));
   for (const s of SECTIONS)
@@ -31,7 +31,7 @@ function sharedOf(site: SiteId): EventShared {
 }
 
 /** The photo with its sizes and smaller copies, unless the CMS put another photo there */
-function photoOf(photo: EventFields['photo'], copied: Photo): Photo {
+export function photoOf(photo: EventFields['photo'], copied: Photo): Photo {
   if (photo.url === copied.src) return { ...copied, alt: photo.alt };
   const { className, fetchpriority, decoding } = copied;
   return { src: photo.url, alt: photo.alt, ...(className && { className }), ...(fetchpriority && { fetchpriority }), ...(decoding && { decoding }) };

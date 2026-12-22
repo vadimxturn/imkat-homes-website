@@ -1,9 +1,9 @@
 // "Recently Completed ADUs": a heading and three projects (live event layout 1175).
 import { SavedTemplate } from '@/components/elementor/Elementor';
 import { Box, Heading, ProjectGrid, Text } from '@/components/sections/city-live/widgets';
-import type { EventSectionProps } from './context';
+import type { SharedSectionProps } from './context';
 
-export default function EventProjects({ e, c }: EventSectionProps) {
+export default function EventProjects({ e, c }: SharedSectionProps<'projects'>) {
   const s = e.shared.projects;
   return (
     <Box id="153b7cd" cls="e-con-full e-flex e-con e-parent">

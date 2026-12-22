@@ -223,12 +223,12 @@ export const packagePages: ValueType = {
 
 const FAQ_DIR = 'content/faq';
 const HEAD = { title: 'Heading', text: 'Text under the heading', contact: 'Line above the button', button: 'Button' } as const;
-/** Where each set is shown (docs/cms.md, "Shared questions"). City, event, blog and office pages have their own copies. */
+/** Where each set is shown (docs/cms.md, "Shared questions"). City, blog and office pages have their own copies. */
 export const FAQ_SETS: Record<string, { name: string; usedOn: string }> = {
-  common: { name: 'Common ADU questions', usedOn: 'Every project page (main site and Reno), every model page of the main site, and the main site’s events in the standard layout, such as new ones made here. “Interior package questions” and “Reno event questions” build on this set: a change here changes them too, except for the answers they have themselves.' },
+  common: { name: 'Common ADU questions', usedOn: 'Every project page (main site and Reno), every model page and every event page of the main site. “Interior package questions” and “Reno event questions” build on this set: a change here changes them too, except for the answers they have themselves.' },
   reno: { name: 'Reno questions', usedOn: 'Every model page of the Reno site.' },
   packages: { name: 'Interior package questions', usedOn: 'No page shows this set now: the package pages have your own design, with the questions of the Interior page.' },
-  'events-reno': { name: 'Reno event questions', usedOn: 'Reno events in the standard layout, such as new ones made here. The events in your own design have their own questions.' },
+  'events-reno': { name: 'Reno event questions', usedOn: 'Every event page of the Reno site.' },
 };
 const oneParagraph = (html: string) => (/^<p>[^<]*<\/p>$/.test(html) ? html.slice(3, -4) : html);
 const headIn = (k: string, v: string) => (k === 'title' ? v.replace(/<br\s*\/?>/g, '\n') : oneParagraph(v));

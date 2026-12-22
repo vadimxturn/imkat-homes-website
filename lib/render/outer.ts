@@ -42,6 +42,9 @@ export function toProps(attrs: Record<string, string>): Record<string, unknown> 
   for (const [name, value] of Object.entries(attrs)) {
     if (name === 'class') props.className = value;
     else if (name === 'for') props.htmlFor = value;
+    // React's own spelling: with another one it asks for the full-size photo as well as the smaller copy
+    else if (name === 'srcset') props.srcSet = value;
+    else if (name === 'fetchpriority') props.fetchPriority = value;
     else if (name === 'style') props.style = Object.fromEntries(value.split(';').filter((d) => d.includes(':')).map((d) => {
       const [k, ...v] = d.split(':');
       const key = k!.trim();
