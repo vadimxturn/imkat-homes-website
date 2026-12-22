@@ -4,10 +4,10 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: Z1 (Claude 5, session cms12-editors). Nothing else.
+- In progress: Z1 (Claude 5, session cms12-editors); M1 to M7 (Claude 6, session match-live).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: M1 to M7 (section 4), needed before launch.** Z1 is taken; Z2 and Z3 follow it. Put your name in "Who" and push first.
-- Waiting for the owner: CMS13, D5, L2 to L6 and section 5. Nothing waits for the client.
+- **A Claude session can start now: nothing, Z1 and M1 to M7 are taken; Z2 and Z3 follow Z1.** Put your name in "Who" and push first.
+- Waiting for the owner: CMS13, D5, L2 to L6. Nothing waits for the client.
 
 **Who is who**
 - **Claude 1**: session "Imkat pending work list" (made this list)
@@ -15,6 +15,7 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 - **Claude 3**: session "Non-blocking pending tasks" (branch `claude/non-blocking-pending-tasks-9d24fc`)
 - **Claude 4**: new session on `main`, from 2026-12-21 (took R3 and R4 from Claude 1, owner's choice)
 - **Claude 5**: session cms12-editors, from 2026-12-22 (Z1, then Z2, Z3; owner's choice)
+- **Claude 6**: session match-live, from 2026-12-22 (M1 to M7; branch `claude/match-live`)
 - **CMS-A**: the CMS session (CMS1 to CMS3); **CMS-B**: a second session for the CMS plan
 - **Owner**: Harshik or the client (Vadim). A Claude session cannot finish these alone.
 
@@ -45,13 +46,13 @@ Live was checked on 2026-12-22. Open the live page again before each change. Fin
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| M1 (O9) | Google rating **4.9** everywhere, also in the search data | Open (Claude) | Live says 4.9 on the pages checked, and 4.8 on none. We say 4.8 on most. `content/reviews.json` has 4.8, `content/settings/sites.json` has 4.9, and about 290 content and code files contain "4.8" (not all of them are the rating). Only the number changes, also on the client's pages |
-| M2 (O6) | `/garage-conversion/` redirects to `/`, as on live | Open (Claude) | Page: `app/(site)/garage-conversion/`. Take it out of the sitemap and check the links that lead to it |
-| M3 (O7) | `/detached-adu/`: live's page back | Open (Claude) | Ours comes from `content/extra/main-copy.json`. Not in `content/client-design.json`. Check the office versions against their own live page |
-| M4 (O10) | `/reno/detached-adu/`: of the two "Ready to Build Your…" headings, one says "Attached" and one "Detached", in live's order | Open (Claude) | Ours says "Attached" twice (`lib/renoCopy.js:11` changes both). Live says "in Sacramento" there; keep "in Reno" |
-| M5 (O11) | `/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`: live's design back | Open (Claude) | Not in `content/client-design.json`. The forms must still lead there |
-| M6 (O14) | `/fairfield-meta/`, `/freemont-lp-v1/`, `/south-san-fransisco-lp-v1/`: live's text back, with its spelling | Open (Claude) | Then update `qa/live-sections-known.json` for the three |
-| M7 (O8, O18) | SEO tags as on live (434 pages, `docs/seo-vs-live.md`) | Open (Claude) | Title, description, share title and picture, structured data. Where live has no value, ours stays. Compare again first, the list is from 2026-12-17. Then record `qa/seo-baseline.json` again. After M1 to M6 |
+| M1 (O9) | Google rating **4.9** everywhere, also in the search data | Claude 6, in progress | Live says 4.9 on the pages checked, and 4.8 on none. We say 4.8 on most. `content/reviews.json` has 4.8, `content/settings/sites.json` has 4.9, and about 290 content and code files contain "4.8" (not all of them are the rating). Only the number changes, also on the client's pages |
+| M2 (O6) | `/garage-conversion/` redirects to `/`, as on live | Claude 6, in progress | Page: `app/(site)/garage-conversion/`. Take it out of the sitemap and check the links that lead to it |
+| M3 (O7) | `/detached-adu/`: live's page back | Claude 6, in progress | Ours comes from `content/extra/main-copy.json`. Not in `content/client-design.json`. Check the office versions against their own live page |
+| M4 (O10) | `/reno/detached-adu/`: of the two "Ready to Build Your…" headings, one says "Attached" and one "Detached", in live's order | Claude 6, in progress | Ours says "Attached" twice (`lib/renoCopy.js:11` changes both). Live says "in Sacramento" there; keep "in Reno" |
+| M5 (O11) | `/thank-you/`, `/finance-thank-you/`, `/event-thank-you/`: live's design back | Claude 6, in progress | Not in `content/client-design.json`. The forms must still lead there |
+| M6 (O14) | `/fairfield-meta/`, `/freemont-lp-v1/`, `/south-san-fransisco-lp-v1/`: live's text back, with its spelling | Claude 6, in progress | Then update `qa/live-sections-known.json` for the three |
+| M7 (O8, O18) | SEO tags as on live (434 pages, `docs/seo-vs-live.md`) | Claude 6, in progress | Title, description, share title and picture, structured data. Where live has no value, ours stays. Compare again first, the list is from 2026-12-17. Then record `qa/seo-baseline.json` again. After M1 to M6 |
 
 Decided, nothing to do:
 - O1: live shows the same Package 3 flooring text as we do. O2: no new city photos.
@@ -65,7 +66,7 @@ Decided, nothing to do:
 
 | # | Question | Notes |
 |---|----------|-------|
-| O4, O5 | Take off what live does not have? The 20 new Reno articles, and the 151 `/cities/` addresses | **Remove nothing until the owner says so.** 140 of the 151 are on the client's design list (`content/client-design.json`). Many exist on live at an office address (`/bay-area/cities/albany-adu-builder/`), which we redirect to `/cities/…` |
+| | None open | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
 
 ## 6. Launch
 
