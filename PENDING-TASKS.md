@@ -30,7 +30,7 @@ CMS4 to CMS11 are done, see `HANDOFF.md`.
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| D4 | Load all blog posts into the online CMS database (CMS10): after the CMS deploy run `npm run import:all -- posts`, then `check:all`. Until then the CMS shows only the 20 Reno guides | Owner (needs the database login) | `docs/cms.md`, Blog posts |
+| | None open (D4 was done 2026-12-22, see `HANDOFF.md`) | | |
 
 ## 4. Re-work and design changes
 
