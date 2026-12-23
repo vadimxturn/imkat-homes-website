@@ -21,7 +21,7 @@ Status: **All 4 steps complete (29/29 ad landing pages built + 31 redirects list
 
 ## Step 1 city pages (14/14 built)
 
-All 14 pages share `content/landing/templates/city-lp.html`, `post-31409.css`, `city-lp-inline.css`, header `h959`, footer `f759`, and popup `6531` (`#GetaFreeQuote`). `/adu-sacramento/` additionally includes popup `30852` (`#GetaFreeQuoteADU`) and `post-30852.css`.
+All 14 pages share the components of `components/sections/landing/` (their text in `content/landing/shared-blocks.json`; until 2026-12-22 `content/landing/templates/city-lp.html`), `post-31409.css`, `city-lp-inline.css`, header `h959`, footer `f759`, and popup `6531` (`#GetaFreeQuote`). `/adu-sacramento/` additionally includes popup `30852` (`#GetaFreeQuoteADU`) and `post-30852.css`.
 
 | Address | Post ID | City (spelled) | Nearby areas | Form / redirect | Phone | Offers / dates | Notes & open questions |
 |---------|---------|----------------|--------------|-----------------|-------|----------------|------------------------|

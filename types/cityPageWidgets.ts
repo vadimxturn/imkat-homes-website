@@ -25,6 +25,8 @@ export interface HeadingData {
   html: Html;
   /** The page title drawn a second time (the phone hero): not a second <h1> */
   copy?: boolean;
+  /** A figure that stays as written, where the page script would count up to the main site's (public/wp/js/app.js) */
+  still?: boolean;
 }
 
 /** Where a photo, a list line or an icon box leads */

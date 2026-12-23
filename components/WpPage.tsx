@@ -22,7 +22,7 @@ import LandingTemplate from '@/components/templates/LandingTemplate';
 import OfficeHomeTemplate from '@/components/templates/OfficeHomeTemplate';
 import { officeHeroSource } from '@/lib/data/officeHomes';
 import { getLanding } from '@/lib/data/landings';
-import { landingHeroSource } from '@/lib/data/landingFragments';
+import { landingHeroSource } from '@/lib/data/landingBlocks';
 import { getSite } from '@/lib/data/sites';
 import { getCityPage } from '@/lib/data/cityPages';
 import { isClientDesign } from '@/lib/clientDesign';

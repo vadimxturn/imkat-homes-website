@@ -1,18 +1,18 @@
 {
- "_about": "Sections of the office-site home pages (/sacramento/, /bay-area/, /walnut-creek/, /san-jose/), in order. Blocks of type officeBlock are the main home page (content/wp/html/home.html) in the office words of content/local/<site>.json (lib/data/officeHomes.ts). Offer, areas and questions take their own text from that file too; the lines here are the same on every office site. Rendered by components/templates/OfficeHomeTemplate.tsx.",
+ "_about": "Sections of the office-site home pages (/sacramento/, /bay-area/, /walnut-creek/, /san-jose/), in order. Sections of type officeBlock are those of the main home page (content/live-pages/home/home.json, by name) in the office words of content/franchises/<site>.json (lib/data/officeHomes.ts). Offer, areas and questions take their own text from that file too; the lines here are the same on every office site. Rendered by components/templates/OfficeHomeTemplate.tsx.",
  "main": {
   "sections": [
    {
     "type": "officeBlock",
-    "block": "hero"
+    "section": "hero"
    },
    {
     "type": "officeBlock",
-    "block": "types"
+    "section": "typesBuild"
    },
    {
     "type": "officeBlock",
-    "block": "backyard"
+    "section": "client/intro"
    },
    {
     "type": "officeOffer",
@@ -23,39 +23,39 @@
    },
    {
     "type": "officeBlock",
-    "block": "models"
+    "section": "modelTabs"
    },
    {
     "type": "officeBlock",
-    "block": "calculator"
+    "section": "financeCalculator"
    },
    {
     "type": "officeBlock",
-    "block": "reviews"
+    "section": "reviewsWall"
    },
    {
     "type": "officeBlock",
-    "block": "benefits"
+    "section": "benefitCards"
    },
    {
     "type": "officeBlock",
-    "block": "openHouse"
+    "section": "client/openHouse"
    },
    {
     "type": "officeBlock",
-    "block": "projects"
+    "section": "overBuiltFamilies"
    },
    {
     "type": "officeBlock",
-    "block": "interior"
+    "section": "client/interior"
    },
    {
     "type": "officeBlock",
-    "block": "process"
+    "section": "processSteps"
    },
    {
     "type": "officeBlock",
-    "block": "financing"
+    "section": "client/financing"
    },
    {
     "type": "officeAreas",
@@ -74,7 +74,7 @@
    },
    {
     "type": "officeBlock",
-    "block": "blog"
+    "section": "latestCards"
    },
    {
     "type": "officeFaq",

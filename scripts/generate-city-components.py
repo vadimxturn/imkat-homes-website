@@ -7,6 +7,11 @@ scripts/extract-city-pages.py stops when a copied city page has a section struct
   3. python3 scripts/generate-city-components.py
   4. python3 scripts/extract-city-pages.py, then npx tsc --noEmit and the checks of docs/rebuild-plan.md
 
+The stored copies of the city pages were removed on 2026-12-22: every city page is the client's own design now
+(content/client-design.json) and nothing read them. Before running this, put them back from git history:
+  git log --diff-filter=D --format=%h -1 -- content/wp/html/cities-alameda-adu-builder.html
+  git checkout <that commit>^ -- content/wp/html
+
 It reads one copied page per layout (REP: the one with every optional widget) and every city page of
 content/wp/recaptured.json, and writes:
   components/sections/city-live/l<layout>/<Section>.tsx   each section's containers, classes and settings as on live,

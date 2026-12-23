@@ -1,3 +1,4 @@
+import type { LiveContext } from '@/components/sections/live/context';
 import type { CityLanding, LandingLine } from '@/types/landing';
 
 /** What every landing section gets besides its own settings */
@@ -8,7 +9,9 @@ export interface LandingContext {
   /** Fills the {tokens} of template text */
   t: (text: string) => string;
   href: (href: string) => string;
-  /** The page fixes for a piece of captured HTML; the first photos of the page load at once */
+  /** What the blocks drawn with the live widgets get (components/sections/live/widgets.tsx) */
+  live: LiveContext;
+  /** The page fixes for a piece of HTML, photos loading when the visitor gets near them */
   polish: (html: string) => string;
 }
 

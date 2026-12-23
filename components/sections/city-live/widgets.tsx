@@ -29,6 +29,8 @@ import type { CityPageContext } from './context';
 
 interface BoxProps {
   id: string;
+  /** The container's tag, when Elementor drew it as a <section> */
+  as?: 'div' | 'section';
   /** Elementor's classes after "elementor-element elementor-element-<id>", in its order */
   cls: string;
   /** Elementor's settings of the container, as on the live page */
@@ -44,7 +46,7 @@ interface BoxProps {
 }
 
 /** An Elementor container; a "boxed" one holds its content in an inner box; with `to` it is a link */
-export function Box({ id, cls, settings, anchor, to, lead, more, children }: BoxProps) {
+export function Box({ id, as: Tag = 'div', cls, settings, anchor, to, lead, more, children }: BoxProps) {
   const boxed = cls.split(' ').includes('e-con-boxed');
   const attrs = {
     className: `${lead ? `${lead} ` : ''}elementor-element elementor-element-${id} ${cls}`,
@@ -61,7 +63,7 @@ export function Box({ id, cls, settings, anchor, to, lead, more, children }: Box
       {inside}
     </a>
   ) : (
-    <div {...attrs}>{inside}</div>
+    <Tag {...attrs}>{inside}</Tag>
   );
 }
 

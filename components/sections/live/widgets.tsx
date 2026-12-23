@@ -41,6 +41,8 @@ function inOrder(children: ReactNode, order: string[] | undefined): ReactNode {
 }
 
 interface BoxProps extends NodeProps {
+  /** The container's tag, when Elementor drew it as a <section> */
+  as?: 'section';
   cls?: string;
   anchor?: string;
   /** The container is a link */
@@ -84,7 +86,7 @@ const VIDEO = {
 };
 
 /** A container; `cls` when it is not a plain full-width flex box inside another */
-export function Box({ id, cls = CHILD, settings, anchor, to, video, bare, css, tab, c, children }: BoxProps) {
+export function Box({ id, as, cls = CHILD, settings, anchor, to, video, bare, css, tab, c, children }: BoxProps) {
   const href = to && c.hrefOf(to.href);
   const tabbed = tabOf(tab);
   const lead = tabbed.lead;
@@ -94,6 +96,7 @@ export function Box({ id, cls = CHILD, settings, anchor, to, video, bare, css, t
   return (
     <W.Box
       id={c.idOf(id)}
+      as={as}
       to={to && { ...to, href: href! }}
       cls={c.clsOf(id) ?? cls}
       settings={settingsOf(c, id, settings)}

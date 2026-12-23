@@ -11,7 +11,7 @@ ns = {}
 src = open(os.path.join(REPO, "tools", "clean_calc.py")).read().split("\ndone = 0")[0]
 exec(compile(src.replace("REPO = sys.argv[1]", "REPO = None"), "clean_calc", "exec"), ns)
 ALT = "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY1MzEiLCJ0b2dnbGUiOmZhbHNlfQ=="
-files = [os.path.join(REPO, "content/landing/templates/city-lp.html")] + sorted(glob.glob(os.path.join(REPO, "content/landing/general/*.html"))) + sorted(glob.glob(os.path.join(REPO, "content/landing/single/*.html")))
+files = sorted(glob.glob(os.path.join(REPO, "content/landing/general/*.html"))) + sorted(glob.glob(os.path.join(REPO, "content/landing/single/*.html")))
 done = 0
 for fp in files:
     raw = open(fp).read()

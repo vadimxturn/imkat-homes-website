@@ -394,7 +394,7 @@ export interface LandingAreasSection {
   button: Link;
 }
 
-/** A block every city landing page shows from the template (content/landing/templates/city-lp.html) */
+/** A block every city landing page shows from the template (content/landing/shared-blocks.json) */
 export interface LandingBlockSection {
   type: 'landingBlock';
   block: 'proof' | 'calculator' | 'family' | 'reasons' | 'models' | 'whyImkat' | 'projects' | 'process' | 'financing' | 'reviews' | 'faq' | 'estimate' | 'scripts';
@@ -405,10 +405,11 @@ export type LandingSectionType = LandingSection['type'];
 
 // ---- office-site home pages (content/templates/office-home-page.json)
 
-/** A block of the main home page, in the office's words (lib/data/officeHomes.ts) */
+/** A section of the main home page, in the office's words (lib/data/officeHomes.ts) */
 export interface OfficeBlockSection {
   type: 'officeBlock';
-  block: 'hero' | 'types' | 'backyard' | 'models' | 'calculator' | 'reviews' | 'benefits' | 'openHouse' | 'projects' | 'interior' | 'process' | 'financing' | 'blog';
+  /** Its name in content/live-pages/home/home.json */
+  section: string;
 }
 
 /** The office's own offer, with the estimate button */

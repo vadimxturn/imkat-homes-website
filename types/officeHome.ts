@@ -1,5 +1,6 @@
 // An office site's home page (/sacramento/, /bay-area/, /walnut-creek/, /san-jose/): its entry in content/franchises/<site>.json
 import type { PagePath } from './content';
+import type { LivePage } from './livePage';
 
 export interface OfficeOffer {
   eyebrow?: string;
@@ -29,8 +30,8 @@ export interface OfficeHome {
   cities: OfficeCity[];
   faqHead: { title: string; text: string };
   faq: OfficeQuestion[];
-  /** The main home page's blocks in the office's words, with its phone number and links */
-  blocks: Record<string, string>;
-  /** The same phone number and links for a piece of HTML */
+  /** The main home page with its sections in the office's words */
+  page: LivePage;
+  /** A piece of HTML with the office's phone number and links */
   localize: (html: string) => string;
 }

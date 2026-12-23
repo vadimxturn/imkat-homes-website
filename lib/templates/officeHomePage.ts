@@ -4,7 +4,7 @@ import { loadTemplate, type LoadedTemplate } from '@/lib/templates/load';
 import type { OfficeHomeSection, OfficeHomeSectionType } from '@/types/templates';
 
 const REQUIRED: Record<OfficeHomeSectionType, string[]> = {
-  officeBlock: ['block'],
+  officeBlock: ['section'],
   officeOffer: ['name', 'button.href'],
   officeAreas: ['eyebrow', 'search', 'count', 'empty.text', 'empty.link.label', 'empty.link.href', 'empty.after', 'more'],
   officeFaq: ['eyebrow', 'help.title', 'help.text', 'help.link.label', 'help.link.href'],

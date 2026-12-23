@@ -52,11 +52,13 @@ export function photo(p: Photo): string {
 }
 
 const HEADING_CLASS = 'elementor-heading-title elementor-size-default';
+// takes the count-up in place of the figure after it
+const STILL = '<span class="elementor-heading-title" aria-hidden="true" style="display:none!important"></span>';
 /** `copy`: the phone copy of the page title, a heading for screen readers but not a second <h1> (lib/seo.js singleH1) */
 export const heading = (d: HeadingData, copy = false): string =>
   copy
     ? `<div role="heading" aria-level="1" style="text-wrap:balance" class="${HEADING_CLASS}">${d.html}</div>`
-    : `<${d.tag} class="${HEADING_CLASS}">${d.html}</${d.tag}>`;
+    : `${d.still ? STILL : ''}<${d.tag} class="${HEADING_CLASS}">${d.html}</${d.tag}>`;
 
 const linkAttrs = (to: LinkTo) => attrs([['href', to.href], ['target', to.target], ['rel', to.rel]]);
 

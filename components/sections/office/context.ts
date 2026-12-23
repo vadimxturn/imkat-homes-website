@@ -1,3 +1,4 @@
+import type { LiveContext } from '@/components/sections/live/context';
 import type { OfficeHome } from '@/types/officeHome';
 
 /** What every office home section gets besides its own settings */
@@ -7,7 +8,9 @@ export interface OfficeContext {
   t: (text: string) => string;
   /** A page address on this office site when it has the page, else the main site's */
   href: (href: string) => string;
-  /** The page fixes for a piece of HTML; the first photos of the page load at once */
+  /** What the main home page's sections get (components/sections/live/LiveSection.tsx) */
+  live: LiveContext;
+  /** The page fixes for a piece of HTML, photos loading when the visitor gets near them */
   polish: (html: string) => string;
 }
 

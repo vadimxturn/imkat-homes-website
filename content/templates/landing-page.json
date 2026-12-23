@@ -1,5 +1,5 @@
 {
- "_about": "Sections of the city ad landing pages (/stockton/, /adu-sacramento/ …; content/landing/city-pages.json), in order. \"lines\" are the template wording of the lines a city may word its own way (its \"lines\" in city-pages.json). Text may use {city}, {quote} (the estimate popup) and the line names ({team}, {areasTitle} …). Blocks of type landingBlock come from content/landing/templates/city-lp.html (lib/data/landingFragments.ts). Rendered by components/templates/LandingTemplate.tsx.",
+ "_about": "Sections of the city ad landing pages (/stockton/, /adu-sacramento/ …; content/landing/city-pages.json), in order. \"lines\" are the template wording of the lines a city may word its own way (its \"lines\" in city-pages.json). Text may use {city}, {quote} (the estimate popup) and the line names ({team}, {areasTitle} …). Blocks of type landingBlock hold the text of content/landing/shared-blocks.json (lib/data/landingBlocks.ts). Rendered by components/templates/LandingTemplate.tsx.",
  "main": {
   "lines": {
    "team": "one CA team",
