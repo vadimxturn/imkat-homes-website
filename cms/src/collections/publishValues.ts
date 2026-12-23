@@ -8,8 +8,17 @@ import { mergeValues } from '../contentTypes/mergePublish';
 import { cleanValues, type Obj, type ValueType } from '../contentTypes/valueTypes';
 
 const refuse = (why: string, status = 409) => new APIError(why, status, null, true);
-/** Set by the import only: a request cannot point an entry at another page */
-export const fixed = (f: Field): Field => ({ ...f, access: { create: () => false, update: () => false } }) as Field;
+/**
+ * Set by the import only: a request cannot point an entry at another page. The value a request sends is dropped; on a
+ * normal save Payload then puts the entry's own value back, but not on Restore. Without the hook the required fields
+ * are empty there, and the restore is refused after the file was written.
+ */
+export const fixed = (f: Field): Field =>
+  ({
+    ...f,
+    access: { create: () => false, update: () => false },
+    hooks: { beforeChange: [({ value, previousValue }: { value?: unknown; previousValue?: unknown }) => (value === undefined ? previousValue : value)] },
+  }) as Field;
 
 /** An uploaded photo ("photoMedia") takes the place of the address beside it ("photo"), also inside lists */
 async function useUploads(node: unknown, req: PayloadRequest): Promise<void> {
