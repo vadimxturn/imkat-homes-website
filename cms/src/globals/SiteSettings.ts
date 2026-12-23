@@ -1,7 +1,7 @@
 import { APIError, type Field, type GlobalConfig } from 'payload';
 import { isSuper, loggedIn, superOnly } from '../access/roles';
 import { ConflictError, contentStore } from '../cityPages/store';
-import { SITES_FILE, sitesToJson } from '../contentTypes/sites';
+import { SITES_FILE, sitesProblem, sitesToJson } from '../contentTypes/sites';
 import { notSuper } from '../admin/plain';
 
 const siteGroupFields = (hasRegion: boolean): Field[] => [
@@ -34,7 +34,13 @@ export const SiteSettings: GlobalConfig = {
         const source = (data.source ?? originalDoc?.source) as string;
         const fileSha = (data.fileSha ?? originalDoc?.fileSha) as string;
         if (!source || !fileSha) return data;
-        const { text, changed } = sitesToJson(source, { main: data.main ?? originalDoc?.main, reno: data.reno ?? originalDoc?.reno });
+        const nextData = {
+          main: data.main ? { ...(originalDoc?.main ?? {}), ...data.main } : originalDoc?.main,
+          reno: data.reno ? { ...(originalDoc?.reno ?? {}), ...data.reno } : originalDoc?.reno,
+        };
+        const problem = sitesProblem(source, nextData);
+        if (problem) throw new APIError(problem, 400, null, true);
+        const { text, changed } = sitesToJson(source, nextData);
         if (!changed) return data;
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';
         try {
