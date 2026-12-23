@@ -339,6 +339,32 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS10 | **Blog posts in the CMS** (session cms-create-posts, 2026-12-22): an editor for all 215 posts (the 195 captured ones had none), and creating a new post that shows on the website and in the blog list. The website's design is not touched | `cms/src/collections/Posts.ts`, `cms/src/contentTypes/posts.ts`, `cms/src/components/Post*` (new), `content/blog-posts/` (new), `lib/data/posts.ts`, `lib/html/postFields.mjs` (new), `lib/blogList.js`, `app/wp-data/`, `scripts/extract-blog-posts.mjs` (new) | Done 2026-12-22; files unlocked. Checked on a local CMS and a local build: edits, new posts for both blogs, taking one off, clashes, roles, bad values and used addresses refused; round trip of all 215 posts; migration on an empty and on an old database; both builds; 878 pages the same as before, live-check nothing new, SEO 0 critical. **After the deploy: D4 in `PENDING-TASKS.md`.** How it works: `docs/cms.md`, Blog posts. Not tested: an uploaded photo (CMS13) |
 | CMS11 | **New projects and events in the CMS** (session cms-create-new, 2026-12-22): "Create new" for both, main site and Reno; the website builds the page, its cards, search data and sitemap entry from the new file | `cms/src/collections/newEntries.ts`, `cms/src/contentTypes/newEntry.ts`, `lib/data/newEntries.ts`, `lib/data/projectCards.ts` (new); Projects and Events in `cms/src/`; `lib/content.js`, `lib/events.js`, `lib/data/`; migration `20261222_070219_new_entries` | Done 2026-12-22; files unlocked. Checked: a project and an event for each site made in a local CMS and seen on a local build at 1280 and 375, bad and used addresses refused, round trip, both builds, all 1,292 existing pages built the same as before, live-check nothing new, SEO 0 critical. How it works: `docs/cms.md`. Not tested: an uploaded photo (CMS13) |
 
+## LOCKED: CMS tasks CMS14 to CMS39 (owner's approval, 2026-12-23)
+
+> The owner's main session (**coordinator**) reviews and merges every branch. **Personal Claude and Antigravity work only in their
+> task's worktree (`~/Desktop/imkat-homes-tasks/`) and branch, and never commit to or push `main`.** For these tasks Antigravity
+> may change code. Each folder has its instructions in `TASK.md`. A wave starts when the one before it is merged.
+> Other sessions: do not edit `cms/`, `app/api/lead/route.js`, or the files named below until their row says merged.
+
+| # | Task | Branch | Files (from `cms/src/` unless named) | Status |
+|---|------|--------|--------------------------------------|--------|
+| CMS14 | Restore of older versions | `claude/cms14-restore` | `collections/SitePages.ts`, `ValuePages.ts`, `publishValues.ts` | Wave 1, open |
+| CMS16 | Site settings: checks on values | `antigravity/cms16-settings-checks` | `globals/SiteSettings.ts`, `contentTypes/sites.ts` | Wave 1, open |
+| CMS19 | SEO and City pages: text checks | `antigravity/cms19-seo-city-checks` | `collections/SeoPages.ts`, `ClientCityPages.ts` | Wave 1, open |
+| CMS24 | Lead endpoint: log and error answers | `antigravity/cms24-lead-endpoint` | `app/api/lead/route.js` (website) | Wave 1, open |
+| CMS27 | New office: address check | `antigravity/cms27-office-address` | `collections/Franchises.ts` | Wave 1, open |
+| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2 |
+| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2 |
+| CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | Wave 2 |
+| CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
+| CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | Wave 3, after CMS15 |
+| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | Wave 3 |
+| CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | Wave 3, after CMS22 |
+| CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | Wave 4 |
+| CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | Wave 4, after CMS21 |
+| CMS20 | Main phone everywhere | `claude/cms20-main-phone` | `lib/text/phone.ts`, `content/wp/shell*.json` and their readers (website) | Wave 5 |
+| CMS26 | Build result on the home screen | `antigravity/cms26-build-result` | `components/Home.tsx`, `HomeView.tsx`, `payload.config.ts` | Wave 5 |
+
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
 Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app.js`, `tools/`, and the CMS (`cms/`, `payload.config.js`). Session B stays out of these. Session A: add your own tasks here.

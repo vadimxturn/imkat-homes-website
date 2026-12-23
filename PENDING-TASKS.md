@@ -1,16 +1,16 @@
 # IMKAT: tasks not done yet
 
-Only unfinished work. Updated 2026-12-22. When a task is finished, delete its row here and move it to "Done" in
+Only unfinished work. Updated 2026-12-23. When a task is finished, delete its row here and move it to "Done" in
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
-**Start here (checked 2026-12-22 against the code, git and the test site)**
-- In progress: nothing.
+**Start here (updated 2026-12-23)**
+- In progress: CMS tasks CMS14 to CMS39, approved by the owner on 2026-12-23. List, branches and locked files: `HANDOFF.md`.
 - Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
 - Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
-- **A Claude session can start now: nothing.**
-- D5 done by the owner on 2026-12-22. CMS13 not needed (owner, 2026-12-22): editors paste a photo's web address, uploads are not kept online.
-- **The code part is finished.** Only the launch (section 6) is left; the client does it.
+- A Claude session can start only a task it was given in that list.
+- D5 done by the owner on 2026-12-22. CMS13 (photo uploads) is wanted after all (owner, 2026-12-23): now CMS39.
+- The website's code part is finished; its launch (section 6) is with the client.
 
 **Who is who**
 - **Claude 1**: session "Imkat pending work list" (made this list)
@@ -32,7 +32,8 @@ Only unfinished work. Updated 2026-12-22. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| | None open | | |
+| CMS14, 15, 20, 21, 29, 32, 33 | See `HANDOFF.md` | Personal Claude | One branch per task |
+| CMS16, 19, 22, 23, 24, 25, 26, 27, 39 | See `HANDOFF.md` | Antigravity | One branch per task |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
