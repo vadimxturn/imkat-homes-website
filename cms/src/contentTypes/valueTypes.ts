@@ -233,6 +233,20 @@ export const FAQ_SETS: Record<string, { name: string; usedOn: string }> = {
 const oneParagraph = (html: string) => (/^<p>[^<]*<\/p>$/.test(html) ? html.slice(3, -4) : html);
 const headIn = (k: string, v: string) => (k === 'title' ? v.replace(/<br\s*\/?>/g, '\n') : oneParagraph(v));
 const headOut = (k: string, v: string) => (k === 'title' ? v.replace(/\s*\n\s*/g, '<br/>') : k === 'button' || /^</.test(v) ? v : `<p>${v}</p>`);
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+/** Only the words: no tags, entities decoded, no white space, no {site} */
+const bare = (html: string) =>
+  html
+    .replaceAll('{site}', '')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&(?:#x([0-9a-f]+)|#(\d+)|(\w+));/gi, (all, hex, dec, name) => (name ? (ENTITIES[name] ?? all) : String.fromCodePoint(hex ? parseInt(hex, 16) : Number(dec))))
+    .replace(/\s+/g, '');
+/** Whether the stored search data (FAQPage) says the same as the questions: number, order, questions and answers */
+function sameAsSearchData(questions: Obj[], schema: unknown): boolean {
+  if (typeof schema !== 'string') return false;
+  const live = JSON.parse(schema).mainEntity as Obj[];
+  return live.length === questions.length && questions.every((q, i) => bare(q.question) === bare(live[i]!.name) && bare(q.answer) === bare(live[i]!.acceptedAnswer.text));
+}
 export const faqSets: ValueType = {
   slug: 'faq-sets',
   labels: { ...HEAD, questions: 'Questions' },
@@ -267,7 +281,9 @@ export const faqSets: ValueType = {
         const answers = Object.fromEntries((base.questions as Obj[]).flatMap((q, i) => (v.questions[i].answer === q.answer ? [] : [[q.id, v.questions[i].answer]])));
         own.answers = answers;
       }
-      own.edited = true; // the site makes the search data from the questions (lib/data/faq.ts)
+      // the site then makes the search data from the questions (lib/data/faq.ts); back to the live texts, it uses the live data
+      if (sameAsSearchData(v.questions, own.schema ?? base.schema)) delete own.edited;
+      else own.edited = true;
     }
     return [stringify(own, text!, 1), ...(baseText ? [baseText] : [])];
   },
