@@ -5,6 +5,7 @@ import moreCities from "@/content/extra/cities.json";
 import { liveCopy } from "@/lib/clientDesign";
 import { localBusinessSchema } from "@/lib/schema/business";
 import type { PageRecord } from "@/types/content";
+import { withMainPhone } from "@/lib/text/phone";
 
 const LIKE = "/cities/auburn-adu-builder/";
 // a city copied from its live office page (tools/recapture.py) is on the city template 29170, like this main city page
@@ -18,7 +19,7 @@ interface OfficeCity {
   description: string;
   hero: string;
 }
-const CITIES = moreCities as Record<string, OfficeCity>;
+const CITIES = withMainPhone(moreCities as Record<string, OfficeCity>);
 
 const esc = (s: string) =>
   s

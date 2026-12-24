@@ -6,6 +6,7 @@ import path from 'node:path';
 import { ContentError } from '@/lib/data/validate';
 import { decode } from '@/lib/html/elements';
 import type { SiteSettings } from '@/types/site';
+import { withMainPhone } from '@/lib/text/phone';
 
 export interface Faq {
   /** The head of the block, as HTML (the title has a line break) */
@@ -28,7 +29,7 @@ function read(name: FaqName): Faq {
   const done = files.get(name);
   if (done) return done;
   const where = `content/faq/${name}.json`;
-  const { base, answers = {}, ...own } = JSON.parse(fs.readFileSync(path.join(process.cwd(), where), 'utf8')) as FaqFile;
+  const { base, answers = {}, ...own } = withMainPhone(JSON.parse(fs.readFileSync(path.join(process.cwd(), where), 'utf8'))) as FaqFile;
   const from = base && read(base);
   // a set with its own questions keeps its own search data when its base is edited
   const faq = { ...from, ...own, edited: own.edited ?? (own.questions ? false : from?.edited) } as Faq;

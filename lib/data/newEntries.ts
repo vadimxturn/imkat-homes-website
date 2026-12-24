@@ -16,6 +16,7 @@ import type { ProjectFields } from '@/lib/html/projectFields.mjs';
 import type { PagePath, PageRecord, SiteId } from '@/types/content';
 import type { Photo } from '@/types/cityPageWidgets';
 import type { EventsData, ProjectListData } from '@/types/liveBlocks';
+import { withMainPhone } from '@/lib/text/phone';
 
 type Kind = 'project' | 'event';
 interface NewEntry {
@@ -27,7 +28,7 @@ interface NewEntry {
 export type NewProject = NewEntry & ProjectFields;
 export type NewEvent = NewEntry & EventFields;
 
-const RECORDS = { main: mainPages as unknown as Record<string, PageRecord>, reno: renoPages as unknown as Record<string, PageRecord> };
+const RECORDS = withMainPhone({ main: mainPages as unknown as Record<string, PageRecord>, reno: renoPages as unknown as Record<string, PageRecord> });
 /** The stored page whose shared parts a new page takes */
 export const BASE: Record<Kind, Record<SiteId, PagePath>> = {
   project: { main: '/project/393-sqft-adu/', reno: '/reno/project/393-sqft-adu/' },
@@ -47,7 +48,7 @@ function load<T extends NewEntry>(kind: Kind, check: (e: T, where: string) => vo
     const dir = path.join(process.cwd(), DIR[kind], site);
     for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
       const where = `${DIR[kind]}/${site}/${f}`;
-      const data = record(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), where);
+      const data = record(withMainPhone(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))), where);
       if (!isNew(data)) continue;
       const p = pagePath(data.path, `${where}: path`);
       if (!ADDRESS[kind].test(p) || p.startsWith('/reno/') !== (site === 'reno') || !p.endsWith(`/${f.replace(/\.json$/, '')}/`)) throw new ContentError(`${where}: "${p}" is not the address of this file`);

@@ -8,6 +8,7 @@ import { cardsIn, postChanges, writePostCard, writePostCards, type PostFields } 
 import { pageCopies } from '@/lib/data/pageCopies';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
 import type { PostCopy } from '@/types/pageCopy';
+import { withMainPhone } from '@/lib/text/phone';
 
 export interface PostFile extends PostFields {
   path: PagePath;
@@ -27,7 +28,7 @@ const ORIGIN = 'https://imkatconstruction.com';
 function load(site: SiteId): PostFile[] {
   return fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).sort().map((f) => {
     const where = `content/blog-posts/${site}/${f}`;
-    const p = JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')) as PostFile;
+    const p = withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8'))) as PostFile;
     if (p.path !== `${site === 'reno' ? '/reno' : ''}/${f.slice(0, -5)}/`) throw new Error(`${where}: "path" is not the address the file is named after`);
     if (!p.title || !p.category || !p.photo?.url || !p.parts?.length) throw new Error(`${where}: title, category, photo and parts are needed`);
     if (Number.isNaN(Date.parse(p.date))) throw new Error(`${where}: "${p.date}" is not a date like "December 18, 2026"`);

@@ -6,6 +6,7 @@ import { ContentError } from '@/lib/data/validate';
 import type { FaqItem } from '@/components/sections/shared/FaqSection';
 import type { PagePath } from '@/types/content';
 import type { FaqHead } from '@/types/templates';
+import { withMainPhone } from '@/lib/text/phone';
 
 export interface ClientPackage {
   n: number;
@@ -17,7 +18,7 @@ export interface ClientPackage {
   photo: string;
   sections: { title: string; items: { label: string; value: string; images: string[] }[] }[];
 }
-const packages = file as unknown as Record<PagePath, ClientPackage>;
+const packages = withMainPhone(file as unknown as Record<PagePath, ClientPackage>);
 const siteOf = (p: string) => (p.startsWith('/reno/') ? '/reno' : '');
 
 export const getClientPackage = (p: string): ClientPackage | undefined => packages[p as PagePath];

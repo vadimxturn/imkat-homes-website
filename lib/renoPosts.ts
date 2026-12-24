@@ -7,6 +7,7 @@ import { addedPosts, isoDay } from '@/lib/data/postEdits';
 import { plain } from '@/lib/html/elements';
 import type { PageRecord } from '@/types/content';
 import type { Post } from '@/types/post';
+import { withMainPhone } from '@/lib/text/phone';
 
 interface GuideMeta {
   path: string;
@@ -44,7 +45,7 @@ function faqSchema(post: Post): string | undefined {
 export function buildRenoPosts(captured: Record<string, PageRecord>): Record<string, PageRecord> {
   const frame = captured[RENO_GUIDE_FRAME];
   if (!frame) throw new Error(`lib/renoPosts.ts: frame page ${RENO_GUIDE_FRAME} not found`);
-  const meta = new Map((renoGuides as GuideMeta[]).map((g) => [g.path, g]));
+  const meta = new Map(withMainPhone(renoGuides as GuideMeta[]).map((g) => [g.path, g]));
   const pages: Record<string, PageRecord> = {};
   for (const post of allPosts()) {
     const m = meta.get(post.path);

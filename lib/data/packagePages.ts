@@ -1,9 +1,10 @@
 // The interior package pages (content/package-pages.json). The finishes of a package are written once, for both sites.
 import data from '@/content/package-pages.json';
 import type { Finish, FinishGroup, InteriorPackage } from '@/types/package';
+import { withMainPhone } from '@/lib/text/phone';
 
-const finishes = data.finishes as Record<string, Record<FinishGroup, Finish[]>>;
-const pages = data.pages as Record<string, Omit<InteriorPackage, 'site' | 'finishes'>>;
+const finishes = withMainPhone(data.finishes) as Record<string, Record<FinishGroup, Finish[]>>;
+const pages = withMainPhone(data.pages) as Record<string, Omit<InteriorPackage, 'site' | 'finishes'>>;
 
 export const packagePaths = Object.keys(pages);
 
