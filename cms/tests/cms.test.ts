@@ -1,0 +1,361 @@
+// What the CMS must always do, checked through its own API with real logins: the roles, drafts, Publish, refused values
+// and Restore, on all 13 screens. Started by tests/run.mjs (npm test), which gives it an empty database filled from a
+// copy of content/. Every check runs, also after one fails; the end lists the failed ones.
+import fs from 'node:fs';
+import path from 'node:path';
+import { randomBytes } from 'node:crypto';
+import { getPayload, handleEndpoints } from 'payload';
+import config from '@payload-config';
+import { contentStore } from '../src/cityPages/store';
+import { isLocalDb } from '../src/localDb';
+
+type Obj = Record<string, any>;
+const root = process.env.CONTENT_ROOT ?? '';
+if (!isLocalDb() || !/\/imkat_cms_tests_\w+$/.test(process.env.DATABASE_URL ?? '') || !path.basename(root).startsWith('imkat-cms-tests-') || !contentStore().name.startsWith('local files')) {
+  console.error('Start the tests with "npm test": they need their own database and their own copy of the content files.');
+  process.exit(2);
+}
+
+// ---- the results
+
+const failed: string[] = [];
+let checks = 0;
+function check(what: string, good: unknown, found?: unknown) {
+  checks++;
+  if (good) return;
+  failed.push(what);
+  console.log(`  FAILED  ${what}${found === undefined ? '' : `\n          found: ${(typeof found === 'string' ? found : JSON.stringify(found) ?? 'nothing').slice(0, 400)}`}`);
+}
+async function part(name: string, run: () => Promise<void>) {
+  const before = failed.length;
+  try {
+    await run();
+  } catch (e) {
+    check(`${name}: runs to its end`, false, e instanceof Error ? e.stack : String(e));
+  }
+  console.log(`${failed.length === before ? 'ok     ' : 'FAILED '} ${name}`);
+}
+
+// ---- the website's files
+
+const read = () => new Map((fs.readdirSync(root, { recursive: true, withFileTypes: true })).filter((f) => f.isFile()).map((f) => {
+  const file = path.join(f.parentPath, f.name);
+  const { mtimeMs, size } = fs.statSync(file);
+  return [path.relative(root, file).replaceAll('\\', '/'), `${mtimeMs} ${size}`] as const;
+}));
+const original = new Map([...read().keys()].map((f) => [f, fs.readFileSync(path.join(root, f))]));
+let stamps = read();
+/** The files that are not as they were when the tests started */
+function changedFiles(): string[] {
+  const now = read();
+  const out = [...original.keys()].filter((f) => !now.has(f));
+  for (const [f, stamp] of now) if (stamps.get(f) !== stamp && !original.get(f)?.equals(fs.readFileSync(path.join(root, f)))) out.push(f);
+  return out.sort();
+}
+/** Puts the files back, so a failed check does not spoil the next one */
+function resetFiles(changed = changedFiles()) {
+  if (!changed.length) return;
+  for (const f of changed) {
+    const was = original.get(f);
+    if (was) fs.writeFileSync(path.join(root, f), was);
+    else fs.rmSync(path.join(root, f));
+  }
+  stamps = read();
+}
+/** Where two JSON values differ: one entry for each place */
+function places(a: any, b: any, at = ''): string[] {
+  if (a && b && typeof a === 'object' && typeof b === 'object') return [...new Set([...Object.keys(a), ...Object.keys(b)])].flatMap((k) => places(a[k], b[k], `${at}/${k}`));
+  return a === b ? [] : [at];
+}
+const changedPlaces = (file: string) => places(JSON.parse(original.get(file)?.toString('utf8') ?? 'null'), JSON.parse(fs.readFileSync(path.join(root, file), 'utf8')));
+
+// ---- the API, as a browser uses it
+
+const payload = await getPayload({ config });
+payload.logger.level = 'silent'; // many checks ask for a refusal; a failed check prints the answer itself
+const password = randomBytes(16).toString('hex');
+type User = string | null;
+async function api(user: User, method: string, url: string, body?: Obj): Promise<{ status: number; body: Obj; why: string }> {
+  const res = await handleEndpoints({
+    config,
+    request: new Request(`http://localhost${`/api${url}`}`, {
+      method,
+      headers: { 'content-type': 'application/json', ...(user && { authorization: `JWT ${user}` }) },
+      ...(body && { body: JSON.stringify(body) }),
+    }),
+  });
+  const json = (await res.json().catch(() => ({}))) as Obj;
+  return { status: res.status, body: json, why: `${res.status} ${JSON.stringify(json.errors ?? json.message ?? '')}` };
+}
+async function user(name: string, role: string, sites: string[]): Promise<string> {
+  const email = `${name}@example.test`;
+  await payload.create({ collection: 'users', data: { name, email, password, role, sites } as never, overrideAccess: true });
+  const { body, why } = await api(null, 'POST', '/users/login', { email, password });
+  if (!body.token) throw new Error(`${name} cannot log in: ${why}`);
+  return body.token as string;
+}
+const superAdmin = await user('super', 'super_admin', []);
+const sacramento = await user('sacramento', 'franchise_admin', ['sacramento']);
+const reno = await user('reno', 'franchise_admin', ['reno']);
+const seo = await user('seo', 'seo_editor', ['sacramento']);
+
+const list = async (who: User, slug: string, where = ''): Promise<Obj[]> => (await api(who, 'GET', `/${slug}?limit=1000&depth=0${where && `&${where}`}`)).body.docs ?? [];
+const is = (field: string, value: string) => `where[${field}][equals]=${encodeURIComponent(value)}`;
+const get = async (slug: string, id: unknown, draft = false) => (await api(superAdmin, 'GET', `/${slug}/${id}?depth=0${draft ? '&draft=true' : ''}`)).body;
+const publish = (who: User, slug: string, id: unknown, data: Obj) => api(who, 'PATCH', `/${slug}/${id}?depth=0`, { ...data, _status: 'published' });
+const lastPublished = async (slug: string, id: unknown) => (await list(superAdmin, `${slug}/versions`, `${is('parent', String(id))}&${is('version._status', 'published')}&sort=-updatedAt`))[0];
+
+/** An entry without what each save changes: dates, row ids, file ids; an empty field is null or '' */
+const plain = (v: any): any =>
+  Array.isArray(v) ? v.map(plain)
+  : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k, x]) => !['id', 'updatedAt', 'createdAt', 'fileSha'].includes(k) && x !== null && x !== '').map(([k, x]) => [k, plain(x)]))
+  : v;
+const same = (a: Obj, b: Obj) => !places(plain(a), plain(b)).length;
+/** Puts an entry back as the import does, so a failed check does not spoil the next one */
+async function resetEntry(slug: string, was: Obj) {
+  if (!same(await get(slug, was.id), was)) await payload.update({ collection: slug as never, id: was.id, data: { ...was, _status: 'published' } as never, context: { importing: true }, overrideAccess: true });
+}
+
+// ---- the 13 screens: an entry of each, and one change to it
+
+const more = (field: string) => (d: Obj): Obj => ({ [field]: `${d[field]} today` });
+const isQuestions = (v: unknown): v is Obj[] => Array.isArray(v) && Boolean(v[0]?.question);
+/** The first plain sentence of a website page */
+const sentence = (d: Obj) => Object.keys(d.values).find((k) => typeof d.values[k] === 'string' && /^[A-Z][A-Za-z ,.’']{24,200}$/.test(d.values[k]));
+const pageText = (d: Obj): Obj => ({ values: { ...d.values, [sentence(d)!]: `${d.values[sentence(d)!]} today` } });
+/** `places`: how often the file holds the changed value, 1 unless given */
+interface Screen { slug: string; where: string; edit: (d: Obj) => Obj; file: string | RegExp; places?: number }
+const SCREENS: Screen[] = [
+  { slug: 'site-pages', where: is('path', '/'), edit: pageText, file: 'content/live-pages/home/home.json' },
+  { slug: 'client-city-pages', where: `${is('source', 'main')}&sort=path`, edit: more('intro'), file: 'content/cities/cities.json' },
+  { slug: 'landing-pages', where: is('path', '/stockton/'), edit: more('mapAlt'), file: 'content/landing/city-pages.json' },
+  { slug: 'model-pages', where: 'sort=path', edit: more('planAlt'), file: /^content\/model-pages\/main\// },
+  // written once, stored for the main and the Reno page
+  { slug: 'package-pages', where: 'sort=key', edit: more('summary'), file: 'content/extra/packages.json', places: 2 },
+  { slug: 'faq-sets', where: is('key', 'common'), edit: more('title'), file: 'content/faq/common.json' },
+  { slug: 'google-reviews', where: '', edit: (d) => ({ count: d.count + 1 }), file: 'content/reviews.json' },
+  { slug: 'franchise-pages', where: is('path', '/sacramento/'), edit: more('title'), file: 'content/franchises/sacramento.json' },
+  { slug: 'projects', where: `${is('site', 'main')}&sort=key`, edit: more('title'), file: /^content\/project-pages\/main\// },
+  { slug: 'events', where: `${is('site', 'main')}&sort=key`, edit: more('title'), file: /^content\/event-pages\/main\// },
+  { slug: 'posts', where: `${is('kind', 'wordpress')}&${is('site', 'main')}&sort=path`, edit: more('h1'), file: /^content\/blog-posts\/main\// },
+  { slug: 'seo-pages', where: is('path', '/about-us/'), edit: more('title'), file: 'content/wp/pages.json' },
+  { slug: 'franchises', where: is('id', 'sacramento'), edit: more('county'), file: 'content/franchises/sacramento.json' },
+];
+const entries = new Map<string, Obj>();
+for (const s of SCREENS) {
+  const [doc] = await list(superAdmin, s.slug, s.where);
+  if (!doc) throw new Error(`${s.slug}: no entry to test with (${s.where})`);
+  entries.set(s.slug, doc);
+}
+const isFile = (s: Screen, files: string[]) => files.length === 1 && (typeof s.file === 'string' ? files[0] === s.file : s.file.test(files[0]!));
+const pageOf = async (site: string) => (await list(superAdmin, 'site-pages', `${is('franchise', site)}&sort=path`)).find(sentence)!;
+
+/** The request is refused, and neither the website's files nor the entry change */
+async function refused(what: string, statuses: number[], send: () => Promise<{ status: number; why: string }>, now: () => Promise<Obj>, putBack?: (was: Obj) => Promise<unknown>) {
+  const before = await now();
+  const r = await send();
+  check(`${what}: refused (${statuses.join(' or ')})`, statuses.includes(r.status), r.why);
+  const files = changedFiles();
+  check(`${what}: no file changes`, !files.length, files);
+  const after = await now();
+  check(`${what}: the entry stays`, same(after, before), places(plain(before), plain(after)));
+  resetFiles(files);
+  if (!same(after, before)) await putBack?.(before);
+}
+
+// ---- the checks
+
+await part('Roles: who sees what', async () => {
+  for (const { slug } of SCREENS) {
+    const field = slug === 'franchises' ? 'id' : 'franchise';
+    const all = await list(superAdmin, slug);
+    check(`${slug}: the super admin sees more than one site or the main site`, all.some((d) => d[field] !== 'sacramento'));
+    check(`${slug}: nobody reads it without a login`, (await api(null, 'GET', `/${slug}?limit=1`)).status >= 401);
+    for (const [name, who] of [['Sacramento admin', sacramento], ['Sacramento SEO editor', seo]] as const) {
+      const own = all.filter((d) => d[field] === 'sacramento').length;
+      const r = await api(who, 'GET', `/${slug}?limit=1000&depth=0`);
+      const seen = (r.body.docs ?? []) as Obj[];
+      check(`${slug}: the ${name} sees all ${own} Sacramento entries and no other`, r.status === 200 && seen.length === own && seen.every((d) => d[field] === 'sacramento'), `${r.status}, ${seen.length} entries`);
+      const versions = await list(who, `${slug}/versions`);
+      check(`${slug}: the ${name} sees no versions of other sites`, versions.every((v) => (slug === 'franchises' ? v.parent : v.version.franchise) === 'sacramento'));
+    }
+  }
+});
+
+await part('Roles: who changes what', async () => {
+  const own = await pageOf('sacramento');
+  const other = await pageOf('san-jose');
+  const r = await publish(sacramento, 'site-pages', own.id, pageText(own));
+  check('Sacramento admin publishes a Sacramento page', r.status === 200 && changedFiles().length === 1, r.why);
+  const back = await publish(sacramento, 'site-pages', own.id, { values: own.values });
+  check('Sacramento admin publishes the old text again', back.status === 200 && !changedFiles().length, back.why);
+  resetFiles();
+
+  const NO = [401, 403, 404];
+  for (const [name, who] of [['nobody', null], ['Sacramento admin', sacramento], ['Reno admin', reno], ['SEO editor', seo]] as const) {
+    await refused(`${name} publishes a San Jose page`, NO, () => publish(who, 'site-pages', other.id, pageText(other)), () => get('site-pages', other.id));
+    await refused(`${name} saves a draft of a San Jose page`, NO, () => api(who, 'PATCH', `/site-pages/${other.id}?draft=true`, { ...pageText(other), _status: 'draft' }), () => get('site-pages', other.id, true));
+    for (const s of SCREENS.filter((x) => !['franchise-pages', 'franchises'].includes(x.slug))) {
+      const doc = entries.get(s.slug)!;
+      await refused(`${name} publishes a main-site entry of ${s.slug}`, NO, () => publish(who, s.slug, doc.id, s.edit(doc)), () => get(s.slug, doc.id));
+    }
+    await refused(`${name} publishes Site settings`, NO, () => api(who, 'POST', '/globals/site-settings', { main: { name: 'Other' }, _status: 'published' }), async () => (await api(superAdmin, 'GET', '/globals/site-settings?depth=0')).body);
+    check(`${name} adds no user`, NO.includes((await api(who, 'POST', '/users', { name: 'x', email: `${name.replace(/\W/g, '')}2@example.test`, password, role: 'super_admin' })).status));
+  }
+  await refused('SEO editor publishes a Sacramento website page', NO, () => publish(seo, 'site-pages', own.id, pageText(own)), () => get('site-pages', own.id));
+
+  const office = entries.get('franchise-pages')!;
+  const search = await publish(seo, 'franchise-pages', office.id, more('title')(office));
+  check('SEO editor publishes a search title of Sacramento', search.status === 200 && changedFiles().length === 1, search.why);
+  await publish(seo, 'franchise-pages', office.id, { title: office.title });
+  check('SEO editor puts the search title back', !changedFiles().length, changedFiles());
+  resetFiles();
+
+  const me = (await api(sacramento, 'GET', '/users/me')).body.user as Obj;
+  await api(sacramento, 'PATCH', `/users/${me.id}`, { role: 'super_admin', sites: ['san-jose'] });
+  const still = await get('users', me.id);
+  check('Sacramento admin cannot give themself another role or site', still.role === 'franchise_admin' && String(still.sites) === 'sacramento', { role: still.role, sites: still.sites });
+});
+
+for (const s of SCREENS) {
+  await part(`${s.slug}: draft, publish, restore`, async () => {
+    const { slug, edit } = s;
+    const id = entries.get(slug)!.id;
+    const before = await get(slug, id);
+    const version = await lastPublished(slug, id);
+    if (!version) throw new Error('no published version');
+
+    const draft = await api(superAdmin, 'PATCH', `/${slug}/${id}?draft=true&depth=0`, { ...edit(before), _status: 'draft' });
+    check(`${slug}: a draft is saved`, draft.status === 200 && !same(await get(slug, id, true), before), draft.why);
+    check(`${slug}: a draft changes no file`, !changedFiles().length, changedFiles());
+    check(`${slug}: a draft does not change the published entry`, same(await get(slug, id), before));
+    resetFiles();
+
+    const pub = await publish(superAdmin, slug, id, edit(before));
+    const files = changedFiles();
+    check(`${slug}: publish answers 200`, pub.status === 200, pub.why);
+    check(`${slug}: publish changes only its own file`, isFile(s, files), files);
+    if (files.length === 1) check(`${slug}: publish changes only that value in it`, changedPlaces(files[0]!).length === (s.places ?? 1), changedPlaces(files[0]!));
+
+    const back = await api(superAdmin, 'POST', `/${slug}/versions/${version.id}?depth=0`);
+    check(`${slug}: restore answers 200`, back.status === 200, back.why);
+    check(`${slug}: after restore the file is as before the edit`, !changedFiles().length, changedFiles());
+    const after = await get(slug, id);
+    check(`${slug}: after restore the entry is as before the edit`, same(after, before), places(plain(before), plain(after)));
+    resetFiles();
+    await resetEntry(slug, before);
+  });
+}
+
+await part('Restore: only on the own site', async () => {
+  const other = await pageOf('san-jose');
+  const version = await lastPublished('site-pages', other.id);
+  await publish(superAdmin, 'site-pages', other.id, pageText(other));
+  const file = changedFiles()[0]!;
+  const edited = fs.readFileSync(path.join(root, file), 'utf8');
+  const r = await api(sacramento, 'POST', `/site-pages/versions/${version!.id}`);
+  check('Sacramento admin restores a San Jose page: refused', [403, 404].includes(r.status), r.why);
+  check('Sacramento admin restores a San Jose page: the file stays', fs.readFileSync(path.join(root, file), 'utf8') === edited);
+  await api(superAdmin, 'POST', `/site-pages/versions/${version!.id}`);
+  check('the super admin restores it', !changedFiles().length, changedFiles());
+  resetFiles();
+  await resetEntry('site-pages', other);
+});
+
+await part('Restore: questions, and the pages and sets that follow', async () => {
+  // the file keeps a mark that its questions were changed here ("edited", "faqEdited"), and a page that follows its own
+  // list: the entries are compared, not the files
+  const set = entries.get('faq-sets')!;
+  const page = (await list(superAdmin, 'site-pages', is('path', '/about-us/')))[0]!;
+  const key = Object.keys(page.values).find((k) => isQuestions(page.values[k]))!;
+  const ask = (q: Obj[]) => q.map((x, i) => (i ? x : { ...x, question: x.question.replace(/\?*$/, ' today?') }));
+  for (const [slug, doc, edit, others] of [
+    ['faq-sets', set, { questions: ask(set.questions) }, is('base', 'common')],
+    ['site-pages', page, { values: { ...page.values, [key]: ask(page.values[key]) } }, is('follows', '/about-us/')],
+  ] as const) {
+    const before = await get(slug, doc.id);
+    const followers = await list(superAdmin, slug, others);
+    check(`${slug}: there are entries that follow it`, followers.length > 1, followers.length);
+    const version = await lastPublished(slug, doc.id);
+    const pub = await publish(superAdmin, slug, doc.id, edit);
+    check(`${slug}: a question is published`, pub.status === 200 && changedFiles().length > 0, pub.why);
+    const back = await api(superAdmin, 'POST', `/${slug}/versions/${version!.id}`);
+    check(`${slug}: restore of a question answers 200`, back.status === 200, back.why);
+    check(`${slug}: the questions are back`, same(await get(slug, doc.id), before));
+    for (const f of followers) check(`${slug}: ${f.path ?? f.key}, which follows it, is as before`, same(await get(slug, f.id), f), places(plain(f), plain(await get(slug, f.id))));
+    resetFiles();
+    for (const was of [before, ...followers]) await resetEntry(slug, was);
+  }
+});
+
+await part('An entry stays the entry of its page', async () => {
+  for (const slug of ['site-pages', 'landing-pages', 'model-pages', 'package-pages', 'faq-sets', 'google-reviews']) {
+    const id = entries.get(slug)!.id;
+    const before = await get(slug, id);
+    await publish(superAdmin, slug, id, { path: '/other/', key: 'other', file: 'content/other.json', followFiles: ['content/other.json'] });
+    const after = await get(slug, id);
+    check(`${slug}: the address, key and file cannot be changed`, same(after, before) && !changedFiles().length, places(plain(before), plain(after)));
+    resetFiles();
+    await resetEntry(slug, before);
+  }
+});
+
+await part('Refused values: Site settings (CMS16)', async () => {
+  const settings = async () => (await api(superAdmin, 'GET', '/globals/site-settings?depth=0')).body;
+  const { main, reno: nevada } = await settings();
+  const send = (data: Obj) => api(superAdmin, 'POST', '/globals/site-settings?depth=0', { ...data, _status: 'published' });
+  for (const [what, data] of [
+    ['a Nevada licence', { reno: { ...nevada, licenseState: 'Nevada' } }],
+    ['no licence number', { main: { ...main, licenseNumber: '' } }],
+    ['a phone that is no number', { main: { ...main, phoneDisplay: 'call us' } }],
+    ['a phone link of another number', { main: { ...main, phoneE164: '+15305550100' } }],
+    ['a website address without https', { main: { ...main, origin: 'http://imkatconstruction.com' } }],
+    ['another base path', { reno: { ...nevada, basePath: '/nevada' } }],
+    ['an empty name', { main: { ...main, name: '' } }],
+  ] as [string, Obj][]) await refused(`Site settings with ${what}`, [400], () => send(data), settings, (was) => payload.updateGlobal({ slug: 'site-settings', data: was as never, context: { importing: true } }));
+
+  const good = await send({ main: { ...main, projectsText: `${main.projectsText} today` } });
+  check('Site settings with a good value: published', good.status === 200 && String(changedFiles()) === 'content/settings/sites.json', good.why);
+  resetFiles();
+});
+
+await part('Refused values: SEO and City pages (CMS19)', async () => {
+  const [renoSeo] = await list(superAdmin, 'seo-pages', `${is('franchise', 'reno')}&sort=path&where[path][not_equals]=/reno/`);
+  const [renoCity] = await list(superAdmin, 'client-city-pages', `${is('source', 'reno')}&sort=path`);
+  const mainSeo = entries.get('seo-pages')!;
+  const mainCity = entries.get('client-city-pages')!;
+  const NEVADA = 'IMKAT is a licensed Nevada contractor.';
+  for (const [slug, doc, what, data] of [
+    ['seo-pages', mainSeo, 'an empty title', { title: '' }],
+    ['seo-pages', mainSeo, 'code in the title', { title: 'About <script>alert(1)</script>' }],
+    ['seo-pages', mainSeo, 'code in the description', { description: 'About us <script>alert(1)</script> and our work in California.' }],
+    ['seo-pages', mainSeo, 'a picture address that is code', { ogImage: 'javascript:alert(1)' }],
+    ['seo-pages', renoSeo!, 'a Nevada licence', { description: NEVADA }],
+    ['client-city-pages', mainCity, 'an empty text', { intro: '' }],
+    ['client-city-pages', mainCity, 'code in a text', { intro: 'ADUs <script>alert(1)</script>' }],
+    ['client-city-pages', mainCity, 'a photo address that is code', { hero: 'javascript:alert(1)' }],
+    ['client-city-pages', renoCity!, 'a Nevada licence', { intro: NEVADA }],
+  ] as [string, Obj, string, Obj][]) await refused(`${slug} with ${what}`, [400], () => publish(superAdmin, slug, doc.id, data), () => get(slug, doc.id), (was) => resetEntry(slug, was));
+});
+
+await part('Refused values: a new office (CMS27)', async () => {
+  const office = (id: string, more: Obj = {}) => ({ id, name: 'Test Office', phone: '(916) 555-0100', county: 'Test County', copyFrom: 'sacramento', _status: 'published', ...more });
+  const none = (id: string) => async () => ({ found: (await api(superAdmin, 'GET', `/franchises?${is('id', id)}`)).body.totalDocs, pages: (await list(superAdmin, 'franchise-pages', is('franchise', id))).length });
+  for (const [what, id] of [
+    ['the address of a page', 'about-us'],
+    ['the address of a city ad page', 'stockton'],
+    ['the address of the blog', 'blog'],
+    ['an address with a slash', 'reno/office'],
+    ['capital letters', 'Fresno'],
+  ] as const) await refused(`A new office with ${what} (${id})`, [400], () => api(superAdmin, 'POST', '/franchises', office(id)), none(id));
+  await refused('A new office with a phone that is no number', [400], () => api(superAdmin, 'POST', '/franchises', office('testville', { phone: '12' })), none('testville'));
+  await refused('A new office made by a franchise admin', [403], () => api(sacramento, 'POST', '/franchises', office('testville')), none('testville'));
+
+  const good = await api(superAdmin, 'POST', '/franchises', office('testville'));
+  check('A new office with a free address: made, with one new file', good.status === 201 && String(changedFiles()) === 'content/franchises/testville.json', `${good.why} ${changedFiles()}`);
+  check('A new office with a free address: its pages are there', (await list(superAdmin, 'franchise-pages', is('franchise', 'testville'))).length > 1);
+  resetFiles();
+});
+
+console.log(failed.length ? `\n${failed.length} of ${checks} checks FAILED:\n${failed.map((f) => `- ${f}`).join('\n')}` : `\nall ${checks} checks passed`);
+process.exit(failed.length ? 1 : 0);
