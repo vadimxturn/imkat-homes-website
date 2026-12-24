@@ -311,6 +311,11 @@
    "slug": "emeryville",
    "name": "Emeryville"
   },
+  "/cities/escalon-adu-builder/": {
+   "office": "stockton",
+   "slug": "escalon",
+   "name": "Escalon"
+  },
   "/cities/esparto-adu-builder/": {
    "office": "sacramento",
    "slug": "esparto",
@@ -375,6 +380,11 @@
    "office": "bay-area",
    "slug": "fremont",
    "name": "Fremont"
+  },
+  "/cities/french-camp-adu-builder/": {
+   "office": "stockton",
+   "slug": "french-camp",
+   "name": "French Camp"
   },
   "/cities/fruitdale-adu-builder/": {
    "office": "san-jose",
@@ -516,6 +526,11 @@
    "slug": "larkspur",
    "name": "Larkspur"
   },
+  "/cities/lathrop-adu-builder/": {
+   "office": "stockton",
+   "slug": "lathrop",
+   "name": "Lathrop"
+  },
   "/cities/lexington-hills-adu-builder/": {
    "office": "san-jose",
    "slug": "lexington-hills",
@@ -540,6 +555,11 @@
    "office": "bay-area",
    "slug": "livermore",
    "name": "Livermore"
+  },
+  "/cities/lockeford-adu-builder/": {
+   "office": "stockton",
+   "slug": "lockeford",
+   "name": "Lockeford"
   },
   "/cities/lodi-adu-builder/": {
    "office": "stockton",
@@ -640,6 +660,11 @@
    "office": "bay-area",
    "slug": "moss-beach",
    "name": "Moss Beach"
+  },
+  "/cities/mountain-house-adu-builder/": {
+   "office": "stockton",
+   "slug": "mountain-house",
+   "name": "Mountain House"
   },
   "/cities/mountain-view-adu-builder/": {
    "office": "san-jose",
@@ -835,6 +860,11 @@
    "office": "walnut-creek",
    "slug": "rio-vista",
    "name": "Rio Vista"
+  },
+  "/cities/ripon-adu-builder/": {
+   "office": "stockton",
+   "slug": "ripon",
+   "name": "Ripon"
   },
   "/cities/rocklin/": {
    "office": "sacramento",
@@ -1140,6 +1170,11 @@
    "office": "walnut-creek",
    "slug": "woodacre",
    "name": "Woodacre"
+  },
+  "/cities/woodbridge-adu-builder/": {
+   "office": "stockton",
+   "slug": "woodbridge",
+   "name": "Woodbridge"
   },
   "/cities/woodland-adu-builder/": {
    "office": "sacramento",
