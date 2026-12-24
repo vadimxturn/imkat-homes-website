@@ -359,13 +359,13 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, in review: one correction to make |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | Wave 2, in review: one correction to make |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
-| CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | Wave 3, after CMS15 |
+| CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | **In progress** since 2026-12-24, on the owner's PC in its own session |
 | CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | Wave 3 |
-| CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | Wave 3, after CMS22 |
+| CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | **In progress** since 2026-12-24, on the owner's PC in its own session |
 | CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | Wave 4 |
 | CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | Wave 4, after CMS21 |
 | CMS20 | Main phone everywhere | `claude/cms20-main-phone` | `lib/text/phone.ts`, `content/wp/shell*.json` and their readers (website) | **In progress** since 2026-12-24, on the owner's PC in its own session |
-| CMS26 | Build result on the home screen | `antigravity/cms26-build-result` | `components/Home.tsx`, `HomeView.tsx`, `payload.config.ts` | Wave 5 |
+| CMS26 | Build result on the home screen | `antigravity/cms26-build-result` | `components/Home.tsx`, `HomeView.tsx`, a new route in `app/(payload)/api/` | **In progress** since 2026-12-24, on the owner's PC in its own session |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 
