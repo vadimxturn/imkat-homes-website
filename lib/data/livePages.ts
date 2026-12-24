@@ -109,7 +109,7 @@ function allPages(): Map<string, LivePage> {
   const pattern = pages.get('/walnut-creek/cities/');
   for (const office of regionOffices) {
     if (!pattern || office === 'reno' || pages.has(`/${office}/cities/`)) continue;
-    const site = officeSites.find((s) => s.site === office);
+    const site = officeSites.find((s: { site: string }) => s.site === office) as { site: string; name: string; county: string } | undefined;
     if (!site) continue;
     const { name } = site;
     const county = `${site.county} County`;

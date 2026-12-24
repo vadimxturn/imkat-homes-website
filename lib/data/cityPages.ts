@@ -121,7 +121,7 @@ function allPages(): Map<string, CityPage> {
     const page = readPage(file);
     if (map.has(page.path)) throw new ContentError(`content/city-pages/pages/${file}: ${page.path} is defined twice`);
     // links to a city page lead to its office site's address (lib/regions.mjs)
-    map.set(page.path, { ...page, sections: withRegionLinksDeep(page.sections) as CityPage['sections'] });
+    map.set(page.path, { ...page, sections: withRegionLinksDeep(page.sections) } as CityPage);
   }
   return (pages = map);
 }
