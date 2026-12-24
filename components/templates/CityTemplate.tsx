@@ -11,6 +11,8 @@ import { fillTokens } from '@/lib/text/tokens';
 import { siteHref, siteLinks } from '@/lib/render/links';
 import { polishHtml } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
+import { officeLocalizer } from '@/lib/localSites';
+import { newCityPath, regionCity } from '@/lib/regions.mjs';
 import type { CitySection } from '@/types/templates';
 import type { CityContext, SectionProps } from '@/components/sections/city/context';
 import Hero from '@/components/sections/city/Hero';
@@ -53,7 +55,10 @@ export default function CityTemplate({ path, wpBase }: { path: string; wpBase: s
   // the client's city pages, and those that are not on the live site: the December template
   const city = getCity(path);
   if (!city) throw new Error(`CityTemplate: no city page at ${path}`);
-  const site = getSite(city.site);
+  // a city page on an office site (lib/regions.mjs): the office's phone number and links
+  const local = officeLocalizer(regionCity(newCityPath(path) || '')?.office || '');
+  const own = getSite(city.site);
+  const site = local ? { ...own, phone: { display: local.site.phone, e164: `+1${local.site.tel}`, schema: `+1-${local.site.tel.slice(0, 3)}-${local.site.tel.slice(3, 6)}-${local.site.tel.slice(6)}` } } : own;
   const tokens = {
     city: city.name,
     county: city.county,
@@ -71,7 +76,10 @@ export default function CityTemplate({ path, wpBase }: { path: string; wpBase: s
     site,
     t: (text) => fillTokens(text, tokens, where),
     href: (href) => siteHref(site, fillTokens(href, tokens, where)),
-    polish: (html) => polishHtml(siteLinks(site, reno ? renoCopy(html) : html), { site: city.site, wpBase, reno, eager: 0 }),
+    polish: (html) => {
+      const out = polishHtml(siteLinks(site, reno ? renoCopy(html) : html), { site: city.site, wpBase, reno, eager: 0 });
+      return local ? local.localize(out) : out;
+    },
   };
   return (
     <div className="elementor elementor-location-single imk-svc imk-city" data-imk-custom="1">

@@ -166,7 +166,7 @@
      "lat": 37.9577,
      "lng": -121.2908,
      "addr": "Stockton, CA",
-     "url": "/cities/stockton-adu-builder/",
+     "url": "/stockton/cities/",
      "serves": "Serves Stockton, Lodi, Manteca, Tracy, Lathrop and San Joaquin County."
     },
     {
@@ -518,7 +518,7 @@
     },
     {
      "name": "Stockton",
-     "href": "/cities/stockton-adu-builder/"
+     "href": "/stockton/cities/"
     },
     {
      "name": "Sunnyvale",
