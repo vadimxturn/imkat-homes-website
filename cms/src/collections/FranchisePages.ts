@@ -10,6 +10,7 @@ import { mergeValues } from '../contentTypes/mergePublish';
 import { fileWithoutPage, fileWithPage, PAGE_LABELS, pagePartsFromEdit, pagePartsOfFile, pageProblem } from '../contentTypes/franchises';
 import { readFranchiseFile } from './Franchises';
 import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { restoreAsDraft } from './restoreAsDraft';
 
 type Obj = Record<string, any>;
 const textsHere = (data: Obj) => !data?.textsElsewhere;
@@ -34,7 +35,7 @@ export const FranchisePages: CollectionConfig = {
   },
   versions: { drafts: true },
   access: { ...siteAccess(editSeoOwnSites), delete: ({ req }) => isSuper(req) },
-  hooks: {
+  hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
@@ -75,7 +76,7 @@ export const FranchisePages: CollectionConfig = {
         await contentStore().write(cur.path, fileWithoutPage(cur.text, doc.path), cur.sha, `CMS: ${doc.path} removed, by ${who(req)}`);
       },
     ],
-  },
+  }),
   fields: [
     siteField(SITE_OF.own),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },

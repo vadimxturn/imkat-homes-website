@@ -7,6 +7,7 @@ import { layoutSectionTabs } from '../cityPages/fields';
 import { resolveMediaUrls } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { notSuper } from '../admin/plain';
+import { restoreGlobalAsDraft } from '../collections/restoreAsDraft';
 
 export const layoutFile = (id: string) => `content/city-pages/layouts/${id}.json`;
 
@@ -21,7 +22,7 @@ export const CityLayouts: GlobalConfig = {
   versions: { drafts: true },
   // shared by every site: the super admin's
   access: { read: loggedIn, readVersions: superOnly, update: superOnly },
-  hooks: {
+  hooks: restoreGlobalAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published') return data;
@@ -56,7 +57,7 @@ export const CityLayouts: GlobalConfig = {
         return data;
       },
     ],
-  },
+  }),
   fields: [
     { name: 'shas', type: 'json', admin: { hidden: true } },
     { name: 'sources', type: 'json', admin: { hidden: true } },

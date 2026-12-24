@@ -13,6 +13,7 @@ import {
 import { addressTaken as takenByPage, slugFrom } from '../contentTypes/newEntry';
 import { SEO_FILES } from '../contentTypes/seoPages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { restoreAsDraft } from './restoreAsDraft';
 
 type Obj = Record<string, any>;
 const refuse = (message: string, status = 409) => new APIError(message, status, null, true);
@@ -95,7 +96,7 @@ export const Posts: CollectionConfig = {
   disableDuplicate: true,
   versions: { drafts: true },
   access: { ...siteAccess(), create: mayCreate, delete: mayDelete },
-  hooks: {
+  hooks: restoreAsDraft({
     beforeValidate: [
       // a new post: its site and address, until it is on the website
       async ({ data, originalDoc, operation, req, context }) => {
@@ -188,7 +189,7 @@ export const Posts: CollectionConfig = {
         return doc;
       },
     ],
-  },
+  }),
   fields: [
     {
       type: 'tabs',
