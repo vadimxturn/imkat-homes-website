@@ -101,6 +101,7 @@ export async function Home({ initPageResult, permissions, user }: AdminViewServe
         name={name}
         admin={admin}
         site={site}
+        showBuild={Boolean(process.env.GITHUB_TOKEN)}
         cards={buttons}
         drafts={entries.filter((e) => e.status === 'draft').slice(0, 6)}
         recent={entries.filter((e) => e.status !== 'draft').slice(0, 8)}
