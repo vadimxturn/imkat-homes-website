@@ -778,5 +778,209 @@
   "garage": "An existing garage or accessory building turned into living space. A conversion that stays in the existing walls, or a new unit built in the same place and to the same dimensions, takes no new setback. A conversion of existing space may add up to 150 sq. ft., and only for the entry. That expansion may use a side or rear setback of less than 4 ft when the distance is enough for fire and health safety. No replacement parking is required when a garage, carport, covered space, or uncovered space is demolished or converted for the ADU. A demolition permit for a detached garage that will be replaced by the ADU is reviewed with the ADU application and issued at the same time.",
   "fees": "City permit fees and any utility work are separate. State law does not allow an impact fee on an ADU of 750 sq. ft. of interior livable space or less. A larger unit is charged in proportion to the main house. A statutory unit does not take a separate utility connection or a connection charge unless it is built with a new house.",
   "steps": "We start with the address and confirm it is inside the city, not in Marysville and not in unincorporated Sutter County. A 95991 or 95993 mailing address is checked against the city limit. Then we read the zone, the lot, the sewer or septic, and the setbacks, complete engineering and Title 24, and submit to Yuba City Development Services. The city approves or denies the application ministerially, with no hearing, within 60 days of a complete application. State law decides completeness within 15 business days. If the city does not act in those 60 days, the application is deemed approved. A denial has to list what is wrong and how to fix it. After approval, our crew builds the unit and walks it with you at handover."
+ },
+ "/cities/lathrop-adu-builder/": {
+  "permit": "A Lathrop project is permitted by the City of Lathrop under Municipal Code Chapter 17.80. A unit that meets the chapter is approved ministerially through the building permit, with no public hearing. The city also offers pre-approved ADU plans that can shorten design. An ADU must be rented for more than 30 days; short-term rental is not allowed. There is no owner-occupancy rule for an ADU.",
+  "where": "We build inside the City of Lathrop: River Islands, Mossdale Landing, Central Lathrop, and the older neighborhoods near downtown. Planned neighborhoods can have HOA design rules on top of the city's. Manteca, Tracy, and Stockton are separate cities, and the farmland outside the city limit is permitted by San Joaquin County. We check the parcel before design.",
+  "lot": "A lot with a house can have an ADU and a junior ADU. A junior ADU is up to 500 sq. ft. inside the house; when it shares a bathroom with the house, the owner lives on site. ADUs do not count toward the density limit of the lot.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and address, up to 1,200 sq. ft. Height is 18 ft or the height of the house, whichever is greater, and 20 ft within half a mile of a major transit stop. Side and rear setbacks are 4 ft, a street side is 10 ft, and the front setback is no greater than the house's. One parking space is required, which can be tandem or uncovered; none is needed near transit or for a conversion. The design must match the house in style, materials, and colors.",
+  "attached": "An addition that shares a wall with the house, up to half the house's living area, with a cap of 850 sq. ft. for one bedroom and 1,000 sq. ft. for two or more. Height is up to 35 ft and two stories. Side and rear setbacks are 4 ft. One parking space is required unless an exemption applies.",
+  "garage": "An existing garage, accessory building, or living area turned into an ADU takes no new setback when it keeps the same location and size. No replacement parking is needed when a garage is converted or torn down for the ADU. A unit above a detached garage can reach 35 ft and two stories.",
+  "fees": "An ADU under 750 sq. ft. pays no city impact fees; a larger one pays them in proportion to the size of the house. Water and sewer connection and permit fees are separate. Fire sprinklers are needed in the ADU only when the house has them, and the unit needs solar under the state energy code.",
+  "steps": "We start with the address and confirm it is inside the City of Lathrop and whether an HOA applies. We check zoning, utilities, and whether a pre-approved plan fits your lot. Then we design the unit, complete engineering and the Title 24 report, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Can I build an ADU in Lathrop?",
+    "a": "Yes. Lathrop allows an ADU and a junior ADU on a lot with a house under Municipal Code Chapter 17.80, approved through the building permit with no public hearing."
+   },
+   {
+    "q": "How big can a detached ADU be in Lathrop?",
+    "a": "Up to 1,200 sq. ft. An attached ADU is limited to half the house's living area, capped at 850 sq. ft. for one bedroom and 1,000 sq. ft. for two or more."
+   },
+   {
+    "q": "Do I need to live on the property?",
+    "a": "Not for an ADU. The owner only has to live on site for a junior ADU that shares a bathroom with the house."
+   },
+   {
+    "q": "Can I rent my Lathrop ADU on Airbnb?",
+    "a": "No. Lathrop does not allow short-term rentals; an ADU must be rented for more than 30 days."
+   },
+   {
+    "q": "Does Lathrop have pre-approved ADU plans?",
+    "a": "Yes, the city offers pre-approved ADU plans. We can tell you whether one fits your lot or whether a custom design will work better."
+   }
+  ]
+ },
+ "/cities/ripon-adu-builder/": {
+  "permit": "A Ripon project is permitted by the City of Ripon under Municipal Code Chapter 16.86 (Ord. 904, 2021, amended 2026). A unit that meets the chapter is approved ministerially. The city checks completeness within 15 business days and acts on a complete application within 60 days. An ADU must be rented for at least 30 consecutive days, and it cannot be sold separately from the house except where state law allows.",
+  "where": "We build inside the City of Ripon: downtown around Main Street, the older streets near the Stanislaus River, and the newer subdivisions. Escalon and Manteca are separate cities, and rural parcels outside the city limit are permitted by San Joaquin County. We check the parcel before design.",
+  "lot": "A lot with a house can have an ADU and a junior ADU of up to 500 sq. ft. The floor area of a standard ADU counts toward the zone's lot coverage, while a junior ADU does not. The owner has to live on site only when a junior ADU shares a bathroom with the house.",
+  "detached": "A standalone home in the yard, up to 850 sq. ft. with a studio or one bedroom and 1,000 sq. ft. with more. A detached unit of 800 sq. ft. or less can follow the simpler state rules. Height is 16 ft, or 18 ft within half a mile of major transit, plus 2 ft for a roof that matches the house. Side and rear setbacks are 4 ft, the front setback matches the house, and a new detached unit stands at least 6 ft from other buildings. One parking space per unit or per bedroom, whichever is less, can be tandem.",
+  "attached": "An addition that shares a wall with the house, up to half the house's floor area and within the 850 and 1,000 sq. ft. limits. Height is 25 ft or the house's limit, whichever is lower, and no more than two stories. Side and rear setbacks are 4 ft. Other rules cannot cut it below 800 sq. ft.",
+  "garage": "An existing garage or accessory building turned into an ADU in the same place and size takes no new setback. No parking is required for a unit inside the house or an existing building, within half a mile of transit, or within a block of a car-share vehicle. A junior ADU needs no added parking.",
+  "fees": "An ADU under 750 sq. ft. and every junior ADU pay no impact fees; a larger ADU pays them in proportion to the house. An ADU over 500 sq. ft. pays Ripon Unified School District fees before occupancy. Sprinklers are needed only when the house requires them.",
+  "steps": "We start with the address and confirm it is inside the City of Ripon. We check zoning, lot coverage, and utilities. Then we design the unit, complete engineering and the Title 24 report, and submit to the city. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How big can an ADU be in Ripon?",
+    "a": "Up to 850 sq. ft. with a studio or one bedroom and 1,000 sq. ft. with more. An attached ADU is also limited to half the house's floor area, but never below 800 sq. ft."
+   },
+   {
+    "q": "How tall can a detached ADU be in Ripon?",
+    "a": "16 ft, or 18 ft within half a mile of major transit, plus up to 2 ft for a roof that matches the house."
+   },
+   {
+    "q": "Does an ADU count toward lot coverage in Ripon?",
+    "a": "A standard ADU's floor area counts toward the lot coverage limit of the zone. A junior ADU does not."
+   },
+   {
+    "q": "How long does the city take to approve an ADU?",
+    "a": "Ripon checks completeness within 15 business days and acts on a complete application within 60 days, with no public hearing."
+   },
+   {
+    "q": "Are there school fees on an ADU in Ripon?",
+    "a": "Yes, for an ADU over 500 sq. ft.: Ripon Unified School District fees are paid before occupancy."
+   }
+  ]
+ },
+ "/cities/escalon-adu-builder/": {
+  "permit": "An Escalon project is permitted by the City of Escalon under Zoning Code Section 17.53.110. A qualifying ADU is approved ministerially through the building permit, with no hearing, and the city must act within 60 days of a complete application. In early 2026 the Planning Commission recommended an update to bring the section in line with recent state law, so we confirm the text in force when you apply. ADUs and junior ADUs cannot be used as short-term rentals.",
+  "where": "We build inside the City of Escalon, from the streets near downtown to the newer neighborhoods. Ripon, Manteca, and Oakdale are separate cities, and farmland outside the city limit is permitted by San Joaquin County. We check the parcel before design.",
+  "lot": "A lot with a house can have an ADU and a junior ADU of up to 500 sq. ft. inside the house. The owner has to live on site only for a junior ADU; there is no owner-occupancy rule for an ADU.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and address. State law guarantees a detached unit of at least 800 sq. ft. that is 16 ft tall with 4 ft side and rear setbacks, whatever other zoning rules say. Within half a mile of major transit, height can be 18 ft. Up to one parking space may be required, with no space near transit, for a conversion, or within a block of a car-share vehicle.",
+  "attached": "An addition that shares a wall with the house, generally up to half its floor area, with at least 850 sq. ft. (1,000 sq. ft. with two or more bedrooms) allowed by state law. Side and rear setbacks are no more than 4 ft.",
+  "garage": "An existing garage or accessory building turned into an ADU in the same place and size takes no new setback, and a converted garage does not have to be replaced with new parking. This is often the fastest path on a lot that already has the building.",
+  "fees": "State law does not allow an impact fee on an ADU under 750 sq. ft., and a unit of 500 sq. ft. or less pays no school fee. A larger ADU pays fees in proportion to the house. Permit and utility connection fees are separate, and sprinklers are needed only when the house has them.",
+  "steps": "We start with the address and confirm it is inside the City of Escalon, and we check the ADU section in force. We review zoning and utilities, design the unit, complete engineering and the Title 24 report, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Can I build an ADU in Escalon?",
+    "a": "Yes. Escalon allows ADUs and junior ADUs under Zoning Code Section 17.53.110, approved through the building permit with no public hearing."
+   },
+   {
+    "q": "What is the smallest ADU Escalon must allow?",
+    "a": "State law guarantees a detached ADU of at least 800 sq. ft. that is 16 ft tall with 4 ft side and rear setbacks."
+   },
+   {
+    "q": "Is Escalon changing its ADU rules?",
+    "a": "Yes. In early 2026 the Planning Commission recommended an update to match recent state law. We check the current text with the city before we design."
+   },
+   {
+    "q": "Do I have to live on the property?",
+    "a": "Only for a junior ADU. There is no owner-occupancy requirement for an ADU in Escalon."
+   }
+  ]
+ },
+ "/cities/mountain-house-adu-builder/": {
+  "permit": "Mountain House incorporated as a city on July 1, 2024. An ADU is approved ministerially, with no discretionary review or hearing, and the permit is acted on within 60 days of a complete application. Water and wastewater service must be confirmed before the permit is issued, and the ADU gets its own address. An ADU must be rented for more than 30 days, cannot be sold separately from the house, and a deed restriction is recorded.",
+  "where": "We build inside the City of Mountain House, across its villages and neighborhoods. Tracy is a separate city, and the farmland around Mountain House is permitted by San Joaquin County. We check the parcel and the design standards before design.",
+  "lot": "A lot with a house can have an ADU and a junior ADU of up to 500 sq. ft. inside the house. For a junior ADU, the owner lives in the house or the junior unit for more than 90 days a year.",
+  "detached": "A standalone home in the yard, up to 1,200 sq. ft. Height is 16 ft, or 18 ft within half a mile of a major transit stop. Side and rear setbacks are 4 ft. One parking space is required unless the lot is near transit, in a historic district, or the unit is in an existing building. The design must follow the Mountain House Residential Design Manual and match the house.",
+  "attached": "An addition that shares a wall with the house, up to half its floor area. Height is up to 25 ft, including a unit built mostly above a garage. Side and rear setbacks are 4 ft.",
+  "garage": "A garage, storage area, or part of the house turned into an ADU takes no new setback, and a converted garage does not have to be replaced with parking. On a compact Mountain House lot, this is often the most practical way to add a unit.",
+  "fees": "An ADU under 750 sq. ft. pays no impact fees; a larger one pays them in proportion to the house. Building permit fees apply, water and sewer connection charges appear on the utility bill, and property taxes rise with the value of the ADU.",
+  "steps": "We start with the address and check the design manual and utility service for your lot. Then we design the unit to match the house, complete engineering and the Title 24 report, confirm water and wastewater service, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Is Mountain House a city now?",
+    "a": "Yes. Mountain House incorporated on July 1, 2024, and became California's 483rd city."
+   },
+   {
+    "q": "How big can an ADU be in Mountain House?",
+    "a": "A detached ADU can be up to 1,200 sq. ft. An attached ADU is limited to half the floor area of the house, and a junior ADU to 500 sq. ft."
+   },
+   {
+    "q": "Does my ADU have to match my house?",
+    "a": "Yes. ADUs in Mountain House must follow the community's Residential Design Manual and be architecturally compatible with the house."
+   },
+   {
+    "q": "Can I rent out my ADU in Mountain House?",
+    "a": "Yes, for more than 30 days at a time. Short-term rentals are not allowed, and the ADU cannot be sold separately from the house."
+   }
+  ]
+ },
+ "/cities/lockeford-adu-builder/": {
+  "permit": "Lockeford is unincorporated, so an ADU is permitted by San Joaquin County under Development Title Section 9-409.020. The Zoning Administrator reviews it ministerially with the building permit, with no public hearing, and the county acts within 60 days of a complete application, or it is deemed approved. Rentals must be at least 30 days, and the units cannot be sold separately from the house.",
+  "where": "We build in Lockeford and the rural parcels around it along Highway 88 and the Mokelumne River. Lodi is a separate city with its own permit office. We check whether the parcel is served by a public system or by a well and septic before design.",
+  "lot": "San Joaquin County allows one ADU and one junior ADU on a lot in any zone that permits a single-family home, under Development Title Section 9-409.020. The county sets no square-foot cap for an ADU; the zone's height limit and setbacks decide how large it can be. A junior ADU is up to 500 sq. ft. inside the house, and the owner lives in the house or the junior unit for more than 90 days a year.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and address. A new detached unit needs no more than 4 ft from the side and rear lot lines, and its spacing from the house and other buildings follows the building code. Height follows the ADU limit for the zone. One parking space is required, and it may be tandem on the existing driveway. No space is needed within half a mile of transit or when a garage is converted.",
+  "attached": "An addition that shares at least one wall or roofline with the house. The county asks for its entrance on the side or rear of the house. Side and rear setbacks are no more than 4 ft, and height follows the zone's ADU limit. It needs its own living, sleeping, cooking, and bathroom space and its own exterior door.",
+  "garage": "An existing garage, accessory building, or part of the house turned into an ADU takes no new setback. An accessory building outside the front setback can be converted even if it does not meet every current rule, as long as it is not made larger and parking is met. A garage that is converted or torn down for the ADU does not have to be replaced with new parking.",
+  "fees": "State law does not allow an impact fee on an ADU under 750 sq. ft., and a unit of 500 sq. ft. or less pays no school fee. Sewer, water, and connection charges still apply, and the application fee is set by the Board of Supervisors. On rural and agricultural lots, a private well or septic system can serve the ADU only when the house uses the same system; otherwise public service is needed.",
+  "steps": "We start with the address and confirm the zone and how water and sewer reach the house. We check septic and well capacity where they apply, design the unit, complete engineering and the Title 24 report, and submit the ADU and building permit applications to the county. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Who approves an ADU in Lockeford?",
+    "a": "San Joaquin County, because Lockeford is unincorporated. The ADU is reviewed under Development Title Section 9-409.020 with no public hearing."
+   },
+   {
+    "q": "How big can an ADU be in Lockeford?",
+    "a": "The county sets no square-foot cap. The zone's height limit and the 4 ft side and rear setbacks decide how large the unit can be."
+   },
+   {
+    "q": "Can my ADU use the house's well and septic?",
+    "a": "On rural and agricultural lots, yes, when the house uses the same system and it has capacity. Otherwise public service is required."
+   },
+   {
+    "q": "How long does the county take?",
+    "a": "San Joaquin County acts within 60 days of a complete application. If it does not, the application is deemed approved."
+   }
+  ]
+ },
+ "/cities/woodbridge-adu-builder/": {
+  "permit": "Woodbridge is unincorporated, so an ADU is permitted by San Joaquin County under Development Title Section 9-409.020. The Zoning Administrator reviews it ministerially with the building permit, with no public hearing, and the county acts within 60 days of a complete application, or it is deemed approved. Rentals must be at least 30 days, and the units cannot be sold separately from the house.",
+  "where": "We build in Woodbridge and the surrounding unincorporated area north of Lodi. Lodi is a separate city with its own permit office, so we confirm which side of the city limit your parcel is on. Lots in a flood zone near the Mokelumne River follow the county's flood rules in Chapter 9-702.",
+  "lot": "San Joaquin County allows one ADU and one junior ADU on a lot in any zone that permits a single-family home, under Development Title Section 9-409.020. The county sets no square-foot cap for an ADU; the zone's height limit and setbacks decide how large it can be. A junior ADU is up to 500 sq. ft. inside the house, and the owner lives in the house or the junior unit for more than 90 days a year.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and address. A new detached unit needs no more than 4 ft from the side and rear lot lines, and its spacing from the house and other buildings follows the building code. Height follows the ADU limit for the zone. One parking space is required, and it may be tandem on the existing driveway. No space is needed within half a mile of transit or when a garage is converted.",
+  "attached": "An addition that shares at least one wall or roofline with the house. The county asks for its entrance on the side or rear of the house. Side and rear setbacks are no more than 4 ft, and height follows the zone's ADU limit. It needs its own living, sleeping, cooking, and bathroom space and its own exterior door.",
+  "garage": "An existing garage, accessory building, or part of the house turned into an ADU takes no new setback. An accessory building outside the front setback can be converted even if it does not meet every current rule, as long as it is not made larger and parking is met. A garage that is converted or torn down for the ADU does not have to be replaced with new parking.",
+  "fees": "State law does not allow an impact fee on an ADU under 750 sq. ft., and a unit of 500 sq. ft. or less pays no school fee. Sewer, water, and connection charges still apply, and the application fee is set by the Board of Supervisors. On rural and agricultural lots, a private well or septic system can serve the ADU only when the house uses the same system; otherwise public service is needed.",
+  "steps": "We start with the address and confirm it is outside the Lodi city limit, then check the zone, utilities, and flood maps. We design the unit, complete engineering and the Title 24 report, and submit the ADU and building permit applications to the county. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Is Woodbridge part of Lodi?",
+    "a": "No. Woodbridge is unincorporated, so San Joaquin County permits ADUs there, not the City of Lodi."
+   },
+   {
+    "q": "How big can an ADU be in Woodbridge?",
+    "a": "The county sets no square-foot cap. The zone's height limit and the 4 ft side and rear setbacks decide how large the unit can be."
+   },
+   {
+    "q": "What if my lot is in a flood zone?",
+    "a": "The ADU must meet the county's flood rules in Chapter 9-702, which can affect floor height and design. We check the flood maps before we design."
+   },
+   {
+    "q": "Do I need to live on the property?",
+    "a": "Only for a junior ADU: the owner lives in the house or the junior unit for more than 90 days a year. There is no such rule for an ADU."
+   }
+  ]
+ },
+ "/cities/french-camp-adu-builder/": {
+  "permit": "French Camp is unincorporated, so an ADU is permitted by San Joaquin County under Development Title Section 9-409.020. The Zoning Administrator reviews it ministerially with the building permit, with no public hearing, and the county acts within 60 days of a complete application, or it is deemed approved. Rentals must be at least 30 days, and the units cannot be sold separately from the house.",
+  "where": "We build in French Camp and the unincorporated area between Stockton and Lathrop. Stockton and Lathrop are separate cities with their own permit offices, so we confirm which side of the city limit your parcel is on. Lots in a flood zone follow the county's flood rules in Chapter 9-702.",
+  "lot": "San Joaquin County allows one ADU and one junior ADU on a lot in any zone that permits a single-family home, under Development Title Section 9-409.020. The county sets no square-foot cap for an ADU; the zone's height limit and setbacks decide how large it can be. A junior ADU is up to 500 sq. ft. inside the house, and the owner lives in the house or the junior unit for more than 90 days a year.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and address. A new detached unit needs no more than 4 ft from the side and rear lot lines, and its spacing from the house and other buildings follows the building code. Height follows the ADU limit for the zone. One parking space is required, and it may be tandem on the existing driveway. No space is needed within half a mile of transit or when a garage is converted.",
+  "attached": "An addition that shares at least one wall or roofline with the house. The county asks for its entrance on the side or rear of the house. Side and rear setbacks are no more than 4 ft, and height follows the zone's ADU limit. It needs its own living, sleeping, cooking, and bathroom space and its own exterior door.",
+  "garage": "An existing garage, accessory building, or part of the house turned into an ADU takes no new setback. An accessory building outside the front setback can be converted even if it does not meet every current rule, as long as it is not made larger and parking is met. A garage that is converted or torn down for the ADU does not have to be replaced with new parking.",
+  "fees": "State law does not allow an impact fee on an ADU under 750 sq. ft., and a unit of 500 sq. ft. or less pays no school fee. Sewer, water, and connection charges still apply, and the application fee is set by the Board of Supervisors. On rural and agricultural lots, a private well or septic system can serve the ADU only when the house uses the same system; otherwise public service is needed.",
+  "steps": "We start with the address and confirm it is in unincorporated French Camp, then check the zone, utilities, and flood maps. We design the unit, complete engineering and the Title 24 report, and submit the ADU and building permit applications to the county. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Who approves an ADU in French Camp?",
+    "a": "San Joaquin County, because French Camp is unincorporated. The ADU is reviewed under Development Title Section 9-409.020 with no public hearing."
+   },
+   {
+    "q": "How big can an ADU be in French Camp?",
+    "a": "The county sets no square-foot cap. The zone's height limit and the 4 ft side and rear setbacks decide how large the unit can be."
+   },
+   {
+    "q": "Do I need a parking space for my ADU?",
+    "a": "One space, which can be tandem on the existing driveway. None is needed within half a mile of transit or when a garage is converted."
+   },
+   {
+    "q": "How long does the county take?",
+    "a": "San Joaquin County acts within 60 days of a complete application. If it does not, the application is deemed approved."
+   }
+  ]
  }
 }

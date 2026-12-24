@@ -10,6 +10,9 @@ import { getSite, siteOf, withSiteRating } from '@/lib/data/sites';
 import type { HeadingData } from '@/types/cityPageWidgets';
 import type { EventsData } from '@/types/liveBlocks';
 import type { LivePage } from '@/types/livePage';
+import { regionOffices, withRegionLinksDeep } from '@/lib/regions.mjs';
+import { officeSites } from '@/lib/franchises.mjs';
+import { withRegionLists } from '@/lib/data/regionLists';
 
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 type Entry = Record<string, Json>;
@@ -102,6 +105,20 @@ function allPages(): Map<string, LivePage> {
       pages.set(page.path, { ...page, sections: withNewCards(page.sections, siteOf(page.path) === 'reno' ? 'reno' : 'main', eventIcons), family });
     }
   }
+  // an office with city pages but no list page of its own yet (Stockton): the Walnut Creek list, in its words
+  const pattern = pages.get('/walnut-creek/cities/');
+  for (const office of regionOffices) {
+    if (!pattern || office === 'reno' || pages.has(`/${office}/cities/`)) continue;
+    const site = officeSites.find((s: { site: string }) => s.site === office) as { site: string; name: string; county: string } | undefined;
+    if (!site) continue;
+    const { name } = site;
+    const county = `${site.county} County`;
+    const words = (text: string) => text.replaceAll('Contra Costa and the East Bay', county).replaceAll('the East Bay', county).replaceAll('East Bay', county).replaceAll('Walnut Creek', name);
+    const reword = (v: unknown): unknown => (typeof v === 'string' ? words(v) : Array.isArray(v) ? v.map(reword) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, reword(x)])) : v);
+    pages.set(`/${office}/cities/`, { ...pattern, path: `/${office}/cities/`, sections: reword(pattern.sections) as LivePage['sections'] });
+  }
+  // links to a city page lead to its office site's address; the city lists show the cities of their office (lib/regions.mjs)
+  for (const [address, page] of pages) pages.set(address, withRegionLists({ ...page, sections: withRegionLinksDeep(page.sections) as LivePage['sections'] }));
   return pages;
 }
 

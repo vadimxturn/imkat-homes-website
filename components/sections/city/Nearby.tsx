@@ -1,10 +1,13 @@
 import Eyebrow from '@/components/ui/Eyebrow';
 import type { NearbySection } from '@/types/templates';
 import type { SectionProps } from './context';
+import { newCityPath, regionCity } from '@/lib/regions.mjs';
 
 const MAP = 'https://maps.google.com/maps';
 
 export default function Nearby({ section, ctx: { city, t, href } }: SectionProps<NearbySection>) {
+  // on an office site (lib/regions.mjs): the cities' new addresses, and the office's own list
+  const office = regionCity(newCityPath(city.path) || '')?.office;
   const map = `${MAP}?q=${encodeURIComponent(city.mapQuery)}&t=m&z=11&output=embed&iwloc=near`;
   return (
     <section className="imk-svc-sec imk-city-near" aria-labelledby="city-near">
@@ -18,11 +21,11 @@ export default function Nearby({ section, ctx: { city, t, href } }: SectionProps
           <ul className="imk-city-chips">
             {city.nearby.map((near) => (
               <li key={near.path}>
-                <a href={near.path}>{near.name}</a>
+                <a href={newCityPath(near.path) || near.path}>{near.name}</a>
               </li>
             ))}
             <li>
-              <a className="is-all" href={href(section.all.href)}>
+              <a className="is-all" href={office && section.all.href === '/cities/' ? `/${office}/cities/` : href(section.all.href)}>
                 {section.all.label}
               </a>
             </li>

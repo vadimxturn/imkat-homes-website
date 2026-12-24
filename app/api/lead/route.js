@@ -17,15 +17,22 @@ export async function POST(req) {
   const url = process.env.LEAD_WEBHOOK_URL;
   if (!url) {
     // Never tell a visitor "successful" when nobody will receive the lead.
-    console.error('LEAD_WEBHOOK_URL not set; lead not forwarded', lead);
+    console.error('LEAD_WEBHOOK_URL not set; lead not delivered');
     return Response.json({ ok: false, error: 'Lead not delivered' }, { status: 503 });
   }
 
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(lead),
-  });
+  let res;
+  try {
+    res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(lead),
+    });
+  } catch {
+    console.error('Webhook could not be reached; lead not delivered');
+    return Response.json({ ok: false }, { status: 502 });
+  }
+
   if (!res.ok) {
     console.error('Webhook failed', res.status);
     return Response.json({ ok: false }, { status: 502 });
