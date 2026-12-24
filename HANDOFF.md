@@ -359,7 +359,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, corrected; the real upload test waits for a public photo store |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
-| CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | Reviewed; the merge waits for the owner's yes (migration) |
+| CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | Wave 3 |
 | CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | Wave 4 |
