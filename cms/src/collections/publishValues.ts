@@ -10,21 +10,15 @@ import { cleanValues, type Obj, type ValueType } from '../contentTypes/valueType
 const refuse = (why: string, status = 409) => new APIError(why, status, null, true);
 /**
  * Set by the import only: a request cannot point an entry at another page. The value a request sends is dropped; on a
- * normal save Payload then puts the entry's own value back, but not on Restore. Without allowing Restore through
- * access control and keeping the stored value in beforeValidate, required fields are empty and Restore fails 400.
+ * normal save Payload then puts the entry's own value back, but not on Restore. Without the hook the required fields
+ * are empty there, and the restore is refused after the file was written.
  */
-export const fixed = <F extends Field & { name: string }>(f: F): F =>
+export const fixed = (f: Field): Field =>
   ({
     ...f,
-    access: { create: () => false, update: ({ req }) => Boolean(req.context?.isRestoringVersion) },
-    hooks: {
-      ...('hooks' in f && f.hooks ? f.hooks : {}),
-      beforeValidate: [
-        ...('hooks' in f && f.hooks?.beforeValidate ? f.hooks.beforeValidate : []),
-        ({ originalDoc, value }) => ((originalDoc as Obj | undefined)?.id && f.name in (originalDoc as Obj) ? (originalDoc as Obj)[f.name] : value),
-      ],
-    },
-  }) as F;
+    access: { create: () => false, update: () => false },
+    hooks: { beforeChange: [({ value, previousValue }: { value?: unknown; previousValue?: unknown }) => (value === undefined ? previousValue : value)] },
+  }) as Field;
 
 /** An uploaded photo ("photoMedia") takes the place of the address beside it ("photo"), also inside lists */
 async function useUploads(node: unknown, req: PayloadRequest): Promise<void> {
