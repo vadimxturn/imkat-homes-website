@@ -7,7 +7,7 @@ import { assertCanPublish, editSeoOwnSites, isSuper, roleOf, siteAccess } from '
 import { SITE_OF, siteField } from '../access/sites';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
-import { fileWithoutPage, fileWithPage, PAGE_LABELS, pagePartsFromEdit, pagePartsOfFile, pageProblem } from '../contentTypes/franchises';
+import { fileWithoutPage, fileWithPage, PAGE_LABELS, pagePartsFromEdit, pagePartsOfFile, pageProblem, SEO_PARTS } from '../contentTypes/franchises';
 import { readFranchiseFile } from './Franchises';
 import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
 
@@ -46,13 +46,14 @@ export const FranchisePages: CollectionConfig = {
 
         // one file holds every page of the franchise: a value changed on the site since it was loaded here is kept
         const loaded = await req.payload.findByID({ collection: 'franchise-pages', id: originalDoc.id, depth: 0, draft: false, overrideAccess: true, req });
-        const parts = String(originalDoc.parts ?? '').split(' ').filter(Boolean);
+        // entries loaded before 2026-12-24 still list "canonical", which is no longer edited here: the file keeps its own
+        const parts = String(originalDoc.parts ?? '').split(' ').filter((k) => k in PAGE_LABELS);
         const labels = Object.fromEntries(parts.map((k) => [k, PAGE_LABELS[k]]));
         const { values, clash } = mergeValues(labels, pagePartsFromEdit(loaded), pagePartsFromEdit({ ...originalDoc, ...data }), pagePartsOfFile(page));
         if (clash.length) throw new APIError(`Not published, someone changed this on the website after it was loaded here: ${clash.map((k) => labels[k]).join(', ')}. Put the website's text in the field and publish, then make your change.`, 409, null, true);
         const problem = pageProblem(values);
         if (problem) throw new APIError(problem, 400, null, true);
-        if (originalDoc.textsElsewhere && parts.some((k) => !['title', 'description', 'canonical', 'robots'].includes(k) && JSON.stringify(values[k]) !== JSON.stringify(pagePartsOfFile(page)[k])))
+        if (originalDoc.textsElsewhere && parts.some((k) => !SEO_PARTS.includes(k) && JSON.stringify(values[k]) !== JSON.stringify(pagePartsOfFile(page)[k])))
           throw new APIError('The website does not show these texts from here. Change them under Website pages; here only the search title and description.', 400, null, true);
         const { text, changed } = fileWithPage(cur.text, originalDoc.path, values);
         if (!changed) return data;
@@ -93,7 +94,7 @@ export const FranchisePages: CollectionConfig = {
           fields: [
             { name: 'title', label: 'Search title', type: 'text' },
             { name: 'description', label: 'Search description', type: 'textarea' },
-            { type: 'row', fields: [{ name: 'canonical', type: 'text' }, { name: 'robots', type: 'text' }] },
+            { name: 'robots', type: 'text' },
           ],
         },
         {

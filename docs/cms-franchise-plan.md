@@ -15,7 +15,7 @@ website, so rule 0 does not apply to them.
    - **Super admin**: everything. Users, all franchises, the main site, adding a new franchise.
    - **Franchise admin**: edits and publishes only the franchises given to them. Does not see other franchises,
      the main site or users.
-   - **SEO editor**: edits and publishes only SEO fields (search title, description, canonical, robots) of the
+   - **SEO editor**: edits and publishes only SEO fields (search title, description, robots) of the
      franchises given to them. Can read page text, cannot change it.
 2. **Site-wise admin**: every entry in the CMS belongs to one site. A user picks the site at the top and sees only
    that site's pages, projects, events and SEO.
