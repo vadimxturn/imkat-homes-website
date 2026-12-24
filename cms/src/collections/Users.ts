@@ -18,6 +18,16 @@ export const Users: CollectionConfig = {
     delete: superOnly,
   },
   hooks: {
+    beforeOperation: [
+      // also for the first user (a create) and the reset page; a save without a new password, and logging in, are not checked
+      ({ args, operation }) => {
+        if (operation !== 'create' && operation !== 'update' && operation !== 'resetPassword') return args;
+        const password = (args as { data?: { password?: unknown } }).data?.password;
+        if (operation === 'update' && (password === undefined || password === null || password === '')) return args;
+        if (typeof password !== 'string' || password.length < 12) throw new APIError('The password must have at least 12 characters.', 400, null, true);
+        return args;
+      },
+    ],
     beforeChange: [
       async ({ data, operation, originalDoc, req }) => {
         // the very first user (the first visit to /admin) is the super admin; scripts that add users set the role
@@ -41,17 +51,6 @@ export const Users: CollectionConfig = {
   },
   fields: [
     { name: 'name', type: 'text', admin: { description: 'Shown in the git history of each change you publish' } },
-    {
-      name: 'password',
-      type: 'text',
-      virtual: true,
-      admin: { hidden: true },
-      validate: (value: unknown, { operation }: { operation?: string }) => {
-        if (operation === 'update' && (value === undefined || value === null || value === '')) return true;
-        if (typeof value !== 'string' || value.length < 12) return 'Password must be at least 12 characters.';
-        return true;
-      },
-    },
     {
       name: 'role',
       type: 'select',
