@@ -13,6 +13,7 @@ import * as migration_20261222_063503_site_pages from './20261222_063503_site_pa
 import * as migration_20261222_070219_new_entries from './20261222_070219_new_entries';
 import * as migration_20261222_070822_blog_posts from './20261222_070822_blog_posts';
 import * as migration_20261222_080309_cms12_editors from './20261222_080309_cms12_editors';
+import * as migration_20261224_101844_franchise_canonical from './20261224_101844_franchise_canonical';
 
 export const migrations = [
   {
@@ -88,6 +89,11 @@ export const migrations = [
   {
     up: migration_20261222_080309_cms12_editors.up,
     down: migration_20261222_080309_cms12_editors.down,
-    name: '20261222_080309_cms12_editors'
+    name: '20261222_080309_cms12_editors',
+  },
+  {
+    up: migration_20261224_101844_franchise_canonical.up,
+    down: migration_20261224_101844_franchise_canonical.down,
+    name: '20261224_101844_franchise_canonical'
   },
 ];
