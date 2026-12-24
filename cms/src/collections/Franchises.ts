@@ -39,9 +39,27 @@ async function addFranchise(data: Obj, req: PayloadRequest) {
   if (RESERVED.includes(id) || OWN_PAGES.includes(id)) throw new APIError(`/${id}/ is already used by the website.`, 400, null, true);
   if (await readFranchiseFile(id)) throw new APIError(`There is already a franchise called ${id}.`, 400, null, true);
   const store = contentStore();
-  for (const f of ['content/wp/pages.json']) {
+  const prefix = `/${id}/`;
+  const used = (p: string) => p === prefix || p.startsWith(prefix);
+  for (const f of ['content/wp/pages.json', 'content/extra/pages.json']) {
     const pages = await store.read(f);
-    if (pages && Object.keys(JSON.parse(pages.text)).some((p) => p === `/${id}/` || p.startsWith(`/${id}/`))) throw new APIError(`/${id}/ is already a page of the website.`, 400, null, true);
+    if (pages && Object.keys(JSON.parse(pages.text)).some(used)) throw new APIError(`${prefix} is already a page of the website.`, 400, null, true);
+  }
+  for (const f of ['content/landing/city-pages.json', 'content/landing/general-pages.json', 'content/landing/single-pages.json']) {
+    const list = await store.read(f);
+    if (list && (JSON.parse(list.text) as { path?: string }[]).some((e) => e.path && used(e.path))) throw new APIError(`${prefix} is already a page of the website.`, 400, null, true);
+  }
+  const posts = await store.list('content/blog-posts/main');
+  if (posts.some((f) => f.endsWith('.json') && used(`/${f.split('/').pop()!.replace(/\.json$/, '')}/`))) {
+    throw new APIError(`${prefix} is already a page of the website.`, 400, null, true);
+  }
+  const landingRedirects = await store.read('content/landing/redirects.json');
+  if (landingRedirects && (JSON.parse(landingRedirects.text) as { source?: string }[]).some((r) => r.source && used(r.source))) {
+    throw new APIError(`${prefix} is an old address that redirects to another page.`, 400, null, true);
+  }
+  const redirects = await store.read('redirects.mjs');
+  if (redirects && (redirects.text.includes(`both('${prefix}`) || redirects.text.includes(`source: '${prefix}`))) {
+    throw new APIError(`${prefix} is an old address that redirects to another page.`, 400, null, true);
   }
   const values = settingsToFile(data);
   const problem = settingsProblem(values);
