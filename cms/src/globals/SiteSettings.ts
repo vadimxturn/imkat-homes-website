@@ -31,20 +31,29 @@ export const SiteSettings: GlobalConfig = {
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published') return data;
         if (!isSuper(req)) throw new APIError('Only a super admin publishes this.', 403, null, true);
-        const source = (data.source ?? originalDoc?.source) as string;
-        const fileSha = (data.fileSha ?? originalDoc?.fileSha) as string;
-        if (!source || !fileSha) return data;
+        const knownSha = (data.fileSha !== undefined ? data.fileSha : originalDoc?.fileSha) as string | undefined;
+        if (!knownSha && !originalDoc?.fileSha) return data;
+        const store = contentStore();
+        const cur = await store.read(SITES_FILE);
+        if (!cur) throw new APIError(`Missing ${SITES_FILE}`, 500, null, true);
+        if (knownSha !== cur.sha) {
+          throw new APIError(`${SITES_FILE} changed since it was imported. Re-import before editing.`, 409, null, true);
+        }
         const nextData = {
           main: data.main ? { ...(originalDoc?.main ?? {}), ...data.main } : originalDoc?.main,
           reno: data.reno ? { ...(originalDoc?.reno ?? {}), ...data.reno } : originalDoc?.reno,
         };
-        const problem = sitesProblem(source, nextData);
+        const problem = sitesProblem(cur.text, nextData);
         if (problem) throw new APIError(problem, 400, null, true);
-        const { text, changed } = sitesToJson(source, nextData);
-        if (!changed) return data;
+        const { text, changed } = sitesToJson(cur.text, nextData);
+        if (!changed) {
+          data.source = cur.text;
+          data.fileSha = cur.sha;
+          return data;
+        }
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';
         try {
-          data.fileSha = await contentStore().write(SITES_FILE, text, fileSha, `CMS: ${SITES_FILE}, by ${who}`);
+          data.fileSha = await store.write(SITES_FILE, text, cur.sha, `CMS: ${SITES_FILE}, by ${who}`);
         } catch (e) {
           if (e instanceof ConflictError) throw new APIError(`${e.message}. Re-import before editing.`, 409, null, true);
           throw e;
