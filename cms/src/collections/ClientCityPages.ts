@@ -7,6 +7,7 @@ import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
+import { textProblem } from '../contentTypes/sitePages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 import {
   CLIENT_CITY_FILES,
@@ -32,6 +33,51 @@ const text = (name: string): Field => {
   return SHORT.has(name) || name.startsWith('h_') ? { name, label, type: 'text', admin } : { name, label, type: 'textarea', admin };
 };
 const onlyIf = (name: string) => ({ condition: (data: Record<string, any>) => has(data, name) });
+
+function isImagePathOrHttps(v: unknown): boolean {
+  if (typeof v !== 'string') return false;
+  if (/^\/(?!\/|api\/media\/)[^\s"<>]+$/.test(v)) return true;
+  if (/^https:\/\/[^\s"<>]+$/.test(v)) {
+    try { return Boolean(new URL(v).hostname); } catch {}
+  }
+  return false;
+}
+
+function cityProblem(values: Record<string, any>, siteValues: Record<string, any>, labels: Record<string, string>, path: string): string | null {
+  for (const [k, label] of Object.entries(labels)) {
+    const v = values[k];
+    const before = siteValues[k];
+    if (v == null) continue;
+    if (k === 'hero') {
+      if (!isImagePathOrHttps(v)) return `Not published. ${label} must be a path starting with / or an https:// address.`;
+      continue;
+    }
+    if (k === 'heroAlt') {
+      if (v === '') continue;
+      const why = textProblem(v, typeof before === 'string' ? before : '', 'text', path);
+      if (why) return `Not published. ${label} ${why}.`;
+      continue;
+    }
+    if (Array.isArray(v)) {
+      const prev = Array.isArray(before) ? before : [];
+      for (const [i, item] of v.entries()) {
+        if (typeof item === 'string') {
+          const why = textProblem(item, typeof prev[i] === 'string' ? prev[i] : '', 'text', path);
+          if (why) return `Not published. ${label} item ${i + 1} ${why}.`;
+        } else if (item && typeof item === 'object') {
+          for (const sub of Object.keys(item)) {
+            const why = textProblem(item[sub], prev[i]?.[sub] ?? '', 'text', path);
+            if (why) return `Not published. ${label} item ${i + 1} (${sub}) ${why}.`;
+          }
+        }
+      }
+      continue;
+    }
+    const why = textProblem(v, typeof before === 'string' ? before : '', 'text', path);
+    if (why) return `Not published. ${label} ${why}.`;
+  }
+  return null;
+}
 
 export const ClientCityPages: CollectionConfig = {
   slug: 'client-city-pages',
@@ -77,17 +123,23 @@ export const ClientCityPages: CollectionConfig = {
           delete labels.title;
           delete labels.description;
         }
+        const siteValues = clientCityValues(clientCityFromEntry(source, originalDoc.path, entry));
         const { values, clash } = mergeValues(
           labels,
           clientCityValues(loadedDoc),
           clientCityValues({ ...originalDoc, ...data }),
-          clientCityValues(clientCityFromEntry(source, originalDoc.path, entry)),
+          siteValues,
         );
         if (clash.length)
           throw new APIError(`Not published, someone changed this on the website after it was loaded here: ${clash.map((k) => labels[k]).join(', ')}. Re-import (npm run import:all -- client-cities), then make your change.`, 409, null, true);
 
+        const problem = cityProblem(values, siteValues, labels, originalDoc.path);
+        if (problem) throw new APIError(problem, 400, null, true);
+
         const { text: next, changed } = clientCitiesJsonFromEdit(source, cur.text, originalDoc.path, values);
-        Object.assign(data, clientCityFromEntry(source, originalDoc.path, clientCityEntries(source, next).find(([p]) => p === originalDoc.path)![1]));
+        const synced = clientCityFromEntry(source, originalDoc.path, clientCityEntries(source, next).find(([p]) => p === originalDoc.path)![1]);
+        for (const k of ['options', 'stats', 'hero_checks', 'nearby']) if (synced[k] === null) delete synced[k];
+        Object.assign(data, synced);
         if (!changed) return data;
 
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';
