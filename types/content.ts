@@ -111,6 +111,4 @@ export interface CityRules {
   garage: string;
   fees: string;
   steps: string;
-  /** Questions about building in this city, shown first in the page's questions (content/extra/city-details.json) */
-  faq?: { q: string; a: string }[];
 }

@@ -12,7 +12,8 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 /** The common questions; a city with questions of its own (content/extra/city-details.json "faq") shows them first */
 export function Faq({ ctx: { polish, city } }: SectionProps<FaqSection>) {
-  const own = city.rules.local?.faq ?? [];
+  // not a rule topic: kept beside them in the same entry, so the rule tabs never see it
+  const own = (city.rules.local as { faq?: { q: string; a: string }[] } | undefined)?.faq ?? [];
   let html = sharedPieces().faq;
   if (own.length) {
     const items = own
