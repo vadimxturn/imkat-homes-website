@@ -5,7 +5,33 @@ import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergePublish } from '../contentTypes/mergePublish';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../contentTypes/seoPages';
+import { textProblem } from '../contentTypes/sitePages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
+
+function seoProblem(
+  merged: { title?: string; description?: string; ogImage?: string; robots?: string },
+  siteEntry: { title: string; description: string; ogImage: string; robots: string },
+  path: string,
+): string | null {
+  for (const [key, label] of [['title', 'Meta Title'], ['robots', 'Robots']] as const) {
+    const why = textProblem(merged[key] ?? '', siteEntry[key], 'text', path);
+    if (why) return `Not published. ${label} ${why}.`;
+  }
+  if ((merged.description ?? '') !== '') {
+    const why = textProblem(merged.description, siteEntry.description, 'text', path);
+    if (why) return `Not published. Meta Description ${why}.`;
+  }
+  const og = merged.ogImage ?? '';
+  if (og !== '') {
+    const isPath = /^\/(?!\/|api\/media\/)[^\s"<>]+$/.test(og);
+    let isHttps = false;
+    if (/^https:\/\/[^\s"<>]+$/.test(og)) {
+      try { isHttps = Boolean(new URL(og).hostname); } catch {}
+    }
+    if (!isPath && !isHttps) return 'Not published. OG Image must be empty, a path starting with /, or an https:// address.';
+  }
+  return null;
+}
 
 /** A blog post copied from live shows the same texts on its Google tab */
 async function sameInPost(doc: { path: string; title?: string | null; description?: string | null }, req: PayloadRequest) {
@@ -42,13 +68,16 @@ export const SeoPages: CollectionConfig = {
         const cur = await store.read(file);
         if (!cur) throw new APIError(`Missing ${file}`, 500, null, true);
 
-        let ogImage = (data.ogImage ?? originalDoc.ogImage ?? '') as string;
+        let ogImage = (data.ogImage === undefined ? originalDoc.ogImage ?? '' : data.ogImage ?? '') as string;
         if (data.ogMedia) ogImage = (await mediaPhoto(data.ogMedia, req)).url;
 
         const entry = JSON.parse(cur.text)[originalDoc.path];
         if (!entry) throw new APIError(`${originalDoc.path} is no longer in ${file}.`, 409, null, true);
+        const siteEntry = seoPageFromEntry(site, originalDoc.path, entry);
         // one file holds every page: a value changed on the site since it was loaded here is kept, not overwritten
-        const merged = await mergePublish(req, 'seo-pages', originalDoc.id, { title: 'Meta Title', description: 'Meta Description', ogImage: 'OG Image', robots: 'Robots' }, { ...originalDoc, ...data, ogImage }, seoPageFromEntry(site, originalDoc.path, entry));
+        const merged = await mergePublish(req, 'seo-pages', originalDoc.id, { title: 'Meta Title', description: 'Meta Description', ogImage: 'OG Image', robots: 'Robots' }, { ...originalDoc, ...data, ogImage }, siteEntry);
+        const problem = seoProblem(merged, siteEntry, originalDoc.path);
+        if (problem) throw new APIError(problem, 400, null, true);
         Object.assign(data, merged);
         const { text, changed } = seoPagesJsonFromEdit(cur.text, originalDoc.path, merged);
         if (!changed) return data;
