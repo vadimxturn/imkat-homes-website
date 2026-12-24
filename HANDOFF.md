@@ -356,7 +356,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | Wave 2, open |
 | CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | Wave 2, after CMS40 |
 | CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2, pushed; review after CMS41 |
-| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, pushed, to review |
+| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, in review: one correction to make |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | Wave 2, in review: one correction to make |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
 | CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | Wave 3, after CMS15 |
