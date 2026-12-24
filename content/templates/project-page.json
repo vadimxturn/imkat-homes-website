@@ -1,5 +1,5 @@
 {
- "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. Text may use {quote} (the estimate popup) and {count} (photos). Questions: content/faq/. Rendered by components/templates/ProjectTemplate.tsx. \"renoLive\": what differs on the Reno pages copied again from live. buildLike and the questions' \"own\" head draw only on the client's pages (content/client-design.json).",
+ "_about": "Sections of the project pages (/project/…/ and /reno/project/…/), in order, per site. Text may use {quote} (the estimate popup) and {count} (photos). Questions: content/faq/. Rendered by components/templates/ProjectTemplate.tsx. \"renoLive\": what differs on the Reno pages copied again from live. buildLike and the questions' \"own\" head draw only on the client's pages (content/client-design.json). Owner, 2026-12-23: the \"Build one like it\" section (buildLike) is off the project pages.",
  "main": {
   "sections": [
    {
@@ -44,21 +44,6 @@
    {
     "type": "projectHighlights",
     "eyebrow": "PROJECT HIGHLIGHTS"
-   },
-   {
-    "type": "buildLike",
-    "eyebrow": "Build one like it",
-    "title": "A home like this on your lot",
-    "quote": {
-     "label": "Get a Free Estimate",
-     "href": "{quote}"
-    },
-    "plans": {
-     "label": "See All Plans",
-     "href": "/adu-models/"
-    },
-    "planLink": "See {plan}",
-    "note": "Cost from our calculator: design, engineering and construction of a new detached home. Permits and utility connections are quoted separately."
    },
    {
     "type": "projectReviews"

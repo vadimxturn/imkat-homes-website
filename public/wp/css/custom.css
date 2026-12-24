@@ -2460,3 +2460,5 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
   .elementor-26900 .elementor-element-b676514 > div { gap: 52px !important; }
   .elementor-26900 .e-n-accordion-item-title { padding-top: 18px !important; padding-bottom: 18px !important; }
 }
+/* owner, 2026-12-23: project cards show no location (every card list) */
+.project-location-mg { display: none !important; }
