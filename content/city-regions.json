@@ -1,0 +1,1295 @@
+{
+ "_about": "Which office site each city page belongs to (owner, 2026-12-23: nearest office). A city's page is at /<office>/cities/<slug>/; its data stays in the file of its old address (the key). The old address redirects (301) to the new one. Edit here to move a city to another office; lib/regions.js reads it.",
+ "cities": {
+  "/cities/alameda-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "alameda",
+   "name": "Alameda"
+  },
+  "/cities/alamo-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "alamo",
+   "name": "Alamo"
+  },
+  "/cities/albany-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "albany",
+   "name": "Albany"
+  },
+  "/cities/alum-rock-adu-builder/": {
+   "office": "san-jose",
+   "slug": "alum-rock",
+   "name": "Alum Rock"
+  },
+  "/cities/american-canyon-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "american-canyon",
+   "name": "American Canyon"
+  },
+  "/cities/angwin-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "angwin",
+   "name": "Angwin"
+  },
+  "/cities/antelope-adu-builder/": {
+   "office": "sacramento",
+   "slug": "antelope",
+   "name": "Antelope"
+  },
+  "/cities/antioch-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "antioch",
+   "name": "Antioch"
+  },
+  "/cities/arden-arcade-adu-builder/": {
+   "office": "sacramento",
+   "slug": "arden-arcade",
+   "name": "Arden-Arcade"
+  },
+  "/cities/ashland-adu-builder/": {
+   "office": "bay-area",
+   "slug": "ashland",
+   "name": "Ashland"
+  },
+  "/cities/atherton-adu-builder/": {
+   "office": "san-jose",
+   "slug": "atherton",
+   "name": "Atherton"
+  },
+  "/cities/auburn-adu-builder/": {
+   "office": "sacramento",
+   "slug": "auburn",
+   "name": "Auburn"
+  },
+  "/cities/bay-point-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "bay-point",
+   "name": "Bay Point"
+  },
+  "/cities/belmont-adu-builder/": {
+   "office": "bay-area",
+   "slug": "belmont",
+   "name": "Belmont"
+  },
+  "/cities/belvedere-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "belvedere",
+   "name": "Belvedere"
+  },
+  "/cities/benicia-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "benicia",
+   "name": "Benicia"
+  },
+  "/cities/berkeley-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "berkeley",
+   "name": "Berkeley"
+  },
+  "/cities/blackhawk-adu-builder/": {
+   "office": "bay-area",
+   "slug": "blackhawk",
+   "name": "Blackhawk"
+  },
+  "/cities/boyes-hot-springs-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "boyes-hot-springs",
+   "name": "Boyes Hot Springs"
+  },
+  "/cities/brentwood-adu-builder/": {
+   "office": "bay-area",
+   "slug": "brentwood",
+   "name": "Brentwood"
+  },
+  "/cities/brisbane-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "brisbane",
+   "name": "Brisbane"
+  },
+  "/cities/burbank-adu-builder/": {
+   "office": "san-jose",
+   "slug": "burbank",
+   "name": "Burbank"
+  },
+  "/cities/burlingame-adu-builder/": {
+   "office": "bay-area",
+   "slug": "burlingame",
+   "name": "Burlingame"
+  },
+  "/cities/calistoga-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "calistoga",
+   "name": "Calistoga"
+  },
+  "/cities/cameron-park-adu-builder/": {
+   "office": "sacramento",
+   "slug": "cameron-park",
+   "name": "Cameron Park"
+  },
+  "/cities/campbell-adu-builder/": {
+   "office": "san-jose",
+   "slug": "campbell",
+   "name": "Campbell"
+  },
+  "/cities/capitola-adu-builder/": {
+   "office": "san-jose",
+   "slug": "capitola",
+   "name": "Capitola"
+  },
+  "/cities/carmichael-adu-builder/": {
+   "office": "sacramento",
+   "slug": "carmichael",
+   "name": "Carmichael"
+  },
+  "/cities/castro-valley-adu-builder/": {
+   "office": "bay-area",
+   "slug": "castro-valley",
+   "name": "Castro Valley"
+  },
+  "/cities/cherryland-adu-builder/": {
+   "office": "bay-area",
+   "slug": "cherryland",
+   "name": "Cherryland"
+  },
+  "/cities/citrus-heights-adu-builder/": {
+   "office": "sacramento",
+   "slug": "citrus-heights",
+   "name": "Citrus Heights"
+  },
+  "/cities/clarksburg-adu-builder/": {
+   "office": "sacramento",
+   "slug": "clarksburg",
+   "name": "Clarksburg"
+  },
+  "/cities/clayton-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "clayton",
+   "name": "Clayton"
+  },
+  "/cities/cloverdale-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "cloverdale",
+   "name": "Cloverdale"
+  },
+  "/cities/colfax/": {
+   "office": "sacramento",
+   "slug": "colfax",
+   "name": "Colfax"
+  },
+  "/cities/colma-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "colma",
+   "name": "Colma"
+  },
+  "/cities/concord-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "concord",
+   "name": "Concord"
+  },
+  "/cities/cordelia-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "cordelia",
+   "name": "Cordelia"
+  },
+  "/cities/corte-madera-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "corte-madera",
+   "name": "Corte Madera"
+  },
+  "/cities/cotati-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "cotati",
+   "name": "Cotati"
+  },
+  "/cities/courtland-adu-builder/": {
+   "office": "sacramento",
+   "slug": "courtland",
+   "name": "Courtland"
+  },
+  "/cities/cupertino-adu-builder/": {
+   "office": "san-jose",
+   "slug": "cupertino",
+   "name": "Cupertino"
+  },
+  "/cities/daly-city-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "daly-city",
+   "name": "Daly City"
+  },
+  "/cities/danville-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "danville",
+   "name": "Danville"
+  },
+  "/cities/davis-adu-builder/": {
+   "office": "sacramento",
+   "slug": "davis",
+   "name": "Davis"
+  },
+  "/cities/deer-park-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "deer-park",
+   "name": "Deer Park"
+  },
+  "/cities/diablo-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "diablo",
+   "name": "Diablo"
+  },
+  "/cities/diamond-springs-adu-builder/": {
+   "office": "sacramento",
+   "slug": "diamond-springs",
+   "name": "Diamond Springs"
+  },
+  "/cities/dixon-adu-builder/": {
+   "office": "sacramento",
+   "slug": "dixon",
+   "name": "Dixon"
+  },
+  "/cities/dublin-adu-builder/": {
+   "office": "bay-area",
+   "slug": "dublin",
+   "name": "Dublin"
+  },
+  "/cities/east-foothills-adu-builder/": {
+   "office": "san-jose",
+   "slug": "east-foothills",
+   "name": "East Foothills"
+  },
+  "/cities/east-palo-alto-adu-builder/": {
+   "office": "san-jose",
+   "slug": "east-palo-alto",
+   "name": "East Palo Alto"
+  },
+  "/cities/el-cerrito-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "el-cerrito",
+   "name": "El Cerrito"
+  },
+  "/cities/el-dorado-adu-builder/": {
+   "office": "sacramento",
+   "slug": "el-dorado",
+   "name": "El Dorado"
+  },
+  "/cities/el-dorado-hills-adu-builder/": {
+   "office": "sacramento",
+   "slug": "el-dorado-hills",
+   "name": "El Dorado Hills"
+  },
+  "/cities/el-granada-adu-builder/": {
+   "office": "bay-area",
+   "slug": "el-granada",
+   "name": "El Granada"
+  },
+  "/cities/el-sobrante-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "el-sobrante",
+   "name": "El Sobrante"
+  },
+  "/cities/el-verano-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "el-verano",
+   "name": "El Verano"
+  },
+  "/cities/elk-grove-adu-builder/": {
+   "office": "sacramento",
+   "slug": "elk-grove",
+   "name": "Elk Grove"
+  },
+  "/cities/elverta-adu-builder/": {
+   "office": "sacramento",
+   "slug": "elverta",
+   "name": "Elverta"
+  },
+  "/cities/emerald-lake-hills-adu-builder/": {
+   "office": "san-jose",
+   "slug": "emerald-lake-hills",
+   "name": "Emerald Lake Hills"
+  },
+  "/cities/emeryville-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "emeryville",
+   "name": "Emeryville"
+  },
+  "/cities/esparto-adu-builder/": {
+   "office": "sacramento",
+   "slug": "esparto",
+   "name": "Esparto"
+  },
+  "/cities/fair-oaks-adu-builder/": {
+   "office": "sacramento",
+   "slug": "fair-oaks",
+   "name": "Fair Oaks"
+  },
+  "/cities/fairfax-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "fairfax",
+   "name": "Fairfax"
+  },
+  "/cities/fairfield-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "fairfield",
+   "name": "Fairfield"
+  },
+  "/cities/fairview-adu-builder/": {
+   "office": "bay-area",
+   "slug": "fairview",
+   "name": "Fairview"
+  },
+  "/cities/fetters-hot-springs-agua-caliente-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "fetters-hot-springs-agua-caliente",
+   "name": "Fetters Hot Springs"
+  },
+  "/cities/florin-adu-builder/": {
+   "office": "sacramento",
+   "slug": "florin",
+   "name": "Florin"
+  },
+  "/cities/folsom-adu-builder/": {
+   "office": "sacramento",
+   "slug": "folsom",
+   "name": "Folsom"
+  },
+  "/cities/foothill-farms-adu-builder/": {
+   "office": "sacramento",
+   "slug": "foothill-farms",
+   "name": "Foothill Farms"
+  },
+  "/cities/foresthill-adu-builder/": {
+   "office": "sacramento",
+   "slug": "foresthill",
+   "name": "Foresthill"
+  },
+  "/cities/foster-city-adu-builder/": {
+   "office": "bay-area",
+   "slug": "foster-city",
+   "name": "Foster City"
+  },
+  "/cities/freeport-adu-builder/": {
+   "office": "sacramento",
+   "slug": "freeport",
+   "name": "Freeport"
+  },
+  "/cities/fremont/": {
+   "office": "bay-area",
+   "slug": "fremont",
+   "name": "Fremont"
+  },
+  "/cities/fruitdale-adu-builder/": {
+   "office": "san-jose",
+   "slug": "fruitdale",
+   "name": "Fruitdale"
+  },
+  "/cities/galt-adu-builder/": {
+   "office": "stockton",
+   "slug": "galt",
+   "name": "Galt"
+  },
+  "/cities/georgetown-adu-builder/": {
+   "office": "sacramento",
+   "slug": "georgetown",
+   "name": "Georgetown"
+  },
+  "/cities/gilroy-adu-builder/": {
+   "office": "san-jose",
+   "slug": "gilroy",
+   "name": "Gilroy"
+  },
+  "/cities/glen-ellen-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "glen-ellen",
+   "name": "Glen Ellen"
+  },
+  "/cities/gold-river-adu-builder/": {
+   "office": "sacramento",
+   "slug": "gold-river",
+   "name": "Gold River"
+  },
+  "/cities/granite-bay-adu-builder/": {
+   "office": "sacramento",
+   "slug": "granite-bay",
+   "name": "Granite Bay"
+  },
+  "/cities/grass-valley-adu-builder/": {
+   "office": "sacramento",
+   "slug": "grass-valley",
+   "name": "Grass Valley"
+  },
+  "/cities/green-valley-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "green-valley",
+   "name": "Green Valley"
+  },
+  "/cities/guerneville-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "guerneville",
+   "name": "Guerneville"
+  },
+  "/cities/half-moon-bay-adu-builder/": {
+   "office": "san-jose",
+   "slug": "half-moon-bay",
+   "name": "Half Moon Bay"
+  },
+  "/cities/hayward-adu-builder/": {
+   "office": "bay-area",
+   "slug": "hayward",
+   "name": "Hayward"
+  },
+  "/cities/healdsburg-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "healdsburg",
+   "name": "Healdsburg"
+  },
+  "/cities/hercules-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "hercules",
+   "name": "Hercules"
+  },
+  "/cities/highlands-baywood-park-adu-builder/": {
+   "office": "bay-area",
+   "slug": "highlands-baywood-park",
+   "name": "Highlands – Baywood Park"
+  },
+  "/cities/hillsborough-adu-builder/": {
+   "office": "bay-area",
+   "slug": "hillsborough",
+   "name": "Hillsborough"
+  },
+  "/cities/hood-adu-builder/": {
+   "office": "sacramento",
+   "slug": "hood",
+   "name": "Hood"
+  },
+  "/cities/isleton-adu-builder/": {
+   "office": "stockton",
+   "slug": "isleton",
+   "name": "Isleton"
+  },
+  "/cities/kensington-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "kensington",
+   "name": "Kensington"
+  },
+  "/cities/kentfield-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "kentfield",
+   "name": "Kentfield"
+  },
+  "/cities/kings-beach-adu-builder/": {
+   "office": "reno",
+   "slug": "kings-beach",
+   "name": "Kings Beach"
+  },
+  "/cities/knights-landing-adu-builder/": {
+   "office": "sacramento",
+   "slug": "knights-landing",
+   "name": "Knights Landing"
+  },
+  "/cities/la-riviera-adu-builder/": {
+   "office": "sacramento",
+   "slug": "la-riviera",
+   "name": "La Riviera"
+  },
+  "/cities/ladera-adu-builder/": {
+   "office": "san-jose",
+   "slug": "ladera",
+   "name": "Ladera"
+  },
+  "/cities/lafayette-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "lafayette",
+   "name": "Lafayette"
+  },
+  "/cities/land-park-adu-builder/": {
+   "office": "sacramento",
+   "slug": "land-park",
+   "name": "Land Park"
+  },
+  "/cities/larkfield-wikiup-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "larkfield-wikiup",
+   "name": "Larkfield-Wikiup"
+  },
+  "/cities/larkspur-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "larkspur",
+   "name": "Larkspur"
+  },
+  "/cities/lexington-hills-adu-builder/": {
+   "office": "san-jose",
+   "slug": "lexington-hills",
+   "name": "Lexington Hills"
+  },
+  "/cities/lincoln-adu-builder/": {
+   "office": "sacramento",
+   "slug": "lincoln",
+   "name": "Lincoln"
+  },
+  "/cities/linda-adu-builder/": {
+   "office": "sacramento",
+   "slug": "linda",
+   "name": "Linda"
+  },
+  "/cities/live-oak-adu-builder/": {
+   "office": "sacramento",
+   "slug": "live-oak",
+   "name": "Live Oak"
+  },
+  "/cities/livermore-adu-builder/": {
+   "office": "bay-area",
+   "slug": "livermore",
+   "name": "Livermore"
+  },
+  "/cities/lodi-adu-builder/": {
+   "office": "stockton",
+   "slug": "lodi",
+   "name": "Lodi"
+  },
+  "/cities/loomis-adu-builder/": {
+   "office": "sacramento",
+   "slug": "loomis",
+   "name": "Loomis"
+  },
+  "/cities/los-altos-adu-builder/": {
+   "office": "san-jose",
+   "slug": "los-altos",
+   "name": "Los Altos"
+  },
+  "/cities/los-altos-hills-adu-builder/": {
+   "office": "san-jose",
+   "slug": "los-altos-hills",
+   "name": "Los Altos Hills"
+  },
+  "/cities/los-gatos-adu-builder/": {
+   "office": "san-jose",
+   "slug": "los-gatos",
+   "name": "Los Gatos"
+  },
+  "/cities/manteca-adu-builder/": {
+   "office": "stockton",
+   "slug": "manteca",
+   "name": "Manteca"
+  },
+  "/cities/marin-city-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "marin-city",
+   "name": "Marin City"
+  },
+  "/cities/martinez-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "martinez",
+   "name": "Martinez"
+  },
+  "/cities/marysville-adu-builder/": {
+   "office": "sacramento",
+   "slug": "marysville",
+   "name": "Marysville"
+  },
+  "/cities/mcclellan-park-adu-builder/": {
+   "office": "sacramento",
+   "slug": "mcclellan-park",
+   "name": "McClellan Park"
+  },
+  "/cities/meadow-vista-adu-builder/": {
+   "office": "sacramento",
+   "slug": "meadow-vista",
+   "name": "Meadow Vista"
+  },
+  "/cities/menlo-park-adu-builder/": {
+   "office": "san-jose",
+   "slug": "menlo-park",
+   "name": "Menlo Park"
+  },
+  "/cities/mill-valley-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "mill-valley",
+   "name": "Mill Valley"
+  },
+  "/cities/millbrae-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "millbrae",
+   "name": "Millbrae"
+  },
+  "/cities/milpitas-adu-builder/": {
+   "office": "san-jose",
+   "slug": "milpitas",
+   "name": "Milpitas"
+  },
+  "/cities/montara-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "montara",
+   "name": "Montara"
+  },
+  "/cities/monte-sereno-adu-builder/": {
+   "office": "san-jose",
+   "slug": "monte-sereno",
+   "name": "Monte Sereno"
+  },
+  "/cities/moraga-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "moraga",
+   "name": "Moraga"
+  },
+  "/cities/morgan-hill-adu-builder/": {
+   "office": "san-jose",
+   "slug": "morgan-hill",
+   "name": "Morgan Hill"
+  },
+  "/cities/moss-beach-adu-builder/": {
+   "office": "bay-area",
+   "slug": "moss-beach",
+   "name": "Moss Beach"
+  },
+  "/cities/mountain-view-adu-builder/": {
+   "office": "san-jose",
+   "slug": "mountain-view",
+   "name": "Mountain View"
+  },
+  "/cities/napa-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "napa",
+   "name": "Napa"
+  },
+  "/cities/natomas-adu-builder/": {
+   "office": "sacramento",
+   "slug": "natomas",
+   "name": "Natomas"
+  },
+  "/cities/newark-adu-builder/": {
+   "office": "san-jose",
+   "slug": "newark",
+   "name": "Newark"
+  },
+  "/cities/newcastle-adu-builder/": {
+   "office": "sacramento",
+   "slug": "newcastle",
+   "name": "Newcastle"
+  },
+  "/cities/north-auburn-adu-builder/": {
+   "office": "sacramento",
+   "slug": "north-auburn",
+   "name": "North Auburn"
+  },
+  "/cities/north-fair-oaks-adu-builders/": {
+   "office": "san-jose",
+   "slug": "north-fair-oaks",
+   "name": "North Fair Oaks"
+  },
+  "/cities/north-highlands-adu-builder/": {
+   "office": "sacramento",
+   "slug": "north-highlands",
+   "name": "North Highlands"
+  },
+  "/cities/north-richmond-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "north-richmond",
+   "name": "North Richmond"
+  },
+  "/cities/novato-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "novato",
+   "name": "Novato"
+  },
+  "/cities/oakland-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "oakland",
+   "name": "Oakland"
+  },
+  "/cities/oakley-adu-builder/": {
+   "office": "stockton",
+   "slug": "oakley",
+   "name": "Oakley"
+  },
+  "/cities/oakville-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "oakville",
+   "name": "Oakville"
+  },
+  "/cities/olivehurst-adu-builder/": {
+   "office": "sacramento",
+   "slug": "olivehurst",
+   "name": "Olivehurst"
+  },
+  "/cities/olympic-valley-adu-builder/": {
+   "office": "reno",
+   "slug": "olympic-valley",
+   "name": "Olympic Valley"
+  },
+  "/cities/orangevale-adu-builder/": {
+   "office": "sacramento",
+   "slug": "orangevale",
+   "name": "Orangevale"
+  },
+  "/cities/orinda-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "orinda",
+   "name": "Orinda"
+  },
+  "/cities/pacheco-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "pacheco",
+   "name": "Pacheco"
+  },
+  "/cities/pacifica-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "pacifica",
+   "name": "Pacifica"
+  },
+  "/cities/palo-alto-adu-builder/": {
+   "office": "san-jose",
+   "slug": "palo-alto",
+   "name": "Palo Alto"
+  },
+  "/cities/penngrove-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "penngrove",
+   "name": "Penngrove"
+  },
+  "/cities/penryn-adu-builder/": {
+   "office": "sacramento",
+   "slug": "penryn",
+   "name": "Penryn"
+  },
+  "/cities/petaluma-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "petaluma",
+   "name": "Petaluma"
+  },
+  "/cities/piedmont-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "piedmont",
+   "name": "Piedmont"
+  },
+  "/cities/pinole-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "pinole",
+   "name": "Pinole"
+  },
+  "/cities/pittsburg-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "pittsburg",
+   "name": "Pittsburg"
+  },
+  "/cities/placerville-adu-builder/": {
+   "office": "sacramento",
+   "slug": "placerville",
+   "name": "Placerville"
+  },
+  "/cities/pleasant-hill-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "pleasant-hill",
+   "name": "Pleasant Hill"
+  },
+  "/cities/pleasanton-adu-builder/": {
+   "office": "bay-area",
+   "slug": "pleasanton",
+   "name": "Pleasanton"
+  },
+  "/cities/plumas-lake-adu-builder/": {
+   "office": "sacramento",
+   "slug": "plumas-lake",
+   "name": "Plumas Lake"
+  },
+  "/cities/pollock-pines-adu-builder/": {
+   "office": "sacramento",
+   "slug": "pollock-pines",
+   "name": "Pollock Pines"
+  },
+  "/cities/portola-valley-adu-builder/": {
+   "office": "san-jose",
+   "slug": "portola-valley",
+   "name": "Portola Valley"
+  },
+  "/cities/rancho-cordova-adu-builder/": {
+   "office": "sacramento",
+   "slug": "rancho-cordova",
+   "name": "Rancho Cordova"
+  },
+  "/cities/redwood-city-adu-builder/": {
+   "office": "san-jose",
+   "slug": "redwood-city",
+   "name": "Redwood City"
+  },
+  "/cities/rescue-adu-builder/": {
+   "office": "sacramento",
+   "slug": "rescue",
+   "name": "Rescue"
+  },
+  "/cities/richmond-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "richmond",
+   "name": "Richmond"
+  },
+  "/cities/rio-linda-adu-builder/": {
+   "office": "sacramento",
+   "slug": "rio-linda",
+   "name": "Rio Linda"
+  },
+  "/cities/rio-oso-adu-builder/": {
+   "office": "sacramento",
+   "slug": "rio-oso",
+   "name": "Rio Oso"
+  },
+  "/cities/rio-vista-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "rio-vista",
+   "name": "Rio Vista"
+  },
+  "/cities/rocklin/": {
+   "office": "sacramento",
+   "slug": "rocklin",
+   "name": "Rocklin"
+  },
+  "/cities/rodeo-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "rodeo",
+   "name": "Rodeo"
+  },
+  "/cities/rohnert-park-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "rohnert-park",
+   "name": "Rohnert Park"
+  },
+  "/cities/roseland-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "roseland",
+   "name": "Roseland"
+  },
+  "/cities/rosemont-adu-builder/": {
+   "office": "sacramento",
+   "slug": "rosemont",
+   "name": "Rosemont"
+  },
+  "/cities/roseville-adu-builder/": {
+   "office": "sacramento",
+   "slug": "roseville",
+   "name": "Roseville"
+  },
+  "/cities/ross-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "ross",
+   "name": "Ross"
+  },
+  "/cities/rutherford-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "rutherford",
+   "name": "Rutherford"
+  },
+  "/cities/sacramento-adu-builder/": {
+   "office": "sacramento",
+   "slug": "sacramento",
+   "name": "Sacramento"
+  },
+  "/cities/san-anselmo-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "san-anselmo",
+   "name": "San Anselmo"
+  },
+  "/cities/san-bruno-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "san-bruno",
+   "name": "San Bruno"
+  },
+  "/cities/san-carlos-adu-builder/": {
+   "office": "san-jose",
+   "slug": "san-carlos",
+   "name": "San Carlos"
+  },
+  "/cities/san-francisco-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "san-francisco",
+   "name": "San Francisco"
+  },
+  "/cities/san-geronimo-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "san-geronimo",
+   "name": "San Geronimo"
+  },
+  "/cities/san-jose-adu-builder/": {
+   "office": "san-jose",
+   "slug": "san-jose",
+   "name": "San Jose"
+  },
+  "/cities/san-leandro-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "san-leandro",
+   "name": "San Leandro"
+  },
+  "/cities/san-lorenzo-adu-builder/": {
+   "office": "bay-area",
+   "slug": "san-lorenzo",
+   "name": "San Lorenzo"
+  },
+  "/cities/san-martin-adu-builder/": {
+   "office": "san-jose",
+   "slug": "san-martin",
+   "name": "San Martin"
+  },
+  "/cities/san-mateo-adu-builder/": {
+   "office": "bay-area",
+   "slug": "san-mateo",
+   "name": "San Mateo"
+  },
+  "/cities/san-pablo-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "san-pablo",
+   "name": "San Pablo"
+  },
+  "/cities/san-rafael-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "san-rafael",
+   "name": "San Rafael"
+  },
+  "/cities/san-ramon-adu-builder/": {
+   "office": "bay-area",
+   "slug": "san-ramon",
+   "name": "San Ramon"
+  },
+  "/cities/santa-clara-adu-builder/": {
+   "office": "san-jose",
+   "slug": "santa-clara",
+   "name": "Santa Clara"
+  },
+  "/cities/santa-cruz-adu-builder/": {
+   "office": "san-jose",
+   "slug": "santa-cruz",
+   "name": "Santa Cruz"
+  },
+  "/cities/santa-rosa-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "santa-rosa",
+   "name": "Santa Rosa"
+  },
+  "/cities/saranap-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "saranap",
+   "name": "Saranap"
+  },
+  "/cities/saratoga/": {
+   "office": "san-jose",
+   "slug": "saratoga",
+   "name": "Saratoga"
+  },
+  "/cities/sausalito-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "sausalito",
+   "name": "Sausalito"
+  },
+  "/cities/scotts-valley-adu-builder/": {
+   "office": "san-jose",
+   "slug": "scotts-valley",
+   "name": "Scotts Valley"
+  },
+  "/cities/sebastopol-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "sebastopol",
+   "name": "Sebastopol"
+  },
+  "/cities/shingle-springs-adu-builder/": {
+   "office": "sacramento",
+   "slug": "shingle-springs",
+   "name": "Shingle Springs"
+  },
+  "/cities/sonoma-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "sonoma",
+   "name": "Sonoma"
+  },
+  "/cities/south-lake-tahoe-adu-builder/": {
+   "office": "reno",
+   "slug": "south-lake-tahoe",
+   "name": "South Lake Tahoe"
+  },
+  "/cities/south-san-francisco-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "south-san-francisco",
+   "name": "South San Francisco"
+  },
+  "/cities/st-helena-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "st-helena",
+   "name": "St. Helena"
+  },
+  "/cities/stanford-adu-builder/": {
+   "office": "san-jose",
+   "slug": "stanford",
+   "name": "Stanford"
+  },
+  "/cities/stockton-adu-builder/": {
+   "office": "stockton",
+   "slug": "stockton",
+   "name": "Stockton"
+  },
+  "/cities/strawberry-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "strawberry",
+   "name": "Strawberry"
+  },
+  "/cities/suisun-city-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "suisun-city",
+   "name": "Suisun City"
+  },
+  "/cities/sunnyvale-adu-builder/": {
+   "office": "san-jose",
+   "slug": "sunnyvale",
+   "name": "Sunnyvale"
+  },
+  "/cities/sunol-adu-builder/": {
+   "office": "bay-area",
+   "slug": "sunol",
+   "name": "Sunol"
+  },
+  "/cities/sutter-adu-builder/": {
+   "office": "sacramento",
+   "slug": "sutter",
+   "name": "Sutter"
+  },
+  "/cities/tahoe-city-adu-builder/": {
+   "office": "reno",
+   "slug": "tahoe-city",
+   "name": "Tahoe City"
+  },
+  "/cities/tam-valley-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "tam-valley",
+   "name": "Tam Valley"
+  },
+  "/cities/tiburon-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "tiburon",
+   "name": "Tiburon"
+  },
+  "/cities/tracy-adu-builder/": {
+   "office": "stockton",
+   "slug": "tracy",
+   "name": "Tracy"
+  },
+  "/cities/travis-afb-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "travis-afb",
+   "name": "Travis AFB"
+  },
+  "/cities/union-city-adu-builder/": {
+   "office": "bay-area",
+   "slug": "union-city",
+   "name": "Union City"
+  },
+  "/cities/vacaville-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "vacaville",
+   "name": "Vacaville"
+  },
+  "/cities/vallejo-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "vallejo",
+   "name": "Vallejo"
+  },
+  "/cities/vineyard-adu-builder/": {
+   "office": "sacramento",
+   "slug": "vineyard",
+   "name": "Vineyard"
+  },
+  "/cities/walnut-creek-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "walnut-creek",
+   "name": "Walnut Creek"
+  },
+  "/cities/walnut-grove-adu-builder/": {
+   "office": "stockton",
+   "slug": "walnut-grove",
+   "name": "Walnut Grove"
+  },
+  "/cities/watsonville-adu-builder/": {
+   "office": "san-jose",
+   "slug": "watsonville",
+   "name": "Watsonville"
+  },
+  "/cities/west-plainfield-adu-builder/": {
+   "office": "sacramento",
+   "slug": "west-plainfield",
+   "name": "West Plainfield"
+  },
+  "/cities/west-sacramento-adu-builder/": {
+   "office": "sacramento",
+   "slug": "west-sacramento",
+   "name": "West Sacramento"
+  },
+  "/cities/wheatland-adu-builder/": {
+   "office": "sacramento",
+   "slug": "wheatland",
+   "name": "Wheatland"
+  },
+  "/cities/wilton-adu-builder/": {
+   "office": "sacramento",
+   "slug": "wilton",
+   "name": "Wilton"
+  },
+  "/cities/windsor-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "windsor",
+   "name": "Windsor"
+  },
+  "/cities/winters-adu-builder/": {
+   "office": "sacramento",
+   "slug": "winters",
+   "name": "Winters"
+  },
+  "/cities/woodacre-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "woodacre",
+   "name": "Woodacre"
+  },
+  "/cities/woodland-adu-builder/": {
+   "office": "sacramento",
+   "slug": "woodland",
+   "name": "Woodland"
+  },
+  "/cities/woodside-adu-builder/": {
+   "office": "san-jose",
+   "slug": "woodside",
+   "name": "Woodside"
+  },
+  "/cities/yountville-adu-builder/": {
+   "office": "walnut-creek",
+   "slug": "yountville",
+   "name": "Yountville"
+  },
+  "/cities/yuba-city-adu-builder/": {
+   "office": "sacramento",
+   "slug": "yuba-city",
+   "name": "Yuba City"
+  },
+  "/reno/cities/carson-city-adu-builder/": {
+   "office": "reno",
+   "slug": "carson-city",
+   "name": "Carson City"
+  },
+  "/reno/cities/cold-springs-adu-builder/": {
+   "office": "reno",
+   "slug": "cold-springs",
+   "name": "Cold Springs"
+  },
+  "/reno/cities/crystal-bay-adu-builder/": {
+   "office": "reno",
+   "slug": "crystal-bay",
+   "name": "Crystal Bay"
+  },
+  "/reno/cities/dayton-adu-builder/": {
+   "office": "reno",
+   "slug": "dayton",
+   "name": "Dayton"
+  },
+  "/reno/cities/fernley-adu-builder/": {
+   "office": "reno",
+   "slug": "fernley",
+   "name": "Fernley"
+  },
+  "/reno/cities/gardnerville-adu-builder/": {
+   "office": "reno",
+   "slug": "gardnerville",
+   "name": "Gardnerville"
+  },
+  "/reno/cities/genoa-adu-builder/": {
+   "office": "reno",
+   "slug": "genoa",
+   "name": "Genoa"
+  },
+  "/reno/cities/gerlach-adu-builder/": {
+   "office": "reno",
+   "slug": "gerlach",
+   "name": "Gerlach"
+  },
+  "/reno/cities/golden-valley-adu-builder/": {
+   "office": "reno",
+   "slug": "golden-valley",
+   "name": "Golden Valley"
+  },
+  "/reno/cities/incline-village-adu-builder/": {
+   "office": "reno",
+   "slug": "incline-village",
+   "name": "Incline Village"
+  },
+  "/reno/cities/indian-hills-adu-builders/": {
+   "office": "reno",
+   "slug": "indian-hills",
+   "name": "Indian Hills"
+  },
+  "/reno/cities/lemmon-valley-adu-builder/": {
+   "office": "reno",
+   "slug": "lemmon-valley",
+   "name": "Lemmon Valley"
+  },
+  "/reno/cities/minden-adu-builder/": {
+   "office": "reno",
+   "slug": "minden",
+   "name": "Minden"
+  },
+  "/reno/cities/mogul-adu-builder/": {
+   "office": "reno",
+   "slug": "mogul",
+   "name": "Mogul"
+  },
+  "/reno/cities/new-washoe-city-adu-builder/": {
+   "office": "reno",
+   "slug": "new-washoe-city",
+   "name": "New Washoe City"
+  },
+  "/reno/cities/nixon-adu-builder/": {
+   "office": "reno",
+   "slug": "nixon",
+   "name": "Nixon"
+  },
+  "/reno/cities/reno-adu-builder/": {
+   "office": "reno",
+   "slug": "reno",
+   "name": "Reno"
+  },
+  "/reno/cities/silver-springs-adu-builder/": {
+   "office": "reno",
+   "slug": "silver-springs",
+   "name": "Silver Springs"
+  },
+  "/reno/cities/spanish-springs-adu-builder/": {
+   "office": "reno",
+   "slug": "spanish-springs",
+   "name": "Spanish Springs"
+  },
+  "/reno/cities/sparks-adu-builder/": {
+   "office": "reno",
+   "slug": "sparks",
+   "name": "Sparks"
+  },
+  "/reno/cities/stead-adu-builder/": {
+   "office": "reno",
+   "slug": "stead",
+   "name": "Stead"
+  },
+  "/reno/cities/sun-valley-adu-builder/": {
+   "office": "reno",
+   "slug": "sun-valley",
+   "name": "Sun Valley"
+  },
+  "/reno/cities/verdi-adu-builder/": {
+   "office": "reno",
+   "slug": "verdi",
+   "name": "Verdi"
+  },
+  "/reno/cities/virginia-city-adu-builder/": {
+   "office": "reno",
+   "slug": "virginia-city",
+   "name": "Virginia City"
+  },
+  "/reno/cities/wadsworth-adu-builder/": {
+   "office": "reno",
+   "slug": "wadsworth",
+   "name": "Wadsworth"
+  },
+  "/reno/cities/washoe-valley-adu-builder/": {
+   "office": "reno",
+   "slug": "washoe-valley",
+   "name": "Washoe Valley"
+  }
+ }
+}
