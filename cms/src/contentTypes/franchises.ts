@@ -89,11 +89,10 @@ export function settingsProblem(v: Obj): string | null {
 
 // ---------------------------------------------------------------- pages
 
-/** The parts of a page, in file order, and their names for messages */
+/** The parts of a page the CMS edits, in file order, and their names for messages. The file's `canonical` is not one: it stays as it is */
 export const PAGE_LABELS: Record<string, string> = {
   title: 'Search title',
   description: 'Search description',
-  canonical: 'Canonical address',
   robots: 'Robots',
   text: 'Texts',
   faqHead: 'FAQ heading',
@@ -104,7 +103,7 @@ export const PAGE_LABELS: Record<string, string> = {
   regions: 'Regions',
   cityCards: 'City cards',
 };
-export const SEO_PARTS = ['title', 'description', 'canonical', 'robots'];
+export const SEO_PARTS = ['title', 'description', 'robots'];
 const HEADS: Record<string, string[]> = { faqHead: ['title', 'text'], areasHead: ['title', 'text'], offer: ['eyebrow', 'title', 'text', 'cta'] };
 type Link = { name?: string | null; href?: string | null };
 // a city without an address is shown as plain text
@@ -120,7 +119,6 @@ export function pageFromFile(id: string, path: string, page: Obj) {
     parts: Object.keys(PAGE_LABELS).filter((k) => k in page).join(' '),
     title: page.title ?? '',
     description: page.description ?? '',
-    canonical: page.canonical ?? '',
     robots: page.robots ?? '',
     lines: Object.entries((page.text ?? {}) as Record<string, string | string[]>).map(([from, to]) =>
       Array.isArray(to) ? { from, to: '', isList: true, list: to.map((value) => ({ value })) } : { from, to, isList: false, list: [] },
@@ -183,7 +181,6 @@ export function fileWithoutPage(source: string, path: string): string {
 
 export function pageProblem(parts: Obj): string | null {
   if ('title' in parts && !parts.title) return 'The search title is empty.';
-  if ('canonical' in parts && parts.canonical && !/^\/[\w\-/]*$/.test(parts.canonical)) return 'The canonical address must be a path such as /fresno/.';
   for (const c of [...(parts.cities ?? []), ...((parts.regions ?? []) as Obj[]).flatMap((r) => r.cities)]) {
     if (!c.name || (c.href && !/^\/[\w\-/]*$/.test(c.href))) return `A city needs a name, and its address (if any) must be like /cities/davis-adu-builder/ (${c.name || c.href || 'empty row'}).`;
   }

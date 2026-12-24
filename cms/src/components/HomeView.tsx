@@ -1,7 +1,7 @@
 'use client';
 // The home screen's parts, with the free UI Stacks components (components/ui/)
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, BookOpenText, Building2, CalendarDays, CircleHelp, FilePen, House, Image, MapPin, Megaphone, PanelsTopLeft, Ruler, Search, Sofa, Star, Store, Users, type LucideIcon } from 'lucide-react';
+import { ArrowRight, BookOpenText, Building2, CalendarDays, CircleCheck, CircleHelp, FilePen, House, Image, MapPin, Megaphone, PanelsTopLeft, RefreshCw, Ruler, Search, Sofa, Star, Store, TriangleAlert, Users, type LucideIcon } from 'lucide-react';
 import { Badge } from './ui/badge';
 import { EmptyState } from './ui/empty-state';
 import { SearchInput } from './ui/search-input';
@@ -10,7 +10,7 @@ import { Timeline } from './ui/timeline';
 export interface HomeCard { slug: string; label: string; hint: string; unit: string; group: 'Website' | 'Settings'; total: number }
 interface Entry { href: string; kind: string; title: string; path?: string; updatedAt: string; status?: string }
 interface SearchIn { slug: string; label: string; title: string; byPath: boolean }
-interface Props { name: string; admin: string; site?: string; cards: HomeCard[]; drafts: Entry[]; recent: Entry[]; searchIn: SearchIn[] }
+interface Props { name: string; admin: string; site?: string; showBuild: boolean; cards: HomeCard[]; drafts: Entry[]; recent: Entry[]; searchIn: SearchIn[] }
 
 const ICONS: Record<string, LucideIcon> = {
   'site-pages': PanelsTopLeft, 'client-city-pages': MapPin, projects: House, events: CalendarDays, posts: BookOpenText, media: Image,
@@ -21,7 +21,7 @@ const day = (iso: string) => new Date(iso).toLocaleDateString('en-US', { month: 
 const time = (iso: string) => new Date(iso).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
 const h2 = 'text-[15px] font-semibold text-fg';
 
-export function HomeView({ name, admin, site, cards, drafts, recent, searchIn }: Props) {
+export function HomeView({ name, admin, site, showBuild, cards, drafts, recent, searchIn }: Props) {
   // dates are written in the visitor's time zone, which the server does not know
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
@@ -31,6 +31,7 @@ export function HomeView({ name, admin, site, cards, drafts, recent, searchIn }:
         <div>
           <h1 className="text-[28px] leading-tight font-semibold tracking-[-0.02em] text-fg">What would you like to change{name ? `, ${name.split(/[\s@]/)[0]}` : ''}?</h1>
           <p className="mt-1.5 text-[15px] text-fg-muted"><strong className="font-semibold text-fg">Save draft</strong> keeps your work for later. <strong className="font-semibold text-fg">Publish</strong> puts it on the website.</p>
+          {showBuild && <BuildState />}
         </div>
         <FindAnything admin={admin} site={site} searchIn={searchIn} />
       </header>
@@ -108,6 +109,62 @@ function Card({ c, href, big }: { c: HomeCard; href: string; big: boolean }) {
         <span className="mt-2 text-[12px] font-medium text-fg-subtle tabular-nums">{c.total.toLocaleString('en-US')} {c.unit}</span>
       </span>
     </a>
+  );
+}
+
+type Build = { state: 'building' | 'live' | 'failed'; time: string };
+const ASK_AGAIN = 15_000;
+/** Answers without a state, one after the other, before it stops asking */
+const MAX_UNKNOWN = 5;
+
+/** The website's newest build, asked for after the screen is open. Its space is kept from the start, two lines on a
+ *  phone and one on a computer, so nothing below moves when the text comes or changes. */
+function BuildState() {
+  const [build, setBuild] = useState<Build | null>(null);
+
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    let run = 0;
+    let unknown = 0;
+    const ask = async () => {
+      const id = ++run;
+      const answer = (await fetch('/api/build-status', { credentials: 'include', signal: AbortSignal.timeout(10_000) })
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null)) as Build | { state: null } | null;
+      // the tab was hidden or the screen closed while it waited
+      if (id !== run) return;
+      if (answer?.state) {
+        unknown = 0;
+        setBuild(answer);
+        if (answer.state !== 'building') return;
+      } else if (++unknown >= MAX_UNKNOWN) {
+        setBuild(null);
+        return;
+      }
+      timer = setTimeout(ask, ASK_AGAIN);
+    };
+    const onVisibility = () => {
+      clearTimeout(timer);
+      run++;
+      unknown = 0;
+      if (!document.hidden) ask();
+    };
+    onVisibility();
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      clearTimeout(timer);
+      run++;
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, []);
+
+  const at = build && `${day(build.time)}, ${time(build.time)}`;
+  return (
+    <p role="status" className="mt-2 flex min-h-10 items-start gap-1.5 text-[13px] leading-5 text-fg-muted sm:min-h-5">
+      {build?.state === 'building' && <><RefreshCw size={15} className="mt-0.5 shrink-0 text-select-text" aria-hidden /><span>The website is updating now. Started {at}.</span></>}
+      {build?.state === 'live' && <><CircleCheck size={15} className="mt-0.5 shrink-0 text-success-text" aria-hidden /><span>All published changes are online. Last update {at}.</span></>}
+      {build?.state === 'failed' && <><TriangleAlert size={15} className="mt-0.5 shrink-0 text-danger-text" aria-hidden /><span className="text-danger-text">Update failed {at}. The last changes are not online yet. Tell the super admin.</span></>}
+    </p>
   );
 }
 

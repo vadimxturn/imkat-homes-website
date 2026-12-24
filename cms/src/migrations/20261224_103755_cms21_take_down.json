@@ -6779,12 +6779,6 @@
           "primaryKey": false,
           "notNull": false
         },
-        "canonical": {
-          "name": "canonical",
-          "type": "varchar",
-          "primaryKey": false,
-          "notNull": false
-        },
         "robots": {
           "name": "robots",
           "type": "varchar",
@@ -7665,12 +7659,6 @@
         },
         "version_description": {
           "name": "version_description",
-          "type": "varchar",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "version_canonical": {
-          "name": "version_canonical",
           "type": "varchar",
           "primaryKey": false,
           "notNull": false
@@ -37257,6 +37245,6 @@
     "tables": {},
     "columns": {}
   },
-  "id": "1f8b8931-ade2-4589-b276-fdd2b268f68a",
+  "id": "28118616-1150-484e-aa64-8e1935257227",
   "prevId": "00000000-0000-0000-0000-000000000000"
 }

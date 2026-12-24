@@ -17,6 +17,7 @@ import type { EventFields } from '@/lib/html/eventFields.mjs';
 import type { Photo, ProjectGridData } from '@/types/cityPageWidgets';
 import type { PagePath, SiteId } from '@/types/content';
 import type { ClientEventPage, EventHost } from '@/types/event';
+import { withMainPhone } from '@/lib/text/phone';
 
 const DIR = path.join(process.cwd(), 'content', 'event-pages');
 const LAYOUT = 'content/event-layout/client.json';
@@ -66,7 +67,7 @@ function load(): Map<string, ClientEventPage> {
   for (const [p, page] of Object.entries(pages)) {
     const site: SiteId = p.startsWith('/reno/') ? 'reno' : 'main';
     const where = `content/event-pages/${site}/${p.split('/').at(-2)}.json`;
-    const e = record(JSON.parse(fs.readFileSync(path.join(DIR, site, `${p.split('/').at(-2)}.json`), 'utf8')), where);
+    const e = record(withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, site, `${p.split('/').at(-2)}.json`), 'utf8'))), where);
     if (e.path !== p) throw new ContentError(`${where}: "path" is not ${p}`);
     out.set(p, eventOf(e as unknown as EventFields, pagePath(p, where), site, page, where));
   }

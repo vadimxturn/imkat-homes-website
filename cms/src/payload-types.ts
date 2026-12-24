@@ -566,7 +566,6 @@ export interface FranchisePage {
   fileSha?: string | null;
   title?: string | null;
   description?: string | null;
-  canonical?: string | null;
   robots?: string | null;
   lines?:
     | {
@@ -2992,7 +2991,6 @@ export interface FranchisePagesSelect<T extends boolean = true> {
   fileSha?: T;
   title?: T;
   description?: T;
-  canonical?: T;
   robots?: T;
   lines?:
     | T

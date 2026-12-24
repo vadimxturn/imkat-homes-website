@@ -2,6 +2,7 @@
 import list from '@/content/landing/city-pages.json';
 import { LINES } from '@/lib/templates/landingPage';
 import type { CityLanding, LandingFullHeading } from '@/types/landing';
+import { withMainPhone } from '@/lib/text/phone';
 
 const FILE = 'content/landing/city-pages.json';
 const HEADINGS: LandingFullHeading[] = ['models', 'projects'];
@@ -33,7 +34,7 @@ let byPath: Map<string, CityLanding> | undefined;
 function landings() {
   if (byPath) return byPath;
   byPath = new Map();
-  for (const entry of list as CityLanding[]) {
+  for (const entry of withMainPhone(list as CityLanding[])) {
     if (byPath.has(entry.path)) throw new Error(`${FILE}: ${entry.path} is listed twice`);
     byPath.set(entry.path, check(entry));
   }

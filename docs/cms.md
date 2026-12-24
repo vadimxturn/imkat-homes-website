@@ -447,3 +447,22 @@ what it refuses; `src/collections/publishValues.ts` publishes them all; the fiel
 - Check: `npm run roundtrip:all` writes every entry back unchanged, changes each value alone and reads it back.
 
 Not tested: a photo upload (CMS13; photo addresses work).
+
+## Website build state on the home screen (CMS26, 2026-12-24)
+
+Under the first text of the home screen, one line says if the website has the published changes:
+
+| Vercel status on the newest commit | Line |
+|---|---|
+| `pending`, or none yet and the commit is younger than 10 minutes | The website is updating now. Started Dec 24, 3:45 PM. |
+| `success` | All published changes are online. Last update Dec 24, 3:45 PM. |
+| `failure`, `error` | Update failed Dec 24, 3:45 PM. The last changes are not online yet. Tell the super admin. |
+| not known: GitHub does not answer in 4 seconds or refuses the token, no status after 10 minutes, `pending` for over an hour | nothing |
+
+- `src/app/(payload)/api/build-status/route.ts` reads the status with the context `Vercel` (GitHub commit status API) with
+  `GITHUB_TOKEN`, `GITHUB_REPO` and `GITHUB_BRANCH`. It answers logged-in users only (401 for others), with `state` and
+  `time` and nothing else. One answer is shared by all open screens for 10 seconds. When GitHub does not answer, the
+  server log gets one line with the reason, never the token.
+- The home screen opens first and asks afterwards. It asks again every 15 seconds while the website is updating, and stops
+  when the build is done, when the tab is hidden, or after 5 answers without a state. Coming back to the tab asks again.
+- Without `GITHUB_TOKEN` (a CMS on your computer) there is no line and no request.

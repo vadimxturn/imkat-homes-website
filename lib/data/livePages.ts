@@ -14,12 +14,13 @@ import type { LivePage } from '@/types/livePage';
 import { regionOffices, withRegionLinksDeep } from '@/lib/regions.mjs';
 import { officeSites } from '@/lib/franchises.mjs';
 import { withRegionLists } from '@/lib/data/regionLists';
+import { withMainPhone } from '@/lib/text/phone';
 
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 type Entry = Record<string, Json>;
 
 const DIR = path.join(process.cwd(), 'content', 'live-pages');
-const read = (...file: string[]) => JSON.parse(fs.readFileSync(path.join(DIR, ...file), 'utf8')) as Entry;
+const read = (...file: string[]) => withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, ...file), 'utf8'))) as Entry;
 const isEntry = (v: Json | undefined): v is Entry => typeof v === 'object' && v !== null && !Array.isArray(v);
 
 /** `base` with the changes of a page that is its copy; "$items": changes to single items of a list */

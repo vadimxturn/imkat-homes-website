@@ -4,6 +4,7 @@ import path from 'node:path';
 import { pagePath, record, text } from '@/lib/data/validate';
 import type { SiteId } from '@/types/content';
 import type { ModelCopy, PostCopy, ProjectCopy } from '@/types/pageCopy';
+import { withMainPhone } from '@/lib/text/phone';
 
 interface Copies { projects: ProjectCopy; models: ModelCopy; posts: PostCopy }
 const LISTS: Record<keyof Copies, string[]> = { projects: ['related'], models: ['related'], posts: ['related'] };
@@ -19,7 +20,7 @@ export function pageCopies<K extends keyof Copies>(kind: K, site: SiteId): Map<s
     const dir = path.join(process.cwd(), 'content', 'page-copies', kind, site);
     for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
       const where = `content/page-copies/${key}/${f}`;
-      const copy = record(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), where);
+      const copy = record(withMainPhone(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))), where);
       const p = pagePath(copy.path, `${where}: path`);
       text(copy, 'id', where);
       text(copy, 'rootClass', where);

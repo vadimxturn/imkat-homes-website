@@ -10,6 +10,7 @@ import { allCities } from '@/lib/data/cities';
 import { isTakenOff } from '@/lib/takenOff.mjs';
 import type { City } from '@/types/city';
 import type { SiteId } from '@/types/content';
+import { withMainPhone } from '@/lib/text/phone';
 
 // The city page whose shared sections (questions, model cards) the template reuses. Only the city pages that are
 // not on the live site are still drawn by the template; the others are copies of live (content/wp/recaptured.json).
@@ -17,7 +18,7 @@ const REFERENCE = 'content/overrides/_global/city-template-reference.html (Aubur
 const CARDS: Record<SiteId, { projects: { href: string; html: string }[] }> = { main: mainCards, reno: renoCards };
 const SHOWN = 6;
 
-const read = (...parts: string[]) => fs.readFileSync(path.join(process.cwd(), 'content', ...parts), 'utf8');
+const read = (...parts: string[]) => withMainPhone(fs.readFileSync(path.join(process.cwd(), 'content', ...parts), 'utf8'));
 
 function cut(html: string, from: string, to: string, where: string): string {
   const start = html.indexOf(from);

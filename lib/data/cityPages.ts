@@ -12,12 +12,13 @@ import { withoutTakenOff } from '@/lib/data/takenOff';
 import type { CityPage, CityPageLayout } from '@/types/cityPage';
 import { newCityPath, regionCity, withRegionLinksDeep } from '@/lib/regions.mjs';
 import { officeLocalizer } from '@/lib/localSites';
+import { withMainPhone } from '@/lib/text/phone';
 
 const localDeep = (v: unknown, f: (s: string) => string): unknown =>
   typeof v === 'string' ? f(v) : Array.isArray(v) ? v.map((x) => localDeep(x, f)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, localDeep(x, f)])) : v;
 
 const DIR = path.join(process.cwd(), 'content', 'city-pages');
-const readJson = (...parts: string[]): unknown => JSON.parse(fs.readFileSync(path.join(DIR, ...parts), 'utf8'));
+const readJson = (...parts: string[]): unknown => withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, ...parts), 'utf8')));
 const LAYOUTS: CityPageLayout[] = ['29170', '7699', '29183'];
 
 type Entry = Record<string, unknown>;
