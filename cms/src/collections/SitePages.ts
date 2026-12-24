@@ -2,12 +2,13 @@
 // about, services, questions, contact, landing pages …), for the main site, Reno and the offices. Entries come from the
 // files (npm run import:all -- site-pages); Publish writes the changed places into the page's own file.
 // What is editable and how it is written: src/contentTypes/sitePages.ts. The screen: src/components/PageEditor.tsx.
-import { APIError, type CollectionConfig, type Field, type PayloadRequest } from 'payload';
+import { APIError, type CollectionConfig, type PayloadRequest } from 'payload';
 import { assertCanPublish, siteAccess } from '../access/roles';
 import { SITE_OF, siteField, siteOfPath } from '../access/sites';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { chainOf, fieldsOf, followerWithOwnLists, mergePlaces, outlineOf, PAGE_KINDS, pageText, pageWithValues, sitePageFromFamily, valueProblem, valuesOf, wholePage, type FamilyFile } from '../contentTypes/sitePages';
 import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { fixed } from './publishValues';
 
 type Obj = Record<string, any>;
 const refuse = (message: string, status = 409) => new APIError(message, status, null, true);
@@ -22,9 +23,6 @@ async function readFiles(files: string[]): Promise<FamilyFile[]> {
   );
 }
 const filesOf = (doc: Obj): string[] => [doc.file, ...((doc.followFiles as string[] | null) ?? [])];
-
-/** Set by the import only: a request cannot point an entry at another file */
-const fixed = (f: Field): Field => ({ ...f, access: { create: () => false, update: () => false } }) as Field;
 
 /** The entries of the pages that follow this one show its new texts */
 async function refreshFollowers(doc: Obj, req: PayloadRequest) {
