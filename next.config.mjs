@@ -1,6 +1,13 @@
 import { newCityPath } from './lib/regions.mjs';
 
-const regionDestination = (d) => newCityPath(d) || d;
+// an old redirect that led to a city goes straight to its new address; the office sites' "any other city" rule
+// (/walnut-creek/cities/:city/ to the list) keeps to the old live addresses (…-adu-builder), so it no longer catches the
+// city pages now at /<office>/cities/<city>/
+const regionRule = (r) => ({
+  ...r,
+  source: /\/cities\/:city\/$/.test(r.source) && r.destination === '/cities/' ? r.source.replace(/:city\/$/, ':city(.+-adu-builders?)/') : r.source,
+  destination: newCityPath(r.destination) || r.destination,
+});
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -14,7 +21,7 @@ const nextConfig = {
       { source: '/city/', destination: '/cities/', permanent: true },
       // city pages live on their office's site (lib/regions.mjs): old addresses, and old links that led to them, go there
       ...(await import('./lib/regions.mjs')).cityRedirects(),
-      ...(await import('./redirects.mjs')).legacyRedirects.map((r) => ({ ...r, destination: regionDestination(r.destination) })),
+      ...(await import('./redirects.mjs')).legacyRedirects.map(regionRule),
     ];
   },
   async rewrites() {
