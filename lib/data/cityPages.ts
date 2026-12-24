@@ -9,7 +9,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ContentError, pagePath, record } from '@/lib/data/validate';
 import type { CityPage, CityPageLayout } from '@/types/cityPage';
-import { withRegionLinksDeep } from '@/lib/regions.mjs';
+import { newCityPath, regionCity, withRegionLinksDeep } from '@/lib/regions.mjs';
+import { officeLocalizer } from '@/lib/localSites';
+
+const localDeep = (v: unknown, f: (s: string) => string): unknown =>
+  typeof v === 'string' ? f(v) : Array.isArray(v) ? v.map((x) => localDeep(x, f)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, localDeep(x, f)])) : v;
 
 const DIR = path.join(process.cwd(), 'content', 'city-pages');
 const readJson = (...parts: string[]): unknown => JSON.parse(fs.readFileSync(path.join(DIR, ...parts), 'utf8'));
@@ -121,7 +125,10 @@ function allPages(): Map<string, CityPage> {
     const page = readPage(file);
     if (map.has(page.path)) throw new ContentError(`content/city-pages/pages/${file}: ${page.path} is defined twice`);
     // links to a city page lead to its office site's address (lib/regions.mjs)
-    map.set(page.path, { ...page, sections: withRegionLinksDeep(page.sections) } as CityPage);
+    // and a city page on an office site shows the office's phone number and links in its text too
+    const local = officeLocalizer(regionCity(newCityPath(page.path) || '')?.office || '');
+    const sections = withRegionLinksDeep(page.sections);
+    map.set(page.path, { ...page, sections: local ? localDeep(sections, local.localize) : sections } as CityPage);
   }
   return (pages = map);
 }

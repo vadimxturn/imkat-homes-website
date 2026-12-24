@@ -3,9 +3,12 @@ import { newCityPath } from './lib/regions.mjs';
 // an old redirect that led to a city goes straight to its new address; the office sites' "any other city" rule
 // (/walnut-creek/cities/:city/ to the list) keeps to the old live addresses (…-adu-builder), so it no longer catches the
 // city pages now at /<office>/cities/<city>/
+// the old office-city rules list the city pages' old names; a name without "-adu-builder" (rocklin, fremont, saratoga,
+// colfax) is now also a city page's new name on that office's site, and would loop
+const groupRule = (src) => src.replace(/:city\(([a-z0-9|-]+)\)\/$/, (all, g) => `:city(${g.split('|').filter((c) => /-adu-builders?$/.test(c)).join('|')})/`);
 const regionRule = (r) => ({
   ...r,
-  source: /\/cities\/:city\/$/.test(r.source) && r.destination === '/cities/' ? r.source.replace(/:city\/$/, ':city(.+-adu-builders?)/') : r.source,
+  source: r.destination === '/cities/:city/' ? groupRule(r.source) : /\/cities\/:city\/$/.test(r.source) && r.destination === '/cities/' ? r.source.replace(/:city\/$/, ':city(.+-adu-builders?)/') : r.source,
   destination: newCityPath(r.destination) || r.destination,
 });
 

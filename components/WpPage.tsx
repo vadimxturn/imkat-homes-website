@@ -29,6 +29,7 @@ import { isClientDesign } from '@/lib/clientDesign';
 import { getModel, modelHeroSource } from '@/lib/data/models';
 import { phoneDashed, phonePatterns } from '@/lib/text/phone';
 import type { PageTemplateRef } from '@/types/content';
+import { officeLocalizer } from '@/lib/localSites';
 
 // The components that draw the page types built from data
 const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate, eventClient: ClientEventTemplate, model: ModelTemplate, package: PackageTemplate, packageClient: ClientPackageTemplate, live: LivePageTemplate, landing: LandingTemplate, officeHome: OfficeHomeTemplate };
@@ -84,7 +85,9 @@ interface WpPageProps {
 export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   const reno = page.site === 'reno' || /^extra:\/reno\//.test(page.id);
   // the site's number, for public/wp/js/site-extra.js (it cannot read content/settings/sites.json)
-  const phone = reno ? RENO : MAIN;
+  // a city page on an office site (lib/regions.mjs): the office's number
+  const office = !reno && (page as { office?: string }).office ? officeLocalizer((page as { office?: string }).office!)?.site : undefined;
+  const phone = reno ? RENO : office ? { ...MAIN, display: office.phone as string, e164: `+1${office.tel as string}` } : MAIN;
   // a page built in code brings its own HTML, whatever page its record was taken from
   const template = htmlOverride === undefined ? page.template : undefined;
   const Template = template && TEMPLATES[template.type];
