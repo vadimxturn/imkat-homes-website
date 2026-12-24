@@ -348,16 +348,16 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 
 | # | Task | Branch | Files (from `cms/src/` unless named) | Status |
 |---|------|--------|--------------------------------------|--------|
-| CMS14 | Restore of older versions | `claude/cms14-restore` | `collections/SitePages.ts`, `ValuePages.ts`, `publishValues.ts`, `contentTypes/valueTypes.ts` (questions part only) | Wave 1, in review: one correction to make |
+| CMS14 | Restore of older versions | `claude/cms14-restore` | `collections/SitePages.ts`, `ValuePages.ts`, `publishValues.ts`, `contentTypes/valueTypes.ts` (questions part only) | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS16 | Site settings: checks on values | `antigravity/cms16-settings-checks` | `globals/SiteSettings.ts`, `contentTypes/sites.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS19 | SEO and City pages: text checks | `antigravity/cms19-seo-city-checks` | `collections/SeoPages.ts`, `ClientCityPages.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS24 | Lead endpoint: log and error answers | `antigravity/cms24-lead-endpoint` | `app/api/lead/route.js` (website) | **Done**, reviewed and merged 2026-12-24; file unlocked |
 | CMS27 | New office: address check | `antigravity/cms27-office-address` | `collections/Franchises.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | Wave 2 |
+| CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | Wave 2, open |
 | CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | Wave 2, after CMS40 |
-| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2, after CMS41 |
-| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, open |
-| CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | Wave 2, open |
+| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2, pushed; review after CMS41 |
+| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, pushed, to review |
+| CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | Wave 2, in review: one correction to make |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
 | CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | Wave 3, after CMS15 |
 | CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | Wave 3 |
