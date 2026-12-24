@@ -5,6 +5,7 @@ import path from 'node:path';
 import { pageCopies } from '@/lib/data/pageCopies';
 import { modelChanges, writeModelCards, type CardFields, type ModelFields } from '@/lib/html/modelFields.mjs';
 import type { SiteId } from '@/types/content';
+import { withMainPhone } from '@/lib/text/phone';
 
 export interface ModelFile extends ModelFields {
   path: string;
@@ -16,7 +17,7 @@ export function modelFiles(site: SiteId): ModelFile[] {
   let found = files.get(site);
   if (!found) {
     found = fs.readdirSync(path.join(DIR, site)).filter((x) => x.endsWith('.json')).map((f) => {
-      const e = JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')) as ModelFile;
+      const e = withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8'))) as ModelFile;
       if (!e.path || !e.name || !e.heroPhoto || !e.floorPlan?.url || !e.styles?.length || e.styles.some((s) => !s.name || !s.url))
         throw new Error(`content/model-pages/${site}/${f}: path, name, the photos and at least one style are needed`);
       return e;

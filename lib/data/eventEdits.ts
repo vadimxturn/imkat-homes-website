@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { isNew } from '@/lib/data/newEntries';
 import { eventChanges, readEvent, writeEvent, writeEventCards, type EventFields } from '@/lib/html/eventFields.mjs';
+import { withMainPhone } from '@/lib/text/phone';
 
 interface EventFile extends EventFields {
   path: string;
@@ -17,7 +18,7 @@ function load(): EventFile[] {
   return ['main', 'reno'].flatMap((site) =>
     fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).flatMap((f) => {
       const where = `content/event-pages/${site}/${f}`;
-      const e = JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')) as EventFile;
+      const e = withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8'))) as EventFile;
       if (isNew(e)) return []; // made in the CMS: no copy of live (lib/data/newEntries.ts)
       if (!e.path || !e.file || !e.title || !e.photo?.url) throw new Error(`${where}: path, file, title and photo are needed`);
       if (e.date && isNaN(Date.parse(e.date))) throw new Error(`${where}: "${e.date}" is not a date like "December 18, 2026"`);
@@ -41,7 +42,7 @@ export function withCardEdits(html: string): string {
   if (!html.includes('class="event-card"')) return html;
   return writeEventCards(html, (p) => {
     const now = byPath().get(p);
-    const was = now && readEvent(fs.readFileSync(path.join(process.cwd(), now.file), 'utf8'));
+    const was = now && readEvent(withMainPhone(fs.readFileSync(path.join(process.cwd(), now.file), 'utf8')));
     return was && eventChanges(was, now).length ? { was, now } : null;
   });
 }

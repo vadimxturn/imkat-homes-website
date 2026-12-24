@@ -6,6 +6,7 @@ import { isNew, newProjects } from '@/lib/data/newEntries';
 import { pageCopies } from '@/lib/data/pageCopies';
 import { projectChanges, writeProjectCards, type CardFields, type ProjectFields } from '@/lib/html/projectFields.mjs';
 import type { SiteId } from '@/types/content';
+import { withMainPhone } from '@/lib/text/phone';
 
 export interface ProjectFile extends ProjectFields {
   path: string;
@@ -18,7 +19,7 @@ export function projectFiles(site: SiteId): ProjectFile[] {
   let found = files.get(site);
   if (!found) {
     found = fs.readdirSync(path.join(DIR, site)).filter((f) => f.endsWith('.json')).flatMap((f) => {
-      const e = JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')) as ProjectFile;
+      const e = withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8'))) as ProjectFile;
       if (isNew(e)) return [];
       if (!e.path || !e.title || ![e.topPhotos, e.gallery].every((l) => Array.isArray(l) && l.length && l.every((p) => p.url)))
         throw new Error(`content/project-pages/${site}/${f}: path, title and photos with an address are needed`);

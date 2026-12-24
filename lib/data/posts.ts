@@ -16,13 +16,14 @@ import { nevadaText } from '@/lib/text/nevada';
 import type { PagePath, SiteId } from '@/types/content';
 import type { PostCopy } from '@/types/pageCopy';
 import type { Post, PostImage } from '@/types/post';
+import { withMainPhone } from '@/lib/text/phone';
 
 // The captured Reno post the new Reno articles take their page record (header, styles) from
 export const RENO_GUIDE_FRAME = '/reno/adu-construction-contract-checklist/';
 // New articles have one photo size
 const GUIDE_PHOTO = { width: 1376, height: 768, className: 'attachment-full size-full' };
 
-const read = (...parts: string[]) => fs.readFileSync(path.join(process.cwd(), 'content', ...parts), 'utf8');
+const read = (...parts: string[]) => withMainPhone(fs.readFileSync(path.join(process.cwd(), 'content', ...parts), 'utf8'));
 
 /** A post copied from live: its values as they are now, and the rest as it was copied. `e` is missing for a post drawn
  *  from content/live-pages/, whose cards on other posts still need it */
@@ -140,7 +141,7 @@ function posts() {
     const newest = [...cache.values()].filter((p) => p.site === site).sort((a, b) => Date.parse(b.dateLabel) - Date.parse(a.dateLabel)).map((p) => p.path);
     for (const post of added) post.related = newest.filter((p) => p !== post.path).slice(0, 3);
   }
-  (renoGuides as unknown[]).forEach((g, i) => {
+  withMainPhone(renoGuides as unknown[]).forEach((g, i) => {
     const post = fromGuide(g, i, frame.rootClass);
     if (cache!.has(post.path)) throw new Error(`Post ${post.path} is defined twice`);
     cache!.set(post.path, post);
