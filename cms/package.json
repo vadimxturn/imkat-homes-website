@@ -41,7 +41,15 @@
     "payload": "3.97.0",
     "react": "19.2.9",
     "react-dom": "19.2.9",
-    "sharp": "0.34.3",
+    "sharp": "0.35.6",
     "tailwindcss": "4.3.5"
+  },
+  "overrides": {
+    "@lexical/headless": {
+      "happy-dom": "21.0.4"
+    },
+    "monaco-editor": {
+      "dompurify": "3.5.2"
+    }
   }
 }
