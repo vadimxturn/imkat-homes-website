@@ -11,6 +11,7 @@ import clientFile from '@/content/event-layout/client.json';
 import pagesFile from '@/content/event-layout/pages.json';
 import { photoOf, sharedOf } from '@/lib/data/eventPages';
 import { newEvents } from '@/lib/data/newEntries';
+import { withoutTakenOff } from '@/lib/data/takenOff';
 import { ContentError, num, pagePath, record, text } from '@/lib/data/validate';
 import type { EventFields } from '@/lib/html/eventFields.mjs';
 import type { Photo, ProjectGridData } from '@/types/cityPageWidgets';
@@ -25,7 +26,7 @@ const SHARED = { main: sharedOf('main'), reno: sharedOf('reno') };
 function sharedFor(site: SiteId, sameProjects: boolean): ClientEventPage['shared'] {
   const { benefits, projects } = SHARED[site];
   // the main site's pages show the client's three projects; the small list for phones is the shared one
-  const cards = clientFile.projectCards as unknown as ProjectGridData['cards'];
+  const cards = withoutTakenOff(clientFile.projectCards as unknown as ProjectGridData['cards'], 'main');
   return { benefits, projects: site === 'reno' || sameProjects ? projects : { ...projects, projects: { ...projects.projects, cards } } };
 }
 

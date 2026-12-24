@@ -35,6 +35,12 @@ export async function addressTaken(store: ContentStore, path: string, file: stri
   return null;
 }
 
+/** "Take off the website" in an entry's file, there only while it is off (lib/takenOff.mjs reads it). `off` undefined: not said */
+export function setOff(file: Obj, off: unknown): void {
+  if (off) file.hidden = true;
+  else if (off !== undefined) delete file.hidden;
+}
+
 /** A text for search results, cut after a whole word */
 export function shorten(text: string, max = 155): string {
   const t = plain(text);

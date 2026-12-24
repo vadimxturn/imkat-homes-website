@@ -1,6 +1,7 @@
 // The blocks every city landing page shares (content/landing/shared-blocks.json), as one city shows them: its own lines
 // in the {places} of the text, and its layout choices (content/landing/city-pages.json "layout") applied by Elementor id.
 import shared from '@/content/landing/shared-blocks.json';
+import { withoutTakenOff } from '@/lib/data/takenOff';
 import { esc } from '@/lib/render/cityWidgets';
 import type { CityLanding } from '@/types/landing';
 import type { LandingBlocks } from '@/types/landingBlocks';
@@ -23,7 +24,7 @@ export function landingBlocks(entry: CityLanding, line: (name: Line) => string):
   const known = cache.get(entry.path);
   if (known) return known;
   const { layout } = entry;
-  const { scripts, ...texts } = shared as unknown as LandingBlocks;
+  const { scripts, ...texts } = withoutTakenOff(shared as unknown as LandingBlocks, 'main');
   const words = { city: esc(entry.city), family: esc(line('family')), localTeam: esc(line('localTeam')), projectsText: esc(line('projectsText')) };
   const blocks: LandingBlocks = { ...filled(texts, words), scripts };
   if (!layout.pills) for (const name of ['models', 'projects', 'reviews'] as const) delete blocks[name].pill;

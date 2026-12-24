@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { cardsIn, postChanges, writePostCard, writePostCards, type PostFields } from '@/lib/html/postFields.mjs';
 import { pageCopies } from '@/lib/data/pageCopies';
+import { withoutOffCards } from '@/lib/takenOff.mjs';
 import type { PageRecord, PagePath, SiteId } from '@/types/content';
 import type { PostCopy } from '@/types/pageCopy';
 
@@ -13,10 +14,11 @@ export interface PostFile extends PostFields {
   path: PagePath;
   /** The page the values were copied from, removed since; none for a post made in the CMS */
   file?: string;
-  /** A post made in the CMS: its search title and description, whether search engines may show it, taken off the site */
+  /** A post made in the CMS: its search title and description, whether search engines may show it */
   searchTitle?: string;
   description?: string;
   approved?: boolean;
+  /** Taken off the website (lib/takenOff.mjs) */
   hidden?: boolean;
 }
 export interface PostEdit { now: PostFile; changed: string[] }
@@ -95,8 +97,9 @@ export function withPostSlide<T extends { photo: string; date: string; title: st
 const slugOf = (category: string) => category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /** The lists of the blog page (public/wp/blog.json: "all" and one per category), with the edited values and the new
- *  posts, newest first */
-export function withBlogPosts(lists: Record<string, string>, site: SiteId): Record<string, string> {
+ *  posts, newest first, without the posts taken off */
+export function withBlogPosts(stored: Record<string, string>, site: SiteId): Record<string, string> {
+  const lists = Object.fromEntries(Object.entries(stored).map(([key, html]) => [key, withoutOffCards(html)]));
   const { added, edits, dates } = all();
   const before = cardsIn(lists.all ?? '');
   const mine = before.filter((c) => edits.has(c.path));

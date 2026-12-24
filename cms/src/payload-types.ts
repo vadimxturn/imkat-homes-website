@@ -2303,6 +2303,10 @@ export interface Project {
    */
   slug?: string | null;
   wpPath?: string | null;
+  /**
+   * Tick and publish: the page, its cards and its sitemap entry disappear, and its address leads to the list. Everything stays here: untick and publish to put it back.
+   */
+  hidden?: boolean | null;
   fileSha?: string | null;
   created?: string | null;
   title: string;
@@ -2377,6 +2381,10 @@ export interface Event {
    */
   slug?: string | null;
   wpPath?: string | null;
+  /**
+   * Tick and publish: the page, its cards and its sitemap entry disappear, and its address leads to the list. Everything stays here: untick and publish to put it back.
+   */
+  hidden?: boolean | null;
   fileSha?: string | null;
   created?: string | null;
   title: string;
@@ -2459,7 +2467,7 @@ export interface Post {
   date?: string | null;
   slug?: string | null;
   /**
-   * Tick and publish: the page and its card disappear. The post stays here.
+   * Tick and publish: the page, its cards and its sitemap entry disappear, and its address leads to the blog. The post stays here: untick and publish to put it back.
    */
   hidden?: boolean | null;
   path?: string | null;
@@ -4381,6 +4389,7 @@ export interface ProjectsSelect<T extends boolean = true> {
   site?: T;
   slug?: T;
   wpPath?: T;
+  hidden?: T;
   fileSha?: T;
   created?: T;
   title?: T;
@@ -4428,6 +4437,7 @@ export interface EventsSelect<T extends boolean = true> {
   site?: T;
   slug?: T;
   wpPath?: T;
+  hidden?: T;
   fileSha?: T;
   created?: T;
   title?: T;

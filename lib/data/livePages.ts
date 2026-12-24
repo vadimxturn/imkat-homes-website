@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ContentError } from '@/lib/data/validate';
 import { withNewCards } from '@/lib/data/newEntries';
+import { withoutTakenOff } from '@/lib/data/takenOff';
 import { getSite, siteOf, withSiteRating } from '@/lib/data/sites';
 import type { HeadingData } from '@/types/cityPageWidgets';
 import type { EventsData } from '@/types/liveBlocks';
@@ -102,7 +103,8 @@ function allPages(): Map<string, LivePage> {
       const missing = page.order?.filter((s) => !page.sections?.[s]);
       if (!page.path || !page.root || !page.order?.length || missing.length) throw new ContentError(`${where}: path, root and the content of every section in "order" are needed ${missing?.join(', ')}`);
       pageRules(page);
-      pages.set(page.path, { ...page, sections: withNewCards(page.sections, siteOf(page.path) === 'reno' ? 'reno' : 'main', eventIcons), family });
+      const site = siteOf(page.path) === 'reno' ? 'reno' : 'main';
+      pages.set(page.path, { ...page, sections: withNewCards(withoutTakenOff(page.sections, site), site, eventIcons), family });
     }
   }
   // an office with city pages but no list page of its own yet (Stockton): the Walnut Creek list, in its words

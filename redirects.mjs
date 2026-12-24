@@ -2,6 +2,7 @@
 // Kept apart from next.config.mjs so adding one never collides with config changes.
 import fs from 'node:fs';
 import { officeSites as offices } from './lib/franchises.mjs';
+import { takenOffRedirects } from './lib/takenOff.mjs';
 
 const both = (from, to, permanent) => [
   { source: from, destination: to, permanent },
@@ -107,4 +108,5 @@ const officeSites = [
 // Ad landing pages: old versions, and /reno/ copies of pages that only exist on the main site
 const landing = JSON.parse(fs.readFileSync(new URL('./content/landing/redirects.json', import.meta.url), 'utf8')).map((r) => ({ ...r, permanent: false }));
 
-export const legacyRedirects = [...landing, ...liveOnly, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
+// first the projects, events and posts taken off the website in the CMS
+export const legacyRedirects = [...takenOffRedirects(), ...landing, ...liveOnly, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];

@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ContentError, pagePath, record } from '@/lib/data/validate';
+import { withoutTakenOff } from '@/lib/data/takenOff';
 import type { CityPage, CityPageLayout } from '@/types/cityPage';
 import { newCityPath, regionCity, withRegionLinksDeep } from '@/lib/regions.mjs';
 import { officeLocalizer } from '@/lib/localSites';
@@ -127,7 +128,7 @@ function allPages(): Map<string, CityPage> {
     // links to a city page lead to its office site's address (lib/regions.mjs)
     // and a city page on an office site shows the office's phone number and links in its text too
     const local = officeLocalizer(regionCity(newCityPath(page.path) || '')?.office || '');
-    const sections = withRegionLinksDeep(page.sections);
+    const sections = withRegionLinksDeep(withoutTakenOff(page.sections, page.path.startsWith('/reno/') ? 'reno' : 'main'));
     map.set(page.path, { ...page, sections: local ? localDeep(sections, local.localize) : sections } as CityPage);
   }
   return (pages = map);
