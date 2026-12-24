@@ -349,10 +349,10 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | # | Task | Branch | Files (from `cms/src/` unless named) | Status |
 |---|------|--------|--------------------------------------|--------|
 | CMS14 | Restore of older versions | `claude/cms14-restore` | `collections/SitePages.ts`, `ValuePages.ts`, `publishValues.ts`, `contentTypes/valueTypes.ts` (questions part only) | Wave 1, in review: one correction to make |
-| CMS16 | Site settings: checks on values | `antigravity/cms16-settings-checks` | `globals/SiteSettings.ts`, `contentTypes/sites.ts` | Wave 1, in review: one correction to make |
+| CMS16 | Site settings: checks on values | `antigravity/cms16-settings-checks` | `globals/SiteSettings.ts`, `contentTypes/sites.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS19 | SEO and City pages: text checks | `antigravity/cms19-seo-city-checks` | `collections/SeoPages.ts`, `ClientCityPages.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS24 | Lead endpoint: log and error answers | `antigravity/cms24-lead-endpoint` | `app/api/lead/route.js` (website) | **Done**, reviewed and merged 2026-12-24; file unlocked |
-| CMS27 | New office: address check | `antigravity/cms27-office-address` | `collections/Franchises.ts` | Wave 1, open |
+| CMS27 | New office: address check | `antigravity/cms27-office-address` | `collections/Franchises.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | Wave 2 |
 | CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | Wave 2, after CMS40 |
 | CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2, after CMS41 |
