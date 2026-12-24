@@ -13,7 +13,8 @@ const LIST = ['elementor-icon-list--layout-traditional', 'elementor-list-item-li
 
 // Elementor ids of the facts: two grids of three, a label widget and a value widget each
 const GRIDS: { id: string; facts: [ProjectFact, string, string][] }[] = [
-  { id: 'd73829d', facts: [['location', 'e11967e', '98cd508'], ['area', 'e92e518', 'eb56a7e'], ['bedrooms', 'bff88d8', '8b58e6d']] },
+// owner, 2026-12-23: no location on project pages, so the first grid has area and bedrooms only
+  { id: 'd73829d', facts: [['area', 'e92e518', 'eb56a7e'], ['bedrooms', 'bff88d8', '8b58e6d']] },
   { id: '9036467', facts: [['year', 'ed76966', '27e7683'], ['style', 'f6728d6', '94266c2'], ['bathrooms', 'e08e087', '337637a']] },
 ];
 

@@ -1,0 +1,23 @@
+{
+ "site": "stockton",
+ "name": "Stockton",
+ "phone": "(916) 702-7802",
+ "tel": "9167027802",
+ "county": "San Joaquin",
+ "areaServed": [
+  "Stockton, CA",
+  "San Joaquin County, CA",
+  "Lodi, CA",
+  "Manteca, CA",
+  "Tracy, CA"
+ ],
+ "pages": {
+  "/stockton/cities/": {
+   "mainPath": "/cities/",
+   "title": "Cities We Serve Around Stockton | IMKAT Homes ADU Builder",
+   "description": "IMKAT designs, permits and builds ADUs in Stockton, Lodi, Manteca, Tracy and nearby San Joaquin County cities. Find your city for local permit notes.",
+   "canonical": "/stockton/cities/",
+   "robots": "follow, index"
+  }
+ }
+}
