@@ -263,8 +263,8 @@ await part('Restore: only on the own site', async () => {
 });
 
 await part('Restore: questions, and the pages and sets that follow', async () => {
-  // the file keeps a mark that its questions were changed here ("edited", "faqEdited"), and a page that follows its own
-  // list: the entries are compared, not the files
+  // the file of a website page keeps a mark that its questions were changed here ("faqEdited"), and a page that follows
+  // it its own list: there the entries are compared, not the files
   const set = entries.get('faq-sets')!;
   const page = (await list(superAdmin, 'site-pages', is('path', '/about-us/')))[0]!;
   const key = Object.keys(page.values).find((k) => isQuestions(page.values[k]))!;
@@ -282,9 +282,35 @@ await part('Restore: questions, and the pages and sets that follow', async () =>
     const back = await api(superAdmin, 'POST', `/${slug}/versions/${version!.id}`);
     check(`${slug}: restore of a question answers 200`, back.status === 200, back.why);
     check(`${slug}: the questions are back`, same(await get(slug, doc.id), before));
+    if (slug === 'faq-sets') check('faq-sets: after restore of a question the file is as before', !changedFiles().length, changedFiles());
     for (const f of followers) check(`${slug}: ${f.path ?? f.key}, which follows it, is as before`, same(await get(slug, f.id), f), places(plain(f), plain(await get(slug, f.id))));
     resetFiles();
     for (const was of [before, ...followers]) await resetEntry(slug, was);
+  }
+});
+
+await part('The CMS itself keeps the fixed fields up to date', async () => {
+  // nobody can send them, but the import and the publish of a main page set them: the page editor draws from `outline`
+  const main = (await list(superAdmin, 'site-pages', is('path', '/adu-design/')))[0]!;
+  const followers = await list(superAdmin, 'site-pages', is('follows', '/adu-design/'));
+  const shared = (f: Obj) => Object.keys(main.values).find((k) => typeof main.values[k] === 'string' && /^[A-Z][A-Za-z ,.’']{24,}$/.test(main.values[k]) && f.values[k] === main.values[k]);
+  const follower = followers.find(shared);
+  if (!follower) throw new Error('/adu-design/: no page that follows it shares a text with it');
+  const key = shared(follower)!;
+  const text = `${main.values[key]} today`;
+  const pub = await publish(superAdmin, 'site-pages', main.id, { values: { ...main.values, [key]: text } });
+  check('a main page is published', pub.status === 200, pub.why);
+  const now = await get('site-pages', follower.id);
+  check(`${follower.path}, which follows it, has the new text`, now.values[key] === text, now.values[key]);
+  check(`${follower.path}, which follows it, shows the new text in the editor`, JSON.stringify(now.outline).includes(text));
+  resetFiles();
+  for (const was of [main, ...followers]) await resetEntry('site-pages', was);
+
+  for (const [slug, field, value] of [['site-pages', 'fileSha', 'new'], ['site-pages', 'outline', []], ['faq-sets', 'usedOn', 'New'], ['model-pages', 'path', '/models/new/']] as const) {
+    const was = await get(slug, entries.get(slug)!.id);
+    await payload.update({ collection: slug, id: was.id, data: { [field]: value } as never, context: { importing: true }, overrideAccess: true });
+    check(`${slug}: the import updates ${field}`, JSON.stringify((await get(slug, was.id))[field]) === JSON.stringify(value));
+    await payload.update({ collection: slug, id: was.id, data: { [field]: was[field] } as never, context: { importing: true }, overrideAccess: true });
   }
 });
 
@@ -341,13 +367,37 @@ await part('Refused values: SEO and City pages (CMS19)', async () => {
 await part('Refused values: a new office (CMS27)', async () => {
   const office = (id: string, more: Obj = {}) => ({ id, name: 'Test Office', phone: '(916) 555-0100', county: 'Test County', copyFrom: 'sacramento', _status: 'published', ...more });
   const none = (id: string) => async () => ({ found: (await api(superAdmin, 'GET', `/franchises?${is('id', id)}`)).body.totalDocs, pages: (await list(superAdmin, 'franchise-pages', is('franchise', id))).length });
+  // for each place where the website has addresses: one that is in no other place, so that only the rule for it can refuse
+  const json = (f: string) => JSON.parse(original.get(f)!.toString('utf8'));
+  const landing = (f: string) => (json(`content/landing/${f}.json`) as { path?: string }[]).map((e) => e.path ?? '');
+  const inFolder = (dir: string) => [...original.keys()].filter((f) => path.posix.dirname(f) === dir && f.endsWith('.json')).map((f) => `/${path.posix.basename(f, '.json')}/`);
+  const taken: Record<string, string[]> = {
+    'a page': [...Object.keys(json('content/wp/pages.json')), ...Object.keys(json('content/extra/pages.json'))],
+    'a city ad page': landing('city-pages'),
+    'a general ad page': landing('general-pages'),
+    'a single ad page': landing('single-pages'),
+    'an old ad page that redirects': (json('content/landing/redirects.json') as { source: string }[]).map((r) => r.source),
+    'an old page that redirects': [...original.get('redirects.mjs')!.toString('utf8').matchAll(/(?:both\(|source: )'(\/[^']*)/g)].map((m) => m[1]!),
+    'an office': inFolder('content/franchises'),
+  };
+  const idOf = (p: string) => p.split('/')[1] ?? '';
+  const cases = Object.entries(taken).map(([what, paths]) => {
+    const others = new Set(Object.entries(taken).filter(([k]) => k !== what).flatMap(([, l]) => l.map(idOf)));
+    const id = paths.filter((p) => /^\/[a-z][a-z0-9-]{1,39}\/$/.test(p)).map(idOf).find((x) => !others.has(x) && !['blog', 'events', 'models', 'projects', 'reno'].includes(x));
+    check(`A new office: the content has an address that only ${what} uses`, id);
+    return [`the address of ${what}`, id ?? 'blog'] as const;
+  });
   for (const [what, id] of [
-    ['the address of a page', 'about-us'],
-    ['the address of a city ad page', 'stockton'],
+    ...cases,
     ['the address of the blog', 'blog'],
     ['an address with a slash', 'reno/office'],
     ['capital letters', 'Fresno'],
   ] as const) await refused(`A new office with ${what} (${id})`, [400], () => api(superAdmin, 'POST', '/franchises', office(id)), none(id));
+  // the posts of the old site are website pages too; one made in the CMS is only a file among the posts
+  fs.writeFileSync(path.join(root, 'content/blog-posts/main/a-new-post.json'), '{}');
+  const post = await api(superAdmin, 'POST', '/franchises', office('a-new-post'));
+  check('A new office with the address of a new blog post: refused (400)', post.status === 400, post.why);
+  resetFiles();
   await refused('A new office with a phone that is no number', [400], () => api(superAdmin, 'POST', '/franchises', office('testville', { phone: '12' })), none('testville'));
   await refused('A new office made by a franchise admin', [403], () => api(sacramento, 'POST', '/franchises', office('testville')), none('testville'));
 
