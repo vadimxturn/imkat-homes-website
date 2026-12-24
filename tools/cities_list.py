@@ -40,7 +40,7 @@ OFFICES = [
      "serves": "Pleasanton, Dublin, Livermore, Fremont and the Tri-Valley"},
     {"name": "Walnut Creek", "lat": 37.9101, "lng": -122.0652, "addr": "Walnut Creek, CA", "url": "/walnut-creek/",
      "serves": "Walnut Creek, Concord, Lafayette, Danville and the East Bay"},
-    {"name": "Stockton", "lat": 37.9577, "lng": -121.2908, "addr": "Stockton, CA", "url": "/cities/stockton-adu-builder/",
+    {"name": "Stockton", "lat": 37.9577, "lng": -121.2908, "addr": "Stockton, CA", "url": "/stockton/cities/",
      "serves": "Stockton, Lodi, Manteca, Tracy, Lathrop and San Joaquin County"},
     {"name": "San Jose", "lat": 37.3382, "lng": -121.8863, "addr": "San Jose, CA", "url": "/san-jose/",
      "serves": "San Jose, Santa Clara, Cupertino, Palo Alto, Santa Cruz and Gilroy"},

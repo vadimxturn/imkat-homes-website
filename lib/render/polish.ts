@@ -10,6 +10,7 @@ import { withModelCards } from '@/lib/data/modelEdits';
 import { storedReviews } from '@/lib/reviews';
 import { withPostCards } from '@/lib/data/postEdits';
 import { restoreCalculators } from '@/lib/calculator/fromCompact';
+import { withRegionLinks } from '@/lib/regions.mjs';
 
 // left over from the old WordPress cache plugin: it gives whole sections no height until they are drawn, so the page jumps
 const LAZY_RENDER = / data-wpr-lazyrender(="[^"]*")?/g;
@@ -45,7 +46,8 @@ export interface PolishOptions {
 }
 
 export function polishHtml(html: string, { site, wpBase, reno, eager = 4 }: PolishOptions): string {
-  let out: string = fixCopy(localMedia(postList(restoreCalculators(withPostCards(withModelCards(withProjectCards(storedReviews(html))))), wpBase)));
+  // links to a city page lead to its address on its office's site (lib/regions.mjs)
+  let out: string = withRegionLinks(fixCopy(localMedia(postList(restoreCalculators(withPostCards(withModelCards(withProjectCards(storedReviews(html))))), wpBase))));
   out = singleH1(localLinks(withAlt(out), pathSet()));
   out = named(lazyImages(responsive(out), eager));
   if (!reno) out = oneRating(out);

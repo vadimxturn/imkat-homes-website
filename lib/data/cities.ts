@@ -16,6 +16,12 @@ import { list, num, optionalText, pagePath, record, text, textItem } from '@/lib
 import type { City, NearbyCity } from '@/types/city';
 import type { CityRules, PagePath } from '@/types/content';
 import type { SiteSettings, Stat } from '@/types/site';
+import { newCityPath, regionCity } from '@/lib/regions.mjs';
+import { officeLocalizer } from '@/lib/localSites';
+
+const KEEP = new Set(['path', 'site']);
+const localDeep = (v: unknown, f: (s: string) => string): unknown =>
+  typeof v === 'string' ? f(v) : Array.isArray(v) ? v.map((x) => localDeep(x, f)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, KEEP.has(k) ? x : localDeep(x, f)])) : v;
 
 type Entry = Record<string, unknown>;
 
@@ -183,7 +189,10 @@ function cities(): Map<PagePath, City> {
   cache = new Map();
   for (const city of all) {
     if (cache.has(city.path)) throw new Error(`City page ${city.path} is defined twice`);
-    cache.set(city.path, rated(city, getSite(city.site)));
+    // a city page on an office site (lib/regions.mjs): the office's phone number and links in its text
+    const local = officeLocalizer(regionCity(newCityPath(city.path) || '')?.office || '');
+    const shown = rated(city, getSite(city.site));
+    cache.set(city.path, local ? (localDeep(shown, local.localize) as City) : shown);
   }
   return cache;
 }

@@ -6631,14 +6631,14 @@
   "lat": 37.958,
   "lng": -121.291,
   "nearby": [
+   "/cities/french-camp-adu-builder/",
+   "/cities/lathrop-adu-builder/",
    "/cities/manteca-adu-builder/",
    "/cities/lodi-adu-builder/",
+   "/cities/woodbridge-adu-builder/",
+   "/cities/lockeford-adu-builder/",
    "/cities/tracy-adu-builder/",
-   "/cities/galt-adu-builder/",
-   "/cities/brentwood-adu-builder/",
-   "/cities/antioch-adu-builder/",
-   "/cities/elk-grove-adu-builder/",
-   "/cities/livermore-adu-builder/"
+   "/cities/ripon-adu-builder/"
   ]
  },
  {
@@ -6713,14 +6713,14 @@
   "lat": 38.13,
   "lng": -121.272,
   "nearby": [
+   "/cities/woodbridge-adu-builder/",
+   "/cities/lockeford-adu-builder/",
    "/cities/galt-adu-builder/",
    "/cities/stockton-adu-builder/",
-   "/cities/elk-grove-adu-builder/",
-   "/cities/manteca-adu-builder/",
-   "/cities/vineyard-adu-builder/",
-   "/cities/brentwood-adu-builder/",
-   "/cities/tracy-adu-builder/",
-   "/cities/antioch-adu-builder/"
+   "/cities/walnut-grove-adu-builder/",
+   "/cities/french-camp-adu-builder/",
+   "/cities/isleton-adu-builder/",
+   "/cities/wilton-adu-builder/"
   ]
  },
  {
@@ -6795,14 +6795,14 @@
   "lat": 37.74,
   "lng": -121.425,
   "nearby": [
+   "/cities/mountain-house-adu-builder/",
+   "/cities/lathrop-adu-builder/",
    "/cities/manteca-adu-builder/",
+   "/cities/french-camp-adu-builder/",
+   "/cities/ripon-adu-builder/",
    "/cities/stockton-adu-builder/",
    "/cities/livermore-adu-builder/",
-   "/cities/brentwood-adu-builder/",
-   "/cities/pleasanton-adu-builder/",
-   "/cities/antioch-adu-builder/",
-   "/cities/dublin-adu-builder/",
-   "/cities/lodi-adu-builder/"
+   "/cities/brentwood-adu-builder/"
   ]
  },
  {
@@ -6877,14 +6877,14 @@
   "lat": 37.797,
   "lng": -121.216,
   "nearby": [
+   "/cities/lathrop-adu-builder/",
+   "/cities/ripon-adu-builder/",
+   "/cities/french-camp-adu-builder/",
    "/cities/stockton-adu-builder/",
+   "/cities/escalon-adu-builder/",
    "/cities/tracy-adu-builder/",
-   "/cities/lodi-adu-builder/",
-   "/cities/brentwood-adu-builder/",
-   "/cities/livermore-adu-builder/",
-   "/cities/galt-adu-builder/",
-   "/cities/antioch-adu-builder/",
-   "/cities/pleasanton-adu-builder/"
+   "/cities/mountain-house-adu-builder/",
+   "/cities/lodi-adu-builder/"
   ]
  },
  {
@@ -6959,14 +6959,14 @@
   "lat": 38.254,
   "lng": -121.3,
   "nearby": [
+   "/cities/woodbridge-adu-builder/",
    "/cities/lodi-adu-builder/",
+   "/cities/lockeford-adu-builder/",
    "/cities/elk-grove-adu-builder/",
-   "/cities/vineyard-adu-builder/",
-   "/cities/stockton-adu-builder/",
-   "/cities/land-park-adu-builder/",
-   "/cities/rancho-cordova-adu-builder/",
-   "/cities/arden-arcade-adu-builder/",
-   "/cities/sacramento-adu-builder/"
+   "/cities/wilton-adu-builder/",
+   "/cities/walnut-grove-adu-builder/",
+   "/cities/hood-adu-builder/",
+   "/cities/vineyard-adu-builder/"
   ]
  },
  {
@@ -7459,6 +7459,580 @@
    "/cities/saratoga/",
    "/cities/gilroy-adu-builder/",
    "/cities/campbell-adu-builder/"
+  ]
+ },
+ {
+  "path": "/cities/lathrop-adu-builder/",
+  "slug": "lathrop-adu-builder",
+  "name": "Lathrop",
+  "county": "San Joaquin",
+  "region": "Central Valley",
+  "title": "ADU Builders in Lathrop, CA | IMKAT Homes",
+  "description": "Looking for an ADU builder in Lathrop, CA? IMKAT designs, permits and builds backyard ADUs in Lathrop and across San Joaquin County. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Lathrop? IMKAT designs, permits and builds backyard homes across Lathrop, from River Islands and Mossdale to Central Lathrop, with one team handling plans, engineering, the city permit and construction.",
+  "trusted": "Lathrop is one of the fastest-growing cities in San Joaquin County, and many of its newer homes sit on lots with room for a detached unit. Our in-house team handles the design, the Title 24 and structural work, and the building permit with the City of Lathrop, so you deal with one company from the first site visit to the final inspection.",
+  "regulations": "Lathrop regulates ADUs in Chapter 17.80 of its Municipal Code, and the city also offers pre-approved ADU plans. Size, height, setbacks and parking depend on whether the unit is attached or detached and where the lot sits. We confirm the rules for your parcel before we design.",
+  "opt_detached": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Lathrop lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Lathrop lots.",
+  "opt_garage": "A garage conversion in Lathrop reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Curious what your project would actually cost? As a hands-on ADU builder in Lathrop, we build every unit to your budget and yard. Costs vary by size, unit type and finish level, so use the calculator for a quick range and we’ll follow up with an exact quote.",
+  "process": "We keep your Lathrop project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own licensed crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Lathrop can house parents or adult children close by, bring in long-term rental income from commuters working in Tracy, Manteca and the Bay Area, and add value to a newer home without moving. Rentals in Lathrop must be longer than 30 days.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Lathrop lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Lathrop lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Lathrop reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Lathrop, CA",
+  "h_trusted": "Trusted ADU Builders for Lathrop Homeowners",
+  "h_rules": "Lathrop ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Lathrop Homes",
+  "h_estimate": "Estimate Your Lathrop ADU Cost",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Lathrop Property",
+  "h_cta": "Request a Free Lathrop ADU Estimate",
+  "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "hero_checks": [
+   "250+ ADUs built across California",
+   "Licensed, bonded & insured, CSLB #1094866",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "#1094866",
+    "label": "CSLB licensed, bonded & insured"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   }
+  ],
+  "cta": "Every Lathrop lot is different, from compact River Islands lots to older parcels near downtown. We look at your actual property, check the city rules that apply, and give you a clear price, free and with no obligation.",
+  "lat": 37.8227,
+  "lng": -121.2766,
+  "nearby": [
+   "/cities/manteca-adu-builder/",
+   "/cities/french-camp-adu-builder/",
+   "/cities/stockton-adu-builder/",
+   "/cities/tracy-adu-builder/",
+   "/cities/ripon-adu-builder/",
+   "/cities/mountain-house-adu-builder/",
+   "/cities/escalon-adu-builder/",
+   "/cities/lodi-adu-builder/"
+  ]
+ },
+ {
+  "path": "/cities/ripon-adu-builder/",
+  "slug": "ripon-adu-builder",
+  "name": "Ripon",
+  "county": "San Joaquin",
+  "region": "Central Valley",
+  "title": "ADU Builders in Ripon, CA | IMKAT Homes",
+  "description": "Looking for an ADU builder in Ripon, CA? IMKAT designs, permits and builds backyard ADUs in Ripon and across San Joaquin County. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Ripon? IMKAT designs, permits and builds backyard homes in Ripon, from the streets around Main Street to the newer neighborhoods near the Stanislaus River, with one team and one contract.",
+  "trusted": "Ripon's established neighborhoods and larger lots suit both detached units and garage conversions. Our team handles design, engineering and the ADU clearance and building permit with the City of Ripon, then builds with our own crew, so the project stays with one company from start to finish.",
+  "regulations": "Ripon regulates ADUs in Municipal Code Chapter 16.86, last updated in 2026. Sizes, height, setbacks, parking and lot coverage depend on the unit type, and some smaller units follow simpler state rules. We confirm what applies to your lot before we design.",
+  "opt_detached": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Ripon lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Ripon lots.",
+  "opt_garage": "A garage conversion in Ripon reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Curious what your project would actually cost? As a hands-on ADU builder in Ripon, we build every unit to your budget and yard. Costs vary by size, unit type and finish level, so use the calculator for a quick range and we’ll follow up with an exact quote.",
+  "process": "We keep your Ripon project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own licensed crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Ripon gives family a home of their own close by, brings in long-term rental income, and adds value without moving out of a small town you like. Ripon requires rentals of at least 30 days, which keeps ADUs as long-term homes.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Ripon lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Ripon lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Ripon reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Ripon, CA",
+  "h_trusted": "Trusted ADU Builders for Ripon Homeowners",
+  "h_rules": "Ripon ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Ripon Homes",
+  "h_estimate": "Estimate Your Ripon ADU Cost",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Ripon Property",
+  "h_cta": "Request a Free Ripon ADU Estimate",
+  "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "hero_checks": [
+   "250+ ADUs built across California",
+   "Licensed, bonded & insured, CSLB #1094866",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "#1094866",
+    "label": "CSLB licensed, bonded & insured"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   }
+  ],
+  "cta": "Ripon lots range from older parcels downtown to newer subdivisions, and the right ADU depends on yours. We walk the property, check the city's rules and lot coverage, and give you an honest price, free and with no obligation.",
+  "lat": 37.7416,
+  "lng": -121.1244,
+  "nearby": [
+   "/cities/manteca-adu-builder/",
+   "/cities/escalon-adu-builder/",
+   "/cities/lathrop-adu-builder/",
+   "/cities/french-camp-adu-builder/",
+   "/cities/tracy-adu-builder/",
+   "/cities/stockton-adu-builder/",
+   "/cities/mountain-house-adu-builder/",
+   "/cities/lodi-adu-builder/"
+  ]
+ },
+ {
+  "path": "/cities/escalon-adu-builder/",
+  "slug": "escalon-adu-builder",
+  "name": "Escalon",
+  "county": "San Joaquin",
+  "region": "Central Valley",
+  "title": "ADU Builders in Escalon, CA | IMKAT Homes",
+  "description": "Looking for an ADU builder in Escalon, CA? IMKAT designs, permits and builds backyard ADUs in Escalon and across San Joaquin County. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0507-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Escalon? IMKAT designs, permits and builds backyard homes in Escalon, from the streets near downtown to larger lots on the edge of town, with one team and one contract.",
+  "trusted": "Escalon's small-town lots often have room for a detached unit or a garage conversion. Our in-house team handles design, engineering and the building permit with the City of Escalon, then builds with our own crew, so you have one point of contact and one accountable timeline.",
+  "regulations": "Escalon regulates ADUs in Zoning Code Section 17.53.110, and the city has been updating it in 2026 to match recent state laws. Because the local text is changing, we confirm the current size, setback and parking rules with the city for your lot before we design.",
+  "opt_detached": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Escalon lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Escalon lots.",
+  "opt_garage": "A garage conversion in Escalon reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Curious what your project would actually cost? As a hands-on ADU builder in Escalon, we build every unit to your budget and yard. Costs vary by size, unit type and finish level, so use the calculator for a quick range and we’ll follow up with an exact quote.",
+  "process": "We keep your Escalon project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own licensed crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Escalon gives parents or grown children a private home next door, adds long-term rental income, and raises the value of your property, without leaving a quiet town between Manteca, Ripon and Oakdale. Short-term rentals are not allowed, so ADUs stay long-term homes.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Escalon lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Escalon lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Escalon reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Escalon, CA",
+  "h_trusted": "Trusted ADU Builders for Escalon Homeowners",
+  "h_rules": "Escalon ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Escalon Homes",
+  "h_estimate": "Estimate Your Escalon ADU Cost",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Escalon Property",
+  "h_cta": "Request a Free Escalon ADU Estimate",
+  "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "hero_checks": [
+   "250+ ADUs built across California",
+   "Licensed, bonded & insured, CSLB #1094866",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "#1094866",
+    "label": "CSLB licensed, bonded & insured"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   }
+  ],
+  "cta": "Every Escalon lot has its own size, utilities and setbacks. We look at your property, check the city's current rules, and give you a clear price, free and with no obligation.",
+  "lat": 37.7977,
+  "lng": -120.9969,
+  "nearby": [
+   "/cities/ripon-adu-builder/",
+   "/cities/manteca-adu-builder/",
+   "/cities/lathrop-adu-builder/",
+   "/cities/french-camp-adu-builder/",
+   "/cities/stockton-adu-builder/",
+   "/cities/tracy-adu-builder/",
+   "/cities/lockeford-adu-builder/",
+   "/cities/lodi-adu-builder/"
+  ]
+ },
+ {
+  "path": "/cities/mountain-house-adu-builder/",
+  "slug": "mountain-house-adu-builder",
+  "name": "Mountain House",
+  "county": "San Joaquin",
+  "region": "Central Valley",
+  "title": "ADU Builders in Mountain House, CA | IMKAT Homes",
+  "description": "Looking for an ADU builder in Mountain House, CA? IMKAT designs, permits and builds backyard ADUs in Mountain House and across San Joaquin County. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074628/DJI_0829-scaled-2.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Mountain House? IMKAT designs, permits and builds backyard homes in Mountain House, California's newest city, with one team handling the design manual, plans, permit and construction.",
+  "trusted": "Mountain House is a master-planned community where an ADU has to fit the Residential Design Manual as well as the building code. Our in-house team designs to those standards, coordinates water and wastewater confirmation, and handles the permit, then our own crew builds the unit.",
+  "regulations": "Mountain House became a city on July 1, 2024. Its ADU guide sets sizes, heights and setbacks, and every ADU must match the community's Residential Design Manual and the style of the house. We confirm the rules and utility service for your lot before we design.",
+  "opt_detached": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Mountain House lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Mountain House lots.",
+  "opt_garage": "A garage conversion in Mountain House reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Curious what your project would actually cost? As a hands-on ADU builder in Mountain House, we build every unit to your budget and yard. Costs vary by size, unit type and finish level, so use the calculator for a quick range and we’ll follow up with an exact quote.",
+  "process": "We keep your Mountain House project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own licensed crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Mountain House lets family live next door in one of the fastest-growing cities in the region, adds long-term rental income close to Tracy and the Bay Area, and builds value into a newer home. Rentals must be longer than 30 days.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Mountain House lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Mountain House lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Mountain House reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Mountain House, CA",
+  "h_trusted": "Trusted ADU Builders for Mountain House Homeowners",
+  "h_rules": "Mountain House ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Mountain House Homes",
+  "h_estimate": "Estimate Your Mountain House ADU Cost",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Mountain House Property",
+  "h_cta": "Request a Free Mountain House ADU Estimate",
+  "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "hero_checks": [
+   "250+ ADUs built across California",
+   "Licensed, bonded & insured, CSLB #1094866",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "#1094866",
+    "label": "CSLB licensed, bonded & insured"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   }
+  ],
+  "cta": "Mountain House lots are newer and often compact, so the right ADU depends on your yard and the design manual. We look at your property, check the rules and utility service, and give you a clear price, free and with no obligation.",
+  "lat": 37.7802,
+  "lng": -121.544,
+  "nearby": [
+   "/cities/tracy-adu-builder/",
+   "/cities/brentwood-adu-builder/",
+   "/cities/livermore-adu-builder/",
+   "/cities/lathrop-adu-builder/",
+   "/cities/french-camp-adu-builder/",
+   "/cities/oakley-adu-builder/",
+   "/cities/manteca-adu-builder/",
+   "/cities/stockton-adu-builder/"
+  ]
+ },
+ {
+  "path": "/cities/lockeford-adu-builder/",
+  "slug": "lockeford-adu-builder",
+  "name": "Lockeford",
+  "county": "San Joaquin",
+  "region": "Central Valley",
+  "title": "ADU Builders in Lockeford, CA | IMKAT Homes",
+  "description": "Looking for an ADU builder in Lockeford, CA? IMKAT designs, permits and builds backyard ADUs in Lockeford and across San Joaquin County. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074642/DSC5798-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Lockeford? IMKAT designs, permits and builds backyard homes on Lockeford's town and rural lots along Highway 88, with one team handling plans, the San Joaquin County permit and construction.",
+  "trusted": "Lockeford is unincorporated, so ADUs here are permitted by San Joaquin County rather than a city. Larger lots often have room for a detached unit, and our team works through the county's well, septic and setback questions before design, then builds with our own crew.",
+  "regulations": "Lockeford follows the San Joaquin County Development Title, Section 9-409.020. The county sets no square-foot cap; height and setbacks decide the size, and wells and septic systems add their own checks on rural lots. We confirm all of it for your parcel before we design.",
+  "opt_detached": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Lockeford lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Lockeford lots.",
+  "opt_garage": "A garage conversion in Lockeford reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Curious what your project would actually cost? As a hands-on ADU builder in Lockeford, we build every unit to your budget and yard. Costs vary by size, unit type and finish level, so use the calculator for a quick range and we’ll follow up with an exact quote.",
+  "process": "We keep your Lockeford project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own licensed crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Lockeford can give family their own home on a roomy lot, add long-term rental income near Lodi and Stockton, and raise the value of your property, while keeping the quiet of the countryside.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Lockeford lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Lockeford lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Lockeford reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Lockeford, CA",
+  "h_trusted": "Trusted ADU Builders for Lockeford Homeowners",
+  "h_rules": "Lockeford ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Lockeford Homes",
+  "h_estimate": "Estimate Your Lockeford ADU Cost",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Lockeford Property",
+  "h_cta": "Request a Free Lockeford ADU Estimate",
+  "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "hero_checks": [
+   "250+ ADUs built across California",
+   "Licensed, bonded & insured, CSLB #1094866",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "#1094866",
+    "label": "CSLB licensed, bonded & insured"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   }
+  ],
+  "cta": "Every Lockeford lot is different, especially where a well or septic system serves the house. We look at your property, check the county rules, and give you a clear price, free and with no obligation.",
+  "lat": 38.163,
+  "lng": -121.1494,
+  "nearby": [
+   "/cities/lodi-adu-builder/",
+   "/cities/woodbridge-adu-builder/",
+   "/cities/galt-adu-builder/",
+   "/cities/stockton-adu-builder/",
+   "/cities/wilton-adu-builder/",
+   "/cities/french-camp-adu-builder/",
+   "/cities/elk-grove-adu-builder/",
+   "/cities/walnut-grove-adu-builder/"
+  ]
+ },
+ {
+  "path": "/cities/woodbridge-adu-builder/",
+  "slug": "woodbridge-adu-builder",
+  "name": "Woodbridge",
+  "county": "San Joaquin",
+  "region": "Central Valley",
+  "title": "ADU Builders in Woodbridge, CA | IMKAT Homes",
+  "description": "Looking for an ADU builder in Woodbridge, CA? IMKAT designs, permits and builds backyard ADUs in Woodbridge and across San Joaquin County. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074629/Dec-05-2024-6611-Benham-Way-28-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Woodbridge? IMKAT designs, permits and builds backyard homes in Woodbridge, just north of Lodi, with one team handling plans, the San Joaquin County permit and construction.",
+  "trusted": "Woodbridge is unincorporated, so ADUs are permitted by San Joaquin County, not the City of Lodi. Our team checks the county rules, utilities and any flood-zone requirements for your lot, handles the application, and builds with our own crew.",
+  "regulations": "Woodbridge follows the San Joaquin County Development Title, Section 9-409.020. The county sets no square-foot cap; height and setbacks decide the size, and lots near the Mokelumne River can have flood-zone rules. We confirm what applies to your parcel before we design.",
+  "opt_detached": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Woodbridge lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Woodbridge lots.",
+  "opt_garage": "A garage conversion in Woodbridge reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Curious what your project would actually cost? As a hands-on ADU builder in Woodbridge, we build every unit to your budget and yard. Costs vary by size, unit type and finish level, so use the calculator for a quick range and we’ll follow up with an exact quote.",
+  "process": "We keep your Woodbridge project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own licensed crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Woodbridge gives family a home of their own next door, brings in long-term rental income close to Lodi, and adds value to your property in one of the area's oldest communities.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Woodbridge lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter Woodbridge lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Woodbridge reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Woodbridge, CA",
+  "h_trusted": "Trusted ADU Builders for Woodbridge Homeowners",
+  "h_rules": "Woodbridge ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Woodbridge Homes",
+  "h_estimate": "Estimate Your Woodbridge ADU Cost",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Woodbridge Property",
+  "h_cta": "Request a Free Woodbridge ADU Estimate",
+  "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "hero_checks": [
+   "250+ ADUs built across California",
+   "Licensed, bonded & insured, CSLB #1094866",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "#1094866",
+    "label": "CSLB licensed, bonded & insured"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   }
+  ],
+  "cta": "Woodbridge lots vary from older town parcels to rural acreage near the river. We look at your property, check the county rules and flood maps, and give you a clear price, free and with no obligation.",
+  "lat": 38.1541,
+  "lng": -121.3011,
+  "nearby": [
+   "/cities/lodi-adu-builder/",
+   "/cities/galt-adu-builder/",
+   "/cities/lockeford-adu-builder/",
+   "/cities/stockton-adu-builder/",
+   "/cities/walnut-grove-adu-builder/",
+   "/cities/isleton-adu-builder/",
+   "/cities/elk-grove-adu-builder/",
+   "/cities/wilton-adu-builder/"
+  ]
+ },
+ {
+  "path": "/cities/french-camp-adu-builder/",
+  "slug": "french-camp-adu-builder",
+  "name": "French Camp",
+  "county": "San Joaquin",
+  "region": "Central Valley",
+  "title": "ADU Builders in French Camp, CA | IMKAT Homes",
+  "description": "Looking for an ADU builder in French Camp, CA? IMKAT designs, permits and builds backyard ADUs in French Camp and across San Joaquin County. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075338/DJI_0343.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in French Camp? IMKAT designs, permits and builds backyard homes in French Camp, between Stockton and Lathrop, with one team handling plans, the San Joaquin County permit and construction.",
+  "trusted": "French Camp is unincorporated, so ADUs are permitted by San Joaquin County rather than Stockton or Lathrop. Our team checks the county rules, utilities and flood maps for your lot, handles the application, and builds with our own crew.",
+  "regulations": "French Camp follows the San Joaquin County Development Title, Section 9-409.020. The county sets no square-foot cap; height and setbacks decide the size, and low-lying lots can have flood-zone rules. We confirm what applies to your parcel before we design.",
+  "opt_detached": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your French Camp lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter French Camp lots.",
+  "opt_garage": "A garage conversion in French Camp reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Curious what your project would actually cost? As a hands-on ADU builder in French Camp, we build every unit to your budget and yard. Costs vary by size, unit type and finish level, so use the calculator for a quick range and we’ll follow up with an exact quote.",
+  "process": "We keep your French Camp project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own licensed crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in French Camp gives family a home close by, adds long-term rental income near Stockton and the Interstate 5 corridor, and raises the value of your property without buying more land.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone unit fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your French Camp lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking up much yard. Sharing utilities and one wall keeps costs down, a strong fit for tighter French Camp lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in French Camp reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in French Camp, CA",
+  "h_trusted": "Trusted ADU Builders for French Camp Homeowners",
+  "h_rules": "French Camp ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit French Camp Homes",
+  "h_estimate": "Estimate Your French Camp ADU Cost",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your French Camp Property",
+  "h_cta": "Request a Free French Camp ADU Estimate",
+  "projects_text": "From Sacramento to the Bay Area, every IMKAT project reflects craftsmanship, trust and long-term value.",
+  "hero_checks": [
+   "250+ ADUs built across California",
+   "Licensed, bonded & insured, CSLB #1094866",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "#1094866",
+    "label": "CSLB licensed, bonded & insured"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   }
+  ],
+  "cta": "French Camp lots range from town parcels to larger rural lots. We look at your property, check the county rules and flood maps, and give you a clear price, free and with no obligation.",
+  "lat": 37.8838,
+  "lng": -121.2711,
+  "nearby": [
+   "/cities/lathrop-adu-builder/",
+   "/cities/stockton-adu-builder/",
+   "/cities/manteca-adu-builder/",
+   "/cities/ripon-adu-builder/",
+   "/cities/tracy-adu-builder/",
+   "/cities/escalon-adu-builder/",
+   "/cities/mountain-house-adu-builder/",
+   "/cities/lodi-adu-builder/"
   ]
  }
 ]
