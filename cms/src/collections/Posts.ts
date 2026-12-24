@@ -70,7 +70,8 @@ async function sameInSeo(doc: Obj, req: PayloadRequest) {
   const { docs } = await req.payload.find({ collection: 'seo-pages', where: { key: { equals: `${doc.site}:${doc.path}` } }, limit: 1, depth: 0, draft: true, overrideAccess: true, req });
   const s = docs[0];
   if (s && s._status !== 'draft' && (s.title !== doc.title || s.description !== doc.description))
-    await req.payload.update({ collection: 'seo-pages', id: s.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true }, depth: 0, overrideAccess: true, req });
+    // a normal save, also when a Restore started it: in a Restore Payload leaves the fields that are not sent empty
+    await req.payload.update({ collection: 'seo-pages', id: s.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true, isRestoringVersion: false }, depth: 0, overrideAccess: true, req });
 }
 
 const site = siteField(SITE_OF.byPath);

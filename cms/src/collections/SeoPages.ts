@@ -38,7 +38,8 @@ async function sameInPost(doc: { path: string; title?: string | null; descriptio
   const { docs } = await req.payload.find({ collection: 'posts', where: { and: [{ path: { equals: doc.path } }, { kind: { equals: 'wordpress' } }] }, limit: 1, depth: 0, draft: true, overrideAccess: true, req });
   const p = docs[0];
   if (p && p._status !== 'draft' && (p.title !== doc.title || p.description !== doc.description))
-    await req.payload.update({ collection: 'posts', id: p.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true }, depth: 0, overrideAccess: true, req });
+    // a normal save, also when a Restore started it: in a Restore Payload leaves the fields that are not sent empty
+    await req.payload.update({ collection: 'posts', id: p.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true, isRestoringVersion: false }, depth: 0, overrideAccess: true, req });
 }
 
 export const SeoPages: CollectionConfig = {
