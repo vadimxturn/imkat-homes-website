@@ -356,7 +356,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | Wave 2, open |
 | CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2, pushed; review after CMS41 |
-| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, in review: one correction to make |
+| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, corrected; the real upload test waits for a public photo store |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
 | CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | Reviewed; the merge waits for the owner's yes (migration) |
