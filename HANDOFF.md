@@ -339,7 +339,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS10 | **Blog posts in the CMS** (session cms-create-posts, 2026-12-22): an editor for all 215 posts (the 195 captured ones had none), and creating a new post that shows on the website and in the blog list. The website's design is not touched | `cms/src/collections/Posts.ts`, `cms/src/contentTypes/posts.ts`, `cms/src/components/Post*` (new), `content/blog-posts/` (new), `lib/data/posts.ts`, `lib/html/postFields.mjs` (new), `lib/blogList.js`, `app/wp-data/`, `scripts/extract-blog-posts.mjs` (new) | Done 2026-12-22; files unlocked. Checked on a local CMS and a local build: edits, new posts for both blogs, taking one off, clashes, roles, bad values and used addresses refused; round trip of all 215 posts; migration on an empty and on an old database; both builds; 878 pages the same as before, live-check nothing new, SEO 0 critical. **After the deploy: D4 in `PENDING-TASKS.md`.** How it works: `docs/cms.md`, Blog posts. Not tested: an uploaded photo (CMS13) |
 | CMS11 | **New projects and events in the CMS** (session cms-create-new, 2026-12-22): "Create new" for both, main site and Reno; the website builds the page, its cards, search data and sitemap entry from the new file | `cms/src/collections/newEntries.ts`, `cms/src/contentTypes/newEntry.ts`, `lib/data/newEntries.ts`, `lib/data/projectCards.ts` (new); Projects and Events in `cms/src/`; `lib/content.js`, `lib/events.js`, `lib/data/`; migration `20261222_070219_new_entries` | Done 2026-12-22; files unlocked. Checked: a project and an event for each site made in a local CMS and seen on a local build at 1280 and 375, bad and used addresses refused, round trip, both builds, all 1,292 existing pages built the same as before, live-check nothing new, SEO 0 critical. How it works: `docs/cms.md`. Not tested: an uploaded photo (CMS13) |
 
-## LOCKED: CMS tasks CMS14 to CMS39 (owner's approval, 2026-12-23)
+## LOCKED: CMS tasks CMS14 to CMS41 (owner's approval, 2026-12-23)
 
 > The owner's main session (**coordinator**) reviews and merges every branch. **Personal Claude and Antigravity work only in their
 > task's worktree (`~/Desktop/imkat-homes-tasks/`) and branch, and never commit to or push `main`.** For these tasks Antigravity
@@ -353,7 +353,9 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS19 | SEO and City pages: text checks | `antigravity/cms19-seo-city-checks` | `collections/SeoPages.ts`, `ClientCityPages.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS24 | Lead endpoint: log and error answers | `antigravity/cms24-lead-endpoint` | `app/api/lead/route.js` (website) | **Done**, reviewed and merged 2026-12-24; file unlocked |
 | CMS27 | New office: address check | `antigravity/cms27-office-address` | `collections/Franchises.ts` | Wave 1, open |
-| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2 |
+| CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | Wave 2 |
+| CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | Wave 2, after CMS40 |
+| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2, after CMS41 |
 | CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2 |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | Wave 2 |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
