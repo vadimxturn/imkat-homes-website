@@ -185,12 +185,14 @@ that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPage
 
 - With Vercel Blob or S3 a photo's address is now its public one. Before, the CMS wrote `/api/media/…` into the page, an
   address the website does not have. A photo without a public address (no storage set up) is refused on Publish.
-- The storage needs two columns in `media` that the migrations did not have; they are in `…_project_pages` and exist
-  with and without a storage.
-- **Duplicate filenames:** Payload (`getSafeFileName`) checks existing `Media` records before upload and appends `-1`,
-  `-2`, ... (`vercelBlobStorage` keeps `addRandomSuffix: false`), so two live photos with the same name do not overwrite
-  each other. Deleting a `Media` record removes its name from the database, so a later upload with that same filename
-  reuses the path (`allowOverwrite: true`).
+- The storage needs columns in `media` (`_objectKey`, etc.) from `…_project_pages` and later migrations; they exist
+  with and without a storage (`alwaysInsertFields: true`).
+- **Unique names & addresses (`addRandomSuffix: true`):** Each uploaded file name gets a random suffix from Vercel Blob,
+  so two photos with the same file name never replace each other and an address is never used twice—even across
+  separate CMS databases sharing the store or after a `Media` entry is deleted and re-uploaded.
+- **Direct browser uploads (`clientUploads: true`):** Photos (especially those over Vercel's 4.5 MB request limit) go
+  straight from the browser to the Vercel Blob store without passing the file body through the CMS server; an SEO editor
+  gets no direct upload access. The Vercel Blob store must be **public** (a private store refuses every upload).
 - **Deleting a photo:** Only a super admin can delete in `Media`. Deleting removes the file from Vercel Blob, while
   published pages keep the copied `https://…` URL string in their content JSON files; replace the photo on those pages
   before deleting an in-use entry or it leaves a broken image link.
