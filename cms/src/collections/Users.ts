@@ -42,6 +42,17 @@ export const Users: CollectionConfig = {
   fields: [
     { name: 'name', type: 'text', admin: { description: 'Shown in the git history of each change you publish' } },
     {
+      name: 'password',
+      type: 'text',
+      virtual: true,
+      admin: { hidden: true },
+      validate: (value: unknown, { operation }: { operation?: string }) => {
+        if (operation === 'update' && (value === undefined || value === null || value === '')) return true;
+        if (typeof value !== 'string' || value.length < 12) return 'Password must be at least 12 characters.';
+        return true;
+      },
+    },
+    {
       name: 'role',
       type: 'select',
       required: true,
