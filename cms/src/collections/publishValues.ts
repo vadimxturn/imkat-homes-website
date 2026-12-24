@@ -8,7 +8,11 @@ import { mergeValues } from '../contentTypes/mergePublish';
 import { cleanValues, type Obj, type ValueType } from '../contentTypes/valueTypes';
 
 const refuse = (why: string, status = 409) => new APIError(why, status, null, true);
-/** Set by the import only: a request cannot point an entry at another page; restored versions keep the current page's identity */
+/**
+ * Set by the import only: a request cannot point an entry at another page. The value a request sends is dropped; on a
+ * normal save Payload then puts the entry's own value back, but not on Restore. Without allowing Restore through
+ * access control and keeping the stored value in beforeValidate, required fields are empty and Restore fails 400.
+ */
 export const fixed = <F extends Field & { name: string }>(f: F): F =>
   ({
     ...f,

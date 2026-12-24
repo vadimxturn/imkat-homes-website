@@ -2,7 +2,7 @@
 // about, services, questions, contact, landing pages …), for the main site, Reno and the offices. Entries come from the
 // files (npm run import:all -- site-pages); Publish writes the changed places into the page's own file.
 // What is editable and how it is written: src/contentTypes/sitePages.ts. The screen: src/components/PageEditor.tsx.
-import { APIError, type CollectionConfig, type Field, type PayloadRequest } from 'payload';
+import { APIError, type CollectionConfig, type PayloadRequest } from 'payload';
 import { assertCanPublish, siteAccess } from '../access/roles';
 import { SITE_OF, siteField, siteOfPath } from '../access/sites';
 import { ConflictError, contentStore } from '../cityPages/store';
