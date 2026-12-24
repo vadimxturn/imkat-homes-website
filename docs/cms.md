@@ -187,6 +187,13 @@ that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPage
   address the website does not have. A photo without a public address (no storage set up) is refused on Publish.
 - The storage needs two columns in `media` that the migrations did not have; they are in `…_project_pages` and exist
   with and without a storage.
+- **Duplicate filenames:** Payload (`getSafeFileName`) checks existing `Media` records before upload and appends `-1`,
+  `-2`, ... (`vercelBlobStorage` keeps `addRandomSuffix: false`), so two live photos with the same name do not overwrite
+  each other. Deleting a `Media` record removes its name from the database, so a later upload with that same filename
+  reuses the path (`allowOverwrite: true`).
+- **Deleting a photo:** Only a super admin can delete in `Media`. Deleting removes the file from Vercel Blob, while
+  published pages keep the copied `https://…` URL string in their content JSON files; replace the photo on those pages
+  before deleting an in-use entry or it leaves a broken image link.
 
 ## Franchises on the website (CMS5, 2026-12-21)
 
