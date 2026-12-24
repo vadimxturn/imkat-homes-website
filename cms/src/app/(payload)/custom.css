@@ -64,6 +64,9 @@ h1, h2, h3 { letter-spacing: -0.015em; }
 .search-bar, .list-controls .search-filter { border-radius: 12px; background: var(--surface); box-shadow: var(--shadow-control); }
 .collection-list__sub-header, .view-description, .custom-view-description { max-width: 70ch; font-size: 14px; color: var(--fg-muted); }
 
+/* no Unpublish (admin/noUnpublish.ts): its button in the lists, and the menu of a global, which held nothing else */
+.list-selection__button[aria-label='Unpublish'], [class*='global-edit--'] .doc-controls__popup { display: none; }
+
 /* edit screens: white fields with a hairline, gold when in use */
 .field-label { font-size: 13px; font-weight: 550; color: var(--fg); }
 .field-description { font-size: 12.5px; color: var(--fg-subtle); }

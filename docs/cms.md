@@ -181,6 +181,13 @@ site's text. To go on, put that text in the field and publish, then make the cha
 `/cities/` has the owner's own design and is not drawn from the CMS (`OWNER_DESIGN` in `lib/content.js`): the CMS says so on
 that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPages.ts`; keep the two lists the same).
 
+## No Unpublish (CMS15, 2026-12-24)
+
+Payload's Unpublish only marked the entry as a draft in the CMS; the website's file, and so the page, stayed as it was.
+`src/admin/noUnpublish.ts` (a plugin in `payload.config.ts`) takes it off every collection and global with drafts: no button,
+and a request that would put a draft in the place of a published entry is refused (400). A script that saves an entry has to
+send `_status: 'published'` or `draft: true`. The Unpublish button of the lists is hidden in `custom.css`: Payload has no option for it.
+
 ## Uploaded photos (2026-12-19)
 
 - With Vercel Blob or S3 a photo's address is now its public one. Before, the CMS wrote `/api/media/…` into the page, an
