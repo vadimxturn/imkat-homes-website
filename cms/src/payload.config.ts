@@ -21,6 +21,7 @@ import { SitePages } from './collections/SitePages';
 import { FaqSets, GoogleReviews, LandingPages, ModelPages, PackagePages } from './collections/ValuePages';
 import { SiteSettings } from './globals/SiteSettings';
 import { noUnpublish } from './admin/noUnpublish';
+import { alertOnError } from './alerts';
 import { isLocalDb } from './localDb';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -126,6 +127,7 @@ export default buildConfig({
   collections: [SitePages, ClientCityPages, LandingPages, ModelPages, PackagePages, FaqSets, GoogleReviews, FranchisePages, Projects, Events, Posts, SeoPages, Media, Franchises, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
   globals: [SiteSettings],
   plugins: [...plugins, directUploads, noUnpublish],
+  hooks: { afterError: [alertOnError] },
   ...(email ? { email } : {}),
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
