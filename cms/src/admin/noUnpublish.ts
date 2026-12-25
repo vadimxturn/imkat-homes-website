@@ -36,9 +36,20 @@ const collectionHook: CollectionBeforeOperationHook = async ({ args, collection,
 
 const globalHook: NonNullable<NonNullable<GlobalConfig['hooks']>['beforeOperation']>[number] = async ({ args, global, operation, req }) => {
   const save = args as Save;
-  if (operation !== 'update' || !unpublishes(save)) return args;
-  const status = async (draft: boolean) => (await req.payload.findGlobal({ slug: global.slug as 'site-settings', draft, depth: 0, overrideAccess: save.overrideAccess ?? false, req }))._status;
-  if ((await status(false)) === 'published' && (save.data?._status !== undefined || (await status(true)) === 'draft')) throw refuse(global.slug);
+  const as = { slug: global.slug as 'site-settings', depth: 0, overrideAccess: save.overrideAccess ?? false, req } as const;
+  let status = save.data?._status;
+  if (operation === 'restoreVersion' && !save.draft) {
+    const old = await req.payload.findGlobalVersionByID({ ...as, id: String(save.id) });
+    status = old.version._status ?? 'draft';
+    if (status === 'published') return args;
+  } else if (operation !== 'update' || !unpublishes(save)) return args;
+
+  // a role that may not update keeps its own access error instead of learning that Unpublish is off
+  const canUpdate = as.overrideAccess || (global.access?.update ? Boolean(await global.access.update({ req, data: operation === 'update' ? save.data : { _status: status } })) : Boolean(req.user));
+  if (!canUpdate) return args;
+
+  const current = async (draft: boolean) => (await req.payload.findGlobal({ ...as, draft }))._status;
+  if ((await current(false)) === 'published' && (status !== undefined || (await current(true)) === 'draft')) throw refuse(global.slug);
   return args;
 };
 
