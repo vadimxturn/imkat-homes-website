@@ -5,12 +5,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { citiesOf, regionOffices } from '@/lib/regions.mjs';
 import type { LivePage } from '@/types/livePage';
+import { withMainPhone } from '@/lib/text/phone';
 
 type Section = Record<string, unknown>;
 type CityCard = { city: string; photo: { src: string; alt: string; width: number; height: number }; title: string; href: string; label: string; description: string };
 
 let extra: Record<string, { name: string; hero?: string; intro?: string }> | undefined;
-const extraCities = () => (extra ??= JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'extra', 'cities.json'), 'utf8')));
+const extraCities = () => (extra ??= withMainPhone(JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'extra', 'cities.json'), 'utf8'))));
 const firstSentence = (text: string) => (text.match(/^[\s\S]*?[.!?](?=\s|$)/)?.[0] ?? text).trim();
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 

@@ -18,6 +18,7 @@ import type { CityRules, PagePath } from '@/types/content';
 import type { SiteSettings, Stat } from '@/types/site';
 import { newCityPath, regionCity } from '@/lib/regions.mjs';
 import { officeLocalizer } from '@/lib/localSites';
+import { withMainPhone } from '@/lib/text/phone';
 
 const KEEP = new Set(['path', 'site']);
 const localDeep = (v: unknown, f: (s: string) => string): unknown =>
@@ -69,17 +70,17 @@ function californiaCity(path: PagePath, e: Entry, where: string, extra: Pick<Cit
 }
 
 function localRules(path: PagePath): Partial<CityRules> | undefined {
-  const entry = (detailsData as Record<string, Partial<CityRules>>)[path];
+  const entry = withMainPhone(detailsData as Record<string, Partial<CityRules>>)[path];
   return entry && Object.values(entry).some(Boolean) ? entry : undefined;
 }
 
 // ---- the three sources
 
-const mainEntries = (mainData as Entry[]).map((e, i) => {
+const mainEntries = withMainPhone(mainData as Entry[]).map((e, i) => {
   const where = `content/cities/cities.json[${i}]`;
   return [pagePath(e.path, `${where}.path`), e, where] as const;
 });
-const officeEntries = Object.entries(officeData as Record<string, Entry>).map(([p, e]) => [pagePath(p, 'content/extra/cities.json'), e, `content/extra/cities.json "${p}"`] as const);
+const officeEntries = Object.entries(withMainPhone(officeData as Record<string, Entry>)).map(([p, e]) => [pagePath(p, 'content/extra/cities.json'), e, `content/extra/cities.json "${p}"`] as const);
 const californiaNames = new Map<PagePath, string>([...mainEntries, ...officeEntries].map(([p, e, where]) => [p, text(e, 'name', where)]));
 
 function nearbyFrom(e: Entry, where: string): NearbyCity[] {
@@ -180,7 +181,7 @@ function rated(city: City, site: SiteSettings): City {
 let cache: Map<PagePath, City> | undefined;
 function cities(): Map<PagePath, City> {
   if (cache) return cache;
-  const reno = Object.entries(renoData as Record<string, Entry>).map(([p, e]) => [pagePath(p, 'content/extra/reno-cities.json'), e] as [PagePath, Entry]);
+  const reno = Object.entries(withMainPhone(renoData as Record<string, Entry>)).map(([p, e]) => [pagePath(p, 'content/extra/reno-cities.json'), e] as [PagePath, Entry]);
   const all: City[] = [
     ...mainEntries.map(([p, e, where]) => fromMain(p, e, where)),
     ...officeEntries.map(([p, e, where]) => fromOffice(p, e, where)),

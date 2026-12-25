@@ -16,6 +16,7 @@ import type { Photo } from '@/types/cityPageWidgets';
 import type { SiteId } from '@/types/content';
 import type { EventHost, EventPage, EventShared } from '@/types/event';
 import type { Form } from '@/types/form';
+import { withMainPhone } from '@/lib/text/phone';
 
 const DIR = path.join(process.cwd(), 'content', 'event-pages');
 const LAYOUT = 'content/event-layout/pages.json';
@@ -44,7 +45,7 @@ function load(): Map<string, EventPage> {
   for (const site of ['main', 'reno'] as const) {
     for (const f of fs.readdirSync(path.join(DIR, site)).filter((x) => x.endsWith('.json')).sort()) {
       const where = `content/event-pages/${site}/${f}`;
-      const e = record(JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8')), where) as unknown as EventFields & Record<string, unknown>;
+      const e = record(withMainPhone(JSON.parse(fs.readFileSync(path.join(DIR, site, f), 'utf8'))), where) as unknown as EventFields & Record<string, unknown>;
       const p = pagePath(e.path, `${where}: path`);
       const page = pages[p];
       if (!page) continue;

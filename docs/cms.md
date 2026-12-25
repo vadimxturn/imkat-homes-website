@@ -181,6 +181,13 @@ site's text. To go on, put that text in the field and publish, then make the cha
 `/cities/` has the owner's own design and is not drawn from the CMS (`OWNER_DESIGN` in `lib/content.js`): the CMS says so on
 that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPages.ts`; keep the two lists the same).
 
+## No Unpublish (CMS15, 2026-12-24)
+
+Payload's Unpublish only marked the entry as a draft in the CMS; the website's file, and so the page, stayed as it was.
+`src/admin/noUnpublish.ts` (a plugin in `payload.config.ts`) takes it off every collection and global with drafts: no button,
+and a request that would put a draft in the place of a published entry is refused (400). A script that saves an entry has to
+send `_status: 'published'` or `draft: true`. The Unpublish button of the lists is hidden in `custom.css`: Payload has no option for it.
+
 ## Uploaded photos (2026-12-19)
 
 - With Vercel Blob or S3 a photo's address is now its public one. Before, the CMS wrote `/api/media/…` into the page, an
@@ -431,3 +438,22 @@ what it refuses; `src/collections/publishValues.ts` publishes them all; the fiel
 - Check: `npm run roundtrip:all` writes every entry back unchanged, changes each value alone and reads it back.
 
 Not tested: a photo upload (CMS13; photo addresses work).
+
+## Website build state on the home screen (CMS26, 2026-12-24)
+
+Under the first text of the home screen, one line says if the website has the published changes:
+
+| Vercel status on the newest commit | Line |
+|---|---|
+| `pending`, or none yet and the commit is younger than 10 minutes | The website is updating now. Started Dec 24, 3:45 PM. |
+| `success` | All published changes are online. Last update Dec 24, 3:45 PM. |
+| `failure`, `error` | Update failed Dec 24, 3:45 PM. The last changes are not online yet. Tell the super admin. |
+| not known: GitHub does not answer in 4 seconds or refuses the token, no status after 10 minutes, `pending` for over an hour | nothing |
+
+- `src/app/(payload)/api/build-status/route.ts` reads the status with the context `Vercel` (GitHub commit status API) with
+  `GITHUB_TOKEN`, `GITHUB_REPO` and `GITHUB_BRANCH`. It answers logged-in users only (401 for others), with `state` and
+  `time` and nothing else. One answer is shared by all open screens for 10 seconds. When GitHub does not answer, the
+  server log gets one line with the reason, never the token.
+- The home screen opens first and asks afterwards. It asks again every 15 seconds while the website is updating, and stops
+  when the build is done, when the tab is hidden, or after 5 answers without a state. Coming back to the tab asks again.
+- Without `GITHUB_TOKEN` (a CMS on your computer) there is no line and no request.

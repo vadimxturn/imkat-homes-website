@@ -7,6 +7,7 @@ import { mergePublish } from '../contentTypes/mergePublish';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../contentTypes/seoPages';
 import { textProblem } from '../contentTypes/sitePages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { restoreAsDraft } from './restoreAsDraft';
 
 function seoProblem(
   merged: { title?: string; description?: string; ogImage?: string; robots?: string },
@@ -38,7 +39,8 @@ async function sameInPost(doc: { path: string; title?: string | null; descriptio
   const { docs } = await req.payload.find({ collection: 'posts', where: { and: [{ path: { equals: doc.path } }, { kind: { equals: 'wordpress' } }] }, limit: 1, depth: 0, draft: true, overrideAccess: true, req });
   const p = docs[0];
   if (p && p._status !== 'draft' && (p.title !== doc.title || p.description !== doc.description))
-    await req.payload.update({ collection: 'posts', id: p.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true }, depth: 0, overrideAccess: true, req });
+    // a normal save, also when a Restore started it: in a Restore Payload leaves the fields that are not sent empty
+    await req.payload.update({ collection: 'posts', id: p.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true, isRestoringVersion: false }, depth: 0, overrideAccess: true, req });
 }
 
 export const SeoPages: CollectionConfig = {
@@ -56,7 +58,7 @@ export const SeoPages: CollectionConfig = {
   },
   versions: { drafts: true },
   access: siteAccess(editSeoOwnSites),
-  hooks: {
+  hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
@@ -100,7 +102,7 @@ export const SeoPages: CollectionConfig = {
         return doc;
       },
     ],
-  },
+  }),
   fields: [
     siteField(SITE_OF.byPath),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },

@@ -20,6 +20,7 @@ import { SitePages } from './collections/SitePages';
 import { FaqSets, GoogleReviews, LandingPages, ModelPages, PackagePages } from './collections/ValuePages';
 import { SiteSettings } from './globals/SiteSettings';
 import { CityLayouts } from './globals/CityLayouts';
+import { noUnpublish } from './admin/noUnpublish';
 import { isLocalDb } from './localDb';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -77,7 +78,7 @@ export default buildConfig({
   // no "API" tab on the edit screens: it shows raw data editors do not need
   collections: [SitePages, ClientCityPages, LandingPages, ModelPages, PackagePages, FaqSets, GoogleReviews, FranchisePages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
   globals: [SiteSettings, CityLayouts],
-  plugins,
+  plugins: [...plugins, noUnpublish],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   db: postgresAdapter({
