@@ -33,7 +33,9 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 | # | Task | Who | Notes |
 |---|------|-----|-------|
 | CMS45 | "Regional Office" dropdown on City pages, see `HANDOFF.md` | Personal Claude | Open |
-| CMS46 | Site settings: the Unpublish rule also for older drafts, see `HANDOFF.md` | Antigravity | Open |
+| CMS46 | Site settings: the Unpublish rule also for older drafts, see `HANDOFF.md` | Antigravity | In review |
+| CMS30, CMS31, CMS37, CMS38 | Approved by the owner 2026-12-25, see `HANDOFF.md` | One Claude session each, on the owner's PC | Open |
+| CMS34, then CMS28 | Approved by the owner 2026-12-25, see `HANDOFF.md` | Not given out yet | Wait for CMS45 |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
@@ -62,6 +64,9 @@ Decided, nothing to do:
 |---|----------|-------|
 | O20 | Reset emails: set `RESEND_API_KEY` and `EMAIL_FROM` (a sender verified in Resend) in the CMS project in Vercel, then deploy | CMS22 is merged; it is finished only after one real reset email arrives. Both values are set on the owner's computer (checked 2026-12-25); Vercel was not checked |
 | O21 | "More pages where an office still lacks cities" (`HANDOFF.md`, Regional city pages): is this still wanted, for which offices and which cities? | Not started and given to nobody until answered |
+| O22 | CMS35, leads in the CMS: which service receives the leads today, who may see them in the CMS, and how long are they kept? | Not started until answered |
+| O23 | CMS36, page builder: it breaks rule 0 (`CLAUDE.md`, fixed design). Does the client agree, and for which pages? A smaller choice: new pages made only from the sections the site already has | Not started until answered |
+| O24 | CMS30: who receives the error emails, and where are the database copies kept (a private place, it holds user accounts)? | The code is built without the answer; it is switched on after it |
 | | | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
 
 ## 6. Website forms
