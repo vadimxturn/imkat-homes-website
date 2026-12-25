@@ -8,6 +8,7 @@ import { bySite, noOwnPages, notSuper, onWebsite, SUPER_ONLY } from '../admin/pl
 import { contentStore } from '../cityPages/store';
 import { faqSets, googleReviews, landingPages, modelPages, packagePages, type ValueType } from '../contentTypes/valueTypes';
 import { fixed, publishValues } from './publishValues';
+import { restoreAsDraft } from './restoreAsDraft';
 
 const text = (name: string, label: string, description?: string): Field => ({ name, label, type: 'text', admin: { description } });
 const long = (name: string, label: string, description?: string, rows = 3): Field => ({ name, label, type: 'textarea', admin: { description, rows } });
@@ -26,7 +27,7 @@ const collection = (type: ValueType, config: Omit<CollectionConfig, 'slug' | 'ac
   slug: type.slug,
   versions: { drafts: true, maxPerDoc: 50 },
   access: siteAccess(),
-  hooks: { ...config.hooks, beforeChange: [publishValues(type)] },
+  hooks: restoreAsDraft({ ...config.hooks, beforeChange: [publishValues(type)] }),
 });
 
 export const LandingPages = collection(landingPages, {

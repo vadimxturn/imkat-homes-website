@@ -339,7 +339,7 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS10 | **Blog posts in the CMS** (session cms-create-posts, 2026-12-22): an editor for all 215 posts (the 195 captured ones had none), and creating a new post that shows on the website and in the blog list. The website's design is not touched | `cms/src/collections/Posts.ts`, `cms/src/contentTypes/posts.ts`, `cms/src/components/Post*` (new), `content/blog-posts/` (new), `lib/data/posts.ts`, `lib/html/postFields.mjs` (new), `lib/blogList.js`, `app/wp-data/`, `scripts/extract-blog-posts.mjs` (new) | Done 2026-12-22; files unlocked. Checked on a local CMS and a local build: edits, new posts for both blogs, taking one off, clashes, roles, bad values and used addresses refused; round trip of all 215 posts; migration on an empty and on an old database; both builds; 878 pages the same as before, live-check nothing new, SEO 0 critical. **After the deploy: D4 in `PENDING-TASKS.md`.** How it works: `docs/cms.md`, Blog posts. Not tested: an uploaded photo (CMS13) |
 | CMS11 | **New projects and events in the CMS** (session cms-create-new, 2026-12-22): "Create new" for both, main site and Reno; the website builds the page, its cards, search data and sitemap entry from the new file | `cms/src/collections/newEntries.ts`, `cms/src/contentTypes/newEntry.ts`, `lib/data/newEntries.ts`, `lib/data/projectCards.ts` (new); Projects and Events in `cms/src/`; `lib/content.js`, `lib/events.js`, `lib/data/`; migration `20261222_070219_new_entries` | Done 2026-12-22; files unlocked. Checked: a project and an event for each site made in a local CMS and seen on a local build at 1280 and 375, bad and used addresses refused, round trip, both builds, all 1,292 existing pages built the same as before, live-check nothing new, SEO 0 critical. How it works: `docs/cms.md`. Not tested: an uploaded photo (CMS13) |
 
-## LOCKED: CMS tasks CMS14 to CMS41 (owner's approval, 2026-12-23)
+## LOCKED: CMS tasks CMS14 to CMS44 (owner's approval, 2026-12-23 and 2026-12-25)
 
 > The owner's main session (**coordinator**) reviews and merges every branch. **Personal Claude and Antigravity work only in their
 > task's worktree (`~/Desktop/imkat-homes-tasks/`) and branch, and never commit to or push `main`.** For these tasks Antigravity
@@ -354,18 +354,21 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS24 | Lead endpoint: log and error answers | `antigravity/cms24-lead-endpoint` | `app/api/lead/route.js` (website) | **Done**, reviewed and merged 2026-12-24; file unlocked |
 | CMS27 | New office: address check | `antigravity/cms27-office-address` | `collections/Franchises.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | Wave 2, open |
-| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Wave 2, pushed; review after CMS41 |
+| CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | **Done**, reviewed and merged 2026-12-25; files unlocked |
+| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | First part merged 2026-12-25 (`npm test` in `cms/`). Second part (more tests, `cms/tests/`) after CMS15 |
 | CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, corrected; the real upload test waits for a public photo store |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `collections/*`, `globals/*` | Wave 3 |
+| CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `admin/noUnpublish.ts` | Merged 2026-12-25. A small text change is left, on the CMS21 branch |
 | CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | Wave 3 |
+| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | **Open** (Antigravity) |
 | CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | Wave 4 |
-| CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | Wave 4, after CMS21 |
+| CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | **In progress** (Personal Claude): one correction, then review |
+| CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | After CMS29 (second part) and CMS22 |
 | CMS20 | Main phone everywhere | `claude/cms20-main-phone` | `lib/text/phone.ts`, `content/wp/shell*.json` and their readers (website) | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS26 | Build result on the home screen | `antigravity/cms26-build-result` | `components/Home.tsx`, `HomeView.tsx`, a new route in `app/(payload)/api/` | **Done**, reviewed and merged 2026-12-24; files unlocked |
+| CMS42 | Site settings: older versions | `antigravity/cms42-settings-restore` | `globals/SiteSettings.ts`, `collections/restoreAsDraft.ts` (global part) | Open (Antigravity), after CMS22 is pushed |
+| CMS44 | Site settings: more checks | `antigravity/cms44-settings-checks` | `contentTypes/sites.ts`, `globals/SiteSettings.ts` | After CMS42 |
+| CMS43 | Franchise pages: older versions for SEO editors | `antigravity/cms43-seo-restore` | `collections/FranchisePages.ts` | Open (Antigravity), after CMS42 is pushed |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 

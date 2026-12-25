@@ -20,6 +20,7 @@ import {
   seoElsewhere,
   type ClientCitySource,
 } from '../contentTypes/clientCities';
+import { restoreAsDraft } from './restoreAsDraft';
 
 const has = (data: Record<string, any> | undefined, key: string) => String(data?.keys ?? '').split(' ').includes(key);
 const SHORT = new Set(['name', 'county', 'region', 'title', 'hero', 'heroAlt']);
@@ -95,7 +96,7 @@ export const ClientCityPages: CollectionConfig = {
   },
   versions: { drafts: true, maxPerDoc: 50 },
   access: siteAccess(),
-  hooks: {
+  hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
@@ -152,7 +153,7 @@ export const ClientCityPages: CollectionConfig = {
         return data;
       },
     ],
-  },
+  }),
   fields: [
     siteField(SITE_OF.byPath),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },

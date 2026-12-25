@@ -5,6 +5,7 @@ import { ConflictError, contentStore } from '../cityPages/store';
 import { dayEnd, eventFile, eventFileFromEdit, eventFromFile, eventProblem, newEventFile, newEventProblem } from '../contentTypes/events';
 import { bySite, noOwnPages, onWebsite } from '../admin/plain';
 import { addressFields, createAccess, isPublished, newEntryAddress, publishNew, searchFields } from './newEntries';
+import { restoreAsDraft } from './restoreAsDraft';
 
 export const Events: CollectionConfig = {
   slug: 'events',
@@ -21,7 +22,7 @@ export const Events: CollectionConfig = {
   },
   versions: { drafts: true },
   access: createAccess(),
-  hooks: {
+  hooks: restoreAsDraft({
     beforeValidate: [newEntryAddress('events', 'event', eventFile)],
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
@@ -66,7 +67,7 @@ export const Events: CollectionConfig = {
         return data;
       },
     ],
-  },
+  }),
   fields: [
     ...addressFields('750-sqft-open-house'),
     { name: 'title', type: 'text', required: true },

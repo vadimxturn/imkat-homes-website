@@ -7,6 +7,7 @@ import { mergePublish } from '../contentTypes/mergePublish';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../contentTypes/seoPages';
 import { textProblem } from '../contentTypes/sitePages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { restoreAsDraft } from './restoreAsDraft';
 
 function seoProblem(
   merged: { title?: string; description?: string; ogImage?: string; robots?: string },
@@ -57,7 +58,7 @@ export const SeoPages: CollectionConfig = {
   },
   versions: { drafts: true },
   access: siteAccess(editSeoOwnSites),
-  hooks: {
+  hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
@@ -101,7 +102,7 @@ export const SeoPages: CollectionConfig = {
         return doc;
       },
     ],
-  },
+  }),
   fields: [
     siteField(SITE_OF.byPath),
     { name: 'key', type: 'text', required: true, unique: true, index: true, admin: { hidden: true } },
