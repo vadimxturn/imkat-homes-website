@@ -1,7 +1,9 @@
 // The blog: every post of the main site and of Reno (docs/cms.md, "Blog"). Copied posts and the Reno guide articles come
 // from the files (npm run import:all -- posts); a new post is made here with "Create new" and its file is written on
 // Publish. What each kind of post is stored in: contentTypes/posts.ts. The screens' parts: components/PostFields.tsx.
-import { APIError, type Access, type CollectionConfig, type Field, type PayloadRequest } from 'payload';
+import { createHash, timingSafeEqual } from 'node:crypto';
+import { sql, type PostgresAdapter } from '@payloadcms/db-postgres';
+import { APIError, type Access, type CollectionConfig, type Endpoint, type Field, type Payload, type PayloadRequest } from 'payload';
 import { assertCanPublish, editOwnSites, isSuper, roleOf, siteAccess, sitesOf } from '../access/roles';
 import { SITE_OF, siteField } from '../access/sites';
 import { ConflictError, contentStore, type StoredFile } from '../cityPages/store';
@@ -75,6 +77,99 @@ async function sameInSeo(doc: Obj, req: PayloadRequest) {
     await req.payload.update({ collection: 'seo-pages', id: s.id, data: { title: doc.title, description: doc.description, _status: 'published' }, context: { importing: true, isRestoringVersion: false }, depth: 0, overrideAccess: true, req });
 }
 
+// ---- publish on a date (CMS34): a draft with `publishAt` is published by the cron job in cms/vercel.json, through the same
+// hook as the Publish button. Not Payload's own schedulePublish: that one can also unpublish (CMS15).
+
+/** Vercel sends this secret with each call of the cron job. Without it nobody can call it, so no date can be set */
+const cronSecret = () => (process.env.CRON_SECRET && process.env.CRON_SECRET.length >= 16 ? process.env.CRON_SECRET : null);
+const inCalifornia = (at: string | Date) => `${new Date(at).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', month: 'long', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' })} California time`;
+const isoTime = (v: unknown): string | null => {
+  if (!v) return null;
+  const d = new Date(v as string);
+  if (Number.isNaN(d.getTime())) throw refuse('The publish date is not a date.', 400);
+  return d.toISOString();
+};
+
+/** The rules of the date, on every save */
+function planPublish(data: Obj, originalDoc: Obj | undefined, req: PayloadRequest) {
+  const clear = () => Object.assign(data, { publishAt: null, publishBy: null, publishProblem: null });
+  if (req.context.importing) return void (data._status === 'published' && clear());
+  // an old version brings its text back, never its date
+  if (req.context.isRestoringVersion) return void clear();
+  const was = isoTime(originalDoc?.publishAt);
+  const at = data.publishAt === undefined ? was : isoTime(data.publishAt);
+  if (data._status === 'published') {
+    if (at) throw refuse(`Not published. This post is set to be published on ${inCalifornia(at)}. To keep that, press “Save draft”. To publish now, remove the date first.`, 400);
+    return void clear();
+  }
+  // the hook alone writes these two
+  data.publishBy = originalDoc?.publishBy ?? null;
+  data.publishProblem = originalDoc?.publishProblem ?? null;
+  data.publishAt = at;
+  if (!at) return void (data.publishBy = null);
+  const doc = { ...originalDoc, ...data } as Obj;
+  if (doc.hidden) throw refuse('Not saved. Only publishing can be set for a date, not “Take off the website”. Remove the date, or untick the box.', 400);
+  if (at === was) return;
+  if (!cronSecret()) throw refuse('Not saved. Publishing on a date is switched off in this CMS (CRON_SECRET is not set).', 400);
+  assertCanPublish(req, { path: doc.path });
+  if (Date.parse(at) <= Date.now()) throw refuse(`Not saved. ${inCalifornia(at)} is in the past. Choose a later time, or remove the date.`, 400);
+  Object.assign(data, { publishBy: (req.user as { id: number }).id, publishProblem: null });
+}
+
+/** Takes the date off the newest draft, in one statement: of two runs at the same moment only one gets the post. The post
+ *  says that it was started until it is published, so a run that is cut off is not tried again and can be seen. */
+async function claim(payload: Payload, id: number, at: string, now: string): Promise<boolean> {
+  const started = `Publishing was started for ${inCalifornia(at)} and did not finish. Look at the page on the website, then publish again.`;
+  const { rows } = await (payload.db as unknown as PostgresAdapter).drizzle.execute(sql`
+    UPDATE "_posts_v" SET "version_publish_at" = NULL, "version_publish_problem" = ${started}
+    WHERE "parent_id" = ${id} AND "latest" = true AND "version_publish_at" <= ${now}::timestamptz RETURNING "id"`);
+  if (!rows.length) return false;
+  await (payload.db as unknown as PostgresAdapter).drizzle.execute(sql`UPDATE "posts" SET "publish_at" = NULL, "publish_problem" = ${started} WHERE "id" = ${id}`);
+  return true;
+}
+async function sayWhy(payload: Payload, id: number, why: string) {
+  const { drizzle } = payload.db as unknown as PostgresAdapter;
+  await drizzle.execute(sql`UPDATE "_posts_v" SET "version_publish_problem" = ${why} WHERE "parent_id" = ${id} AND "latest" = true`);
+  await drizzle.execute(sql`UPDATE "posts" SET "publish_problem" = ${why} WHERE "id" = ${id}`);
+}
+
+/** Publishes every post whose time has come, each as the user who set the date */
+async function publishDue(payload: Payload) {
+  const now = new Date().toISOString();
+  const { docs } = await payload.find({ collection: 'posts', draft: true, where: { publishAt: { less_than_equal: now } }, sort: 'publishAt', limit: 10, depth: 0, overrideAccess: true });
+  const done = { published: 0, refused: 0 };
+  for (const doc of docs) {
+    const at = doc.publishAt as string;
+    if (!(await claim(payload, doc.id, at, now))) continue;
+    try {
+      const user = doc.publishBy ? await payload.findByID({ collection: 'users', id: doc.publishBy, depth: 0, disableErrors: true, overrideAccess: true }) : null;
+      if (!user) throw refuse('The user who set the date is no longer in the CMS.', 403);
+      if (doc.hidden) throw refuse('Only publishing can be set for a date, not “Take off the website”.', 400);
+      await payload.update({ collection: 'posts', id: doc.id, data: { _status: 'published' }, user: { ...user, collection: 'users' }, overrideAccess: false, depth: 0 });
+      done.published++;
+    } catch (e) {
+      const { status = 500, message } = e as { status?: number; message?: string };
+      if (status >= 500) payload.logger.error({ err: e, msg: `Post ${doc.id} was not published on its date` });
+      const why = status === 403 ? 'The user who set the date may not publish this post, or is no longer in the CMS.' : status < 500 && message ? message : 'Something went wrong in the CMS. Look at the page on the website, then publish again.';
+      await sayWhy(payload, doc.id, `Not published on ${inCalifornia(at)}. ${why.replace(/^Not published[.:,]\s*/, '')}`);
+      done.refused++;
+    }
+  }
+  return done;
+}
+
+/** GET /api/posts/publish-due, called by the cron job in cms/vercel.json */
+const publishDueEndpoint: Endpoint = {
+  path: '/publish-due',
+  method: 'get',
+  handler: async (req) => {
+    const secret = cronSecret();
+    const hash = (s: string) => createHash('sha256').update(s).digest();
+    if (!secret || !timingSafeEqual(hash(req.headers.get('authorization') ?? ''), hash(`Bearer ${secret}`))) return Response.json({ message: 'Not allowed.' }, { status: 401 });
+    return Response.json(await publishDue(req.payload), { headers: { 'cache-control': 'no-store' } });
+  },
+};
+
 const site = siteField(SITE_OF.byPath);
 const part = (name: string) => ({ Field: `/components/PostFields#${name}` });
 
@@ -96,6 +191,7 @@ export const Posts: CollectionConfig = {
   disableDuplicate: true,
   versions: { drafts: true },
   access: { ...siteAccess(), create: mayCreate, delete: mayDelete },
+  endpoints: [publishDueEndpoint],
   hooks: restoreAsDraft({
     beforeValidate: [
       // a new post: its site and address, until it is on the website
@@ -119,6 +215,10 @@ export const Posts: CollectionConfig = {
       },
     ],
     beforeChange: [
+      ({ data, originalDoc, req }) => {
+        planPublish(data, originalDoc, req);
+        return data;
+      },
       async ({ data, originalDoc, operation, req, context }) => {
         if (context.importing) return data;
         const doc = { ...originalDoc, ...data } as Obj;
@@ -226,6 +326,9 @@ export const Posts: CollectionConfig = {
     },
     { name: 'category', type: 'text', admin: { position: 'sidebar', components: part('PostCategory') } },
     { name: 'date', type: 'text', defaultValue: () => new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/Los_Angeles' }), admin: { position: 'sidebar', components: part('PostDate') } },
+    { name: 'publishAt', label: 'Publish on a date', type: 'date', index: true, admin: { position: 'sidebar', components: { Field: { path: '/components/PostFields#PostSchedule', clientProps: { on: Boolean(cronSecret()) } } } } },
+    fixed({ name: 'publishBy', type: 'number', admin: { hidden: true } }),
+    fixed({ name: 'publishProblem', type: 'textarea', admin: { hidden: true } }),
     { name: 'slug', label: 'Page address', type: 'text', index: true, admin: { position: 'sidebar', components: part('PostAddress') } },
     { name: 'hidden', label: 'Take off the website', type: 'checkbox', admin: { position: 'sidebar', condition: (d) => Boolean(d?.fileSha), description: 'Tick and publish: the page, its cards and its sitemap entry disappear, and its address leads to the blog. The post stays here: untick and publish to put it back.' } },
     fixed({ name: 'path', type: 'text', unique: true, index: true, admin: { hidden: true } }),

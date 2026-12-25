@@ -114,9 +114,11 @@ export interface Config {
   };
   fallbackLocale: null;
   globals: {
+    'blog-categories': BlogCategory;
     'site-settings': SiteSetting;
   };
   globalsSelect: {
+    'blog-categories': BlogCategoriesSelect<false> | BlogCategoriesSelect<true>;
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
   };
   locale: null;
@@ -813,7 +815,14 @@ export interface Post {
    */
   site?: ('main' | 'reno') | null;
   category?: string | null;
+  /**
+   * Only for this list, to search and filter. Never on the website. Press Enter after each tag.
+   */
+  tags?: string[] | null;
   date?: string | null;
+  publishAt?: string | null;
+  publishBy?: number | null;
+  publishProblem?: string | null;
   slug?: string | null;
   /**
    * Tick and publish: the page, its cards and its sitemap entry disappear, and its address leads to the blog. The post stays here: untick and publish to put it back.
@@ -1502,7 +1511,11 @@ export interface PostsSelect<T extends boolean = true> {
   franchise?: T;
   site?: T;
   category?: T;
+  tags?: T;
   date?: T;
+  publishAt?: T;
+  publishBy?: T;
+  publishProblem?: T;
   slug?: T;
   hidden?: T;
   path?: T;
@@ -1658,6 +1671,23 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   createdAt?: T;
 }
 /**
+ * The categories a blog post can have. Save puts a new one in the post form at once; the blog page shows it after a post with it is published. A category that a post uses cannot be removed or renamed.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "blog-categories".
+ */
+export interface BlogCategory {
+  id: number;
+  categories?:
+    | {
+        name?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * Edits content/settings/sites.json (Main & Reno phone numbers, license, trust stats). Publish writes the file.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1727,6 +1757,21 @@ export interface SiteSetting {
   _status?: ('draft' | 'published') | null;
   updatedAt?: string | null;
   createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "blog-categories_select".
+ */
+export interface BlogCategoriesSelect<T extends boolean = true> {
+  categories?:
+    | T
+    | {
+        name?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

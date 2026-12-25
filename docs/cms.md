@@ -90,6 +90,7 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
    - `CMS_URL` — optional address override for password reset links; `Users.ts` (`auth.forgotPassword.generateEmailHTML`)
      resolves `CMS_URL`, then `VERCEL_PROJECT_PRODUCTION_URL`, then `VERCEL_URL` (or `http://localhost:<port>` locally)
      without setting Payload's global `serverURL`, so upload addresses and preview logins behave as before
+   - `CRON_SECRET` — random text of 16 or more characters: publishes blog posts on their date ("Blog tools"); without it that is off
 5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import:all` once against the production `DATABASE_URL` to load the content files.
 
 ## Review notes (session CMS, 2026-12-17)
@@ -520,3 +521,26 @@ keys are the cities' oldest addresses, which are also the `path` of their record
 - **After the deploy** (migration `20261225_080121_cms45_regional_office`): `npm run import:all -- client-cities`. Until then the
   field is empty, which means "not loaded": texts can be published, a move is refused (409), and the file is not changed.
 - Checks: `npm run roundtrip:all` (every allowed move and back), `npm run check:all`, `npm test`.
+
+## Blog tools: dates (CMS34, 2026-12-25)
+
+### Publish on a date
+
+A draft with a day and time in **Publish on a date** (`publishAt`, California time) is published by itself, through the same
+hook and checks as the Publish button. Code: `src/collections/Posts.ts`, `PostSchedule` in `src/components/PostFields.tsx`.
+
+- **To switch it on**, set `CRON_SECRET` in the CMS project in Vercel (a random text of 16 or more characters) and deploy
+  again. The cron job in `cms/vercel.json` calls `GET /api/posts/publish-due` every 5 minutes with that secret; any other call
+  gets 401. Every 5 minutes needs Vercel Pro: on Hobby a deploy with this cron job fails. Without the secret the CMS works as
+  before, the form says that dates are switched off, and a date is refused (400).
+- **Set a date:** pick it and press "Save draft". Publish is refused while a date is set. The date can be changed or
+  removed until its time. The shown date of the post (field `date`) is another field and does not change.
+- **What is published** is the newest draft at that moment, in the name of the user who set the date. Their right to publish
+  is checked when they set it and again when it runs.
+- **Refused at that time** (400, 403 or 409): the website stays, the post stays a draft, its date is taken off and the form
+  shows the reason. It is not tried again; a new date or Publish does that. A run that was cut off shows on the post as well.
+- **Twice at the same moment:** one database statement takes the date off the draft, so only one run gets the post.
+- **The CMS was down at that time:** the first run after it is back publishes the post, however late. At most 10 posts a run.
+- **Publish only.** A date together with "Take off the website" is refused. Payload's own `schedulePublish` is not used: it can
+  also unpublish (CMS15), and shows a failure only in a hidden table.
+- Restoring an old version never brings its date back.

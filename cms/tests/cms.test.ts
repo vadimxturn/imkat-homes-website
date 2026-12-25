@@ -797,5 +797,126 @@ await part('Regional Office: a city moves to another office, and back (CMS45)', 
   await resetFully('client-city-pages', renoCity);
 });
 
+await part('Blog: publish on a date (CMS34)', async () => {
+  const SECRET = 'a-secret-for-the-tests-only';
+  const wasSecret = process.env.CRON_SECRET;
+  const cron = async (authorization?: string) => {
+    const res = await handleEndpoints({ config, request: new Request('http://localhost/api/posts/publish-due', { headers: authorization ? { authorization } : {} }) });
+    return { status: res.status, body: (await res.json()) as Obj };
+  };
+  const run = () => cron(`Bearer ${SECRET}`);
+  const draft = (who: User, id: unknown, data: Obj) => api(who, 'PATCH', `/posts/${id}?depth=0&draft=true`, { ...data, _status: 'draft' });
+  const soon = () => new Date(Date.now() + 1500).toISOString();
+  const later = new Date(Date.now() + 86_400_000).toISOString();
+  const due = () => new Promise((r) => setTimeout(r, 1700));
+  const now = (id: unknown) => get('posts', id, true);
+  const text = (f: string) => fs.readFileSync(path.join(root, f), 'utf8');
+  const [post] = await list(superAdmin, 'posts', `${is('kind', 'wordpress')}&${is('site', 'main')}&sort=path`);
+  const [renoPost] = await list(superAdmin, 'posts', `${is('kind', 'wordpress')}&${is('site', 'reno')}&sort=path`);
+  const file = `content/blog-posts/main/${post!.slug}.json`;
+  const put = async (was: Obj) => {
+    resetFiles();
+    await payload.update({ collection: 'posts', id: was.id, data: { ...was, _status: 'published' } as never, context: { importing: true }, overrideAccess: true });
+  };
+  try {
+    // switched off: nothing runs, no date can be set, the rest works
+    for (const off of ['', 'short']) {
+      process.env.CRON_SECRET = off;
+      check(`without a good CRON_SECRET (“${off}”) the address answers 401`, (await cron(`Bearer ${off}`)).status === 401 && (await cron()).status === 401);
+      const r = await draft(superAdmin, post!.id, { publishAt: later });
+      check('without it a date is refused', r.status === 400 && /switched off/.test(r.why), r.why);
+      check('without it a draft is still saved', (await draft(superAdmin, post!.id, { h1: `${post!.h1} draft` })).status === 200);
+      await put(post!);
+    }
+    process.env.CRON_SECRET = SECRET;
+
+    // the date itself
+    for (const [what, data, why] of [
+      ['a time in the past', { publishAt: new Date(Date.now() - 60_000).toISOString() }, /in the past/],
+      ['no date', { publishAt: 'tomorrow' }, /./],
+      ['a date with “Take off the website”', { publishAt: later, hidden: true }, /Only publishing/],
+    ] as [string, Obj, RegExp][]) await refused(`Publish on a date, ${what}`, [400], async () => { const r = await draft(superAdmin, post!.id, data); if (!why.test(r.why)) r.why = `another reason: ${r.why}`; return r; }, () => now(post!.id), put);
+    await refused('Publish with a date in the field', [400], () => publish(superAdmin, 'posts', post!.id, { publishAt: later, h1: 'Now' }), () => now(post!.id), put);
+    for (const [who, name] of [[sacramento, 'another franchise'], [seo, 'an SEO editor'], [reno, 'Reno on a post of the main site'], [null, 'nobody']] as [User, string][])
+      await refused(`Set a date as ${name}`, [401, 403, 404], () => draft(who, post!.id, { publishAt: later }), () => now(post!.id), put);
+
+    // set, change, remove
+    check('a date is saved', (await draft(superAdmin, post!.id, { publishAt: later, h1: `${post!.h1} later` })).status === 200 && (await now(post!.id)).publishAt === later);
+    const next = new Date(Date.parse(later) + 3_600_000).toISOString();
+    check('a date is changed', (await draft(superAdmin, post!.id, { publishAt: next })).status === 200 && (await now(post!.id)).publishAt === next);
+    check('a date is kept by another edit', (await draft(superAdmin, post!.id, { h1: `${post!.h1} again` })).status === 200 && (await now(post!.id)).publishAt === next);
+    await draft(superAdmin, post!.id, { publishBy: 999, publishProblem: 'x' });
+    const own = await now(post!.id);
+    check('who set it cannot be sent', own.publishBy !== 999 && !own.publishProblem, own);
+    check('“Take off the website” cannot be added to a date', (await draft(superAdmin, post!.id, { hidden: true })).status === 400);
+    check('Publish is refused while a date is set', (await publish(superAdmin, 'posts', post!.id, {})).status === 400);
+    check('a run before the time does nothing', JSON.stringify((await run()).body) === '{"published":0,"refused":0}' && !changedFiles().length);
+    check('a date is removed', (await draft(superAdmin, post!.id, { publishAt: null })).status === 200 && !(await now(post!.id)).publishAt && !(await now(post!.id)).publishBy);
+    await put(post!);
+
+    // published, once, with the date of the post as the editor left it
+    await draft(superAdmin, post!.id, { publishAt: soon(), h1: `${post!.h1} on time` });
+    await due();
+    check('a wrong secret runs nothing', (await cron('Bearer another-secret-that-is-long')).status === 401 && (await cron(SECRET)).status === 401 && (await cron()).status === 401 && !changedFiles().length);
+    const [a, b] = await Promise.all([run(), run()]);
+    check('two runs at once publish it once', a.body.published + b.body.published === 1 && a.body.refused + b.body.refused === 0, [a, b]);
+    check('a third run does nothing', (await run()).body.published === 0);
+    check('only the file of the post changes', JSON.stringify(changedFiles()) === JSON.stringify([file]), changedFiles());
+    check('its text is on the website, its own date is as it was', JSON.parse(text(file)).title === `${post!.h1} on time` && JSON.parse(text(file)).date === post!.date);
+    const published = await get('posts', post!.id);
+    check('the post is published and has no date any more', published._status === 'published' && published.h1 === `${post!.h1} on time` && !published.publishAt && !published.publishBy && !published.publishProblem, published);
+    // an old version with a date brings its text, not the date
+    const old = (await list(superAdmin, 'posts/versions', `${is('parent', String(post!.id))}&sort=-updatedAt`)).find((v) => v.version._status === 'draft')!;
+    await payload.db.updateVersion({ collection: 'posts', id: old.id, versionData: { ...old, version: { ...old.version, publishAt: later } } as never });
+    const restored = await api(superAdmin, 'POST', `/posts/versions/${old.id}?draft=true`);
+    check('“Restore as draft” does not bring a date back', restored.status === 200 && !(await now(post!.id)).publishAt, restored.why);
+    await put(post!);
+
+    // a post never published before, by the Reno admin
+    const made = await api(reno, 'POST', '/posts?depth=0&draft=true', { site: 'reno', h1: 'A post for a date', title: 'A post for a date', description: 'A post that is published on its date by the tests of the CMS, and by nobody else.', category: 'Laws & Permits', date: 'December 25, 2026', photo: renoPost!.photo, photoAlt: 'A house', body: [{ id: 'section-0', title: '', html: '<p>Hello</p>' }], publishAt: soon(), _status: 'draft' });
+    check('a new post is saved with a date', made.status === 201, made.why);
+    await due();
+    const first = await run();
+    check('a new post is published on its date', first.body.published === 1 && fs.existsSync(path.join(root, 'content/blog-posts/reno/a-post-for-a-date.json')), [first, (await now(made.body.doc.id)).publishProblem]);
+    resetFiles();
+    await payload.delete({ collection: 'posts', id: made.body.doc.id, overrideAccess: true });
+
+    // refused at its time: said on the post, not tried again
+    const says = async (what: string, was: Obj, why: RegExp) => {
+      await due();
+      const files = JSON.stringify(changedFiles());
+      const r = await run();
+      const d = await now(was.id);
+      check(`${what}: refused, and the website stays`, r.body.refused === 1 && r.body.published === 0 && JSON.stringify(changedFiles()) === files, [r, changedFiles()]);
+      check(`${what}: still a draft, with the reason`, d._status === 'draft' && !d.publishAt && /^Not published on /.test(d.publishProblem) && why.test(d.publishProblem), d.publishProblem);
+      check(`${what}: not tried again`, JSON.stringify((await run()).body) === '{"published":0,"refused":0}');
+    };
+    await draft(superAdmin, post!.id, { publishAt: soon(), description: 'Too short' });
+    await says('A bad text (400)', post!, /at least 50 characters/);
+    check('a new date takes the reason away', (await draft(superAdmin, post!.id, { publishAt: later })).status === 200 && !(await now(post!.id)).publishProblem);
+    await put(post!);
+    await draft(superAdmin, post!.id, { publishAt: soon(), h1: `${post!.h1} here` });
+    fs.writeFileSync(path.join(root, file), JSON.stringify({ ...JSON.parse(text(file)), title: 'Changed on the website' }, null, 2) + '\n');
+    await says('Changed on the website meanwhile (409)', post!, /someone changed this/);
+    await put(post!);
+    // the right to publish is looked at again
+    const { docs: [who] } = await payload.find({ collection: 'users', where: { email: { equals: 'reno@example.test' } }, overrideAccess: true });
+    const setUser = (data: Obj) => payload.update({ collection: 'users', id: who!.id, data: data as never, overrideAccess: true });
+    const rights = { role: 'franchise_admin', sites: ['reno'] };
+    for (const [what, lost] of [['The user has another role now', { role: 'seo_editor' }], ['The user has another franchise now', { sites: ['sacramento'] }]] as [string, Obj][]) {
+      check(`${what}: the date was set`, (await draft(reno, renoPost!.id, { publishAt: soon(), h1: `${renoPost!.h1} x` })).status === 200);
+      await setUser(lost);
+      await says(what, renoPost!, /may not publish this post/);
+      await setUser(rights);
+      await put(renoPost!);
+    }
+  } finally {
+    if (wasSecret === undefined) delete process.env.CRON_SECRET;
+    else process.env.CRON_SECRET = wasSecret;
+    await put(post!);
+    await put(renoPost!);
+  }
+});
+
 console.log(failed.length ? `\n${failed.length} of ${checks} checks FAILED:\n${failed.map((f) => `- ${f}`).join('\n')}` : `\nall ${checks} checks passed`);
 process.exit(failed.length ? 1 : 0);

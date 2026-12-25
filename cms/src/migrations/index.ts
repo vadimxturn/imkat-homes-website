@@ -17,6 +17,7 @@ import * as migration_20261224_101844_franchise_canonical from './20261224_10184
 import * as migration_20261224_103755_cms21_take_down from './20261224_103755_cms21_take_down';
 import * as migration_20261225_065953_cms33_old_city_screens from './20261225_065953_cms33_old_city_screens';
 import * as migration_20261225_080121_cms45_regional_office from './20261225_080121_cms45_regional_office';
+import * as migration_20261225_113505_cms34_blog_tools from './20261225_113505_cms34_blog_tools';
 
 export const migrations = [
   {
@@ -112,6 +113,11 @@ export const migrations = [
   {
     up: migration_20261225_080121_cms45_regional_office.up,
     down: migration_20261225_080121_cms45_regional_office.down,
-    name: '20261225_080121_cms45_regional_office'
+    name: '20261225_080121_cms45_regional_office',
+  },
+  {
+    up: migration_20261225_113505_cms34_blog_tools.up,
+    down: migration_20261225_113505_cms34_blog_tools.down,
+    name: '20261225_113505_cms34_blog_tools'
   },
 ];

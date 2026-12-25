@@ -2,7 +2,7 @@
 // The parts of the blog post form (collections/Posts.ts) Payload has no simple field for: the article in parts, the photo,
 // the category, the date and the page address. Built with the free UI Stacks components (components/ui/).
 import { useField, useFormFields } from '@payloadcms/ui';
-import type { JSONFieldClientProps, TextFieldClientProps } from 'payload';
+import type { DateFieldClientProps, JSONFieldClientProps, TextFieldClientProps } from 'payload';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, Plus, Trash2, Undo2 } from 'lucide-react';
 import { slugFrom } from '../contentTypes/newEntry';
@@ -147,6 +147,47 @@ export function PostDate({ path }: TextFieldClientProps & Path) {
   return (
     <div className="uis field-type">
       <Input type="date" label="Date" hint="The blog list shows the newest post first" value={toBox(value)} onValueChange={(v) => setValue(fromBox(v))} />
+    </div>
+  );
+}
+
+const CALIFORNIA = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+/** A moment as the date and time box shows it, in California: "2026-12-28T09:00" */
+const toCalifornia = (at: Date) => {
+  const p = Object.fromEntries(CALIFORNIA.formatToParts(at).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
+};
+/** The moment a date and time in California stands for; an hour that summer time skips becomes the next one */
+const fromCalifornia = (s: string): string | null => {
+  const asUtc = Date.parse(`${s}:00Z`);
+  if (Number.isNaN(asUtc)) return null;
+  const off = (t: number) => Date.parse(`${toCalifornia(new Date(t))}:00Z`) - t;
+  const first = asUtc - off(asUtc);
+  return new Date(asUtc - off(first)).toISOString();
+};
+const says = (at: string) => new Date(at).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+
+/** The day and time a draft is published without a person. The rules are in collections/Posts.ts */
+export function PostSchedule({ path, on }: DateFieldClientProps & Path & { on?: boolean }) {
+  const { value, setValue, initialValue } = useField<string | null>({ path });
+  const problem = useFormFields(([f]) => f?.publishProblem?.value) as string | undefined;
+  const at = value ? new Date(value).toISOString() : null;
+  const saved = at && initialValue && new Date(initialValue as string).toISOString() === at;
+  return (
+    <div className="uis field-type flex flex-col gap-1.5">
+      {problem && !at && <p role="alert" className="rounded-md bg-danger-soft px-3 py-2 text-[12.5px] text-danger">{problem}</p>}
+      {!on && !at ? (
+        <>
+          <p className={label}>Publish on a date</p>
+          <p className="text-[12.5px] text-fg-muted">Switched off in this CMS. Ask the super admin.</p>
+        </>
+      ) : (
+        <>
+          <Input type="datetime-local" label="Publish on a date" hint="California time. Empty: only the Publish button publishes." value={at ? toCalifornia(new Date(at)) : ''} onValueChange={(v) => setValue(v ? fromCalifornia(v) : null)} />
+          {at && <p className="text-[12.5px] text-fg-muted">{saved ? `Will be published on ${says(at)}.` : `Press “Save draft” to publish on ${says(at)}.`} It can take up to 5 minutes longer.</p>}
+          {at && <div><Button type="button" size="xs" variant="ghost" leadingIcon={<Undo2 />} onClick={() => setValue(null)}>Remove the date</Button></div>}
+        </>
+      )}
     </div>
   );
 }
