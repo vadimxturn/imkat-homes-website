@@ -20,7 +20,10 @@ export async function readLead(req: Request): Promise<LeadResult> {
   if (!/^multipart\/form-data/i.test(req.headers.get('content-type') || '')) {
     try {
       const body: unknown = await req.json();
-      if (body && typeof body === 'object' && !Array.isArray(body)) return { body: body as LeadBody };
+      // The forms send only text, so anything else does not come from the website.
+      if (body && typeof body === 'object' && !Array.isArray(body) && Object.values(body).every((value) => typeof value === 'string')) {
+        return { body: body as LeadBody };
+      }
     } catch {}
     return { error: 'Invalid JSON', status: 400 };
   }
