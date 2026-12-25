@@ -185,7 +185,8 @@ that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPage
 
 Payload's Unpublish only marked the entry as a draft in the CMS; the website's file, and so the page, stayed as it was.
 `src/admin/noUnpublish.ts` (a plugin in `payload.config.ts`) takes it off every collection and global with drafts: no button,
-and a request that would put a draft in the place of a published entry is refused (400). A script that saves an entry has to
+and a request that would put a draft in the place of a published entry is refused (400). On projects, events and posts the
+refusal names "Take off the website". A script that saves an entry has to
 send `_status: 'published'` or `draft: true`. The Unpublish button of the lists is hidden in `custom.css`: Payload has no option for it.
 
 ## Uploaded photos (2026-12-19)
@@ -357,7 +358,7 @@ website's next build. Untick and publish: it is back as it was. Nothing is delet
 
 - **While an entry is off**: its page is not built; it is gone from the lists, cards, sliders, related items, the blog
   list, the data the browser loads (`cards.json`, `ajax.json`, `blog.json`) and the sitemap. Its address redirects
-  permanently (308) to the list of its own site: `/adu-projects/`, `/events/`, `/blog/`, or the same under `/reno/`.
+  temporarily (307) to the list of its own site: `/adu-projects/`, `/events/`, `/blog/`, or the same under `/reno/`.
 - **Rows stay full**: another project or post takes the free place (related projects: the closest in size; posts: the
   newest). Events are not replaced; a list without events says "No events found."
 - **Links inside a text** to an entry that is off stay and follow the redirect.
@@ -366,7 +367,8 @@ website's next build. Untick and publish: it is back as it was. Nothing is delet
 - **The address stays taken** while the entry is off, so nothing new can be made there.
 - **Find them** with the list filter "Take off the website" equals true.
 - **An older version** brings back its own setting too: restoring one from before an entry was taken off puts it back.
-- A browser may remember a permanent redirect for a while, so check a page that was put back in a private window.
+- The redirect is temporary because browsers remember a permanent one: a page that is put back would stay unreachable for
+  people who came before.
 - **In the files**: `"hidden": true` in the entry's file, or in its entry in `content/extra/reno-posts.json`; no line
   when it is on. `lib/takenOff.mjs` reads them (page, redirects, cards in stored HTML), `lib/data/takenOff.ts` changes
   the card rows. `extract-copies.mjs --reset` and `extract-event-pages.mjs --reset` write a file anew, without the
