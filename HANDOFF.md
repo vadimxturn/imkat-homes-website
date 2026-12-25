@@ -363,11 +363,11 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json`, `collections/Users.ts` | **Done**, reviewed and merged 2026-12-25; files unlocked. No email is sent online until the owner sets `RESEND_API_KEY` and `EMAIL_FROM` in Vercel (O20 in `PENDING-TASKS.md`) |
 | CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | **Done**, reviewed and merged 2026-12-25; files unlocked |
-| CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | **Open** since 2026-12-25 (Personal Claude). Its migration deletes online tables: the owner's yes before the merge |
+| CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | **Done**, reviewed and merged 2026-12-25 with the owner's yes to its migration; files unlocked |
 | CMS20 | Main phone everywhere | `claude/cms20-main-phone` | `lib/text/phone.ts`, `content/wp/shell*.json` and their readers (website) | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS26 | Build result on the home screen | `antigravity/cms26-build-result` | `components/Home.tsx`, `HomeView.tsx`, a new route in `app/(payload)/api/` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS42 | Site settings: older versions | `antigravity/cms42-settings-restore` | `globals/SiteSettings.ts`, `collections/restoreAsDraft.ts` (global part) | **Done**, reviewed and merged 2026-12-25; files unlocked |
-| CMS44 | Site settings: more checks | `antigravity/cms44-settings-checks` | `contentTypes/sites.ts`, `globals/SiteSettings.ts` | **Open** (Antigravity). All five gaps confirmed on `main` 2026-12-25 |
+| CMS44 | Site settings: more checks | `antigravity/cms44-settings-checks` | `contentTypes/sites.ts`, `globals/SiteSettings.ts` | **Done**, reviewed and merged 2026-12-25; files unlocked |
 | CMS43 | Franchise pages: older versions for SEO editors | `antigravity/cms43-seo-restore` | `collections/FranchisePages.ts` | **Done**, reviewed and merged 2026-12-25; file unlocked |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
