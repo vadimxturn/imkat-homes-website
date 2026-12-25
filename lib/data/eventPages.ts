@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import pagesFile from '@/content/event-layout/pages.json';
 import sharedFile from '@/content/event-layout/shared.json';
+import { withoutTakenOff } from '@/lib/data/takenOff';
 import { ContentError, num, pagePath, record, text } from '@/lib/data/validate';
 import type { EventFields } from '@/lib/html/eventFields.mjs';
 import type { Photo } from '@/types/cityPageWidgets';
@@ -28,7 +29,7 @@ export function sharedOf(site: SiteId): EventShared {
   const out = Object.fromEntries(SECTIONS.map((s) => [s, { ...main[s], ...(site === 'reno' ? reno[s] : undefined) }]));
   for (const s of SECTIONS)
     for (const k of Object.keys(reno[s] ?? {})) if (!(k in main[s])) throw new ContentError(`content/event-layout/shared.json: reno.${s}.${k} is not a field of the layout`);
-  return out as unknown as EventShared;
+  return withoutTakenOff(out as unknown as EventShared, site);
 }
 
 /** The photo with its sizes and smaller copies, unless the CMS put another photo there */

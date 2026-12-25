@@ -12,6 +12,7 @@ import { articleOf, navOf, partsOf } from '@/lib/html/postFields.mjs';
 import { postPageTemplate } from '@/lib/templates/postPage';
 import { pageCopies } from '@/lib/data/pageCopies';
 import { list, pagePath, record, text } from '@/lib/data/validate';
+import { isTakenOff } from '@/lib/takenOff.mjs';
 import { nevadaText } from '@/lib/text/nevada';
 import type { PagePath, SiteId } from '@/types/content';
 import type { PostCopy } from '@/types/pageCopy';
@@ -138,8 +139,14 @@ function posts() {
       cache.set(post.path, post);
     }
     // "More articles": the newest others, as WordPress showed them
-    const newest = [...cache.values()].filter((p) => p.site === site).sort((a, b) => Date.parse(b.dateLabel) - Date.parse(a.dateLabel)).map((p) => p.path);
+    const newest = [...cache.values()].filter((p) => p.site === site && !isTakenOff(p.path)).sort((a, b) => Date.parse(b.dateLabel) - Date.parse(a.dateLabel)).map((p) => p.path);
     for (const post of added) post.related = newest.filter((p) => p !== post.path).slice(0, 3);
+    // the newest others also take the place of posts taken off the website
+    for (const post of cache.values()) {
+      if (post.site !== site || !post.related.some(isTakenOff)) continue;
+      const on = post.related.filter((p) => !isTakenOff(p));
+      post.related = [...on, ...newest.filter((p) => p !== post.path && !on.includes(p)).slice(0, post.related.length - on.length)];
+    }
   }
   withMainPhone(renoGuides as unknown[]).forEach((g, i) => {
     const post = fromGuide(g, i, frame.rootClass);

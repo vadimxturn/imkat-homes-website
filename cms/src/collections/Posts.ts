@@ -22,7 +22,7 @@ const refuse = (message: string, status = 409) => new APIError(message, status, 
 const fixed = (f: Field): Field => ({ ...f, access: { create: () => false, update: () => false } }) as Field;
 /** Only the main site and Reno have a blog of their own */
 const mayCreate: Access = ({ req }) => isSuper(req) || (roleOf(req) === 'franchise_admin' && sitesOf(req).includes('reno'));
-/** A new post that never reached the website can be deleted; a published one is taken off the website instead */
+/** A new post that never reached the website can be deleted; any other is taken off the website instead */
 const mayDelete: Access = async (args) => {
   const own = await editOwnSites(args);
   if (!own) return false;
@@ -227,7 +227,7 @@ export const Posts: CollectionConfig = {
     { name: 'category', type: 'text', admin: { position: 'sidebar', components: part('PostCategory') } },
     { name: 'date', type: 'text', defaultValue: () => new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/Los_Angeles' }), admin: { position: 'sidebar', components: part('PostDate') } },
     { name: 'slug', label: 'Page address', type: 'text', index: true, admin: { position: 'sidebar', components: part('PostAddress') } },
-    { name: 'hidden', label: 'Take off the website', type: 'checkbox', admin: { position: 'sidebar', condition: (d) => d?.kind === 'new' && Boolean(d?.fileSha), description: 'Tick and publish: the page and its card disappear. The post stays here.' } },
+    { name: 'hidden', label: 'Take off the website', type: 'checkbox', admin: { position: 'sidebar', condition: (d) => Boolean(d?.fileSha), description: 'Tick and publish: the page, its cards and its sitemap entry disappear, and its address leads to the blog. The post stays here: untick and publish to put it back.' } },
     fixed({ name: 'path', type: 'text', unique: true, index: true, admin: { hidden: true } }),
     fixed({ name: 'kind', type: 'select', options: [{ label: 'Copied from the live site', value: 'wordpress' }, { label: 'Reno guide article', value: 'guide' }, { label: 'Made in the CMS', value: 'new' }], admin: { readOnly: true, position: 'sidebar', condition: (d) => Boolean(d?.kind), components: { Field: SUPER_ONLY } } }),
     { name: 'photoAlt', type: 'text', admin: { hidden: true } },

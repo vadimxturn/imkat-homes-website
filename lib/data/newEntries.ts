@@ -11,6 +11,7 @@ import mainPages from '@/content/wp/pages.json';
 import renoPages from '@/content/wp/pages-reno.json';
 import { ContentError, pagePath, record, text } from '@/lib/data/validate';
 import { isOver } from '@/lib/events';
+import { isTakenOff } from '@/lib/takenOff.mjs';
 import type { EventFields } from '@/lib/html/eventFields.mjs';
 import type { ProjectFields } from '@/lib/html/projectFields.mjs';
 import type { PagePath, PageRecord, SiteId } from '@/types/content';
@@ -49,7 +50,7 @@ function load<T extends NewEntry>(kind: Kind, check: (e: T, where: string) => vo
     for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
       const where = `${DIR[kind]}/${site}/${f}`;
       const data = record(withMainPhone(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))), where);
-      if (!isNew(data)) continue;
+      if (!isNew(data) || data.hidden) continue; // not made in the CMS, or taken off the website
       const p = pagePath(data.path, `${where}: path`);
       if (!ADDRESS[kind].test(p) || p.startsWith('/reno/') !== (site === 'reno') || !p.endsWith(`/${f.replace(/\.json$/, '')}/`)) throw new ContentError(`${where}: "${p}" is not the address of this file`);
       if (RECORDS[site][p]) throw new ContentError(`${where}: ${p} is already a page of the site`);
@@ -107,7 +108,7 @@ function pageOf(kind: Kind, e: NewEntry, photo: string): PageRecord {
     bodyClass: base.bodyClass.replace(/\bpostid-\d+ /, ''),
   };
 }
-const hasMainProject = (p: string) => p in RECORDS.main || newProjects().has(p);
+const hasMainProject = (p: string) => (p in RECORDS.main && !isTakenOff(p)) || newProjects().has(p);
 
 /** The page records of all entries made in the CMS */
 export function buildNewPages(): Record<string, PageRecord> {
@@ -124,29 +125,33 @@ export const newPageId = (p: string): string => `${ID}${p}`;
 export const NEW_PROJECTS_AT: Record<SiteId, number> = { main: 6, reno: 0 };
 const cardPhoto = (photo: { url: string; alt: string }, title: string, className: string): Photo => ({ src: photo.url, alt: photo.alt || title, className, loading: 'lazy' });
 
+/** A project's card in a list, from its values; the small one is for phones */
+export const gridCard = (href: string, p: ProjectFields) => ({
+  href,
+  photo: cardPhoto(p.topPhotos[0]!, p.title, 'attachment-full size-full wp-post-image'),
+  hover: cardPhoto(p.topPhotos[0]!, p.title, 'hover-image wp-post-image'),
+  title: p.title,
+  location: p.location,
+  facts: [{ kind: 'project-area', text: p.area }, { kind: 'bedroom', text: `${p.bedrooms} Bedroom` }, { kind: 'bathroom', text: `${p.bathrooms} ${p.bathrooms === '1' ? 'Bathroom' : 'Bathrooms'}` }],
+  bedrooms: p.bedrooms,
+});
+export const phoneGridCard = (href: string, p: ProjectFields) => ({
+  href,
+  photo: cardPhoto(p.topPhotos[0]!, p.title, 'attachment-medium size-medium wp-post-image'),
+  title: p.title,
+  location: p.location,
+  facts: [p.area, p.bedrooms, p.bathrooms],
+  id: '',
+  bedrooms: p.bedrooms,
+});
+
 /** The list with the new projects in their place, and as many cards as before: "Load more" shows the rest */
 function projectList(d: ProjectListData, site: SiteId): ProjectListData {
   const added = newestProjects(site);
   if (!added.length) return d;
   const into = <T>(cards: T[], own: T[], at: number) => [...cards.slice(0, at), ...own, ...cards.slice(at)].slice(0, cards.length);
-  const cards = added.map((p) => ({
-    href: p.path,
-    photo: cardPhoto(p.topPhotos[0]!, p.title, 'attachment-full size-full wp-post-image'),
-    hover: cardPhoto(p.topPhotos[0]!, p.title, 'hover-image wp-post-image'),
-    title: p.title,
-    location: p.location,
-    facts: [{ kind: 'project-area', text: p.area }, { kind: 'bedroom', text: `${p.bedrooms} Bedroom` }, { kind: 'bathroom', text: `${p.bathrooms} ${p.bathrooms === '1' ? 'Bathroom' : 'Bathrooms'}` }],
-    bedrooms: p.bedrooms,
-  }));
-  const small = added.map((p) => ({
-    href: p.path,
-    photo: cardPhoto(p.topPhotos[0]!, p.title, 'attachment-medium size-medium wp-post-image'),
-    title: p.title,
-    location: p.location,
-    facts: [p.area, p.bedrooms, p.bathrooms],
-    id: '',
-    bedrooms: p.bedrooms,
-  }));
+  const cards = added.map((p) => gridCard(p.path, p));
+  const small = added.map((p) => phoneGridCard(p.path, p));
   return { ...d, cards: into(d.cards, cards, NEW_PROJECTS_AT[site]), small: into(d.small, small, 0) };
 }
 

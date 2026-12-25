@@ -185,7 +185,8 @@ that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPage
 
 Payload's Unpublish only marked the entry as a draft in the CMS; the website's file, and so the page, stayed as it was.
 `src/admin/noUnpublish.ts` (a plugin in `payload.config.ts`) takes it off every collection and global with drafts: no button,
-and a request that would put a draft in the place of a published entry is refused (400). A script that saves an entry has to
+and a request that would put a draft in the place of a published entry is refused (400). On projects, events and posts the
+refusal names "Take off the website". A script that saves an entry has to
 send `_status: 'published'` or `draft: true`. The Unpublish button of the lists is hidden in `custom.css`: Payload has no option for it.
 
 ## Uploaded photos (2026-12-19)
@@ -360,11 +361,37 @@ Choosing an uploaded photo in the page editor: tested in CMS39.
   date and leaves the lists after its day. The first Reno event replaces "No events found".
 - **Google and Reno**: a new Reno project is hidden from Google only when the main site has one with the same address
   (it is a copy then); otherwise Google may show it. Main and Reno are two entries, made one by one.
-- To take a published page down, delete its file in GitHub (and add a redirect); the entry stays in the CMS.
+- To take a published page down, tick "Take off the website" (next section).
 - Migration `20261222_070219_new_entries` runs with the deploy. It only adds columns; no import is needed.
 - Check: `npm run roundtrip:all` also writes and reads a new project and event for both sites.
 
 Not tested: a new entry with an uploaded photo (existing entries: tested in CMS39).
+
+## Take off the website: projects, events, posts (CMS21, 2026-12-24)
+
+Every project, event and post that is on the website, copied from live or made in the CMS, main site and Reno (also the 20
+Reno guides), has the box **Take off the website** in the sidebar. Tick it and publish: the entry is off after the
+website's next build. Untick and publish: it is back as it was. Nothing is deleted.
+
+- **While an entry is off**: its page is not built; it is gone from the lists, cards, sliders, related items, the blog
+  list, the data the browser loads (`cards.json`, `ajax.json`, `blog.json`) and the sitemap. Its address redirects
+  temporarily (307) to the list of its own site: `/adu-projects/`, `/events/`, `/blog/`, or the same under `/reno/`.
+- **Rows stay full**: another project or post takes the free place (related projects: the closest in size; posts: the
+  newest). Events are not replaced; a list without events says "No events found."
+- **Links inside a text** to an entry that is off stay and follow the redirect.
+- **The main and the Reno page are two entries**: take off both if both should go.
+- **Who**: whoever may publish the entry. The super admin all; a franchise admin with Reno the Reno ones; SEO editors none.
+- **The address stays taken** while the entry is off, so nothing new can be made there.
+- **Find them** with the list filter "Take off the website" equals true.
+- **An older version** brings back its own setting too: restoring one from before an entry was taken off puts it back.
+- The redirect is temporary because browsers remember a permanent one: a page that is put back would stay unreachable for
+  people who came before.
+- **In the files**: `"hidden": true` in the entry's file, or in its entry in `content/extra/reno-posts.json`; no line
+  when it is on. `lib/takenOff.mjs` reads them (page, redirects, cards in stored HTML), `lib/data/takenOff.ts` changes
+  the card rows. `extract-copies.mjs --reset` and `extract-event-pages.mjs --reset` write a file anew, without the
+  line: tick the box again after it.
+- Migration `20261224_103755_cms21_take_down` adds the box to projects and events. It only adds columns; no import is needed.
+- Check: `npm run roundtrip:all` takes every project, event and guide, and a post of each site, off and puts it back.
 
 ## Blog posts (CMS10, 2026-12-22)
 
@@ -386,8 +413,8 @@ posts and makes new ones. One form for every post: title, photo, article, catego
 - **A new post** ("Create new"): the super admin for both blogs, a franchise admin who has Reno for Reno only. The address
   comes from the title and is fixed after the first Publish. Refused: an address the website uses or redirects. The page
   has the design of the others; the post is in the blog list, its category, the newest posts, the sitemap.
-- **To remove a new post** tick "Take off the website" and publish: page and card go, the entry stays. A draft that was
-  never published can be deleted. Copied posts cannot be deleted.
+- **To remove a post** tick "Take off the website" and publish (section above). A draft that was never published can be
+  deleted; other posts cannot.
 - **Publish** compares each value with the website (see "Publishing over a newer value"): a clash is refused (409).
 - Not followed: other posts' "More articles" keep their own three posts, so a new post is not added there. The headline in
   a copied post's search data (JSON-LD) stays as copied when its Google title changes.
