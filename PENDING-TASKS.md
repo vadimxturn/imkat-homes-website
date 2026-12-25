@@ -4,7 +4,8 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (updated 2026-12-25)**
-- Done 2026-12-25: all CMS tasks given out, CMS14 to CMS44, are merged (`HANDOFF.md`). CMS17 and CMS18 wait for the owner's access.
+- Done 2026-12-25: CMS14 to CMS44, CMS46, CMS37, CMS38, the code of CMS30 and part 1 of CMS31 are merged (`HANDOFF.md`). All that is left is given to
+  Personal Claude (owner, 2026-12-25). CMS17 and CMS18 wait for the owner's access.
 - Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
 - Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
@@ -33,9 +34,10 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 | # | Task | Who | Notes |
 |---|------|-----|-------|
 | CMS45 | "Regional Office" dropdown on City pages, see `HANDOFF.md` | Personal Claude | Open |
-| CMS46 | Site settings: the Unpublish rule also for older drafts, see `HANDOFF.md` | Antigravity | In review |
-| CMS30, CMS31, CMS37, CMS38 | Approved by the owner 2026-12-25, see `HANDOFF.md` | One Claude session each, on the owner's PC | Open |
-| CMS34, then CMS28 | Approved by the owner 2026-12-25, see `HANDOFF.md` | Not given out yet | Wait for CMS45 |
+| CMS34, then CMS28, then CMS31 part 2 | Approved by the owner 2026-12-25, see `HANDOFF.md` | Personal Claude | One after the other, after CMS45 |
+| CMS30, daily run | The code is merged and switched off | Personal Claude | Waits for O24 |
+| CMS17, CMS18, CMS22 | Checks on the online CMS | Personal Claude | Wait for the owner's access; CMS22 for O20 |
+| CMS35, CMS36 | Leads in the CMS; page builder | Personal Claude | Wait for O22 and O23 |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
@@ -63,10 +65,11 @@ Decided, nothing to do:
 | # | Question | Notes |
 |---|----------|-------|
 | O20 | Reset emails: set `RESEND_API_KEY` and `EMAIL_FROM` (a sender verified in Resend) in the CMS project in Vercel, then deploy | CMS22 is merged; it is finished only after one real reset email arrives. Both values are set on the owner's computer (checked 2026-12-25); Vercel was not checked |
-| O21 | "More pages where an office still lacks cities" (`HANDOFF.md`, Regional city pages): is this still wanted, for which offices and which cities? | Not started and given to nobody until answered |
+| O21 | "More pages where an office still lacks cities" (`HANDOFF.md`, Regional city pages): is this still wanted, for which offices and which cities? | Given to Personal Claude: first only a comparison with the live site, no new page before the owner's answer |
 | O22 | CMS35, leads in the CMS: which service receives the leads today, who may see them in the CMS, and how long are they kept? | Not started until answered |
 | O23 | CMS36, page builder: it breaks rule 0 (`CLAUDE.md`, fixed design). Does the client agree, and for which pages? A smaller choice: new pages made only from the sections the site already has | Not started until answered |
-| O24 | CMS30: who receives the error emails, and where are the database copies kept (a private place, it holds user accounts)? | The code is built without the answer; it is switched on after it |
+| O24 | CMS30: who receives the error emails, and where are the database copies kept (a private place, it holds user accounts)? | The code is merged; it is switched on after the answer. The choices and prices are in `docs/cms-backup.md` |
+| O25 | In Vercel, website project > Firewall: a rate limit rule for the forms: path starts with `/api/lead`, method POST, 10 requests in 600 seconds per IP address, answer 429 | Goes with CMS37 |
 | | | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
 
 ## 6. Website forms
