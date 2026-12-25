@@ -9,7 +9,6 @@ import { s3Storage } from '@payloadcms/storage-s3';
 import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob';
 import sharp from 'sharp';
 import { Users } from './collections/Users';
-import { CityPages } from './collections/CityPages';
 import { ClientCityPages } from './collections/ClientCityPages';
 import { Media } from './collections/Media';
 import { Posts } from './collections/Posts';
@@ -21,7 +20,6 @@ import { FranchisePages } from './collections/FranchisePages';
 import { SitePages } from './collections/SitePages';
 import { FaqSets, GoogleReviews, LandingPages, ModelPages, PackagePages } from './collections/ValuePages';
 import { SiteSettings } from './globals/SiteSettings';
-import { CityLayouts } from './globals/CityLayouts';
 import { noUnpublish } from './admin/noUnpublish';
 import { isLocalDb } from './localDb';
 
@@ -125,8 +123,8 @@ export default buildConfig({
   i18n: { translations: { en: { version: { preview: 'View on website' } } } },
   // in menu order: Pages, Projects and events, Blog, SEO, Photos, Settings
   // no "API" tab on the edit screens: it shows raw data editors do not need
-  collections: [SitePages, ClientCityPages, LandingPages, ModelPages, PackagePages, FaqSets, GoogleReviews, FranchisePages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
-  globals: [SiteSettings, CityLayouts],
+  collections: [SitePages, ClientCityPages, LandingPages, ModelPages, PackagePages, FaqSets, GoogleReviews, FranchisePages, Projects, Events, Posts, SeoPages, Media, Franchises, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
+  globals: [SiteSettings],
   plugins: [...plugins, directUploads, noUnpublish],
   ...(email ? { email } : {}),
   editor: lexicalEditor(),

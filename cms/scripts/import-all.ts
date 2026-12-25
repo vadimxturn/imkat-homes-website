@@ -1,5 +1,5 @@
-// Loads SiteSettings, Posts, Projects, Events, CityLayouts, SeoPages, the client's city pages, the models, packages, ad pages, questions and reviews from content/ into Postgres. An entry with
-// an unpublished draft is left alone and listed, unless `force`. City pages have their own script (scripts/import.ts).
+// Loads SiteSettings, Posts, Projects, Events, SeoPages, the client's city pages, the models, packages, ad pages, questions and reviews from content/ into Postgres. An entry with
+// an unpublished draft is left alone and listed, unless `force`.
 // Run: npm run import:all [-- events seo-pages] [-- force]   (payload run drops --flags, so it is a plain word)
 import { getPayload } from 'payload';
 import config from '@payload-config';
@@ -9,8 +9,6 @@ import { BLOG_DIR, blogPath, isoDay, POST_SITES, POSTS_FILE, postFromFile, postF
 import { EVENTS_DIR, EVENT_SITES, eventFromFile } from '../src/contentTypes/events';
 import { PROJECTS_DIR, PROJECT_SITES, projectFromFile } from '../src/contentTypes/projects';
 import { VALUE_TYPES } from '../src/contentTypes/valueTypes';
-import { LAYOUTS, layoutKey, layoutToEdit, type LayoutFile } from '../src/cityPages/convert';
-import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry } from '../src/contentTypes/seoPages';
 import { franchiseIds, readFranchiseFile } from '../src/collections/Franchises';
 import { OWN_PAGES, pageFromFile, settingsFromFile } from '../src/contentTypes/franchises';
@@ -22,7 +20,7 @@ const payload = await getPayload({ config });
 const store = contentStore();
 const ctx = { importing: true };
 const force = process.argv.includes('force');
-const PARTS = ['site-settings', 'posts', 'projects', 'events', 'city-layouts', 'seo-pages', 'client-cities', 'franchises', 'site-pages', ...VALUE_TYPES.map((t) => t.slug)];
+const PARTS = ['site-settings', 'posts', 'projects', 'events', 'seo-pages', 'client-cities', 'franchises', 'site-pages', ...VALUE_TYPES.map((t) => t.slug)];
 const asked = process.argv.slice(2).filter((a) => a !== 'force');
 const unknown = asked.filter((a) => !PARTS.includes(a));
 if (unknown.length) {
@@ -41,7 +39,7 @@ async function save(collection: Entries, field: 'slug' | 'key' | 'path', data: R
   else if (doc._status === 'draft' && !force) kept.push(`${collection} ${data[field]}`);
   else await payload.update({ collection, id: doc.id, data: data as any, context: ctx });
 }
-async function saveGlobal(slug: 'site-settings' | 'city-layouts', data: Record<string, any>) {
+async function saveGlobal(slug: 'site-settings', data: Record<string, any>) {
   const doc = await payload.findGlobal({ slug, depth: 0, draft: true });
   // a global that was never saved has no date
   if (doc.updatedAt && doc._status === 'draft' && !force) kept.push(slug);
@@ -109,22 +107,6 @@ if (want('events')) {
     }
   }
   payload.logger.info(`read ${evTotal} events`);
-}
-
-// 6. CityLayouts global
-if (want('city-layouts')) {
-  const shas: Record<string, string> = {};
-  const sources: Record<string, string> = {};
-  const layoutFields: Record<string, any> = {};
-  for (const id of LAYOUTS) {
-    const f = await store.read(layoutFile(id));
-    if (!f) continue;
-    shas[id] = f.sha;
-    sources[id] = f.text;
-    layoutFields[layoutKey(id)] = layoutToEdit(id, JSON.parse(f.text) as LayoutFile);
-  }
-  await saveGlobal('city-layouts', { shas, sources, ...layoutFields, _status: 'published' });
-  payload.logger.info(`read ${LAYOUTS.length} city layouts`);
 }
 
 // 7. SeoPages (content/wp/pages*.json)

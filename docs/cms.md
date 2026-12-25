@@ -10,34 +10,24 @@ and its Next.js version are not touched. The old `cms` branch (MongoDB, renderin
 - `cms/` app: Payload 3.97, Next 16.5.3, React 19.2.9, `@payloadcms/db-postgres`. Admin at `/admin`, `/` redirects there.
 - Users with roles (`src/access/roles.ts`): admin (users too), editor (edit and publish), author (drafts only; a publish
   by an author is refused with 403). The first user created becomes admin.
-- **City pages** collection (`src/collections/CityPages.ts`, db name `city`): the 249 pages of `content/city-pages/pages/`.
-  Fields are generated from the live layouts (`src/cityPages/fields.ts` from `src/cityPages/schema.json`, which
-  `scripts/sync-schema.mjs` copies from `content/city-pages/layouts/`): one tab per section, one field per widget.
-  Texts, headings, buttons, photos (src/alt), icon lists, counters, icon boxes and the FAQ accordion have real fields;
-  the rest (project cards, calculator, city directory, models) are JSON fields.
-- `src/cityPages/convert.ts`: file to fields and back. Unchanged widgets are written exactly as they were; changed widgets
-  keep what the CMS does not show (icons, srcset, Elementor ids) and the key order; a widget that came from the layout
-  defaults becomes the page's own only when edited; the FAQ's Google data (`schema`) is rewritten from the questions.
-- Publish (`beforeChange` hook): writes the page file through `src/cityPages/store.ts`. Without `GITHUB_TOKEN` it writes
-  to the local repo (not committed); with it, one commit per publish through the GitHub contents API. Each file carries
-  its git blob id: a publish on a file changed since import is refused (409) and says to re-import.
-- Checks run and passing: `npm run roundtrip` (no database: all 249 files written back byte for byte, also with
-  database-style sorted keys and nulls; edits change only the edited widget), `npx payload run scripts/check-db.ts`
-  (after import: all 249 read back from Postgres write their files unchanged), and in the browser: edit the Alameda h1 and
-  Publish changed exactly that one line of `content/city-pages/pages/cities-alameda-adu-builder.json` (reverted after).
+- Publish (`beforeChange` hook of each collection): writes the entry's file through `src/cityPages/store.ts`. Without
+  `GITHUB_TOKEN` it writes to the local repo (not committed); with it, one commit per publish through the GitHub contents
+  API. Each file carries its git blob id, so a publish does not overwrite a newer file.
+- The first screens, "City pages (live copy, not shown)" and "City layouts", edited `content/city-pages/`. Nothing of theirs
+  reached the website, so they are gone since CMS33 (2026-12-25), with their scripts and tables (migration
+  `20261225_065953_cms33_old_city_screens`). The website still reads `content/city-pages/`; the CMS does not.
 - `src/migrations/20261217_101033_initial.ts`: first migration, created from the schema above (not yet run on a server).
 
 ## City pages (client design), added 2026-12-21
 
 Since December 19 the site shows the client's design on all 258 city pages (V4a in `HANDOFF.md`), drawn from
 `content/cities/cities.json` (91 main), `content/extra/cities.json` (141 office-site cities) and
-`content/extra/reno-cities.json` (26 Reno). The **City pages** collection (menu name since CMS8; the old live copy is "City pages (live copy, not shown)")
+`content/extra/reno-cities.json` (26 Reno). The **City pages** collection
 (`src/collections/ClientCityPages.ts`, `src/contentTypes/clientCities.ts`) edits those entries: texts, headings, the hero
 photo (address or upload), the ADU options, stats row, hero check marks and nearby cities. A field shows only when the
 city's file has it. Publish writes the city's entry back into its file; every other entry and key stays byte for byte,
 a value changed on the site since import is kept or the publish is refused, authors only save drafts. Search title and
-description of main-site cities stay in **SEO Pages** (`content/wp/pages.json`). The old **City pages** collection is
-relabelled "live copy, not shown": its files no longer reach the site.
+description of main-site cities stay in **SEO Pages** (`content/wp/pages.json`).
 
 - Load: `npm run import:all -- client-cities` (after the deploy has run migration `20261221_060445_client_city_pages`).
 - Checks: `npm run roundtrip:all` (258 cities written back unchanged, an edit changes one line) and
@@ -51,17 +41,17 @@ relabelled "live copy, not shown": its files no longer reach the site.
 cd cms && npm install
 cp .env.example .env      # set DATABASE_URL (any local Postgres) and PAYLOAD_SECRET
 npm run dev               # http://localhost:3100/admin, create the first user
-npm run import            # loads the 249 city pages (again later: refreshes pages whose file changed)
-npm run roundtrip         # the file round trip check
+npm run import:all        # loads the content files (again later: refreshes the entries)
+npm run roundtrip:all     # the file round trip check
 ```
 
 ## Next steps, in order
 
-1. ~~`npm run build` in `cms/`~~ — **Done:** `npm run typecheck`, `npm run roundtrip` (`249/249`), `npm run build` (`next build --webpack`), `npm run migrate`, `npm run import` (`249` pages), `npx payload run scripts/check-db.ts` (`0 would change`), and end-to-end Publish (`cities-alameda-adu-builder.json` single-line diff) all pass locally.
+1. ~~`npm run build` in `cms/`~~ — **Done:** typecheck, build (`next build --webpack`), migrations, import and Publish pass locally.
 2. **Deploy (owner action required — see Deployment section below):** set up the second Vercel project (`Root Directory: cms`), Postgres database, and env vars.
-3. ~~Media: an upload collection (S3 or Vercel Blob)~~ — **Done:** `Media` collection (`src/collections/Media.ts`) with optional Vercel Blob (`BLOB_READ_WRITE_TOKEN`) and S3 (`S3_BUCKET`) storage in `payload.config.ts` (falls back to local `cms/media/` in dev), wired into city-page photo fields (`media` upload picker + `src` URL).
+3. ~~Media: an upload collection (S3 or Vercel Blob)~~ — **Done:** `Media` collection (`src/collections/Media.ts`) with optional Vercel Blob (`BLOB_READ_WRITE_TOKEN`) and S3 (`S3_BUCKET`) storage in `payload.config.ts` (falls back to local `cms/media/` in dev).
 4. ~~Next content types~~ — **Done:** added `Projects` (`content/cms/import-projects-{main,reno}.json`, `110`), `Events` (`content/cms/import-events-{main,reno}.json`, `49`), `Models` (`content/extra/model-styles.json`, `3`), `Posts` (`content/extra/reno-posts.json` + `.html`, `20`), and `SiteSettings` global (`content/settings/sites.json`). Verified with `npm run roundtrip:all` (byte-for-byte unchanged), `npm run import:all`, `npx payload run scripts/check-all.ts`, and `20261217_110634_add_content_types` migration.
-5. ~~Editing a layout's shared defaults (one change for all pages of a layout) as a Payload global.~~ — **Done:** `CityLayouts` global (`src/globals/CityLayouts.ts`, `layoutToEdit`/`editToLayout` in `src/cityPages/convert.ts`), verified byte-for-byte in `roundtrip:all` & `check-all.ts`, migration `20261218_055741_add_city_layouts.ts`. (`Projects` & `Events` labeled `Legacy (Not Live)` and restricted to `admin` per review notes below.)
+5. ~~Editing a layout's shared defaults as a Payload global.~~ — Built as City layouts, removed in CMS33 (2026-12-25): the website did not show it.
 6. ~~SEO role (titles, descriptions) once the SEO data has a file per page.~~ — **Done:** added `seo` role (`src/access/roles.ts`) and `SeoPages` collection (`src/collections/SeoPages.ts`, `src/contentTypes/seoPages.ts` for all `587` pages in `content/wp/pages*.json`, plus `Posts` SEO fields), verified in `roundtrip:all` & `check-all.ts`, migration `20261218_072249_add_seo_pages.ts`.
 
 ## Deployment (Vercel + Postgres)
@@ -100,7 +90,7 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
    - `CMS_URL` — optional address override for password reset links; `Users.ts` (`auth.forgotPassword.generateEmailHTML`)
      resolves `CMS_URL`, then `VERCEL_PROJECT_PRODUCTION_URL`, then `VERCEL_URL` (or `http://localhost:<port>` locally)
      without setting Payload's global `serverURL`, so upload addresses and preview logins behave as before
-5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import && npm run import:all` once against the production `DATABASE_URL` to load the 249 city pages, layouts, site settings, posts, and models.
+5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import:all` once against the production `DATABASE_URL` to load the content files.
 
 ## Review notes (session CMS, 2026-12-17)
 
@@ -123,10 +113,9 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
 ## Importing into the online database (2026-12-18)
 
 - `npm run import:all` did nothing before 2026-12-18: the script never called its own import (nor did `check-all.ts`).
-  Anything but the city pages has therefore to be imported again, also online.
-- From this computer: set `DATABASE_URL` in `cms/.env` to the online address (Session pooler), run `npm run import:all`
-  and `npm run import`, check with `npx payload run scripts/check-all.ts` and `scripts/check-db.ts` (both: 0 would
-  change), and set the local address back. The log names the database host it writes to.
+  Everything has therefore to be imported again, also online.
+- From this computer: set `DATABASE_URL` in `cms/.env` to the online address (Session pooler), run `npm run import:all`,
+  check with `npm run check:all` (0 would change), and set the local address back. The log names the database host it writes to.
 - An entry with an unpublished draft is left alone and listed; `npm run import:all -- force` replaces it too.
 - Scripts change the tables only of a database on this computer. An online one gets its tables from the migrations only
   (`push` in `src/payload.config.ts`); without that, the next `payload migrate` on Vercel would stop with a question.
@@ -151,7 +140,7 @@ Set the local address back after an import.
 - A new event is made with **Create new** (CMS11, below). Only to copy one from live again: `tools/recapture.py`, then
   `node scripts/extract-event-pages.mjs` (with `--check`, and `--reset <path>` where the live text is the one to keep)
   and `npm run import:all -- events`.
-- `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, city-layouts, seo-pages,
+- `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, seo-pages,
   client-cities, franchises, site-pages, landing-pages, model-pages, package-pages, faq-sets, google-reviews).
 - **The client's event pages.** 50 of the 51 events are in his own design (`content/client-design.json`). Since 2026-12-22
   (Z1) they are components too, drawn from the same files: `components/templates/ClientEventTemplate.tsx`,
@@ -184,8 +173,7 @@ compares every value with what was loaded into the CMS and with the site (`src/c
 editor did not touch keeps the site's newer text; a value changed on both sides is refused, and the message shows the
 site's text. To go on, put that text in the field and publish, then make the change.
 
-`/cities/` has the owner's own design and is not drawn from the CMS (`OWNER_DESIGN` in `lib/content.js`): the CMS says so on
-that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPages.ts`; keep the two lists the same).
+`/cities/` has the owner's own design and is not drawn from the CMS (`OWNER_DESIGN` in `lib/content.js`).
 
 ## No Unpublish (CMS15, 2026-12-24)
 
@@ -237,15 +225,13 @@ folder (`lib/franchises.mjs`), so **a new file is a new office site** at `/<id>/
 ## Rules that still apply
 
 - Rule 0 of `CLAUDE.md`: the site is a copy of the live site. The CMS edits text and photos; it adds no sections.
-- When `src/cityPages/schema.json` changes (`node scripts/sync-schema.mjs` after a layout change), create a migration:
-  `npx payload migrate:create <name>`. `npm run build` stops when the schema is out of date.
-- If someone re-runs `scripts/extract-city-pages.py`, run `npm run import` so the CMS loads the new files.
+- When the fields of a collection or global change, create a migration: `npx payload migrate:create <name>`.
 
 ## Roles and sites (CMS4, 2026-12-21)
 
 Plan: `docs/cms-franchise-plan.md`. Code: `src/access/roles.ts`, `src/access/sites.ts`.
 
-- **Super admin**: everything, users, the main site, Site settings and City layouts.
+- **Super admin**: everything, users, the main site and Site settings.
 - **Franchise admin**: reads, edits and publishes only the entries of the franchises ticked on their user. Uploads photos.
 - **SEO editor**: reads the entries of their franchises, edits and publishes only SEO Pages there.
 - Every entry has a read-only **Site** (`franchise` column): from its address (`/reno/…` is Reno, `/bay-area/…` Bay
@@ -296,8 +282,8 @@ collection, the `admin` block of `payload.config.ts`, styles in `src/app/(payloa
   still decides what a user may see at all: the picker only narrows.
 - **Home screen** (`admin.components.views.dashboard`): big buttons (Pages, City pages, Projects, Events, SEO, Photos,
   Franchises, Users), each shown only when the user has entries there, and "Recently changed" for the picked site.
-- **Menu**: groups Pages, Projects and events, Blog, SEO, Photos, Settings. Users, Site settings, City layouts
-  and the old City pages copy: super admin only (`admin.hidden`). Projects, Events, Blog, City pages and SEO hold only
+- **Menu**: groups Pages, Projects and events, Blog, SEO, Photos, Settings. Users and Site settings:
+  super admin only (`admin.hidden`). Projects, Events, Blog, City pages and SEO hold only
   main-site and Reno entries, so office-franchise users do not get them.
 - **Technical fields** (file, path, layout, key, slug, page address, kind) are drawn only for the super admin
   (`SuperOnlyField`). Not `admin.condition`: that makes Payload type the required fields as optional. The values stay
