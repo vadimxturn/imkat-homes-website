@@ -543,6 +543,63 @@ await part('Unpublish is refused, a draft is still saved (CMS15)', async () => {
     const draft = await api(superAdmin, 'POST', `/globals/${slug}?draft=true&depth=0`, { _status: 'draft' });
     check(`${slug}: a draft is still saved`, draft.status === 200 && (await now())._status === 'published' && !changedFiles().length, draft.why);
     await putBack();
+
+    // CMS46: plain restore of a draft version is refused, while "Restore as draft" and plain restore of a published version work
+    const versions = async () => (await api(superAdmin, 'GET', `/globals/${slug}/versions?sort=-updatedAt&limit=5&depth=0`)).body.docs as Obj[];
+    const pubVersion = (await versions()).find((v) => v.version?._status === 'published');
+    if (!pubVersion) throw new Error(`${slug}: no published version`);
+    const draftText = `${was.main.projectsText} draft`;
+    const savedDraft = await api(superAdmin, 'POST', `/globals/${slug}?draft=true&depth=0`, { main: { ...was.main, projectsText: draftText }, _status: 'draft' });
+    const draftVersion = (await versions())[0];
+    check(`${slug}: a draft version with edits is saved`, savedDraft.status === 200 && draftVersion?.version?._status === 'draft' && draftVersion.version.main?.projectsText === draftText, savedDraft.why);
+
+    let restoreWhy = '';
+    await refused(`${slug}: plain restore of a draft`, [400], async () => {
+      const r = await api(superAdmin, 'POST', `/globals/${slug}/versions/${draftVersion!.id}?depth=0`);
+      restoreWhy = r.why;
+      return r;
+    }, now, putBack);
+    names(slug, restoreWhy);
+    const newestAfter = (await versions())[0];
+    check(`${slug}: newest version stays the same draft`, newestAfter?.id === draftVersion!.id && newestAfter?.version?._status === 'draft' && newestAfter?.version?.main?.projectsText === draftText, newestAfter?.id);
+
+    for (const [whoName, who] of [['nobody', null], ['Sacramento admin', sacramento], ['SEO editor', seo]] as const) {
+      let why = '';
+      await refused(`${slug}: ${whoName} plain-restores a draft`, [403], async () => {
+        const r = await api(who, 'POST', `/globals/${slug}/versions/${draftVersion!.id}?depth=0`);
+        why = r.why;
+        return r;
+      }, now, putBack);
+      check(`${slug}: ${whoName} gets no Unpublish message`, !why.includes('Unpublish'), why);
+    }
+    let unpubWhy = '';
+    await refused(`${slug}: Sacramento admin unpublishes`, [403], async () => {
+      const r = await api(sacramento, 'POST', `/globals/${slug}?depth=0`, { _status: 'draft' });
+      unpubWhy = r.why;
+      return r;
+    }, now, putBack);
+    check(`${slug}: Sacramento admin gets no Unpublish message`, !unpubWhy.includes('Unpublish'), unpubWhy);
+
+    const filesBeforeDraftRestore = allFiles();
+    const radDraft = await api(superAdmin, 'POST', `/globals/${slug}/versions/${draftVersion!.id}?draft=true&depth=0`);
+    check(`${slug}: "Restore as draft" of a draft answers 200`, radDraft.status === 200, radDraft.why);
+    check(`${slug}: "Restore as draft" of a draft changes no file`, !filesSince(filesBeforeDraftRestore).length, filesSince(filesBeforeDraftRestore));
+    check(`${slug}: "Restore as draft" of a draft leaves the published entry`, same(await now(), was) && (await now())._status === 'published');
+
+    const pub = await api(superAdmin, 'POST', `/globals/${slug}?depth=0`, { main: { ...was.main, projectsText: `${was.main.projectsText} published` }, _status: 'published' });
+    check(`${slug}: publishing an edit answers 200`, pub.status === 200 && String(changedFiles()) === 'content/settings/sites.json', pub.why);
+    const edited = await now();
+    const editedFiles = allFiles();
+    const radPub = await api(superAdmin, 'POST', `/globals/${slug}/versions/${pubVersion.id}?draft=true&depth=0`);
+    check(`${slug}: "Restore as draft" of a published version answers 200`, radPub.status === 200, radPub.why);
+    check(`${slug}: "Restore as draft" of a published version changes no file`, !filesSince(editedFiles).length, filesSince(editedFiles));
+    check(`${slug}: "Restore as draft" of a published version leaves the published entry`, same(await now(), edited) && (await now())._status === 'published');
+    const plainPub = await api(superAdmin, 'POST', `/globals/${slug}/versions/${pubVersion.id}?depth=0`);
+    check(`${slug}: plain restore of a published version answers 200`, plainPub.status === 200, plainPub.why);
+    check(`${slug}: plain restore of a published version restores sites.json`, !changedFiles().length, changedFiles());
+    check(`${slug}: plain restore of a published version restores the entry`, same(await now(), was) && (await now())._status === 'published');
+    resetFiles();
+    await putBack();
   }
 });
 
