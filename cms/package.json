@@ -14,7 +14,8 @@
     "roundtrip": "tsx scripts/roundtrip.ts",
     "roundtrip:all": "tsx scripts/roundtrip-all.ts",
     "migrate": "node scripts/check-db-url.mjs && payload migrate",
-    "check:all": "payload run scripts/check-all.ts"
+    "check:all": "payload run scripts/check-all.ts",
+    "test": "node tests/run.mjs"
   },
   "engines": {
     "node": "22.x"
