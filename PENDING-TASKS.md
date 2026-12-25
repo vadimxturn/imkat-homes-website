@@ -33,6 +33,7 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 | # | Task | Who | Notes |
 |---|------|-----|-------|
 | CMS45 | "Regional Office" dropdown on City pages, see `HANDOFF.md` | Personal Claude | Open |
+| CMS46 | Site settings: the Unpublish rule also for older drafts, see `HANDOFF.md` | Antigravity | Open |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
@@ -60,6 +61,7 @@ Decided, nothing to do:
 | # | Question | Notes |
 |---|----------|-------|
 | O20 | Reset emails: set `RESEND_API_KEY` and `EMAIL_FROM` (a sender verified in Resend) in the CMS project in Vercel, then deploy | CMS22 is merged. Until then the reset screen says success but no email is sent. After it, one real test |
+| O21 | "More pages where an office still lacks cities" (`HANDOFF.md`, Regional city pages): is this still wanted, for which offices and which cities? | Not started and given to nobody until answered |
 | | | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
 
 ## 6. Launch
