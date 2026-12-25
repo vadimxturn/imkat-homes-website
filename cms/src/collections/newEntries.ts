@@ -87,6 +87,10 @@ export const addressFields = (example: string): Field[] => [
     admin: { position: 'sidebar', description: `The last part of the page’s address, such as ${example}. Empty: made from the title. Fixed once published.`, components: { Field: NEW } },
   },
   { name: 'wpPath', label: 'Page', type: 'text', admin: { readOnly: true, position: 'sidebar', condition: (data) => Boolean(data?.wpPath), components: { Field: '/components/SuperOnlyField#SuperOnlyField' } } },
+  {
+    name: 'hidden', label: 'Take off the website', type: 'checkbox',
+    admin: { position: 'sidebar', condition: isPublished, description: 'Tick and publish: the page, its cards and its sitemap entry disappear, and its address leads to the list. Everything stays here: untick and publish to put it back.' },
+  },
   { name: 'fileSha', type: 'text', admin: { hidden: true } },
   // when it was first published; empty for the pages that came from the old site
   { name: 'created', type: 'text', admin: { hidden: true } },

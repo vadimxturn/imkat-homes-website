@@ -1,7 +1,7 @@
 // Event pages: content/event-pages/<main|reno>/<slug>.json, one file per event (scripts/extract-event-pages.mjs writes
 // them from the copies of the live pages, lib/data/eventEdits.ts puts them into the site).
 import { listItemFromEdit } from './cmsLists';
-import { isPhotoUrl, paragraphs, pathOf, searchFromFile, searchProblem, searchToFile, shorten, tagsProblem, textsProblem } from './newEntry';
+import { isPhotoUrl, paragraphs, pathOf, searchFromFile, searchProblem, searchToFile, setOff, shorten, tagsProblem, textsProblem } from './newEntry';
 import { plain } from './sitePages';
 
 export const EVENTS_DIR = 'content/event-pages';
@@ -20,6 +20,7 @@ export function eventFromFile(site: 'main' | 'reno', file: string, source: strin
     title: e.title as string,
     heroImageUrl: e.photo?.url ?? '', heroImageAlt: e.photo?.alt ?? '',
     ...searchFromFile(e),
+    hidden: Boolean(e.hidden),
   };
 }
 
@@ -31,6 +32,7 @@ export function eventFileFromEdit(source: string, edit: Obj): { text: string; ch
     if (next.introHtml !== orig.introHtml) next.introHtml = paragraphs(String(next.introHtml ?? ''));
     next.search = searchOf(next, edit); // the others have theirs under SEO Pages
   }
+  setOff(next, edit.hidden);
   if (JSON.stringify(next) === JSON.stringify(orig)) return { text: source, changed: false };
   return { text: JSON.stringify(next, null, 2) + '\n', changed: true };
 }

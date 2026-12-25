@@ -328,7 +328,8 @@ await part('An entry stays the entry of its page', async () => {
 
 await part('Refused values: Site settings (CMS16)', async () => {
   const settings = async () => (await api(superAdmin, 'GET', '/globals/site-settings?depth=0')).body;
-  const { main, reno: nevada } = await settings();
+  const start = await settings();
+  const { main, reno: nevada } = start;
   const send = (data: Obj) => api(superAdmin, 'POST', '/globals/site-settings?depth=0', { ...data, _status: 'published' });
   for (const [what, data] of [
     ['a Nevada licence', { reno: { ...nevada, licenseState: 'Nevada' } }],
@@ -343,6 +344,7 @@ await part('Refused values: Site settings (CMS16)', async () => {
   const good = await send({ main: { ...main, projectsText: `${main.projectsText} today` } });
   check('Site settings with a good value: published', good.status === 200 && String(changedFiles()) === 'content/settings/sites.json', good.why);
   resetFiles();
+  await payload.updateGlobal({ slug: 'site-settings', data: { ...start, _status: 'published' } as never, context: { importing: true } });
 });
 
 await part('Refused values: SEO and City pages (CMS19)', async () => {
@@ -405,6 +407,148 @@ await part('Refused values: a new office (CMS27)', async () => {
   check('A new office with a free address: made, with one new file', good.status === 201 && String(changedFiles()) === 'content/franchises/testville.json', `${good.why} ${changedFiles()}`);
   check('A new office with a free address: its pages are there', (await list(superAdmin, 'franchise-pages', is('franchise', 'testville'))).length > 1);
   resetFiles();
+});
+
+/** An entry back as it was, also when a failed check left a draft over it */
+async function resetFully(slug: string, was: Obj) {
+  if (!same(await get(slug, was.id), was) || (await get(slug, was.id, true))._status !== 'published') await payload.update({ collection: slug as never, id: was.id, data: { ...was, _status: 'published' } as never, context: { importing: true }, overrideAccess: true });
+}
+const allFiles = () => new Map([...read().keys()].map((f) => [f, fs.readFileSync(path.join(root, f))]));
+/** The files that are not as in `then` */
+const filesSince = (then: Map<string, Buffer>) => [...allFiles()].filter(([f, now]) => !then.get(f)?.equals(now)).map(([f]) => f);
+const settingsNow = async (draft = false) => (await api(superAdmin, 'GET', `/globals/site-settings?depth=0${draft ? '&draft=true' : ''}`)).body;
+const seoOf = async (post: Obj) => (await list(superAdmin, 'seo-pages', is('path', post.path)))[0]!;
+const copiedPost = async (site: string) => (await list(superAdmin, 'posts', `${is('kind', 'wordpress')}&${is('site', site)}&sort=path`))[0]!;
+
+await part('Restore as draft: only a draft is saved, on all 13 screens (CMS41)', async () => {
+  const post = await copiedPost('main');
+  // a post and its search texts are two linked entries: there the change is one that the other entry has too
+  const linked: Record<string, { doc?: Obj; edit?: (d: Obj) => Obj; others: string }> = {
+    posts: { doc: post, edit: (d) => ({ h1: `${d.h1} today`, title: `${d.title} today` }), others: 'seo-pages' },
+    'seo-pages': { doc: await seoOf(post), others: 'posts' },
+    franchises: { others: 'franchise-pages' },
+    'franchise-pages': { others: 'franchises' },
+  };
+  for (const { slug, edit: change } of SCREENS) {
+    const { doc = entries.get(slug)!, edit = change, others } = linked[slug] ?? {};
+    const around = async () => [...(await list(superAdmin, slug)).filter((d) => d.id !== doc.id).map((d) => [`${slug} ${d.id}`, d] as const), ...(others ? (await list(superAdmin, others)).map((d) => [`${others} ${d.id}`, d] as const) : [])];
+    const before = await get(slug, doc.id);
+    const start = await around();
+    const version = await lastPublished(slug, doc.id);
+    const pub = await publish(superAdmin, slug, doc.id, edit(before));
+    check(`${slug}: a change is published first`, pub.status === 200 && changedFiles().length > 0, pub.why);
+    const files = allFiles();
+    const edited = await get(slug, doc.id);
+    const neighbours = new Map(await around());
+
+    const r = await api(superAdmin, 'POST', `/${slug}/versions/${version!.id}?draft=true&depth=0`);
+    check(`${slug}: "Restore as draft" answers 200`, r.status === 200, r.why);
+    check(`${slug}: "Restore as draft" changes no file`, !filesSince(files).length, filesSince(files));
+    const now = await get(slug, doc.id);
+    check(`${slug}: "Restore as draft" leaves the published entry`, now._status === 'published' && same(now, edited), places(plain(edited), plain(now)));
+    const moved = (await around()).filter(([k, d]) => !same(d, neighbours.get(k)!)).map(([k]) => k);
+    check(`${slug}: "Restore as draft" leaves the other entries`, !moved.length, moved);
+    const draft = await get(slug, doc.id, true);
+    // the outline of a website page says what is on the website now, so the draft keeps it
+    const values = ({ _status, outline, ...d }: Obj) => d;
+    check(`${slug}: the newest version is a draft`, draft._status === 'draft', draft._status);
+    check(`${slug}: the draft has the old values`, same(values(draft), values(before)), places(plain(values(before)), plain(values(draft))));
+
+    const again = await publish(superAdmin, slug, doc.id, {});
+    check(`${slug}: that draft can be published`, again.status === 200, again.why);
+    check(`${slug}: publishing it brings the old file back`, !changedFiles().length, changedFiles());
+    const end = await get(slug, doc.id);
+    check(`${slug}: publishing it brings the old entry back`, same(end, before), places(plain(before), plain(end)));
+    resetFiles();
+    await resetFully(slug, before);
+    const after = new Map(await around());
+    for (const [k, was] of start) if (!same(after.get(k)!, was)) await resetFully(k.slice(0, k.indexOf(' ')), was);
+  }
+});
+
+await part('Restore as draft: Site settings (CMS41)', async () => {
+  const before = await settingsNow();
+  const [version] = (await api(superAdmin, 'GET', `/globals/site-settings/versions?${is('version._status', 'published')}&sort=-updatedAt&limit=1&depth=0`)).body.docs as Obj[];
+  const pub = await api(superAdmin, 'POST', '/globals/site-settings?depth=0', { main: { ...before.main, projectsText: `${before.main.projectsText} today` }, _status: 'published' });
+  check('Site settings: a change is published first', pub.status === 200 && changedFiles().length === 1, pub.why);
+  const files = allFiles();
+  const edited = await settingsNow();
+  const r = await api(superAdmin, 'POST', `/globals/site-settings/versions/${version!.id}?draft=true&depth=0`);
+  check('Site settings: "Restore as draft" answers 200', r.status === 200, r.why);
+  check('Site settings: "Restore as draft" changes no file', !filesSince(files).length, filesSince(files));
+  const now = await settingsNow();
+  check('Site settings: "Restore as draft" leaves the published values', now._status === 'published' && same(now, edited), places(plain(edited), plain(now)));
+  const draft = await settingsNow(true);
+  check('Site settings: the newest version is a draft with the old values', draft._status === 'draft' && same({ main: draft.main, reno: draft.reno }, { main: before.main, reno: before.reno }), draft._status);
+  const again = await api(superAdmin, 'POST', '/globals/site-settings?depth=0', { main: draft.main, reno: draft.reno, _status: 'published' });
+  check('Site settings: that draft can be published', again.status === 200, again.why);
+  check('Site settings: publishing it brings the old file back', !changedFiles().length, changedFiles());
+  resetFiles();
+  await payload.updateGlobal({ slug: 'site-settings', data: { ...before, _status: 'published' } as never, context: { importing: true } });
+});
+
+await part('Restore: a copied post and its search texts, main and Reno (CMS40)', async () => {
+  for (const site of ['main', 'reno']) {
+    const post = await copiedPost(site);
+    const search = await seoOf(post);
+    check(`${post.path}: has an entry in Google results`, search);
+    const texts = { title: `${post.title} today`, description: `${post.description} Call us today.` };
+    for (const [slug, doc, data] of [['posts', post, { ...texts, h1: `${post.h1} today` }], ['seo-pages', search, texts]] as const) {
+      const what = `${post.path}, from ${slug}`;
+      const version = await lastPublished(slug, doc.id);
+      const pub = await publish(superAdmin, slug, doc.id, data);
+      check(`${what}: published`, pub.status === 200 && changedFiles().length > 0, pub.why);
+      const [p, s] = [await get('posts', post.id), await get('seo-pages', search.id)];
+      check(`${what}: both entries have the new search texts`, [p, s].every((d) => d.title === texts.title && d.description === texts.description), [p.title, s.title]);
+      const back = await api(superAdmin, 'POST', `/${slug}/versions/${version!.id}?depth=0`);
+      check(`${what}: restore answers 200`, back.status === 200, back.why);
+      check(`${what}: after restore the files are as before`, !changedFiles().length, changedFiles());
+      const [p2, s2] = [await get('posts', post.id), await get('seo-pages', search.id)];
+      check(`${what}: after restore the post is as before`, same(p2, post), places(plain(post), plain(p2)));
+      check(`${what}: after restore the entry in Google results is as before`, same(s2, search), places(plain(search), plain(s2)));
+      resetFiles();
+      await resetFully('posts', post);
+      await resetFully('seo-pages', search);
+    }
+  }
+});
+
+await part('Unpublish is refused, a draft is still saved (CMS15)', async () => {
+  for (const { slug, edit } of SCREENS) {
+    const was = entries.get(slug)!;
+    const now = () => get(slug, was.id);
+    const putBack = () => resetFully(slug, was);
+    await refused(`${slug}: Unpublish`, [400], () => api(superAdmin, 'PATCH', `/${slug}/${was.id}?depth=0`, { _status: 'draft' }), now, putBack);
+    await refused(`${slug}: Unpublish in bulk`, [400], () => api(superAdmin, 'PATCH', `/${slug}?${is('id', String(was.id))}&depth=0`, { _status: 'draft' }), now, putBack);
+    check(`${slug}: still published`, (await now())._status === 'published');
+    const draft = await api(superAdmin, 'PATCH', `/${slug}/${was.id}?draft=true&depth=0`, { ...edit(was), _status: 'draft' });
+    check(`${slug}: a draft is still saved`, draft.status === 200 && (await get(slug, was.id, true))._status === 'draft', draft.why);
+    // the newest version is a draft now: a save without a status would put it in the published one's place
+    await refused(`${slug}: a save without a status over a draft`, [400], () => api(superAdmin, 'PATCH', `/${slug}/${was.id}?depth=0`, edit(was)), now, putBack);
+    await resetFully(slug, was);
+  }
+  for (const slug of ['site-settings', 'city-layouts'] as const) {
+    const now = async () => (await api(superAdmin, 'GET', `/globals/${slug}?depth=0`)).body;
+    const was = await now();
+    const putBack = () => payload.updateGlobal({ slug, data: { ...was, _status: 'published' } as never, context: { importing: true } });
+    check(`${slug}: is published`, was._status === 'published', was._status);
+    await refused(`${slug}: Unpublish`, [400], () => api(superAdmin, 'POST', `/globals/${slug}?depth=0`, { _status: 'draft' }), now, putBack);
+    const draft = await api(superAdmin, 'POST', `/globals/${slug}?draft=true&depth=0`, { _status: 'draft' });
+    check(`${slug}: a draft is still saved`, draft.status === 200 && (await now())._status === 'published' && !changedFiles().length, draft.why);
+    await putBack();
+  }
+});
+
+await part('Roles: an SEO editor saves no draft outside the search texts', async () => {
+  const NO = [401, 403, 404];
+  let tried = 0;
+  for (const { slug, edit } of SCREENS.filter((s) => !['seo-pages', 'franchise-pages', 'franchises'].includes(s.slug))) {
+    const own = slug === 'site-pages' ? await pageOf('sacramento') : (await list(superAdmin, slug, is('franchise', 'sacramento')))[0];
+    if (!own) continue; // only the main site or Reno has these
+    tried++;
+    await refused(`SEO editor saves a draft of a Sacramento entry of ${slug}`, NO, () => api(seo, 'PATCH', `/${slug}/${own.id}?draft=true&depth=0`, { ...edit(own), _status: 'draft' }), () => get(slug, own.id, true), () => resetFully(slug, own));
+  }
+  check('there is a Sacramento entry to try', tried > 0);
 });
 
 console.log(failed.length ? `\n${failed.length} of ${checks} checks FAILED:\n${failed.map((f) => `- ${f}`).join('\n')}` : `\nall ${checks} checks passed`);

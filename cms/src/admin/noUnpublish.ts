@@ -4,7 +4,10 @@
 import { APIError, type CollectionBeforeOperationHook, type GlobalConfig, type Plugin, type Where } from 'payload';
 
 type Save = { id?: number | string; where?: Where; draft?: boolean; data?: { _status?: string | null }; overrideAccess?: boolean };
-const refuse = () => new APIError('Unpublish is switched off: it would not take the page off the website. To keep changes for later, use “Save draft”.', 400, null, true);
+/** The screens with the box “Take off the website” */
+const TAKE_OFF = ['projects', 'events', 'posts'];
+const refuse = (slug: string) =>
+  new APIError(`Unpublish is switched off: it would not take the page off the website. ${TAKE_OFF.includes(slug) ? 'To do that, tick “Take off the website” and publish. ' : ''}To keep changes for later, use “Save draft”.`, 400, null, true);
 
 /** A save that is no draft and does not publish either puts a draft in the place of the published entry */
 const unpublishes = ({ draft, data }: Save) => !draft && data?._status !== 'published';
@@ -27,7 +30,7 @@ const collectionHook: CollectionBeforeOperationHook = async ({ args, collection,
   if (!docs.length) return args;
   // without a status the save keeps the one of the newest version
   const newest: Where = { and: [{ id: { in: docs.map((d) => d.id) } }, { _status: { equals: 'draft' } }] };
-  if (status !== undefined || (await req.payload.find({ ...as, where: newest, draft: true, limit: 1 })).docs.length) throw refuse();
+  if (status !== undefined || (await req.payload.find({ ...as, where: newest, draft: true, limit: 1 })).docs.length) throw refuse(collection.slug);
   return args;
 };
 
@@ -35,7 +38,7 @@ const globalHook: NonNullable<NonNullable<GlobalConfig['hooks']>['beforeOperatio
   const save = args as Save;
   if (operation !== 'update' || !unpublishes(save)) return args;
   const status = async (draft: boolean) => (await req.payload.findGlobal({ slug: global.slug as 'site-settings', draft, depth: 0, overrideAccess: save.overrideAccess ?? false, req }))._status;
-  if ((await status(false)) === 'published' && (save.data?._status !== undefined || (await status(true)) === 'draft')) throw refuse();
+  if ((await status(false)) === 'published' && (save.data?._status !== undefined || (await status(true)) === 'draft')) throw refuse(global.slug);
   return args;
 };
 

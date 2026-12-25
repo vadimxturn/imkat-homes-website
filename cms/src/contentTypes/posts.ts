@@ -4,6 +4,7 @@
 //              are in content/wp/pages*.json, as for every copied page (SEO Pages edits the same record)
 //   new        a post made in the CMS: the same file without "file", with its own search texts
 //   guide      the 20 Reno guide articles: content/extra/reno-posts.json + content/extra/reno-posts/<id>.html
+import { setOff } from './newEntry';
 import { SEO_FILES, seoPagesJsonFromEdit } from './seoPages';
 import { equal, valueProblem } from './sitePages';
 
@@ -75,11 +76,8 @@ export function postFileText(source: string | null, path: string, v: PostValues,
   const photo = was && was.photo.url === v.photo ? { ...was.photo, alt: v.photoAlt } : { url: v.photo, alt: v.photoAlt, ...(size.photoWidth && size.photoHeight ? { width: size.photoWidth, height: size.photoHeight } : {}) };
   const parts = was && equal(was.parts, v.body) ? was.parts : v.body;
   const next: Obj = { ...(was ?? { path }), title: v.h1, category: v.category, date: v.date, photo, parts };
-  if (!next.file) {
-    Object.assign(next, { searchTitle: v.title, description: v.description, approved: v.approved });
-    if (v.hidden) next.hidden = true;
-    else delete next.hidden;
-  }
+  if (!next.file) Object.assign(next, { searchTitle: v.title, description: v.description, approved: v.approved });
+  setOff(next, v.hidden);
   if (was && equal(was, next)) return { text: source!, changed: false };
   return { text: JSON.stringify(next, null, 2) + '\n', changed: true };
 }
@@ -122,7 +120,7 @@ export function postFromGuide(entry: Obj, html: string) {
     h1: (entry.h1 || entry.title) as string, category: (entry.category ?? '') as string, date: (entry.date ?? '') as string,
     photo: (entry.photo ?? '') as string, photoAlt: (entry.photoAlt ?? '') as string, photoWidth: null, photoHeight: null,
     body: guideParts(html, entry.sections ?? []),
-    title: (entry.title ?? '') as string, description: (entry.description ?? '') as string, approved: Boolean(entry.approved), hidden: false,
+    title: (entry.title ?? '') as string, description: (entry.description ?? '') as string, approved: Boolean(entry.approved), hidden: Boolean(entry.hidden),
   };
 }
 
@@ -133,6 +131,7 @@ export function guideFilesFromEdit(json: string, html: string, id: string, v: Po
     const was = postFromGuide(e, html);
     const out: Obj = { ...e, category: v.category, title: v.title, description: v.description, date: v.date, photo: v.photo, photoAlt: v.photoAlt, approved: v.approved };
     if (e.h1 || v.h1 !== e.title) out.h1 = v.h1;
+    setOff(out, v.hidden);
     if (v.date !== e.date) out.isoDate = isoDay(v.date);
     if (!equal(was.body, v.body)) {
       nextHtml = guideHtml(html, was.body, v.body);
@@ -183,7 +182,6 @@ export function postProblem(kind: PostKind, path: string, was: PostValues | null
       if (p) return `${name} ${p}.`;
     }
   }
-  if (v.hidden && kind !== 'new') return 'Only a post made in the CMS can be taken off the website here.';
   return null;
 }
 

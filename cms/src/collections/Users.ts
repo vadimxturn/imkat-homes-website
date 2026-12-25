@@ -6,10 +6,28 @@ const onlySuper = ({ req }: { req: Parameters<typeof isSuper>[0] }) => isSuper(r
 const supers = async (req: Parameters<typeof isSuper>[0]) =>
   (await req.payload.count({ collection: 'users', where: { role: { equals: 'super_admin' } }, req, overrideAccess: true })).totalDocs;
 
+const resetOrigin = (reqUrl?: string) => {
+  if (process.env.CMS_URL) return process.env.CMS_URL.replace(/\/$/, '');
+  if (process.env.VERCEL_PROJECT_PRODUCTION_URL) return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
+  let port = '';
+  try {
+    if (reqUrl) port = new URL(reqUrl).port;
+  } catch {}
+  return `http://localhost:${port || process.env.PORT || 3100}`;
+};
+
 export const Users: CollectionConfig = {
   slug: 'users',
   admin: { useAsTitle: 'email', group: 'Settings', defaultColumns: ['email', 'name', 'role', 'sites'], hidden: notSuper },
-  auth: true,
+  auth: {
+    forgotPassword: {
+      generateEmailHTML: ({ req, token } = {}) => {
+        const url = `${resetOrigin(req?.url)}/admin/reset/${token}`;
+        return `${req!.t('authentication:youAreReceivingResetPassword' as never)}\n    <a href="${url}">${url}</a>\n    ${req!.t('authentication:youDidNotRequestPassword' as never)}`;
+      },
+    },
+  },
   access: {
     // only a super admin adds users; the very first user (the first visit to /admin) is the one exception
     create: async ({ req }) => isSuper(req) || (!req.user && (await req.payload.count({ collection: 'users', req, overrideAccess: true })).totalDocs === 0),

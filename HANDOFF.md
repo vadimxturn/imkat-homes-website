@@ -355,20 +355,20 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS27 | New office: address check | `antigravity/cms27-office-address` | `collections/Franchises.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | **Done**, reviewed and merged 2026-12-25; files unlocked |
-| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | First part merged 2026-12-25 (`npm test` in `cms/`). Second part (more tests, `cms/tests/`) after CMS15 |
-| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, corrected; the real upload test waits for a public photo store |
+| CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | Second part merged 2026-12-25 (823 checks). Left: tests for "Take off the website" |
+| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | **Done**, tested with the real store and merged 2026-12-25; files unlocked |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `admin/noUnpublish.ts` | Merged 2026-12-25. A small text change is left, on the CMS21 branch |
+| CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `admin/noUnpublish.ts` | **Done**, merged 2026-12-25; files unlocked |
 | CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | **Open** (Antigravity) |
+| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json`, `collections/Users.ts` | Reviewed 2026-12-25; one correction (Antigravity) |
 | CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | **In progress** (Personal Claude): one correction, then review |
+| CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | **Done**, reviewed and merged 2026-12-25; files unlocked |
 | CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | After CMS29 (second part) and CMS22 |
 | CMS20 | Main phone everywhere | `claude/cms20-main-phone` | `lib/text/phone.ts`, `content/wp/shell*.json` and their readers (website) | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS26 | Build result on the home screen | `antigravity/cms26-build-result` | `components/Home.tsx`, `HomeView.tsx`, a new route in `app/(payload)/api/` | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS42 | Site settings: older versions | `antigravity/cms42-settings-restore` | `globals/SiteSettings.ts`, `collections/restoreAsDraft.ts` (global part) | Open (Antigravity), after CMS22 is pushed |
-| CMS44 | Site settings: more checks | `antigravity/cms44-settings-checks` | `contentTypes/sites.ts`, `globals/SiteSettings.ts` | After CMS42 |
-| CMS43 | Franchise pages: older versions for SEO editors | `antigravity/cms43-seo-restore` | `collections/FranchisePages.ts` | Open (Antigravity), after CMS42 is pushed |
+| CMS42 | Site settings: older versions | `antigravity/cms42-settings-restore` | `globals/SiteSettings.ts`, `collections/restoreAsDraft.ts` (global part) | **Done**, reviewed and merged 2026-12-25; files unlocked |
+| CMS44 | Site settings: more checks | `antigravity/cms44-settings-checks` | `contentTypes/sites.ts`, `globals/SiteSettings.ts` | **Open** (Antigravity) |
+| CMS43 | Franchise pages: older versions for SEO editors | `antigravity/cms43-seo-restore` | `collections/FranchisePages.ts` | **Done**, reviewed and merged 2026-12-25; file unlocked |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)
 

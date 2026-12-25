@@ -96,8 +96,10 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
      uploads are lost on Vercel
    - `RESEND_API_KEY` — Resend API key for password reset emails
    - `EMAIL_FROM` — verified Resend sender address (e.g. `name@domain` or `IMKAT CMS <name@domain>`); without both
-     `RESEND_API_KEY` and `EMAIL_FROM`, the CMS still starts and logs that emails are off. Reset links use the online CMS
-     address (`VERCEL_PROJECT_PRODUCTION_URL` / `VERCEL_URL` on Vercel, or `CMS_URL` if overridden), never `localhost`
+     `RESEND_API_KEY` and `EMAIL_FROM`, the CMS still starts and logs that emails are off
+   - `CMS_URL` — optional address override for password reset links; `Users.ts` (`auth.forgotPassword.generateEmailHTML`)
+     resolves `CMS_URL`, then `VERCEL_PROJECT_PRODUCTION_URL`, then `VERCEL_URL` (or `http://localhost:<port>` locally)
+     without setting Payload's global `serverURL`, so upload addresses and preview logins behave as before
 5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import && npm run import:all` once against the production `DATABASE_URL` to load the 249 city pages, layouts, site settings, posts, and models.
 
 ## Review notes (session CMS, 2026-12-17)
@@ -189,15 +191,33 @@ that page and refuses to publish it (`NOT_FROM_CMS` in `src/collections/CityPage
 
 Payload's Unpublish only marked the entry as a draft in the CMS; the website's file, and so the page, stayed as it was.
 `src/admin/noUnpublish.ts` (a plugin in `payload.config.ts`) takes it off every collection and global with drafts: no button,
-and a request that would put a draft in the place of a published entry is refused (400). A script that saves an entry has to
+and a request that would put a draft in the place of a published entry is refused (400). On projects, events and posts the
+refusal names "Take off the website". A script that saves an entry has to
 send `_status: 'published'` or `draft: true`. The Unpublish button of the lists is hidden in `custom.css`: Payload has no option for it.
 
 ## Uploaded photos (2026-12-19)
 
 - With Vercel Blob or S3 a photo's address is now its public one. Before, the CMS wrote `/api/media/…` into the page, an
   address the website does not have. A photo without a public address (no storage set up) is refused on Publish.
-- The storage needs two columns in `media` that the migrations did not have; they are in `…_project_pages` and exist
-  with and without a storage.
+- The storage needs columns in `media` (`_objectKey`, etc.) from `…_project_pages` and later migrations; they exist
+  with and without a storage (`alwaysInsertFields: true`).
+- **From the browser straight to Vercel Blob (`clientUploads: true`):** Vercel refuses requests over 4.5 MB, so a photo does
+  not pass through the CMS server. Only super and franchise admins get a place for a file; an SEO editor or someone who is
+  not logged in gets 403. The store must be **public** (a private one refuses every upload).
+- **Every photo has its own address:** `<random folder>/<name>-<random part>.jpg`. The random part in the name comes from
+  `directUploads` in `payload.config.ts`. Do not remove it: without it, for a name that is already in Photos, the plugin
+  (3.97.0) saves an address without a file, and a third photo with that name replaces the second. `addRandomSuffix` does
+  the same for the files that do go through the CMS server (SVG, a photo cropped later).
+- **Only images:** another file is refused before the upload. The message then is the plugin's own: "Failed to initialize
+  Vercel Blob client upload". A file that only pretends to be an image is refused after the upload; it gets no entry in
+  Photos, but stays in the store until someone deletes it in Vercel.
+- **Deleting a photo, or giving its entry another file:** only a super admin deletes. The old file is removed from the store,
+  but published pages keep its address and show a broken photo (people who saw it before may still see it from their
+  browser). Put another photo on those pages and publish them first.
+
+Tested with the real store on 2026-12-25 (CMS39): JPG, PNG, WebP and a photo of 4.9 MB in the browser, the same name three
+times, replace, crop, SVG, delete; published in a project, an event, a post, website pages and a city page, and seen on the
+built website.
 
 ## Franchises on the website (CMS5, 2026-12-21)
 
@@ -324,7 +344,7 @@ in the home screen and the page editor. Colours are in `src/app/(payload)/ui.css
 look from `custom.css`. Tailwind's reset works only inside `.uis`, so Payload's screens are not affected. This is the
 CMS only; the website's design is not touched.
 
-Not tested: choosing an uploaded photo in the page editor (the test database had none).
+Choosing an uploaded photo in the page editor: tested in CMS39.
 
 ## New projects and events (CMS11, 2026-12-22)
 
@@ -347,11 +367,37 @@ Not tested: choosing an uploaded photo in the page editor (the test database had
   date and leaves the lists after its day. The first Reno event replaces "No events found".
 - **Google and Reno**: a new Reno project is hidden from Google only when the main site has one with the same address
   (it is a copy then); otherwise Google may show it. Main and Reno are two entries, made one by one.
-- To take a published page down, delete its file in GitHub (and add a redirect); the entry stays in the CMS.
+- To take a published page down, tick "Take off the website" (next section).
 - Migration `20261222_070219_new_entries` runs with the deploy. It only adds columns; no import is needed.
 - Check: `npm run roundtrip:all` also writes and reads a new project and event for both sites.
 
-Not tested: a new entry with an uploaded photo (uploads need the Blob store, CMS13; photo addresses work).
+Not tested: a new entry with an uploaded photo (existing entries: tested in CMS39).
+
+## Take off the website: projects, events, posts (CMS21, 2026-12-24)
+
+Every project, event and post that is on the website, copied from live or made in the CMS, main site and Reno (also the 20
+Reno guides), has the box **Take off the website** in the sidebar. Tick it and publish: the entry is off after the
+website's next build. Untick and publish: it is back as it was. Nothing is deleted.
+
+- **While an entry is off**: its page is not built; it is gone from the lists, cards, sliders, related items, the blog
+  list, the data the browser loads (`cards.json`, `ajax.json`, `blog.json`) and the sitemap. Its address redirects
+  temporarily (307) to the list of its own site: `/adu-projects/`, `/events/`, `/blog/`, or the same under `/reno/`.
+- **Rows stay full**: another project or post takes the free place (related projects: the closest in size; posts: the
+  newest). Events are not replaced; a list without events says "No events found."
+- **Links inside a text** to an entry that is off stay and follow the redirect.
+- **The main and the Reno page are two entries**: take off both if both should go.
+- **Who**: whoever may publish the entry. The super admin all; a franchise admin with Reno the Reno ones; SEO editors none.
+- **The address stays taken** while the entry is off, so nothing new can be made there.
+- **Find them** with the list filter "Take off the website" equals true.
+- **An older version** brings back its own setting too: restoring one from before an entry was taken off puts it back.
+- The redirect is temporary because browsers remember a permanent one: a page that is put back would stay unreachable for
+  people who came before.
+- **In the files**: `"hidden": true` in the entry's file, or in its entry in `content/extra/reno-posts.json`; no line
+  when it is on. `lib/takenOff.mjs` reads them (page, redirects, cards in stored HTML), `lib/data/takenOff.ts` changes
+  the card rows. `extract-copies.mjs --reset` and `extract-event-pages.mjs --reset` write a file anew, without the
+  line: tick the box again after it.
+- Migration `20261224_103755_cms21_take_down` adds the box to projects and events. It only adds columns; no import is needed.
+- Check: `npm run roundtrip:all` takes every project, event and guide, and a post of each site, off and puts it back.
 
 ## Blog posts (CMS10, 2026-12-22)
 
@@ -373,8 +419,8 @@ posts and makes new ones. One form for every post: title, photo, article, catego
 - **A new post** ("Create new"): the super admin for both blogs, a franchise admin who has Reno for Reno only. The address
   comes from the title and is fixed after the first Publish. Refused: an address the website uses or redirects. The page
   has the design of the others; the post is in the blog list, its category, the newest posts, the sitemap.
-- **To remove a new post** tick "Take off the website" and publish: page and card go, the entry stays. A draft that was
-  never published can be deleted. Copied posts cannot be deleted.
+- **To remove a post** tick "Take off the website" and publish (section above). A draft that was never published can be
+  deleted; other posts cannot.
 - **Publish** compares each value with the website (see "Publishing over a newer value"): a clash is refused (409).
 - Not followed: other posts' "More articles" keep their own three posts, so a new post is not added there. The headline in
   a copied post's search data (JSON-LD) stays as copied when its Google title changes.
@@ -383,7 +429,7 @@ posts and makes new ones. One form for every post: title, photo, article, catego
   `--reset <path>` takes the live text. `tools/blog_categories.py` keeps a category changed in the CMS.
 - Check: `npm run roundtrip:all` writes every post back unchanged, and a new post for both blogs.
 
-Not tested: a post with an uploaded photo (CMS13; photo addresses work).
+A post with the address of an uploaded photo: tested in CMS39. Not tested: choosing it on the post's screen.
 
 ## Models, packages, city ad pages, shared questions, reviews (CMS12, 2026-12-22)
 

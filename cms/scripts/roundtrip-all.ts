@@ -21,6 +21,15 @@ import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clien
 const ROOT = path.resolve(process.cwd(), '..');
 const read = (f: string) => fs.readFile(path.join(ROOT, f), 'utf8');
 
+/** "Take off the website" adds one line to the file ("hidden": true), and putting the entry back gives the same file as before */
+function offAndOn(raw: string, write: (raw: string, hidden: boolean) => string, hidden: (raw: string) => unknown) {
+  const off = write(raw, true);
+  assert.equal(off.split('\n').length, raw.split('\n').length + 1);
+  assert.equal(hidden(off), true);
+  assert.equal(write(off, true), off);
+  assert.equal(write(off, false), raw);
+}
+
 // 1. SiteSettings
 const sitesRaw = await read(SITES_FILE);
 const sitesForm = sitesFromJson(sitesRaw);
@@ -59,7 +68,9 @@ console.log('sites.json: written back unchanged');
     }
     // the search texts of one post change only that record
     const one = names[0]!.replace(/\.json$/, '');
-    const p = postFromFile(site, one, await read(`${BLOG_DIR}/${site}/${names[0]}`), seo[blogPath(site, one)]);
+    const oneRaw = await read(`${BLOG_DIR}/${site}/${names[0]}`);
+    const p = postFromFile(site, one, oneRaw, seo[blogPath(site, one)]);
+    offAndOn(oneRaw, (raw, hidden) => postFileText(raw, blogPath(site, one), { ...postValues(p), hidden }, p).text, (raw) => postFromFile(site, one, raw, seo[blogPath(site, one)]).hidden);
     assert.equal(lines(seoRaw, postSeoText(seoRaw, blogPath(site, one), { ...postValues(p), title: 'Edited' }).text), 1);
   }
   console.log(`${total} blog posts: written back unchanged`);
@@ -71,6 +82,7 @@ console.log('sites.json: written back unchanged');
     const v = postValues(db(postFromGuide(e, html)));
     const same = guideFilesFromEdit(json, html, e.id, v);
     assert.ok(same.json === json && same.html === html && !same.changed, `${e.path}: not written back unchanged`);
+    offAndOn(json, (raw, hidden) => guideFilesFromEdit(raw, html, e.id, { ...v, hidden }).json, (raw) => postFromGuide(JSON.parse(raw).find((x: any) => x.id === e.id), html).hidden);
     const again = (w: PostValues) => { const f = guideFilesFromEdit(json, html, e.id, w); return { ...f, v: postValues(postFromGuide(JSON.parse(f.json).find((x: any) => x.id === e.id), f.html)) }; };
     const edited = again({ ...v, body: v.body.map((x, i) => (i === 1 ? { ...x, html: '<p>Edited</p>' } : x)) });
     assert.equal(edited.json, json);
@@ -95,7 +107,7 @@ console.log('sites.json: written back unchanged');
     [{ h1: '' }], [{ h1: '<b>x</b>' }], [{ category: 'Other' }], [{ date: '2026-12-22' }], [{ date: 'February 31, 2026' }], [{ photo: '' }], [{ photo: '/api/media/a.png' }], [{ description: 'Short' }], [{ body: [] }],
     [body({ title: '' })], [body({ html: '' })], [body({ html: '<p onclick="x">a</p>' })], [body({ html: '<iframe src="x"></iframe>' })], [body({ id: 'section-0' })], [body({ html: '<p>We are licensed in Nevada.</p>' }), '/reno/a/'],
   ] as [Partial<PostValues>, string?][]) assert.ok(postProblem('new', at ?? '/a/', null, { ...v, ...change }), `not refused: ${JSON.stringify(change)}`);
-  assert.ok(postProblem('wordpress', '/a/', v, { ...v, hidden: true }));
+  assert.equal(postProblem('wordpress', '/a/', v, { ...v, hidden: true }), null);
   assert.equal(slugFrom('What’s New: ADU Rules & Costs (2027)?'), 'whats-new-adu-rules-and-costs-2027');
   console.log('a new post is written and read back; bad values are refused');
 }
@@ -110,6 +122,7 @@ for (const site of PROJECT_SITES) {
     assert.equal(projectFileFromEdit(raw, form).text, raw, `project roundtrip mismatch on ${file}`);
     const edited = projectFileFromEdit(raw, { ...form, location: 'Somewhere' }).text.split('\n');
     assert.equal(raw.split('\n').filter((l, i) => l !== edited[i]).length, 1, `project edit touches more than one line in ${file}`);
+    offAndOn(raw, (x, hidden) => projectFileFromEdit(x, { ...form, hidden }).text, (x) => projectFromFile(site, file, x).hidden);
     projCount++;
   }
 }
@@ -126,6 +139,7 @@ for (const site of EVENT_SITES) {
     // an edit changes only its own line
     const edited = eventFileFromEdit(raw, { ...form, startTime: '9:15 am' }).text.split('\n');
     assert.equal(raw.split('\n').filter((l, i) => l !== edited[i]).length, 1, `event edit touches more than one line in ${file}`);
+    offAndOn(raw, (x, hidden) => eventFileFromEdit(x, { ...form, hidden }).text, (x) => eventFromFile(site, file, x).hidden);
     evCount++;
   }
 }

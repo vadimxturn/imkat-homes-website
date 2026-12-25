@@ -2,7 +2,7 @@
 // writes them from pages copied from live, lib/data/projects.ts draws them).
 import { same } from '../cityPages/convert';
 import { listItemFromEdit } from './cmsLists';
-import { isPhotoUrl, pathOf, searchFromFile, searchProblem, searchToFile, shorten, textsProblem } from './newEntry';
+import { isPhotoUrl, pathOf, searchFromFile, searchProblem, searchToFile, setOff, shorten, textsProblem } from './newEntry';
 
 export const PROJECTS_DIR = 'content/project-pages';
 export const PROJECT_SITES = ['main', 'reno'] as const;
@@ -28,6 +28,7 @@ export function projectFromFile(site: 'main' | 'reno', file: string, source: str
     featuredPhotos: e.topPhotos as Photo[],
     gallery: e.gallery as Photo[],
     ...searchFromFile(e),
+    hidden: Boolean(e.hidden),
   };
 }
 
@@ -41,6 +42,7 @@ export function projectFileFromEdit(source: string, edit: Obj): { text: string; 
     if (!same(list, orig[k])) next[k] = list;
   }
   if (orig.created) next.search = searchOf(next, edit); // the others have theirs under SEO Pages
+  setOff(next, edit.hidden);
   if (JSON.stringify(next) === JSON.stringify(orig)) return { text: source, changed: false };
   return { text: JSON.stringify(next, null, 2) + '\n', changed: true };
 }

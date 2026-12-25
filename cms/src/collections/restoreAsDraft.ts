@@ -30,28 +30,47 @@ export const restoreAsDraft = (hooks: NonNullable<CollectionConfig['hooks']>): C
   ],
 });
 
-/** The same for a global: there Payload runs no beforeChange hook, but puts the draft in the place of the published one */
+/** The same for a global: there Payload runs no beforeChange hook; plain Restore runs them on the restored version, while "Restore as draft" keeps the published entry */
 export const restoreGlobalAsDraft = (hooks: NonNullable<GlobalConfig['hooks']>): GlobalConfig['hooks'] => ({
   ...hooks,
   beforeOperation: [
     ...(hooks.beforeOperation ?? []),
     async ({ args, global, operation, req }) => {
-      if (operation === 'restoreVersion' && args.draft) req.context.publishedGlobal = await req.payload.db.findGlobal({ slug: global.slug, req });
+      if (operation !== 'restoreVersion') return args;
+      if (args.draft) req.context.publishedGlobal = await req.payload.db.findGlobal({ slug: global.slug, req });
+      else req.context.restoringGlobal = true;
       return args;
     },
   ],
   afterChange: [
-    async ({ doc, global, req }) => {
+    async ({ doc, global, previousDoc, req }) => {
       const published = req.context.publishedGlobal as Obj | undefined;
-      if (!published) return doc;
-      req.context.publishedGlobal = undefined;
+      if (published) {
+        req.context.publishedGlobal = undefined;
+        const { db } = req.payload;
+        const ofTheFile = Object.fromEntries(OF_THE_FILE.filter((k) => k in published).map((k) => [k, published[k]]));
+        const { docs } = await db.findGlobalVersions<Obj>({ global: global.slug, where: { latest: { equals: true } }, limit: 1, pagination: false, req });
+        const draft = docs[0]!;
+        await db.updateGlobalVersion({ id: draft.id, global: global.slug, versionData: { ...draft, version: { ...draft.version, ...ofTheFile } } as never, req });
+        await db.updateGlobal({ slug: global.slug, data: published, req });
+        return { ...doc, ...ofTheFile };
+      }
+      if (!req.context.restoringGlobal) return doc;
+      req.context.restoringGlobal = false;
       const { db } = req.payload;
-      const ofTheFile = Object.fromEntries(OF_THE_FILE.filter((k) => k in published).map((k) => [k, published[k]]));
-      const { docs } = await db.findGlobalVersions<Obj>({ global: global.slug, where: { latest: { equals: true } }, limit: 1, pagination: false, req });
-      const draft = docs[0]!;
-      await db.updateGlobalVersion({ id: draft.id, global: global.slug, versionData: { ...draft, version: { ...draft.version, ...ofTheFile } } as never, req });
-      await db.updateGlobal({ slug: global.slug, data: published, req });
-      return { ...doc, ...ofTheFile };
+      const ofTheFile = Object.fromEntries(OF_THE_FILE.filter((k) => k in previousDoc).map((k) => [k, previousDoc[k]]));
+      const versionData = (doc.version ?? doc) as Obj;
+      let next: Obj = { ...versionData, ...ofTheFile };
+      for (const hook of hooks.beforeChange ?? []) {
+        next = (await hook({ context: req.context, data: next, global, originalDoc: previousDoc, req })) || next;
+      }
+      const savedFile = Object.fromEntries(OF_THE_FILE.filter((k) => k in next).map((k) => [k, next[k]]));
+      if (Object.keys(savedFile).length) {
+        const { docs } = await db.findGlobalVersions<Obj>({ global: global.slug, where: { latest: { equals: true } }, limit: 1, pagination: false, req });
+        if (docs[0]) await db.updateGlobalVersion({ id: docs[0].id, global: global.slug, versionData: { ...docs[0], version: { ...docs[0].version, ...savedFile } } as never, req });
+        await db.updateGlobal({ slug: global.slug, data: { ...versionData, ...savedFile }, req });
+      }
+      return doc.version ? { ...doc, version: { ...doc.version, ...savedFile } } : { ...doc, ...savedFile };
     },
     ...(hooks.afterChange ?? []),
   ],

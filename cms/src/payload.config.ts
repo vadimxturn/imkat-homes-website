@@ -1,6 +1,7 @@
+import { randomBytes } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildConfig, type Plugin } from 'payload';
+import { APIError, buildConfig, type Plugin } from 'payload';
 import { postgresAdapter } from '@payloadcms/db-postgres';
 import { lexicalEditor } from '@payloadcms/richtext-lexical';
 import { resendAdapter } from '@payloadcms/email-resend';
@@ -46,15 +47,6 @@ const email =
       })()
     : undefined;
 
-// Password reset links read config.serverURL (falling back to empty string otherwise). Use Vercel's domain vars online so links never point to localhost.
-const serverURL =
-  process.env.CMS_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : process.env.VERCEL_URL
-      ? `https://${process.env.VERCEL_URL}`
-      : undefined);
-
 // Uploaded photos: Vercel Blob (BLOB_READ_WRITE_TOKEN), or S3 (S3_BUCKET), or cms/media/ on this computer.
 //   disablePayloadAccessControl: a photo's address is its public one, which the website can show; otherwise it would be
 //     /api/media/..., an address only the CMS has
@@ -79,10 +71,39 @@ const plugins: Plugin[] = [
     : vercelBlobStorage({
         collections: media,
         alwaysInsertFields: true,
+        addRandomSuffix: true,
+        clientUploads: true,
         enabled: Boolean(process.env.BLOB_READ_WRITE_TOKEN),
         token: process.env.BLOB_READ_WRITE_TOKEN || '',
       }),
 ];
+
+// Photos go from the browser straight to Vercel Blob; this address of the CMS first gives each one its place there.
+//   A random part in the name: for a name that is already in Photos the plugin (3.97.0) otherwise saves an address without
+//     a file, and a third photo with that name replaces the second. addRandomSuffix is only for files sent through the CMS.
+//   Only images: the CMS checks the file after the upload, when a refused one is already public in the store.
+const directUploads: Plugin = (config) => ({
+  ...config,
+  endpoints: config.endpoints?.map((endpoint) =>
+    endpoint.path !== '/vercel-blob-client-upload-route'
+      ? endpoint
+      : {
+          ...endpoint,
+          handler: async (req) => {
+            if (req.searchParams.get('issue-client-upload') === '1') {
+              const file = await req.json?.();
+              if (typeof file?.mimeType === 'string' && !file.mimeType.startsWith('image/')) throw new APIError('Only photos can be uploaded here.', 400, null, true);
+              if (typeof file?.filename === 'string') {
+                const { name, ext } = path.parse(file.filename);
+                file.filename = `${name}-${randomBytes(6).toString('hex')}${ext}`;
+              }
+              req.json = async () => file;
+            }
+            return endpoint.handler(req);
+          },
+        },
+  ),
+});
 
 export default buildConfig({
   admin: {
@@ -106,9 +127,8 @@ export default buildConfig({
   // no "API" tab on the edit screens: it shows raw data editors do not need
   collections: [SitePages, ClientCityPages, LandingPages, ModelPages, PackagePages, FaqSets, GoogleReviews, FranchisePages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
   globals: [SiteSettings, CityLayouts],
-  plugins: [...plugins, noUnpublish],
+  plugins: [...plugins, directUploads, noUnpublish],
   ...(email ? { email } : {}),
-  ...(serverURL ? { serverURL } : {}),
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   db: postgresAdapter({

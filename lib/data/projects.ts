@@ -8,6 +8,7 @@ import { pageCopies } from '@/lib/data/pageCopies';
 import { galleryWith, photoName, sliderWith } from '@/lib/data/photoEdits';
 import { BASE, newPageId, newProjects, type NewProject } from '@/lib/data/newEntries';
 import { fixProjectCopy } from '@/lib/text/projectCopy';
+import { isTakenOff } from '@/lib/takenOff.mjs';
 import { nevadaText } from '@/lib/text/nevada';
 import type { PagePath, SiteId } from '@/types/content';
 import type { ProjectCopy } from '@/types/pageCopy';
@@ -65,10 +66,27 @@ function projects() {
       cache.set(project.path, project);
     }
   for (const p of newProjects().values()) cache.set(p.path, fromCms(p, cache));
+  // the homes closest in size take the place of projects taken off the website
+  for (const p of cache.values()) {
+    const on = p.related.filter((x) => !isTakenOff(x.href));
+    if (on.length < p.related.length) p.related = [...on, ...nearest({ path: p.path, site: p.site, area: p.facts.area }, cache, p.related.length - on.length, on.map((x) => x.href))];
+  }
   return cache;
 }
 
 const NO_SIZE = { width: 1600, height: 1200 }; // the galleries are square grids: the size of a photo changes nothing there
+/** The `n` projects of the site closest in size, without the ones taken off the website and those in `have` */
+function nearest(p: { path: string; site: SiteId; area?: string }, all: Map<PagePath, Project>, n: number, have: string[] = []): Project['related'] {
+  const size = (area: string | undefined) => Number(area?.replace(/\D/g, '')) || 0;
+  return [...all.values()]
+    .filter((x) => x.site === p.site && x.path !== p.path && !have.includes(x.path) && !isTakenOff(x.path) && x.facts.area && x.facts.bedrooms && x.facts.bathrooms)
+    .sort((a, b) => Math.abs(size(a.facts.area) - size(p.area)) - Math.abs(size(b.facts.area) - size(p.area)))
+    .slice(0, n)
+    .map((x) => {
+      const image = { src: x.mainPhoto ?? x.slider.thumbs[0]!.src, alt: x.slider.thumbs[0]!.alt || x.title, loading: 'lazy' as const };
+      return { href: x.path, name: x.title, location: x.facts.location ?? '', area: x.facts.area!, bedrooms: Number(x.facts.bedrooms), bathrooms: Number(x.facts.bathrooms), photo: image, hoverPhoto: image, phonePhoto: image };
+    });
+}
 /** A project made in the CMS: its own values in the shared layout, whose settings are those of the base page */
 function fromCms(p: NewProject, all: Map<PagePath, Project>): Project & { sourceId: string } {
   const base = all.get(BASE.project[p.site]);
@@ -78,12 +96,6 @@ function fromCms(p: NewProject, all: Map<PagePath, Project>): Project & { source
     settings,
     photos: photos.map((x) => ({ id: 0, ...photo(x), ...NO_SIZE, title: photoName(x.url) })),
   });
-  // the three homes closest in size, as the related projects of a Reno page (the main site chooses them itself)
-  const size = (area: string | undefined) => Number(area?.replace(/\D/g, '')) || 0;
-  const near = [...all.values()]
-    .filter((x) => x.site === p.site && x.path !== p.path && x.facts.area && x.facts.bedrooms && x.facts.bathrooms)
-    .sort((a, b) => Math.abs(size(a.facts.area) - size(p.area)) - Math.abs(size(b.facts.area) - size(p.area)))
-    .slice(0, 3);
   const youtubeUrl = p.videoUrl;
   return {
     sourceId: newPageId(p.path),
@@ -105,10 +117,8 @@ function fromCms(p: NewProject, all: Map<PagePath, Project>): Project & { source
       ...(youtubeUrl && { video: { youtubeUrl, ...(p.videoCover && { cover: { id: 0, src: p.videoCover } }) } }),
       gallery: gallery(base.highlights.gallery.settings, p.gallery),
     },
-    related: near.map((x) => {
-      const image = { src: x.mainPhoto ?? x.slider.thumbs[0]!.src, alt: x.slider.thumbs[0]!.alt || x.title, loading: 'lazy' as const };
-      return { href: x.path, name: x.title, location: x.facts.location ?? '', area: x.facts.area!, bedrooms: Number(x.facts.bedrooms), bathrooms: Number(x.facts.bathrooms), photo: image, hoverPhoto: image, phonePhoto: image };
-    }),
+    // the three homes closest in size, as the related projects of a Reno page (the main site chooses them itself)
+    related: nearest({ path: p.path, site: p.site, area: p.area }, all, 3),
   };
 }
 
