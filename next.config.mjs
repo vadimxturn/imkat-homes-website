@@ -27,6 +27,9 @@ const nextConfig = {
       ...(await import('./redirects.mjs')).legacyRedirects.map(regionRule),
     ];
   },
+  async headers() {
+    return (await import('./lib/securityHeaders.mjs')).securityHeaders();
+  },
   async rewrites() {
     // card data with phone-size photos (app/wp-data)
     return {
