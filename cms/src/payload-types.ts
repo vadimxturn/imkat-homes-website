@@ -216,6 +216,10 @@ export interface ClientCityPage {
   keys?: string | null;
   source: 'main' | 'office' | 'reno';
   path: string;
+  /**
+   * The office whose site shows this city. A super admin can choose another one: after Publish the page moves to that office, and its earlier addresses redirect there. Cities of the Reno office stay with Reno.
+   */
+  office?: ('sacramento' | 'walnut-creek' | 'bay-area' | 'san-jose' | 'stockton' | 'reno') | null;
   name?: string | null;
   county?: string | null;
   region?: string | null;
@@ -1100,6 +1104,7 @@ export interface ClientCityPagesSelect<T extends boolean = true> {
   keys?: T;
   source?: T;
   path?: T;
+  office?: T;
   name?: T;
   county?: T;
   region?: T;

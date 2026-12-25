@@ -14,6 +14,7 @@ import { same } from '../src/cityPages/convert';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 import { copyFranchise, fileWithPage, fileWithSettings, pageFromFile, pagePartsFromEdit, pagePartsOfFile, settingsFromFile, settingsToFile } from '../src/contentTypes/franchises';
 import { chainOf, equal, fieldsOf, followerWithOwnLists, keysOf, LIVE_PAGES_DIR, mergePlaces, outlineOf, pageText, pageWithValues, valueProblem, valuesOf, wholePage, type FamilyFile } from '../src/contentTypes/sitePages';
+import { movedCity, moveProblem, OFFICES, officeOf, REGIONS_FILE } from '../src/contentTypes/cityRegions';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityEntries, clientCityFromEntry, clientCityValues } from '../src/contentTypes/clientCities';
 
 const ROOT = path.resolve(process.cwd(), '..');
@@ -292,6 +293,36 @@ for (const source of CLIENT_CITY_SOURCES) {
   }
 }
 console.log(`${clientCount} client city pages: written back unchanged`);
+
+// 9b. Their offices: every city has one; each allowed move changes only that city's entry, and moving back keeps only the
+// address it left
+{
+  const raw = await read(REGIONS_FILE);
+  const cities = JSON.parse(raw).cities as Record<string, { office: string; slug: string; before?: string[] }>;
+  assert.equal(`${JSON.stringify(JSON.parse(raw), null, 1)}\n`, raw, `${REGIONS_FILE} is not written back unchanged`);
+  for (const source of CLIENT_CITY_SOURCES) for (const [pathKey] of clientCityEntries(source, await read(CLIENT_CITY_FILES[source]))) assert.ok(officeOf(raw, pathKey), `${pathKey} has no office in ${REGIONS_FILE}`);
+  let moves = 0;
+  for (const [pathKey, city] of Object.entries(cities)) {
+    assert.equal(movedCity(raw, pathKey, city.office), raw);
+    for (const { value: to } of OFFICES) {
+      if (to === city.office) continue;
+      if (to === 'reno' || city.office === 'reno') {
+        assert.ok(moveProblem(raw, pathKey, to), `${pathKey} may move to ${to}`);
+        continue;
+      }
+      if (moveProblem(raw, pathKey, to)) continue;
+      const moved = movedCity(raw, pathKey, to);
+      const left = `/${city.office}/cities/${city.slug}/`;
+      const next = { ...city, office: to, before: [...(city.before ?? []).filter((p) => p !== `/${to}/cities/${city.slug}/`), left] };
+      assert.equal(moved, `${JSON.stringify({ ...JSON.parse(raw), cities: { ...cities, [pathKey]: next } }, null, 1)}\n`, `${pathKey} to ${to}`);
+      const back = JSON.parse(movedCity(moved, pathKey, city.office)).cities[pathKey];
+      assert.ok(back.office === city.office && !back.before.includes(left) && back.before.includes(`/${to}/cities/${city.slug}/`), `${pathKey} to ${to} and back`);
+      moves++;
+    }
+  }
+  assert.ok(moves > 0);
+  console.log(`${Object.keys(cities).length} city offices: written back unchanged; ${moves} moves, each only its own city, and back`);
+}
 
 // 9. Franchises: the office files read into the CMS and written back give the same files; a copy has its own addresses
 {

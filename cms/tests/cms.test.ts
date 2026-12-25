@@ -6,7 +6,7 @@ import path from 'node:path';
 import { randomBytes } from 'node:crypto';
 import { getPayload, handleEndpoints } from 'payload';
 import config from '@payload-config';
-import { contentStore } from '../src/cityPages/store';
+import { ConflictError, contentStore } from '../src/cityPages/store';
 import { isLocalDb } from '../src/localDb';
 
 type Obj = Record<string, any>;
@@ -592,6 +592,152 @@ await part('Roles: an SEO editor saves no draft outside the search texts', async
     await refused(`SEO editor saves a draft of a Sacramento entry of ${slug}`, NO, () => api(seo, 'PATCH', `/${slug}/${own.id}?draft=true&depth=0`, { ...edit(own), _status: 'draft' }), () => get(slug, own.id, true), () => resetFully(slug, own));
   }
   check('there is a Sacramento entry to try', tried > 0);
+});
+
+await part('Regional Office: a city moves to another office, and back (CMS45)', async () => {
+  const FILE = 'content/city-regions.json';
+  const TEXTS = 'content/cities/cities.json';
+  type Region = { office: string; slug: string; name: string; before?: string[] };
+  const regions = (): Record<string, Region> => JSON.parse(fs.readFileSync(path.join(root, FILE), 'utf8')).cities;
+  /** Someone changes the list on the website */
+  const onSite = (change: (cities: Record<string, Region>) => void) => {
+    const data = JSON.parse(fs.readFileSync(path.join(root, FILE), 'utf8'));
+    change(data.cities);
+    fs.writeFileSync(path.join(root, FILE), `${JSON.stringify(data, null, 1)}\n`);
+  };
+  const cities = await list(superAdmin, 'client-city-pages', 'sort=path');
+  const start = regions();
+  check('every city has the office of the website', cities.length > 0 && cities.every((c) => c.office === start[c.path]?.office), cities.find((c) => c.office !== start[c.path]?.office)?.path);
+  const of = (source: string, office: string) => cities.find((c) => c.source === source && c.office === office)!;
+  const city = of('main', 'sacramento');
+  const { slug } = start[city.path]!;
+  const at = (office: string) => `/${office}/cities/${slug}/`;
+  const now = () => get('client-city-pages', city.id);
+  const move = (office: unknown, data: Obj = {}) => publish(superAdmin, 'client-city-pages', city.id, { ...data, office });
+  const reset = async () => {
+    resetFiles();
+    await resetFully('client-city-pages', city);
+  };
+
+  // a draft
+  const draft = await api(superAdmin, 'PATCH', `/client-city-pages/${city.id}?draft=true&depth=0`, { office: 'stockton', _status: 'draft' });
+  check('a draft with another office is saved, and changes no file', draft.status === 200 && (await get('client-city-pages', city.id, true)).office === 'stockton' && !changedFiles().length, draft.why);
+  await reset();
+
+  // a text, sent with the same office as the CMS screen does
+  const text = await move('sacramento', { intro: `${city.intro} today` });
+  check('a text edit with the same office changes only the text file', text.status === 200 && String(changedFiles()) === TEXTS, `${text.why} ${changedFiles()}`);
+  await reset();
+
+  // the move, on to a third office, and back
+  const version = await lastPublished('client-city-pages', city.id);
+  const moved = await move('stockton');
+  check('the move answers 200', moved.status === 200, moved.why);
+  check('the move changes only city-regions.json', String(changedFiles()) === FILE, changedFiles());
+  check('the move changes only the entry of the city', changedPlaces(FILE).length > 0 && changedPlaces(FILE).every((p) => p.startsWith(`/cities/${city.path}/`)), changedPlaces(FILE));
+  check('the file keeps its form', fs.readFileSync(path.join(root, FILE), 'utf8') === `${JSON.stringify(JSON.parse(fs.readFileSync(path.join(root, FILE), 'utf8')), null, 1)}\n`);
+  check('the entry has the new office and the address before', same(regions()[city.path]!, { ...start[city.path], office: 'stockton', before: [at('sacramento')] }), regions()[city.path]);
+  check('the record has the new office and stays on its site', (await now()).office === 'stockton' && (await now()).franchise === city.franchise);
+  const files = allFiles();
+  check('publishing again changes nothing', (await publish(superAdmin, 'client-city-pages', city.id, {})).status === 200 && !filesSince(files).length);
+  await move('walnut-creek');
+  check('a second move keeps both earlier addresses', same(regions()[city.path]!, { ...start[city.path], office: 'walnut-creek', before: [at('sacramento'), at('stockton')] }), regions()[city.path]);
+  await move('stockton');
+  const back = await move('sacramento');
+  check('moved back, the current address is not in "before"', back.status === 200 && same(regions()[city.path]!, { ...start[city.path], before: [at('walnut-creek'), at('stockton')] }), regions()[city.path]);
+  await reset();
+  await move('stockton');
+  await move('sacramento');
+  check('there and back: "before" has only the other office', String(regions()[city.path]!.before) === at('stockton'), regions()[city.path]);
+  await reset();
+
+  // older versions
+  await move('stockton');
+  const moveFiles = allFiles();
+  const asDraft = await api(superAdmin, 'POST', `/client-city-pages/versions/${version!.id}?draft=true&depth=0`);
+  check('"Restore as draft" of the old office changes no file', asDraft.status === 200 && !filesSince(moveFiles).length && (await now()).office === 'stockton', asDraft.why);
+  const restored = await api(superAdmin, 'POST', `/client-city-pages/versions/${version!.id}?depth=0`);
+  check('Restore of a version with another office moves the city back', restored.status === 200 && regions()[city.path]!.office === 'sacramento' && String(regions()[city.path]!.before) === at('stockton') && (await now()).office === 'sacramento', restored.why);
+  await reset();
+  await move('stockton');
+  const lastOne = () => onSite((all) => Object.entries(all).forEach(([p, c]) => { if (p !== city.path && c.office === 'stockton') c.office = 'san-jose'; }));
+  lastOne();
+  const kept = allFiles();
+  const notRestored = await api(superAdmin, 'POST', `/client-city-pages/versions/${version!.id}?depth=0`);
+  check('Restore follows the rules of a move', notRestored.status === 400 && !filesSince(kept).length && (await now()).office === 'stockton', notRestored.why);
+  await reset();
+
+  // not loaded: the record as it is after the migration, before the import
+  const unloaded = () => payload.update({ collection: 'client-city-pages', id: city.id, data: { office: null, _status: 'published' } as never, context: { importing: true }, overrideAccess: true });
+  await unloaded();
+  const emptied = await publish(superAdmin, 'client-city-pages', city.id, { intro: `${city.intro} today` });
+  check('an empty office changes nothing in city-regions.json', emptied.status === 200 && String(changedFiles()) === TEXTS, `${emptied.why} ${changedFiles()}`);
+  await reset();
+  await unloaded();
+  await refused('a move of a city whose office was not loaded', [409], () => move('stockton'), now);
+  await reset();
+  await refused('a move together with a refused text', [400], () => move('stockton', { intro: '' }), now, reset);
+
+  // refused with 400
+  const renoCity = of('reno', 'reno');
+  const tahoe = of('office', 'reno');
+  for (const [what, doc, office] of [
+    ['to an unknown office', city, 'fresno'],
+    ['to Reno', city, 'reno'],
+    ['from Reno', renoCity, 'sacramento'],
+    ['of a California town of the Reno office', tahoe, 'sacramento'],
+  ] as const) await refused(`a move ${what}`, [400], () => publish(superAdmin, 'client-city-pages', doc.id, { office, intro: `${doc.intro} today` }), () => get('client-city-pages', doc.id), (was) => resetFully('client-city-pages', was));
+  for (const [what, doc, office] of [['an unknown office', city, 'fresno'], ['Reno for a California city', city, 'reno'], ['a California office for a Reno city', renoCity, 'sacramento']] as const) {
+    const r = await api(superAdmin, 'PATCH', `/client-city-pages/${doc.id}?draft=true&depth=0`, { office, _status: 'draft' });
+    check(`a draft with ${what}: refused (400)`, r.status === 400 && (await get('client-city-pages', doc.id, true)).office === doc.office, r.why);
+  }
+  const other = cities.find((c) => c.office === 'stockton')!;
+  for (const [what, change] of [
+    ['to an address another city has', (all) => { all[other.path]!.slug = slug; }],
+    ['to an address another city had', (all) => { all[other.path]!.before = [at('stockton')]; }],
+    ['of the last city of an office', (all) => { for (const [p, c] of Object.entries(all)) if (p !== city.path && c.office === 'sacramento') c.office = 'san-jose'; }],
+  ] as [string, (all: Record<string, Region>) => void][]) {
+    onSite(change);
+    const was = allFiles();
+    const r = await move('stockton', { intro: `${city.intro} today` });
+    check(`a move ${what}: refused (400)`, r.status === 400, r.why);
+    check(`a move ${what}: no file and no entry changes`, !filesSince(was).length && same(await now(), city), filesSince(was));
+    await reset();
+  }
+
+  // someone else moved the city on the website
+  onSite((all) => { all[city.path]!.office = 'walnut-creek'; });
+  const newer = allFiles();
+  const clash = await move('stockton');
+  check('a move over a newer office of the website: refused (409)', clash.status === 409 && !filesSince(newer).length, clash.why);
+  const keeps = await move('sacramento', { intro: `${city.intro} today` });
+  check('a text edit keeps the newer office of the website', keeps.status === 200 && String(filesSince(newer)) === TEXTS && (await now()).office === 'walnut-creek', keeps.why);
+  await reset();
+
+  // the second file cannot be written
+  const store = contentStore();
+  const write = store.write;
+  for (const [what, error, status] of [['changed meanwhile', new ConflictError('changed'), 409], ['not written', new Error('GitHub write: 502'), 500]] as const) {
+    store.write = (file, ...rest) => (file === FILE ? Promise.reject(error) : write.call(store, file, ...rest));
+    const change = { intro: `${city.intro} today` };
+    const half = await move('stockton', change).finally(() => { store.write = write; });
+    check(`city-regions.json ${what}: ${status}, and the message says what was saved`, half.status === status && /Saved: the texts of the city\. Not saved: the move/.test(half.why) && String(changedFiles()) === TEXTS, half.why);
+    const again = await move('stockton', change);
+    check(`city-regions.json ${what}: publishing again finishes the move`, again.status === 200 && regions()[city.path]!.office === 'stockton' && String(changedFiles()) === String([TEXTS, FILE].sort()), again.why);
+    await reset();
+  }
+
+  // the other roles
+  for (const [name, who] of [['Sacramento admin', sacramento], ['Reno admin', reno], ['SEO editor', seo]] as const)
+    await refused(`${name} moves a city of the main site`, [403, 404], () => publish(who, 'client-city-pages', city.id, { office: 'stockton' }), now, reset);
+  const nowReno = () => get('client-city-pages', renoCity.id);
+  await publish(reno, 'client-city-pages', renoCity.id, { office: 'sacramento' });
+  check('Reno admin cannot change the office of a Reno city', (await nowReno()).office === 'reno' && !changedFiles().length, changedFiles());
+  const own = await publish(reno, 'client-city-pages', renoCity.id, { office: 'reno', intro: `${renoCity.intro} today` });
+  check('Reno admin edits a text, sent with the same office', own.status === 200 && String(changedFiles()) === 'content/extra/reno-cities.json', own.why);
+  check('Reno admin sees the office', (await list(reno, 'client-city-pages')).every((c) => c.office === 'reno'));
+  resetFiles();
+  await resetFully('client-city-pages', renoCity);
 });
 
 console.log(failed.length ? `\n${failed.length} of ${checks} checks FAILED:\n${failed.map((f) => `- ${f}`).join('\n')}` : `\nall ${checks} checks passed`);

@@ -9,6 +9,7 @@ import { eventFile, eventFileFromEdit } from '../src/contentTypes/events';
 import { projectFile, projectFileFromEdit } from '../src/contentTypes/projects';
 import { cleanValues, VALUE_TYPES } from '../src/contentTypes/valueTypes';
 import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
+import { officeOf, REGIONS_FILE } from '../src/contentTypes/cityRegions';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityValues } from '../src/contentTypes/clientCities';
 import { chainOf, outlineOf, pageWithValues, equal, type FamilyFile } from '../src/contentTypes/sitePages';
 import { readFranchiseFile } from '../src/collections/Franchises';
@@ -67,7 +68,9 @@ for (const source of CLIENT_CITY_SOURCES) {
   const f = await store.read(CLIENT_CITY_FILES[source]);
   if (f) cityRaw[source] = f.text;
 }
+const regions = await store.read(REGIONS_FILE);
 for (const d of cityRes.docs) {
+  if (regions && (d.office ?? null) !== officeOf(regions.text, d.path)) bad.push(`client city ${d.key}: Regional Office`);
   const raw = cityRaw[d.source];
   if (raw && clientCitiesJsonFromEdit(d.source, raw, d.path, clientCityValues(d)).changed) bad.push(`client city ${d.key}`);
 }

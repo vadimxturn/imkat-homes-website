@@ -14,6 +14,7 @@ import { franchiseIds, readFranchiseFile } from '../src/collections/Franchises';
 import { OWN_PAGES, pageFromFile, settingsFromFile } from '../src/contentTypes/franchises';
 import { LIVE_PAGES_DIR, sitePageFromFamily, type FamilyFile } from '../src/contentTypes/sitePages';
 import { siteOfPath } from '../src/access/sites';
+import { officeOf, REGIONS_FILE } from '../src/contentTypes/cityRegions';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCityEntries, clientCityFromEntry } from '../src/contentTypes/clientCities';
 
 const payload = await getPayload({ config });
@@ -126,14 +127,16 @@ if (want('seo-pages')) {
   payload.logger.info(`read ${seoTotal} SEO pages`);
 }
 
-// 8. The client's city pages (content/cities/cities.json, content/extra/cities.json, content/extra/reno-cities.json)
+// 8. The client's city pages (content/cities/cities.json, content/extra/cities.json, content/extra/reno-cities.json) and
+// the office that serves each (content/city-regions.json)
 if (want('client-cities')) {
   let cityTotal = 0;
+  const regions = await store.read(REGIONS_FILE);
   for (const source of CLIENT_CITY_SOURCES) {
     const file = await store.read(CLIENT_CITY_FILES[source]);
     if (!file) continue;
     for (const [pathKey, entry] of clientCityEntries(source, file.text)) {
-      await save('client-city-pages', 'key', { ...clientCityFromEntry(source, pathKey, entry), fileSha: file.sha, _status: 'published' as const });
+      await save('client-city-pages', 'key', { ...clientCityFromEntry(source, pathKey, entry), office: regions && officeOf(regions.text, pathKey), fileSha: file.sha, _status: 'published' as const });
       cityTotal++;
     }
   }
