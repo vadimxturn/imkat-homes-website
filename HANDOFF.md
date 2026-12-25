@@ -360,14 +360,14 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `admin/noUnpublish.ts` | **Done**, merged 2026-12-25; files unlocked |
 | CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json`, `collections/Users.ts` | Reviewed 2026-12-25; one correction (Antigravity) |
+| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json`, `collections/Users.ts` | Reviewed 2026-12-25; the correction (no `serverURL`) is in work, not committed yet (Antigravity). Then review |
 | CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | **Done**, reviewed and merged 2026-12-25; files unlocked |
-| CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | After CMS22 |
+| CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | Blocked until CMS22 is merged (both change `payload.config.ts`). Its migration deletes online tables: the owner's yes before the merge |
 | CMS20 | Main phone everywhere | `claude/cms20-main-phone` | `lib/text/phone.ts`, `content/wp/shell*.json` and their readers (website) | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS26 | Build result on the home screen | `antigravity/cms26-build-result` | `components/Home.tsx`, `HomeView.tsx`, a new route in `app/(payload)/api/` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS42 | Site settings: older versions | `antigravity/cms42-settings-restore` | `globals/SiteSettings.ts`, `collections/restoreAsDraft.ts` (global part) | **Done**, reviewed and merged 2026-12-25; files unlocked |
-| CMS44 | Site settings: more checks | `antigravity/cms44-settings-checks` | `contentTypes/sites.ts`, `globals/SiteSettings.ts` | **Open** (Antigravity) |
+| CMS44 | Site settings: more checks | `antigravity/cms44-settings-checks` | `contentTypes/sites.ts`, `globals/SiteSettings.ts` | **Open**, starts after the CMS22 correction is pushed (Antigravity). All five gaps confirmed on `main` 2026-12-25 |
 | CMS43 | Franchise pages: older versions for SEO editors | `antigravity/cms43-seo-restore` | `collections/FranchisePages.ts` | **Done**, reviewed and merged 2026-12-25; file unlocked |
 
 ## Session A (cloud; pushes to `main`, merges into `cms`)

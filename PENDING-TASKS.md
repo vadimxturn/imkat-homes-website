@@ -1,15 +1,15 @@
 # IMKAT: tasks not done yet
 
-Only unfinished work. Updated 2026-12-23. When a task is finished, delete its row here and move it to "Done" in
+Only unfinished work. Updated 2026-12-25. When a task is finished, delete its row here and move it to "Done" in
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
-**Start here (updated 2026-12-23)**
-- In progress: CMS tasks CMS14 to CMS39, approved by the owner on 2026-12-23. List, branches and locked files: `HANDOFF.md`.
+**Start here (updated 2026-12-25)**
+- In progress: the last CMS tasks, CMS22, CMS44 and CMS33. The other tasks of CMS14 to CMS44 are merged. Branches and locked files: `HANDOFF.md`.
 - Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
 - Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
 - A Claude session can start only a task it was given in that list.
-- D5 done by the owner on 2026-12-22. CMS13 (photo uploads) is wanted after all (owner, 2026-12-23): now CMS39.
+- D5 done by the owner on 2026-12-22. CMS13 (photo uploads) is wanted after all (owner, 2026-12-23): done as CMS39.
 - The website's code part is finished; its launch (section 6) is with the client.
 
 **Who is who**
@@ -32,8 +32,9 @@ Only unfinished work. Updated 2026-12-23. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| CMS14, 15, 20, 21, 29, 32, 33 | See `HANDOFF.md` | Personal Claude | One branch per task |
-| CMS16, 19, 22, 23, 24, 25, 26, 27, 39 | See `HANDOFF.md` | Antigravity | One branch per task |
+| CMS22 | Reset email: the correction, see `HANDOFF.md` | Antigravity | In work |
+| CMS44 | Site settings: more checks, see `HANDOFF.md` | Antigravity | After the CMS22 correction |
+| CMS33 | Old city screens removed, see `HANDOFF.md` | Personal Claude | After CMS22 is merged |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
