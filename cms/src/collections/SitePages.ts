@@ -9,6 +9,7 @@ import { ConflictError, contentStore } from '../cityPages/store';
 import { chainOf, fieldsOf, followerWithOwnLists, mergePlaces, outlineOf, PAGE_KINDS, pageText, pageWithValues, sitePageFromFamily, valueProblem, valuesOf, wholePage, type FamilyFile } from '../contentTypes/sitePages';
 import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
 import { fixed } from './publishValues';
+import { restoreAsDraft } from './restoreAsDraft';
 
 type Obj = Record<string, any>;
 const refuse = (message: string, status = 409) => new APIError(message, status, null, true);
@@ -56,7 +57,7 @@ export const SitePages: CollectionConfig = {
   defaultSort: 'path',
   versions: { drafts: true },
   access: siteAccess(),
-  hooks: {
+  hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
@@ -114,7 +115,7 @@ export const SitePages: CollectionConfig = {
         return doc;
       },
     ],
-  },
+  }),
   fields: [
     { name: 'values', type: 'json', label: false, admin: { components: { Field: '/components/PageEditor#PageEditor' } } },
     siteField(SITE_OF.byPath),

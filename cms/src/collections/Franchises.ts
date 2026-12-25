@@ -11,6 +11,7 @@ import {
   copyFranchise, FRANCHISE_DIR, FRANCHISE_ID, franchiseFile, franchiseJson, LEGACY_DIR, OWN_PAGES, pageFromFile,
   SETTING_LABELS, settingsFromFile, settingsProblem, settingsToFile, fileWithSettings,
 } from '../contentTypes/franchises';
+import { restoreAsDraft } from './restoreAsDraft';
 
 type Obj = Record<string, any>;
 const onlySuper = ({ req }: { req: PayloadRequest }) => isSuper(req);
@@ -95,7 +96,7 @@ export const Franchises: CollectionConfig = {
   },
   versions: { drafts: true },
   access: { read: readOwnFranchises, readVersions: onVersions(readOwnFranchises), update: editOwnFranchises, create: onlySuper, delete: () => false },
-  hooks: {
+  hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context, operation }) => {
         if (context.importing || data._status !== 'published') return data;
@@ -139,7 +140,7 @@ export const Franchises: CollectionConfig = {
         return doc;
       },
     ],
-  },
+  }),
   fields: [
     {
       name: 'id',

@@ -5,6 +5,7 @@ import { ConflictError, contentStore } from '../cityPages/store';
 import { projectFile, newProjectFile, newProjectProblem, projectFileFromEdit, projectFromFile, projectProblem } from '../contentTypes/projects';
 import { bySite, noOwnPages, onWebsite } from '../admin/plain';
 import { addressFields, createAccess, isPublished, newEntryAddress, publishNew, searchFields } from './newEntries';
+import { restoreAsDraft } from './restoreAsDraft';
 
 const photoFields: Field[] = [
   { name: 'media', label: 'Upload photo (optional)', type: 'upload', relationTo: 'media' },
@@ -26,7 +27,7 @@ export const Projects: CollectionConfig = {
   },
   versions: { drafts: true },
   access: createAccess(),
-  hooks: {
+  hooks: restoreAsDraft({
     beforeValidate: [newEntryAddress('projects', 'project', projectFile)],
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
@@ -73,7 +74,7 @@ export const Projects: CollectionConfig = {
         return data;
       },
     ],
-  },
+  }),
   fields: [
     ...addressFields('oak-park-adu'),
     { name: 'title', type: 'text', required: true },

@@ -9,6 +9,7 @@ import { fileFromDoc, readLayout } from '../cityPages/files';
 import { resolveMediaUrls } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { bySite, notSuper, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { restoreAsDraft } from './restoreAsDraft';
 
 /** Pages the site draws from something else, by the owner's choice (OWNER_DESIGN in the site's lib/content.js) */
 const NOT_FROM_CMS = ['/cities/'];
@@ -30,7 +31,7 @@ export const CityPages: CollectionConfig = {
   },
   versions: { drafts: true, maxPerDoc: 50 },
   access: siteAccess(),
-  hooks: {
+  hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published' || !originalDoc) return data;
@@ -54,7 +55,7 @@ export const CityPages: CollectionConfig = {
         return data;
       },
     ],
-  },
+  }),
   fields: [
     siteField(SITE_OF.byPath),
     {

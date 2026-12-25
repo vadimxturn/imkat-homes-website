@@ -3,6 +3,7 @@ import { isSuper, loggedIn, superOnly } from '../access/roles';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { SITES_FILE, sitesProblem, sitesToJson } from '../contentTypes/sites';
 import { notSuper } from '../admin/plain';
+import { restoreGlobalAsDraft } from '../collections/restoreAsDraft';
 
 const siteGroupFields = (hasRegion: boolean): Field[] => [
   { type: 'row', fields: [{ name: 'name', type: 'text' }, { name: 'origin', type: 'text' }, { name: 'basePath', type: 'text' }] },
@@ -26,7 +27,7 @@ export const SiteSettings: GlobalConfig = {
   versions: { drafts: true },
   // shared by every site: the super admin's
   access: { read: loggedIn, readVersions: superOnly, update: superOnly },
-  hooks: {
+  hooks: restoreGlobalAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
         if (context.importing || data._status !== 'published') return data;
@@ -62,7 +63,7 @@ export const SiteSettings: GlobalConfig = {
         return data;
       },
     ],
-  },
+  }),
   fields: [
     { name: 'fileSha', type: 'text', admin: { hidden: true } },
     { name: 'source', type: 'textarea', admin: { hidden: true } },
