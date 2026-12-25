@@ -1,20 +1,22 @@
 // Convert content/settings/sites.json <-> SiteSettings global fields, preserving key order byte-for-byte.
+import { textProblem } from './sitePages';
+
 export const SITES_FILE = 'content/settings/sites.json';
 
 type Obj = Record<string, any>;
 
 const SITE_LABELS = { main: 'Main Site (CA)', reno: 'Reno Site (NV)' } as const;
 const PHONE_E164 = /^\+1\d{10}$/;
-const PHONE_DISPLAY = /^(?:\+1[\s.-]*)?(?:\(\d{3}\)|\d{3})[\s.-]?\d{3}[\s.-]?\d{4}$/;
+const PHONE_DISPLAY = /^\(\d{3}\) \d{3}-\d{4}$/;
 const PHONE_SCHEMA = /^\+1[\s.-]?\d{3}[\s.-]?\d{3}[\s.-]?\d{4}$/;
 
 const pick = (v: unknown, fallback: string): string => (v === undefined ? fallback : v === null ? '' : String(v));
 
 function isHttpsOrigin(v: string): boolean {
-  if (!/^https:\/\/[^\s"<>]+$/.test(v)) return false;
+  if (!/^https:\/\/[^\s"<>/?#]+$/.test(v)) return false;
   try {
     const u = new URL(v);
-    return u.protocol === 'https:' && Boolean(u.hostname);
+    return u.protocol === 'https:' && Boolean(u.hostname) && !u.username && !u.password;
   } catch {
     return false;
   }
@@ -26,7 +28,7 @@ function phoneProblem(siteLabel: string, phone: Obj): string | null {
   const schema = String(phone?.schema ?? '');
 
   if (!PHONE_DISPLAY.test(display)) {
-    return `${siteLabel}: Phone shown (phoneDisplay) must be a +1 / 10-digit US number such as (916) 702-7802.`;
+    return `${siteLabel}: Phone shown (phoneDisplay) must have the form (916) 702-7802.`;
   }
   if (!PHONE_E164.test(e164)) {
     return `${siteLabel}: Phone link (phoneE164) must be +1 and ten digits, such as +19167027802.`;
@@ -110,6 +112,20 @@ export function sitesFromJson(raw: string): Obj {
   };
 }
 
+function textFieldProblem(
+  siteLabel: string,
+  fieldLabel: string,
+  value: unknown,
+  before: string,
+  path: string,
+  allowEmptyIfWasEmpty: boolean,
+): string | null {
+  const cur = typeof value === 'string' ? value : '';
+  if (allowEmptyIfWasEmpty && before === '' && cur === '') return null;
+  const why = textProblem(value, before, 'text', path);
+  return why ? `${siteLabel}: ${fieldLabel} ${why}.` : null;
+}
+
 /** Why the edited settings cannot be published to sites.json, or null. */
 export function sitesProblem(source: string, data: Obj): string | null {
   const orig = JSON.parse(source) as Obj;
@@ -117,9 +133,14 @@ export function sitesProblem(source: string, data: Obj): string | null {
     const origSite = orig[key] ?? {};
     const site = siteToObj(origSite, data[key]);
     const label = SITE_LABELS[key];
+    // Trap 2: textProblem checks Nevada licence claims only on paths starting with "/reno/".
+    const path = key === 'reno' ? '/reno/' : '/';
 
-    if (!String(site.name ?? '').trim()) return `${label}: Name (name) cannot be empty.`;
-    if (!isHttpsOrigin(String(site.origin ?? ''))) return `${label}: Origin (origin) must be an https:// address, such as https://imkatconstruction.com.`;
+    const nameWhy = textFieldProblem(label, 'Name (name)', site.name, String(origSite.name ?? ''), path, false);
+    if (nameWhy) return nameWhy;
+    if (!isHttpsOrigin(String(site.origin ?? ''))) {
+      return `${label}: Origin (origin) must be https:// and the host only (no path, trailing slash, query, or #), such as https://imkatconstruction.com.`;
+    }
     if (String(site.basePath ?? '') !== String(origSite.basePath ?? '')) return `${label}: Base Path (basePath) cannot be changed (it is part of every address).`;
 
     const phoneWhy = phoneProblem(label, site.phone);
@@ -127,6 +148,29 @@ export function sitesProblem(source: string, data: Obj): string | null {
 
     if (String(site.license?.state ?? '') !== 'California') return `${label}: License State (licenseState) must be California — IMKAT holds only the California licence.`;
     if (!String(site.license?.number ?? '').trim()) return `${label}: License Number (licenseNumber) cannot be empty.`;
+
+    const projectsWhy = textFieldProblem(label, 'Projects Text (projectsText)', site.projectsText, String(origSite.projectsText ?? ''), path, true);
+    if (projectsWhy) return projectsWhy;
+
+    const regionWhy = textFieldProblem(label, 'Region (region)', site.region ?? '', String(origSite.region ?? ''), path, true);
+    if (regionWhy) return regionWhy;
+
+    const origChecks: unknown[] = Array.isArray(origSite.trust?.checks) ? origSite.trust.checks : [];
+    for (const [i, text] of ((site.trust?.checks ?? []) as unknown[]).entries()) {
+      const before = i < origChecks.length ? String(origChecks[i] ?? '') : '';
+      const why = textFieldProblem(label, `Trust check ${i + 1} (trustChecks)`, text, before, path, i < origChecks.length);
+      if (why) return why;
+    }
+
+    const origStats: Obj[] = Array.isArray(origSite.trust?.stats) ? origSite.trust.stats : [];
+    for (const [i, stat] of ((site.trust?.stats ?? []) as Obj[]).entries()) {
+      const prev = i < origStats.length ? (origStats[i] ?? {}) : {};
+      for (const sub of ['value', 'label'] as const) {
+        const before = String(prev[sub] ?? '');
+        const why = textFieldProblem(label, `Trust stat ${i + 1} ${sub} (trustStats.${sub})`, stat?.[sub], before, path, i < origStats.length);
+        if (why) return why;
+      }
+    }
   }
   return null;
 }
