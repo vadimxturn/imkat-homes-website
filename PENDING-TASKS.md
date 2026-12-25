@@ -32,7 +32,7 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| | None open: CMS14 to CMS44 are merged | | |
+| | "Regional Office" dropdown on City pages (owner, 2026-12-23): choose the office of a city, stored in `content/city-regions.json` | Not given out yet | Unblocked: CMS14 to CMS44 are merged. Waits for the owner's answers: who may move a city; does its last address redirect to the new one (today it would give 404: `cityRedirects()` in `lib/regions.mjs` covers only the oldest address); may a city move between Reno and a California office |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
