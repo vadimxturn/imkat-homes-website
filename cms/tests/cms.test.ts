@@ -514,11 +514,16 @@ await part('Restore: a copied post and its search texts, main and Reno (CMS40)',
 });
 
 await part('Unpublish is refused, a draft is still saved (CMS15)', async () => {
+  // the refusal says what to do instead, on the screens that have the box and on no other
+  const TAKE_OFF = ['projects', 'events', 'posts'];
+  const names = (slug: string, why: string) => check(`${slug}: the refusal ${TAKE_OFF.includes(slug) ? 'names' : 'does not name'} "Take off the website"`, /^400 .*Unpublish/.test(why) && why.includes('Take off the website') === TAKE_OFF.includes(slug), why);
   for (const { slug, edit } of SCREENS) {
     const was = entries.get(slug)!;
     const now = () => get(slug, was.id);
     const putBack = () => resetFully(slug, was);
     await refused(`${slug}: Unpublish`, [400], () => api(superAdmin, 'PATCH', `/${slug}/${was.id}?depth=0`, { _status: 'draft' }), now, putBack);
+    names(slug, (await api(superAdmin, 'PATCH', `/${slug}/${was.id}?depth=0`, { _status: 'draft' })).why);
+    await resetFully(slug, was);
     await refused(`${slug}: Unpublish in bulk`, [400], () => api(superAdmin, 'PATCH', `/${slug}?${is('id', String(was.id))}&depth=0`, { _status: 'draft' }), now, putBack);
     check(`${slug}: still published`, (await now())._status === 'published');
     const draft = await api(superAdmin, 'PATCH', `/${slug}/${was.id}?draft=true&depth=0`, { ...edit(was), _status: 'draft' });
@@ -533,9 +538,47 @@ await part('Unpublish is refused, a draft is still saved (CMS15)', async () => {
     const putBack = () => payload.updateGlobal({ slug, data: { ...was, _status: 'published' } as never, context: { importing: true } });
     check(`${slug}: is published`, was._status === 'published', was._status);
     await refused(`${slug}: Unpublish`, [400], () => api(superAdmin, 'POST', `/globals/${slug}?depth=0`, { _status: 'draft' }), now, putBack);
+    names(slug, (await api(superAdmin, 'POST', `/globals/${slug}?depth=0`, { _status: 'draft' })).why);
+    await putBack();
     const draft = await api(superAdmin, 'POST', `/globals/${slug}?draft=true&depth=0`, { _status: 'draft' });
     check(`${slug}: a draft is still saved`, draft.status === 200 && (await now())._status === 'published' && !changedFiles().length, draft.why);
     await putBack();
+  }
+});
+
+await part('"Take off the website": off and back on, main and Reno (CMS21)', async () => {
+  const entryOf = async (slug: string, where: string) => (await list(superAdmin, slug, `${where}&sort=id`))[0];
+  const lines = (file: string) => fs.readFileSync(path.join(root, file), 'utf8').split('\n').length;
+  for (const [slug, what, where, file] of [
+    ['projects', 'an old project, main', is('site', 'main'), /^content\/project-pages\/main\//],
+    ['projects', 'an old project, Reno', is('site', 'reno'), /^content\/project-pages\/reno\//],
+    ['events', 'an old event, main', is('site', 'main'), /^content\/event-pages\/main\//],
+    ['events', 'an old event, Reno', is('site', 'reno'), /^content\/event-pages\/reno\//],
+    ['posts', 'an old post, main', `${is('kind', 'wordpress')}&${is('site', 'main')}`, /^content\/blog-posts\/main\//],
+    ['posts', 'an old post, Reno', `${is('kind', 'wordpress')}&${is('site', 'reno')}`, /^content\/blog-posts\/reno\//],
+    ['posts', 'a Reno guide', is('kind', 'guide'), /^content\/extra\/reno-posts\.json$/],
+  ] as const) {
+    const was = await entryOf(slug, where);
+    check(`${what}: there is one, and it is on the website`, was && !was.hidden, was?.hidden);
+    if (!was) continue;
+    await refused(`${what}: the Sacramento admin takes it off`, [401, 403, 404], () => publish(sacramento, slug, was.id, { hidden: true }), () => get(slug, was.id), () => resetFully(slug, was));
+
+    const off = await publish(superAdmin, slug, was.id, { hidden: true });
+    check(`${what}: taking it off answers 200`, off.status === 200, off.why);
+    const files = changedFiles();
+    check(`${what}: taking it off changes only its own file`, files.length === 1 && file.test(files[0]!), files);
+    const changed = files.flatMap(changedPlaces);
+    check(`${what}: taking it off adds one line, "hidden"`, changed.length === 1 && changed[0]!.endsWith('/hidden') && lines(files[0]!) === original.get(files[0]!)!.toString('utf8').split('\n').length + 1, changed);
+    const { hidden, ...rest } = await get(slug, was.id);
+    const { hidden: _, ...before } = was;
+    check(`${what}: the entry stays in the CMS, marked as off`, hidden === true && same(rest, before), places(plain(before), plain(rest)));
+
+    const on = await publish(superAdmin, slug, was.id, { hidden: false });
+    check(`${what}: putting it back answers 200`, on.status === 200, on.why);
+    check(`${what}: putting it back gives the same file as before`, !changedFiles().length, changedFiles());
+    check(`${what}: put back, it is no longer marked as off`, !(await get(slug, was.id)).hidden);
+    resetFiles();
+    await resetFully(slug, was);
   }
 });
 
