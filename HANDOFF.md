@@ -356,11 +356,11 @@ It regenerates `content/wp/html/`, which would bring back the "Lorem ipsum" FAQ 
 | CMS40 | Restore of copied blog posts | `claude/cms40-post-restore` | `collections/Posts.ts`, `SeoPages.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS41 | "Restore as draft" | `claude/cms41-restore-as-draft` | the collections with a publish hook, one shared helper | **Done**, reviewed and merged 2026-12-25; files unlocked |
 | CMS29 | Automated CMS tests | `claude/cms29-tests` | `cms/tests/` (new), `cms/package.json` | First part merged 2026-12-25 (`npm test` in `cms/`). Second part (more tests, `cms/tests/`) after CMS15 |
-| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | Wave 2, corrected; the real upload test waits for a public photo store |
+| CMS39 | Photo storage in Vercel Blob | `antigravity/cms39-photo-storage` | `payload.config.ts`, `cityPages/media.ts`, `collections/Media.ts` | **In progress**: real upload test in its own session (2026-12-25) |
 | CMS23 | Password length | `antigravity/cms23-password-length` | `collections/Users.ts` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS15 | Unpublish removed | `claude/cms15-remove-unpublish` | `admin/noUnpublish.ts` | Merged 2026-12-25. A small text change is left, on the CMS21 branch |
 | CMS32 | Canonical field removed | `claude/cms32-canonical` | `collections/FranchisePages.ts`, `contentTypes/franchises.ts`, a migration | **Done**, reviewed and merged 2026-12-24; files unlocked |
-| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json` | **Open** (Antigravity) |
+| CMS22 | Reset email (Resend) | `antigravity/cms22-resend-email` | `payload.config.ts`, `cms/package.json`, `collections/Users.ts` | Reviewed 2026-12-25; one correction (Antigravity) |
 | CMS25 | Package updates | `antigravity/cms25-packages` | `cms/package.json`, `cms/package-lock.json` | **Done**, reviewed and merged 2026-12-24; files unlocked |
 | CMS21 | "Take off the website" for projects, events, all posts | `claude/cms21-take-down` | Projects, Events, Posts; the website's lists in `lib/`, `redirects.mjs`, a migration | **In progress** (Personal Claude): one correction, then review |
 | CMS33 | Old city screens removed | `claude/cms33-old-city-screens` | `collections/CityPages.ts`, `globals/CityLayouts.ts`, `cms/scripts/`, a migration | After CMS29 (second part) and CMS22 |
