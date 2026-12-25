@@ -4,7 +4,7 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
 **Start here (updated 2026-12-25)**
-- In progress: the last CMS tasks, CMS22, CMS44 and CMS33. The other tasks of CMS14 to CMS44 are merged. Branches and locked files: `HANDOFF.md`.
+- In progress: the last CMS tasks, CMS44 and CMS33. The other tasks of CMS14 to CMS44 are merged. Branches and locked files: `HANDOFF.md`.
 - Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
 - Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
@@ -32,9 +32,8 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| CMS22 | Reset email: the correction, see `HANDOFF.md` | Antigravity | In work |
-| CMS44 | Site settings: more checks, see `HANDOFF.md` | Antigravity | After the CMS22 correction |
-| CMS33 | Old city screens removed, see `HANDOFF.md` | Personal Claude | After CMS22 is merged |
+| CMS44 | Site settings: more checks, see `HANDOFF.md` | Antigravity | Open |
+| CMS33 | Old city screens removed, see `HANDOFF.md` | Personal Claude | Open. The owner's yes before the merge: it deletes online tables |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
@@ -61,7 +60,8 @@ Decided, nothing to do:
 
 | # | Question | Notes |
 |---|----------|-------|
-| | None open | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
+| O20 | Reset emails: set `RESEND_API_KEY` and `EMAIL_FROM` (a sender verified in Resend) in the CMS project in Vercel, then deploy | CMS22 is merged. Until then the reset screen says success but no email is sent. After it, one real test |
+| | | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
 
 ## 6. Launch
 
