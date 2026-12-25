@@ -1,8 +1,10 @@
 // The client's city pages (V4a in HANDOFF.md): main, office-site and Reno cities in his December design. The site draws
 // them from content/cities/cities.json, content/extra/cities.json and content/extra/reno-cities.json, so Publish writes
 // the city's values back into its entry in that file (src/contentTypes/clientCities.ts). npm run import:all fills it.
+// The office that serves the city is in content/city-regions.json (src/contentTypes/cityRegions.ts): a super admin moves a
+// city to another office, and Publish then writes that file too.
 import { APIError, type CollectionConfig, type Field } from 'payload';
-import { assertCanPublish, siteAccess } from '../access/roles';
+import { assertCanPublish, isSuper, siteAccess } from '../access/roles';
 import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
@@ -20,6 +22,7 @@ import {
   seoElsewhere,
   type ClientCitySource,
 } from '../contentTypes/clientCities';
+import { isOffice, movedCity, moveProblem, officeName, officeOf, OFFICES, REGIONS_FILE } from '../contentTypes/cityRegions';
 import { restoreAsDraft } from './restoreAsDraft';
 
 const has = (data: Record<string, any> | undefined, key: string) => String(data?.keys ?? '').split(' ').includes(key);
@@ -99,7 +102,9 @@ export const ClientCityPages: CollectionConfig = {
   hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
-        if (context.importing || data._status !== 'published' || !originalDoc) return data;
+        if (context.importing || !originalDoc) return data;
+        if (data.office != null && !isOffice(data.office)) throw new APIError(`Not saved. "${data.office}" is not an office. Choose one of the list.`, 400, null, true);
+        if (data._status !== 'published') return data;
         assertCanPublish(req, originalDoc);
 
         const source = originalDoc.source as ClientCitySource;
@@ -137,18 +142,48 @@ export const ClientCityPages: CollectionConfig = {
         const problem = cityProblem(values, siteValues, labels, originalDoc.path);
         if (problem) throw new APIError(problem, 400, null, true);
 
+        // the office, merged the same way; an empty one was never loaded here (before the import) and changes nothing
+        const regions = await store.read(REGIONS_FILE);
+        const siteOffice = regions && officeOf(regions.text, originalDoc.path);
+        const wanted = (data.office === undefined ? originalDoc.office : data.office) || loadedDoc.office;
+        const merged = mergeValues({ office: 'Regional Office' }, { office: loadedDoc.office }, { office: wanted }, { office: siteOffice });
+        if (wanted !== loadedDoc.office && wanted !== siteOffice && !isSuper(req)) throw new APIError('Not published. Only a super admin can move a city to another office.', 403, null, true);
+        if (merged.clash.length)
+          throw new APIError(`Not published. The Regional Office on the website is ${siteOffice ? officeName(siteOffice) : 'not set'}, not the one loaded here. Re-import (npm run import:all -- client-cities), then make your change.`, 409, null, true);
+        const office = merged.values.office as string | null;
+        const moves = Boolean(regions && office && office !== siteOffice);
+        const wrong = moves && moveProblem(regions!.text, originalDoc.path, office!);
+        if (wrong) throw new APIError(`Not published. Regional Office: ${wrong}.`, 400, null, true);
+        data.office = office;
+
         const { text: next, changed } = clientCitiesJsonFromEdit(source, cur.text, originalDoc.path, values);
         const synced = clientCityFromEntry(source, originalDoc.path, clientCityEntries(source, next).find(([p]) => p === originalDoc.path)![1]);
         for (const k of ['options', 'stats', 'hero_checks', 'nearby']) if (synced[k] === null) delete synced[k];
         Object.assign(data, synced);
-        if (!changed) return data;
 
         const who = (req.user as { name?: string } | null)?.name || 'a CMS user';
-        try {
-          data.fileSha = await store.write(file, next, cur.sha, `CMS city: ${originalDoc.path}, by ${who}`);
-        } catch (e) {
-          if (e instanceof ConflictError) throw new APIError(`${e.message}. Re-import before editing.`, 409, null, true);
-          throw e;
+        if (changed) {
+          try {
+            data.fileSha = await store.write(file, next, cur.sha, `CMS city: ${originalDoc.path}, by ${who}`);
+          } catch (e) {
+            if (e instanceof ConflictError) throw new APIError(`${e.message}. Re-import before editing.`, 409, null, true);
+            throw e;
+          }
+        }
+        if (moves) {
+          // the second file: when it fails, the texts are on the website already, and publishing again writes only the office
+          try {
+            await store.write(REGIONS_FILE, movedCity(regions!.text, originalDoc.path, office!), regions!.sha, `CMS city: ${originalDoc.path} moved from ${officeName(siteOffice!)} to ${officeName(office!)}, by ${who}`);
+          } catch (e) {
+            req.payload.logger.error(e);
+            const why = e instanceof ConflictError ? 'someone changed the list of offices at the same moment' : e instanceof APIError ? e.message : 'the files of the website could not be written';
+            throw new APIError(
+              `${changed ? 'Only partly published. Saved: the texts of the city. Not saved: the' : 'Not published. Nothing was saved, also not the'} move from ${officeName(siteOffice!)} to ${officeName(office!)} (${why}). Publish again to finish.`,
+              e instanceof ConflictError ? 409 : e instanceof APIError ? e.status : 500,
+              null,
+              true,
+            );
+          }
         }
         return data;
       },
@@ -161,6 +196,32 @@ export const ClientCityPages: CollectionConfig = {
     { name: 'keys', type: 'text', admin: { hidden: true } },
     { name: 'source', type: 'select', required: true, options: ['main', 'office', 'reno'], admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
     { name: 'path', type: 'text', required: true, admin: { readOnly: true, position: 'sidebar', components: { Field: SUPER_ONLY } } },
+    {
+      // not "region": that is a text of the page
+      name: 'office',
+      label: 'Regional Office',
+      type: 'select',
+      options: OFFICES,
+      // a city never moves between Reno and a California office
+      filterOptions: ({ data, options }) => options.filter((o) => ((typeof o === 'string' ? o : o.value) === 'reno') === (data?.office === 'reno')),
+      // read only for the other roles, and for a city of the Reno office
+      access: { update: ({ req, doc }) => isSuper(req) && doc?.office !== 'reno' },
+      hooks: {
+        // also in a draft, which Payload does not check. Here, because a value the user may not change is taken out after this
+        beforeValidate: [
+          ({ value, originalDoc, context, req }) => {
+            if (!context.importing && isSuper(req) && value && (value === 'reno') !== (originalDoc?.office === 'reno'))
+              throw new APIError('Not saved. Regional Office: a city cannot move between Reno and a California office.', 400, null, true);
+            return value;
+          },
+        ],
+      },
+      admin: {
+        position: 'sidebar',
+        isClearable: false,
+        description: 'The office whose site shows this city. A super admin can choose another one: after Publish the page moves to that office, and its earlier addresses redirect there. Cities of the Reno office stay with Reno.',
+      },
+    },
     {
       type: 'tabs',
       tabs: [

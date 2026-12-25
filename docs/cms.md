@@ -484,3 +484,39 @@ Under the first text of the home screen, one line says if the website has the pu
 - The home screen opens first and asks afterwards. It asks again every 15 seconds while the website is updating, and stops
   when the build is done, when the tab is hidden, or after 5 answers without a state. Coming back to the tab asks again.
 - Without `GITHUB_TOKEN` (a CMS on your computer) there is no line and no request.
+
+## Regional Office: moving a city to another office (CMS45, 2026-12-25)
+
+Every city page is at `/<office>/cities/<slug>/`. `content/city-regions.json` says which office serves which city; its
+keys are the cities' oldest addresses, which are also the `path` of their records in **City pages**. The dropdown
+**Regional Office** (field `office`; `region` is a text of the page) changes it. Code: `src/collections/ClientCityPages.ts`,
+`src/contentTypes/cityRegions.ts`; on the website `lib/regions.mjs`.
+
+- **Only a super admin moves a city.** The other roles see the office read-only; a value they send is ignored.
+- **Publish** writes the new office into that city's entry. Save Draft and "Restore as draft" write nothing. Restore of a
+  version with another office is a move, with the same rules.
+- The office the city leaves goes into its entry as an earlier address, in `before`. A city that never moved has no `before`:
+
+  ```json
+  "/cities/davis-adu-builder/": {
+   "office": "stockton",
+   "slug": "davis",
+   "name": "Davis",
+   "before": [
+    "/sacramento/cities/davis/"
+   ]
+  }
+  ```
+
+  The website redirects the oldest address and each one in `before` straight to the current one, and changes links to them.
+  Moved back, the current address comes out of `before`, so nothing redirects in a circle. The website's build stops when an
+  address in `before` is also the address of a city.
+- **Refused (400):** an unknown office (also in a draft); a move between Reno and a California office, also for the four
+  California towns of the Reno office; an address another city has or had; moving the last city out of an office.
+- **Two files, two commits:** the texts first, then `city-regions.json`, after every check. When the second one fails, the
+  message says what was saved; publishing again writes only the rest.
+- **A newer office on the website stays** when the editor did not change the office; a move over it is refused (409).
+- **Site** (`franchise`) comes from `path` and does not change: who sees a city in the CMS stays the same.
+- **After the deploy** (migration `20261225_080121_cms45_regional_office`): `npm run import:all -- client-cities`. Until then the
+  field is empty, which means "not loaded": texts can be published, a move is refused (409), and the file is not changed.
+- Checks: `npm run roundtrip:all` (every allowed move and back), `npm run check:all`, `npm test`.
