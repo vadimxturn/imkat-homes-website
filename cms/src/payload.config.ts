@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { APIError, buildConfig, type Plugin } from 'payload';
 import { postgresAdapter } from '@payloadcms/db-postgres';
 import { lexicalEditor } from '@payloadcms/richtext-lexical';
+import { resendAdapter } from '@payloadcms/email-resend';
 import { s3Storage } from '@payloadcms/storage-s3';
 import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob';
 import sharp from 'sharp';
@@ -25,6 +26,26 @@ import { noUnpublish } from './admin/noUnpublish';
 import { isLocalDb } from './localDb';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
+
+const parseFrom = (raw: string) => {
+  const m = raw.trim().match(/^(.+?)\s*<([^>]+)>$/);
+  return m
+    ? { name: m[1].replace(/^["']|["']$/g, '').trim() || 'IMKAT CMS', address: m[2].trim() }
+    : { name: 'IMKAT CMS', address: raw.trim() };
+};
+
+// Password reset emails need BOTH RESEND_API_KEY and EMAIL_FROM; without them, Payload logs that no email adapter is set.
+const email =
+  process.env.RESEND_API_KEY && process.env.EMAIL_FROM
+    ? (() => {
+        const from = parseFrom(process.env.EMAIL_FROM);
+        return resendAdapter({
+          apiKey: process.env.RESEND_API_KEY,
+          defaultFromAddress: from.address,
+          defaultFromName: from.name,
+        });
+      })()
+    : undefined;
 
 // Uploaded photos: Vercel Blob (BLOB_READ_WRITE_TOKEN), or S3 (S3_BUCKET), or cms/media/ on this computer.
 //   disablePayloadAccessControl: a photo's address is its public one, which the website can show; otherwise it would be
@@ -107,6 +128,7 @@ export default buildConfig({
   collections: [SitePages, ClientCityPages, LandingPages, ModelPages, PackagePages, FaqSets, GoogleReviews, FranchisePages, CityPages, Projects, Events, Posts, SeoPages, Media, Franchises, Users].map((c) => ({ ...c, admin: { ...c.admin, hideAPIURL: true } })),
   globals: [SiteSettings, CityLayouts],
   plugins: [...plugins, directUploads, noUnpublish],
+  ...(email ? { email } : {}),
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   db: postgresAdapter({
