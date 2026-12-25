@@ -68,3 +68,17 @@ style files. Z2 and Z3 make both smaller. 33 photos are over 1.5 MB, the largest
   | `/interior/` | 6.9 s | 4.5 s | 1.3 MB | 1.2 MB |
 
   Still heavy, because no smaller copy exists on the server: a 6.8 MB drawing on `/attached-adu/`, a 21 MB animated picture, the home page's phone photo (290 KB), about 50 small background pictures and about 110 PNG photos whose "small" copies are still up to 1.5 MB.
+
+## Launch steps (moved here from `PENDING-TASKS.md`, 2026-12-25)
+
+Not part of the development task board (owner, 2026-12-25).
+
+| # | Step | Who | Notes |
+|---|------|-----|-------|
+| L2 | Set `NEXT_PUBLIC_SITE_URL=https://imkatconstruction.com` in Vercel (production) | Client | Not done: `/robots.txt` on the test site still blocks everything, on purpose. Do it on launch day, then deploy again |
+| L3 | Point the domain to Vercel | Client | Not done: the domain still shows WordPress |
+| L4 | Check `/robots.txt` and `/sitemap.xml` on the real domain, then send the sitemap to Google Search Console | Client, Claude can check the files | After L2 and L3 |
+| L5 | Send one test of every form and confirm it arrives | Client, with Claude | After L3 |
+| L6 | Check the old addresses again on the real domain | Claude | After L3 |
+
+Keep the WordPress site running until L5 and L6 pass.

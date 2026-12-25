@@ -882,8 +882,20 @@
       div.textContent = text;
       form.appendChild(div);
     };
+    // Trap for spam robots: a field nobody sees, refused by the server when filled (lib/leadChecks.ts). It has the
+    // classes of a form step that is not open yet, so a robot cannot tell it from the real ones.
+    var addTrap = function (form) {
+      var box = document.createElement('div');
+      box.className = 'e-form__step elementor-hidden';
+      box.style.display = 'none';
+      box.setAttribute('aria-hidden', 'true');
+      // the data- attributes tell password managers to leave it alone
+      box.innerHTML = '<input type="text" name="form_fields[reference_link]" value="" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-bwignore="true" data-form-type="other">';
+      form.appendChild(box);
+    };
     $all('form.elementor-form').forEach(function (form) {
       var stepper = buildSteps(form);
+      addTrap(form);
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         if (!form.checkValidity()) { form.reportValidity(); return; }
