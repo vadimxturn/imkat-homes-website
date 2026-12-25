@@ -955,5 +955,19 @@ await part('Blog: categories (CMS34)', async () => {
   await put();
 });
 
+await part('Blog: tags stay in the CMS (CMS34)', async () => {
+  const [post] = await list(superAdmin, 'posts', `${is('kind', 'wordpress')}&${is('site', 'reno')}&sort=path`);
+  const saved = await publish(reno, 'posts', post!.id, { tags: [' kitchen ', 'Kitchen', '', 'to  check'] });
+  check('tags are saved, tidied', saved.status === 200 && JSON.stringify((await get('posts', post!.id)).tags) === '["Kitchen","to check"]', (await get('posts', post!.id)).tags);
+  check('no file changes', !changedFiles().length, changedFiles());
+  check('the list can be filtered by a tag', (await list(superAdmin, 'posts', 'where[tags][in][0]=Kitchen')).map((d) => d.id).join() === String(post!.id));
+  check('the list can be searched by a tag', (await list(superAdmin, 'posts', 'where[or][0][tags][like]=to check')).map((d) => d.id).join() === String(post!.id));
+  await refused('Tags as another franchise', [403, 404], () => publish(sacramento, 'posts', post!.id, { tags: ['x'] }), () => get('posts', post!.id));
+  await publish(reno, 'posts', post!.id, { h1: `${post!.h1} edited` });
+  check('another edit keeps them, and they are not in the file', (await get('posts', post!.id)).tags?.length === 2 && !fs.readFileSync(path.join(root, `content/blog-posts/reno/${post!.slug}.json`), 'utf8').includes('to check'));
+  resetFiles();
+  await payload.update({ collection: 'posts', id: post!.id, data: { ...post!, tags: [], _status: 'published' } as never, context: { importing: true }, overrideAccess: true });
+});
+
 console.log(failed.length ? `\n${failed.length} of ${checks} checks FAILED:\n${failed.map((f) => `- ${f}`).join('\n')}` : `\nall ${checks} checks passed`);
 process.exit(failed.length ? 1 : 0);

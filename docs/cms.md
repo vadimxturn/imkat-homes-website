@@ -522,7 +522,7 @@ keys are the cities' oldest addresses, which are also the `path` of their record
   field is empty, which means "not loaded": texts can be published, a move is refused (409), and the file is not changed.
 - Checks: `npm run roundtrip:all` (every allowed move and back), `npm run check:all`, `npm test`.
 
-## Blog tools: dates, categories (CMS34, 2026-12-25)
+## Blog tools: dates, categories, tags (CMS34, 2026-12-25)
 
 After the deploy (migration `20261225_113505_cms34_blog_tools`): `npm run import:all -- blog-categories`.
 
@@ -558,3 +558,7 @@ hook and checks as the Publish button. Code: `src/collections/Posts.ts`, `PostSc
 - **On the website** a new category gets its button before "Featured" on the blog that has a published post with it
   (`lib/blogList.js`, `withBlogPosts` in `lib/data/postEdits.ts`). With the six of the beginning the pages are as before.
 - The 20 Reno guide articles are not in the blog list, so their category makes no button.
+
+### Tags
+
+**Tags** on a post are for searching and filtering the list in the CMS. They are never written to a file.
