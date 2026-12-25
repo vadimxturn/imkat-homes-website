@@ -192,8 +192,25 @@ send `_status: 'published'` or `draft: true`. The Unpublish button of the lists 
 
 - With Vercel Blob or S3 a photo's address is now its public one. Before, the CMS wrote `/api/media/…` into the page, an
   address the website does not have. A photo without a public address (no storage set up) is refused on Publish.
-- The storage needs two columns in `media` that the migrations did not have; they are in `…_project_pages` and exist
-  with and without a storage.
+- The storage needs columns in `media` (`_objectKey`, etc.) from `…_project_pages` and later migrations; they exist
+  with and without a storage (`alwaysInsertFields: true`).
+- **From the browser straight to Vercel Blob (`clientUploads: true`):** Vercel refuses requests over 4.5 MB, so a photo does
+  not pass through the CMS server. Only super and franchise admins get a place for a file; an SEO editor or someone who is
+  not logged in gets 403. The store must be **public** (a private one refuses every upload).
+- **Every photo has its own address:** `<random folder>/<name>-<random part>.jpg`. The random part in the name comes from
+  `directUploads` in `payload.config.ts`. Do not remove it: without it, for a name that is already in Photos, the plugin
+  (3.97.0) saves an address without a file, and a third photo with that name replaces the second. `addRandomSuffix` does
+  the same for the files that do go through the CMS server (SVG, a photo cropped later).
+- **Only images:** another file is refused before the upload. The message then is the plugin's own: "Failed to initialize
+  Vercel Blob client upload". A file that only pretends to be an image is refused after the upload; it gets no entry in
+  Photos, but stays in the store until someone deletes it in Vercel.
+- **Deleting a photo, or giving its entry another file:** only a super admin deletes. The old file is removed from the store,
+  but published pages keep its address and show a broken photo (people who saw it before may still see it from their
+  browser). Put another photo on those pages and publish them first.
+
+Tested with the real store on 2026-12-25 (CMS39): JPG, PNG, WebP and a photo of 4.9 MB in the browser, the same name three
+times, replace, crop, SVG, delete; published in a project, an event, a post, website pages and a city page, and seen on the
+built website.
 
 ## Franchises on the website (CMS5, 2026-12-21)
 
@@ -320,7 +337,7 @@ in the home screen and the page editor. Colours are in `src/app/(payload)/ui.css
 look from `custom.css`. Tailwind's reset works only inside `.uis`, so Payload's screens are not affected. This is the
 CMS only; the website's design is not touched.
 
-Not tested: choosing an uploaded photo in the page editor (the test database had none).
+Choosing an uploaded photo in the page editor: tested in CMS39.
 
 ## New projects and events (CMS11, 2026-12-22)
 
@@ -347,7 +364,7 @@ Not tested: choosing an uploaded photo in the page editor (the test database had
 - Migration `20261222_070219_new_entries` runs with the deploy. It only adds columns; no import is needed.
 - Check: `npm run roundtrip:all` also writes and reads a new project and event for both sites.
 
-Not tested: a new entry with an uploaded photo (uploads need the Blob store, CMS13; photo addresses work).
+Not tested: a new entry with an uploaded photo (existing entries: tested in CMS39).
 
 ## Blog posts (CMS10, 2026-12-22)
 
@@ -379,7 +396,7 @@ posts and makes new ones. One form for every post: title, photo, article, catego
   `--reset <path>` takes the live text. `tools/blog_categories.py` keeps a category changed in the CMS.
 - Check: `npm run roundtrip:all` writes every post back unchanged, and a new post for both blogs.
 
-Not tested: a post with an uploaded photo (CMS13; photo addresses work).
+A post with the address of an uploaded photo: tested in CMS39. Not tested: choosing it on the post's screen.
 
 ## Models, packages, city ad pages, shared questions, reviews (CMS12, 2026-12-22)
 
