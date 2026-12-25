@@ -94,6 +94,10 @@ Owner checklist to deploy `cms/` (do not run or commit secrets):
    - `SITE_URL` — `https://imkatconstruction.com`
    - `BLOB_READ_WRITE_TOKEN` — from a Vercel Blob store connected to this project (Storage tab): photo uploads; without it
      uploads are lost on Vercel
+   - `RESEND_API_KEY` — Resend API key for password reset emails
+   - `EMAIL_FROM` — verified Resend sender address (e.g. `name@domain` or `IMKAT CMS <name@domain>`); without both
+     `RESEND_API_KEY` and `EMAIL_FROM`, the CMS still starts and logs that emails are off. Reset links use the online CMS
+     address (`VERCEL_PROJECT_PRODUCTION_URL` / `VERCEL_URL` on Vercel, or `CMS_URL` if overridden), never `localhost`
 5. **First login & initial import:** after deploy, open `https://<cms-domain>/admin` to create the first admin user, then run `npm run import && npm run import:all` once against the production `DATABASE_URL` to load the 249 city pages, layouts, site settings, posts, and models.
 
 ## Review notes (session CMS, 2026-12-17)
