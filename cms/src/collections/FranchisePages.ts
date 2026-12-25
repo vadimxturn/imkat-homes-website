@@ -38,7 +38,13 @@ export const FranchisePages: CollectionConfig = {
   hooks: restoreAsDraft({
     beforeChange: [
       async ({ data, originalDoc, req, context }) => {
-        if (context.importing || data._status !== 'published' || !originalDoc) return data;
+        if (context.importing || !originalDoc) return data;
+        // Payload drops content fields an SEO editor cannot update during restore; keep the entry's own values
+        if (!contentEditor({ req })) {
+          const seo = Object.fromEntries([...SEO_PARTS, '_status'].filter((k) => data[k] !== undefined).map((k) => [k, data[k]]));
+          data = { ...originalDoc, ...seo };
+        }
+        if (data._status !== 'published') return data;
         assertCanPublish(req, originalDoc, true);
         const cur = await readFranchiseFile(originalDoc.franchise);
         if (!cur) throw new APIError(`The file of ${originalDoc.franchise} is missing.`, 500, null, true);
