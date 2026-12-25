@@ -1,0 +1,514 @@
+{
+  "topStrip": [
+    {
+      "id": "facebook",
+      "address": "https://www.facebook.com/p/IMKAT-Construction-100076901971676/"
+    },
+    {
+      "id": "instagram",
+      "address": "https://www.instagram.com/imkat.homes/?hl=en"
+    },
+    {
+      "id": "refer",
+      "text": "Refer",
+      "address": "/reno/refer-a-client/"
+    },
+    {
+      "id": "our-locations",
+      "text": "Our Locations",
+      "address": "/reno/our-offices/"
+    }
+  ],
+  "menu": [
+    {
+      "id": "home",
+      "text": "Home",
+      "address": "/reno/",
+      "homeHeader": {
+        "address": "/reno"
+      }
+    },
+    {
+      "id": "about-us",
+      "text": "About Us",
+      "items": [
+        {
+          "id": "about",
+          "text": "About",
+          "address": "/reno/about-us/",
+          "eyebrow": "Trusted by Homeowners Across the U.S.",
+          "description": "Learn who we are, how we build, and why homeowners trust us with their ADU projects.",
+          "button": "Learn More About IMKAT",
+          "phone": {
+            "text": "About Us"
+          }
+        },
+        {
+          "id": "adu-process",
+          "text": "ADU Process",
+          "address": "/reno/adu-process/",
+          "description": "A step-by-step overview of how IMKAT takes your ADU from concept… to permits… to construction."
+        },
+        {
+          "id": "events",
+          "text": "Events",
+          "address": "/reno/open-event/",
+          "description": "Visit our build sites, tour completed ADUs, and meet the team in person."
+        },
+        {
+          "id": "careers",
+          "text": "Careers",
+          "address": "/reno/career/",
+          "description": "Explore opportunities to grow your career with IMKAT."
+        }
+      ]
+    },
+    {
+      "id": "our-services",
+      "text": "Our Services",
+      "items": [
+        {
+          "id": "adu-retirement",
+          "text": "ADU Retirement",
+          "address": "/reno/adu-retirement/",
+          "description": "Comfortable backyard homes for aging loved ones."
+        },
+        {
+          "id": "adu-for-investors",
+          "text": "ADU for Investors",
+          "address": "/reno/adus-for-investors/",
+          "description": "Maximize rental income with high-ROI ADUs."
+        },
+        {
+          "id": "adu-financing",
+          "text": "ADU Financing",
+          "address": "/reno/adu-finance/",
+          "description": "Flexible financing options to fit your budget."
+        },
+        {
+          "id": "attached-adus",
+          "text": "Attached ADUs",
+          "address": "/reno/detached-adu/",
+          "description": "Private standalone backyard homes for any use.",
+          "phone": {
+            "text": "Detached ADUs"
+          }
+        },
+        {
+          "id": "pool-house-adus",
+          "text": "Pool House ADUs",
+          "address": "/reno/pool-house-adu-builder-reno/",
+          "description": "Stylish guest suites or entertainment spaces.",
+          "only": "computer"
+        },
+        {
+          "id": "tiny-home-builder",
+          "text": "Tiny Home Builder",
+          "address": "/reno/tiny-home-builder/",
+          "description": "Custom tiny homes built for smart, efficient living."
+        },
+        {
+          "id": "garage-conversion-adus",
+          "text": "Garage Conversion ADUs",
+          "address": "/reno/garage-conversion-cost-reno/",
+          "description": "Turn unused garage space into a comfortable, functional ADU.",
+          "phone": {
+            "text": "Garage Conversions"
+          }
+        },
+        {
+          "id": "build-your-adu-the-right-way",
+          "text": "Build Your ADU the Right Way",
+          "description": "Complete design, engineering, and permitting handled by one expert team.",
+          "button": "Get an Estimate",
+          "opensPopup": true,
+          "only": "computer"
+        }
+      ]
+    },
+    {
+      "id": "adu-models",
+      "text": "ADU Models",
+      "phone": {
+        "place": 5
+      },
+      "items": [
+        {
+          "id": "build-your-adu-the-right-way",
+          "text": "Build Your ADU the Right Way",
+          "description": "Complete design, engineering, and permitting handled by one expert team.",
+          "button": "Get an Estimate",
+          "opensPopup": true,
+          "only": "computer"
+        },
+        {
+          "id": "1-bedroom-adu-models",
+          "text": "1 Bedroom ADU Models",
+          "address": "/reno/1-bedroom-adu-model/",
+          "description": "Compact, efficient layouts perfect for guests or small rentals."
+        },
+        {
+          "id": "2-bedroom-adu-models",
+          "text": "2 Bedroom ADU Models",
+          "address": "/reno/2-bedroom-adu-models/",
+          "description": "Maximize rental income with high-ROI ADUs."
+        },
+        {
+          "id": "3-bedroom-adu-models",
+          "text": "3 Bedroom ADU Models",
+          "address": "/reno/3-bedroom-adu-models/",
+          "description": "Spacious models ideal for multi-gen living or high-value rentals."
+        },
+        {
+          "id": "duplex-adu-models",
+          "text": "Duplex ADU Models",
+          "address": "/reno/duplex-adu-models/",
+          "description": "Two independent units under one roof perfect for investors"
+        },
+        {
+          "id": "customize-your-adu",
+          "text": "Customize Your ADU",
+          "tag": "New",
+          "address": "/reno/customize-adu/",
+          "description": "Fully personalize layouts, finishes, and features to match your vision."
+        },
+        {
+          "id": "retirement-adu-models",
+          "text": "Retirement ADU Models",
+          "address": "/reno/adu-retirement/",
+          "description": "Senior-friendly plans focused on accessibility, comfort, and peace of mind."
+        }
+      ]
+    },
+    {
+      "id": "pre-construction",
+      "text": "Pre-Construction",
+      "phone": {
+        "text": "Pre-construction",
+        "place": 4
+      },
+      "items": [
+        {
+          "id": "start-your-pre-construction-with-confidence",
+          "text": "Start Your Pre-Construction With Confidence",
+          "address": "/reno/pre-construction/",
+          "description": "Get expert design, engineering, and permit management, all handled by one coordinated team.",
+          "button": "Learn More About Pre-construction",
+          "phone": {
+            "text": "Pre-Construction"
+          }
+        },
+        {
+          "id": "adu-design",
+          "text": "ADU Design",
+          "address": "/reno/adu-design/",
+          "description": "Custom floor plans, layouts, and elevations created to match your property and lifestyle."
+        },
+        {
+          "id": "adu-engineering",
+          "text": "ADU Engineering",
+          "address": "/reno/engineering/",
+          "description": "Structural, Title-24, and code-accurate plan sets that ensure safety and faster approvals."
+        },
+        {
+          "id": "adu-permitting",
+          "text": "ADU Permitting",
+          "address": "/reno/permits/",
+          "description": "Complete permit management: submissions, revisions, resubmittals, and final approval handled for you."
+        }
+      ]
+    },
+    {
+      "id": "our-projects",
+      "text": "Our Projects",
+      "address": "/reno/adu-projects/",
+      "phone": {
+        "text": "Our Project"
+      }
+    },
+    {
+      "id": "areas-we-serve",
+      "text": "Areas We Serve",
+      "address": "/reno/cities/"
+    },
+    {
+      "id": "resources",
+      "text": "Resources",
+      "items": [
+        {
+          "id": "adu-models",
+          "text": "ADU Models",
+          "address": "/reno/adu-models/",
+          "eyebrow": "Trusted by Homeowners Across the U.S.",
+          "description": "Explore move-in-ready layouts designed for comfort, function, and full California code compliance.",
+          "button": "Explore ADUs",
+          "only": "computer"
+        },
+        {
+          "id": "interior-design-packages",
+          "text": "Interior Design Packages",
+          "address": "/reno/interior/",
+          "description": "Curated design packages to help you style your ADU interior with modern finishes, cohesive themes, and optimized layouts."
+        },
+        {
+          "id": "blogs",
+          "text": "Blogs",
+          "address": "/reno/blog/",
+          "description": "Insights, guides, and tips to help you plan, build, and optimize your ADU project."
+        },
+        {
+          "id": "faq",
+          "text": "FAQ",
+          "address": "/reno/faq/",
+          "description": "Quick answers to the most common ADU questions: permitting, costs, timelines, requirements, and more."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "text": "Contact",
+      "address": "/reno/contact-us/"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "get-an-estimate",
+      "text": "Get an Estimate",
+      "opensPopup": true
+    },
+    {
+      "id": "menu",
+      "text": "Menu",
+      "opensPopup": true
+    }
+  ],
+  "footerInstagram": [
+    {
+      "id": "follow-us",
+      "text": "Follow us"
+    },
+    {
+      "id": "see-what-we-re",
+      "text": "See What We’re"
+    },
+    {
+      "id": "building-on-instagram",
+      "text": "Building on Instagram"
+    },
+    {
+      "id": "follow-us-on",
+      "text": "Follow Us on",
+      "address": "https://www.instagram.com/imkat.homes/?hl=en"
+    }
+  ],
+  "footerMarquee": [
+    {
+      "id": "250-adus-built-across-california",
+      "text": "250+ ADUs Built Across California"
+    },
+    {
+      "id": "design-permits-build-all-in-one",
+      "text": "Design • Permits • Build • All In One"
+    },
+    {
+      "id": "expand-your-space-not-your-mortgage",
+      "text": "Expand Your Space, Not Your Mortgage"
+    }
+  ],
+  "footerContact": [
+    {
+      "id": "contact-imkatconstruction-com",
+      "text": "contact@imkatconstruction.com",
+      "address": "mailto:contact@imkatconstruction.com"
+    }
+  ],
+  "footerColumns": [
+    {
+      "id": "company",
+      "text": "Company",
+      "items": [
+        {
+          "id": "home",
+          "text": "Home",
+          "address": "/reno/"
+        },
+        {
+          "id": "about-us",
+          "text": "About Us",
+          "address": "/reno/about-us/"
+        },
+        {
+          "id": "events",
+          "text": "Events",
+          "address": "/reno/open-event/"
+        },
+        {
+          "id": "careers",
+          "text": "Careers",
+          "address": "/reno/career/"
+        },
+        {
+          "id": "offices",
+          "text": "Offices",
+          "address": "/reno/our-offices/"
+        },
+        {
+          "id": "refer-a-client",
+          "text": "Refer A Client",
+          "address": "/reno/refer-a-client/"
+        }
+      ]
+    },
+    {
+      "id": "adu-services",
+      "text": "ADU Services",
+      "items": [
+        {
+          "id": "adu-financing",
+          "text": "ADU Financing",
+          "address": "/reno/adu-finance/"
+        },
+        {
+          "id": "custom-homes",
+          "text": "Custom Homes",
+          "address": "/reno/customize-adu/"
+        },
+        {
+          "id": "pool-houses",
+          "text": "Pool Houses",
+          "address": "/reno/pool-house-adu-builder-reno/"
+        },
+        {
+          "id": "adu-interior-design",
+          "text": "ADU Interior Design",
+          "address": "/reno/adu-design/"
+        },
+        {
+          "id": "design-engineering-and-permits",
+          "text": "Design, Engineering & Permits",
+          "address": "/reno/pre-construction/"
+        }
+      ]
+    },
+    {
+      "id": "connect-with-us",
+      "text": "Connect With Us",
+      "items": [
+        {
+          "id": "facebook",
+          "text": "Facebook",
+          "address": "https://www.facebook.com/p/IMKAT-Construction-100076901971676/"
+        },
+        {
+          "id": "instagram",
+          "text": "Instagram",
+          "address": "https://www.instagram.com/imkat.homes/?hl=en"
+        },
+        {
+          "id": "google",
+          "text": "Google",
+          "address": "https://share.google/9baibGlCGS4khrfOt"
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "text": "Models",
+      "items": [
+        {
+          "id": "1-bedroom-adu",
+          "text": "1 Bedroom ADU",
+          "address": "/reno/1-bedroom-adu-model/"
+        },
+        {
+          "id": "2-bedroom-adu",
+          "text": "2 Bedroom ADU",
+          "address": "/reno/2-bedroom-adu-models/"
+        },
+        {
+          "id": "3-bedroom-adu",
+          "text": "3 Bedroom ADU",
+          "address": "/reno/3-bedroom-adu-models/"
+        },
+        {
+          "id": "duplex-adu-models",
+          "text": "Duplex ADU Models",
+          "address": "/reno/duplex-adu-models/"
+        },
+        {
+          "id": "retirement-adu",
+          "text": "Retirement ADU",
+          "address": "/reno/adu-retirement/"
+        },
+        {
+          "id": "customize-your-adu",
+          "text": "Customize Your ADU",
+          "address": "/reno/customize-adu/"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "text": "Resources",
+      "items": [
+        {
+          "id": "adu-financing",
+          "text": "ADU Financing",
+          "address": "/reno/adu-finance/"
+        },
+        {
+          "id": "blog",
+          "text": "Blog",
+          "address": "/reno/blog/"
+        },
+        {
+          "id": "contact",
+          "text": "Contact",
+          "address": "/reno/contact-us/"
+        },
+        {
+          "id": "our-projects",
+          "text": "Our Projects",
+          "address": "/reno/adu-projects/"
+        },
+        {
+          "id": "areas-we-serve",
+          "text": "Areas We Serve",
+          "address": "/reno/city/"
+        }
+      ]
+    },
+    {
+      "id": "legal-pages",
+      "text": "Legal Pages",
+      "items": [
+        {
+          "id": "privacy-policy",
+          "text": "Privacy Policy",
+          "address": "/reno/privacy-policy/"
+        },
+        {
+          "id": "terms-and-conditions",
+          "text": "Terms and Conditions",
+          "address": "/reno/terms-and-conditions/"
+        },
+        {
+          "id": "sitemap",
+          "text": "Sitemap",
+          "address": "/sitemap.xml"
+        }
+      ]
+    }
+  ],
+  "footerBottom": [
+    {
+      "id": "2026-imkat-homes-all-rights-reserved",
+      "text": "© 2026 IMKAT Homes. All rights reserved."
+    },
+    {
+      "id": "website-design-and-marketing-by-turn-media",
+      "text": "Website Design and Marketing by Turn Media",
+      "address": "http://turnxmedia.com/?utm_source=organic&utm_medium=refferal&utm_campaign=imkat"
+    }
+  ]
+}
