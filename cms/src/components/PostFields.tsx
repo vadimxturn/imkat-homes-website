@@ -1,7 +1,7 @@
 'use client';
 // The parts of the blog post form (collections/Posts.ts) Payload has no simple field for: the article in parts, the photo,
 // the category, the date and the page address. Built with the free UI Stacks components (components/ui/).
-import { useField, useFormFields } from '@payloadcms/ui';
+import { useField, useFormFields, useRowLabel } from '@payloadcms/ui';
 import type { DateFieldClientProps, JSONFieldClientProps, TextFieldClientProps } from 'payload';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, Plus, Trash2, Undo2 } from 'lucide-react';
@@ -109,13 +109,29 @@ export function PostPhoto({ path }: TextFieldClientProps & Path) {
   );
 }
 
+/** A row of the screen "Blog categories" */
+export function CategoryRow() {
+  const { data, rowNumber } = useRowLabel<{ name?: string }>();
+  return <span>{data?.name || `Category ${(rowNumber ?? 0) + 1}`}</span>;
+}
+
 export function PostCategory({ path }: TextFieldClientProps & Path) {
   const { value, setValue } = useField<string>({ path });
+  // the list of the screen "Blog categories"
+  const [names, setNames] = useState(CATEGORIES);
+  useEffect(() => {
+    const stop = new AbortController();
+    fetch('/api/globals/blog-categories?depth=0', { credentials: 'include', signal: stop.signal })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { categories?: { name: string }[] } | null) => { if (d?.categories?.length) setNames(d.categories.map((c) => c.name)); })
+      .catch(() => {});
+    return () => stop.abort();
+  }, []);
   return (
     <div className="uis field-type flex flex-col gap-2">
       <p className={label} id="post-category">Category</p>
       <div role="radiogroup" aria-labelledby="post-category" className="flex flex-wrap gap-1.5">
-        {CATEGORIES.map((c) => (
+        {names.map((c) => (
           <button
             key={c}
             type="button"

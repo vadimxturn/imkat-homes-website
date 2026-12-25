@@ -6,7 +6,7 @@
 //   guide      the 20 Reno guide articles: content/extra/reno-posts.json + content/extra/reno-posts/<id>.html
 import { setOff } from './newEntry';
 import { SEO_FILES, seoPagesJsonFromEdit } from './seoPages';
-import { equal, valueProblem } from './sitePages';
+import { equal, textProblem, valueProblem } from './sitePages';
 
 export const POSTS_FILE = 'content/extra/reno-posts.json';
 export const postHtmlFile = (id: string) => `content/extra/reno-posts/${id}.html`;
@@ -15,6 +15,31 @@ export const POST_SITES = ['main', 'reno'] as const;
 export type PostSite = (typeof POST_SITES)[number];
 export type PostKind = 'wordpress' | 'new' | 'guide';
 export const CATEGORIES = ['Cost & Financing', 'Laws & Permits', 'Design & Floor Plans', 'Planning & Building', 'Rental & Investment', 'Family & Retirement'];
+/** The names a post can have now: a super admin adds to them (globals/BlogCategories.ts). CATEGORIES is what it began with */
+export const CATEGORIES_FILE = 'content/settings/blog-categories.json';
+export const categoriesOf = (source: string | undefined): string[] => (source === undefined ? CATEGORIES : (JSON.parse(source) as string[]));
+export const categoriesText = (names: string[]) => JSON.stringify(names, null, 2) + '\n';
+/** The name in the blog page's filter, as slugOf in lib/data/postEdits.ts makes it */
+const categorySlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** Why this list cannot be saved, or null. `was`: the list as it is */
+export function categoriesProblem(names: string[], was: string[]): string | null {
+  if (!names.length) return 'The blog needs at least one category.';
+  // the filter's own two buttons
+  const slugs = new Map([['all', 'All Articles'], ['featured', 'Featured']]);
+  for (const name of names) {
+    if (!name) return 'A category has no name.';
+    const slug = categorySlug(name);
+    if (slugs.has(slug)) return `“${name}” is there twice: “${slugs.get(slug)}” is the same in the filter of the blog page.`;
+    slugs.set(slug, name);
+    if (was.includes(name)) continue;
+    if (!slug) return `“${name}” needs letters or numbers.`;
+    if (name.length > 40) return `“${name}” is too long: 40 characters at most.`;
+    // the same name is on the Reno blog
+    const p = /[<>{}`$\\"]|&#?\w+;/.test(name) ? 'holds code. Use only letters, numbers, spaces and & , . - / ( )' : textProblem(name, '', 'text', '/reno/blog/');
+    if (p) return `“${name}” ${p}.`;
+  }
+  return null;
+}
 
 type Obj = Record<string, any>;
 /** One part of the article: its heading, its name in the menu beside the article when that is another, its text */
@@ -150,7 +175,7 @@ export const isPostDate = (s: string) => DATE.test(s) && !Number.isNaN(Date.pars
 
 /** Why these values cannot go on the website, or null. `was`: what it shows now (null: a new post). Only changed values
  *  are looked at. */
-export function postProblem(kind: PostKind, path: string, was: PostValues | null, v: PostValues): string | null {
+export function postProblem(kind: PostKind, path: string, was: PostValues | null, v: PostValues, categories = CATEGORIES): string | null {
   const field = (label: string, now: string, k: 'text' | 'rich' | 'photo' = 'text') => ({ at: '', kind: k, label, now, own: true });
   for (const k of ['h1', 'title'] as const) {
     if (was && was[k] === v[k]) continue;
@@ -162,7 +187,7 @@ export function postProblem(kind: PostKind, path: string, was: PostValues | null
     const p = valueProblem(field('', was?.description ?? ''), v.description, path);
     if (p) return `Google description ${p}.`;
   }
-  if ((!was || was.category !== v.category) && !CATEGORIES.includes(v.category)) return 'Pick a category.';
+  if ((!was || was.category !== v.category) && !categories.includes(v.category)) return 'Pick a category.';
   if ((!was || was.date !== v.date) && !isPostDate(v.date)) return 'Pick a date.';
   if (!was || was.photo !== v.photo || was.photoAlt !== v.photoAlt) {
     if (!v.photo) return 'Choose a photo.';

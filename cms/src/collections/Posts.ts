@@ -9,6 +9,7 @@ import { SITE_OF, siteField } from '../access/sites';
 import { ConflictError, contentStore, type StoredFile } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
 import {
+  CATEGORIES_FILE, categoriesOf,
   blogFile, blogPath, guideFilesFromEdit, POST_LABELS, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem,
   postSeoText, postValues, RESERVED, type PostKind, type PostSite, type PostValues,
 } from '../contentTypes/posts';
@@ -233,12 +234,13 @@ export const Posts: CollectionConfig = {
         const edit = postValues({ ...doc, title: doc.title || doc.h1 });
         const first = kind === 'new' && (operation === 'create' || !originalDoc?.fileSha);
 
+        const categories = categoriesOf((await contentStore().read(CATEGORIES_FILE))?.text);
         let values: PostValues = edit;
         let files: Partial<Record<'file' | 'seo' | 'json' | 'html', StoredFile>> = {};
         let size = { photoWidth: doc.photoWidth as number | null, photoHeight: doc.photoHeight as number | null };
         if (first) {
           if (await addressTaken(site, slug)) throw refuse(`The website already uses ${doc.path}. Change the page address.`, 400);
-          const problem = postProblem(kind, doc.path, null, edit);
+          const problem = postProblem(kind, doc.path, null, edit, categories);
           if (problem) throw refuse(`Not published. ${problem}`, 400);
         } else {
           const { now, ...read } = await siteFiles(kind, site, slug);
@@ -252,7 +254,7 @@ export const Posts: CollectionConfig = {
           values = merged.values as PostValues;
           if (kind === 'wordpress') values.approved = current.approved;
           if (values.photo !== edit.photo) size = { photoWidth: now.photoWidth, photoHeight: now.photoHeight };
-          const problem = postProblem(kind, doc.path, current, values);
+          const problem = postProblem(kind, doc.path, current, values, categories);
           if (problem) throw refuse(`Not published. ${problem}`, 400);
         }
 

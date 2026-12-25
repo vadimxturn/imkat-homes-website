@@ -522,7 +522,9 @@ keys are the cities' oldest addresses, which are also the `path` of their record
   field is empty, which means "not loaded": texts can be published, a move is refused (409), and the file is not changed.
 - Checks: `npm run roundtrip:all` (every allowed move and back), `npm run check:all`, `npm test`.
 
-## Blog tools: dates (CMS34, 2026-12-25)
+## Blog tools: dates, categories (CMS34, 2026-12-25)
+
+After the deploy (migration `20261225_113505_cms34_blog_tools`): `npm run import:all -- blog-categories`.
 
 ### Publish on a date
 
@@ -544,3 +546,15 @@ hook and checks as the Publish button. Code: `src/collections/Posts.ts`, `PostSc
 - **Publish only.** A date together with "Take off the website" is refused. Payload's own `schedulePublish` is not used: it can
   also unpublish (CMS15), and shows a failure only in a hidden table.
 - Restoring an old version never brings its date back.
+
+### Categories
+
+**Blog categories** (super admin; `src/globals/BlogCategories.ts`) is the list a post can choose from, kept in
+`content/settings/blog-categories.json`. It has no drafts: Save writes the file.
+
+- **Refused (400):** an empty name, a name that is the same in the filter (other capitals or signs), code, a Nevada licence,
+  more than 40 characters; removing or renaming one that a post has, also in a draft. A list changed on the website since it
+  was loaded: 409.
+- **On the website** a new category gets its button before "Featured" on the blog that has a published post with it
+  (`lib/blogList.js`, `withBlogPosts` in `lib/data/postEdits.ts`). With the six of the beginning the pages are as before.
+- The 20 Reno guide articles are not in the blog list, so their category makes no button.

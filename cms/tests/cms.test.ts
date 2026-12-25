@@ -918,5 +918,42 @@ await part('Blog: publish on a date (CMS34)', async () => {
   }
 });
 
+await part('Blog: categories (CMS34)', async () => {
+  const FILE = 'content/settings/blog-categories.json';
+  const url = '/globals/blog-categories?depth=0';
+  const now = async () => (await api(superAdmin, 'GET', url)).body;
+  const was = await now();
+  const names = was.categories.map((c: Obj) => c.name) as string[];
+  const save = (who: User, list: string[]) => api(who, 'POST', url, { categories: list.map((name) => ({ name })) });
+  const put = () => payload.updateGlobal({ slug: 'blog-categories', data: { categories: names.map((name) => ({ name })) }, context: { importing: true }, overrideAccess: true });
+  const [post] = await list(superAdmin, 'posts', `${is('kind', 'wordpress')}&${is('site', 'main')}&sort=path`);
+  check('the six of today', names.length === 6 && JSON.stringify(JSON.parse(original.get(FILE)!.toString('utf8'))) === JSON.stringify(names), names);
+  for (const [who, name] of [[reno, 'a franchise admin'], [seo, 'an SEO editor'], [null, 'nobody']] as [User, string][]) await refused(`Add a category as ${name}`, [401, 403], () => save(who, [...names, 'Tiny Homes']), now, put);
+  check('others can read the list, to choose', (await api(reno, 'GET', url)).body.categories?.length === 6);
+  for (const [what, name] of [['an empty name', '  '], ['the same name', names[0]!], ['the same with other capitals', names[0]!.toUpperCase()], ['the same with other signs', 'Cost -- Financing'], ['the name of a button', 'Featured'], ['code', '<script>x</script>'], ['only signs', '&&'], ['a Nevada licence', 'Nevada Licensed Builders']])
+    await refused(`Add ${what}`, [400], () => save(superAdmin, [...names, name!]), now, put);
+  await refused('Remove a category that posts have', [400], () => save(superAdmin, names.slice(1)), now, put);
+  await refused('Rename a category that posts have', [400], () => save(superAdmin, ['Costs', ...names.slice(1)]), now, put);
+  await refused('Remove all', [400], () => save(superAdmin, []), now, put);
+  await refused('A post with a category that is not in the list', [400], () => publish(superAdmin, 'posts', post!.id, { category: 'Tiny Homes' }), () => get('posts', post!.id), () => resetEntry('posts', post!));
+
+  const added = await save(superAdmin, [...names, 'Tiny  Homes ']);
+  check('a category is added', added.status === 200, added.why);
+  check('only the list changes', JSON.stringify(changedFiles()) === JSON.stringify([FILE]) && JSON.stringify(JSON.parse(fs.readFileSync(path.join(root, FILE), 'utf8'))) === JSON.stringify([...names, 'Tiny Homes']), changedFiles());
+  check('a post can have it', (await publish(superAdmin, 'posts', post!.id, { category: 'Tiny Homes' })).status === 200);
+  check('it cannot be removed while a published post has it', (await save(superAdmin, names)).status === 400);
+  await publish(superAdmin, 'posts', post!.id, { category: post!.category });
+  await api(superAdmin, 'PATCH', `/posts/${post!.id}?draft=true`, { category: 'Tiny Homes', _status: 'draft' });
+  check('nor while a draft has it', (await save(superAdmin, names)).status === 400);
+  await payload.update({ collection: 'posts', id: post!.id, data: { ...post!, _status: 'published' } as never, context: { importing: true }, overrideAccess: true });
+  fs.writeFileSync(path.join(root, FILE), JSON.stringify([...names, 'Tiny Homes', 'From GitHub'], null, 2) + '\n');
+  check('a list changed on the website is not overwritten (409)', (await save(superAdmin, names)).status === 409 && /From GitHub/.test(fs.readFileSync(path.join(root, FILE), 'utf8')));
+  fs.writeFileSync(path.join(root, FILE), JSON.stringify([...names, 'Tiny Homes'], null, 2) + '\n');
+  const removed = await save(superAdmin, names);
+  check('a category no post has is removed, and the file is as before', removed.status === 200 && !changedFiles().includes(FILE), [removed.why, changedFiles()]);
+  resetFiles();
+  await put();
+});
+
 console.log(failed.length ? `\n${failed.length} of ${checks} checks FAILED:\n${failed.map((f) => `- ${f}`).join('\n')}` : `\nall ${checks} checks passed`);
 process.exit(failed.length ? 1 : 0);
