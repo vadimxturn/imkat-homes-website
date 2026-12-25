@@ -11,8 +11,6 @@ import { PROJECTS_DIR, PROJECT_SITES, newProjectFile, newProjectProblem, project
 import { addressTaken, pathOf, slugFrom, slugProblem } from '../src/contentTypes/newEntry';
 import { EVENTS_DIR, EVENT_SITES, dayEnd, eventFile, eventFileFromEdit, eventFromFile, eventProblem, newEventFile, newEventProblem } from '../src/contentTypes/events';
 import { same } from '../src/cityPages/convert';
-import { LAYOUTS, editToLayout, layoutToEdit, stringify, type LayoutFile } from '../src/cityPages/convert';
-import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 import { copyFranchise, fileWithPage, fileWithSettings, pageFromFile, pagePartsFromEdit, pagePartsOfFile, settingsFromFile, settingsToFile } from '../src/contentTypes/franchises';
 import { chainOf, equal, fieldsOf, followerWithOwnLists, keysOf, LIVE_PAGES_DIR, mergePlaces, outlineOf, pageText, pageWithValues, valueProblem, valuesOf, wholePage, type FamilyFile } from '../src/contentTypes/sitePages';
@@ -255,17 +253,6 @@ console.log('new project and event: written, read back and written again unchang
   const [base, own] = [JSON.parse(await read('content/faq/common.json')), JSON.parse(await read('content/faq/packages.json'))];
   for (const id of Object.keys(own.answers)) assert.ok(base.questions.some((q: any) => q.id === id), `packages.json: no question ${id}`);
 }
-
-// 6. CityLayouts (3 layouts)
-for (const id of LAYOUTS) {
-  const raw = await read(layoutFile(id));
-  const parsed = JSON.parse(raw) as LayoutFile;
-  const edit = layoutToEdit(id, parsed);
-  const { layout: next, changed } = editToLayout(id, parsed, edit);
-  assert.equal(changed.length, 0, `layout ${id} had unexpected changes`);
-  assert.equal(stringify(next), raw, `layout ${id} roundtrip mismatch`);
-}
-console.log(`${LAYOUTS.length} city layouts: written back unchanged`);
 
 // 7. SeoPages (content/wp/pages*.json)
 let seoCount = 0;

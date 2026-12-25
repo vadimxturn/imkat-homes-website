@@ -8,8 +8,6 @@ import { blogFile, blogPath, guideFilesFromEdit, POSTS_FILE, postFileText, postH
 import { eventFile, eventFileFromEdit } from '../src/contentTypes/events';
 import { projectFile, projectFileFromEdit } from '../src/contentTypes/projects';
 import { cleanValues, VALUE_TYPES } from '../src/contentTypes/valueTypes';
-import { LAYOUTS, editToLayout, layoutKey, type LayoutFile } from '../src/cityPages/convert';
-import { layoutFile } from '../src/globals/CityLayouts';
 import { SEO_FILES, seoPagesJsonFromEdit } from '../src/contentTypes/seoPages';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityValues } from '../src/contentTypes/clientCities';
 import { chainOf, outlineOf, pageWithValues, equal, type FamilyFile } from '../src/contentTypes/sitePages';
@@ -50,12 +48,6 @@ const evRes = await payload.find({ collection: 'events', limit: 500 });
 for (const d of evRes.docs) {
   const f = await store.read(eventFile(d.site, d.slug ?? ''));
   if (!f || eventFileFromEdit(f.text, d as any).changed) bad.push(`event ${d.key}`);
-}
-
-const layoutsDoc = (await payload.findGlobal({ slug: 'city-layouts' })) as Record<string, any>;
-for (const id of LAYOUTS) {
-  const f = await store.read(layoutFile(id));
-  if (f && editToLayout(id, JSON.parse(f.text) as LayoutFile, layoutsDoc[layoutKey(id)]).changed.length) bad.push(`layout ${id}`);
 }
 
 const seoRes = await payload.find({ collection: 'seo-pages', limit: 1000 });
@@ -119,7 +111,7 @@ for (const type of VALUE_TYPES) {
   }
 }
 
-console.log(`Checked: ${counts.join(', ')}, ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, 1 city-layouts (${LAYOUTS.length} layouts), ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events; ${bad.length} would change`);
+console.log(`Checked: ${counts.join(', ')}, ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events; ${bad.length} would change`);
 if (bad.length) console.log(bad.slice(0, 20).join('\n'));
 const empty = [spRes, cityRes, seoRes, postsRes, projRes, evRes].some((r) => !r.docs.length) || missing;
 if (empty) console.log('A collection is empty: run npm run import:all first');

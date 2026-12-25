@@ -532,7 +532,7 @@ await part('Unpublish is refused, a draft is still saved (CMS15)', async () => {
     await refused(`${slug}: a save without a status over a draft`, [400], () => api(superAdmin, 'PATCH', `/${slug}/${was.id}?depth=0`, edit(was)), now, putBack);
     await resetFully(slug, was);
   }
-  for (const slug of ['site-settings', 'city-layouts'] as const) {
+  for (const slug of ['site-settings'] as const) {
     const now = async () => (await api(superAdmin, 'GET', `/globals/${slug}?depth=0`)).body;
     const was = await now();
     const putBack = () => payload.updateGlobal({ slug, data: { ...was, _status: 'published' } as never, context: { importing: true } });
