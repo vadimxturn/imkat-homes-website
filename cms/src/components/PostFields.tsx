@@ -173,10 +173,11 @@ const toCalifornia = (at: Date) => {
   const p = Object.fromEntries(CALIFORNIA.formatToParts(at).map((x) => [x.type, x.value]));
   return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
 };
-/** The moment a date and time in California stands for; an hour that summer time skips becomes the next one */
+/** The moment a date and time in California stands for, or null; an hour that summer time skips becomes the one before.
+ *  While a year is typed the box gives 0002, 0020 and 0202 first: not a date yet */
 const fromCalifornia = (s: string): string | null => {
   const asUtc = Date.parse(`${s}:00Z`);
-  if (Number.isNaN(asUtc)) return null;
+  if (Number.isNaN(asUtc) || !/^[1-9]\d{3}-/.test(s)) return null;
   const off = (t: number) => Date.parse(`${toCalifornia(new Date(t))}:00Z`) - t;
   const first = asUtc - off(asUtc);
   return new Date(asUtc - off(first)).toISOString();
@@ -187,22 +188,30 @@ const says = (at: string) => new Date(at).toLocaleString('en-US', { timeZone: 'A
 export function PostSchedule({ path, on }: DateFieldClientProps & Path & { on?: boolean }) {
   const { value, setValue, initialValue } = useField<string | null>({ path });
   const problem = useFormFields(([f]) => f?.publishProblem?.value) as string | undefined;
+  // what the box holds while someone types. The form's value comes a moment later: written back into the box, it would make
+  // the browser forget the digits typed so far. Null: the box shows the form's value
+  const [text, setText] = useState<string | null>(null);
+  const half = Boolean(text) && !fromCalifornia(text!);
+  // a part is missing, or a day that does not exist (February 31): the browser shows it and gives an empty text
+  const [bad, setBad] = useState(false);
+  const isBad = (e: { currentTarget: HTMLInputElement }) => e.currentTarget.validity.badInput;
   const at = value ? new Date(value).toISOString() : null;
   const saved = at && initialValue && new Date(initialValue as string).toISOString() === at;
   return (
     <div className="uis field-type flex flex-col gap-1.5">
       {problem && !at && <p role="alert" className="rounded-md bg-danger-soft px-3 py-2 text-[12.5px] text-danger">{problem}</p>}
-      {!on && !at ? (
+      {!on && !at && !half && !bad ? (
         <>
           <p className={label}>Publish on a date</p>
           <p className="text-[12.5px] text-fg-muted">Switched off in this CMS. Ask the super admin.</p>
         </>
       ) : (
         <>
-          <Input type="datetime-local" label="Publish on a date" hint="California time. Empty: only the Publish button publishes." value={at ? toCalifornia(new Date(at)) : ''} onValueChange={(v) => setValue(v ? fromCalifornia(v) : null)} />
+          <Input type="datetime-local" label="Publish on a date" hint="California time. Empty: only the Publish button publishes." value={text ?? (at ? toCalifornia(new Date(at)) : '')} onValueChange={(v) => { setText(v); setValue(fromCalifornia(v)); }} onKeyUp={(e) => bad && setBad(isBad(e))} onBlur={(e) => { setBad(isBad(e)); if (!half) setText(null); }} />
+          {!at && (half || bad) && <p role="alert" className="text-[12.5px] text-danger">This is not a complete date, so no date is set.</p>}
           {at && !on && <p role="alert" className="rounded-md bg-danger-soft px-3 py-2 text-[12.5px] text-danger">Publishing on a date is switched off in this CMS, so this post will not be published on {says(at)}. Remove the date to publish it now, or ask the super admin.</p>}
           {at && on && <p className="text-[12.5px] text-fg-muted">{saved ? `Will be published on ${says(at)}.` : `Press “Save draft” to publish on ${says(at)}.`} It can take up to 5 minutes longer.</p>}
-          {at && <div><Button type="button" size="xs" variant="ghost" leadingIcon={<Undo2 />} onClick={() => setValue(null)}>Remove the date</Button></div>}
+          {at && <div><Button type="button" size="xs" variant="ghost" leadingIcon={<Undo2 />} onClick={() => { setText(null); setValue(null); }}>Remove the date</Button></div>}
         </>
       )}
     </div>
