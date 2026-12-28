@@ -70,6 +70,8 @@ Decided, nothing to do:
 | O24 | CMS30: who receives the error emails, and where are the database copies kept (a private place, it holds user accounts)? | The code is merged; it is switched on after the answer. The choices and prices are in `docs/cms-backup.md` |
 | O25 | In Vercel, website project > Firewall: a rate limit rule for the forms: path starts with `/api/lead`, method POST, 10 requests in 600 seconds per IP address, answer 429 | Goes with CMS37 |
 | O26 | Blog dates: set `CRON_SECRET` (a random text of 16 or more characters) in the CMS project in Vercel, then deploy | CMS34 is merged. Until then the post form says that dates are switched off |
+| O27 | Draft preview: log in to the online CMS, change a project, press “Save draft”, then “Preview draft”, and open the link after about three minutes | CMS28 is merged and set up (`docs/cms-preview.md`); only this real try is missing |
+| O28 | The online CMS can run out of database connections (Supabase session pooler: 15; the CMS may take 10 per running copy). Seen 2026-12-28 after two deployments in a row: about nine minutes of errors | A smaller pool in `payload.config.ts` would prevent it. That file is locked by CMS31 part 2; do it after that merge |
 | | | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
 
 ## 6. Website forms

@@ -43,6 +43,9 @@ GitHub do not change. The button "View on website" is something else: it opens t
 
 ## Settings
 
+Set up on 2026-12-28 in the Vercel team Turn Media: project `imkat-draft-preview`, its Deploy Hook `draft-preview`, and the
+two settings of the CMS project. The values are only in Vercel.
+
 | Project in Vercel | Setting |
 |---|---|
 | CMS | `PREVIEW_SECRET` (random, 32 or more characters), `PREVIEW_DEPLOY_HOOK` (address of the hook; treat it as a password) |
@@ -55,6 +58,15 @@ Authentication **off**, because editors have no Vercel account and the lock does
 
 To end every link at once: change `PREVIEW_SECRET` in both projects and deploy the CMS again; old previews keep the old
 secret, so delete their deployments too.
+
+## When it does not work
+
+- **"Preview failed":** open the newest deployment of `imkat-draft-preview` in Vercel; the build log says why, on the lines
+  that start with "Preview:".
+- **A deployment that is "Canceled"** is normal: after each push the project looks for a waiting preview and stops.
+- **The whole CMS answers 500, "error initializing Payload":** too many database connections. Supabase's session pooler
+  allows 15, and each running copy of the CMS can hold 10; two deployments in a row are enough. It passed by itself after
+  some minutes without requests (2026-12-28). Deploy the CMS once, then wait.
 
 ## Tests
 
