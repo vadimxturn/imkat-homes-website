@@ -20,3 +20,7 @@ export const ReviewLabel = () => {
   const { data, rowNumber } = useRowLabel<{ name?: string }>();
   return <span>{data?.name || `Review ${(rowNumber ?? 0) + 1}`}</span>;
 };
+export const RedirectLabel = () => {
+  const { data, rowNumber } = useRowLabel<{ from?: string; to?: string }>();
+  return <span>{data?.from ? `${data.from} → ${data.to || '…'}` : `Redirect ${(rowNumber ?? 0) + 1}`}</span>;
+};

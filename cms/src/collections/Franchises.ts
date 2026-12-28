@@ -11,6 +11,7 @@ import {
   copyFranchise, FRANCHISE_DIR, FRANCHISE_ID, franchiseFile, franchiseJson, LEGACY_DIR, OWN_PAGES, pageFromFile,
   SETTING_LABELS, settingsFromFile, settingsProblem, settingsToFile, fileWithSettings,
 } from '../contentTypes/franchises';
+import { ownRedirectAt, REDIRECTS_FILE } from '../contentTypes/redirects';
 import { restoreAsDraft } from './restoreAsDraft';
 
 type Obj = Record<string, any>;
@@ -62,6 +63,7 @@ async function addFranchise(data: Obj, req: PayloadRequest) {
   if (redirects && (redirects.text.includes(`both('${prefix}`) || redirects.text.includes(`source: '${prefix}`))) {
     throw new APIError(`${prefix} is an old address that redirects to another page.`, 400, null, true);
   }
+  if (ownRedirectAt((await store.read(REDIRECTS_FILE))?.text, prefix, true)) throw new APIError(`${prefix} is an old address that redirects to another page (see Redirects).`, 400, null, true);
   const values = settingsToFile(data);
   const problem = settingsProblem(values);
   if (problem) throw new APIError(problem, 400, null, true);

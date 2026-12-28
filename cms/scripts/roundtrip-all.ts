@@ -5,7 +5,7 @@ import path from 'node:path';
 import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
 import { BLOG_DIR, blogPath, CATEGORIES, CATEGORIES_FILE, categoriesOf, categoriesProblem, categoriesText, guideFilesFromEdit, POST_SITES, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem, postSeoText, postValues, type PostValues } from '../src/contentTypes/posts';
 import { cleanValues, faqSets, googleReviews, landingPages, modelPages, packagePages, VALUE_TYPES, type ValueType } from '../src/contentTypes/valueTypes';
-import type { ContentStore } from '../src/cityPages/store';
+import { contentStore, type ContentStore } from '../src/cityPages/store';
 import { mergeValues } from '../src/contentTypes/mergePublish';
 import { PROJECTS_DIR, PROJECT_SITES, newProjectFile, newProjectProblem, projectFile, projectFileFromEdit, projectFromFile, projectProblem } from '../src/contentTypes/projects';
 import { addressTaken, pathOf, slugFrom, slugProblem } from '../src/contentTypes/newEntry';
@@ -15,6 +15,9 @@ import { SEO_FILES, seoPageFromEntry, seoPagesJsonFromEdit } from '../src/conten
 import { copyFranchise, fileWithPage, fileWithSettings, pageFromFile, pagePartsFromEdit, pagePartsOfFile, settingsFromFile, settingsToFile } from '../src/contentTypes/franchises';
 import { chainOf, equal, fieldsOf, followerWithOwnLists, keysOf, LIVE_PAGES_DIR, mergePlaces, outlineOf, pageText, pageWithValues, valueProblem, valuesOf, wholePage, type FamilyFile } from '../src/contentTypes/sitePages';
 import { movedCity, moveProblem, OFFICES, officeOf, REGIONS_FILE } from '../src/contentTypes/cityRegions';
+import { MENU_FILES, menuOutline, menuProblem, menuText, menuValues, tidyMenu } from '../src/contentTypes/menus';
+import { REDIRECTS_FILE, redirectsOf, redirectsProblem, redirectsText, tidyAddress } from '../src/contentTypes/redirects';
+import { websiteAddresses } from '../src/contentTypes/websiteAddresses';
 import { CLIENT_CITY_FILES, CLIENT_CITY_SOURCES, clientCitiesJsonFromEdit, clientCityEntries, clientCityFromEntry, clientCityValues } from '../src/contentTypes/clientCities';
 
 const ROOT = path.resolve(process.cwd(), '..');
@@ -447,4 +450,100 @@ console.log(`${clientCount} client city pages: written back unchanged`);
   ] as const) assert.ok(valueProblem(field, v, page), `not refused: ${JSON.stringify(v)}`);
   assert.deepEqual(mergePlaces({ a: '1', b: '1', c: '1' }, { a: '1', b: '2', c: '2' }, { a: '9', b: '1', c: '9' }), { values: { a: '9', b: '2' }, clash: ['c'], gone: [] });
   console.log(`${pages} website pages: written back unchanged; ${places} places edited, each only itself`);
+}
+
+// Menus and footers: written back unchanged; each value changes one line, and can be put back
+{
+  let total = 0;
+  for (const file of Object.values(MENU_FILES)) {
+    const raw = await read(file);
+    const values = menuValues(raw);
+    assert.equal(menuText(raw, values), raw, `${file}: not written back unchanged`);
+    assert.equal(menuText(raw, {}), raw);
+    assert.deepEqual(tidyMenu(raw, values), values);
+    // every text and address of the file is on the screen; what only informs is not among them
+    const strings = (v: any, k = ''): number => (typeof v === 'string' ? Number(!['id', 'only'].includes(k)) : v && typeof v === 'object' ? Object.entries(v).reduce((n, [q, x]) => n + strings(x, q), 0) : 0);
+    const fields = menuOutline(raw).flatMap((s) => s.fields);
+    assert.equal(fields.length, strings(JSON.parse(raw)), `${file}: not every value is on the screen`);
+    assert.equal(new Set(fields.map((f) => f.at)).size, fields.length);
+    for (const f of fields) {
+      const next = menuText(raw, { ...values, [f.at]: f.kind === 'link' ? '/edited/' : 'Edited text' });
+      assert.equal(raw.split('\n').filter((l, i) => l !== next.split('\n')[i]).length, 1, `${file} ${f.at}`);
+      assert.equal(menuText(next, values), raw, `${file} ${f.at}: not the same after it is put back`);
+      total++;
+    }
+    const problem = (at: string, v: string) => menuProblem(raw, { ...values, [at]: v }, async (p) => (p === '/about-us/' ? null : `${p} is not a page`));
+    for (const v of ['', ' ', '<b>x</b>', 'a &amp; b', '{{x}}', '[gallery]', 'Two\nlines', 'Licensed in Nevada', 'Licensed NV Contractor #1']) assert.ok(await problem('/menu/home/text', v), `not refused: ${v}`);
+    for (const v of ['', '/none/', '//x.com/', 'http://x.com/', 'javascript:x', 'tel:+1', '#', 'https://x', 'https://x.com/"a', 'about-us']) assert.ok(await problem('/menu/home/address', v), `not refused: ${v}`);
+    for (const v of ['/about-us/', 'https://x.com/a?b=c']) assert.equal(await problem('/menu/home/address', v), null);
+    assert.equal(await problem('/menu/home/text', 'Homes & more'), null);
+    assert.ok(await problem('/menu/new/text', 'New'));
+  }
+  console.log(`2 menus: written back unchanged; ${total} texts and links edited, each only itself`);
+}
+
+// Redirects: the list, and the redirects in the website's code as the CMS reads them against the ones it really has
+{
+  const raw = await read(REDIRECTS_FILE);
+  assert.equal(redirectsText(redirectsOf(raw)), raw, `${REDIRECTS_FILE}: not written back unchanged`);
+  const store = contentStore();
+  const load = (f: string) => import(/* @vite-ignore */ path.join(ROOT, f));
+  const cwd = process.cwd();
+  process.chdir(ROOT); // the website's code reads its files from there
+  const real = (await (await load('next.config.mjs')).default.redirects()) as { source: string; destination: string }[];
+  const off = [...((await load('lib/takenOff.mjs')).takenOff as Map<string, string>)].map(([p, list]) => ({ path: p, list }));
+  process.chdir(cwd);
+  const site = await websiteAddresses(store, off);
+  const own = new Set(redirectsOf(raw).map((r) => encodeURI(r.from)));
+  const { pathToRegexp, compile } = (await import('next/dist/compiled/path-to-regexp/index.js' as string)) as any;
+  const rules = real.filter((r) => !own.has(r.source)).map((r) => {
+    const keys: { name: string }[] = [];
+    return { ...r, test: pathToRegexp(r.source, keys, { strict: true, sensitive: false }) as RegExp, keys };
+  });
+  const step = (p: string) => {
+    for (const r of rules) {
+      const m = encodeURI(p).match(r.test);
+      if (m) return decodeURI(compile(r.destination, { validate: false })(Object.fromEntries(r.keys.map((k, i) => [k.name, m[i + 1]]))));
+    }
+    return null;
+  };
+  const really = (p: string) => {
+    let to: string | null = null;
+    for (let next = step(p), n = 0; next && n < 10; next = step(next), n++) to = next;
+    return to;
+  };
+  // the old website's addresses, every whole address in a rule, and for each rule with a pattern each of its names
+  const samples = new Set<string>(JSON.parse(await read('qa/legacy-urls.json')) as string[]);
+  const offices = ['reno', 'sacramento', 'bay-area', 'san-jose', 'walnut-creek', 'stockton'];
+  for (const r of real) {
+    if (r.source.includes('(?!')) continue;
+    let list = [r.source];
+    for (let m; (m = list[0]!.match(/:\w+(?:\(((?:[^()]|\([^()]*\))*)\))?/)); ) {
+      const names = m[1] && !/[.+]/.test(m[1]) ? m[1].split('|') : ['a-name', 'x-adu-builder'];
+      list = list.flatMap((x) => names.map((n) => x.replace(m![0], n)));
+    }
+    for (const p of list) samples.add(decodeURI(p));
+  }
+  for (const o of offices) for (const p of ['/', '/a-name/', '/a/b/', '/about-us/', '/contact/', '/cities/', '/cities/davis/', '/cities/x-adu-builder/', '/category/x/', '/category/x/page/2/', '/file.xml']) samples.add(`/${o}${p}`);
+  for (const p of [...samples]) samples.add(p.replace(/[a-z]/g, (c) => c.toUpperCase()));
+  let redirected = 0;
+  for (const p of samples) {
+    const to = site.leadsTo(p);
+    assert.equal(to?.toLowerCase() ?? null, really(p)?.toLowerCase() ?? null, `${p}: the CMS reads the redirects in the website's code wrongly (src/contentTypes/websiteAddresses.ts)`);
+    if (to) redirected++;
+  }
+
+  const none = { from: '/an-old-page/', to: '/about-us/' };
+  const refusal = (...list: { from: string; to: string }[]) => redirectsProblem(list.map((r) => ({ from: tidyAddress(r.from), to: tidyAddress(r.to) })), [], site);
+  assert.equal(refusal(none, { from: 'https://imkatconstruction.com/old.html', to: '/reno' }), null);
+  for (const [from, to, why] of [
+    ['/about-us/', '/faq/', /is a page/], ['/About-Us', '/faq/', /is a page/], ['/', '/faq/', /is a page/], ['/contact/', '/faq/', /already leads to \/contact-us\//], ['/cities/davis-adu-builder/', '/faq/', /already leads/],
+    ['/sacramento/a-name/', '/faq/', /already leads/], ['/wp/js/app.js', '/faq/', /used by the website/], ['/a/', '/a', /itself/], ['/a/', '/A/', /itself/], ['/a/', '/none/', /not a page/], ['/a/', '/reno/imkhome/', /old address/], ['/a/', '/contact/', /old address.*Use \/contact-us\//],
+    ['/a/:b/', '/faq/', /patterns/], ['/a*/', '/faq/', /patterns/], ['/(a)/', '/faq/', /patterns/], ['/a/', '/:b/', /patterns/], ['/a/?b=1', '/faq/', /“\?”/], ['a', '/faq/', /start with/], ['', '/faq/', /empty/], ['/a/', '', /empty/],
+    ['/a/', 'https://example.com/', /address of this website/], ['//example.com/', '/faq/', /address of this website/], ['/a/../b/', '/faq/', /not an address/], ['/a b/', '/faq/', /not an address/], ['/a%zz/', '/faq/', /not an address/],
+  ] as const) assert.match(refusal({ from, to }) ?? 'not refused', why, `${from} -> ${to}`);
+  assert.match(refusal(none, none)!, /twice/);
+  assert.match(refusal(none, { from: '/older/', to: none.from })!, /chain/);
+  assert.match(refusal({ from: '/a/', to: '/b/' }, { from: '/b/', to: '/a/' })!, /circle/);
+  console.log(`redirects: written back unchanged; ${samples.size} addresses (${redirected} redirected) read as the website does`);
 }

@@ -69,7 +69,7 @@ try {
   made = true;
   const site = path.resolve(cms, '..');
   fs.cpSync(fs.realpathSync(path.join(site, 'content')), path.join(root, 'content'), { recursive: true });
-  fs.copyFileSync(path.join(site, 'redirects.mjs'), path.join(root, 'redirects.mjs'));
+  for (const f of ['redirects.mjs', 'next.config.mjs']) fs.copyFileSync(path.join(site, f), path.join(root, f));
   good = payload('migrations on an empty database', ['migrate'], true) && payload('import of the content files', ['run', 'scripts/import-all.ts'], true) && payload('tests', ['run', 'tests/cms.test.ts'], false);
 } catch (e) {
   console.error(made ? e : `No test database: ${e.message}`);

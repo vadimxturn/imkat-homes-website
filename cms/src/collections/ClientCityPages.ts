@@ -9,6 +9,7 @@ import { SITE_OF, siteField } from '../access/sites';
 import { mediaPhoto } from '../cityPages/media';
 import { ConflictError, contentStore } from '../cityPages/store';
 import { mergeValues } from '../contentTypes/mergePublish';
+import { ownRedirectAt, REDIRECTS_FILE } from '../contentTypes/redirects';
 import { textProblem } from '../contentTypes/sitePages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
 import {
@@ -154,6 +155,10 @@ export const ClientCityPages: CollectionConfig = {
         const moves = Boolean(regions && office && office !== siteOffice);
         const wrong = moves && moveProblem(regions!.text, originalDoc.path, office!);
         if (wrong) throw new APIError(`Not published. Regional Office: ${wrong}.`, 400, null, true);
+        // a redirect made in the CMS at the city's new address would catch its page
+        const address = moves && JSON.parse(regions!.text).cities[originalDoc.path].slug;
+        const caught = moves && ownRedirectAt((await store.read(REDIRECTS_FILE))?.text, `/${office}/cities/${address}/`);
+        if (caught) throw new APIError(`Not published. Regional Office: /${office}/cities/${address}/ is an old address that leads to ${caught}. Take it out of Redirects first.`, 400, null, true);
         data.office = office;
 
         const { text: next, changed } = clientCitiesJsonFromEdit(source, cur.text, originalDoc.path, values);

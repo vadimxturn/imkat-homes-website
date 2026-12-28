@@ -7,6 +7,7 @@ import { randomBytes } from 'node:crypto';
 import { getPayload, handleEndpoints } from 'payload';
 import config from '@payload-config';
 import { ConflictError, contentStore } from '../src/cityPages/store';
+import { addressTaken } from '../src/contentTypes/newEntry';
 import { isLocalDb } from '../src/localDb';
 
 type Obj = Record<string, any>;
@@ -967,6 +968,171 @@ await part('Blog: tags stay in the CMS (CMS34)', async () => {
   check('another edit keeps them, and they are not in the file', (await get('posts', post!.id)).tags?.length === 2 && !fs.readFileSync(path.join(root, `content/blog-posts/reno/${post!.slug}.json`), 'utf8').includes('to check'));
   resetFiles();
   await payload.update({ collection: 'posts', id: post!.id, data: { ...post!, tags: [], _status: 'published' } as never, context: { importing: true }, overrideAccess: true });
+});
+
+// ---- CMS31: Menu and footer, Redirects
+
+/** What both screens do the same way: `edit` changes one value, `bad` is refused */
+async function fileScreen(slug: string, FILE: string, edit: (d: Obj) => Obj, bad: Obj) {
+  const url = `/globals/${slug}`;
+  const now = async (draft = false) => (await api(superAdmin, 'GET', `${url}?depth=0${draft ? '&draft=true' : ''}`)).body;
+  const start = await now();
+  const save = (who: User, data: Obj, draft = false) => api(who, 'POST', `${url}?depth=0${draft ? '&draft=true' : ''}`, { ...data, _status: draft ? 'draft' : 'published' });
+  const reset = async () => { resetFiles(); await payload.updateGlobal({ slug: slug as 'redirects', data: { ...start, _status: 'published' } as never, context: { importing: true }, overrideAccess: true }); };
+  const versions = async (status: string) => (await api(superAdmin, 'GET', `${url}/versions?depth=0&limit=50&sort=-updatedAt&${is('version._status', status)}`)).body.docs as Obj[];
+  check(`${slug}: loaded from the website`, Boolean(start.fileSha) && start._status === 'published', start);
+
+  for (const [name, who] of [['nobody', null], ['Sacramento admin', sacramento], ['Reno admin', reno], ['SEO editor', seo]] as const) {
+    await refused(`${name} publishes ${slug}`, [401, 403], () => save(who, edit(start)), now, reset);
+    await refused(`${name} saves a draft of ${slug}`, [401, 403], () => save(who, edit(start), true), () => now(true), reset);
+    check(`${name} does not see ${slug}`, [401, 403].includes((await api(who, 'GET', url)).status) && [401, 403].includes((await api(who, 'GET', `${url}/versions`)).status));
+  }
+
+  // a draft, also a wrong one, writes nothing
+  const wrong = await save(superAdmin, bad, true);
+  check(`${slug}: any draft is saved, and no file changes`, wrong.status === 200 && !changedFiles().length, wrong.why);
+  await refused(`${slug}: that draft is published`, [400], () => save(superAdmin, {}), now, reset);
+  await reset();
+  const draft = await save(superAdmin, edit(start), true);
+  check(`${slug}: a draft changes neither a file nor the published entry`, draft.status === 200 && !changedFiles().length && same(await now(), start) && !same(await now(true), start), draft.why);
+  const [draftVersion] = await versions('draft');
+  await reset();
+  await refused(`${slug}: plain Restore of a draft`, [400], () => api(superAdmin, 'POST', `${url}/versions/${draftVersion!.id}`), now, reset);
+  await refused(`${slug}: Unpublish`, [400], () => api(superAdmin, 'POST', url, { _status: 'draft' }), now, reset);
+  await reset();
+
+  // publish: its own file; a tab opened before that is refused, also its draft
+  const [version] = await versions('published');
+  const pub = await save(superAdmin, { ...edit(start), fileSha: start.fileSha });
+  check(`${slug}: publish changes only its own file`, pub.status === 200 && String(changedFiles()) === FILE, `${pub.why} ${changedFiles()}`);
+  const text = fs.readFileSync(path.join(root, FILE), 'utf8');
+  const old = await save(superAdmin, { ...edit(start), fileSha: start.fileSha });
+  const oldDraft = await save(superAdmin, { ...edit(start), fileSha: start.fileSha }, true);
+  check(`${slug}: an older tab gets 409, publish and draft`, old.status === 409 && oldDraft.status === 409 && fs.readFileSync(path.join(root, FILE), 'utf8') === text, [old.why, oldDraft.why]);
+  const asDraft = await api(superAdmin, 'POST', `${url}/versions/${version!.id}?draft=true`);
+  check(`${slug}: “Restore as draft” writes nothing`, asDraft.status === 200 && fs.readFileSync(path.join(root, FILE), 'utf8') === text && same(await now(true), { ...start, source: text, _status: 'draft', outline: (await now(true)).outline }), asDraft.why);
+  const fromDraft = await save(superAdmin, {});
+  check(`${slug}: and it can be published: the file is as at the start, byte for byte`, fromDraft.status === 200 && !changedFiles().length, fromDraft.why);
+  await save(superAdmin, edit(start));
+  const back = await api(superAdmin, 'POST', `${url}/versions/${version!.id}`);
+  check(`${slug}: Restore puts the file back, byte for byte`, back.status === 200 && !changedFiles().length && same(await now(), start), back.why);
+  const after = await save(superAdmin, edit(await now()));
+  check(`${slug}: it can be published after a Restore`, after.status === 200 && String(changedFiles()) === FILE, after.why);
+  await reset();
+
+  // the file changed elsewhere
+  fs.writeFileSync(path.join(root, FILE), `${original.get(FILE)!.toString('utf8').trimEnd()}\n\n`);
+  const clash = await save(superAdmin, edit(start));
+  check(`${slug}: a file changed elsewhere gives 409 and stays`, clash.status === 409 && fs.readFileSync(path.join(root, FILE), 'utf8').endsWith('\n\n') && same(await now(), start), clash.why);
+  await reset();
+  const store = contentStore();
+  const write = store.write;
+  store.write = async () => { throw new ConflictError('changed'); };
+  await refused(`${slug}: changed at the same moment`, [409], () => save(superAdmin, edit(start)).finally(() => { store.write = write; }), now, reset);
+  // a request without a status is a publish as well: the entry and the file never differ
+  const plainSave = await api(superAdmin, 'POST', url, edit(start));
+  check(`${slug}: a save without a status does not leave the file behind`, plainSave.status === 200 ? String(changedFiles()) === FILE : same(await now(), start) && !changedFiles().length, plainSave.why);
+  await reset();
+  return { start, now, save, reset };
+}
+
+await part('Menu and footer (CMS31)', async () => {
+  for (const [site, FILE] of [['main', 'content/settings/menus.json'], ['reno', 'content/settings/menus-reno.json']] as const) {
+    const at = '/menu/about-us/items/careers/text';
+    const { start, now, save, reset } = await fileScreen(`menu-${site}`, FILE, (d) => ({ values: { ...d.values, [at]: 'Work with us' } }), { values: { [at]: '<b>x</b>' } });
+    const put = (values: Obj) => save(superAdmin, { values: { ...start.values, ...values } });
+    const link = '/menu/contact/address';
+    const base = site === 'reno' ? '/reno' : '';
+    check(`menu-${site}: the screen shows what cannot be changed`, /only in the computer menu/.test(JSON.stringify(start.outline)) && /opens a pop-up/.test(JSON.stringify(start.outline)) && /in the phone menu/.test(JSON.stringify(start.outline)));
+    for (const [what, values, why] of [
+      ['an empty text', { [at]: ' ' }, /is empty/],
+      ['code', { [at]: 'Jobs <script>x</script>' }, /signs < and >|code/],
+      ['a code for a sign', { [at]: 'Jobs &amp; more' }, /code/],
+      ['a shortcode', { [at]: '[gallery id="1"]' }, /code/],
+      ['a Nevada licence', { [at]: 'Licensed in Nevada' }, /Nevada licence/],
+      ['a Nevada licence, short', { '/footerMarquee/250-adus-built-across-california/text': 'Licensed NV Contractor #1094866' }, /Nevada licence/],
+      ['a page that does not exist', { [link]: '/no-such-page/' }, /not a page/],
+      ['an old address', { [link]: `${base}/contact/` }, /old address.*Use/],
+      ['the old address of a city', { [link]: '/cities/davis-adu-builder/' }, /old address/],
+      ['http', { [link]: 'http://example.com/' }, /https/],
+      ['another kind of address', { [link]: 'javascript:alert(1)' }, /must be|https/],
+      ['a new item', { '/menu/new/text': 'New' }, /cannot be added/],
+      ['a link for a pop-up', { '/buttons/menu/address': '/about-us/' }, /cannot be added/],
+      ['another place in the phone menu', { '/menu/adu-models/phone/place': '1' }, /cannot be added/],
+      ['another id', { '/menu/contact/id': 'x' }, /cannot be added/],
+    ] as [string, Obj, RegExp][]) await refused(`menu-${site} with ${what}`, [400], async () => { const r = await put(values); if (!why.test(r.why)) r.status = 0; return r; }, now, reset);
+    await refused(`menu-${site} without texts`, [400], () => save(superAdmin, { values: 'x' }), now, reset);
+    for (const [what, value, saved] of [['a page, typed without the last “/”', `${base}/faq`, `${base}/faq/`], ['an https address', 'https://example.com/a?b=c', 'https://example.com/a?b=c'], ['a city page at its office', '/sacramento/cities/davis/', '/sacramento/cities/davis/']] as const) {
+      const r = await put({ [link]: value });
+      check(`menu-${site}: a link to ${what}`, r.status === 200 && String(changedPlaces(FILE).length) === '1' && (await now()).values[link] === saved, r.why);
+      await reset();
+    }
+    // a value that is not sent stays; nothing can be removed
+    const one = await save(superAdmin, { values: { [at]: '  Work   with us ' } });
+    check(`menu-${site}: only the sent text changes, on one line`, one.status === 200 && changedPlaces(FILE).length === 1 && Object.keys((await now()).values).length === Object.keys(start.values).length && (await now()).values[at] === 'Work with us', one.why);
+    await reset();
+  }
+});
+
+await part('Redirects (CMS31)', async () => {
+  const FILE = 'content/settings/redirects.json';
+  const rows = (...pairs: [string, string][]) => ({ list: pairs.map(([from, to]) => ({ from, to })) });
+  const { now, save, reset } = await fileScreen('redirects', FILE, () => rows(['/an-old-page/', '/about-us/']), rows(['/about-us/', '/faq/']));
+  for (const [what, data, why] of [
+    ['the old address of a page', rows(['/about-us/', '/faq/']), /is a page/],
+    ['the address of a page in capitals', rows(['/About-Us/', '/faq/']), /is a page/],
+    ['an office page', rows(['/sacramento/about-us/', '/faq/']), /is a page/],
+    ['a city page', rows(['/sacramento/cities/davis/', '/faq/']), /is a page/],
+    ['an address that redirects in code', rows(['/contact/', '/faq/']), /already leads to \/contact-us\//],
+    ['an old ad page', rows(['/general-landing-old/', '/faq/']), /already leads/],
+    ['an address a pattern in code catches', rows(['/blog/page/3/', '/faq/']), /already leads/],
+    ['an office address that leads to the main site', rows(['/sacramento/some-page/', '/faq/']), /already leads/],
+    ['the earlier address of a city', rows(['/cities/davis-adu-builder/', '/faq/']), /already leads to \/sacramento\/cities\/davis\//],
+    ['a file of the website', rows(['/wp/js/app.js', '/faq/']), /used by the website/],
+    ['a page that does not exist', rows(['/old/', '/no-such-page/']), /not a page/],
+    ['another website', rows(['/old/', 'https://example.com/']), /this website/],
+    ['itself', rows(['/old/', '/old']), /itself/],
+    ['a chain in the list', rows(['/old/', '/about-us/'], ['/older/', '/old/']), /chain/],
+    ['a circle in the list', rows(['/old/', '/older/'], ['/older/', '/old/']), /circle/],
+    ['a chain with the code', rows(['/old/', '/contact/']), /old address.*Use \/contact-us\//],
+    ['a chain with an earlier city address', rows(['/old/', '/cities/davis-adu-builder/']), /Use \/sacramento\/cities\/davis\//],
+    ['the same old address twice', rows(['/old/', '/faq/'], ['/OLD/', '/about-us/']), /twice/],
+    ['a name for a part', rows(['/old/:name/', '/faq/']), /patterns/],
+    ['a star', rows(['/old*/', '/faq/']), /patterns/],
+    ['a group', rows(['/(old)/', '/faq/']), /patterns/],
+    ['no old address', rows(['', '/faq/']), /empty/],
+    ['no new address', { list: [{ from: '/old/' }] }, /empty/],
+  ] as [string, Obj, RegExp][]) await refused(`Redirects: ${what}`, [400], async () => { const r = await save(superAdmin, data); if (!why.test(r.why)) r.status = 0; return r; }, now, reset);
+  await refused('Redirects: no list', [400], () => save(superAdmin, { list: 'x' }), now, reset);
+
+  // a city moved in the CMS: the address it had yesterday leads to its page of now
+  const REGIONS = 'content/city-regions.json';
+  const regions = JSON.parse(original.get(REGIONS)!.toString('utf8')) as Obj;
+  Object.assign(regions.cities['/cities/davis-adu-builder/'], { office: 'stockton', before: ['/sacramento/cities/davis/'] });
+  fs.writeFileSync(path.join(root, REGIONS), JSON.stringify(regions, null, 1) + '\n');
+  for (const [what, data] of [['from', rows(['/sacramento/cities/davis/', '/faq/'])], ['to', rows(['/old/', '/sacramento/cities/davis/'])]] as const) {
+    const r = await save(superAdmin, data);
+    check(`Redirects: ${what} an address a moved city had: refused`, r.status === 400 && /\/stockton\/cities\/davis\//.test(r.why), r.why);
+  }
+  await reset();
+
+  // tidied: the website's name, readable letters, the last "/"
+  const good = await save(superAdmin, rows(['https://imkatconstruction.com/an-old-page', '/reno'], ['/Old%20File.html', '/faq/'].map((x) => x.replace('%20', '-')) as [string, string]));
+  check('Redirects: a pasted address is tidied', good.status === 200 && fs.readFileSync(path.join(root, FILE), 'utf8') === JSON.stringify([{ from: '/an-old-page/', to: '/reno/' }, { from: '/Old-File.html', to: '/faq/' }], null, 2) + '\n', good.why);
+  await reset();
+
+  // nothing new can be made at an old address, and a city cannot move there
+  const made = await save(superAdmin, rows(['/project/a-test-home/', '/faq/'], ['/a-test-post/', '/faq/'], ['/testville/about-us/', '/faq/'], ['/stockton/cities/davis/', '/faq/']));
+  check('Redirects: four old addresses', made.status === 200, made.why);
+  const then = allFiles();
+  const [city] = await list(superAdmin, 'client-city-pages', is('path', '/cities/davis-adu-builder/'));
+  const move = await publish(superAdmin, 'client-city-pages', city!.id, { office: 'stockton' });
+  check('a city cannot move to an address that redirects', move.status === 400 && /Redirects/.test(move.why) && !filesSince(then).length, move.why);
+  for (const p of ['/project/a-test-home/', '/a-test-post/']) check(`nor can a new entry have ${p}`, /see Redirects/.test((await addressTaken(contentStore(), p, 'content/none.json')) ?? ''));
+  const office = await api(superAdmin, 'POST', '/franchises', { id: 'testville', name: 'Test Office', phone: '(916) 555-0100', county: 'Test County', copyFrom: 'sacramento', _status: 'published' });
+  check('nor can an office be made over one', office.status === 400 && /Redirects/.test(office.why) && !filesSince(then).length, office.why);
+  await reset();
+  await resetFully('client-city-pages', city!);
 });
 
 console.log(failed.length ? `\n${failed.length} of ${checks} checks FAILED:\n${failed.map((f) => `- ${f}`).join('\n')}` : `\nall ${checks} checks passed`);

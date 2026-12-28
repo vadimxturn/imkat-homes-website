@@ -2,7 +2,7 @@
 // Kept apart from next.config.mjs so adding one never collides with config changes.
 import fs from 'node:fs';
 import { officeSites as offices } from './lib/franchises.mjs';
-import { takenOffRedirects } from './lib/takenOff.mjs';
+import { takenOff, takenOffRedirects } from './lib/takenOff.mjs';
 
 const both = (from, to, permanent) => [
   { source: from, destination: to, permanent },
@@ -108,5 +108,15 @@ const officeSites = [
 // Ad landing pages: old versions, and /reno/ copies of pages that only exist on the main site
 const landing = JSON.parse(fs.readFileSync(new URL('./content/landing/redirects.json', import.meta.url), 'utf8')).map((r) => ({ ...r, permanent: false }));
 
+// The redirects made in the CMS (screen "Redirects", cms/src/globals/Redirects.ts): [{ "from": "/old/", "to": "/new/" }],
+// whole addresses only, no patterns. The CMS checks each one against the pages and the rules above. They stand last, so a
+// rule in code is never changed by one. A page that was taken off the website later leads to its list, in one step.
+const OWN = 'content/settings/redirects.json';
+const own = JSON.parse(fs.readFileSync(new URL(`./${OWN}`, import.meta.url), 'utf8')).map(({ from, to }) => {
+  for (const p of [from, to]) if (!/^\/(?!\/)[^\s:*+?(){}\\#%"'<>]*$/.test(p)) throw new Error(`${OWN}: ${JSON.stringify(p ?? '')} is not an address such as /old-page/`);
+  if (from.toLowerCase() === to.toLowerCase()) throw new Error(`${OWN}: ${from} leads to itself`);
+  return { source: encodeURI(from), destination: encodeURI(takenOff.get(to) ?? to), permanent: !takenOff.has(to) };
+});
+
 // first the projects, events and posts taken off the website in the CMS
-export const legacyRedirects = [...takenOffRedirects(), ...landing, ...liveOnly, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments];
+export const legacyRedirects = [...takenOffRedirects(), ...landing, ...liveOnly, ...officeSites, ...noPageHere, ...modelCategories, ...californiaCities, ...misc, ...attachments, ...own];

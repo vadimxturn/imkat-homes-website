@@ -116,10 +116,16 @@ export interface Config {
   globals: {
     'blog-categories': BlogCategory;
     'site-settings': SiteSetting;
+    'menu-main': MenuMain;
+    'menu-reno': MenuReno;
+    redirects: Redirect;
   };
   globalsSelect: {
     'blog-categories': BlogCategoriesSelect<false> | BlogCategoriesSelect<true>;
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+    'menu-main': MenuMainSelect<false> | MenuMainSelect<true>;
+    'menu-reno': MenuRenoSelect<false> | MenuRenoSelect<true>;
+    redirects: RedirectsSelect<false> | RedirectsSelect<true>;
   };
   locale: null;
   widgets: {
@@ -1759,6 +1765,91 @@ export interface SiteSetting {
   createdAt?: string | null;
 }
 /**
+ * Texts and links of the menu, the phone menu and the footer of the main site and the office sites. The menu and the phone menu share their texts; the footer has its own. Keep a text about as long as it was, so that it fits. Items cannot be added, moved or removed. Phone numbers and the licence are under Site & Office Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "menu-main".
+ */
+export interface MenuMain {
+  id: number;
+  fileSha?: string | null;
+  source?: string | null;
+  values?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  outline?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Texts and links of the menu, the phone menu and the footer of the Reno site. The menu and the phone menu share their texts; the footer has its own. Keep a text about as long as it was, so that it fits. Items cannot be added, moved or removed. Phone numbers and the licence are under Site & Office Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "menu-reno".
+ */
+export interface MenuReno {
+  id: number;
+  fileSha?: string | null;
+  source?: string | null;
+  values?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  outline?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Old addresses that lead to a page of the website, for example after a page got another address. Search engines and browsers remember a redirect, so check the new address before you publish.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "redirects".
+ */
+export interface Redirect {
+  id: number;
+  fileSha?: string | null;
+  source?: string | null;
+  list?:
+    | {
+        from?: string | null;
+        to?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  _status?: ('draft' | 'published') | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "blog-categories_select".
  */
@@ -1840,6 +1931,53 @@ export interface SiteSettingsSelect<T extends boolean = true> {
               label?: T;
               id?: T;
             };
+      };
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "menu-main_select".
+ */
+export interface MenuMainSelect<T extends boolean = true> {
+  fileSha?: T;
+  source?: T;
+  values?: T;
+  outline?: T;
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "menu-reno_select".
+ */
+export interface MenuRenoSelect<T extends boolean = true> {
+  fileSha?: T;
+  source?: T;
+  values?: T;
+  outline?: T;
+  _status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "redirects_select".
+ */
+export interface RedirectsSelect<T extends boolean = true> {
+  fileSha?: T;
+  source?: T;
+  list?:
+    | T
+    | {
+        from?: T;
+        to?: T;
+        id?: T;
       };
   _status?: T;
   updatedAt?: T;

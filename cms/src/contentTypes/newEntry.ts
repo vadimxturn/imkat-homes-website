@@ -1,6 +1,7 @@
 // What a project and an event made in the CMS have in common (CMS11): the address, the search fields, the checks on
 // their texts. The website reads such an entry from its file alone (lib/data/newEntries.ts): "created" marks it.
 import type { ContentStore } from '../cityPages/store';
+import { ownRedirectAt, REDIRECTS_FILE } from './redirects';
 import { plain, textProblem } from './sitePages';
 
 type Obj = Record<string, any>;
@@ -32,6 +33,8 @@ export async function addressTaken(store: ContentStore, path: string, file: stri
   // an old address that leads to another page: the new page could never be opened
   const redirects = await store.read('redirects.mjs');
   if (redirects && [path, path.replace(/^\/reno/, '')].some((p) => redirects.text.includes(`both('${p}'`) || redirects.text.includes(`source: '${p}'`))) return `${path} is an old address that leads to another page. Pick another one.`;
+  const own = ownRedirectAt((await store.read(REDIRECTS_FILE))?.text, path);
+  if (own) return `${path} is an old address that leads to ${own} (see Redirects). Pick another one.`;
   return null;
 }
 

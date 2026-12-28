@@ -141,7 +141,7 @@ Set the local address back after an import.
 - A new event is made with **Create new** (CMS11, below). Only to copy one from live again: `tools/recapture.py`, then
   `node scripts/extract-event-pages.mjs` (with `--check`, and `--reset <path>` where the live text is the one to keep)
   and `npm run import:all -- events`.
-- `npm run import:all -- events` loads only the events (any of: site-settings, posts, projects, events, seo-pages,
+- `npm run import:all -- events` loads only the events (any of: site-settings, blog-categories, menus, redirects, posts, projects, events, seo-pages,
   client-cities, franchises, site-pages, landing-pages, model-pages, package-pages, faq-sets, google-reviews).
 - **The client's event pages.** 50 of the 51 events are in his own design (`content/client-design.json`). Since 2026-12-22
   (Z1) they are components too, drawn from the same files: `components/templates/ClientEventTemplate.tsx`,
@@ -564,3 +564,47 @@ hook and checks as the Publish button. Code: `src/collections/Posts.ts`, `PostSc
 ### Tags
 
 **Tags** on a post are for searching and filtering the list in the CMS. They are never written to a file.
+
+## Menu and footer, Redirects (CMS31, 2026-12-28)
+
+Three screens under Settings, only for the super admin; the other roles cannot read them either. **After the deploy** (migration
+`20261228_062851_cms31_menus_redirects`) run once on the online database: `npm run import:all -- menus redirects`, then
+`check:all`. Until then the screens are empty and refuse to save.
+
+Code: `src/globals/publishFile.ts` (what the screens have in common), `Menus.ts`, `Redirects.ts`; `src/contentTypes/menus.ts`,
+`redirects.ts`, `websiteAddresses.ts`.
+
+- **One screen is one file.** Publish writes only that file, based on the version that was loaded. A tab that was opened before the
+  last Publish gets 409, also for a draft. A file changed on the website gives 409: import again.
+- Save Draft and "Restore as draft" write nothing. Restore of a published version writes the file; Restore of a draft is refused.
+
+### Menu and footer
+
+**Menu and footer: main site** (`content/settings/menus.json`, also shown by the office sites) and **: Reno** (`menus-reno.json`).
+
+- **Editable:** the texts and links that are there. Items cannot be added, moved or removed. What is fixed (only in one menu, opens a
+  pop-up, its place in the phone menu) stands beside the item's name.
+- The header and the phone menu share a text, except where a field "in the phone menu" is shown. The footer has its own texts.
+- **An office site** follows an edit where it shows the same value; it keeps the links to its own pages.
+- **Refused (400):** an empty text, code, a Nevada licence (also "NV"; on both sites), a link that is not a page of the website or
+  an https address. An old address is refused with the page it leads to. A value that is there today can stay (the e-mail link,
+  `/sitemap.xml`, the http link of the web agency).
+- Not here: phone numbers and the licence (Site & Office Settings), logos, the text under the footer logo. The four general ad pages
+  (`content/landing/general/`) have a footer of their own that does not follow.
+
+### Redirects
+
+The list is `content/settings/redirects.json`, `[{ "from": "/old/", "to": "/new/" }]`; `redirects.mjs` reads it after the rules in code.
+The rules in code are not on the screen.
+
+- Permanent (308), like the other old addresses: browsers remember it. While the new page is taken off the website, the old address
+  leads temporarily (307) to the list of its site.
+- **Refused (400), with the reason:** an old address that is a page or a file of the website, or that already redirects (rules in code,
+  earlier city addresses, entries taken off, office addresses that lead to the main site); a new address that is no page, or is an
+  old address itself; itself; a chain or circle; the same address twice (capitals do not count: the website does not tell them
+  apart); patterns (`:` `*` `(`). A row that is on the website already is not looked up again.
+- **The other way round:** a new project, event, post or office, and a city that moves, cannot get an address that is in the list.
+- An address without a page on an office site (`/sacramento/old/`) first goes to the main site (`/old/`) and from there on.
+- **How the CMS knows the addresses:** `websiteAddresses.ts` reads the content files, and `redirects.mjs` and `next.config.mjs` as text.
+  After a new kind of rule in those two files run `npm run roundtrip:all`: it compares about 5,600 addresses with what the website
+  really does, and fails when the CMS reads them wrongly.

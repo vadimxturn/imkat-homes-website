@@ -4,6 +4,8 @@ import { getPayload } from 'payload';
 import config from '@payload-config';
 import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesToJson } from '../src/contentTypes/sites';
+import { MENU_FILES, menuText, menuValues } from '../src/contentTypes/menus';
+import { REDIRECTS_FILE, redirectsText } from '../src/contentTypes/redirects';
 import { blogFile, blogPath, CATEGORIES_FILE, categoriesText, guideFilesFromEdit, POSTS_FILE, postFileText, postHtmlFile, postSeoText, postValues, type PostSite } from '../src/contentTypes/posts';
 import { eventFile, eventFileFromEdit } from '../src/contentTypes/events';
 import { projectFile, projectFileFromEdit } from '../src/contentTypes/projects';
@@ -25,6 +27,17 @@ if (sitesFile && sitesToJson(sitesFile.text, sitesDoc as any).changed) bad.push(
 
 const categories = (await payload.findGlobal({ slug: 'blog-categories', depth: 0 })).categories ?? [];
 if (categoriesText(categories.map((c) => c.name ?? '')) !== (await store.read(CATEGORIES_FILE))?.text) bad.push('blog categories');
+let menuCount = 0;
+for (const site of ['main', 'reno'] as const) {
+  const f = await store.read(MENU_FILES[site]);
+  const values = ((await payload.findGlobal({ slug: `menu-${site}`, depth: 0 })).values ?? {}) as Record<string, string>;
+  menuCount += Object.keys(values).length;
+  if (!f || Object.keys(values).length !== Object.keys(menuValues(f.text)).length || menuText(f.text, values) !== f.text) bad.push(`menu-${site}`);
+}
+const redirectsDoc = await payload.findGlobal({ slug: 'redirects', depth: 0 });
+const redirects = (redirectsDoc.list ?? []).map((r) => ({ from: r.from ?? '', to: r.to ?? '' }));
+// also when the list is empty: it has to be loaded once
+if (!redirectsDoc.fileSha || redirectsText(redirects) !== (await store.read(REDIRECTS_FILE))?.text) bad.push('redirects');
 const postsFile = await store.read(POSTS_FILE);
 const postsRes = await payload.find({ collection: 'posts', limit: 500 });
 const postSeo = { main: (await store.read(SEO_FILES.main))!.text, reno: (await store.read(SEO_FILES.reno))!.text };
@@ -116,7 +129,7 @@ for (const type of VALUE_TYPES) {
   }
 }
 
-console.log(`Checked: ${counts.join(', ')}, ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, ${categories.length} blog categories, ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events; ${bad.length} would change`);
+console.log(`Checked: ${counts.join(', ')}, ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, ${categories.length} blog categories, ${menuCount} menu texts and links, ${redirects.length} redirects, ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events; ${bad.length} would change`);
 if (bad.length) console.log(bad.slice(0, 20).join('\n'));
 const empty = [spRes, cityRes, seoRes, postsRes, projRes, evRes].some((r) => !r.docs.length) || missing;
 if (empty) console.log('A collection is empty: run npm run import:all first');

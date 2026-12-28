@@ -5,6 +5,8 @@ import { getPayload } from 'payload';
 import config from '@payload-config';
 import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesFromJson } from '../src/contentTypes/sites';
+import { MENU_FILES, menuValues } from '../src/contentTypes/menus';
+import { REDIRECTS_FILE, redirectsOf } from '../src/contentTypes/redirects';
 import { BLOG_DIR, blogPath, CATEGORIES_FILE, categoriesOf, isoDay, POST_SITES, POSTS_FILE, postFromFile, postFromGuide, postHtmlFile } from '../src/contentTypes/posts';
 import { EVENTS_DIR, EVENT_SITES, eventFromFile } from '../src/contentTypes/events';
 import { PROJECTS_DIR, PROJECT_SITES, projectFromFile } from '../src/contentTypes/projects';
@@ -21,7 +23,7 @@ const payload = await getPayload({ config });
 const store = contentStore();
 const ctx = { importing: true };
 const force = process.argv.includes('force');
-const PARTS = ['site-settings', 'blog-categories', 'posts', 'projects', 'events', 'seo-pages', 'client-cities', 'franchises', 'site-pages', ...VALUE_TYPES.map((t) => t.slug)];
+const PARTS = ['site-settings', 'blog-categories', 'menus', 'redirects', 'posts', 'projects', 'events', 'seo-pages', 'client-cities', 'franchises', 'site-pages', ...VALUE_TYPES.map((t) => t.slug)];
 const asked = process.argv.slice(2).filter((a) => a !== 'force');
 const unknown = asked.filter((a) => !PARTS.includes(a));
 if (unknown.length) {
@@ -40,7 +42,7 @@ async function save(collection: Entries, field: 'slug' | 'key' | 'path', data: R
   else if (doc._status === 'draft' && !force) kept.push(`${collection} ${data[field]}`);
   else await payload.update({ collection, id: doc.id, data: data as any, context: ctx });
 }
-async function saveGlobal(slug: 'site-settings' | 'blog-categories', data: Record<string, any>) {
+async function saveGlobal(slug: 'site-settings' | 'blog-categories' | 'menu-main' | 'menu-reno' | 'redirects', data: Record<string, any>) {
   const doc = await payload.findGlobal({ slug, depth: 0, draft: true });
   // a global that was never saved has no date
   if (doc.updatedAt && '_status' in doc && doc._status === 'draft' && !force) kept.push(slug);
@@ -62,6 +64,20 @@ if (want('blog-categories')) {
   const names = categoriesOf((await store.read(CATEGORIES_FILE))?.text);
   await saveGlobal('blog-categories', { categories: names.map((name) => ({ name })) });
   payload.logger.info(`read ${names.length} blog categories`);
+}
+
+// the menus with the footers, and the redirects made here
+if (want('menus')) {
+  for (const site of ['main', 'reno'] as const) {
+    const f = (await store.read(MENU_FILES[site]))!;
+    await saveGlobal(`menu-${site}`, { fileSha: f.sha, source: f.text, values: menuValues(f.text), _status: 'published' });
+  }
+  payload.logger.info('read the menus of 2 sites');
+}
+if (want('redirects')) {
+  const f = (await store.read(REDIRECTS_FILE))!;
+  await saveGlobal('redirects', { fileSha: f.sha, source: f.text, list: redirectsOf(f.text), _status: 'published' });
+  payload.logger.info(`read ${redirectsOf(f.text).length} redirects`);
 }
 
 // 2. Posts: the posts copied from live and the ones made here (content/blog-posts/), then the Reno guide articles
