@@ -1,9 +1,10 @@
 # IMKAT: tasks not done yet
 
-Only unfinished work. Updated 2026-12-25. When a task is finished, delete its row here and move it to "Done" in
+Only unfinished work. Updated 2026-12-28. When a task is finished, delete its row here and move it to "Done" in
 `HANDOFF.md`. Before you start a task that has no owner, put your name in the "Who" column and push.
 
-**Start here (updated 2026-12-25)**
+**Start here (updated 2026-12-28)**
+- Done 2026-12-28: CMS34, blog dates, categories and tags (`HANDOFF.md`).
 - Done 2026-12-25: CMS14 to CMS46, CMS37, CMS38, the code of CMS30 and part 1 of CMS31 are merged (`HANDOFF.md`). All that is left is given to
   Personal Claude (owner, 2026-12-25). CMS17 and CMS18 wait for the owner's access.
 - Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
@@ -33,7 +34,7 @@ Only unfinished work. Updated 2026-12-25. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| CMS34, then CMS28, then CMS31 part 2 | Approved by the owner 2026-12-25, see `HANDOFF.md` | Personal Claude | CMS34 is open; one after the other |
+| CMS28, then CMS31 part 2 | Approved by the owner 2026-12-25, see `HANDOFF.md` | Personal Claude | CMS28 is open, plan first; one after the other |
 | CMS30, daily run | The code is merged and switched off | Personal Claude | Waits for O24 |
 | CMS17, CMS18, CMS22 | Checks on the online CMS | Personal Claude | Wait for the owner's access; CMS22 for O20 |
 | CMS35, CMS36 | Leads in the CMS; page builder | Personal Claude | Wait for O22 and O23 |
@@ -68,6 +69,7 @@ Decided, nothing to do:
 | O23 | CMS36, page builder: it breaks rule 0 (`CLAUDE.md`, fixed design). Does the client agree, and for which pages? A smaller choice: new pages made only from the sections the site already has | Not started until answered |
 | O24 | CMS30: who receives the error emails, and where are the database copies kept (a private place, it holds user accounts)? | The code is merged; it is switched on after the answer. The choices and prices are in `docs/cms-backup.md` |
 | O25 | In Vercel, website project > Firewall: a rate limit rule for the forms: path starts with `/api/lead`, method POST, 10 requests in 600 seconds per IP address, answer 429 | Goes with CMS37 |
+| O26 | Blog dates: set `CRON_SECRET` (a random text of 16 or more characters) in the CMS project in Vercel, then deploy | CMS34 is merged. Until then the post form says that dates are switched off |
 | | | O4, O5 answered 2026-12-22: the 20 Reno articles and the 151 `/cities/` addresses **stay** |
 
 ## 6. Website forms
