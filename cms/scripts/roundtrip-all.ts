@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { SITES_FILE, sitesFromJson, sitesToJson } from '../src/contentTypes/sites';
-import { BLOG_DIR, blogPath, CATEGORIES, guideFilesFromEdit, POST_SITES, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem, postSeoText, postValues, type PostValues } from '../src/contentTypes/posts';
+import { BLOG_DIR, blogPath, CATEGORIES, CATEGORIES_FILE, categoriesOf, categoriesProblem, categoriesText, guideFilesFromEdit, POST_SITES, POSTS_FILE, postFileText, postFromFile, postFromGuide, postHtmlFile, postProblem, postSeoText, postValues, type PostValues } from '../src/contentTypes/posts';
 import { cleanValues, faqSets, googleReviews, landingPages, modelPages, packagePages, VALUE_TYPES, type ValueType } from '../src/contentTypes/valueTypes';
 import type { ContentStore } from '../src/cityPages/store';
 import { mergeValues } from '../src/contentTypes/mergePublish';
@@ -109,6 +109,18 @@ console.log('sites.json: written back unchanged');
   assert.equal(postProblem('wordpress', '/a/', v, { ...v, hidden: true }), null);
   assert.equal(slugFrom('What’s New: ADU Rules & Costs (2027)?'), 'whats-new-adu-rules-and-costs-2027');
   console.log('a new post is written and read back; bad values are refused');
+
+  // the categories: written back unchanged, and the six of the beginning are the ones the posts have
+  const file = await read(CATEGORIES_FILE);
+  const names = categoriesOf(file);
+  assert.equal(categoriesText(names), file);
+  assert.equal(categoriesProblem(names, names), null);
+  assert.equal(categoriesProblem([...names, 'Tiny Homes'], names), null);
+  assert.equal(postProblem('new', '/a/', null, { ...v, category: 'Tiny Homes' }), 'Pick a category.');
+  assert.equal(postProblem('new', '/a/', null, { ...v, category: 'Tiny Homes' }, [...names, 'Tiny Homes']), null);
+  for (const bad of ['', '!!!', 'cost and financing'.replace('and', '&').toUpperCase(), 'Cost - Financing', 'All', 'featured', '<b>Homes</b>', '{homes}', 'Homes &amp; Yards', 'Licensed in Nevada', 'x'.repeat(41)])
+    assert.ok(categoriesProblem([...names, bad], names), `category not refused: ${bad}`);
+  console.log(`${names.length} blog categories: written back unchanged; bad names are refused`);
 }
 
 // 3. Projects (main + reno)

@@ -1089,6 +1089,12 @@ div#post-filters {
   display: flex;
   align-items: center;
   gap: 8px;
+  /* scrolls sideways where the buttons do not fit */
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #666 transparent;
 }
 
 div#post-filters button {

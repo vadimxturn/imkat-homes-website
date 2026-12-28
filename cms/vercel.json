@@ -2,5 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
   "installCommand": "npm install",
-  "buildCommand": "npm run migrate && npm run build"
+  "buildCommand": "npm run migrate && npm run build",
+  "crons": [{ "path": "/api/posts/publish-due", "schedule": "*/5 * * * *" }]
 }

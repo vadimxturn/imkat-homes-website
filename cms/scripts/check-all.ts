@@ -4,7 +4,7 @@ import { getPayload } from 'payload';
 import config from '@payload-config';
 import { contentStore } from '../src/cityPages/store';
 import { SITES_FILE, sitesToJson } from '../src/contentTypes/sites';
-import { blogFile, blogPath, guideFilesFromEdit, POSTS_FILE, postFileText, postHtmlFile, postSeoText, postValues, type PostSite } from '../src/contentTypes/posts';
+import { blogFile, blogPath, CATEGORIES_FILE, categoriesText, guideFilesFromEdit, POSTS_FILE, postFileText, postHtmlFile, postSeoText, postValues, type PostSite } from '../src/contentTypes/posts';
 import { eventFile, eventFileFromEdit } from '../src/contentTypes/events';
 import { projectFile, projectFileFromEdit } from '../src/contentTypes/projects';
 import { cleanValues, VALUE_TYPES } from '../src/contentTypes/valueTypes';
@@ -23,6 +23,8 @@ const sitesDoc = await payload.findGlobal({ slug: 'site-settings' });
 const sitesFile = await store.read(SITES_FILE);
 if (sitesFile && sitesToJson(sitesFile.text, sitesDoc as any).changed) bad.push('site-settings');
 
+const categories = (await payload.findGlobal({ slug: 'blog-categories', depth: 0 })).categories ?? [];
+if (categoriesText(categories.map((c) => c.name ?? '')) !== (await store.read(CATEGORIES_FILE))?.text) bad.push('blog categories');
 const postsFile = await store.read(POSTS_FILE);
 const postsRes = await payload.find({ collection: 'posts', limit: 500 });
 const postSeo = { main: (await store.read(SEO_FILES.main))!.text, reno: (await store.read(SEO_FILES.reno))!.text };
@@ -114,7 +116,7 @@ for (const type of VALUE_TYPES) {
   }
 }
 
-console.log(`Checked: ${counts.join(', ')}, ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events; ${bad.length} would change`);
+console.log(`Checked: ${counts.join(', ')}, ${spRes.docs.length} website pages, ${frRes.docs.length} franchises, ${fpRes.docs.length} franchise pages, ${cityRes.docs.length} client city pages, 1 site-settings, ${categories.length} blog categories, ${seoRes.docs.length} seo-pages, ${postsRes.docs.length} posts, ${projRes.docs.length} projects, ${evRes.docs.length} events; ${bad.length} would change`);
 if (bad.length) console.log(bad.slice(0, 20).join('\n'));
 const empty = [spRes, cityRes, seoRes, postsRes, projRes, evRes].some((r) => !r.docs.length) || missing;
 if (empty) console.log('A collection is empty: run npm run import:all first');

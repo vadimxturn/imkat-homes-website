@@ -1,8 +1,8 @@
 'use client';
 // The parts of the blog post form (collections/Posts.ts) Payload has no simple field for: the article in parts, the photo,
 // the category, the date and the page address. Built with the free UI Stacks components (components/ui/).
-import { useField, useFormFields } from '@payloadcms/ui';
-import type { JSONFieldClientProps, TextFieldClientProps } from 'payload';
+import { useField, useFormFields, useRowLabel } from '@payloadcms/ui';
+import type { DateFieldClientProps, JSONFieldClientProps, TextFieldClientProps } from 'payload';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, Plus, Trash2, Undo2 } from 'lucide-react';
 import { slugFrom } from '../contentTypes/newEntry';
@@ -109,13 +109,29 @@ export function PostPhoto({ path }: TextFieldClientProps & Path) {
   );
 }
 
+/** A row of the screen "Blog categories" */
+export function CategoryRow() {
+  const { data, rowNumber } = useRowLabel<{ name?: string }>();
+  return <span>{data?.name || `Category ${(rowNumber ?? 0) + 1}`}</span>;
+}
+
 export function PostCategory({ path }: TextFieldClientProps & Path) {
   const { value, setValue } = useField<string>({ path });
+  // the list of the screen "Blog categories"
+  const [names, setNames] = useState(CATEGORIES);
+  useEffect(() => {
+    const stop = new AbortController();
+    fetch('/api/globals/blog-categories?depth=0', { credentials: 'include', signal: stop.signal })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { categories?: { name: string }[] } | null) => { if (d?.categories?.length) setNames(d.categories.map((c) => c.name)); })
+      .catch(() => {});
+    return () => stop.abort();
+  }, []);
   return (
     <div className="uis field-type flex flex-col gap-2">
       <p className={label} id="post-category">Category</p>
       <div role="radiogroup" aria-labelledby="post-category" className="flex flex-wrap gap-1.5">
-        {CATEGORIES.map((c) => (
+        {names.map((c) => (
           <button
             key={c}
             type="button"
@@ -147,6 +163,57 @@ export function PostDate({ path }: TextFieldClientProps & Path) {
   return (
     <div className="uis field-type">
       <Input type="date" label="Date" hint="The blog list shows the newest post first" value={toBox(value)} onValueChange={(v) => setValue(fromBox(v))} />
+    </div>
+  );
+}
+
+const CALIFORNIA = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+/** A moment as the date and time box shows it, in California: "2026-12-28T09:00" */
+const toCalifornia = (at: Date) => {
+  const p = Object.fromEntries(CALIFORNIA.formatToParts(at).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
+};
+/** The moment a date and time in California stands for, or null; an hour that summer time skips becomes the one before.
+ *  While a year is typed the box gives 0002, 0020 and 0202 first: not a date yet */
+const fromCalifornia = (s: string): string | null => {
+  const asUtc = Date.parse(`${s}:00Z`);
+  if (Number.isNaN(asUtc) || !/^[1-9]\d{3}-/.test(s)) return null;
+  const off = (t: number) => Date.parse(`${toCalifornia(new Date(t))}:00Z`) - t;
+  const first = asUtc - off(asUtc);
+  return new Date(asUtc - off(first)).toISOString();
+};
+const says = (at: string) => new Date(at).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+
+/** The day and time a draft is published without a person. The rules are in collections/Posts.ts */
+export function PostSchedule({ path, on }: DateFieldClientProps & Path & { on?: boolean }) {
+  const { value, setValue, initialValue } = useField<string | null>({ path });
+  const problem = useFormFields(([f]) => f?.publishProblem?.value) as string | undefined;
+  // what the box holds while someone types. The form's value comes a moment later: written back into the box, it would make
+  // the browser forget the digits typed so far. Null: the box shows the form's value
+  const [text, setText] = useState<string | null>(null);
+  const half = Boolean(text) && !fromCalifornia(text!);
+  // a part is missing, or a day that does not exist (February 31): the browser shows it and gives an empty text
+  const [bad, setBad] = useState(false);
+  const isBad = (e: { currentTarget: HTMLInputElement }) => e.currentTarget.validity.badInput;
+  const at = value ? new Date(value).toISOString() : null;
+  const saved = at && initialValue && new Date(initialValue as string).toISOString() === at;
+  return (
+    <div className="uis field-type flex flex-col gap-1.5">
+      {problem && !at && <p role="alert" className="rounded-md bg-danger-soft px-3 py-2 text-[12.5px] text-danger">{problem}</p>}
+      {!on && !at && !half && !bad ? (
+        <>
+          <p className={label}>Publish on a date</p>
+          <p className="text-[12.5px] text-fg-muted">Switched off in this CMS. Ask the super admin.</p>
+        </>
+      ) : (
+        <>
+          <Input type="datetime-local" label="Publish on a date" hint="California time. Empty: only the Publish button publishes." value={text ?? (at ? toCalifornia(new Date(at)) : '')} onValueChange={(v) => { setText(v); setValue(fromCalifornia(v)); }} onKeyUp={(e) => bad && setBad(isBad(e))} onBlur={(e) => { setBad(isBad(e)); if (!half) setText(null); }} />
+          {!at && (half || bad) && <p role="alert" className="text-[12.5px] text-danger">This is not a complete date, so no date is set.</p>}
+          {at && !on && <p role="alert" className="rounded-md bg-danger-soft px-3 py-2 text-[12.5px] text-danger">Publishing on a date is switched off in this CMS, so this post will not be published on {says(at)}. Remove the date to publish it now, or ask the super admin.</p>}
+          {at && on && <p className="text-[12.5px] text-fg-muted">{saved ? `Will be published on ${says(at)}.` : `Press “Save draft” to publish on ${says(at)}.`} It can take up to 5 minutes longer.</p>}
+          {at && <div><Button type="button" size="xs" variant="ghost" leadingIcon={<Undo2 />} onClick={() => { setText(null); setValue(null); }}>Remove the date</Button></div>}
+        </>
+      )}
     </div>
   );
 }

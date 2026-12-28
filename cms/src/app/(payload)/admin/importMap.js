@@ -10,7 +10,9 @@ import { PostPhoto as PostPhoto_d1fd4807f39abe50d6c98815d814ff65 } from '../../.
 import { PostBody as PostBody_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
 import { PostCategory as PostCategory_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
 import { PostDate as PostDate_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
+import { PostSchedule as PostSchedule_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
 import { PostAddress as PostAddress_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
+import { CategoryRow as CategoryRow_d1fd4807f39abe50d6c98815d814ff65 } from '../../../components/PostFields'
 import { Icon as Icon_42af45a2e169122dea8a98337d41efda } from '../../../components/Brand'
 import { Logo as Logo_42af45a2e169122dea8a98337d41efda } from '../../../components/Brand'
 import { SitePicker as SitePicker_47a06e7d65887e64db217cab48e8bfa8 } from '../../../components/SitePicker'
@@ -33,7 +35,9 @@ export const importMap = {
   "/components/PostFields#PostBody": PostBody_d1fd4807f39abe50d6c98815d814ff65,
   "/components/PostFields#PostCategory": PostCategory_d1fd4807f39abe50d6c98815d814ff65,
   "/components/PostFields#PostDate": PostDate_d1fd4807f39abe50d6c98815d814ff65,
+  "/components/PostFields#PostSchedule": PostSchedule_d1fd4807f39abe50d6c98815d814ff65,
   "/components/PostFields#PostAddress": PostAddress_d1fd4807f39abe50d6c98815d814ff65,
+  "/components/PostFields#CategoryRow": CategoryRow_d1fd4807f39abe50d6c98815d814ff65,
   "/components/Brand#Icon": Icon_42af45a2e169122dea8a98337d41efda,
   "/components/Brand#Logo": Logo_42af45a2e169122dea8a98337d41efda,
   "/components/SitePicker#SitePicker": SitePicker_47a06e7d65887e64db217cab48e8bfa8,

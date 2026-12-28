@@ -97,6 +97,11 @@ export function withPostSlide<T extends { photo: string; date: string; title: st
 
 const slugOf = (category: string) => category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+/** The names a post can have, by their name in the filter (content/settings/blog-categories.json, the CMS screen "Blog categories") */
+let categories: Map<string, string> | undefined;
+export const blogCategories = (): Map<string, string> =>
+  (categories ??= new Map((JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'settings', 'blog-categories.json'), 'utf8')) as string[]).map((name) => [slugOf(name), name])));
+
 /** The lists of the blog page (public/wp/blog.json: "all" and one per category), with the edited values and the new
  *  posts, newest first, without the posts taken off */
 export function withBlogPosts(stored: Record<string, string>, site: SiteId): Record<string, string> {
@@ -118,11 +123,14 @@ export function withBlogPosts(stored: Record<string, string>, site: SiteId): Rec
     place({ path: p.path, card: writePostCard(card, { title: p.title, category: p.category, date: p.date, photo: p.photo }) });
   }
   const out: Record<string, string> = {};
+  const cardsOf = (key: string) => cards.filter((c) => slugOf((c.card.match(/<span class="post-category">([^<]*)</)?.[1] ?? '').replace(/&amp;/g, '&')) === key).map((c) => c.card).join('\n');
   for (const [key, html] of Object.entries(lists)) {
     if (key === 'all') out.all = cards.map((c) => c.card).join('\n');
     else if (key === 'featured') out.featured = withPostCards(html);
-    else out[key] = cards.filter((c) => slugOf((c.card.match(/<span class="post-category">([^<]*)</)?.[1] ?? '').replace(/&amp;/g, '&')) === key).map((c) => c.card).join('\n');
+    else out[key] = cardsOf(key);
   }
+  // a category added in the CMS, once a post of this site has it
+  for (const key of blogCategories().keys()) if (!(key in out) && cardsOf(key)) out[key] = cardsOf(key);
   return out;
 }
 
