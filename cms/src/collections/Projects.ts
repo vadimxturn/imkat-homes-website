@@ -5,6 +5,7 @@ import { ConflictError, contentStore } from '../cityPages/store';
 import { projectFile, newProjectFile, newProjectProblem, projectFileFromEdit, projectFromFile, projectProblem } from '../contentTypes/projects';
 import { bySite, noOwnPages, onWebsite } from '../admin/plain';
 import { addressFields, createAccess, isPublished, newEntryAddress, publishNew, searchFields } from './newEntries';
+import { withPreview } from '../preview/withPreview';
 import { restoreAsDraft } from './restoreAsDraft';
 
 const photoFields: Field[] = [
@@ -12,7 +13,7 @@ const photoFields: Field[] = [
   { type: 'row', fields: [{ name: 'url', label: 'Photo URL', type: 'text' }, { name: 'alt', label: 'Alt text', type: 'text' }] },
 ];
 
-export const Projects: CollectionConfig = {
+export const Projects: CollectionConfig = withPreview({
   slug: 'projects',
   labels: { singular: 'Project', plural: 'Projects' },
   admin: {
@@ -87,4 +88,4 @@ export const Projects: CollectionConfig = {
     { name: 'gallery', type: 'array', admin: { initCollapsed: true, description: 'The gallery under the highlights: add, remove, reorder.' }, fields: photoFields },
     ...searchFields,
   ],
-};
+});

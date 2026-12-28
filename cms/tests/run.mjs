@@ -1,4 +1,5 @@
-// The CMS tests, in one command: npm test (in cms/). What they check: tests/cms.test.ts.
+// The CMS tests, in one command: npm test (in cms/). What they check: tests/cms.test.ts and tests/preview.test.ts; one of
+// them alone: node tests/run.mjs preview
 // Needs Postgres on this computer: DATABASE_URL in cms/.env says where. The tests never use that database itself, nor
 // this folder's content/: they make a new, empty database beside it and a copy of the content files, and remove both.
 import { spawnSync } from 'node:child_process';
@@ -40,6 +41,9 @@ const sql = async (text) => {
   }
 };
 
+const tests = ['cms', 'preview'].filter((t) => !process.argv[2] || t === process.argv[2]);
+if (!tests.length) stop(`there is no test called ${process.argv[2]}.`);
+
 const root = fs.mkdtempSync(path.join(os.tmpdir(), 'imkat-cms-tests-'));
 const env = {
   ...process.env,
@@ -70,7 +74,9 @@ try {
   const site = path.resolve(cms, '..');
   fs.cpSync(fs.realpathSync(path.join(site, 'content')), path.join(root, 'content'), { recursive: true });
   fs.copyFileSync(path.join(site, 'redirects.mjs'), path.join(root, 'redirects.mjs'));
-  good = payload('migrations on an empty database', ['migrate'], true) && payload('import of the content files', ['run', 'scripts/import-all.ts'], true) && payload('tests', ['run', 'tests/cms.test.ts'], false);
+  good = payload('migrations on an empty database', ['migrate'], true) && payload('import of the content files', ['run', 'scripts/import-all.ts'], true);
+  // each one runs, also after the other failed
+  if (good) good = tests.map((t) => payload(`tests (${t})`, ['run', `tests/${t}.test.ts`], false)).every(Boolean);
 } catch (e) {
   console.error(made ? e : `No test database: ${e.message}`);
 } finally {

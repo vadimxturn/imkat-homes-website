@@ -9,6 +9,7 @@ import { ConflictError, contentStore } from '../cityPages/store';
 import { chainOf, fieldsOf, followerWithOwnLists, mergePlaces, outlineOf, PAGE_KINDS, pageText, pageWithValues, sitePageFromFamily, valueProblem, valuesOf, wholePage, type FamilyFile } from '../contentTypes/sitePages';
 import { bySite, onWebsite, SUPER_ONLY } from '../admin/plain';
 import { fixed } from './publishValues';
+import { withPreview } from '../preview/withPreview';
 import { restoreAsDraft } from './restoreAsDraft';
 
 type Obj = Record<string, any>;
@@ -41,7 +42,7 @@ async function refreshFollowers(doc: Obj, req: PayloadRequest) {
   }
 }
 
-export const SitePages: CollectionConfig = {
+export const SitePages: CollectionConfig = withPreview({
   slug: 'site-pages',
   labels: { singular: 'Website page', plural: 'Website pages' },
   admin: {
@@ -129,4 +130,4 @@ export const SitePages: CollectionConfig = {
     fixed({ name: 'outline', type: 'json', admin: { hidden: true } }),
     fixed({ name: 'fileSha', type: 'text', admin: { hidden: true } }),
   ],
-};
+});

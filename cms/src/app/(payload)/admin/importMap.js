@@ -1,6 +1,7 @@
 import { PageEditor as PageEditor_82abc6a6a9e3e1909b994c8b06451091 } from '../../../components/PageEditor'
 import { SiteCell as SiteCell_b016ae6d863a576591047f8f1dd3aee4 } from '../../../components/cells'
 import { SuperOnlyField as SuperOnlyField_e4860db4ddbe7ebb17cc6dcbacaf3e50 } from '../../../components/SuperOnlyField'
+import { DraftPreview as DraftPreview_246f5cd6966bbff11261468fcaf853f8 } from '../../../components/DraftPreview'
 import { NoUnpublish as NoUnpublish_6fad8da4d36aecbaeb3e188b3b5f009e } from '../../../components/NoUnpublish'
 import { RichField as RichField_6207d2aa72254cf04db6da8e1c988a8a } from '../../../components/RichField'
 import { QuestionLabel as QuestionLabel_b016ae6d863a576591047f8f1dd3aee4 } from '../../../components/cells'
@@ -26,6 +27,7 @@ export const importMap = {
   "/components/PageEditor#PageEditor": PageEditor_82abc6a6a9e3e1909b994c8b06451091,
   "/components/cells#SiteCell": SiteCell_b016ae6d863a576591047f8f1dd3aee4,
   "/components/SuperOnlyField#SuperOnlyField": SuperOnlyField_e4860db4ddbe7ebb17cc6dcbacaf3e50,
+  "/components/DraftPreview#DraftPreview": DraftPreview_246f5cd6966bbff11261468fcaf853f8,
   "/components/NoUnpublish#NoUnpublish": NoUnpublish_6fad8da4d36aecbaeb3e188b3b5f009e,
   "/components/RichField#RichField": RichField_6207d2aa72254cf04db6da8e1c988a8a,
   "/components/cells#QuestionLabel": QuestionLabel_b016ae6d863a576591047f8f1dd3aee4,

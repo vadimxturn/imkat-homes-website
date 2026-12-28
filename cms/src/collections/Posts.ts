@@ -16,6 +16,7 @@ import {
 import { addressTaken as takenByPage, slugFrom } from '../contentTypes/newEntry';
 import { SEO_FILES } from '../contentTypes/seoPages';
 import { bySite, noOwnPages, onWebsite, SUPER_ONLY } from '../admin/plain';
+import { withPreview } from '../preview/withPreview';
 import { restoreAsDraft } from './restoreAsDraft';
 
 type Obj = Record<string, any>;
@@ -174,7 +175,7 @@ const publishDueEndpoint: Endpoint = {
 const site = siteField(SITE_OF.byPath);
 const part = (name: string) => ({ Field: `/components/PostFields#${name}` });
 
-export const Posts: CollectionConfig = {
+export const Posts: CollectionConfig = withPreview({
   slug: 'posts',
   labels: { singular: 'Post', plural: 'Blog posts' },
   admin: {
@@ -346,4 +347,4 @@ export const Posts: CollectionConfig = {
     fixed({ name: 'isoDate', type: 'text', index: true, admin: { hidden: true } }),
     fixed({ name: 'fileSha', type: 'text', admin: { hidden: true } }),
   ],
-};
+});

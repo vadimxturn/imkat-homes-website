@@ -5,6 +5,7 @@
 //     written to disk, not committed.
 // Every file carries its git blob id (`sha`): a write names the id it was based on and is refused when the file has
 // changed since (someone re-copied the page from live, or another session edited it).
+import { AsyncLocalStorage } from 'node:async_hooks';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -67,7 +68,7 @@ function githubStore(token: string, repo: string, branch: string): ContentStore 
   const api = async (url: string, init: RequestInit = {}) => {
     const res = await fetch(`https://api.github.com/repos/${repo}/contents/${url}`, {
       ...init,
-      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...init.headers },
+      headers: { ...(token && { Authorization: `Bearer ${token}` }), Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...init.headers },
       cache: 'no-store',
     });
     return res;
@@ -107,8 +108,59 @@ function githubStore(token: string, repo: string, branch: string): ContentStore 
   };
 }
 
+/** Reads the website's public repository without a token. The preview of a draft only needs to read (src/preview/) */
+function publicStore(repo: string, branch: string): ContentStore {
+  const github = githubStore('', repo, branch);
+  return {
+    ...github,
+    name: `GitHub ${repo}@${branch}, read only`,
+    async read(file) {
+      const res = await fetch(`https://raw.githubusercontent.com/${repo}/${encodeURIComponent(branch)}/${file.split('/').map(encodeURIComponent).join('/')}`, { cache: 'no-store' });
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error(`GitHub read ${file}: ${res.status}`);
+      const text = await res.text();
+      return { path: file, text, sha: blobSha(text) };
+    },
+    async write() {
+      throw new Error('This store only reads.');
+    },
+  };
+}
+
+const capturing = new AsyncLocalStorage<ContentStore>();
+/**
+ * Runs `work` with a store that keeps what it writes instead of writing it: contentStore() gives everything inside
+ * `work` this one. Returns the files as they would be. Used by the preview of a draft: nothing reaches the website.
+ */
+export async function captureWrites(work: () => Promise<unknown>): Promise<Map<string, string>> {
+  const { GITHUB_TOKEN, GITHUB_REPO, GITHUB_BRANCH } = process.env;
+  const real = !GITHUB_TOKEN && GITHUB_REPO && !isLocalDb() ? publicStore(GITHUB_REPO, GITHUB_BRANCH || 'main') : contentStore();
+  const files = new Map<string, string>();
+  await capturing.run(
+    {
+      name: `kept, not written (${real.name})`,
+      async read(file) {
+        const text = files.get(file);
+        return text === undefined ? real.read(file) : { path: file, text, sha: blobSha(text) };
+      },
+      async list(dir) {
+        const own = [...files.keys()].filter((f) => path.posix.dirname(f) === dir);
+        return [...new Set([...(await real.list(dir)), ...own])].sort();
+      },
+      async write(file, text) {
+        files.set(file, text);
+        return blobSha(text);
+      },
+    },
+    work,
+  );
+  return files;
+}
+
 let store: ContentStore | undefined;
 export function contentStore(): ContentStore {
+  const kept = capturing.getStore();
+  if (kept) return kept;
   if (store) return store;
   const { GITHUB_TOKEN, GITHUB_REPO, GITHUB_BRANCH, CONTENT_ROOT } = process.env;
   if (GITHUB_TOKEN) {
