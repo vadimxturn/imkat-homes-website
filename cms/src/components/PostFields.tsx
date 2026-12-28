@@ -200,7 +200,8 @@ export function PostSchedule({ path, on }: DateFieldClientProps & Path & { on?: 
       ) : (
         <>
           <Input type="datetime-local" label="Publish on a date" hint="California time. Empty: only the Publish button publishes." value={at ? toCalifornia(new Date(at)) : ''} onValueChange={(v) => setValue(v ? fromCalifornia(v) : null)} />
-          {at && <p className="text-[12.5px] text-fg-muted">{saved ? `Will be published on ${says(at)}.` : `Press “Save draft” to publish on ${says(at)}.`} It can take up to 5 minutes longer.</p>}
+          {at && !on && <p role="alert" className="rounded-md bg-danger-soft px-3 py-2 text-[12.5px] text-danger">Publishing on a date is switched off in this CMS, so this post will not be published on {says(at)}. Remove the date to publish it now, or ask the super admin.</p>}
+          {at && on && <p className="text-[12.5px] text-fg-muted">{saved ? `Will be published on ${says(at)}.` : `Press “Save draft” to publish on ${says(at)}.`} It can take up to 5 minutes longer.</p>}
           {at && <div><Button type="button" size="xs" variant="ghost" leadingIcon={<Undo2 />} onClick={() => setValue(null)}>Remove the date</Button></div>}
         </>
       )}

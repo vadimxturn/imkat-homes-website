@@ -534,7 +534,8 @@ hook and checks as the Publish button. Code: `src/collections/Posts.ts`, `PostSc
 - **To switch it on**, set `CRON_SECRET` in the CMS project in Vercel (a random text of 16 or more characters) and deploy
   again. The cron job in `cms/vercel.json` calls `GET /api/posts/publish-due` every 5 minutes with that secret; any other call
   gets 401. Every 5 minutes needs Vercel Pro: on Hobby a deploy with this cron job fails. Without the secret the CMS works as
-  before, the form says that dates are switched off, and a date is refused (400).
+  before, the form says that dates are switched off, and a date is refused (400). A date set before the secret was taken away
+  stays, and the form says that the post will not be published on it.
 - **Set a date:** pick it and press "Save draft". Publish is refused while a date is set. The date can be changed or
   removed until its time. The shown date of the post (field `date`) is another field and does not change.
 - **What is published** is the newest draft at that moment, in the name of the user who set the date. Their right to publish
@@ -556,7 +557,8 @@ hook and checks as the Publish button. Code: `src/collections/Posts.ts`, `PostSc
   more than 40 characters; removing or renaming one that a post has, also in a draft. A list changed on the website since it
   was loaded: 409.
 - **On the website** a new category gets its button before "Featured" on the blog that has a published post with it
-  (`lib/blogList.js`, `withBlogPosts` in `lib/data/postEdits.ts`). With the six of the beginning the pages are as before.
+  (`lib/blogList.js`, `withBlogPosts` in `lib/data/postEdits.ts`). A removed category loses its button, also one of the first
+  six. With the six of the beginning the pages are as before.
 - The 20 Reno guide articles are not in the blog list, so their category makes no button.
 
 ### Tags
