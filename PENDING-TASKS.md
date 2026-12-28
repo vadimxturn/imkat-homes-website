@@ -5,8 +5,8 @@ Only unfinished work. Updated 2026-12-28. When a task is finished, delete its ro
 
 **Start here (updated 2026-12-28)**
 - Done 2026-12-28: CMS34, blog dates, categories and tags (`HANDOFF.md`).
-- Done 2026-12-25: CMS14 to CMS46, CMS37, CMS38, the code of CMS30 and part 1 of CMS31 are merged (`HANDOFF.md`). All that is left is given to
-  Personal Claude (owner, 2026-12-25). CMS17 and CMS18 wait for the owner's access.
+- Done 2026-12-25: CMS14 to CMS46, CMS37, CMS38, the code of CMS30 and part 1 of CMS31 are merged (`HANDOFF.md`). All that is left is with
+  the coordinator session on the owner's PC (owner, 2026-12-28; before: Personal Claude). CMS17 and CMS18 wait for the owner's access.
 - Done 2026-12-22: Z1 to Z3, all pages are drawn from data and the unused WordPress code is gone (`HANDOFF.md`, Done).
 - Done 2026-12-22: M1 to M7, the site matches the live site again (`HANDOFF.md`, Done).
 - Done from the December 22 to-do: all 215 blog posts are in the online CMS (D4).
@@ -34,10 +34,10 @@ Only unfinished work. Updated 2026-12-28. When a task is finished, delete its ro
 
 | # | Task | Who | Notes |
 |---|------|-----|-------|
-| CMS28, then CMS31 part 2 | Approved by the owner 2026-12-25, see `HANDOFF.md` | Personal Claude | CMS28 is open, plan first; one after the other |
-| CMS30, daily run | The code is merged and switched off | Personal Claude | Waits for O24 |
-| CMS17, CMS18, CMS22 | Checks on the online CMS | Personal Claude | Wait for the owner's access; CMS22 for O20 |
-| CMS35, CMS36 | Leads in the CMS; page builder | Personal Claude | Wait for O22 and O23 |
+| CMS28; CMS31 part 2 | Approved by the owner 2026-12-25, see `HANDOFF.md` | Sessions `cms28-preview-plan` and `cms31-menu-screens`, owner's PC | Both started 2026-12-28. CMS28 is only a plan until the owner's yes |
+| CMS30, daily run | The code is merged and switched off | Coordinator, owner's PC | Waits for O24 |
+| CMS17, CMS18, CMS22 | Checks on the online CMS | Coordinator, owner's PC | Wait for the owner's access; CMS22 for O20 |
+| CMS35, CMS36 | Leads in the CMS; page builder | Coordinator, owner's PC | Wait for O22 and O23 |
 
 CMS4 to CMS12 are done, see `HANDOFF.md`.
 
