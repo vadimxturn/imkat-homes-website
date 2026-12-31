@@ -2,6 +2,7 @@
 // drawn by components/templates/PostTemplate.tsx from lib/data/posts.ts. Each article stays noindex and out of
 // /sitemap.xml while approved === false.
 import renoGuides from '@/content/extra/reno-posts.json';
+import officeGuides from '@/content/extra/office-posts.json';
 import { allPosts, getPost, newPostFrame, RENO_GUIDE_FRAME } from '@/lib/data/posts';
 import { addedPosts, isoDay } from '@/lib/data/postEdits';
 import { plain } from '@/lib/html/elements';
@@ -83,6 +84,34 @@ export function buildNewPosts(captured: Record<string, PageRecord>): Record<stri
         schema: [articleSchema(getPost(p.path)!, meta), ...frame.schema.filter((s) => s.includes('"FAQPage"'))],
       };
     }
+  }
+  return pages;
+}
+
+/** The office articles (content/extra/office-posts.json): a main post's page record, with the office's header, footer
+ *  and popups (lib/localSites.js builds them as "<office>:<id>"). noindex while approved === false. */
+export function buildOfficePosts(captured: Record<string, PageRecord>): Record<string, PageRecord> {
+  const frame = captured[newPostFrame('main')];
+  if (!frame) throw new Error(`lib/renoPosts.ts: frame page ${newPostFrame('main')} not found`);
+  const meta = new Map((officeGuides as (GuideMeta & { office: string })[]).map((g) => [g.path, g]));
+  const pages: Record<string, PageRecord> = {};
+  for (const post of allPosts()) {
+    const m = meta.get(post.path);
+    if (post.layout !== 'phoenixGuide' || !m) continue;
+    const faq = faqSchema(post);
+    const key = (id: string) => `${m.office}:${id}`;
+    pages[post.path] = {
+      ...frame,
+      id: `extra:${post.path}`,
+      title: m.title,
+      description: m.description,
+      ogImage: post.image.src,
+      robots: m.approved ? 'index, follow' : 'noindex, follow',
+      header: frame.header && key(frame.header),
+      footer: frame.footer && key(frame.footer),
+      popups: (frame.popups || []).map(key),
+      schema: faq ? [articleSchema(post, m), faq] : [articleSchema(post, m)],
+    };
   }
   return pages;
 }

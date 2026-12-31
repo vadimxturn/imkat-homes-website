@@ -3,9 +3,12 @@
 //     sizes, related posts and classes from content/page-copies/posts/
 //   the posts made in the CMS (content/blog-posts/, files without "file")
 //   the new Reno articles written as data (content/extra/reno-posts.json + content/extra/reno-posts/<id>.html)
+//   the articles of an office site outside California, written the same way (content/extra/office-posts.json +
+//     content/extra/office-posts/<id>.html): the Phoenix office's Arizona guides, at /phoenix/<slug>/
 import fs from 'node:fs';
 import path from 'node:path';
 import renoGuides from '@/content/extra/reno-posts.json';
+import officeGuides from '@/content/extra/office-posts.json';
 import { copies, PAGE } from '@/lib/images';
 import { addedPosts, copiedPosts, type PostFile } from '@/lib/data/postEdits';
 import { articleOf, navOf, partsOf } from '@/lib/html/postFields.mjs';
@@ -116,6 +119,42 @@ function fromGuide(value: unknown, i: number, frameClass: string): Post & { sour
   };
 }
 
+/** An office article (content/extra/office-posts.json): drawn like a Reno guide, with its office's section list */
+function fromOfficeGuide(value: unknown, i: number, frameClass: string): Post & { sourceId: string } {
+  const where = `content/extra/office-posts.json[${i}]`;
+  const e = record(value, where);
+  const id = text(e, 'id', where);
+  const p = pagePath(e.path, `${where}.path`);
+  const office = text(e, 'office', where);
+  if (office !== 'phoenix' || !p.startsWith('/phoenix/')) throw new Error(`${where}: only the Phoenix office has articles (/phoenix/…)`);
+  const title = text(e, 'title', where);
+  const src = text(e, 'photo', where);
+  const photo = { src, ...GUIDE_PHOTO, srcSet: copies(src) || undefined, sizes: PAGE };
+  const category = typeof e.category === 'string' && e.category.trim() ? e.category.trim() : 'Arizona ADU Guide';
+  return {
+    sourceId: `extra:${p}`,
+    path: p,
+    site: 'main',
+    layout: 'phoenixGuide',
+    rootClass: frameClass,
+    badge: { kind: 'category', label: category },
+    category,
+    dateLabel: text(e, 'date', where),
+    title: typeof e.h1 === 'string' && e.h1.trim() ? e.h1.trim() : title,
+    image: { ...photo, alt: typeof e.photoAlt === 'string' && e.photoAlt.trim() ? e.photoAlt.trim() : title },
+    nav: list(e, 'sections', where, (s, at) => {
+      const section = record(s, at);
+      return { anchor: text(section, 'id', at), label: text(section, 'title', at) };
+    }),
+    bodyHtml: fs.readFileSync(path.join(process.cwd(), 'content', 'extra', 'office-posts', `${id}.html`), 'utf8').trim(),
+    related: [],
+    faq: list(e, 'faq', where, (f, at) => {
+      const item = record(f, at);
+      return { question: text(item, 'q', at), answerHtml: text(item, 'a', at) };
+    }),
+  };
+}
+
 let cache: Map<PagePath, Post & { sourceId: string }> | undefined;
 function posts() {
   if (cache) return cache;
@@ -150,6 +189,12 @@ function posts() {
   }
   withMainPhone(renoGuides as unknown[]).forEach((g, i) => {
     const post = fromGuide(g, i, frame.rootClass);
+    if (cache!.has(post.path)) throw new Error(`Post ${post.path} is defined twice`);
+    cache!.set(post.path, post);
+  });
+  const officeFrame = cache.get(newPostFrame('main') as PagePath)!;
+  (officeGuides as unknown[]).forEach((g, i) => {
+    const post = fromOfficeGuide(g, i, officeFrame.rootClass);
     if (cache!.has(post.path)) throw new Error(`Post ${post.path} is defined twice`);
     cache!.set(post.path, post);
   });

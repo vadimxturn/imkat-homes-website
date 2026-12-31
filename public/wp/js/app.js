@@ -1290,6 +1290,19 @@
     if (!buttons.length || !results) return;
     var overlay = document.getElementById('post-overlay-loader');
     var data = null;
+    // an office blog (lib/officeBlog.js): its cards are in the page, so the buttons only show and hide them
+    if (results.hasAttribute('data-static')) {
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          buttons.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          var term = b.getAttribute('data-term');
+          $all('#post-results article').forEach(function (a) { a.style.display = (' ' + (a.getAttribute('data-terms') || '') + ' ').indexOf(' ' + term + ' ') >= 0 ? '' : 'none'; });
+        });
+      });
+      (document.querySelector('#post-filters button[data-term="all"]') || buttons[0]).classList.add('active');
+      return;
+    }
     var load = function (term) {
       if (overlay) overlay.style.display = 'flex';
       (data || (data = fetch(wpBase() + '/blog.json').then(function (r) { return r.json(); })))

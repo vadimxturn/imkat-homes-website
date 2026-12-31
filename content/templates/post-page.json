@@ -1,5 +1,5 @@
 {
- "_about": "Sections of the blog posts, in order: \"main\" for the main site, \"reno\" for captured Reno posts, \"renoGuide\" for the new Reno articles (content/extra/reno-posts.json). \"sharedFrom\" is the post whose reviews wall, common questions and call-to-action drawing the others show. Text may use {quote} (the estimate popup). Rendered by components/templates/PostTemplate.tsx.",
+ "_about": "Sections of the blog posts, in order: \"main\" for the main site, \"reno\" for captured Reno posts, \"renoGuide\" for the new Reno articles (content/extra/reno-posts.json). \"sharedFrom\" is the post whose reviews wall, common questions and call-to-action drawing the others show. Text may use {quote} (the estimate popup). Rendered by components/templates/PostTemplate.tsx. \"phoenixGuide\" (2026-12-31): the Phoenix office's Arizona articles (content/extra/office-posts.json).",
  "main": {
   "sharedFrom": "/1-bedroom-adu-floor-plans/",
   "sections": [
@@ -138,6 +138,72 @@
      "link": {
       "label": "Talk to an ADU Expert",
       "href": "/reno/contact-us/"
+     }
+    }
+   }
+  ]
+ },
+ "phoenixGuide": {
+  "sharedFrom": "/1-bedroom-adu-floor-plans/",
+  "sections": [
+   {
+    "type": "postHeader"
+   },
+   {
+    "type": "article"
+   },
+   {
+    "type": "guideLinks",
+    "title": "More Phoenix ADU Guides",
+    "links": [
+     {
+      "label": "Phoenix ADU Builder",
+      "href": "/phoenix/cities/phoenix/"
+     },
+     {
+      "label": "Scottsdale ADU Builder",
+      "href": "/phoenix/cities/scottsdale/"
+     },
+     {
+      "label": "Mesa ADU Builder",
+      "href": "/phoenix/cities/mesa/"
+     },
+     {
+      "label": "All Phoenix Valley Cities",
+      "href": "/phoenix/cities/"
+     }
+    ]
+   },
+   {
+    "type": "sharedReviews"
+   },
+   {
+    "type": "postCta",
+    "title": "Let’s Build Your ADU Together",
+    "text": "You’ve read the guide. Now see how IMKAT Homes plans, permits and builds casitas and ADUs for homeowners across the Phoenix Valley.",
+    "phoneText": "You’ve read the guide. Now see how IMKAT Homes plans, permits and builds casitas and ADUs for homeowners across the Phoenix Valley.",
+    "wideParagraph": true,
+    "points": [
+     "Free consultation & on-site assessment",
+     "Design, engineering, permits & construction",
+     "One team from first call to move-in"
+    ],
+    "button": {
+     "label": "Book a Free Consultation",
+     "href": "{quote}"
+    }
+   },
+   {
+    "type": "postFaq",
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "text": "Straight answers for homeowners in Phoenix and across Maricopa County.",
+    "help": {
+     "title": "Have a question about your lot?",
+     "text": "Our team can walk you through the rules for your property and the next steps.",
+     "link": {
+      "label": "Talk to an ADU Expert",
+      "href": "/phoenix/contact-us/"
      }
     }
    }

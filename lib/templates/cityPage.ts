@@ -22,12 +22,14 @@ const REQUIRED: Record<CitySectionType, string[]> = {
   cta: ['eyebrow', 'primary.label', 'primary.href'],
 };
 
-const cache = new Map<SiteId, LoadedTemplate<CitySection>>();
+// "phoenix": the city pages of the Phoenix office (Arizona), without the California cost calculator
+type CityTemplateKey = SiteId | 'phoenix';
+const cache = new Map<CityTemplateKey, LoadedTemplate<CitySection>>();
 
-export function cityPageTemplate(site: SiteId): LoadedTemplate<CitySection> {
+export function cityPageTemplate(site: CityTemplateKey): LoadedTemplate<CitySection> {
   let template = cache.get(site);
   if (!template) {
-    template = loadTemplate<CitySection>('content/templates/city-page.json', config, site, REQUIRED, { nevada: site === 'reno' });
+    template = loadTemplate<CitySection>('content/templates/city-page.json', config, site as SiteId, REQUIRED, { nevada: site === 'reno' });
     cache.set(site, template);
   }
   return template;

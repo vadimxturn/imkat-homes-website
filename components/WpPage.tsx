@@ -30,6 +30,7 @@ import { getModel, modelHeroSource } from '@/lib/data/models';
 import { phoneDashed, phonePatterns } from '@/lib/text/phone';
 import type { PageTemplateRef } from '@/types/content';
 import { officeLocalizer } from '@/lib/localSites';
+import { arizonaCopy } from '@/lib/text/arizona.mjs';
 
 // The components that draw the page types built from data
 const TEMPLATES: Record<PageTemplateRef['type'], typeof CityTemplate> = { city: CityTemplate, post: PostTemplate, project: ProjectTemplate, event: EventTemplate, eventClient: ClientEventTemplate, model: ModelTemplate, package: PackageTemplate, packageClient: ClientPackageTemplate, live: LivePageTemplate, landing: LandingTemplate, officeHome: OfficeHomeTemplate };
@@ -91,7 +92,10 @@ export default function WpPage({ page, html: htmlOverride }: WpPageProps) {
   // a page built in code brings its own HTML, whatever page its record was taken from
   const template = htmlOverride === undefined ? page.template : undefined;
   const Template = template && TEMPLATES[template.type];
-  const html = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
+  // a page of the Phoenix office: the shared pieces added while polishing (reviews, questions) in Arizona words too
+  const arizona = /^extra:\/phoenix\//.test(page.id) || (page as { office?: string }).office === 'phoenix';
+  const polished = template ? '' : polishHtml(htmlOverride ?? pageHtml(page.id), { site: page.site, wpBase: page.wpBase, reno });
+  const html = arizona ? arizonaCopy(polished) : polished;
   const globalCss = page.globalCss || '/wp/css/global.css';
   // most templates' hero is a real <img> that the browser finds by itself. The hero of a live city or model page is a
   // background in its post styles

@@ -47,6 +47,8 @@ function californiaCity(path: PagePath, e: Entry, where: string, extra: Pick<Cit
   const county = text(e, 'county', where);
   const place = countyPlace(county);
   const site = getSite('main');
+  // a city of an office outside California (Phoenix) names its state
+  const state = optionalText(e, 'state', where);
   return {
     path,
     site: 'main',
@@ -55,7 +57,8 @@ function californiaCity(path: PagePath, e: Entry, where: string, extra: Pick<Cit
     place,
     cityPlace: `${name}, ${place}`,
     region: text(e, 'region', where),
-    mapQuery: `${name}, ${place}, ${site.state.code}`,
+    ...(state ? { state } : {}),
+    mapQuery: `${name}, ${place}, ${state ?? site.state.code}`,
     hero: extra.hero,
     trusted: extra.trusted,
     options: { title: text(e, 'h_options', where), lead: text(e, 'options_lead', where), items: list(e, 'options', where, option) },
@@ -91,10 +94,11 @@ function nearbyFrom(e: Entry, where: string): NearbyCity[] {
 
 function fromMain(path: PagePath, e: Entry, where: string): City {
   const name = text(e, 'name', where);
-  const state = getSite('main').state.code;
+  const state = optionalText(e, 'state', where) ?? getSite('main').state.code;
   return californiaCity(path, e, where, {
     hero: {
-      image: { src: text(e, 'hero', where), alt: `ADU built by IMKAT Homes near ${name}, ${state}` },
+      // "heroAlt": a city of an office outside California shows a photo of a California project, and says so
+      image: { src: text(e, 'hero', where), alt: optionalText(e, 'heroAlt', where) ?? `ADU built by IMKAT Homes near ${name}, ${state}` },
       title: text(e, 'h_hero', where),
       intro: text(e, 'intro', where),
       checks: list(e, 'hero_checks', where, textItem),

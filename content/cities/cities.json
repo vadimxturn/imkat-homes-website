@@ -8034,5 +8034,2105 @@
    "/cities/mountain-house-adu-builder/",
    "/cities/lodi-adu-builder/"
   ]
+ },
+ {
+  "path": "/cities/phoenix-phoenix-adu-builder/",
+  "slug": "phoenix-phoenix-adu-builder",
+  "name": "Phoenix",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Phoenix, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Phoenix, AZ? IMKAT designs, permits and builds ADUs in Phoenix and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Phoenix? IMKAT designs, permits and builds casitas and backyard homes across Phoenix, from Arcadia and North Central to Ahwatukee and Desert Ridge, with one team and one contract.",
+  "trusted": "Phoenix now allows two ADUs on most single-family lots, and the size you can build depends on the lot. Our in-house team works out what fits your parcel, designs to the city's height and setback rules, and handles the permit with the Planning and Development Department.",
+  "regulations": "Phoenix regulates ADUs in Zoning Ordinance Section 706, updated in late 2024 for Arizona's ADU law. Lot size sets the cap, a detached unit in a required yard stays at 15 ft, and the city offers a library of pre-approved ADU plans. We confirm the rules for your lot before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Phoenix lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Phoenix lots.",
+  "opt_garage": "A garage conversion in Phoenix reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Phoenix project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Phoenix project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Phoenix can house parents or grown children close by, bring in long-term rental income in one of the country's largest rental markets, and add value without moving. Two units per lot give larger yards more options than ever.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Phoenix lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Phoenix lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Phoenix reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Phoenix, AZ",
+  "h_trusted": "Trusted ADU Builders for Phoenix Homeowners",
+  "h_rules": "Phoenix ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Phoenix Homes",
+  "h_estimate": "Get a Price for Your Phoenix ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Phoenix Property",
+  "h_cta": "Request a Free Phoenix ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Every Phoenix lot is different, from compact central lots to large North Phoenix parcels. We look at your property, check the city's rules and your HOA, and give you a clear price, free and with no obligation.",
+  "lat": 33.4484,
+  "lng": -112.074,
+  "nearby": [
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-scottsdale-adu-builder/",
+  "slug": "phoenix-scottsdale-adu-builder",
+  "name": "Scottsdale",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Scottsdale, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Scottsdale, AZ? IMKAT designs, permits and builds ADUs in Scottsdale and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Scottsdale? IMKAT designs, permits and builds casitas and guest houses across Scottsdale, from Old Town and McCormick Ranch to North Scottsdale, with one team and one contract.",
+  "trusted": "Scottsdale lots range from mid-century neighborhoods near Old Town to large desert parcels up north. Our team designs to the city's ADU limits and your HOA's review, handles the permit, and builds with our own crew.",
+  "regulations": "Scottsdale allows ADUs under Arizona's ADU law with a few local rules: the first ADU can be up to 1,000 sq. ft. or 75% of the house, any additional ADU is limited to 500 sq. ft., and no more than six adults may live on the lot in total. We confirm the rules for your parcel before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Scottsdale lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Scottsdale lots.",
+  "opt_garage": "A garage conversion in Scottsdale reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Scottsdale project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Scottsdale project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Scottsdale gives family a private home on the property, adds long-term rental income in a high-demand market, and raises the value of your home. Guest casitas are already part of Scottsdale living, and the new rules make them easier to permit.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Scottsdale lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Scottsdale lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Scottsdale reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Scottsdale, AZ",
+  "h_trusted": "Trusted ADU Builders for Scottsdale Homeowners",
+  "h_rules": "Scottsdale ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Scottsdale Homes",
+  "h_estimate": "Get a Price for Your Scottsdale ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Scottsdale Property",
+  "h_cta": "Request a Free Scottsdale ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Every Scottsdale lot is different, especially where an HOA or a desert setting adds review. We look at your property, check the city's rules and your CC&Rs, and give you a clear price, free and with no obligation.",
+  "lat": 33.4942,
+  "lng": -111.9261,
+  "nearby": [
+   "/cities/phoenix-paradise-valley-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-chandler-adu-builder/",
+   "/cities/phoenix-fountain-hills-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-mesa-adu-builder/",
+  "slug": "phoenix-mesa-adu-builder",
+  "name": "Mesa",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Mesa, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Mesa, AZ? IMKAT designs, permits and builds ADUs in Mesa and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Mesa? IMKAT designs, permits and builds casitas and backyard homes across Mesa, from Dobson Ranch and downtown to Las Sendas and Eastmark, with one team and one contract.",
+  "trusted": "Mesa has allowed accessory dwelling units on single-family lots for decades, and its rules now follow Arizona's ADU law. Our team designs to the city's size limits, handles the permit, and builds with our own crew.",
+  "regulations": "Mesa limits an ADU to 1,000 sq. ft. or 75% of the habitable floor area of the main house, whichever is less, under Arizona's ADU law. Setbacks, height and lot coverage follow the zone. We confirm the rules for your lot before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Mesa lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Mesa lots.",
+  "opt_garage": "A garage conversion in Mesa reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Mesa project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Mesa project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Mesa can house family close by, bring in long-term rental income near ASU's Polytechnic campus and the East Valley job centers, and add value to your home without moving.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Mesa lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Mesa lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Mesa reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Mesa, AZ",
+  "h_trusted": "Trusted ADU Builders for Mesa Homeowners",
+  "h_rules": "Mesa ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Mesa Homes",
+  "h_estimate": "Get a Price for Your Mesa ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Mesa Property",
+  "h_cta": "Request a Free Mesa ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Mesa lots range from older central neighborhoods to newer master-planned communities with HOAs. We look at your property, check the city's rules and your CC&Rs, and give you a clear price, free and with no obligation.",
+  "lat": 33.4152,
+  "lng": -111.8315,
+  "nearby": [
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-chandler-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/",
+   "/cities/phoenix-sun-lakes-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-chandler-adu-builder/",
+  "slug": "phoenix-chandler-adu-builder",
+  "name": "Chandler",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Chandler, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Chandler, AZ? IMKAT designs, permits and builds ADUs in Chandler and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0507-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Chandler? IMKAT designs, permits and builds casitas and backyard homes across Chandler, from downtown and Ocotillo to Fulton Ranch and Sun Groves, with one team and one contract.",
+  "trusted": "Chandler updated its city code in 2024 to allow one detached and one attached ADU on each single-family lot. Our team designs to the city's 5 ft setbacks and your HOA's review, handles the permit, and builds with our own crew.",
+  "regulations": "Chandler adopted Ordinance No. 5113 in 2024 to bring its code in line with Arizona's ADU law: one detached and one attached ADU per single-family lot, with rear and side setbacks of 5 ft. Lots in a planned area development can have extra rules. We confirm them for your parcel.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Chandler lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Chandler lots.",
+  "opt_garage": "A garage conversion in Chandler reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Chandler project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Chandler project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Chandler gives parents or grown children their own home next door, adds long-term rental income near the city's tech employers, and builds value into your property.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Chandler lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Chandler lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Chandler reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Chandler, AZ",
+  "h_trusted": "Trusted ADU Builders for Chandler Homeowners",
+  "h_rules": "Chandler ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Chandler Homes",
+  "h_estimate": "Get a Price for Your Chandler ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Chandler Property",
+  "h_cta": "Request a Free Chandler ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Chandler neighborhoods often have HOAs and planned area development rules. We look at your property, check the city's rules and your CC&Rs, and give you a clear price, free and with no obligation.",
+  "lat": 33.3062,
+  "lng": -111.8413,
+  "nearby": [
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-sun-lakes-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-queen-creek-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-gilbert-adu-builder/",
+  "slug": "phoenix-gilbert-adu-builder",
+  "name": "Gilbert",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Gilbert, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Gilbert, AZ? IMKAT designs, permits and builds ADUs in Gilbert and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074628/DJI_0829-scaled-2.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Gilbert? IMKAT designs, permits and builds casitas and backyard homes across Gilbert, from the Heritage District and Agritopia to Val Vista Lakes and Power Ranch, with one team and one contract.",
+  "trusted": "Gilbert updated its Land Development Code for Arizona's ADU law in 2024. Our team designs to the town's standards and your HOA's rules, handles the permit, and builds with our own crew.",
+  "regulations": "Gilbert regulates ADUs in Land Development Code Section 5.2.3, amended in 2024 (Z24-05) to follow Arizona's ADU law: an ADU is a permitted use, up to 75% of the house or 1,000 sq. ft., whichever is less. The town's guide reminds owners to check their HOA. We confirm the rules for your lot.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Gilbert lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Gilbert lots.",
+  "opt_garage": "A garage conversion in Gilbert reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Gilbert project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Gilbert project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Gilbert keeps family close, adds long-term rental income in one of the Valley's most sought-after towns, and raises the value of your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Gilbert lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Gilbert lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Gilbert reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Gilbert, AZ",
+  "h_trusted": "Trusted ADU Builders for Gilbert Homeowners",
+  "h_rules": "Gilbert ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Gilbert Homes",
+  "h_estimate": "Get a Price for Your Gilbert ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Gilbert Property",
+  "h_cta": "Request a Free Gilbert ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Most Gilbert neighborhoods have an HOA, and each one reviews differently. We look at your property, check the town's code and your CC&Rs, and give you a clear price, free and with no obligation.",
+  "lat": 33.3528,
+  "lng": -111.789,
+  "nearby": [
+   "/cities/phoenix-chandler-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-sun-lakes-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-queen-creek-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-tempe-adu-builder/",
+  "slug": "phoenix-tempe-adu-builder",
+  "name": "Tempe",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Tempe, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Tempe, AZ? IMKAT designs, permits and builds ADUs in Tempe and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074642/DSC5798-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Tempe? IMKAT designs, permits and builds casitas and backyard homes across Tempe, from the neighborhoods near ASU to South Tempe, with one team and one contract.",
+  "trusted": "Tempe adopted ADU rules in 2024 to follow Arizona's ADU law. Our team designs to the city's size limits, handles the permit, and builds with our own crew.",
+  "regulations": "Tempe limits an ADU to 1,000 sq. ft. of interior habitable area or 75% of the main house, whichever is less, with larger units allowed on lots of one acre or more. The city cannot set rules stricter than a house in the same zone. We confirm the rules for your parcel before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Tempe lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Tempe lots.",
+  "opt_garage": "A garage conversion in Tempe reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Tempe project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Tempe project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Tempe can house family, bring in long-term rental income near ASU and the city's employers, and add value to an older home on a generous lot.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Tempe lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Tempe lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Tempe reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Tempe, AZ",
+  "h_trusted": "Trusted ADU Builders for Tempe Homeowners",
+  "h_rules": "Tempe ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Tempe Homes",
+  "h_estimate": "Get a Price for Your Tempe ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Tempe Property",
+  "h_cta": "Request a Free Tempe ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Tempe lots range from mid-century neighborhoods to newer subdivisions. We look at your property, check the city's rules, and give you a clear price, free and with no obligation.",
+  "lat": 33.4255,
+  "lng": -111.94,
+  "nearby": [
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/",
+   "/cities/phoenix-chandler-adu-builder/",
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-sun-lakes-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-glendale-adu-builder/",
+  "slug": "phoenix-glendale-adu-builder",
+  "name": "Glendale",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Glendale, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Glendale, AZ? IMKAT designs, permits and builds ADUs in Glendale and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074629/Dec-05-2024-6611-Benham-Way-28-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Glendale? IMKAT designs, permits and builds casitas and backyard homes across Glendale, from Catlin Court and the historic core to Arrowhead Ranch, with one team and one contract.",
+  "trusted": "Glendale updated its Zoning Ordinance for Arizona's ADU law and publishes a fee estimate for a 1,000 sq. ft. ADU. Our team handles the zoning clearance letter, the permit and the separate utility meters the city requires.",
+  "regulations": "Glendale allows one attached and one detached ADU on a single-family lot, up to 1,000 sq. ft. The ADU shares the house's address as a unit number, cannot be sold separately, and needs separate utility meters, including its own city water meter. We confirm the rules for your parcel before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Glendale lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Glendale lots.",
+  "opt_garage": "A garage conversion in Glendale reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Glendale project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Glendale project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Glendale gives family a home of their own, adds long-term rental income near the sports and entertainment district, and raises the value of your property.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Glendale lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Glendale lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Glendale reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Glendale, AZ",
+  "h_trusted": "Trusted ADU Builders for Glendale Homeowners",
+  "h_rules": "Glendale ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Glendale Homes",
+  "h_estimate": "Get a Price for Your Glendale ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Glendale Property",
+  "h_cta": "Request a Free Glendale ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Glendale ADUs need a zoning clearance letter and separate meters, which affect cost. We look at your property, check the city's rules, and give you a clear price, free and with no obligation.",
+  "lat": 33.5387,
+  "lng": -112.186,
+  "nearby": [
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-peoria-adu-builder/",
+  "slug": "phoenix-peoria-adu-builder",
+  "name": "Peoria",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Peoria, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Peoria, AZ? IMKAT designs, permits and builds ADUs in Peoria and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Peoria? IMKAT designs, permits and builds casitas and backyard homes across Peoria, from Old Town to Vistancia and the lots near Lake Pleasant, with one team and one contract.",
+  "trusted": "Peoria rewrote its ADU rules in its zoning chapter to follow Arizona's ADU law. Our team checks utility service for your lot, designs to the city's standards, handles the permit, and builds with our own crew.",
+  "regulations": "Peoria allows ADUs as a permitted use under City Code Chapter 21 when the lot has adequate public utility services: one attached and one detached ADU on a single-family lot, and more on a lot of one acre or more with an affordable unit. We confirm the rules for your parcel.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Peoria lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Peoria lots.",
+  "opt_garage": "A garage conversion in Peoria reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Peoria project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Peoria project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Peoria keeps family close, adds long-term rental income in a fast-growing West Valley city, and adds value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Peoria lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Peoria lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Peoria reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Peoria, AZ",
+  "h_trusted": "Trusted ADU Builders for Peoria Homeowners",
+  "h_rules": "Peoria ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Peoria Homes",
+  "h_estimate": "Get a Price for Your Peoria ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Peoria Property",
+  "h_cta": "Request a Free Peoria ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Peoria lots range from older central neighborhoods to large northern parcels. We look at your property, check the city's rules and utilities, and give you a clear price, free and with no obligation.",
+  "lat": 33.5806,
+  "lng": -112.2374,
+  "nearby": [
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-sun-city-west-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-surprise-adu-builder/",
+  "slug": "phoenix-surprise-adu-builder",
+  "name": "Surprise",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Surprise, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Surprise, AZ? IMKAT designs, permits and builds ADUs in Surprise and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Surprise? IMKAT designs, permits and builds casitas and backyard homes across Surprise, from Marley Park to Sun City Grand, with one team and one contract.",
+  "trusted": "Surprise updated its Land Development Ordinance for Arizona's ADU law. Our team designs to the city's standards and your HOA's review, handles the permit, and builds with our own crew.",
+  "regulations": "Surprise follows Arizona's ADU law: one attached and one detached ADU on a single-family lot, up to 75% of the house or 1,000 sq. ft., whichever is less, with rear and side setbacks of no more than 5 ft. Age-restricted communities have their own covenants. We confirm the rules for your parcel.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Surprise lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Surprise lots.",
+  "opt_garage": "A garage conversion in Surprise reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Surprise project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Surprise project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Surprise keeps family close, adds long-term rental income in a growing West Valley city, and adds value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Surprise lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Surprise lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Surprise reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Surprise, AZ",
+  "h_trusted": "Trusted ADU Builders for Surprise Homeowners",
+  "h_rules": "Surprise ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Surprise Homes",
+  "h_estimate": "Get a Price for Your Surprise ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Surprise Property",
+  "h_cta": "Request a Free Surprise ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Many Surprise homes sit in HOA and age-restricted communities with their own covenants. We look at your property, check the city's rules and your CC&Rs, and give you a clear price, free and with no obligation.",
+  "lat": 33.6292,
+  "lng": -112.368,
+  "nearby": [
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-sun-city-west-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-goodyear-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-goodyear-adu-builder/",
+  "slug": "phoenix-goodyear-adu-builder",
+  "name": "Goodyear",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Goodyear, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Goodyear, AZ? IMKAT designs, permits and builds ADUs in Goodyear and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Goodyear? IMKAT designs, permits and builds casitas and backyard homes across Goodyear, from Estrella to PebbleCreek and the Palm Valley area, with one team and one contract.",
+  "trusted": "Goodyear changed its zoning code for Arizona's ADU law, and an ADU there can now have a full kitchen. Our team designs to the city's standards and your HOA's review, handles the permit, and builds with our own crew.",
+  "regulations": "Goodyear now allows one attached and one detached ADU on single-family lots as a permitted use, with kitchen, bathroom and living space. Before the change, casitas and guest houses could not have kitchens. We confirm the rules for your parcel before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Goodyear lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Goodyear lots.",
+  "opt_garage": "A garage conversion in Goodyear reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Goodyear project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Goodyear project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Goodyear gives family a full home of their own, adds long-term rental income in a growing West Valley city, and builds value into your property.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Goodyear lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Goodyear lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Goodyear reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Goodyear, AZ",
+  "h_trusted": "Trusted ADU Builders for Goodyear Homeowners",
+  "h_rules": "Goodyear ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Goodyear Homes",
+  "h_estimate": "Get a Price for Your Goodyear ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Goodyear Property",
+  "h_cta": "Request a Free Goodyear ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Most Goodyear neighborhoods are master-planned with an HOA. We look at your property, check the city's rules and your CC&Rs, and give you a clear price, free and with no obligation.",
+  "lat": 33.4353,
+  "lng": -112.3577,
+  "nearby": [
+   "/cities/phoenix-avondale-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-avondale-adu-builder/",
+  "slug": "phoenix-avondale-adu-builder",
+  "name": "Avondale",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Avondale, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Avondale, AZ? IMKAT designs, permits and builds ADUs in Avondale and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Avondale? IMKAT designs, permits and builds casitas and backyard homes across Avondale, from Garden Lakes to the older neighborhoods near Historic Avondale, with one team and one contract.",
+  "trusted": "Avondale is covered by Arizona's ADU law, so ADUs are a permitted use on single-family lots. Our team designs to the city's standards, handles the permit, and builds with our own crew.",
+  "regulations": "Avondale must allow one attached and one detached ADU on a single-family lot, up to 75% of the house or 1,000 sq. ft., whichever is less, with side and rear setbacks of no more than 5 ft and no extra parking. We confirm the city's current standards for your parcel.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Avondale lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Avondale lots.",
+  "opt_garage": "A garage conversion in Avondale reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Avondale project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Avondale project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Avondale keeps family close, adds long-term rental income near the I-10 corridor, and adds value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Avondale lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Avondale lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Avondale reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Avondale, AZ",
+  "h_trusted": "Trusted ADU Builders for Avondale Homeowners",
+  "h_rules": "Avondale ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Avondale Homes",
+  "h_estimate": "Get a Price for Your Avondale ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Avondale Property",
+  "h_cta": "Request a Free Avondale ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Avondale lots vary from older homesites to newer subdivisions. We look at your property, check the city's rules, and give you a clear price, free and with no obligation.",
+  "lat": 33.4356,
+  "lng": -112.3496,
+  "nearby": [
+   "/cities/phoenix-goodyear-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-buckeye-adu-builder/",
+  "slug": "phoenix-buckeye-adu-builder",
+  "name": "Buckeye",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Buckeye, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Buckeye, AZ? IMKAT designs, permits and builds ADUs in Buckeye and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0507-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Buckeye? IMKAT designs, permits and builds casitas and backyard homes across Buckeye, from Verrado and Sundance to larger lots on the edge of town, with one team and one contract.",
+  "trusted": "Buckeye is one of the fastest-growing cities in the country and is covered by Arizona's ADU law. Our team designs to the city's standards and your HOA's review, handles the permit, and builds with our own crew.",
+  "regulations": "Buckeye must allow one attached and one detached ADU on a single-family lot, up to 75% of the house or 1,000 sq. ft., whichever is less, with side and rear setbacks of no more than 5 ft and no extra parking. We confirm the city's current standards for your parcel.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Buckeye lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Buckeye lots.",
+  "opt_garage": "A garage conversion in Buckeye reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Buckeye project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Buckeye project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Buckeye gives family a home on the property, adds long-term rental income as the city grows, and adds value to a newer home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Buckeye lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Buckeye lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Buckeye reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Buckeye, AZ",
+  "h_trusted": "Trusted ADU Builders for Buckeye Homeowners",
+  "h_rules": "Buckeye ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Buckeye Homes",
+  "h_estimate": "Get a Price for Your Buckeye ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Buckeye Property",
+  "h_cta": "Request a Free Buckeye ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Many Buckeye homes are in master-planned communities with HOAs, and larger lots may be on septic. We look at your property, check the rules, and give you a clear price, free and with no obligation.",
+  "lat": 33.3703,
+  "lng": -112.5838,
+  "nearby": [
+   "/cities/phoenix-goodyear-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-sun-city-west-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-queen-creek-adu-builder/",
+  "slug": "phoenix-queen-creek-adu-builder",
+  "name": "Queen Creek",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Queen Creek, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Queen Creek, AZ? IMKAT designs, permits and builds ADUs in Queen Creek and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074628/DJI_0829-scaled-2.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Queen Creek? IMKAT designs, permits and builds casitas and backyard homes across Queen Creek, from horse properties to newer subdivisions, with one team and one contract.",
+  "trusted": "Queen Creek has grown past 75,000 residents and is now covered by Arizona's ADU law. Our team designs to the town's standards, checks septic and well where they apply, handles the permit, and builds with our own crew.",
+  "regulations": "Queen Creek must allow one attached and one detached ADU on a single-family lot, up to 75% of the house or 1,000 sq. ft., whichever is less, and an extra detached unit on lots of one acre or more with an affordable unit. We confirm the town's current standards for your parcel.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Queen Creek lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Queen Creek lots.",
+  "opt_garage": "A garage conversion in Queen Creek reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Queen Creek project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Queen Creek project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Queen Creek gives family room on a larger lot, adds long-term rental income, and adds value to your property while keeping the town's rural feel.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Queen Creek lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Queen Creek lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Queen Creek reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Queen Creek, AZ",
+  "h_trusted": "Trusted ADU Builders for Queen Creek Homeowners",
+  "h_rules": "Queen Creek ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Queen Creek Homes",
+  "h_estimate": "Get a Price for Your Queen Creek ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Queen Creek Property",
+  "h_cta": "Request a Free Queen Creek ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Queen Creek lots range from acre horse properties to compact newer lots. We look at your property, check the rules and utilities, and give you a clear price, free and with no obligation.",
+  "lat": 33.2487,
+  "lng": -111.6343,
+  "nearby": [
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-chandler-adu-builder/",
+   "/cities/phoenix-sun-lakes-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-fountain-hills-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-paradise-valley-adu-builder/",
+  "slug": "phoenix-paradise-valley-adu-builder",
+  "name": "Paradise Valley",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Paradise Valley, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Paradise Valley, AZ? IMKAT designs, permits and builds ADUs in Paradise Valley and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074642/DSC5798-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Paradise Valley? IMKAT designs, permits and builds guest houses and casitas on Paradise Valley's large residential lots, with one team and one contract.",
+  "trusted": "Paradise Valley is a small town with large lots and its own zoning code, so guest houses follow the town's rules rather than Arizona's ADU law. Our team checks the code and your lot, designs to it, and handles the permit.",
+  "regulations": "Paradise Valley has fewer than 75,000 residents, so its own zoning code decides how guest houses and ADUs are allowed. We confirm the current rules with the town before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Paradise Valley lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Paradise Valley lots.",
+  "opt_garage": "A garage conversion in Paradise Valley reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Paradise Valley project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Paradise Valley project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A guest house in Paradise Valley gives family or visitors a private home on your property and adds lasting value to an estate lot.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Paradise Valley lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Paradise Valley lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Paradise Valley reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Paradise Valley, AZ",
+  "h_trusted": "Trusted ADU Builders for Paradise Valley Homeowners",
+  "h_rules": "Paradise Valley ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Paradise Valley Homes",
+  "h_estimate": "Get a Price for Your Paradise Valley ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Paradise Valley Property",
+  "h_cta": "Request a Free Paradise Valley ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Every Paradise Valley lot and hillside is different. We look at your property, check the town's code, and give you a clear price, free and with no obligation.",
+  "lat": 33.5312,
+  "lng": -111.9426,
+  "nearby": [
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-fountain-hills-adu-builder/",
+   "/cities/phoenix-gilbert-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-fountain-hills-adu-builder/",
+  "slug": "phoenix-fountain-hills-adu-builder",
+  "name": "Fountain Hills",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Fountain Hills, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Fountain Hills, AZ? IMKAT designs, permits and builds ADUs in Fountain Hills and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074629/Dec-05-2024-6611-Benham-Way-28-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Fountain Hills? IMKAT designs, permits and builds casitas and guest houses in Fountain Hills, with one team handling plans, the town permit and construction.",
+  "trusted": "Fountain Hills sets its own guest house and ADU rules, and many lots sit on hillsides with views of the McDowell Mountains. Our team checks the code and your lot, designs to it, and handles the permit.",
+  "regulations": "Fountain Hills has fewer than 75,000 residents, so its own zoning code decides how guest houses and ADUs are allowed. Hillside lots can add grading and drainage review. We confirm the current rules with the town before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Fountain Hills lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Fountain Hills lots.",
+  "opt_garage": "A garage conversion in Fountain Hills reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Fountain Hills project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Fountain Hills project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A casita in Fountain Hills gives family or guests their own space, adds value to your home, and makes the most of a view lot.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Fountain Hills lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Fountain Hills lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Fountain Hills reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Fountain Hills, AZ",
+  "h_trusted": "Trusted ADU Builders for Fountain Hills Homeowners",
+  "h_rules": "Fountain Hills ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Fountain Hills Homes",
+  "h_estimate": "Get a Price for Your Fountain Hills ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Fountain Hills Property",
+  "h_cta": "Request a Free Fountain Hills ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Hillside lots in Fountain Hills need careful planning. We look at your property, check the town's code, and give you a clear price, free and with no obligation.",
+  "lat": 33.6117,
+  "lng": -111.7174,
+  "nearby": [
+   "/cities/phoenix-paradise-valley-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-carefree-adu-builder/",
+   "/cities/phoenix-cave-creek-adu-builder/",
+   "/cities/phoenix-chandler-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-cave-creek-adu-builder/",
+  "slug": "phoenix-cave-creek-adu-builder",
+  "name": "Cave Creek",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Cave Creek, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Cave Creek, AZ? IMKAT designs, permits and builds ADUs in Cave Creek and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Cave Creek? IMKAT designs, permits and builds casitas and guest houses on Cave Creek's desert acreage, with one team handling plans, the town permit and construction.",
+  "trusted": "Cave Creek sets its own guest house rules, and many properties are on wells and septic. Our team checks the code, the septic capacity and your lot, designs to them, and handles the permit.",
+  "regulations": "Cave Creek has fewer than 75,000 residents, so its own zoning code decides how guest houses and ADUs are allowed. Septic systems must be sized for the added unit. We confirm the current rules with the town before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Cave Creek lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Cave Creek lots.",
+  "opt_garage": "A garage conversion in Cave Creek reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Cave Creek project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Cave Creek project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A casita in Cave Creek gives family or guests a home of their own on your acreage and adds value while keeping the desert setting.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Cave Creek lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Cave Creek lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Cave Creek reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Cave Creek, AZ",
+  "h_trusted": "Trusted ADU Builders for Cave Creek Homeowners",
+  "h_rules": "Cave Creek ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Cave Creek Homes",
+  "h_estimate": "Get a Price for Your Cave Creek ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Cave Creek Property",
+  "h_cta": "Request a Free Cave Creek ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Cave Creek properties often rely on wells and septic. We look at your property, check the town's code and utilities, and give you a clear price, free and with no obligation.",
+  "lat": 33.8333,
+  "lng": -111.9507,
+  "nearby": [
+   "/cities/phoenix-carefree-adu-builder/",
+   "/cities/phoenix-anthem-adu-builder/",
+   "/cities/phoenix-fountain-hills-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-carefree-adu-builder/",
+  "slug": "phoenix-carefree-adu-builder",
+  "name": "Carefree",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Carefree, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Carefree, AZ? IMKAT designs, permits and builds ADUs in Carefree and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Carefree? IMKAT designs, permits and builds guest houses and casitas in Carefree, with one team handling plans, the town permit and construction.",
+  "trusted": "Carefree is a small town among the boulders north of Scottsdale with its own zoning code. Our team checks the code and your lot, designs a unit that fits the desert setting, and handles the permit.",
+  "regulations": "Carefree has fewer than 75,000 residents, so its own zoning code decides how guest houses and ADUs are allowed. We confirm the current rules with the town before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Carefree lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Carefree lots.",
+  "opt_garage": "A garage conversion in Carefree reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Carefree project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Carefree project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A guest house in Carefree gives family or visitors their own space and adds value to your property in a quiet desert town.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Carefree lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Carefree lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Carefree reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Carefree, AZ",
+  "h_trusted": "Trusted ADU Builders for Carefree Homeowners",
+  "h_rules": "Carefree ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Carefree Homes",
+  "h_estimate": "Get a Price for Your Carefree ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Carefree Property",
+  "h_cta": "Request a Free Carefree ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Carefree lots often have boulders, slopes and septic systems. We look at your property, check the town's code, and give you a clear price, free and with no obligation.",
+  "lat": 33.8222,
+  "lng": -111.918,
+  "nearby": [
+   "/cities/phoenix-cave-creek-adu-builder/",
+   "/cities/phoenix-anthem-adu-builder/",
+   "/cities/phoenix-fountain-hills-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-litchfield-park-adu-builder/",
+  "slug": "phoenix-litchfield-park-adu-builder",
+  "name": "Litchfield Park",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Litchfield Park, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Litchfield Park, AZ? IMKAT designs, permits and builds ADUs in Litchfield Park and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075114/DJI_0229.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Litchfield Park? IMKAT designs, permits and builds casitas and guest houses in Litchfield Park, with one team handling plans, the city permit and construction.",
+  "trusted": "Litchfield Park is a small, tree-lined city in the West Valley with its own zoning code. Our team checks the code and your lot, designs to it, and handles the permit.",
+  "regulations": "Litchfield Park has fewer than 75,000 residents, so its own zoning code decides how guest houses and ADUs are allowed. We confirm the current rules with the city before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Litchfield Park lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Litchfield Park lots.",
+  "opt_garage": "A garage conversion in Litchfield Park reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Litchfield Park project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Litchfield Park project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A casita in Litchfield Park keeps family close and adds value to your home in one of the West Valley's most established communities.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Litchfield Park lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Litchfield Park lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Litchfield Park reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Litchfield Park, AZ",
+  "h_trusted": "Trusted ADU Builders for Litchfield Park Homeowners",
+  "h_rules": "Litchfield Park ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Litchfield Park Homes",
+  "h_estimate": "Get a Price for Your Litchfield Park ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Litchfield Park Property",
+  "h_cta": "Request a Free Litchfield Park ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "We look at your Litchfield Park property, check the city's code, and give you a clear price, free and with no obligation.",
+  "lat": 33.4934,
+  "lng": -112.358,
+  "nearby": [
+   "/cities/phoenix-goodyear-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-el-mirage-adu-builder/",
+  "slug": "phoenix-el-mirage-adu-builder",
+  "name": "El Mirage",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in El Mirage, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in El Mirage, AZ? IMKAT designs, permits and builds ADUs in El Mirage and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074647/DJI_0344-min-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in El Mirage? IMKAT designs, permits and builds casitas and backyard homes in El Mirage, with one team handling plans, the city permit and construction.",
+  "trusted": "El Mirage sets its own ADU rules as a smaller West Valley city. Our team checks the code and your lot, designs to it, and handles the permit.",
+  "regulations": "El Mirage has fewer than 75,000 residents, so its own zoning code decides how ADUs and guest houses are allowed. We confirm the current rules with the city before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your El Mirage lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter El Mirage lots.",
+  "opt_garage": "A garage conversion in El Mirage reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every El Mirage project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your El Mirage project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in El Mirage keeps family close, can add long-term rental income, and adds value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your El Mirage lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter El Mirage lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in El Mirage reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in El Mirage, AZ",
+  "h_trusted": "Trusted ADU Builders for El Mirage Homeowners",
+  "h_rules": "El Mirage ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit El Mirage Homes",
+  "h_estimate": "Get a Price for Your El Mirage ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your El Mirage Property",
+  "h_cta": "Request a Free El Mirage ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "We look at your El Mirage property, check the city's code, and give you a clear price, free and with no obligation.",
+  "lat": 33.6131,
+  "lng": -112.3246,
+  "nearby": [
+   "/cities/phoenix-surprise-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-sun-city-west-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-tolleson-adu-builder/",
+  "slug": "phoenix-tolleson-adu-builder",
+  "name": "Tolleson",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Tolleson, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Tolleson, AZ? IMKAT designs, permits and builds ADUs in Tolleson and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075405/DJI_0507-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Tolleson? IMKAT designs, permits and builds casitas and backyard homes in Tolleson, with one team handling plans, the city permit and construction.",
+  "trusted": "Tolleson is a small West Valley city with its own zoning code. Our team checks the code and your lot, designs to it, and handles the permit.",
+  "regulations": "Tolleson has fewer than 75,000 residents, so its own zoning code decides how ADUs and guest houses are allowed. We confirm the current rules with the city before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Tolleson lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Tolleson lots.",
+  "opt_garage": "A garage conversion in Tolleson reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Tolleson project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Tolleson project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Tolleson gives family a home of their own close by and adds value to your property.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Tolleson lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Tolleson lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Tolleson reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Tolleson, AZ",
+  "h_trusted": "Trusted ADU Builders for Tolleson Homeowners",
+  "h_rules": "Tolleson ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Tolleson Homes",
+  "h_estimate": "Get a Price for Your Tolleson ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Tolleson Property",
+  "h_cta": "Request a Free Tolleson ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "We look at your Tolleson property, check the city's code, and give you a clear price, free and with no obligation.",
+  "lat": 33.4501,
+  "lng": -112.2593,
+  "nearby": [
+   "/cities/phoenix-avondale-adu-builder/",
+   "/cities/phoenix-goodyear-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-sun-city-adu-builder/",
+  "slug": "phoenix-sun-city-adu-builder",
+  "name": "Sun City",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Sun City, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Sun City, AZ? IMKAT designs, permits and builds ADUs in Sun City and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074628/DJI_0829-scaled-2.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Sun City? IMKAT designs, permits and builds casitas and backyard homes in Sun City, with one team handling plans, the Maricopa County permit and construction.",
+  "trusted": "Sun City is an unincorporated, age-restricted community, so ADUs are permitted by Maricopa County and must also respect the community's deed restrictions. Our team checks both before design and handles the permit.",
+  "regulations": "Sun City follows the Maricopa County Zoning Ordinance, updated in December 2025 for Arizona's county ADU law. Private age restrictions and covenants still apply on top. We confirm what your lot allows before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Sun City lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Sun City lots.",
+  "opt_garage": "A garage conversion in Sun City reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Sun City project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Sun City project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A casita in Sun City can give a caregiver or family member a place close by, or create guest space, while adding value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Sun City lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Sun City lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Sun City reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Sun City, AZ",
+  "h_trusted": "Trusted ADU Builders for Sun City Homeowners",
+  "h_rules": "Sun City ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Sun City Homes",
+  "h_estimate": "Get a Price for Your Sun City ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Sun City Property",
+  "h_cta": "Request a Free Sun City ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Sun City homes have both county rules and community restrictions. We check both for your property and give you a clear price, free and with no obligation.",
+  "lat": 33.5975,
+  "lng": -112.2718,
+  "nearby": [
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/",
+   "/cities/phoenix-sun-city-west-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-sun-city-west-adu-builder/",
+  "slug": "phoenix-sun-city-west-adu-builder",
+  "name": "Sun City West",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Sun City West, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Sun City West, AZ? IMKAT designs, permits and builds ADUs in Sun City West and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074642/DSC5798-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Sun City West? IMKAT designs, permits and builds casitas and backyard homes in Sun City West, with one team handling plans, the Maricopa County permit and construction.",
+  "trusted": "Sun City West is unincorporated and age-restricted, so ADUs are permitted by Maricopa County and must respect the community's covenants. Our team checks both and handles the permit.",
+  "regulations": "Sun City West follows the Maricopa County Zoning Ordinance, updated in December 2025 for Arizona's county ADU law, with the community's private covenants on top. We confirm what your lot allows before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Sun City West lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Sun City West lots.",
+  "opt_garage": "A garage conversion in Sun City West reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Sun City West project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Sun City West project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A casita in Sun City West can house a caregiver or visiting family and adds value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Sun City West lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Sun City West lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Sun City West reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Sun City West, AZ",
+  "h_trusted": "Trusted ADU Builders for Sun City West Homeowners",
+  "h_rules": "Sun City West ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Sun City West Homes",
+  "h_estimate": "Get a Price for Your Sun City West ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Sun City West Property",
+  "h_cta": "Request a Free Sun City West ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "We check the county rules and Sun City West's covenants for your property and give you a clear price, free and with no obligation.",
+  "lat": 33.662,
+  "lng": -112.3413,
+  "nearby": [
+   "/cities/phoenix-surprise-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-litchfield-park-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/",
+   "/cities/phoenix-tolleson-adu-builder/",
+   "/cities/phoenix-avondale-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-anthem-adu-builder/",
+  "slug": "phoenix-anthem-adu-builder",
+  "name": "Anthem",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Anthem, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Anthem, AZ? IMKAT designs, permits and builds ADUs in Anthem and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/03/05074629/Dec-05-2024-6611-Benham-Way-28-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Anthem? IMKAT designs, permits and builds casitas and backyard homes in Anthem, with one team handling plans, the Maricopa County permit and construction.",
+  "trusted": "Anthem is an unincorporated master-planned community north of Phoenix, so ADUs are permitted by Maricopa County and reviewed by the community's HOA. Our team handles both.",
+  "regulations": "Anthem follows the Maricopa County Zoning Ordinance, updated in December 2025 for Arizona's county ADU law, with HOA design review on top. We confirm what your lot allows before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Anthem lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Anthem lots.",
+  "opt_garage": "A garage conversion in Anthem reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Anthem project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Anthem project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A casita in Anthem gives family a home of their own, adds long-term rental income, and adds value to your property.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Anthem lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Anthem lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Anthem reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Anthem, AZ",
+  "h_trusted": "Trusted ADU Builders for Anthem Homeowners",
+  "h_rules": "Anthem ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Anthem Homes",
+  "h_estimate": "Get a Price for Your Anthem ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Anthem Property",
+  "h_cta": "Request a Free Anthem ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "We check the county rules and your HOA's review for your Anthem property and give you a clear price, free and with no obligation.",
+  "lat": 33.8673,
+  "lng": -112.146,
+  "nearby": [
+   "/cities/phoenix-cave-creek-adu-builder/",
+   "/cities/phoenix-carefree-adu-builder/",
+   "/cities/phoenix-sun-city-west-adu-builder/",
+   "/cities/phoenix-sun-city-adu-builder/",
+   "/cities/phoenix-el-mirage-adu-builder/",
+   "/cities/phoenix-peoria-adu-builder/",
+   "/cities/phoenix-surprise-adu-builder/",
+   "/cities/phoenix-glendale-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-sun-lakes-adu-builder/",
+  "slug": "phoenix-sun-lakes-adu-builder",
+  "name": "Sun Lakes",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Sun Lakes, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Sun Lakes, AZ? IMKAT designs, permits and builds ADUs in Sun Lakes and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/12/09085221/F02A9093.jpg",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Sun Lakes? IMKAT designs, permits and builds casitas and backyard homes in Sun Lakes, with one team handling plans, the Maricopa County permit and construction.",
+  "trusted": "Sun Lakes is an unincorporated, age-restricted golf community south of Chandler, so ADUs are permitted by Maricopa County and reviewed under the community's covenants. Our team checks both.",
+  "regulations": "Sun Lakes follows the Maricopa County Zoning Ordinance, updated in December 2025 for Arizona's county ADU law, with the community's covenants on top. We confirm what your lot allows before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Sun Lakes lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Sun Lakes lots.",
+  "opt_garage": "A garage conversion in Sun Lakes reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Sun Lakes project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Sun Lakes project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "A casita in Sun Lakes can house a caregiver or visiting family and adds value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Sun Lakes lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Sun Lakes lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Sun Lakes reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Sun Lakes, AZ",
+  "h_trusted": "Trusted ADU Builders for Sun Lakes Homeowners",
+  "h_rules": "Sun Lakes ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Sun Lakes Homes",
+  "h_estimate": "Get a Price for Your Sun Lakes ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Sun Lakes Property",
+  "h_cta": "Request a Free Sun Lakes ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "We check the county rules and the community's covenants for your Sun Lakes property and give you a clear price, free and with no obligation.",
+  "lat": 33.2109,
+  "lng": -111.8754,
+  "nearby": [
+   "/cities/phoenix-chandler-adu-builder/",
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-ahwatukee-adu-builder/",
+   "/cities/phoenix-queen-creek-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
+ },
+ {
+  "path": "/cities/phoenix-ahwatukee-adu-builder/",
+  "slug": "phoenix-ahwatukee-adu-builder",
+  "name": "Ahwatukee",
+  "county": "Maricopa",
+  "region": "Phoenix Valley",
+  "title": "ADU Builders in Ahwatukee, AZ | Casitas | IMKAT Homes",
+  "description": "Looking for an ADU or casita builder in Ahwatukee, AZ? IMKAT designs, permits and builds ADUs in Ahwatukee and across the Phoenix Valley. Free estimate, one team, one contract.",
+  "hero": "https://imkat-media.s3.amazonaws.com/wp-content/uploads/2026/02/05075437/DSC9339-scaled-1.webp",
+  "legacy": "new",
+  "isNew": true,
+  "intro": "Looking for an ADU builder in Ahwatukee? IMKAT designs, permits and builds casitas and backyard homes across Ahwatukee Foothills, with one team handling plans, the City of Phoenix permit and construction.",
+  "trusted": "Ahwatukee Foothills is part of the City of Phoenix, so its ADU rules are Phoenix's, plus the review of the many HOAs in the area. Our team handles the city permit and the HOA submittal.",
+  "regulations": "Ahwatukee follows the City of Phoenix rules: two ADUs on most single-family lots, sizes by lot size, and a 15 ft height limit in required yards. Most neighborhoods also have an HOA. We confirm the rules for your parcel before design.",
+  "opt_detached": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Ahwatukee lot has room for it.",
+  "opt_attached": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Ahwatukee lots.",
+  "opt_garage": "A garage conversion in Ahwatukee reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch.",
+  "estimate": "Every Ahwatukee project is priced to your lot, unit type and finishes. We look at your property and give you a fixed quote.",
+  "process": "We keep your Ahwatukee project moving in four clear stages: we plan around your lot, budget and goals; handle design, engineering and permits in-house; build with our own crew; and hand over a finished ADU ready to live in or rent.",
+  "reasons": "An ADU in Ahwatukee keeps family close, adds long-term rental income near Tempe and Chandler, and adds value to your home.",
+  "options": [
+   {
+    "title": "Detached ADUs",
+    "text": "A standalone casita fully separate from your main house, ideal for renters or family who want their own entrance and full privacy. A great fit when your Ahwatukee lot has room for it."
+   },
+   {
+    "title": "Attached ADUs",
+    "text": "An attached ADU shares a wall with your main house and adds living space without taking much yard. Sharing a wall and utilities keeps costs down, a strong fit for tighter Ahwatukee lots."
+   },
+   {
+    "title": "Garage Conversions",
+    "text": "A garage conversion in Ahwatukee reuses your existing foundation, walls and roof, which often means a faster build and a smaller budget than starting from scratch."
+   }
+  ],
+  "options_lead": "The right unit depends on your lot, your budget and how you plan to use the space.",
+  "h_hero": "ADU Builders in Ahwatukee, AZ",
+  "h_trusted": "Trusted ADU Builders for Ahwatukee Homeowners",
+  "h_rules": "Ahwatukee ADU Regulations Made Simple",
+  "h_options": "ADU Options That Fit Ahwatukee Homes",
+  "h_estimate": "Get a Price for Your Ahwatukee ADU",
+  "h_process": "A Simple, Predictable ADU Process",
+  "h_reasons": "Smart Reasons to Build an ADU on Your Ahwatukee Property",
+  "h_cta": "Request a Free Ahwatukee ADU Estimate",
+  "projects_text": "Built by our team in California, the same team now building across the Phoenix Valley.",
+  "hero_checks": [
+   "250+ ADUs built in California",
+   "Now building across the Phoenix Valley",
+   "4.9★ from 100+ Google reviews",
+   "Design, permits & construction in-house"
+  ],
+  "stats": [
+   {
+    "value": "250+",
+    "label": "ADUs designed & built"
+   },
+   {
+    "value": "4.9★",
+    "label": "Google rating, 100+ reviews"
+   },
+   {
+    "value": "1 team",
+    "label": "Design, permits & construction"
+   },
+   {
+    "value": "AZ",
+    "label": "Now building in the Phoenix Valley"
+   }
+  ],
+  "cta": "Most Ahwatukee homes are in HOAs, and hillside lots near South Mountain need care. We look at your property, check the rules, and give you a clear price, free and with no obligation.",
+  "lat": 33.3417,
+  "lng": -111.9845,
+  "nearby": [
+   "/cities/phoenix-tempe-adu-builder/",
+   "/cities/phoenix-chandler-adu-builder/",
+   "/cities/phoenix-phoenix-adu-builder/",
+   "/cities/phoenix-mesa-adu-builder/",
+   "/cities/phoenix-sun-lakes-adu-builder/",
+   "/cities/phoenix-scottsdale-adu-builder/",
+   "/cities/phoenix-gilbert-adu-builder/",
+   "/cities/phoenix-paradise-valley-adu-builder/"
+  ],
+  "state": "AZ",
+  "heroAlt": "A backyard ADU built by IMKAT Homes in California"
  }
 ]

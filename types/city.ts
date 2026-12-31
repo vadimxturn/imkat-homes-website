@@ -18,6 +18,8 @@ export interface City {
   /** City with its area, for the hero chip on Reno pages: "Sparks, Washoe County" */
   cityPlace: string;
   region: string;
+  /** State code when it is not the site's (an Arizona city of the Phoenix office: "AZ") */
+  state?: string;
   /** Search words for the map: "Auburn, Placer County, CA" */
   mapQuery: string;
   hero: { image: ImageRef; title: string; intro: string; checks: string[] };

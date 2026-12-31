@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { citiesOf, regionOffices } from '@/lib/regions.mjs';
+import { officeSites } from '@/lib/franchises.mjs';
 import type { LivePage } from '@/types/livePage';
 import { withMainPhone } from '@/lib/text/phone';
 
@@ -24,8 +25,10 @@ export function withRegionLists(page: LivePage): LivePage {
   const cities = citiesOf(office);
   // an office list in the main list's design: the city boxes, this office's cities only
   const areas = sections['client/cityAreas'];
+  // an office outside California (Phoenix) leaves out the map of the California offices
+  const order = officeSites.find((o: { site: string; state?: string }) => o.site === office)?.state === 'AZ' ? page.order.filter((n) => n !== 'client/coverage') : page.order;
   if (areas) {
-    return { ...page, sections: { ...page.sections, 'client/cityAreas': { ...areas, cities: cities.map((c) => ({ name: c.name, href: c.path })) } } as LivePage['sections'] };
+    return { ...page, order, sections: { ...page.sections, 'client/cityAreas': { ...areas, cities: cities.map((c) => ({ name: c.name, href: c.path })) } } as LivePage['sections'] };
   }
   // the Reno list: its photo cards, with a card for each California town the Reno office serves (Lake Tahoe)
   const find = sections.findCity as { cards?: CityCard[] } | undefined;

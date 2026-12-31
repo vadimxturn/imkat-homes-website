@@ -13,6 +13,7 @@ import { polishHtml } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
 import { officeLocalizer } from '@/lib/localSites';
 import { newCityPath, regionCity } from '@/lib/regions.mjs';
+import { arizonaCopy } from '@/lib/text/arizona.mjs';
 import type { CitySection } from '@/types/templates';
 import type { CityContext, SectionProps } from '@/components/sections/city/context';
 import Hero from '@/components/sections/city/Hero';
@@ -78,12 +79,12 @@ export default function CityTemplate({ path, wpBase }: { path: string; wpBase: s
     href: (href) => siteHref(site, fillTokens(href, tokens, where)),
     polish: (html) => {
       const out = polishHtml(siteLinks(site, reno ? renoCopy(html) : html), { site: city.site, wpBase, reno, eager: 0 });
-      return local ? local.localize(out) : out;
+      return local ? local.localize(out) : city.state === 'AZ' ? arizonaCopy(out) : out;
     },
   };
   return (
     <div className="elementor elementor-location-single imk-svc imk-city" data-imk-custom="1">
-      {cityPageTemplate(city.site).sections.map((section, i) => {
+      {cityPageTemplate(city.state === 'AZ' ? 'phoenix' : city.site).sections.map((section, i) => {
         const Section = SECTIONS[section.type] as ComponentType<SectionProps<typeof section>>;
         return <Section key={`${section.type}-${i}`} section={section} ctx={ctx} />;
       })}

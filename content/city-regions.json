@@ -781,6 +781,131 @@
    "slug": "petaluma",
    "name": "Petaluma"
   },
+  "/cities/phoenix-ahwatukee-adu-builder/": {
+   "office": "phoenix",
+   "slug": "ahwatukee",
+   "name": "Ahwatukee"
+  },
+  "/cities/phoenix-anthem-adu-builder/": {
+   "office": "phoenix",
+   "slug": "anthem",
+   "name": "Anthem"
+  },
+  "/cities/phoenix-avondale-adu-builder/": {
+   "office": "phoenix",
+   "slug": "avondale",
+   "name": "Avondale"
+  },
+  "/cities/phoenix-buckeye-adu-builder/": {
+   "office": "phoenix",
+   "slug": "buckeye",
+   "name": "Buckeye"
+  },
+  "/cities/phoenix-carefree-adu-builder/": {
+   "office": "phoenix",
+   "slug": "carefree",
+   "name": "Carefree"
+  },
+  "/cities/phoenix-cave-creek-adu-builder/": {
+   "office": "phoenix",
+   "slug": "cave-creek",
+   "name": "Cave Creek"
+  },
+  "/cities/phoenix-chandler-adu-builder/": {
+   "office": "phoenix",
+   "slug": "chandler",
+   "name": "Chandler"
+  },
+  "/cities/phoenix-el-mirage-adu-builder/": {
+   "office": "phoenix",
+   "slug": "el-mirage",
+   "name": "El Mirage"
+  },
+  "/cities/phoenix-fountain-hills-adu-builder/": {
+   "office": "phoenix",
+   "slug": "fountain-hills",
+   "name": "Fountain Hills"
+  },
+  "/cities/phoenix-gilbert-adu-builder/": {
+   "office": "phoenix",
+   "slug": "gilbert",
+   "name": "Gilbert"
+  },
+  "/cities/phoenix-glendale-adu-builder/": {
+   "office": "phoenix",
+   "slug": "glendale",
+   "name": "Glendale"
+  },
+  "/cities/phoenix-goodyear-adu-builder/": {
+   "office": "phoenix",
+   "slug": "goodyear",
+   "name": "Goodyear"
+  },
+  "/cities/phoenix-litchfield-park-adu-builder/": {
+   "office": "phoenix",
+   "slug": "litchfield-park",
+   "name": "Litchfield Park"
+  },
+  "/cities/phoenix-mesa-adu-builder/": {
+   "office": "phoenix",
+   "slug": "mesa",
+   "name": "Mesa"
+  },
+  "/cities/phoenix-paradise-valley-adu-builder/": {
+   "office": "phoenix",
+   "slug": "paradise-valley",
+   "name": "Paradise Valley"
+  },
+  "/cities/phoenix-peoria-adu-builder/": {
+   "office": "phoenix",
+   "slug": "peoria",
+   "name": "Peoria"
+  },
+  "/cities/phoenix-phoenix-adu-builder/": {
+   "office": "phoenix",
+   "slug": "phoenix",
+   "name": "Phoenix"
+  },
+  "/cities/phoenix-queen-creek-adu-builder/": {
+   "office": "phoenix",
+   "slug": "queen-creek",
+   "name": "Queen Creek"
+  },
+  "/cities/phoenix-scottsdale-adu-builder/": {
+   "office": "phoenix",
+   "slug": "scottsdale",
+   "name": "Scottsdale"
+  },
+  "/cities/phoenix-sun-city-adu-builder/": {
+   "office": "phoenix",
+   "slug": "sun-city",
+   "name": "Sun City"
+  },
+  "/cities/phoenix-sun-city-west-adu-builder/": {
+   "office": "phoenix",
+   "slug": "sun-city-west",
+   "name": "Sun City West"
+  },
+  "/cities/phoenix-sun-lakes-adu-builder/": {
+   "office": "phoenix",
+   "slug": "sun-lakes",
+   "name": "Sun Lakes"
+  },
+  "/cities/phoenix-surprise-adu-builder/": {
+   "office": "phoenix",
+   "slug": "surprise",
+   "name": "Surprise"
+  },
+  "/cities/phoenix-tempe-adu-builder/": {
+   "office": "phoenix",
+   "slug": "tempe",
+   "name": "Tempe"
+  },
+  "/cities/phoenix-tolleson-adu-builder/": {
+   "office": "phoenix",
+   "slug": "tolleson",
+   "name": "Tolleson"
+  },
   "/cities/piedmont-adu-builder/": {
    "office": "walnut-creek",
    "slug": "piedmont",

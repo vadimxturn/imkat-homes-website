@@ -1,0 +1,494 @@
+{
+ "site": "phoenix",
+ "name": "Phoenix",
+ "state": "AZ",
+ "phone": "(916) 702-7802",
+ "tel": "9167027802",
+ "email": "contact@imkatconstruction.com",
+ "county": "Maricopa",
+ "areaServed": [
+  "Phoenix, AZ",
+  "Scottsdale, AZ",
+  "Mesa, AZ",
+  "Chandler, AZ",
+  "Gilbert, AZ",
+  "Tempe, AZ",
+  "Glendale, AZ",
+  "Peoria, AZ",
+  "Surprise, AZ",
+  "Goodyear, AZ",
+  "Avondale, AZ",
+  "Buckeye, AZ",
+  "Queen Creek, AZ",
+  "Paradise Valley, AZ",
+  "Fountain Hills, AZ",
+  "Cave Creek, AZ",
+  "Carefree, AZ",
+  "Litchfield Park, AZ",
+  "El Mirage, AZ",
+  "Tolleson, AZ",
+  "Sun City, AZ",
+  "Sun City West, AZ",
+  "Anthem, AZ",
+  "Sun Lakes, AZ",
+  "Ahwatukee, AZ",
+  "Maricopa County, AZ"
+ ],
+ "address": null,
+ "pages": {
+  "/phoenix/": {
+   "mainPath": "/",
+   "title": "Phoenix ADU Builder | Casitas & ADUs | IMKAT Homes",
+   "description": "IMKAT designs, permits and builds ADUs and casitas across Phoenix and the Valley. One team from design to move-in. Free estimate.",
+   "canonical": "/phoenix/",
+   "robots": "noindex, follow",
+   "omit": [
+    "financeCalculator",
+    "client/openHouse",
+    "client/financing",
+    "latestCards"
+   ],
+   "text": {
+    "Trusted by Homeowners": "Trusted by Homeowners",
+    "Building custom ADUs across Sacramento and the Bay Area": "Building Custom ADUs and Casitas Across the Phoenix Valley",
+    "A Full Service ADU Builder in Sacramento and Bay Area Giving Homeowners a Clear, Simple Path to Building an ADU": "A full-service ADU builder for Phoenix-area homeowners: design, engineering, city permits and construction handled by one team, from first call to move-in.",
+    "Expand your home with a connected custom ADU addition that blends perfectly with your main house.": "An addition connected to your home with its own private entrance and kitchen. Arizona's ADU law lets most larger cities approve one attached and one detached unit on the same lot.",
+    "Standalone backyard ADUs offering privacy, flexibility, and full living comfort ideal for rentals or family.": "A standalone backyard casita with its own entrance, kitchen and bath, ideal for a long-term rental, a parent, or an adult child coming home.",
+    "Turn your existing garage into a turnkey livable ADU perfect for guests, tenants, or a home office.": "Turn an existing garage into finished living space. Some cities ask for replacement parking for the house, which we plan in from the start.",
+    "From Sacramento to the Bay Area – every IMKAT project reflects craftsmanship, trust, and long-term value.": "Built by our team in California, the same team now building across the Phoenix Valley.",
+    "Over 250 ADUs Built for Families Like Yours": "250+ ADUs Built for Families Like Yours",
+    "We start with a free consultation to understand your goals, property layout, and budget. Whether you're planning a rental unit or space for family, we'll walk you through the possibilities and local ADU requirements.": "A free consultation to understand your goals, your lot and your budget. We check what your city allows on your property, including size limits, setbacks and HOA rules.",
+    "Our team handles everything needed before building begins: site measurements, architectural design, structural engineering, Title 24, and full permit submissions. We coordinate directly with the city to secure approvals and remove delays.": "Site measurements, architectural design, structural engineering, energy code compliance and the full permit submission. We work directly with your city or Maricopa County through approval.",
+    "We build ADUs across the Bay Area and Sacramento region. Click your city to learn more": "We build ADUs across the Phoenix Valley. Click your city to learn more",
+    "Discover strategies, inspiration, and practical guidance for ADUs, remodeling, and property investment.": "Guides to Arizona's ADU rules, permits and design."
+   },
+   "offer": {
+    "eyebrow": "Limited-Time Offer",
+    "title": "Get $5,000 Off Your Custom ADU When You Build With IMKAT.",
+    "text": "We are giving Phoenix-area homeowners a limited-time $5,000 discount on IMKAT ADU models. Pick your layout, finishes and details with our design team. We handle the permits, construction and delivery.",
+    "cta": "Claim Your Discount"
+   },
+   "areasHead": {
+    "title": "Areas We Serve",
+    "text": "We build ADUs and casitas across Phoenix and the surrounding Valley cities. Click your city to learn more."
+   },
+   "cities": [
+    {
+     "name": "Ahwatukee",
+     "href": "/phoenix/cities/ahwatukee/"
+    },
+    {
+     "name": "Anthem",
+     "href": "/phoenix/cities/anthem/"
+    },
+    {
+     "name": "Avondale",
+     "href": "/phoenix/cities/avondale/"
+    },
+    {
+     "name": "Buckeye",
+     "href": "/phoenix/cities/buckeye/"
+    },
+    {
+     "name": "Carefree",
+     "href": "/phoenix/cities/carefree/"
+    },
+    {
+     "name": "Cave Creek",
+     "href": "/phoenix/cities/cave-creek/"
+    },
+    {
+     "name": "Chandler",
+     "href": "/phoenix/cities/chandler/"
+    },
+    {
+     "name": "El Mirage",
+     "href": "/phoenix/cities/el-mirage/"
+    },
+    {
+     "name": "Fountain Hills",
+     "href": "/phoenix/cities/fountain-hills/"
+    },
+    {
+     "name": "Gilbert",
+     "href": "/phoenix/cities/gilbert/"
+    },
+    {
+     "name": "Glendale",
+     "href": "/phoenix/cities/glendale/"
+    },
+    {
+     "name": "Goodyear",
+     "href": "/phoenix/cities/goodyear/"
+    },
+    {
+     "name": "Litchfield Park",
+     "href": "/phoenix/cities/litchfield-park/"
+    },
+    {
+     "name": "Mesa",
+     "href": "/phoenix/cities/mesa/"
+    },
+    {
+     "name": "Paradise Valley",
+     "href": "/phoenix/cities/paradise-valley/"
+    },
+    {
+     "name": "Peoria",
+     "href": "/phoenix/cities/peoria/"
+    },
+    {
+     "name": "Phoenix",
+     "href": "/phoenix/cities/phoenix/"
+    },
+    {
+     "name": "Queen Creek",
+     "href": "/phoenix/cities/queen-creek/"
+    },
+    {
+     "name": "Scottsdale",
+     "href": "/phoenix/cities/scottsdale/"
+    },
+    {
+     "name": "Sun City",
+     "href": "/phoenix/cities/sun-city/"
+    },
+    {
+     "name": "Sun City West",
+     "href": "/phoenix/cities/sun-city-west/"
+    },
+    {
+     "name": "Sun Lakes",
+     "href": "/phoenix/cities/sun-lakes/"
+    },
+    {
+     "name": "Surprise",
+     "href": "/phoenix/cities/surprise/"
+    },
+    {
+     "name": "Tempe",
+     "href": "/phoenix/cities/tempe/"
+    },
+    {
+     "name": "Tolleson",
+     "href": "/phoenix/cities/tolleson/"
+    }
+   ],
+   "faqHead": {
+    "title": "Frequently Asked Questions About ADUs in the Phoenix Valley",
+    "text": "Straight answers about building an ADU or casita in Phoenix and across Maricopa County."
+   },
+   "faq": [
+    {
+     "q": "Can I build an ADU in Phoenix?",
+     "a": "<p>Yes. Phoenix allows two ADUs on most single-family detached lots, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. An ADU that meets the city's rules is approved without a public hearing.</p>"
+    },
+    {
+     "q": "What does Arizona's ADU law require?",
+     "a": "<p>A.R.S. 9-461.18 (House Bill 2720, 2024) requires every city and town of more than 75,000 people to allow at least one attached and one detached ADU on any lot where a single-family home is allowed, with no extra parking, no design-matching rule, and side and rear setbacks of no more than 5 ft.</p>"
+    },
+    {
+     "q": "How big can an ADU be?",
+     "a": "<p>Arizona's larger cities must allow an ADU of at least 75% of the house's floor area or 1,000 sq. ft., whichever is less. Some cities allow more on large lots: Phoenix allows up to 3,000 sq. ft. on lots over 10,000 sq. ft., within its other limits.</p>"
+    },
+    {
+     "q": "Do I have to live on the property?",
+     "a": "<p>Arizona's ADU law does not let a covered city require a family or other relationship with the tenant, and it must allow long-term rental of the house or the ADU. For short-term rentals, a city may require the owner to live on site when the ADU was approved after September 13, 2024.</p>"
+    },
+    {
+     "q": "Can my HOA stop me from building an ADU?",
+     "a": "<p>The state law limits what cities can require, but it does not override private covenants. Many Valley HOAs have their own architectural review, so we check your CC&amp;Rs before design.</p>"
+    },
+    {
+     "q": "What about Sun City, Anthem and other unincorporated areas?",
+     "a": "<p>Unincorporated areas are permitted by Maricopa County, whose updated Zoning Ordinance took effect January 9, 2026 and makes ADUs a permitted use on single-family lots.</p>"
+    },
+    {
+     "q": "Where have you built?",
+     "a": "<p>IMKAT Homes has built 250+ ADUs in California, and the projects on this site are from there. Our Phoenix office brings the same design, permitting and construction team to the Valley.</p>"
+    }
+   ]
+  },
+  "/phoenix/about-us/": {
+   "mainPath": "/about-us/",
+   "title": "About IMKAT Homes | Phoenix ADU Builder",
+   "description": "Meet IMKAT Homes, the design-build ADU company behind 250+ ADUs in California, now building casitas and ADUs across the Phoenix Valley.",
+   "canonical": "/phoenix/about-us/",
+   "robots": "noindex, follow",
+   "text": {
+    "Our mission is simple: make quality housing accessible and effortless for California homeowners.": "Our mission is simple: make quality housing accessible and effortless for homeowners, now including the Phoenix Valley.",
+    "From a small Sacramento team to one of California’s leading ADU builders: every milestone reflects our dedication to quality, trust, and innovation.": "From a small Sacramento team to 250+ ADUs in California and a new office in Phoenix, every milestone reflects our dedication to quality and trust.",
+    "Homeowners across Northern California and Reno build with us, from offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno.": "Homeowners across Northern California, Reno and now the Phoenix Valley build with us.",
+    "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.": "Explore a few ADUs we have built in California, designed for comfort, accessibility, and independence, the same work we now bring to the Phoenix Valley.",
+    "IMKAT Homes has built over 250 ADUs across California and continues to deliver new projects every month. With one of the largest ADU portfolios in the state, we are known for our proven process, fast build times, and consistent quality at scale. Our in house design, permitting, and construction teams allow us to build more ADUs, faster, and with fewer delays than traditional builders.": "IMKAT Homes has built over 250 ADUs in California and now brings the same proven process, in-house design and build team to the Phoenix Valley.",
+    "Why is IMKAT Homes considered one of California’s most trusted ADU builders?": "Why do homeowners trust IMKAT Homes with their ADU?"
+   }
+  },
+  "/phoenix/adu-process/": {
+   "mainPath": "/adu-process/",
+   "title": "Our ADU Process | Phoenix ADU Builder | IMKAT Homes",
+   "description": "How IMKAT plans, designs, permits and builds an ADU in Phoenix and across Maricopa County, step by step.",
+   "canonical": "/phoenix/adu-process/",
+   "robots": "noindex, follow",
+   "text": {
+    "Homeowners with ADUs in California have seen their property values increase by around 35% compared to homes without them.": "",
+    "Explore a few of our recently built ADUs across California, designed to offer comfort, accessibility, and independence for retirees.": "Explore a few ADUs we have built in California, designed for comfort, accessibility, and independence, the same work we now bring to the Phoenix Valley.",
+    "IMKAT Homes is one of the fastest ADU builders in California. Thanks to our fully in house design and permitting, most ADU projects are completed in approximately 6 to 9 months, depending on city approvals and project scope. Our streamlined process minimizes delays and allows us to deliver high quality ADUs faster than traditional builders.": "Thanks to our in-house design and permitting, most projects move from first meeting to move-in in months, not years, depending on the city's review and the scope."
+   }
+  },
+  "/phoenix/adu-models/": {
+   "mainPath": "/adu-models/",
+   "title": "ADU Models & Floor Plans | Phoenix | IMKAT Homes",
+   "description": "Browse IMKAT ADU models and floor plans, from studios to two-bedroom casitas, adapted to your Arizona city's ADU rules.",
+   "canonical": "/phoenix/adu-models/",
+   "robots": "noindex, follow",
+   "text": {
+    "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Phoenix-area homeowners.",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/1-bedroom-adu-model/": {
+   "mainPath": "/1-bedroom-adu-model/",
+   "title": "1-Bedroom ADU Models | Phoenix | IMKAT Homes",
+   "description": "One-bedroom ADU and casita models for Phoenix-area lots, designed and built by IMKAT Homes.",
+   "canonical": "/phoenix/1-bedroom-adu-model/",
+   "robots": "noindex, follow",
+   "text": {
+    "Foundation, framing, roofing, plumbing, and electrical, handled by certified California contractors to ensure lasting durability.": "Foundation, framing, roofing, plumbing, and electrical, built by our crew and trusted trades for lasting durability.",
+    "Built with insulated walls, LED lighting, HVAC, and solar-ready options, saving on utility bills and meeting Title 24 requirements.": "Built with insulated walls, LED lighting, efficient HVAC sized for Arizona summers, and solar-ready options to keep utility bills down.",
+    "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Phoenix-area homeowners."
+   }
+  },
+  "/phoenix/2-bedroom-adu-models/": {
+   "mainPath": "/2-bedroom-adu-models/",
+   "title": "2-Bedroom ADU Models | Phoenix | IMKAT Homes",
+   "description": "Two-bedroom ADU models and floor plans for the Phoenix Valley, sized for Arizona's ADU rules.",
+   "canonical": "/phoenix/2-bedroom-adu-models/",
+   "robots": "noindex, follow",
+   "text": {
+    "Foundation, framing, roofing, plumbing, and electrical, handled by licensed California contractors for strength and longevity.": "Foundation, framing, roofing, plumbing, and electrical, built by our crew and trusted trades for strength and longevity.",
+    "Insulated walls, LED lighting, and HVAC systems designed to reduce energy costs and meet Title 24 standards.": "Insulated walls, LED lighting, and HVAC systems sized for Arizona heat to reduce energy costs.",
+    "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Phoenix-area homeowners.",
+    "Built For California Living": "Built For Arizona Living",
+    "Two-Bedroom ADU Models & Floor Plans Built for California Living": "Two-Bedroom ADU Models & Floor Plans Built for Arizona Living",
+    "Some homeowners have already decided to come to us. Others spend weeks comparing layouts and running numbers, yet still land on a two-bedroom unit. After 250+ ADU builds across California, the pattern is consistent: the two-bedroom ADU outperforms every other size when it comes to long-term versatility. It works as a rental, works for aging parents, and works for an adult child who needs their own front door. And it adapts as your life changes in ways a one-bedroom never can.": "Some homeowners have already decided to come to us. Others spend weeks comparing layouts and running numbers, yet still land on a two-bedroom unit. After 250+ ADU builds, the pattern is consistent: the two-bedroom is the most flexible choice.",
+    "Our 2-bedroom ADU models weren’t developed in a design studio. They were shaped through real projects on real California lots – tight city parcels, open suburban yards, Sacramento backyards. Every layout reflects actual permit feedback and the lived experience of the families using them today. If you’re looking at 2-bedroom ADU floor plans and want to move forward with confidence, we know what you need.": "Our 2-bedroom ADU models weren’t developed in a design studio. They were shaped through 250+ real projects on real lots, from tight city parcels to open suburban yards, and we adapt each one to your Arizona city's rules.",
+    "Sacramento monthly rent": "Typical monthly rent",
+    "The two-bedroom ADU is the practical center. It costs enough that most homeowners can finance, fits cleanly on a standard lot, and qualifies smoothly under most California ADU ordinances.": "The two-bedroom ADU is the practical center. Most homeowners can finance it, it fits cleanly on a standard lot, and it fits within the 1,000 sq. ft. size floor Arizona's ADU law sets for larger cities.",
+    "A three-bedroom ADU gives you maximum square footage with maximum complexity: higher costs, longer permitting, and a larger lot footprint than most standard California yards can comfortably absorb.": "A three-bedroom ADU gives you maximum square footage with maximum complexity: higher costs, longer permitting, and a larger footprint than many cities' ADU size limits allow, so it suits large lots best.",
+    "Among all the ADU models Sacramento homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.": "Among all the ADU models homeowners have built with IMKAT, two-bedroom units represent the largest share. After comparing every option, most people reach the same conclusion.",
+    "Architectural design, structural calculations, Title 24 compliance, permit submissions, and city approvals – managed internally. One point of contact, no separate firms.": "Architectural design, structural calculations, energy code compliance, permit submissions, and city approvals, managed internally. One point of contact, no separate firms.",
+    "Title 24 energy compliance.": "Energy code compliance.",
+    "Sacramento & Bay Area": "Phoenix Valley",
+    "We’re licensed, bonded, insured, and building across Sacramento and the Bay Area. The projects page shows the finished work. When you’re ready to talk about yours, the first conversation is free.": "The projects below were built by our team in California, the same team now building across the Phoenix Valley. When you’re ready to talk about yours, the first conversation is free.",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/3-bedroom-adu-models/": {
+   "mainPath": "/3-bedroom-adu-models/",
+   "title": "3-Bedroom ADU Models | Phoenix | IMKAT Homes",
+   "description": "Three-bedroom ADU models for larger Phoenix-area lots, designed and built by IMKAT Homes.",
+   "canonical": "/phoenix/3-bedroom-adu-models/",
+   "robots": "noindex, follow",
+   "text": {
+    "Foundation, framing, roofing, plumbing, and electrical, handled by certified California contractors for superior strength and longevity.": "Foundation, framing, roofing, plumbing, and electrical, built by our crew and trusted trades for strength and longevity.",
+    "Insulated walls, LED lighting, HVAC, and solar-ready options that reduce energy costs and meet the latest Title 24 standards.": "Insulated walls, LED lighting, HVAC sized for Arizona heat, and solar-ready options that reduce energy costs.",
+    "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Phoenix-area homeowners.",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/duplex-adu-models/": {
+   "mainPath": "/duplex-adu-models/",
+   "title": "Duplex ADU Models | Phoenix | IMKAT Homes",
+   "description": "Duplex and two-unit ADU models for Phoenix-area properties, designed and built by IMKAT Homes.",
+   "canonical": "/phoenix/duplex-adu-models/",
+   "robots": "noindex, follow",
+   "text": {
+    "Custom Duplex ADU Models for Sacramento Properties": "Custom Duplex ADU Models for Phoenix-Area Properties",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/adu-projects/": {
+   "mainPath": "/adu-projects/",
+   "title": "Our ADU Projects | IMKAT Homes Phoenix",
+   "description": "See ADUs IMKAT Homes has built in California, the same design-build team now serving the Phoenix Valley.",
+   "canonical": "/phoenix/adu-projects/",
+   "robots": "noindex, follow",
+   "text": {
+    "Projects in Sacramento": "Projects in California",
+    "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Phoenix-area homeowners.",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/customize-adu/": {
+   "mainPath": "/customize-adu/",
+   "title": "Customize Your ADU | Phoenix | IMKAT Homes",
+   "description": "Choose your ADU layout, finishes and options with IMKAT's design team, for homes across the Phoenix Valley.",
+   "canonical": "/phoenix/customize-adu/",
+   "robots": "noindex, follow",
+   "text": {
+    "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Sacramento homeowners.": "You’ve read the tips, now see how IMKAT Homes turns smart ideas into beautiful, code-approved ADUs for Phoenix-area homeowners.",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/interior/": {
+   "mainPath": "/interior/",
+   "title": "ADU Interior Packages | Phoenix | IMKAT Homes",
+   "description": "Interior design packages for ADUs and casitas in the Phoenix Valley, from finishes to fixtures.",
+   "canonical": "/phoenix/interior/",
+   "robots": "noindex, follow",
+   "text": {
+    "Designed specifically for ADUs, each package combines durable materials, cohesive colors, and modern finishes: so your space feels polished, functional, and ready for California living.": "Designed specifically for ADUs, each package combines durable materials, cohesive colors, and modern finishes, so your space feels polished, functional, and ready for Arizona living.",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/faq/": {
+   "mainPath": "/faq/",
+   "title": "ADU FAQ | Phoenix ADU Builder | IMKAT Homes",
+   "description": "Answers about building an ADU or casita in Phoenix and across Maricopa County: rules, permits, costs and the process.",
+   "canonical": "/phoenix/faq/",
+   "robots": "noindex, follow",
+   "text": {
+    "Most California lots do. We confirm zoning, setbacks, utility access, and available space during your consultation.": "Most single-family lots in Arizona's larger cities do. We confirm zoning, setbacks, utility access, HOA rules and available space during your consultation."
+   }
+  },
+  "/phoenix/detached-adu/": {
+   "mainPath": "/detached-adu/",
+   "title": "Detached ADU Builder in Phoenix | IMKAT Homes",
+   "description": "Detached ADUs and backyard casitas designed, permitted and built by IMKAT Homes across the Phoenix Valley.",
+   "canonical": "/phoenix/detached-adu/",
+   "robots": "noindex, follow",
+   "text": {
+    "Home Extension Contractors in Sacramento": "Home Extension Contractors in Phoenix",
+    "From new bedrooms to full second stories, IMKAT Homes delivers seamless home extensions that add space, comfort, and value, built right here in Sacramento.": "From new bedrooms to attached ADUs, IMKAT Homes delivers seamless home extensions that add space, comfort, and value across the Phoenix Valley.",
+    "Sacramento’s Most Trusted Home Addition Experts": "Trusted Home Addition Builders for the Phoenix Valley",
+    "For years, IMKAT Homes has helped Sacramento families expand their living spaces with confidence. We handle every step, from design to permits to construction, so you can enjoy a seamless experience and a home you’ll love even more.": "For years, IMKAT Homes has helped families expand their living spaces with confidence, and we now bring that team to the Phoenix Valley. We handle every step, from design to permits to construction.",
+    "Proven expertise across Sacramento and Bay Area.": "Proven expertise from 250+ ADUs.",
+    "Your backyard can do more. IMKAT Homes creates attached ADUs that adapt to your lifestyle: a place for family, passive income, or peace of mind. Beautifully designed, expertly built, and fully permitted across California.": "Your backyard can do more. IMKAT Homes creates attached ADUs that adapt to your lifestyle: a place for family, rental income, or peace of mind. Beautifully designed, expertly built, and fully permitted in your Arizona city.",
+    "Ready to Build Your Attached ADU in Sacramento?": "Ready to Build Your Attached ADU in Phoenix?",
+    "Ready to Build Your Detached ADU in Sacramento?": "Ready to Build Your Detached ADU in Phoenix?"
+   }
+  },
+  "/phoenix/attached-adu/": {
+   "mainPath": "/attached-adu/",
+   "title": "Attached ADU Builder in Phoenix | IMKAT Homes",
+   "description": "Attached ADUs and home additions designed, permitted and built by IMKAT Homes across the Phoenix Valley.",
+   "canonical": "/phoenix/attached-adu/",
+   "robots": "noindex, follow",
+   "text": {
+    "Sacramento’s Most Trusted Attached ADU Experts": "Trusted Attached ADU Builders for the Phoenix Valley",
+    "Proven results across Sacramento and surrounding areas.": "Proven results from 250+ ADUs.",
+    "Ready to Build Your Attached ADU in Sacramento?": "Ready to Build Your Attached ADU in Phoenix?"
+   }
+  },
+  "/phoenix/adu-design/": {
+   "mainPath": "/adu-design/",
+   "title": "ADU Design & Floor Plans in Phoenix | IMKAT Homes",
+   "description": "In-house ADU design and engineering for Phoenix-area homes, drawn to your city's ADU rules.",
+   "canonical": "/phoenix/adu-design/",
+   "robots": "noindex, follow",
+   "text": {
+    "Professional ADU Design and Floor Plans in Sacramento": "Professional ADU Design and Floor Plans in Phoenix",
+    "From floor plans and elevations our in-house team designs smart, code-compliant ADU layouts built for comfort, efficiency, and California approval.": "From floor plans to elevations, our in-house team designs smart, code-compliant ADU layouts built for comfort, efficiency, and approval in your Arizona city.",
+    "Designed for Sacramento & CA ADU codes": "Designed for your city's ADU code",
+    "Layouts optimized for flow, comfort, and California ADU rules.": "Layouts optimized for flow, comfort, and Arizona ADU rules.",
+    "Designed specifically for California ADU laws no failed submissions.": "Designed for your city's ADU rules from the first sketch.",
+    "Structural calculations, framing plans, Title 24 energy reports, and build-ready engineering documents.": "Structural calculations, framing plans, energy code compliance, and build-ready engineering documents.",
+    "Our in house design team handles everything from initial floor plans to elevations. We create layouts that are functional, comfortable, and fully prepared for California approval.": "Our in-house design team handles everything from initial floor plans to elevations. We create layouts that are functional, comfortable, and prepared for approval in your Arizona city."
+   }
+  },
+  "/phoenix/adus-for-investors/": {
+   "mainPath": "/adus-for-investors/",
+   "title": "ADUs for Investors in Phoenix | IMKAT Homes",
+   "description": "How an ADU can add rental income and value to a Phoenix-area property, designed and built by IMKAT Homes.",
+   "canonical": "/phoenix/adus-for-investors/",
+   "robots": "noindex, follow",
+   "text": {
+    "Built for California homeowners": "Built for Phoenix-area homeowners",
+    "Accessory Dwelling Units (ADUs) are one of California’s fastest-growing real estate investments. Whether you’re a homeowner or investor, an ADU can deliver long-term rental income, property appreciation, and financial flexibility all from your own backyard.": "Since Arizona's ADU law took effect, accessory dwelling units have become one of the fastest-growing ways to add housing in the Valley. Whether you’re a homeowner or investor, an ADU can deliver long-term rental income, property value, and financial flexibility.",
+    "ADUs give homeowners and investors one of the best ROI opportunities in California real estate. With low construction costs, flexible financing, and long-term rental potential, your backyard can become a steady source of income and equity growth.": "ADUs give homeowners and investors a strong way to add value in Arizona real estate. With flexible financing and long-term rental demand, your backyard can become a steady source of income.",
+    "Generate consistent passive income through long-term or short-term tenants in California’s high-demand rental market.": "Generate consistent income from long-term tenants in the Phoenix rental market. Short-term rental rules vary by city.",
+    "We’ve helped homeowners and investors across California unlock steady rental income through custom-built ADUs designed to maximize space, value and long-term returns.": "We’ve helped homeowners and investors unlock steady rental income through custom-built ADUs designed to maximize space, value and long-term returns, and we now bring that experience to the Phoenix Valley.",
+    "Your property has untapped potential. Join California homeowners earning consistent rental income through ADUs designed for ROI, sustainability and long-term growth.": "Your property has untapped potential. Join homeowners earning consistent rental income through ADUs designed for value and long-term growth.",
+    "Income-ready duplexes and rental ADUs from across Sacramento and the Bay Area.": "Income-ready duplexes and rental ADUs we have built in California.",
+    "What rent can I realistically charge in my Sacramento?": "What rent can I realistically charge in the Phoenix area?"
+   }
+  },
+  "/phoenix/adu-retirement/": {
+   "mainPath": "/adu-retirement/",
+   "title": "ADUs for Retirement in Phoenix | IMKAT Homes",
+   "description": "Build a casita for aging parents or downsize on your own lot in the Phoenix Valley with IMKAT Homes.",
+   "canonical": "/phoenix/adu-retirement/",
+   "robots": "noindex, follow",
+   "text": {
+    "New homes in California is now an ADU": "",
+    "Through our partnership with RenoFi, California homeowners can access low-interest ADU loans and home-equity financing, with expert guidance from start to finish.": "We can point you to lenders that offer ADU loans and home-equity financing, with guidance from our team from start to finish.",
+    "Designed for retirees and CA homeowners": "Designed for retirees and their families",
+    "A few of our recently built ADUs across California, designed for comfort, accessibility and independence.": "A few ADUs we have built in California, designed for comfort, accessibility and independence."
+   }
+  },
+  "/phoenix/contact-us/": {
+   "mainPath": "/contact-us/",
+   "title": "Contact IMKAT Homes | Phoenix ADU Builder",
+   "description": "Talk to IMKAT Homes about an ADU or casita in Phoenix and across Maricopa County. Free consultation.",
+   "canonical": "/phoenix/contact-us/",
+   "robots": "noindex, follow",
+   "text": {
+    "1300 National Dr #120, Sacramento, CA": "Serving Phoenix and the Valley",
+    "How much does it cost to build an ADU in California?": "How much does it cost to build an ADU in the Phoenix area?",
+    "What permits are required for an ADU in California?": "What permits are required for an ADU in Arizona?",
+    "Permits are required for construction, zoning, and utilities. The permit process takes 3-5 months and varies by city. California law requires cities to approve or deny ADU applications within 60 days.": "A building permit is required, and some cities start with a zoning review or clearance letter. Under Arizona law, cities of more than 75,000 people must treat an ADU that meets their rules as a permitted use, with no public hearing, variance or special permit. Timelines vary by city.",
+    "What are California’s size limits for ADUs?": "What are Arizona’s size limits for ADUs?",
+    "In California, adding an ADU increases property taxes only on the new unit, not the main home. The tax hike is typically 1–1.5% of the ADU’s assessed value. For a $200K ADU, expect an annual increase of $2K–$3K. Prop 13 caps future annual increases at 2%. Consult your county assessor for exact details.": ""
+   }
+  },
+  "/phoenix/cities/": {
+   "mainPath": "/cities/",
+   "title": "Phoenix Valley Cities We Serve | IMKAT Homes ADU Builder",
+   "description": "IMKAT designs, permits and builds ADUs and casitas in Phoenix, Scottsdale, Mesa, Chandler, Gilbert, Tempe and across Maricopa County.",
+   "canonical": "/phoenix/cities/",
+   "robots": "noindex, follow",
+   "text": {
+    "from the Bay Area to Greater Sacramento. As full-service adu builders, we handle design, permits, and construction under one roof: one team, one contract, one accountable timeline.": "across the Phoenix Valley. As full-service ADU builders, we handle design, permits, and construction under one roof: one team, one contract, one accountable timeline.",
+    "We design and build ADUs from six local offices: Sacramento, Pleasanton, Walnut Creek, Stockton, San Jose and Reno. Each one covers the cities around it, so your project is run by a team that knows your city's rules.": "We design and build ADUs across the Phoenix Valley from our Phoenix office, with the same team behind 250+ ADUs in California and Reno.",
+    "1300 National Dr #120, Sacramento, CA": "Serving Phoenix and the Valley",
+    ", licensed (CSLB #1094866), rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We’re also": ", rated 4.9★ on Google, with transparent fixed pricing and a $5,000-off offer this quarter. We’re also"
+   }
+  },
+  "/phoenix/blog/": {
+   "mainPath": "/blog/",
+   "title": "Arizona ADU Guides | IMKAT Homes Phoenix",
+   "description": "Guides to Arizona's ADU law, city rules, permits, HOAs and design for homeowners in Phoenix and across the Valley.",
+   "canonical": "/phoenix/blog/",
+   "robots": "noindex, follow"
+  }
+ }
+}

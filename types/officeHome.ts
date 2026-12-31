@@ -30,6 +30,8 @@ export interface OfficeHome {
   cities: OfficeCity[];
   faqHead: { title: string; text: string };
   faq: OfficeQuestion[];
+  /** Main home sections this office leaves out (the Phoenix office: the California calculator, open houses, financing and articles) */
+  omit?: string[];
   /** The main home page with its sections in the office's words */
   page: LivePage;
   /** A piece of HTML with the office's phone number and links */

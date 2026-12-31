@@ -22,7 +22,8 @@ export function Faq({ ctx: { polish, city } }: SectionProps<FaqSection>) {
     html = html
       .replace(/(<h2 class="imk-faq__title">)[^<]*(<\/h2>)/, `$1Frequently Asked Questions About ADUs in ${esc(city.name)}$2`)
       .replace(/<details class="imk-faq__item" name="imk-faq-0" open="">/, '<details class="imk-faq__item" name="imk-faq-0">')
-      .replace('<div class="imk-faq__list">', `<div class="imk-faq__list">${items}`);
+      // an Arizona city shows its own questions only: the common ones are about California
+      .replace(/<div class="imk-faq__list">[\s\S]*$/, (list) => (city.state === 'AZ' ? `<div class="imk-faq__list">${items}</div></div></section>` : list.replace('<div class="imk-faq__list">', `<div class="imk-faq__list">${items}`)));
   }
   return <CapturedHtml html={polish(html)} name="questions" />;
 }

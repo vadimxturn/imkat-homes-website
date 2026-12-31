@@ -21,8 +21,8 @@ export interface PostFaqItem {
 export interface Post {
   path: PagePath;
   site: SiteId;
-  /** Which section list of content/templates/post-page.json draws it: "main", "reno" or "renoGuide" */
-  layout: 'main' | 'reno' | 'renoGuide';
+  /** Which section list of content/templates/post-page.json draws it: "main", "reno", "renoGuide" or "phoenixGuide" */
+  layout: 'main' | 'reno' | 'renoGuide' | 'phoenixGuide';
   /** Classes WordPress put on the post's root (post id, categories); the page styles use some of them */
   rootClass: string;
   badge: { kind: 'category' | 'featured'; label: string };

@@ -982,5 +982,617 @@
     "a": "San Joaquin County acts within 60 days of a complete application. If it does not, the application is deemed approved."
    }
   ]
+ },
+ "/cities/phoenix-phoenix-adu-builder/": {
+  "permit": "Phoenix is covered by Arizona's ADU law, A.R.S. 9-461.18, and regulates ADUs in Zoning Ordinance Section 706, updated in late 2024. An ADU that meets the ordinance is approved without a public hearing. The city also offers an ADU Standard Plan Library of pre-approved detached designs from its 2024 design competition with AIA Phoenix Metro. The city's guide says ADUs may be used as short-term rentals; check the city's rules and license requirements first.",
+  "where": "We build across the City of Phoenix: Arcadia, North Central, Ahwatukee, Laveen, Desert Ridge, Moon Valley and the historic districts. Historic properties and lots in a floodplain have extra reviews. Some Phoenix mailing addresses are in county islands or neighboring cities, so we confirm the jurisdiction first.",
+  "lot": "A single-family detached lot can have two ADUs, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. A lot with a duplex or triplex cannot add one. On a lot up to 10,000 sq. ft., an ADU can be up to 1,000 sq. ft. or 75% of the house, whichever is less; on a larger lot, up to 3,000 sq. ft., 10% of the net lot area, or 75% of the house, whichever is less.",
+  "detached": "A standalone casita that can sit in the required rear yard. It stays 5 ft from a street side, 3 ft from an interior side, and needs no setback from a dedicated alley. Height is 15 ft unless a use permit allows more. The ADU counts toward lot coverage, and Section 608 gives some districts extra coverage for it.",
+  "attached": "An addition that shares a wall with the house and may project into the rear yard, staying at least 3 ft from the rear line and 5 ft from a side line. It follows the height of the house, and it must fit the lot coverage limit for the zone.",
+  "garage": "A garage or carport can be converted into an ADU, but the city's guide requires new off-street parking for the house, on a dustproof surface and outside the front setback. We plan that parking into the site plan from the start.",
+  "fees": "Permit and plan review fees are set by the city, and Phoenix Water Services has its own service policies for ADUs, which can affect metering and connection costs. The city cannot require fire sprinklers in an ADU. We include every fee in your estimate.",
+  "steps": "We start with the address, confirm it is inside Phoenix, and check the lot size on the county assessor's records against the city's. We check zoning, lot coverage, historic or floodplain status, and your HOA, then design the unit or adapt a Standard Plan Library design, complete engineering, and submit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How many ADUs can I build in Phoenix?",
+    "a": "Two on a single-family detached lot, and a third on a lot of one acre or more when one unit is deed-restricted as affordable."
+   },
+   {
+    "q": "How big can an ADU be in Phoenix?",
+    "a": "On a lot up to 10,000 sq. ft., 1,000 sq. ft. or 75% of the house, whichever is less. On a larger lot, 3,000 sq. ft., 10% of the net lot area, or 75% of the house, whichever is less."
+   },
+   {
+    "q": "How tall can a casita be in Phoenix?",
+    "a": "15 ft, unless a use permit allows more."
+   },
+   {
+    "q": "Does Phoenix have pre-approved ADU plans?",
+    "a": "Yes. The ADU Standard Plan Library offers pre-approved detached designs from the city's 2024 design competition with AIA Phoenix Metro."
+   },
+   {
+    "q": "Can I use my Phoenix ADU as a short-term rental?",
+    "a": "The city's ADU guide says yes. Arizona lets a city require the owner to live on the property when a home with an ADU approved after September 13, 2024 is rented short-term, so check the city's short-term rental rules before planning on nightly income."
+   }
+  ]
+ },
+ "/cities/phoenix-scottsdale-adu-builder/": {
+  "permit": "Scottsdale is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Scottsdale's own ADU page sets the local limits below.",
+  "where": "We build inside the Scottsdale city limits. Addresses that say Scottsdale can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking. No more than six adults in total may live in the house and its ADUs, and the city asks for private outdoor living space for an ADU.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage. In Scottsdale, the first ADU on a lot is limited to 1,000 sq. ft. or 75% of the house, whichever is less, and a second or third ADU to 500 sq. ft.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Scottsdale and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How big can an ADU be in Scottsdale?",
+    "a": "The first ADU can be up to 1,000 sq. ft. or 75% of the house, whichever is less. Any second or third ADU is limited to 500 sq. ft."
+   },
+   {
+    "q": "How many people can live in my Scottsdale ADU?",
+    "a": "No more than six adults in total may live in the house and its ADUs on the same lot."
+   },
+   {
+    "q": "Does my HOA still apply?",
+    "a": "Yes. Arizona's ADU law does not override private CC&Rs, so many Scottsdale HOAs keep their own architectural review."
+   },
+   {
+    "q": "Can I rent out a Scottsdale ADU?",
+    "a": "Long-term rental must be allowed. Arizona lets a city require the owner to live on the property when a home with an ADU approved after September 13, 2024 is rented short-term, so check the city's short-term rental rules before planning on nightly income."
+   }
+  ]
+ },
+ "/cities/phoenix-mesa-adu-builder/": {
+  "permit": "Mesa is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Mesa's ADU page measures the size limit against the habitable floor area of the main house.",
+  "where": "We build inside the Mesa city limits. Addresses that say Mesa can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage. In Mesa, the limit is 1,000 sq. ft. or 75% of the habitable floor area of the main house, whichever is less.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Mesa and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How big can an ADU be in Mesa?",
+    "a": "1,000 sq. ft. or 75% of the habitable floor area of the main house, whichever is less."
+   },
+   {
+    "q": "Can I build two ADUs in Mesa?",
+    "a": "Arizona's ADU law requires Mesa to allow one attached and one detached ADU on a single-family lot."
+   },
+   {
+    "q": "Do I need extra parking for a Mesa ADU?",
+    "a": "No. Arizona law does not let the city require additional parking for an ADU."
+   }
+  ]
+ },
+ "/cities/phoenix-chandler-adu-builder/": {
+  "permit": "Chandler is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Chandler amended its city code with Ordinance No. 5113 in 2024 to follow the state law.",
+  "where": "We build inside the Chandler city limits. Addresses that say Chandler can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage. Chandler's chart for detached buildings lists rear and side setbacks of 5 ft for an ADU, and lots in planned area development (PAD) zoning can have rules of their own.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Chandler and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How many ADUs can I build in Chandler?",
+    "a": "One detached and one attached ADU on each single-family lot, under Ordinance No. 5113 (2024)."
+   },
+   {
+    "q": "What setbacks apply to a Chandler ADU?",
+    "a": "Rear and side setbacks of 5 ft. Lots in PAD zoning can have their own rules, which we check."
+   },
+   {
+    "q": "Does my HOA still apply?",
+    "a": "Yes. Arizona's ADU law does not override private CC&Rs."
+   }
+  ]
+ },
+ "/cities/phoenix-gilbert-adu-builder/": {
+  "permit": "Gilbert is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Gilbert's Land Development Code Section 5.2.3 was amended in 2024 (Z24-05) to follow the state law, and the town reviews an ADU without a use permit.",
+  "where": "We build inside the Town of Gilbert. Some Gilbert addresses sit in county islands or in Mesa or Chandler, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking. The town's ADU guide asks owners to check their HOA and CC&Rs for additional rules and approvals.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Gilbert and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How big can an ADU be in Gilbert?",
+    "a": "Up to 75% of the house's floor area or 1,000 sq. ft., whichever is less."
+   },
+   {
+    "q": "Do I need a use permit for an ADU in Gilbert?",
+    "a": "No. Since the 2024 code update, an ADU that meets the standards is a permitted use."
+   },
+   {
+    "q": "Will my HOA need to approve it?",
+    "a": "Often, yes. The town's guide asks owners to check their HOA and CC&Rs, which Arizona's ADU law does not override."
+   }
+  ]
+ },
+ "/cities/phoenix-tempe-adu-builder/": {
+  "permit": "Tempe is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Tempe's ordinance says that where its text conflicts with A.R.S. 9-461.18, state law controls.",
+  "where": "We build inside the Tempe city limits. Addresses that say Tempe can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage. In Tempe, an ADU is limited to 1,000 sq. ft. of interior habitable area or 75% of the main house, whichever is less, with a larger limit on lots of one acre or more.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Tempe and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How big can an ADU be in Tempe?",
+    "a": "1,000 sq. ft. of interior habitable area or 75% of the main house, whichever is less, with a larger limit on lots of one acre or more."
+   },
+   {
+    "q": "Can I rent an ADU near ASU?",
+    "a": "Long-term rental must be allowed. Arizona lets a city require the owner to live on the property when a home with an ADU approved after September 13, 2024 is rented short-term, so check the city's short-term rental rules before planning on nightly income."
+   },
+   {
+    "q": "Do I need extra parking?",
+    "a": "No. Arizona law does not let the city require additional parking for an ADU."
+   }
+  ]
+ },
+ "/cities/phoenix-glendale-adu-builder/": {
+  "permit": "Glendale is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Glendale's ADU handout (revised June 30, 2025) starts with a zoning clearance letter before the building permit.",
+  "where": "We build inside the Glendale city limits. Addresses that say Glendale can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking. The ADU cannot be built before the house, keeps the house's address with a unit number, and cannot be sold or conveyed separately.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage. Glendale caps an ADU at 1,000 sq. ft.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Glendale publishes a rough fee estimate for a 1,000 sq. ft. ADU, starting with a $144 zoning clearance letter. Every ADU needs separate utility meters, including its own city water meter, which adds connection costs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Glendale and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does a Glendale ADU need its own meters?",
+    "a": "Yes. The city requires separate utility meters, including a separate city water meter."
+   },
+   {
+    "q": "Will my ADU get its own address?",
+    "a": "No. It shares the house's address with a unit number."
+   },
+   {
+    "q": "What is the first step in Glendale?",
+    "a": "A zoning clearance letter, followed by the building permit."
+   }
+  ]
+ },
+ "/cities/phoenix-peoria-adu-builder/": {
+  "permit": "Peoria is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Peoria's zoning chapter (Chapter 21) makes an ADU a permitted use when the lot has adequate public utility services.",
+  "where": "We build inside the Peoria city limits. Addresses that say Peoria can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Peoria and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Can I build an ADU in Peoria?",
+    "a": "Yes. Peoria allows one attached and one detached ADU on a single-family lot as a permitted use, when the lot has adequate public utility services."
+   },
+   {
+    "q": "Do I need extra parking?",
+    "a": "No. Arizona law does not let the city require additional parking for an ADU."
+   }
+  ]
+ },
+ "/cities/phoenix-surprise-adu-builder/": {
+  "permit": "Surprise is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Surprise amended its Land Development Ordinance in late 2024 to follow the state law.",
+  "where": "We build inside the Surprise city limits. Addresses that say Surprise can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Surprise and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "How big can an ADU be in Surprise?",
+    "a": "Up to 75% of the house's floor area or 1,000 sq. ft., whichever is less."
+   },
+   {
+    "q": "I live in Sun City Grand. Can I build an ADU?",
+    "a": "City rules allow ADUs, but age-restricted communities have private covenants that Arizona's ADU law does not override. We check them first."
+   }
+  ]
+ },
+ "/cities/phoenix-goodyear-adu-builder/": {
+  "permit": "Goodyear is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Goodyear's city council adopted an ordinance aligning its zoning code with the state law, making ADUs a permitted use for the first time.",
+  "where": "We build inside the Goodyear city limits. Addresses that say Goodyear can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials. Unlike the casitas and guest houses Goodyear allowed before, an ADU can now have a full kitchen.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Goodyear and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Can a Goodyear casita have a kitchen?",
+    "a": "Yes, as an ADU. Goodyear's updated code allows ADUs with kitchen, bathroom and living space; before, casitas and guest houses could not have kitchens."
+   },
+   {
+    "q": "How many ADUs can I build?",
+    "a": "One attached and one detached ADU on a single-family lot."
+   }
+  ]
+ },
+ "/cities/phoenix-avondale-adu-builder/": {
+  "permit": "Avondale is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Avondale requires a building permit before ADU work starts and a certificate of occupancy before anyone lives in it.",
+  "where": "We build inside the Avondale city limits. Addresses that say Avondale can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Avondale and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Can I build an ADU in Avondale?",
+    "a": "Yes. Arizona's ADU law requires Avondale to allow one attached and one detached ADU on a single-family lot."
+   },
+   {
+    "q": "How big can it be?",
+    "a": "The city must allow up to 75% of the house's floor area or 1,000 sq. ft., whichever is less."
+   }
+  ]
+ },
+ "/cities/phoenix-buckeye-adu-builder/": {
+  "permit": "Buckeye is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit.",
+  "where": "We build inside the Buckeye city limits. Addresses that say Buckeye can sit in a neighboring city or in unincorporated Maricopa County, which has its own rules, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Buckeye and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Can I build an ADU in Buckeye?",
+    "a": "Yes. Arizona's ADU law requires Buckeye to allow one attached and one detached ADU on a single-family lot."
+   },
+   {
+    "q": "Does my HOA still apply?",
+    "a": "Yes. Arizona's ADU law does not override private CC&Rs."
+   }
+  ]
+ },
+ "/cities/phoenix-queen-creek-adu-builder/": {
+  "permit": "Queen Creek is covered by Arizona's ADU law, A.R.S. 9-461.18 (House Bill 2720, signed May 21, 2024), applies to every city and town of more than 75,000 people. An ADU that meets the city's rules is a permitted use: no public hearing, variance or special permit. Queen Creek is one of the 16 Arizona cities and towns covered by the law.",
+  "where": "We build inside the Town of Queen Creek. Nearby San Tan Valley is unincorporated Pinal County, and some addresses sit in county islands, so we confirm the jurisdiction from the parcel before design.",
+  "lot": "A lot where a single-family home is allowed can have one attached and one detached ADU, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. The city cannot require you to live on the property, a family relationship with the tenant, or extra parking.",
+  "detached": "A standalone home in the yard with its own kitchen, bath, and entrance. Under state law the city must allow at least 75% of the house's floor area or 1,000 sq. ft., whichever is less, and it cannot set side or rear setbacks of more than 5 ft or rules stricter than a house in the same zone for height and lot coverage.",
+  "attached": "An addition that shares a wall with the house, with its own entrance and kitchen. The same size floor applies, and the city cannot require it to match the house's exterior design, roof pitch, or materials.",
+  "garage": "A garage or part of the house can become an ADU when it meets the building code for a dwelling. Because the city cannot require extra parking for an ADU, the parking question usually comes down to the zone's rules for the house itself. We check the existing structure before design.",
+  "fees": "Permit and plan review fees are set by the city, and water and sewer connection or capacity fees can apply. The city cannot require fire sprinklers or a commercial building code for an ADU, or street improvements beyond repairing what construction disturbs. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm the parcel is inside Queen Creek and whether an HOA applies. We check the zone, lot coverage, utilities, and easements, then design the unit, complete engineering, and submit the building permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Is Queen Creek covered by Arizona's ADU law?",
+    "a": "Yes. Queen Creek is one of the 16 Arizona cities and towns with more than 75,000 residents covered by A.R.S. 9-461.18."
+   },
+   {
+    "q": "Can I build two ADUs on an acre lot?",
+    "a": "One attached and one detached ADU are allowed, and an extra detached unit on a lot of one acre or more when one unit is deed-restricted as affordable."
+   }
+  ]
+ },
+ "/cities/phoenix-paradise-valley-adu-builder/": {
+  "permit": "Paradise Valley has fewer than 75,000 residents, so Arizona's ADU law (A.R.S. 9-461.18) does not set its rules: the town's own zoning code decides whether a guest house or ADU is allowed, how large it can be, and whether it may have a kitchen. We confirm the current rules with the town for your parcel before design.",
+  "where": "We build inside Paradise Valley. The town is almost entirely residential, with large lots and hillside areas. Parcels just outside the town limits are permitted by Maricopa County, so we confirm the jurisdiction before design.",
+  "lot": "Allowed units, sizes and setbacks follow Paradise Valley's zoning district for your lot, and larger lots usually have more room for a detached guest house. State law does not override an HOA's CC&Rs, so many Valley neighborhoods add their own architectural review on top of the city's rules.",
+  "detached": "A standalone guest house or ADU in the yard. Height, setbacks, lot coverage and whether a full kitchen is allowed follow the town's code for your zone, which we check before we draw anything.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the setbacks and height of the house in your zone, which often makes it the simplest unit to permit.",
+  "garage": "A garage conversion or an existing accessory building can be turned into living space when it meets the building code for a dwelling and the town's zoning allows it. We check the structure and the town's parking rules first.",
+  "fees": "Permit, plan review and utility fees are set by the town and the water and sewer providers. On lots with a septic system, the system has to be sized for the added unit. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is inside Paradise Valley and whether an HOA applies. We check the zone, utilities and septic where it applies, then design the unit, complete engineering, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does Arizona's ADU law apply in Paradise Valley?",
+    "a": "No. A.R.S. 9-461.18 applies to cities and towns of more than 75,000 people. Paradise Valley sets its own guest house and ADU rules, which we confirm for your lot."
+   },
+   {
+    "q": "Can I build a casita in Paradise Valley?",
+    "a": "Often yes, depending on your zone and lot size. We check Paradise Valley's code and your HOA's CC&Rs before design."
+   },
+   {
+    "q": "Do I need to check with my HOA?",
+    "a": "Yes. Arizona law does not override private CC&Rs, so an HOA can add its own review and limits."
+   }
+  ]
+ },
+ "/cities/phoenix-fountain-hills-adu-builder/": {
+  "permit": "Fountain Hills has fewer than 75,000 residents, so Arizona's ADU law (A.R.S. 9-461.18) does not set its rules: the town's own zoning code decides whether a guest house or ADU is allowed, how large it can be, and whether it may have a kitchen. We confirm the current rules with the town for your parcel before design.",
+  "where": "We build inside Fountain Hills. Many lots sit on hillsides, which can add grading and drainage review. Parcels just outside the town limits are permitted by Maricopa County, so we confirm the jurisdiction before design.",
+  "lot": "Allowed units, sizes and setbacks follow Fountain Hills's zoning district for your lot, and larger lots usually have more room for a detached guest house. State law does not override an HOA's CC&Rs, so many Valley neighborhoods add their own architectural review on top of the city's rules.",
+  "detached": "A standalone guest house or ADU in the yard. Height, setbacks, lot coverage and whether a full kitchen is allowed follow the town's code for your zone, which we check before we draw anything.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the setbacks and height of the house in your zone, which often makes it the simplest unit to permit.",
+  "garage": "A garage conversion or an existing accessory building can be turned into living space when it meets the building code for a dwelling and the town's zoning allows it. We check the structure and the town's parking rules first.",
+  "fees": "Permit, plan review and utility fees are set by the town and the water and sewer providers. On lots with a septic system, the system has to be sized for the added unit. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is inside Fountain Hills and whether an HOA applies. We check the zone, utilities and septic where it applies, then design the unit, complete engineering, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does Arizona's ADU law apply in Fountain Hills?",
+    "a": "No. A.R.S. 9-461.18 applies to cities and towns of more than 75,000 people. Fountain Hills sets its own guest house and ADU rules, which we confirm for your lot."
+   },
+   {
+    "q": "Can I build a casita in Fountain Hills?",
+    "a": "Often yes, depending on your zone and lot size. We check Fountain Hills's code and your HOA's CC&Rs before design."
+   },
+   {
+    "q": "Do I need to check with my HOA?",
+    "a": "Yes. Arizona law does not override private CC&Rs, so an HOA can add its own review and limits."
+   }
+  ]
+ },
+ "/cities/phoenix-cave-creek-adu-builder/": {
+  "permit": "Cave Creek has fewer than 75,000 residents, so Arizona's ADU law (A.R.S. 9-461.18) does not set its rules: the town's own zoning code decides whether a guest house or ADU is allowed, how large it can be, and whether it may have a kitchen. We confirm the current rules with the town for your parcel before design.",
+  "where": "We build inside Cave Creek. Many properties are on desert acreage served by wells and septic systems. Parcels just outside the town limits are permitted by Maricopa County, so we confirm the jurisdiction before design.",
+  "lot": "Allowed units, sizes and setbacks follow Cave Creek's zoning district for your lot, and larger lots usually have more room for a detached guest house. State law does not override an HOA's CC&Rs, so many Valley neighborhoods add their own architectural review on top of the city's rules.",
+  "detached": "A standalone guest house or ADU in the yard. Height, setbacks, lot coverage and whether a full kitchen is allowed follow the town's code for your zone, which we check before we draw anything.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the setbacks and height of the house in your zone, which often makes it the simplest unit to permit.",
+  "garage": "A garage conversion or an existing accessory building can be turned into living space when it meets the building code for a dwelling and the town's zoning allows it. We check the structure and the town's parking rules first.",
+  "fees": "Permit, plan review and utility fees are set by the town and the water and sewer providers. On lots with a septic system, the system has to be sized for the added unit. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is inside Cave Creek and whether an HOA applies. We check the zone, utilities and septic where it applies, then design the unit, complete engineering, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does Arizona's ADU law apply in Cave Creek?",
+    "a": "No. A.R.S. 9-461.18 applies to cities and towns of more than 75,000 people. Cave Creek sets its own guest house and ADU rules, which we confirm for your lot."
+   },
+   {
+    "q": "Can I build a casita in Cave Creek?",
+    "a": "Often yes, depending on your zone and lot size. We check Cave Creek's code and your HOA's CC&Rs before design."
+   },
+   {
+    "q": "Do I need to check with my HOA?",
+    "a": "Yes. Arizona law does not override private CC&Rs, so an HOA can add its own review and limits."
+   }
+  ]
+ },
+ "/cities/phoenix-carefree-adu-builder/": {
+  "permit": "Carefree has fewer than 75,000 residents, so Arizona's ADU law (A.R.S. 9-461.18) does not set its rules: the town's own zoning code decides whether a guest house or ADU is allowed, how large it can be, and whether it may have a kitchen. We confirm the current rules with the town for your parcel before design.",
+  "where": "We build inside Carefree. Many lots have boulder outcrops and slopes. Parcels just outside the town limits are permitted by Maricopa County, so we confirm the jurisdiction before design.",
+  "lot": "Allowed units, sizes and setbacks follow Carefree's zoning district for your lot, and larger lots usually have more room for a detached guest house. State law does not override an HOA's CC&Rs, so many Valley neighborhoods add their own architectural review on top of the city's rules.",
+  "detached": "A standalone guest house or ADU in the yard. Height, setbacks, lot coverage and whether a full kitchen is allowed follow the town's code for your zone, which we check before we draw anything.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the setbacks and height of the house in your zone, which often makes it the simplest unit to permit.",
+  "garage": "A garage conversion or an existing accessory building can be turned into living space when it meets the building code for a dwelling and the town's zoning allows it. We check the structure and the town's parking rules first.",
+  "fees": "Permit, plan review and utility fees are set by the town and the water and sewer providers. On lots with a septic system, the system has to be sized for the added unit. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is inside Carefree and whether an HOA applies. We check the zone, utilities and septic where it applies, then design the unit, complete engineering, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does Arizona's ADU law apply in Carefree?",
+    "a": "No. A.R.S. 9-461.18 applies to cities and towns of more than 75,000 people. Carefree sets its own guest house and ADU rules, which we confirm for your lot."
+   },
+   {
+    "q": "Can I build a casita in Carefree?",
+    "a": "Often yes, depending on your zone and lot size. We check Carefree's code and your HOA's CC&Rs before design."
+   },
+   {
+    "q": "Do I need to check with my HOA?",
+    "a": "Yes. Arizona law does not override private CC&Rs, so an HOA can add its own review and limits."
+   }
+  ]
+ },
+ "/cities/phoenix-litchfield-park-adu-builder/": {
+  "permit": "Litchfield Park has fewer than 75,000 residents, so Arizona's ADU law (A.R.S. 9-461.18) does not set its rules: the town's own zoning code decides whether a guest house or ADU is allowed, how large it can be, and whether it may have a kitchen. We confirm the current rules with the town for your parcel before design.",
+  "where": "We build inside Litchfield Park. The city is small and established, with mature trees and larger lots in its older neighborhoods. Parcels just outside the town limits are permitted by Maricopa County, so we confirm the jurisdiction before design.",
+  "lot": "Allowed units, sizes and setbacks follow Litchfield Park's zoning district for your lot, and larger lots usually have more room for a detached guest house. State law does not override an HOA's CC&Rs, so many Valley neighborhoods add their own architectural review on top of the city's rules.",
+  "detached": "A standalone guest house or ADU in the yard. Height, setbacks, lot coverage and whether a full kitchen is allowed follow the town's code for your zone, which we check before we draw anything.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the setbacks and height of the house in your zone, which often makes it the simplest unit to permit.",
+  "garage": "A garage conversion or an existing accessory building can be turned into living space when it meets the building code for a dwelling and the town's zoning allows it. We check the structure and the town's parking rules first.",
+  "fees": "Permit, plan review and utility fees are set by the town and the water and sewer providers. On lots with a septic system, the system has to be sized for the added unit. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is inside Litchfield Park and whether an HOA applies. We check the zone, utilities and septic where it applies, then design the unit, complete engineering, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does Arizona's ADU law apply in Litchfield Park?",
+    "a": "No. A.R.S. 9-461.18 applies to cities and towns of more than 75,000 people. Litchfield Park sets its own guest house and ADU rules, which we confirm for your lot."
+   },
+   {
+    "q": "Can I build a casita in Litchfield Park?",
+    "a": "Often yes, depending on your zone and lot size. We check Litchfield Park's code and your HOA's CC&Rs before design."
+   },
+   {
+    "q": "Do I need to check with my HOA?",
+    "a": "Yes. Arizona law does not override private CC&Rs, so an HOA can add its own review and limits."
+   }
+  ]
+ },
+ "/cities/phoenix-el-mirage-adu-builder/": {
+  "permit": "El Mirage has fewer than 75,000 residents, so Arizona's ADU law (A.R.S. 9-461.18) does not set its rules: the town's own zoning code decides whether a guest house or ADU is allowed, how large it can be, and whether it may have a kitchen. We confirm the current rules with the town for your parcel before design.",
+  "where": "We build inside El Mirage. Most homes are on standard subdivision lots, many with an HOA. Parcels just outside the town limits are permitted by Maricopa County, so we confirm the jurisdiction before design.",
+  "lot": "Allowed units, sizes and setbacks follow El Mirage's zoning district for your lot, and larger lots usually have more room for a detached guest house. State law does not override an HOA's CC&Rs, so many Valley neighborhoods add their own architectural review on top of the city's rules.",
+  "detached": "A standalone guest house or ADU in the yard. Height, setbacks, lot coverage and whether a full kitchen is allowed follow the town's code for your zone, which we check before we draw anything.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the setbacks and height of the house in your zone, which often makes it the simplest unit to permit.",
+  "garage": "A garage conversion or an existing accessory building can be turned into living space when it meets the building code for a dwelling and the town's zoning allows it. We check the structure and the town's parking rules first.",
+  "fees": "Permit, plan review and utility fees are set by the town and the water and sewer providers. On lots with a septic system, the system has to be sized for the added unit. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is inside El Mirage and whether an HOA applies. We check the zone, utilities and septic where it applies, then design the unit, complete engineering, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does Arizona's ADU law apply in El Mirage?",
+    "a": "No. A.R.S. 9-461.18 applies to cities and towns of more than 75,000 people. El Mirage sets its own guest house and ADU rules, which we confirm for your lot."
+   },
+   {
+    "q": "Can I build a casita in El Mirage?",
+    "a": "Often yes, depending on your zone and lot size. We check El Mirage's code and your HOA's CC&Rs before design."
+   },
+   {
+    "q": "Do I need to check with my HOA?",
+    "a": "Yes. Arizona law does not override private CC&Rs, so an HOA can add its own review and limits."
+   }
+  ]
+ },
+ "/cities/phoenix-tolleson-adu-builder/": {
+  "permit": "Tolleson has fewer than 75,000 residents, so Arizona's ADU law (A.R.S. 9-461.18) does not set its rules: the town's own zoning code decides whether a guest house or ADU is allowed, how large it can be, and whether it may have a kitchen. We confirm the current rules with the town for your parcel before design.",
+  "where": "We build inside Tolleson. The city is small, between Phoenix and Avondale along I-10. Parcels just outside the town limits are permitted by Maricopa County, so we confirm the jurisdiction before design.",
+  "lot": "Allowed units, sizes and setbacks follow Tolleson's zoning district for your lot, and larger lots usually have more room for a detached guest house. State law does not override an HOA's CC&Rs, so many Valley neighborhoods add their own architectural review on top of the city's rules.",
+  "detached": "A standalone guest house or ADU in the yard. Height, setbacks, lot coverage and whether a full kitchen is allowed follow the town's code for your zone, which we check before we draw anything.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the setbacks and height of the house in your zone, which often makes it the simplest unit to permit.",
+  "garage": "A garage conversion or an existing accessory building can be turned into living space when it meets the building code for a dwelling and the town's zoning allows it. We check the structure and the town's parking rules first.",
+  "fees": "Permit, plan review and utility fees are set by the town and the water and sewer providers. On lots with a septic system, the system has to be sized for the added unit. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is inside Tolleson and whether an HOA applies. We check the zone, utilities and septic where it applies, then design the unit, complete engineering, and submit the permit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Does Arizona's ADU law apply in Tolleson?",
+    "a": "No. A.R.S. 9-461.18 applies to cities and towns of more than 75,000 people. Tolleson sets its own guest house and ADU rules, which we confirm for your lot."
+   },
+   {
+    "q": "Can I build a casita in Tolleson?",
+    "a": "Often yes, depending on your zone and lot size. We check Tolleson's code and your HOA's CC&Rs before design."
+   },
+   {
+    "q": "Do I need to check with my HOA?",
+    "a": "Yes. Arizona law does not override private CC&Rs, so an HOA can add its own review and limits."
+   }
+  ]
+ },
+ "/cities/phoenix-sun-city-adu-builder/": {
+  "permit": "Sun City is unincorporated, so an ADU is permitted by Maricopa County under its updated Zoning Ordinance (adopted December 10, 2025, effective January 9, 2026), which follows Arizona's county ADU law. An ADU that meets the standards is a permitted use with no public hearing. Building, fire and health codes still apply, and we confirm the current county standards for your parcel before design.",
+  "where": "We build in Sun City. Sun City is an age-restricted community with deed restrictions and community rules that still apply. Addresses here are not inside Phoenix, Surprise or another city, so the county's rules apply, together with any private deed restrictions or HOA covenants.",
+  "lot": "A lot where a single-family home is allowed can have at least one attached and one detached ADU, and an extra detached unit on a lot of one acre or more when one unit is deed-restricted as affordable. An ADU cannot be larger than the house; on a lot under one acre it is capped at 75% of the house or 1,000 sq. ft., whichever is less.",
+  "detached": "A standalone home in the yard. A detached ADU may sit in a required side or rear yard as long as it stays at least 5 ft from the side and rear lot lines, covers no more than 30% of that yard, and is no taller than 18 ft there. The county cannot require extra parking for an ADU.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the height and setbacks of the house in your zone and the same size limits as a detached unit.",
+  "garage": "A garage or part of the house can be converted when it meets the building code for a dwelling. Septic systems must be sized for the added unit where there is no sewer, and nothing can be built on a utility easement without the utility's written consent.",
+  "fees": "County permit and plan review fees apply, plus water and sewer charges from your provider. Where there is no sewer, the county can require the septic system to be adequately sized for the ADU. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is unincorporated, then check deed restrictions or HOA covenants, utilities and septic. We design the unit, complete engineering, and submit to Maricopa County Planning and Development. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Who approves an ADU in Sun City?",
+    "a": "Maricopa County, because Sun City is unincorporated. ADUs are a permitted use under the county's updated Zoning Ordinance, effective January 9, 2026."
+   },
+   {
+    "q": "How big can an ADU be in Sun City?",
+    "a": "On a lot under one acre, 75% of the house or 1,000 sq. ft., whichever is less, and never larger than the house."
+   },
+   {
+    "q": "Can I rent my ADU short-term?",
+    "a": "The county allows no more than one short-term rental unit per parcel, and when the property has an ADU approved after September 13, 2024, the owner must live on site to rent short-term."
+   },
+   {
+    "q": "Do Sun City's age restrictions still apply?",
+    "a": "Yes. Arizona's ADU laws do not override private deed restrictions or covenants, so who may live in the ADU follows the community's rules."
+   }
+  ]
+ },
+ "/cities/phoenix-sun-city-west-adu-builder/": {
+  "permit": "Sun City West is unincorporated, so an ADU is permitted by Maricopa County under its updated Zoning Ordinance (adopted December 10, 2025, effective January 9, 2026), which follows Arizona's county ADU law. An ADU that meets the standards is a permitted use with no public hearing. Building, fire and health codes still apply, and we confirm the current county standards for your parcel before design.",
+  "where": "We build in Sun City West. It is an age-restricted community whose covenants still apply. Addresses here are not inside Phoenix, Surprise or another city, so the county's rules apply, together with any private deed restrictions or HOA covenants.",
+  "lot": "A lot where a single-family home is allowed can have at least one attached and one detached ADU, and an extra detached unit on a lot of one acre or more when one unit is deed-restricted as affordable. An ADU cannot be larger than the house; on a lot under one acre it is capped at 75% of the house or 1,000 sq. ft., whichever is less.",
+  "detached": "A standalone home in the yard. A detached ADU may sit in a required side or rear yard as long as it stays at least 5 ft from the side and rear lot lines, covers no more than 30% of that yard, and is no taller than 18 ft there. The county cannot require extra parking for an ADU.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the height and setbacks of the house in your zone and the same size limits as a detached unit.",
+  "garage": "A garage or part of the house can be converted when it meets the building code for a dwelling. Septic systems must be sized for the added unit where there is no sewer, and nothing can be built on a utility easement without the utility's written consent.",
+  "fees": "County permit and plan review fees apply, plus water and sewer charges from your provider. Where there is no sewer, the county can require the septic system to be adequately sized for the ADU. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is unincorporated, then check deed restrictions or HOA covenants, utilities and septic. We design the unit, complete engineering, and submit to Maricopa County Planning and Development. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Who approves an ADU in Sun City West?",
+    "a": "Maricopa County, because Sun City West is unincorporated. ADUs are a permitted use under the county's updated Zoning Ordinance, effective January 9, 2026."
+   },
+   {
+    "q": "How big can an ADU be in Sun City West?",
+    "a": "On a lot under one acre, 75% of the house or 1,000 sq. ft., whichever is less, and never larger than the house."
+   },
+   {
+    "q": "Can I rent my ADU short-term?",
+    "a": "The county allows no more than one short-term rental unit per parcel, and when the property has an ADU approved after September 13, 2024, the owner must live on site to rent short-term."
+   },
+   {
+    "q": "Do the community's covenants apply?",
+    "a": "Yes. Private covenants still apply, and Arizona's ADU laws do not override them."
+   }
+  ]
+ },
+ "/cities/phoenix-anthem-adu-builder/": {
+  "permit": "Anthem is unincorporated, so an ADU is permitted by Maricopa County under its updated Zoning Ordinance (adopted December 10, 2025, effective January 9, 2026), which follows Arizona's county ADU law. An ADU that meets the standards is a permitted use with no public hearing. Building, fire and health codes still apply, and we confirm the current county standards for your parcel before design.",
+  "where": "We build in Anthem. It is a master-planned community with HOA design review. Addresses here are not inside Phoenix, Surprise or another city, so the county's rules apply, together with any private deed restrictions or HOA covenants.",
+  "lot": "A lot where a single-family home is allowed can have at least one attached and one detached ADU, and an extra detached unit on a lot of one acre or more when one unit is deed-restricted as affordable. An ADU cannot be larger than the house; on a lot under one acre it is capped at 75% of the house or 1,000 sq. ft., whichever is less.",
+  "detached": "A standalone home in the yard. A detached ADU may sit in a required side or rear yard as long as it stays at least 5 ft from the side and rear lot lines, covers no more than 30% of that yard, and is no taller than 18 ft there. The county cannot require extra parking for an ADU.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the height and setbacks of the house in your zone and the same size limits as a detached unit.",
+  "garage": "A garage or part of the house can be converted when it meets the building code for a dwelling. Septic systems must be sized for the added unit where there is no sewer, and nothing can be built on a utility easement without the utility's written consent.",
+  "fees": "County permit and plan review fees apply, plus water and sewer charges from your provider. Where there is no sewer, the county can require the septic system to be adequately sized for the ADU. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is unincorporated, then check deed restrictions or HOA covenants, utilities and septic. We design the unit, complete engineering, and submit to Maricopa County Planning and Development. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Who approves an ADU in Anthem?",
+    "a": "Maricopa County, because Anthem is unincorporated. ADUs are a permitted use under the county's updated Zoning Ordinance, effective January 9, 2026."
+   },
+   {
+    "q": "How big can an ADU be in Anthem?",
+    "a": "On a lot under one acre, 75% of the house or 1,000 sq. ft., whichever is less, and never larger than the house."
+   },
+   {
+    "q": "Can I rent my ADU short-term?",
+    "a": "The county allows no more than one short-term rental unit per parcel, and when the property has an ADU approved after September 13, 2024, the owner must live on site to rent short-term."
+   },
+   {
+    "q": "Will Anthem's HOA need to approve my ADU?",
+    "a": "Most likely. HOA covenants still apply in Anthem, and Arizona's ADU laws do not override them."
+   }
+  ]
+ },
+ "/cities/phoenix-sun-lakes-adu-builder/": {
+  "permit": "Sun Lakes is unincorporated, so an ADU is permitted by Maricopa County under its updated Zoning Ordinance (adopted December 10, 2025, effective January 9, 2026), which follows Arizona's county ADU law. An ADU that meets the standards is a permitted use with no public hearing. Building, fire and health codes still apply, and we confirm the current county standards for your parcel before design.",
+  "where": "We build in Sun Lakes. It is an age-restricted golf community with its own covenants. Addresses here are not inside Phoenix, Surprise or another city, so the county's rules apply, together with any private deed restrictions or HOA covenants.",
+  "lot": "A lot where a single-family home is allowed can have at least one attached and one detached ADU, and an extra detached unit on a lot of one acre or more when one unit is deed-restricted as affordable. An ADU cannot be larger than the house; on a lot under one acre it is capped at 75% of the house or 1,000 sq. ft., whichever is less.",
+  "detached": "A standalone home in the yard. A detached ADU may sit in a required side or rear yard as long as it stays at least 5 ft from the side and rear lot lines, covers no more than 30% of that yard, and is no taller than 18 ft there. The county cannot require extra parking for an ADU.",
+  "attached": "An addition that shares a wall with the house, with its own entrance. It follows the height and setbacks of the house in your zone and the same size limits as a detached unit.",
+  "garage": "A garage or part of the house can be converted when it meets the building code for a dwelling. Septic systems must be sized for the added unit where there is no sewer, and nothing can be built on a utility easement without the utility's written consent.",
+  "fees": "County permit and plan review fees apply, plus water and sewer charges from your provider. Where there is no sewer, the county can require the septic system to be adequately sized for the ADU. We include every fee in your estimate.",
+  "steps": "We start with the address and confirm it is unincorporated, then check deed restrictions or HOA covenants, utilities and septic. We design the unit, complete engineering, and submit to Maricopa County Planning and Development. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Who approves an ADU in Sun Lakes?",
+    "a": "Maricopa County, because Sun Lakes is unincorporated. ADUs are a permitted use under the county's updated Zoning Ordinance, effective January 9, 2026."
+   },
+   {
+    "q": "How big can an ADU be in Sun Lakes?",
+    "a": "On a lot under one acre, 75% of the house or 1,000 sq. ft., whichever is less, and never larger than the house."
+   },
+   {
+    "q": "Can I rent my ADU short-term?",
+    "a": "The county allows no more than one short-term rental unit per parcel, and when the property has an ADU approved after September 13, 2024, the owner must live on site to rent short-term."
+   },
+   {
+    "q": "Is Sun Lakes part of Chandler?",
+    "a": "No. Sun Lakes is unincorporated, so Maricopa County issues the permit, not Chandler."
+   }
+  ]
+ },
+ "/cities/phoenix-ahwatukee-adu-builder/": {
+  "permit": "Phoenix is covered by Arizona's ADU law, A.R.S. 9-461.18, and regulates ADUs in Zoning Ordinance Section 706, updated in late 2024. An ADU that meets the ordinance is approved without a public hearing. The city also offers an ADU Standard Plan Library of pre-approved detached designs from its 2024 design competition with AIA Phoenix Metro. The city's guide says ADUs may be used as short-term rentals; check the city's rules and license requirements first.",
+  "where": "Ahwatukee Foothills is a village of the City of Phoenix south of South Mountain, so Phoenix's rules apply. Most neighborhoods have an HOA with its own architectural review, and hillside lots near South Mountain can have extra grading and drainage review.",
+  "lot": "A single-family detached lot can have two ADUs, and a third on a lot of one acre or more when one unit is deed-restricted as affordable. A lot with a duplex or triplex cannot add one. On a lot up to 10,000 sq. ft., an ADU can be up to 1,000 sq. ft. or 75% of the house, whichever is less; on a larger lot, up to 3,000 sq. ft., 10% of the net lot area, or 75% of the house, whichever is less.",
+  "detached": "A standalone casita that can sit in the required rear yard. It stays 5 ft from a street side, 3 ft from an interior side, and needs no setback from a dedicated alley. Height is 15 ft unless a use permit allows more. The ADU counts toward lot coverage, and Section 608 gives some districts extra coverage for it.",
+  "attached": "An addition that shares a wall with the house and may project into the rear yard, staying at least 3 ft from the rear line and 5 ft from a side line. It follows the height of the house, and it must fit the lot coverage limit for the zone.",
+  "garage": "A garage or carport can be converted into an ADU, but the city's guide requires new off-street parking for the house, on a dustproof surface and outside the front setback. We plan that parking into the site plan from the start.",
+  "fees": "Permit and plan review fees are set by the city, and Phoenix Water Services has its own service policies for ADUs, which can affect metering and connection costs. The city cannot require fire sprinklers in an ADU. We include every fee in your estimate.",
+  "steps": "We start with the address, confirm it is inside Phoenix, and check the lot size on the county assessor's records against the city's. We check zoning, lot coverage, historic or floodplain status, and your HOA, then design the unit or adapt a Standard Plan Library design, complete engineering, and submit. After approval, our crew builds the unit and walks it with you at handover.",
+  "faq": [
+   {
+    "q": "Is Ahwatukee part of Phoenix?",
+    "a": "Yes. Ahwatukee Foothills is a village of the City of Phoenix, so the City of Phoenix issues the ADU permit and its rules apply."
+   },
+   {
+    "q": "How many ADUs can I build in Phoenix?",
+    "a": "Two on a single-family detached lot, and a third on a lot of one acre or more when one unit is deed-restricted as affordable."
+   },
+   {
+    "q": "How big can an ADU be in Phoenix?",
+    "a": "On a lot up to 10,000 sq. ft., 1,000 sq. ft. or 75% of the house, whichever is less. On a larger lot, 3,000 sq. ft., 10% of the net lot area, or 75% of the house, whichever is less."
+   },
+   {
+    "q": "How tall can a casita be in Phoenix?",
+    "a": "15 ft, unless a use permit allows more."
+   },
+   {
+    "q": "Will my HOA need to approve my ADU?",
+    "a": "Most likely. Most Ahwatukee neighborhoods have an HOA, and Arizona's ADU law does not override private CC&Rs."
+   }
+  ]
  }
 }

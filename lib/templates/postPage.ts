@@ -20,7 +20,7 @@ const cache = new Map<Post['layout'], LoadedTemplate<PostSection>>();
 export function postPageTemplate(layout: Post['layout']): LoadedTemplate<PostSection> {
   let template = cache.get(layout);
   if (!template) {
-    template = loadTemplate<PostSection>('content/templates/post-page.json', config, layout, REQUIRED, { nevada: layout !== 'main' });
+    template = loadTemplate<PostSection>('content/templates/post-page.json', config, layout, REQUIRED, { nevada: layout === 'reno' || layout === 'renoGuide' });
     if (!template.sharedFrom) throw new Error(`content/templates/post-page.json: "${layout}" names no "sharedFrom" post`);
     cache.set(layout, template);
   }

@@ -10,6 +10,7 @@ import { siteHref, siteLinks } from '@/lib/render/links';
 import { polishHtml } from '@/lib/render/polish';
 import { renoCopy } from '@/lib/renoCopy';
 import { fillReviews } from '@/lib/reviews';
+import { officeLocalizer } from '@/lib/localSites';
 import type { PostSection } from '@/types/templates';
 import type { PostContext, PostSectionProps } from '@/components/sections/post/context';
 import PostHeader from '@/components/sections/post/PostHeader';
@@ -38,6 +39,7 @@ export default function PostTemplate({ path, wpBase }: { path: string; wpBase: s
   const site = getSite(post.site);
   const template = postPageTemplate(post.layout);
   const reno = post.site === 'reno';
+  const office = post.layout === 'phoenixGuide' ? officeLocalizer('phoenix') : undefined;
   const tokens = { quote: site.quoteHref };
   const where = `content/templates/post-page.json (${path})`;
   const ctx: PostContext = {
@@ -51,7 +53,11 @@ export default function PostTemplate({ path, wpBase }: { path: string; wpBase: s
     },
     t: (text) => fillTokens(text, tokens, where),
     href: (href) => siteHref(site, fillTokens(href, tokens, where)),
-    polish: (html) => polishHtml(siteLinks(site, reno ? fillReviews(renoCopy(html)) : html), { site: post.site, wpBase, reno, eager: 0 }),
+    polish: (html) => {
+      const out = polishHtml(siteLinks(site, reno ? fillReviews(renoCopy(html)) : html), { site: post.site, wpBase, reno, eager: 0 });
+      // an office article (Phoenix): the office's phone, links and Arizona wording
+      return office ? office.localize(out) : out;
+    },
   };
   return (
     <div className={post.rootClass} data-elementor-id="2068" data-elementor-post-type="elementor_library" data-elementor-type="single-post">
