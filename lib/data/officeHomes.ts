@@ -4,6 +4,8 @@
 import { getLivePage } from '@/lib/data/livePages';
 import { ContentError } from '@/lib/data/validate';
 import { officeHome } from '@/lib/localSites';
+import { officeSites } from '@/lib/franchises.mjs';
+import { arizonaCopyDeep } from '@/lib/text/arizona.mjs';
 import { decode } from '@/lib/html/elements';
 import { esc } from '@/lib/render/cityWidgets';
 import type { CalculatorData } from '@/types/cityPageWidgets';
@@ -68,7 +70,9 @@ export function getOfficeHome(path: string): OfficeHome | undefined {
       if (!spec.faqHead?.title || !spec.faqHead.text || !spec.faq?.length) throw new Error(`${file}: needs "faqHead" (title, text) and "faq"`);
       const main = getLivePage('/');
       if (!main) throw new ContentError('content/live-pages/home/home.json: the office home pages are drawn from it');
-      const sections = inOfficeWords(main.sections, main.order, spec.text ?? {}, file);
+      const words = inOfficeWords(main.sections, main.order, spec.text ?? {}, file);
+      // an office in Arizona (Phoenix): the shared lines that only fit California in Arizona words
+      const sections = officeSites.find((o: { site: string; state?: string }) => o.site === home.key)?.state === 'AZ' ? (arizonaCopyDeep(words) as typeof words) : words;
       // the calculator opens on the office's county
       const costs = sections.financeCalculator as { calculator: CalculatorData } | undefined;
       if (costs && home.county && costs.calculator.counties.includes(home.county)) costs.calculator.county = home.county;

@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { newCityPath } from './lib/regions.mjs';
 
 // an old redirect that led to a city goes straight to its new address; the office sites' "any other city" rule
@@ -6,9 +8,17 @@ import { newCityPath } from './lib/regions.mjs';
 // the old office-city rules list the city pages' old names; a name without "-adu-builder" (rocklin, fremont, saratoga,
 // colfax) is now also a city page's new name on that office's site, and would loop
 const groupRule = (src) => src.replace(/:city\(([a-z0-9|-]+)\)\/$/, (all, g) => `:city(${g.split('|').filter((c) => /-adu-builders?$/.test(c)).join('|')})/`);
+// an office's own articles (content/extra/office-posts.json, /phoenix/<slug>/) are pages of that office: the office's
+// "any other address goes to the main site" rule skips them
+const officePosts = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'extra', 'office-posts.json'), 'utf8'));
+const withOfficePosts = (source) => {
+  const m = source.match(/^\/([a-z0-9-]+)\/:path\(/);
+  const slugs = m ? officePosts.filter((g) => g.office === m[1]).map((g) => g.path.split('/')[2]) : [];
+  return slugs.length ? source.replace(':path(', `:path((?!(?:${slugs.join('|')})/?$)`) : source;
+};
 const regionRule = (r) => ({
   ...r,
-  source: r.destination === '/cities/:city/' ? groupRule(r.source) : /\/cities\/:city\/$/.test(r.source) && r.destination === '/cities/' ? r.source.replace(/:city\/$/, ':city(.+-adu-builders?)/') : r.source,
+  source: withOfficePosts(r.destination === '/cities/:city/' ? groupRule(r.source) : /\/cities\/:city\/$/.test(r.source) && r.destination === '/cities/' ? r.source.replace(/:city\/$/, ':city(.+-adu-builders?)/') : r.source),
   destination: newCityPath(r.destination) || r.destination,
 });
 
