@@ -126,9 +126,9 @@ html body .imk-eb::before, html body .imk-eb *::before { display: none !importan
 @media (max-width: 767px) { html body .imk-eb { font-size: 11px !important; padding: 5px 12px !important; } }
 /* projects page hero on phones: simpler (owner, 2027-01-01) */
 @media (max-width: 767px) {
-  [data-id="4cc5ea5"] { flex-direction: row !important; flex-wrap: nowrap !important; gap: 8px !important; justify-content: center !important; }
-  [data-id="4cc5ea5"] > .elementor-widget-button { width: auto !important; flex: 1 1 0 !important; margin: 0 !important; }
-  [data-id="4cc5ea5"] .elementor-button { width: 100% !important; padding: 13px 10px !important; font-size: 14px !important; white-space: nowrap; }
+  [data-id="4cc5ea5"] { flex-direction: column !important; gap: 8px !important; align-items: stretch !important; width: 100% !important; max-width: 320px; margin: 0 auto !important; }
+  [data-id="4cc5ea5"] > .elementor-widget-button { width: 100% !important; margin: 0 !important; }
+  [data-id="4cc5ea5"] .elementor-button { width: 100% !important; padding: 13px 16px !important; font-size: 15px !important; white-space: nowrap; }
   [data-id="4cc5ea5"] .elementor-button-icon { display: none !important; }
   [data-id="0839269"] p { font-size: 15px !important; line-height: 1.55 !important; }
   [data-id="99c6495"] { padding-left: 20px !important; padding-right: 20px !important; }
