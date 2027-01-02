@@ -160,3 +160,11 @@ html body #content .e-con:has(> .elementor-widget-counter):not(:has(> :not(.elem
   html body .project-meta-mg .meta-item-mg:nth-child(3)::after { content: " ba"; }
   html body .project-meta-mg .meta-item-mg + .meta-item-mg::before { content: "·"; margin: 0 5px; color: rgba(255,255,255,.6); }
 }
+
+/* owner, 2027-01-01: where the phone project grid is present, the project slider, its dots and its button never show
+   on phones, even before app.js runs */
+@media (max-width: 880px) {
+  html body .elementor-shortcode:has(> .projects-mobile-grid-container) > .projects-wrapper,
+  html body .elementor-shortcode:has(> .projects-mobile-grid-container) > .imk-swipe-dots,
+  html body .elementor-shortcode:has(> .projects-mobile-grid-container) > .imk-more { display: none !important; }
+}
