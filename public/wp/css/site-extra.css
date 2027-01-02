@@ -281,3 +281,5 @@ html body .imk-menu__link, html body .imk-menu__sub { -webkit-tap-highlight-colo
 /* menu button: no circle (beats the older header rules in custom.css) */
 html body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b) { background: transparent !important; background-color: transparent !important; border: 0 !important; box-shadow: none !important; border-radius: 12px !important; }
 html body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b):active { background-color: #F6F1EA !important; }
+html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"] svg path { stroke: #fff !important; }
+html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b):active { background-color: rgba(255,255,255,.18) !important; }

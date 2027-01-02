@@ -1776,6 +1776,19 @@
     try { initRevMobile(); } catch (e) { console.error(e); }
     try { initLayoutGuards(); } catch (e) { console.error(e); }
     try { initButtons(); } catch (e) { console.error(e); }
+    // owner 2027-01-01: menu icon has no circle, so on headers with the white logo (over a photo) it turns white too
+    (function () {
+      var run = function () {
+        var logo = Array.prototype.find.call(document.querySelectorAll('.wp-header svg'), function (x) { var r = x.getBoundingClientRect(); return r.width > 60 && r.top < 80 && r.bottom > 0; });
+        if (!logo) return;
+        var light = 0, all = 0;
+        Array.prototype.forEach.call(logo.querySelectorAll('path'), function (p) { var m = (getComputedStyle(p).fill || '').match(/\d+/g); if (!m) return; all++; if (+m[0] + +m[1] + +m[2] > 690) light++; });
+        document.documentElement.classList.toggle('imk-hdr-light', all > 0 && light / all > 0.5);
+      };
+      run();
+      var q = false;
+      window.addEventListener('scroll', function () { if (q) return; q = true; requestAnimationFrame(function () { q = false; run(); }); }, { passive: true });
+    })();
     setTimeout(function () { try { initButtons(); } catch (e) { console.error(e); } }, 1900);
     setTimeout(function () { try { initLayoutGuards(); } catch (e) { console.error(e); } }, 1800); // popups and late sections
     setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 1500); // rows filled late
