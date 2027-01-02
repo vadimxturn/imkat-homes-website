@@ -17,7 +17,7 @@ const MAX_VISITORS = 5000;
 // phone field of the job application and the seminar page.
 const CONTACT = /mail|phone|^field_d2cf403$/i;
 // Sent by the page itself, so they do not count as something the visitor filled in.
-const AUTOMATIC = /^(form|page|page_url|tracking|utm_\w+|gclid|fbclid|turnx_vid|lead_journey|\w+_touch_source)$/;
+const AUTOMATIC = /^(form|page|page_url|tracking|popup|utm_\w+|gclid|fbclid|turnx_vid|lead_journey|\w+_touch_source)$/;
 
 export interface Refusal {
   status: number;

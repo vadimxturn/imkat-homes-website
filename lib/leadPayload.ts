@@ -56,12 +56,18 @@ export function channelOf(t: Record<string, string>, prefix: 'first_' | 'last_')
   return t[prefix + 'landing_page'] ? 'Direct' : '';
 }
 
-/** Which of the GHL workflows a form goes to (app/api/lead/route.js): events, the contact page, or the main form. */
-export function formKind(name: string, fields: LeadBody): 'event' | 'contact' | 'main' {
+/** Which of the GHL workflows a form goes to (app/api/lead/route.js): the two booklets, events, the contact page, or
+ * the main form. The booklets are told apart by their popup (5650 ADU models, 6880 interior design). */
+export type FormKind = 'models_booklet' | 'interior_booklet' | 'event' | 'contact' | 'main';
+export function formKind(name: string, fields: LeadBody): FormKind {
+  const popup = typeof fields.popup === 'string' ? fields.popup : '';
+  if (popup === '5650') return 'models_booklet';
+  if (popup === '6880' || /design brochure/i.test(name)) return 'interior_booklet';
   if (/reserve your spot|event/i.test(name) || fields.event_id !== undefined || fields.posttitle !== undefined) return 'event';
   if (/contact/i.test(name)) return 'contact';
   return 'main';
 }
+const BOOKLET: Partial<Record<FormKind, string>> = { models_booklet: 'ADU Models Booklet', interior_booklet: 'Interior Design Booklet' };
 
 /** The form as Elementor's webhook sent it ("advanced data"), so the workflows copied from the live site map unchanged. */
 function elementorFields(fields: LeadBody, page: string) {
@@ -99,14 +105,15 @@ export function leadPayload(lead: LeadBody, extra: Record<string, string>) {
   // name fields of the site: name / nameggs / 1name (+ last / lastname), or first_name / last_name
   const pick = (re: RegExp) => text(Object.entries(fields).find(([k, v]) => re.test(k) && text(v))?.[1]);
   const full = pick(/^(name|nameggs|1name|2name|full_name|your_name)$/i);
-  const first = pick(/^(first_name|firstname|fname)$/i) || full.split(/\s+/)[0] || '';
+  const first = pick(/^(first_name|firstname|fname|first)$/i) || full.split(/\s+/)[0] || '';
   const last = pick(/^(last_name|lastname|last|lname)$/i) || full.split(/\s+/).slice(1).join(' ');
   const email = Object.entries(fields).find(([k, v]) => /mail/i.test(k) && /@/.test(text(v)));
   const phone = Object.entries(fields).find(([k, v]) => /phone|^field_d2cf403$/i.test(k) && text(v).replace(/\D/g, '').length >= 7);
 
-  const form = text(fields.form) || 'Website form';
+  const kind = formKind(text(fields.form), fields);
+  const form = BOOKLET[kind] || text(fields.form) || 'Website form';
   // the visitor's other answers as "Label: value" lines, for the contact's notes
-  const SKIP = /^(form|page|name|last|first_name|last_name|zip_code|zip|tracking|utm_\w+|gclid|fbclid|resume|event_id|posttitle)$|mail|phone|^field_d2cf403$/i;
+  const SKIP = /^(form|page|popup|name|first|last|first_name|last_name|zip_code|zip|tracking|utm_\w+|gclid|fbclid|resume|event_id|posttitle)$|mail|phone|^field_d2cf403$/i;
   const answers = Object.entries(fields)
     .filter(([k, v]) => !SKIP.test(k) && typeof v === 'string' && v.trim())
     .map(([k, v]) => `${k.replace(/_/g, ' ')}: ${text(v)}`)
@@ -174,7 +181,18 @@ export function leadPayload(lead: LeadBody, extra: Record<string, string>) {
     fields: elementorFields(fields, page),
     form: { id: form, name: form },
     meta: { page_url: { title: 'Page URL', value: page }, user_agent: { title: 'User Agent', value: extra.user_agent || '' }, remote_ip: { title: 'Remote IP', value: extra.ip || '' } },
-    form_kind: formKind(form, fields),
+    form_kind: kind,
+    booklet: BOOKLET[kind] || '',
+    // field labels, as the live "UTM Lead Tracking - Brochure Form" workflow reads them ({{inboundWebhookRequest.[Email Address]}} …)
+    'First Name': first,
+    'Last Name': last,
+    'Email Address': email ? text(email[1]) : '',
+    'Phone Number': phone ? text(phone[1]) : '',
+    'UTM Source': t.last_utm_source || '',
+    'UTM Medium': t.last_utm_medium || '',
+    'UTM Campaign': t.last_utm_campaign || '',
+    'UTM Term': t.last_utm_term || '',
+    'UTM Content': t.last_utm_content || '',
     ...extra,
   };
 }

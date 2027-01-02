@@ -16,9 +16,11 @@ their actions (create contact, opportunity, follow-ups):
 | New Site - Main Form Webhook | Website Webhook Main Form | `LEAD_WEBHOOK_URL` | the estimate popups ("New Form", "Organic", "ADU Landing Estimate") and every other form |
 | New Site - Contact Us Form Webhook | Contact Us Page webhook | `LEAD_WEBHOOK_URL_CONTACT` | "Contact Us Form", "RenoContact Us Form" |
 | New Site - Events Form Webhook | Global Events webhook | `LEAD_WEBHOOK_URL_EVENT` | "Reserve Your Spot", "Events form" |
+| New Site - ADU Models Booklet Webhook | UTM Lead Tracking - Brochure Form | `LEAD_WEBHOOK_URL_MODELS_BOOKLET` | ADU design brochure popup (5650, form "New Form") |
+| New Site - Interior Design Booklet Webhook | UTM Lead Tracking - Brochure Form | `LEAD_WEBHOOK_URL_INTERIOR_BOOKLET` | interior design brochure popup (6880, form "Design Brochure") |
 
-Each copy has its own new webhook URL (open it → click the Inbound Webhook trigger → copy icon beside the URL). Put the
-three URLs in Vercel (project **imkat-homes-website → Settings → Environment Variables**, Production and Preview) under
+The booklet copies create the contact from `First Name`, `Email Address`, `Phone Number` and the UTM fields (top-level keys, as the live brochure workflow reads them); `booklet` says which one, if you want to add a tag step. Each copy has its own new webhook URL (open it → click the Inbound Webhook trigger → copy icon beside the URL). Put the
+five URLs in Vercel (project **imkat-homes-website → Settings → Environment Variables**, Production and Preview) under
 the names above and redeploy. Then send one test from each form, open the workflow's trigger → **Fetch sample
 requests**, check that the actions still map (see below), and **Publish** each workflow. Leave the WordPress ones
 published until the domain moves to the new site.

@@ -914,6 +914,9 @@
         // a form with a file (job application) goes as multipart, so the résumé arrives with it
         var job = !!form.querySelector('input[type="file"]');
         var data = { form: job ? 'Job application' : form.getAttribute('name') || form.id || 'form', page: location.href };
+        // the popup a form sits in: the two booklets (5650 ADU models, 6880 interior design) share form names with others
+        var pop = form.closest('[id^="elementor-popup-modal-"]');
+        if (pop && !job) data.popup = pop.id.replace('elementor-popup-modal-', '').replace(/^\w+:/, '');
         var body = job ? new FormData() : null;
         if (job) { body.append('form', data.form); body.append('page', data.page); }
         // where the visitor came from, the office site and the page (public/wp/js/tracking.js), one JSON field

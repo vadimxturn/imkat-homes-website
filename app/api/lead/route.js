@@ -30,7 +30,8 @@ export async function POST(req) {
   if (new URL(req.url).searchParams.get('dry') === '1') return Response.json({ ok: true, dry: true, lead });
 
   // GoHighLevel folder "New Website Webhooks (Next.js site)": one workflow per form kind. LEAD_WEBHOOK_URL_EVENT (event
-  // sign-ups), LEAD_WEBHOOK_URL_CONTACT (contact page), LEAD_WEBHOOK_URL (main form and everything else). An office in its
+  // sign-ups), LEAD_WEBHOOK_URL_CONTACT (contact page), LEAD_WEBHOOK_URL_MODELS_BOOKLET (ADU models brochure),
+  // LEAD_WEBHOOK_URL_INTERIOR_BOOKLET (interior design brochure), LEAD_WEBHOOK_URL (main form and everything else). An office in its
   // own GHL sub-account can have its own: LEAD_WEBHOOK_URL_PHOENIX, _RENO, _WALNUT_CREEK… (wins over the others)
   const env = process.env;
   const url = env[`LEAD_WEBHOOK_URL_${lead.office.toUpperCase().replace(/-/g, '_')}`] || env[`LEAD_WEBHOOK_URL_${lead.form_kind.toUpperCase()}`] || env.LEAD_WEBHOOK_URL;
