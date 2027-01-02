@@ -434,7 +434,11 @@
       '.imk-rev > *', '.imk-tile', '.e-n-tabs-heading', '.post-card', '.blog-card'
     ].join(',');
     var els = [];
+    var phone = window.innerWidth <= 767;
+    // phones (owner, 2027-01-01): cards and review rows show at once; waiting for them read as blank blocks
+    var now = phone ? '.model-card, .project-item, .project-item-mg, .imk-tile, .post-card, .blog-card, .imk-rev > *, .imk-faq__item' : '';
     Array.prototype.forEach.call(root.querySelectorAll(sel), function (el) {
+      if (now && el.matches(now)) return;
       if (el.querySelector('h1') || el.closest('.imk-w') || !el.getClientRects().length || getComputedStyle(el.parentElement).position === 'absolute') return;
       var p = el.parentElement;
       while (p && p !== root) { if (p.classList.contains('imk-rv')) return; p = p.parentElement; }
@@ -448,7 +452,7 @@
       var key = el.parentElement;
       var n = groups.get(key) || 0;
       groups.set(key, n + 1);
-      el.style.setProperty('--d', Math.min(n, 6) * 90 + 'ms');
+      el.style.setProperty('--d', Math.min(n, phone ? 2 : 6) * (phone ? 60 : 90) + 'ms');
     });
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -473,7 +477,7 @@
         // hand the element back to its normal hover/slider styles once it has arrived
         setTimeout(function () { el.classList.remove('imk-rv', 'imk-rv--card', 'is-in'); el.style.removeProperty('--d'); }, 1100 + d);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    }, phone ? { rootMargin: '0px 0px 15% 0px', threshold: 0 } : { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     els.forEach(function (el) { io.observe(el); });
 
     // gentle parallax on the intro photo stack
@@ -605,36 +609,35 @@
   }
 
 
-  /* ------------------------------------------------------------------ reviews on phones: swipeable rows that auto-scroll (CSS marquee pauses for good on touch) */
+  /* ------------------------------------------------------------------ reviews on phones: one card at a time, swipe or it moves on by itself
+   * (owner, 2027-01-01: the old version moved the row half a pixel per frame, which phones round off: it stuttered, stalled
+   * and fought the finger). Now each row snaps card by card (CSS scroll-snap) and glides to the next card every few
+   * seconds with a smooth scroll; a touch pauses it for 6 seconds. The copies made for the desktop loop are removed. */
   function initRevMobile() {
     if (window.innerWidth > 767) return;
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    Array.prototype.forEach.call(document.querySelectorAll('.imk-rev__row'), function (row) {
+    Array.prototype.forEach.call(document.querySelectorAll('.imk-rev__row'), function (row, i) {
       var track = row.querySelector('.imk-rev__track');
-      if (!track || row.classList.contains('is-js')) return;
+      if (!track || !track.querySelector('.imk-rev__card') || row.classList.contains('is-js')) return;
       row.classList.add('is-js');
-      var dir = row.classList.contains('imk-rev__row--right') ? -1 : 1;
-      var half = function () { return track.scrollWidth / 2; };
-      var pos = dir < 0 ? half() : 0, paused = false, timer = null, last = null, speed = 0.03;
-      row.scrollLeft = pos;
-      var hold = function () { paused = true; clearTimeout(timer); };
-      var release = function () { clearTimeout(timer); timer = setTimeout(function () { pos = row.scrollLeft; paused = false; }, 3000); };
-      row.addEventListener('touchstart', hold, { passive: true });
-      row.addEventListener('touchend', release, { passive: true });
-      row.addEventListener('scroll', function () { if (paused) pos = row.scrollLeft; }, { passive: true });
+      Array.prototype.forEach.call(track.querySelectorAll('.imk-rev__card[aria-hidden="true"]'), function (c) { c.remove(); });
+      row.scrollLeft = 0;
       if (reduce) return;
-      var step = function (ts) {
-        if (last != null && !paused) {
-          var h = half();
-          pos += dir * speed * Math.min(ts - last, 50);
-          if (pos >= h) pos -= h;
-          if (pos <= 0) pos += h;
-          row.scrollLeft = pos;
-        }
-        last = ts;
-        requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
+      var idleUntil = 0, seen = false;
+      var hold = function () { idleUntil = Date.now() + 6000; };
+      row.addEventListener('touchstart', hold, { passive: true });
+      row.addEventListener('pointerdown', hold, { passive: true });
+      row.addEventListener('wheel', hold, { passive: true });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }).observe(row);
+      else seen = true;
+      setInterval(function () {
+        if (!seen || document.hidden || Date.now() < idleUntil) return;
+        var card = track.querySelector('.imk-rev__card');
+        if (!card) return;
+        var stepW = card.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).columnGap) || 16);
+        var atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 8;
+        row.scrollTo({ left: atEnd ? 0 : row.scrollLeft + stepW, behavior: 'smooth' });
+      }, 4500 + i * 900);
     });
   }
 
@@ -1144,10 +1147,70 @@
       };
     });
     var slickBase = { slidesToShow: 1, slidesToScroll: 1, dots: true, arrows: false, infinite: false, adaptiveHeight: true, autoplay: true, autoplaySpeed: 3000, pauseOnHover: true, pauseOnFocus: true };
+    // Model and project cards on phones: a native swipe row (owner, 2027-01-01). Slick measured the cards before the page
+    // had its width (cards sat off-centre) and its 3 s autoplay with adaptiveHeight made the page jump on every slide.
+    // The row scrolls by itself with CSS scroll-snap: centred cards with a peek either side, dots, and a gentle move to
+    // the next card every 5 s that stops for 8 s after a touch. Other sliders (blog) keep slick.
+    var swipeRow = function (el) {
+      if (el.__imkSwipe) { el.__imkSwipe.refresh(); return; }
+      var dots = document.createElement('div');
+      dots.className = 'imk-swipe-dots';
+      el.parentNode.insertBefore(dots, el.nextSibling);
+      var idleUntil = 0, seen = false;
+      var cards = function () { return Array.prototype.filter.call(el.children, function (c) { return c.offsetWidth > 0; }); };
+      var index = function () {
+        var list = cards(), mid = el.scrollLeft + el.clientWidth / 2, best = 0, gap = Infinity;
+        list.forEach(function (c, i) { var d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid); if (d < gap) { gap = d; best = i; } });
+        return best;
+      };
+      var go = function (i) { var c = cards()[i]; if (c) el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.offsetWidth) / 2, behavior: 'smooth' }); };
+      var paint = function () { var i = index(); Array.prototype.forEach.call(dots.children, function (d, n) { d.classList.toggle('is-on', n === i); }); };
+      var refresh = function () {
+        var n = cards().length;
+        dots.innerHTML = '';
+        for (var i = 0; i < n; i++) {
+          var b = document.createElement('button');
+          b.type = 'button'; b.setAttribute('aria-label', 'Show card ' + (i + 1));
+          (function (k) { b.addEventListener('click', function () { idleUntil = Date.now() + 8000; go(k); }); })(i);
+          dots.appendChild(b);
+        }
+        dots.hidden = n < 2;
+        el.scrollLeft = 0;
+        paint();
+      };
+      var hold = function () { idleUntil = Date.now() + 8000; };
+      el.addEventListener('touchstart', hold, { passive: true });
+      el.addEventListener('pointerdown', hold, { passive: true });
+      var raf = 0;
+      el.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(function () { raf = 0; paint(); }); }, { passive: true });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }, { threshold: 0.5 }).observe(el);
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) setInterval(function () {
+        if (!seen || document.hidden || Date.now() < idleUntil || !el.classList.contains('imk-swipe')) return;
+        var n = cards().length, i = index();
+        if (n > 1) go(i + 1 >= n ? 0 : i + 1);
+      }, 5000);
+      el.__imkSwipe = { refresh: refresh };
+      refresh();
+    };
     var mobileSlick = function ($el, opts) {
       if (!$el.length) return;
-      if ($(window).width() <= MOBILE) { if (!$el.hasClass('slick-initialized') && $el.children().length) $el.slick($.extend({}, slickBase, opts || {})); }
-      else if ($el.hasClass('slick-initialized')) $el.slick('unslick');
+      var phone = $(window).width() <= MOBILE;
+      $el.each(function () {
+        var el = this, $one = $(el);
+        if ($one.is('.models-grid, .projects-wrapper')) {
+          if ($one.hasClass('slick-initialized')) $one.slick('unslick');
+          $one.toggleClass('imk-swipe', phone);
+          if (el.__imkSwipe || phone) {
+            var dots = el.nextElementSibling && el.nextElementSibling.classList.contains('imk-swipe-dots') ? el.nextElementSibling : null;
+            if (phone && $one.children().length) swipeRow(el);
+            if (dots) dots.style.display = phone ? '' : 'none';
+          }
+          return;
+        }
+        if (phone) { if (!$one.hasClass('slick-initialized') && $one.children().length) $one.slick($.extend({}, slickBase, opts || {})); }
+        else if ($one.hasClass('slick-initialized')) $one.slick('unslick');
+      });
     };
     var post = function (data) { return $.ajax({ url: window.modelsAjax.ajax_url, type: 'POST', dataType: 'html', data: data }); };
 
@@ -1465,6 +1528,7 @@
 
   /* ------------------------------------------------------------------ review wall loop */
   function initReviewLoops() {
+    if (window.innerWidth <= 767) return; // phones swipe the plain list (initRevMobile)
     $all('.imk-rev__track[data-loop]').forEach(function (track) {
       Array.prototype.slice.call(track.children).forEach(function (card) {
         var c = card.cloneNode(true);
@@ -1540,7 +1604,8 @@
     try { initCoverageMap(); } catch (e) { console.error(e); }
     try { initCityMap(); } catch (e) { console.error(e); }
     try { initOfficesMap(); } catch (e) { console.error(e); }
-    setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 800);
+    try { initRevMobile(); } catch (e) { console.error(e); }
+    setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 1500); // rows filled late
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }
     try { initTabs(); } catch (e) { console.error(e); }

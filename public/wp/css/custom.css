@@ -1453,6 +1453,12 @@ main:is([data-body-class~="page-id-3927"],[data-body-class~="page-id-4068"],[dat
   .imk-rev__row.is-js { overflow-x: auto !important; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .imk-rev__row.is-js::-webkit-scrollbar { display: none; }
   .imk-rev__row.is-js .imk-rev__track { animation: none !important; transform: none !important; margin-left: 0 !important; }
+  /* owner, 2027-01-01: one card at a time with a peek of the next, snapping as you swipe */
+  .imk-rev__wall { -webkit-mask-image: none; mask-image: none; gap: 14px; }
+  .imk-rev__row.is-js { scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scroll-padding-left: 20px; padding: 2px 0; }
+  .imk-rev__row.is-js .imk-rev__track { gap: 12px; padding: 0 20px; }
+  .imk-rev__row.is-js .imk-rev__card { flex: 0 0 calc(100vw - 72px); max-width: 340px; scroll-snap-align: start; scroll-snap-stop: always; }
+  .imk-rev__row.is-js .imk-rev__card[aria-hidden="true"] { display: none; }
 }
 /* service pages on phones: copy first, picture second and smaller */
 @media (max-width: 900px) {
@@ -2464,3 +2470,27 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 .project-location-mg { display: none !important; }
 /* owner, 2027-01-01: project cards show no location on any card list (the other card design uses .project-location-mg, above) */
 html body .project-item .project-location, html body .project-location, html body .project-location-mg { display: none !important; }
+
+/* phones (owner, 2027-01-01): model and project cards swipe natively (initModels' swipeRow in app.js), centred, with
+   a peek of the cards either side and dots; the scroll-in is quicker and lighter */
+@media (max-width: 880px) {
+  .models-grid.imk-swipe, .projects-wrapper.imk-swipe {
+    display: flex !important; flex-wrap: nowrap !important; gap: 12px !important; overflow-x: auto !important; overflow-y: hidden;
+    scroll-snap-type: x mandatory; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    padding: 4px 7vw 8px !important; width: 100vw !important; max-width: 100vw !important; margin: 0 0 0 calc(50% - 50vw) !important;
+    grid-template-columns: none !important; box-sizing: border-box;
+  }
+  .models-grid.imk-swipe::-webkit-scrollbar, .projects-wrapper.imk-swipe::-webkit-scrollbar { display: none; }
+  .models-grid.imk-swipe > *, .projects-wrapper.imk-swipe > * {
+    flex: 0 0 86vw !important; width: 86vw !important; max-width: 420px !important; margin: 0 !important;
+    scroll-snap-align: center; scroll-snap-stop: always;
+  }
+  .imk-swipe-dots { display: flex; justify-content: center; gap: 6px; margin: 14px 0 4px; }
+  .imk-swipe-dots[hidden] { display: none; }
+  .imk-swipe-dots button { width: 16px; height: 4px; padding: 0; border: 0; border-radius: 4px; background: #E6DFD3; transition: width .25s ease, background-color .25s ease; cursor: pointer; }
+  .imk-swipe-dots button.is-on { width: 32px; background: #D7B285; }
+}
+@media (max-width: 767px) {
+  .imk-motion .imk-rv, .imk-motion .imk-rv--card { transform: translateY(14px); transition-duration: .5s, .5s !important; }
+  .imk-motion .imk-rv--card img { scale: 1; }
+}
