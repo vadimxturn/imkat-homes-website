@@ -183,3 +183,9 @@ html body .model-card img.hover-image, html body .project-item img.hover-image {
   html body .style-tabs { max-width: calc(100% - 24px); gap: 0 !important; justify-content: space-between !important; }
   html body .style-tabs .style-tab { flex: 1 1 auto; padding: 8px 10px !important; font-size: 13px !important; text-align: center; white-space: nowrap; }
 }
+
+/* owner, 2027-01-01: no featured blog slider on phones (blog pages, all offices) */
+@media (max-width: 767px) {
+  html body [data-id="eb9ea7f"],
+  html body #content .e-con:has(> .elementor-widget > .elementor-shortcode > .featured-blog-slider) { display: none !important; }
+}
