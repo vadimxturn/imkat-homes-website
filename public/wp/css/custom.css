@@ -2494,3 +2494,37 @@ html body .project-item .project-location, html body .project-location, html bod
   .imk-motion .imk-rv, .imk-motion .imk-rv--card { transform: translateY(14px); transition-duration: .5s, .5s !important; }
   .imk-motion .imk-rv--card img { scale: 1; }
 }
+
+/* phones (owner, 2027-01-01): model cards in a 2-column grid like the projects */
+@media (max-width: 880px) {
+  .models-grid.imk-grid2 { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; padding: 0 !important; margin: 0 !important; width: auto !important; overflow: visible !important; }
+  .models-grid.imk-grid2 > .model-card { width: auto !important; max-width: none !important; margin: 0 !important; border-radius: 16px !important; }
+  .models-grid.imk-grid2 .model-image-wrapper, .models-grid.imk-grid2 .model-image-wrapper > a { height: auto !important; }
+  .models-grid.imk-grid2 .model-image-wrapper img:not(.hover-image) { width: 100% !important; height: auto !important; aspect-ratio: 4 / 5; object-fit: cover; }
+  .models-grid.imk-grid2 .model-image-wrapper .hover-image { display: none !important; }
+  .models-grid.imk-grid2 .model-details-wrapper { left: 0 !important; right: 0 !important; bottom: 0 !important; padding: 12px 12px 12px !important; border-radius: 0 !important; }
+  .models-grid.imk-grid2 .model-title { font-size: 16px !important; line-height: 1.2 !important; }
+  .models-grid.imk-grid2 .model-title-wrapper { margin: 0 0 4px !important; }
+  .models-grid.imk-grid2 .model-card-link { display: none !important; }
+  .models-grid.imk-grid2 .model-meta-wrapper p { font-size: 11px !important; line-height: 1.4 !important; }
+  .models-grid.imk-grid2 .model-meta-wrapper.mobile p:nth-child(3) { display: none !important; }
+  .models-grid.imk-grid2 .model-meta-wrapper.mobile p + p::before { margin: 0 5px !important; }
+  .models-grid.imk-grid2 + .imk-swipe-dots { display: none !important; }
+}
+
+/* phones (owner, 2027-01-01): "Types of ADUs We Build For You" cards swipe (app.js wraps them in .imk-types) */
+@media (max-width: 767px) {
+  .imk-types.imk-swipe {
+    display: flex !important; flex-wrap: nowrap; gap: 12px; overflow-x: auto; overflow-y: hidden;
+    scroll-snap-type: x mandatory; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    width: 100vw; max-width: 100vw; margin: 8px 0 0 calc(50% - 50vw); padding: 4px 20px 8px; box-sizing: border-box;
+  }
+  .imk-types.imk-swipe::-webkit-scrollbar { display: none; }
+  .imk-types.imk-swipe > * {
+    flex: 0 0 78vw !important; width: 78vw !important; max-width: 340px !important; margin: 0 !important;
+    scroll-snap-align: center; scroll-snap-stop: always;
+    background: #fff; border-radius: 18px; padding: 22px 20px !important; box-sizing: border-box;
+    box-shadow: 0 1px 2px rgba(15, 15, 15, .05);
+  }
+  .imk-types.imk-swipe .elementor-icon-box-wrapper { text-align: left !important; }
+}

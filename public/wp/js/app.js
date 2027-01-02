@@ -1175,6 +1175,7 @@
           dots.appendChild(b);
         }
         dots.hidden = n < 2;
+        if (el.nextSibling !== dots) el.parentNode.insertBefore(dots, el.nextSibling);
         el.scrollLeft = 0;
         paint();
       };
@@ -1193,12 +1194,30 @@
       el.__imkSwipe = { refresh: refresh };
       refresh();
     };
+    window.imkSwipeRow = swipeRow;
+    // "Types of ADUs We Build For You" on phones: the three cards swipe (owner, 2027-01-01)
+    if ($(window).width() <= 767) Array.prototype.forEach.call(document.querySelectorAll('[data-id="77583d7"]'), function (box) {
+      if (box.querySelector('.imk-types')) return;
+      var items = Array.prototype.filter.call(box.children, function (c) { return c.querySelector('.elementor-widget-icon-box'); });
+      if (items.length < 2) return;
+      var row = document.createElement('div');
+      row.className = 'imk-types imk-swipe';
+      items[0].parentNode.insertBefore(row, items[0]);
+      items.forEach(function (c) { row.appendChild(c); });
+      swipeRow(row);
+    });
     var mobileSlick = function ($el, opts) {
       if (!$el.length) return;
       var phone = $(window).width() <= MOBILE;
       $el.each(function () {
         var el = this, $one = $(el);
-        if ($one.is('.models-grid, .projects-wrapper')) {
+        // model cards on phones: a 2-column grid like the projects (owner, 2027-01-01)
+        if ($one.is('.models-grid')) {
+          if ($one.hasClass('slick-initialized')) $one.slick('unslick');
+          $one.removeClass('imk-swipe').toggleClass('imk-grid2', phone);
+          return;
+        }
+        if ($one.is('.projects-wrapper')) {
           if ($one.hasClass('slick-initialized')) $one.slick('unslick');
           $one.toggleClass('imk-swipe', phone);
           if (el.__imkSwipe || phone) {
@@ -1219,11 +1238,31 @@
       var $w = $(this), $grid = $w.find('.models-grid').first(), $tabs = $w.find('#models-tabs li');
       if (!$grid.length) return;
       var count = $w.attr('data-count') || '12';
+      // home pages (main and offices): "All" shows the owner's picks, in this order (owner, 2027-01-01)
+      var home = /^\/((sacramento|walnut-creek|bay-area|san-jose|stockton|reno|phoenix)\/)?$/.test(location.pathname);
+      var FEATURED = ['/models/model-a1/', '/models/model-a3/', '/models/model-b1/', '/models/model-b2/', '/models/model-c1/', '/models/y-1-model/'];
+      var featured = function () {
+        return fetch(wpBase() + '/cards.json').then(function (r) { return r.json(); }).then(function (d) {
+          var by = {};
+          (d.models || []).forEach(function (m) { by[m.href] = m.html; });
+          var html = FEATURED.map(function (h) { return by[h] || ''; }).join('');
+          if (!html) throw new Error('no cards');
+          return html;
+        });
+      };
+      var show = function (html) {
+        var office = (location.pathname.match(/^\/([a-z-]+)\/$/) || [])[1];
+        // office home pages link to their own copies of the model pages when they have them
+        if (office && window.IMKAT_PATHS) html = html.replace(/href="\/models\/([^"]+)"/g, function (all, slug) { var own = '/' + office + '/models/' + slug; return window.IMKAT_PATHS.indexOf(own) > -1 ? 'href="' + own + '"' : all; });
+        $grid.html(html); setTimeout(function () { mobileSlick($grid); }, 0);
+      };
       var load = function (bed) {
         if ($grid.hasClass('slick-initialized')) $grid.slick('unslick');
-        post({ action: 'load_models', bedroom: bed || '', count: count }).done(function (html) { $grid.html(html); setTimeout(function () { mobileSlick($grid); }, 0); });
+        var ajax = function () { post({ action: 'load_models', bedroom: bed || '', count: count }).done(show); };
+        if (home && !bed) featured().then(show, ajax); else ajax();
       };
-      if ($grid.children('.model-card').length) mobileSlick($grid); else load($tabs.filter('.active').data('bedroom') || '');
+      if (home) load($tabs.filter('.active').data('bedroom') || '');
+      else if ($grid.children('.model-card').length) mobileSlick($grid); else load($tabs.filter('.active').data('bedroom') || '');
       $tabs.on('click', function (e) { e.preventDefault(); $tabs.removeClass('active'); $(this).addClass('active'); load($(this).data('bedroom')); });
       $(window).on('resize orientationchange', function () { mobileSlick($grid); });
     });
