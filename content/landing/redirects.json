@@ -112,10 +112,6 @@
     "destination": "/solar-promo/"
   },
   {
-    "source": "/reno/thank-you/",
-    "destination": "/thank-you/"
-  },
-  {
     "source": "/reno/finance-thank-you/",
     "destination": "/finance-thank-you/"
   },

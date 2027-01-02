@@ -77,7 +77,8 @@ Google tag `GT-NFDFGSS6` (GA4 `G-BGH4L84NYQ`), Google Ads `AW-10801221166` with 
 (add `?tracking=on` to a preview address to test). Not carried over: the "turnx" pixel (its collector is a WordPress
 plugin at imkatconstruction.com/turnx/, gone once the site moves) and Trustindex (reviews are built into the new site).
 
-After a form is sent the page fires: dataLayer `imkat_lead` (with `form`, `office`, `lead_id`), GA4 `generate_lead`,
-Meta `Lead`, OpenAI `lead_created`. **The WordPress forms went to thank-you pages** (/thank-you/ and others); the new
-site has none, so any GTM or Google Ads conversion that counts thank-you page views must get a trigger on the custom
-event `imkat_lead` in GTM before launch.
+After a form is sent the page pushes the dataLayer event `imkat_lead` (with `form`, `office`, `lead_id`), fires the
+OpenAI `lead_created`, and then opens the thank-you page, as the WordPress forms did: `/event-thank-you/` for event
+sign-ups, `/finance-thank-you/` for the finance form, `/brochure-thank-you/` for the brochures, and otherwise the
+office's own page (`/phoenix/thank-you/`, `/reno/thank-you/` …) or `/thank-you/` on the main site. Tag Manager's
+thank-you triggers count the Google Ads and Meta conversions there, so the page itself fires no Meta or GA4 lead event.

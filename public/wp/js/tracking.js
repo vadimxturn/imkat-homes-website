@@ -10,7 +10,8 @@
  *    ad click or outside referrer (UTMs, gclid/gbraid/wbraid, fbclid, msclkid, ttclid, referrer, landing page).
  *    window.imkatTracking() returns it with the page, the previous page and the office site; app.js sends it with
  *    every form as the field "tracking" (read by app/api/lead/route.js).
- * 3. window.imkatLeadSent(form, office) fires the lead events after a form is sent (the new site has no thank-you pages).
+ * 3. window.imkatLeadSent(form, office) tells Tag Manager (dataLayer "imkat_lead") and the OpenAI pixel that a form was
+ *    sent; app.js then opens the thank-you page, where the ad conversions are counted as on WordPress.
  */
 (function () {
   var w = window, d = document, loc = w.location;
@@ -80,16 +81,18 @@
   };
 
   /* ------------------------------------------------------------------ lead events */
+  // As the WordPress site did: the form tells Tag Manager and the OpenAI pixel, then the visitor lands on a thank-you
+  // page, where Tag Manager's own thank-you triggers count the conversion (Google Ads, Meta). No Meta or GA4 event is
+  // fired here, so a lead is never counted twice.
+  var OAI_FLAG = 'oaiq_lead_fired';
+  var oaiLead = function () { try { if (w.oaiq) w.oaiq('measure', 'lead_created', { type: 'customer_action' }); } catch (e) {} };
   w.imkatLeadSent = function (form, officeId) {
     var o = officeId || office().id, id = 'lead-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8);
     (w.dataLayer = w.dataLayer || []).push({ event: 'imkat_lead', form: form, office: o, lead_id: id });
-    try { if (w.gtag) w.gtag('event', 'generate_lead', { form_name: form, office: o }); } catch (e) {}
-    try { if (w.fbq) w.fbq('track', 'Lead', { content_name: form, office: o }, { eventID: id }); } catch (e) {}
-    try { if (w.oaiq) w.oaiq('measure', 'lead_created', { type: 'customer_action' }); } catch (e) {}
-    try { if (w._tvq) w._tvq.push(['setCustomVariable', 5, 'session', { name: 'lead', value: form }]); } catch (e) {}
+    try { sessionStorage.setItem(OAI_FLAG, '1'); } catch (e) {}
+    oaiLead();
     return id;
   };
-
   if (!on) return;
 
   /* ------------------------------------------------------------------ tags */
@@ -134,4 +137,11 @@
 
   // Ahrefs web analytics
   add('https://analytics.ahrefs.com/analytics.js', { 'data-key': 'vX5QRccxIMFqBPEtSNZhfQ' });
+
+  // a thank-you page reached without the form's own event (the live rule, kept)
+  if (/\/(thank-you|event-thank-you|finance-thank-you|brochure-thank-you)\/?$/.test(loc.pathname)) {
+    var done = false;
+    try { done = sessionStorage.getItem(OAI_FLAG) === '1'; sessionStorage.removeItem(OAI_FLAG); } catch (e) {}
+    if (!done) oaiLead();
+  }
 })();

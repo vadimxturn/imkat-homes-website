@@ -2076,6 +2076,13 @@
         "title": "Frequently Asked Questions About ADUs",
         "text": "Everything you need to know about building, pricing, and designing your poolside retreat in Walnut Creek with IMKAT."
       }
+    },
+    "/walnut-creek/thank-you/": {
+      "mainPath": "/thank-you/",
+      "title": "Thank You | Walnut Creek ADU builder | Imkat Homes",
+      "description": "Thank you for reaching out to IMKAT Homes. Our team will be in touch shortly.",
+      "robots": "follow, noindex",
+      "text": {}
     }
   }
 }

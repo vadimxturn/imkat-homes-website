@@ -3505,6 +3505,13 @@
         "title": "Frequently Asked Questions About ADUs in the Bay Area",
         "text": "Everything you need to know about building, pricing, and designing your backyard ADU with IMKAT. Whether you are just starting or ready to build, these answers cover it all."
       }
+    },
+    "/bay-area/thank-you/": {
+      "mainPath": "/thank-you/",
+      "title": "Thank You - Bay Area ADU Builder | Imkat Homes",
+      "description": "Thank you for reaching out to IMKAT Homes. Our team will be in touch shortly.",
+      "robots": "follow, noindex",
+      "text": {}
     }
   }
 }

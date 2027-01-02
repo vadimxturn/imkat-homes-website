@@ -806,6 +806,13 @@
           "name": "Yuba City"
         }
       ]
+    },
+    "/sacramento/thank-you/": {
+      "mainPath": "/thank-you/",
+      "title": "Thank You | Sacramento ADU Builder | Imkat Homes",
+      "description": "Thank you for reaching out to IMKAT Homes. Our team will be in touch shortly.",
+      "robots": "follow, noindex",
+      "text": {}
     }
   }
 }

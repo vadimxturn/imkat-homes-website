@@ -857,6 +857,18 @@
     } else load();
   }
 
+  // Where a sent form leads (owner, 2027-01-01): events and the finance form to their own page, everything else to the
+  // office's thank-you page (/phoenix/thank-you/ …) or /thank-you/. The brochure forms go to /brochure-thank-you/
+  // (site-extra.js); the job application stays on its page.
+  var THANKS_OFFICES = /^\/(sacramento|walnut-creek|bay-area|san-jose|stockton|phoenix|reno)(\/|$)/;
+  function thanksPage(form, name) {
+    if (form.closest('#elementor-popup-modal-5650, #elementor-popup-modal-6880') || /brochure/i.test(name)) return '';
+    if (/reserve your spot|event/i.test(name) || form.querySelector('[name="form_fields[event_id]"]')) return '/event-thank-you/';
+    if (/financ/i.test(name)) return '/finance-thank-you/';
+    var office = location.pathname.match(THANKS_OFFICES);
+    return office ? '/' + office[1] + '/thank-you/' : '/thank-you/';
+  }
+
   function initForms() {
     // Clickable option cards that drive hidden radio buttons
     document.addEventListener('click', function (e) {
@@ -930,6 +942,9 @@
             if (!job) {
               if (window.imkatLeadSent) window.imkatLeadSent(data.form);
               else if (window.dataLayer) window.dataLayer.push({ event: 'imkat_lead', form: data.form });
+              // then the thank-you page, as on the WordPress site (ad conversions count its visit)
+              var next = thanksPage(form, data.form);
+              if (next) setTimeout(function () { location.href = next; }, 600);
             }
           })
           .catch(function (x) {
