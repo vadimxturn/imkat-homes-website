@@ -283,3 +283,4 @@ html body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not
 html body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b):active { background-color: #F6F1EA !important; }
 html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"] svg path { stroke: #fff !important; }
 html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b):active { background-color: rgba(255,255,255,.18) !important; }
+html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b) svg path:not(#imk-c) { stroke: #fff !important; }
