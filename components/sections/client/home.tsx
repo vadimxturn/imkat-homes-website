@@ -25,28 +25,7 @@ export function Intro({ s, c }: SectionProps<IntroData>) {
               </a>
             ))}
           </div>
-          <dl className="imk-intro__stats">
-            {s.stats.map((stat) => (
-              <div key={stat.label}>
-                {stat.star ? (
-                  <dt>
-                    {c.rating(stat.value, '★')}
-                    <span aria-hidden="true" className="imk-star">
-                      ★
-                    </span>
-                  </dt>
-                ) : (
-                  <dt>
-                    <span className="elementor-counter-number" data-duration="1500" data-from-value="0" data-to-value={stat.value}>
-                      {stat.value}
-                    </span>
-                    +
-                  </dt>
-                )}
-                <dd>{stat.label}</dd>
-              </div>
-            ))}
-          </dl>
+          {/* owner, 2027-01-01: the number boxes (10+, 250+, 4.9) are removed; s.stats stays in the data */}
         </div>
         <div className="imk-intro__media">
           <figure className="imk-intro__photo imk-intro__photo--main">

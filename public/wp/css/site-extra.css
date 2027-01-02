@@ -133,3 +133,8 @@ html body .imk-eb::before, html body .imk-eb *::before { display: none !importan
   [data-id="0839269"] p { font-size: 15px !important; line-height: 1.55 !important; }
   [data-id="99c6495"] { padding-left: 20px !important; padding-right: 20px !important; }
 }
+
+/* owner, 2027-01-01: no number boxes (10+ years, 250+ ADUs, 4.9 rating) anywhere: the captured Elementor counters
+   (Reno home and others) and the small boxes around them go; the home and city rows are removed in their components */
+html body #content .elementor-widget-counter,
+html body #content .e-con:has(> .elementor-widget-counter):not(:has(> :not(.elementor-widget-counter))) { display: none !important; }

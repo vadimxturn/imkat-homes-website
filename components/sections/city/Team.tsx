@@ -21,14 +21,7 @@ export default function Team({ section, ctx: { city, t, href } }: SectionProps<T
             {city.trusted.title}
           </h2>
           <p className="imk-svc__text">{city.trusted.text}</p>
-          <ul className="imk-city-team__stats">
-            {city.trusted.stats.map((stat) => (
-              <li key={stat.label}>
-                <strong>{stat.value}</strong>
-                <span>{stat.label}</span>
-              </li>
-            ))}
-          </ul>
+          {/* owner, 2027-01-01: the number boxes (250+, licence, 4.9) are removed; city.trusted.stats stays in the data */}
           <div className="imk-svc__ctas">
             <ButtonLink href={href(section.primary.href)}>{section.primary.label}</ButtonLink>
             <ButtonLink href={href(section.secondary.href)} variant="ghost">
