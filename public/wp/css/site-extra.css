@@ -230,3 +230,6 @@ html body .imk-b.imk-b .elementor-button-icon { display: none !important; }
   html body #content .model-style-slider .style-tabs { width: calc(100% - 24px) !important; max-width: none !important; padding: 4px !important; }
   html body #content .model-style-slider .style-tabs .style-tab { padding: 8px 4px !important; font-size: 12.5px !important; min-width: 0; }
 }
+@media (max-width: 767px) {
+  html body #content .model-style-slider .style-tabs { left: 50% !important; right: auto !important; transform: translateX(-50%) !important; width: calc(100% - 72px) !important; }
+}
