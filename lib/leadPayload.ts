@@ -56,6 +56,24 @@ export function channelOf(t: Record<string, string>, prefix: 'first_' | 'last_')
   return t[prefix + 'landing_page'] ? 'Direct' : '';
 }
 
+/** Which of the GHL workflows a form goes to (app/api/lead/route.js): events, the contact page, or the main form. */
+export function formKind(name: string, fields: LeadBody): 'event' | 'contact' | 'main' {
+  if (/reserve your spot|event/i.test(name) || fields.event_id !== undefined || fields.posttitle !== undefined) return 'event';
+  if (/contact/i.test(name)) return 'contact';
+  return 'main';
+}
+
+/** The form as Elementor's webhook sent it ("advanced data"), so the workflows copied from the live site map unchanged. */
+function elementorFields(fields: LeadBody, page: string) {
+  const out: Record<string, { id: string; type: string; title: string; value: string; raw_value: string; required: string }> = {};
+  for (const [k, v] of Object.entries(fields)) {
+    if (k === 'form' || k === 'page' || typeof v !== 'string') continue;
+    out[k] = { id: k, type: /mail/i.test(k) ? 'email' : /phone/i.test(k) ? 'tel' : 'text', title: k.replace(/_/g, ' '), value: v, raw_value: v, required: '0' };
+  }
+  if (!out.page_url && page) out.page_url = { id: 'page_url', type: 'hidden', title: 'page url', value: page, raw_value: page, required: '0' };
+  return out;
+}
+
 /** What the webhook receives. `lead` is the checked form (no trap field); `extra` the server's own details. */
 export function leadPayload(lead: LeadBody, extra: Record<string, string>) {
   const { tracking, ...fields } = lead;
@@ -78,9 +96,11 @@ export function leadPayload(lead: LeadBody, extra: Record<string, string>) {
   const firstChannel = channelOf(t, 'first_');
   const lastChannel = channelOf(t, 'last_') || firstChannel;
 
-  // name fields of the site: name (+ last), or first/last
-  const first = text(fields.first_name) || text(fields.name).split(/\s+/)[0] || '';
-  const last = text(fields.last_name) || text(fields.last) || text(fields.name).split(/\s+/).slice(1).join(' ');
+  // name fields of the site: name / nameggs / 1name (+ last / lastname), or first_name / last_name
+  const pick = (re: RegExp) => text(Object.entries(fields).find(([k, v]) => re.test(k) && text(v))?.[1]);
+  const full = pick(/^(name|nameggs|1name|2name|full_name|your_name)$/i);
+  const first = pick(/^(first_name|firstname|fname)$/i) || full.split(/\s+/)[0] || '';
+  const last = pick(/^(last_name|lastname|last|lname)$/i) || full.split(/\s+/).slice(1).join(' ');
   const email = Object.entries(fields).find(([k, v]) => /mail/i.test(k) && /@/.test(text(v)));
   const phone = Object.entries(fields).find(([k, v]) => /phone|^field_d2cf403$/i.test(k) && text(v).replace(/\D/g, '').length >= 7);
 
@@ -150,6 +170,11 @@ export function leadPayload(lead: LeadBody, extra: Record<string, string>) {
     callrail_session: t.callrail_session || '',
     // everything the form held, under its own names
     form_fields: fields,
+    // the same in Elementor's webhook format (the workflows copied from the WordPress ones read these)
+    fields: elementorFields(fields, page),
+    form: { id: form, name: form },
+    meta: { page_url: { title: 'Page URL', value: page }, user_agent: { title: 'User Agent', value: extra.user_agent || '' }, remote_ip: { title: 'Remote IP', value: extra.ip || '' } },
+    form_kind: formKind(form, fields),
     ...extra,
   };
 }

@@ -7,17 +7,31 @@ it with the form), `lib/leadPayload.ts` (builds what GHL gets), `app/api/lead/ro
 
 ## 1. Connect it (one time)
 
-1. In GoHighLevel: **Automation → Workflows → Create workflow → Start from scratch**. Name it "Website leads (new site)".
-2. Trigger: **Inbound Webhook**. Copy the webhook URL it shows.
-3. In Vercel: project **imkat-homes-website → Settings → Environment Variables → Add**: name `LEAD_WEBHOOK_URL`, value
-   the URL, environments Production and Preview. Redeploy (Deployments → ⋯ → Redeploy).
-   An office in its own GHL sub-account gets its own variable instead: `LEAD_WEBHOOK_URL_PHOENIX`, `LEAD_WEBHOOK_URL_RENO`,
-   `LEAD_WEBHOOK_URL_WALNUT_CREEK`, `LEAD_WEBHOOK_URL_BAY_AREA`, `LEAD_WEBHOOK_URL_SAN_JOSE`, `LEAD_WEBHOOK_URL_STOCKTON`,
-   `LEAD_WEBHOOK_URL_SACRAMENTO`. Offices without one use `LEAD_WEBHOOK_URL`.
-4. Send a test lead from any form on the site, then in the trigger click **Fetch sample requests** and pick it, so the
-   fields below can be mapped.
+**Done in GoHighLevel on 2027-01-01** (sub-account "Imkat Homes", Sacramento): folder **"New Website Webhooks (Next.js
+site)"** under Automation → Workflows, with three drafts copied from the live WordPress workflows, so they keep all
+their actions (create contact, opportunity, follow-ups):
 
-Until step 3 is done, forms on the new site show "An error occurred. Please call…" (no lead is lost silently).
+| Workflow (draft) | Copied from (live, untouched) | Vercel variable | Forms |
+|---|---|---|---|
+| New Site - Main Form Webhook | Website Webhook Main Form | `LEAD_WEBHOOK_URL` | the estimate popups ("New Form", "Organic", "ADU Landing Estimate") and every other form |
+| New Site - Contact Us Form Webhook | Contact Us Page webhook | `LEAD_WEBHOOK_URL_CONTACT` | "Contact Us Form", "RenoContact Us Form" |
+| New Site - Events Form Webhook | Global Events webhook | `LEAD_WEBHOOK_URL_EVENT` | "Reserve Your Spot", "Events form" |
+
+Each copy has its own new webhook URL (open it → click the Inbound Webhook trigger → copy icon beside the URL). Put the
+three URLs in Vercel (project **imkat-homes-website → Settings → Environment Variables**, Production and Preview) under
+the names above and redeploy. Then send one test from each form, open the workflow's trigger → **Fetch sample
+requests**, check that the actions still map (see below), and **Publish** each workflow. Leave the WordPress ones
+published until the domain moves to the new site.
+
+The new site sends the form in the same Elementor format as WordPress (`fields.<field id>.value`: `nameggs`,
+`lastname`, `emailggs`, `phoneggs`, `page_url`, `detached_radio` …), so the copied actions map unchanged; the
+flat keys in section 2 come in the same request.
+
+An office in its own GHL sub-account can get its own variable, which wins over the ones above: `LEAD_WEBHOOK_URL_PHOENIX`,
+`LEAD_WEBHOOK_URL_RENO`, `LEAD_WEBHOOK_URL_WALNUT_CREEK`, `LEAD_WEBHOOK_URL_BAY_AREA`, `LEAD_WEBHOOK_URL_SAN_JOSE`,
+`LEAD_WEBHOOK_URL_STOCKTON`, `LEAD_WEBHOOK_URL_SACRAMENTO`.
+
+Until the variables are set, forms on the new site show "An error occurred. Please call…" (no lead is lost silently).
 To see exactly what GHL would get without sending anything, post a form to `/api/lead/?dry=1`.
 
 ## 2. Custom contact fields to create

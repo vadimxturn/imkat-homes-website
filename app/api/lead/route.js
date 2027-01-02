@@ -29,8 +29,11 @@ export async function POST(req) {
   // ?dry=1 shows what GoHighLevel would receive, without sending it (for checking the setup)
   if (new URL(req.url).searchParams.get('dry') === '1') return Response.json({ ok: true, dry: true, lead });
 
-  // one webhook for all; an office in its own GHL sub-account can have LEAD_WEBHOOK_URL_PHOENIX, _RENO, _WALNUT_CREEK…
-  const url = process.env[`LEAD_WEBHOOK_URL_${lead.office.toUpperCase().replace(/-/g, '_')}`] || process.env.LEAD_WEBHOOK_URL;
+  // GoHighLevel folder "New Website Webhooks (Next.js site)": one workflow per form kind. LEAD_WEBHOOK_URL_EVENT (event
+  // sign-ups), LEAD_WEBHOOK_URL_CONTACT (contact page), LEAD_WEBHOOK_URL (main form and everything else). An office in its
+  // own GHL sub-account can have its own: LEAD_WEBHOOK_URL_PHOENIX, _RENO, _WALNUT_CREEK… (wins over the others)
+  const env = process.env;
+  const url = env[`LEAD_WEBHOOK_URL_${lead.office.toUpperCase().replace(/-/g, '_')}`] || env[`LEAD_WEBHOOK_URL_${lead.form_kind.toUpperCase()}`] || env.LEAD_WEBHOOK_URL;
   if (!url) {
     // Never tell a visitor "successful" when nobody will receive the lead.
     console.error('LEAD_WEBHOOK_URL not set; lead not delivered');
