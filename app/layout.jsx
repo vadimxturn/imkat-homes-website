@@ -24,6 +24,8 @@ export default function RootLayout({ children }) {
       <body className={BASE_BODY_CLASS} suppressHydrationWarning>
         <a className="skip-link screen-reader-text" href="#content">Skip to content</a>
         {children}
+        {/* tags and lead attribution, before app.js reads it (public/wp/js/tracking.js) */}
+        <Script src="/wp/js/tracking.js" strategy="afterInteractive" async={false} />
         <CalculatorRuntime />
         <script dangerouslySetInnerHTML={{ __html: `window.IMKAT_PATHS=${JSON.stringify(allPaths())};` }} />
         {/* async={false}: run in this order; slick fails without jQuery, and the model grids with it */}

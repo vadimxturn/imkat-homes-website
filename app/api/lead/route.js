@@ -1,7 +1,9 @@
 import { readLead } from '@/lib/leadBody';
 import { checkLead, checkRepeats } from '@/lib/leadChecks';
+import { leadPayload } from '@/lib/leadPayload';
 
-// Receives every form on the site and forwards it to GoHighLevel (or any webhook).
+// Receives every form on the site and forwards it to GoHighLevel (or any webhook), with the office site, UTMs and
+// referrer of the visitor (docs/gohighlevel-leads.md).
 // Set LEAD_WEBHOOK_URL in Vercel → Project → Settings → Environment Variables.
 export async function POST(req) {
   const { body, error, status } = await readLead(req);
@@ -16,15 +18,19 @@ export async function POST(req) {
     return Response.json({ ok: false, error: 'Lead not accepted' }, { status: refusal.status, headers });
   }
 
-  const lead = {
-    ...checked.lead,
+  // GoHighLevel-ready: contact, office (from the page address), tags, UTMs, referrer (lib/leadPayload.ts)
+  const lead = leadPayload(checked.lead, {
     source: 'imkat-nextjs',
     submitted_at: new Date().toISOString(),
     ip: req.headers.get('x-forwarded-for') || '',
     user_agent: req.headers.get('user-agent') || '',
-  };
+  });
 
-  const url = process.env.LEAD_WEBHOOK_URL;
+  // ?dry=1 shows what GoHighLevel would receive, without sending it (for checking the setup)
+  if (new URL(req.url).searchParams.get('dry') === '1') return Response.json({ ok: true, dry: true, lead });
+
+  // one webhook for all; an office in its own GHL sub-account can have LEAD_WEBHOOK_URL_PHOENIX, _RENO, _WALNUT_CREEK…
+  const url = process.env[`LEAD_WEBHOOK_URL_${lead.office.toUpperCase().replace(/-/g, '_')}`] || process.env.LEAD_WEBHOOK_URL;
   if (!url) {
     // Never tell a visitor "successful" when nobody will receive the lead.
     console.error('LEAD_WEBHOOK_URL not set; lead not delivered');

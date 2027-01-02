@@ -904,10 +904,14 @@
         var data = { form: job ? 'Job application' : form.getAttribute('name') || form.id || 'form', page: location.href };
         var body = job ? new FormData() : null;
         if (job) { body.append('form', data.form); body.append('page', data.page); }
+        // where the visitor came from, the office site and the page (public/wp/js/tracking.js), one JSON field
+        var tracking = '';
+        try { if (window.imkatTracking) tracking = JSON.stringify(window.imkatTracking()); } catch (err) {}
+        if (tracking) { if (job) body.append('tracking', tracking); else data.tracking = tracking; }
         new FormData(form).forEach(function (v, k) {
           var m = k.match(/^form_fields\[(.+?)\]/);
           var key = m ? m[1] : k;
-          if (/^(post_id|form_id|referer_title|queried_id|referrer)$/.test(key)) return;
+          if (/^(post_id|form_id|referer_title|queried_id|referrer|turnx_vid)$/.test(key)) return;
           if (job) body.append(v instanceof File ? 'resume' : key, v);
           else data[key] = data[key] ? data[key] + ', ' + v : v;
         });
@@ -923,7 +927,10 @@
             form.reset();
             if (stepper) stepper.reset();
             $all('.step_first.active', form).forEach(function (c) { c.classList.remove('active'); });
-            if (window.dataLayer && !job) window.dataLayer.push({ event: 'imkat_lead', form: data.form });
+            if (!job) {
+              if (window.imkatLeadSent) window.imkatLeadSent(data.form);
+              else if (window.dataLayer) window.dataLayer.push({ event: 'imkat_lead', form: data.form });
+            }
           })
           .catch(function (x) {
             if (job && x && (x.status === 413 || x.status === 415)) say(form, false, x.error || 'Please attach a PDF or Word file under 3 MB.');
