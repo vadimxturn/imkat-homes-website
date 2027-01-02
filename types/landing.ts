@@ -20,6 +20,8 @@ export interface CityLanding {
   /** The WordPress page: its stylesheet (post-<id>.css) is scoped to this id */
   postId: string;
   city: string;
+  /** Owner's own hero heading after the city name ("ADU Builder and Contractor"); left out, the template's "Your Trusted ADU Builder in <city>" */
+  h1After?: string;
   title: string;
   description: string;
   /** The picture of a shared link; left out, the map */

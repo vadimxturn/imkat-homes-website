@@ -34,7 +34,15 @@ export default function LandingHero({ section, ctx }: LandingSectionProps<Landin
           <Container id="297c7e37">
             <Widget id="9644786" type="heading" extra={['elementor-widget__width-initial', 'elementor-widget-mobile__width-inherit']}>
               <h1 className="elementor-heading-title elementor-size-default">
-                {t(section.title)} <span style={GOLD}>{ctx.entry.city}</span>
+                {ctx.entry.h1After ? (
+                  <>
+                    <span style={GOLD}>{ctx.entry.city}</span> {ctx.entry.h1After}
+                  </>
+                ) : (
+                  <>
+                    {t(section.title)} <span style={GOLD}>{ctx.entry.city}</span>
+                  </>
+                )}
               </h1>
             </Widget>
             <Widget id="24d17237" type="text-editor" extra={['ikl-text', 'elementor-hidden-mobile', 'elementor-widget__width-initial']}>

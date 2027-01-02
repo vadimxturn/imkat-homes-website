@@ -2463,4 +2463,4 @@ p strong, p b, .elementor-widget-text-editor p strong, .elementor-widget-text-ed
 /* owner, 2026-12-23: project cards show no location (every card list) */
 .project-location-mg { display: none !important; }
 /* owner, 2027-01-01: project cards show no location on any card list (the other card design uses .project-location-mg, above) */
-.project-location { display: none !important; }
+html body .project-item .project-location, html body .project-location, html body .project-location-mg { display: none !important; }
