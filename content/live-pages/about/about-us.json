@@ -48,7 +48,7 @@
     "tag": "h1",
     "html": "About <span class=\"imkat-homes\"> Imkat Homes </span>"
    },
-   "text": "<p>Founded in 2018 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento.  By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p>"
+   "text": "<p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento.  By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p>"
   },
   "mission": {
    "title": {
@@ -57,7 +57,7 @@
    },
    "title2": {
     "tag": "p",
-    "html": "Since 2018 · Sacramento"
+    "html": "Since 2016 · Sacramento"
    },
    "title3": {
     "tag": "h2",
@@ -83,7 +83,7 @@
     {
      "title": {
       "tag": "p",
-      "html": "Ivan and Vitaly Katrenyak founded IMKAT in Sacramento in 2018."
+      "html": "Ivan and Vitaly Katrenyak founded IMKAT in Sacramento in 2016."
      }
     }
    ],
@@ -316,7 +316,7 @@
     {
      "title": {
       "tag": "p",
-      "html": "2018"
+      "html": "2016"
      },
      "title2": {
       "tag": "p",
@@ -370,7 +370,7 @@
     "html": "250<span class=\"plus\" style=\"font-size:56px;letter-spacing:0;color:#D7B285\">+</span>"
    },
    "text": "<p>ADUs designed &amp; built</p>",
-   "text2": "<p>Building in Sacramento since 2018</p>",
+   "text2": "<p>Building in Sacramento since 2016</p>",
    "title2": {
     "tag": "div",
     "html": "WHY IMKAT"
@@ -589,7 +589,7 @@
    ]
   },
   "scrollStory": {
-   "html": "<section aria-labelledby=\"imk-story-title\" class=\"imk-story\" data-imk-story=\"\">\n<div class=\"imk-story__inner\">\n<div class=\"imk-story__intro\">\n<p class=\"imk-eyebrow\">The IMKAT Story</p>\n<h2 class=\"imk-story__heading\" id=\"imk-story-title\">Our Journey So Far</h2>\n<p class=\"imk-story__lead\">From a small Sacramento team to one of California’s leading ADU builders: every milestone reflects our dedication to quality, trust, and innovation.</p>\n<div class=\"imk-story__stats\"><div><strong>2018</strong><span>founded</span></div><div><strong>250+</strong><span>ADUs built</span></div><div><strong>5</strong><span>offices</span></div></div>\n</div>\n<div class=\"imk-story__track\"><span aria-hidden=\"true\" class=\"imk-story__line\"><span class=\"imk-story__fill\"></span></span>\n<ol class=\"imk-story__list\"><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2018</p><h3 class=\"imk-story__title\">Founded in Sacramento</h3><p class=\"imk-story__text\">Brothers Ivan and Vitaly Katrenyak start IMKAT as a water restoration and drywall repair company.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2019</p><h3 class=\"imk-story__title\">Into general contracting</h3><p class=\"imk-story__text\">We grow into home remodels, new construction and commercial projects.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2020</p><h3 class=\"imk-story__title\">Our first ADU</h3><p class=\"imk-story__text\">We design and build our first custom accessory dwelling unit in Sacramento.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2021</p><h3 class=\"imk-story__title\">All in on ADUs</h3><p class=\"imk-story__text\">We commit to one thing: becoming Sacramento’s leading ADU builder, known for high-quality, functional homes.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">Today</p><h3 class=\"imk-story__title\">250+ ADUs and five offices</h3><p class=\"imk-story__text\">Homeowners across Northern California and Reno build with us, from offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno.</p></li></ol>\n</div>\n</div>\n</section>"
+   "html": "<section aria-labelledby=\"imk-story-title\" class=\"imk-story\" data-imk-story=\"\">\n<div class=\"imk-story__inner\">\n<div class=\"imk-story__intro\">\n<p class=\"imk-eyebrow\">The IMKAT Story</p>\n<h2 class=\"imk-story__heading\" id=\"imk-story-title\">Our Journey So Far</h2>\n<p class=\"imk-story__lead\">From a small Sacramento team to one of California’s leading ADU builders: every milestone reflects our dedication to quality, trust, and innovation.</p>\n<div class=\"imk-story__stats\"><div><strong>2016</strong><span>founded</span></div><div><strong>250+</strong><span>ADUs built</span></div><div><strong>5</strong><span>offices</span></div></div>\n</div>\n<div class=\"imk-story__track\"><span aria-hidden=\"true\" class=\"imk-story__line\"><span class=\"imk-story__fill\"></span></span>\n<ol class=\"imk-story__list\"><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2016</p><h3 class=\"imk-story__title\">Founded in Sacramento</h3><p class=\"imk-story__text\">Brothers Ivan and Vitaly Katrenyak start IMKAT as a water restoration and drywall repair company.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2019</p><h3 class=\"imk-story__title\">Into general contracting</h3><p class=\"imk-story__text\">We grow into home remodels, new construction and commercial projects.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2020</p><h3 class=\"imk-story__title\">Our first ADU</h3><p class=\"imk-story__text\">We design and build our first custom accessory dwelling unit in Sacramento.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">2021</p><h3 class=\"imk-story__title\">All in on ADUs</h3><p class=\"imk-story__text\">We commit to one thing: becoming Sacramento’s leading ADU builder, known for high-quality, functional homes.</p></li><li class=\"imk-story__item\"><span aria-hidden=\"true\" class=\"imk-story__dot\"></span><p class=\"imk-story__year\">Today</p><h3 class=\"imk-story__title\">250+ ADUs and five offices</h3><p class=\"imk-story__text\">Homeowners across Northern California and Reno build with us, from offices in Sacramento, Pleasanton, Walnut Creek, San Jose and Reno.</p></li></ol>\n</div>\n</div>\n</section>"
   },
   "reviewsWall": {
    "text": "With hundreds of successful ADU projects completed, we’re proud to be one of the most trusted ADU builders across California. See what real homeowners have to say about working with our team."
@@ -823,7 +823,7 @@
    "items": [
     {
      "question": "When did Imkat homes start?",
-     "answerHtml": "<div class=\"elementor-element elementor-element-aca6a8f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"aca6a8f\" data-widget_type=\"text-editor.default\"> <p>Founded in 2018 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento.  By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p> </div>"
+     "answerHtml": "<div class=\"elementor-element elementor-element-aca6a8f elementor-widget elementor-widget-text-editor\" data-e-type=\"widget\" data-element_type=\"widget\" data-id=\"aca6a8f\" data-widget_type=\"text-editor.default\"> <p>Founded in 2016 by the Katrenyak brothers, IMKAT Homes began as a water restoration and drywall repair company. By 2019, we expanded into general contracting, specializing in home remodels, new construction, and commercial projects.</p><p>In 2020, we built our first custom Accessory Dwelling Unit (ADU) in Sacramento.  By the end of 2021, we committed to becoming Sacramento’s leading ADU builder, dedicated to designing and constructing high-quality, functional ADUs.</p> </div>"
     },
     {
      "question": "How many ADUs had Imkat Built so far?",
