@@ -219,3 +219,6 @@ html body .imk-b--tan.imk-b:hover { background-color: #C9A171 !important; border
   /* blog: heading clear of the header now that the featured slider is hidden */
   html body #content .e-con:has(> .elementor-widget > .elementor-shortcode > .featured-blog-slider) + .e-con { padding-top: 100px !important; }
 }
+/* button system: one height everywhere, whatever the section CSS says */
+html body #content .imk-b.imk-b, html body .elementor-popup-modal .imk-b.imk-b { height: 50px !important; min-height: 50px !important; max-height: none !important; padding-top: 0 !important; padding-bottom: 0 !important; white-space: nowrap; }
+@media (max-width: 767px) { html body #content .imk-b.imk-b, html body .elementor-popup-modal .imk-b.imk-b { height: 48px !important; min-height: 48px !important; max-width: 100%; } }
