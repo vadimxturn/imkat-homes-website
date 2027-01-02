@@ -299,3 +299,4 @@ html body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not
 @media (max-width: 767px) {
   html body #content [data-id="e181cd1"] { margin-left: 0 !important; margin-right: 0 !important; padding-left: 0 !important; padding-right: 0 !important; width: 100% !important; max-width: 100% !important; }
 }
+@media (max-width: 767px) { html body #content [data-id="e181cd1"] { align-self: stretch !important; width: auto !important; } html body #content [data-id="77583d7"] { padding-right: 20px !important; } }
