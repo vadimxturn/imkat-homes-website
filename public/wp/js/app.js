@@ -498,6 +498,49 @@
   }
 
 
+
+  /* ------------------------------------------------------------------ layout guards (owner, 2027-01-01)
+   * 1. The header floats over the page (made for the home page's full-screen photo). Where a page's first section is
+   *    not such a photo, its content started under the header: it gets the room it needs.
+   * 2. On phones a heading or paragraph that runs to the screen edge gets 20px on each side.
+   * 3. Every tan pill label (eyebrow) gets one style, .imk-eb in site-extra.css. */
+  function initLayoutGuards() {
+    var main = document.getElementById('content');
+    if (!main) return;
+    var header = null;
+    Array.prototype.some.call(document.querySelectorAll('.wp-header *'), function (e) {
+      var c = getComputedStyle(e);
+      if ((c.position === 'absolute' || c.position === 'fixed') && e.getBoundingClientRect().height > 40) { header = e; return true; }
+      return false;
+    });
+    var first = main.querySelector('.e-con.e-parent, section.elementor-section, .imk-hero, section');
+    if (header && first && location.pathname !== '/' && !/^\/(sacramento|walnut-creek|bay-area|san-jose|stockton|reno|phoenix)\/$/.test(location.pathname)) {
+      var fc = getComputedStyle(first);
+      var photo = fc.backgroundImage !== 'none' || parseFloat(fc.marginTop) < 0 || first.querySelector('.elementor-background-video-container, #hero-slideshow');
+      if (!photo) {
+        var content = Array.prototype.find.call(first.querySelectorAll('*'), function (e) { var r = e.getBoundingClientRect(); return r.height > 20 && r.width > 100; });
+        var need = header.getBoundingClientRect().bottom + 14 - (content ? content.getBoundingClientRect().top : first.getBoundingClientRect().top);
+        if (need > 0) first.style.paddingTop = (parseFloat(fc.paddingTop) + need) + 'px';
+      }
+    }
+    if (window.innerWidth <= 767) {
+      Array.prototype.forEach.call(main.querySelectorAll('.elementor-widget-heading, .elementor-widget-text-editor'), function (w) {
+        if (w.closest('.imk-swipe, .slick-slider, .imk-rev')) return;
+        var r = w.getBoundingClientRect();
+        if (r.width && (r.left < 6 || r.right > window.innerWidth - 6)) { w.style.paddingLeft = '20px'; w.style.paddingRight = '20px'; }
+      });
+    }
+    var tan = function (bg) { var m = bg.match(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?/); return m && (m[4] === undefined || +m[4] > .5) && +m[1] > 185 && +m[2] > 150 && +m[2] < 200 && +m[3] > 100 && +m[3] < 160 && +m[1] - +m[3] > 50; };
+    Array.prototype.forEach.call(document.querySelectorAll('#content *, .elementor-popup-modal *'), function (e) {
+      if (e.children.length > 3 || e.closest('.imk-eb, a.elementor-button, .elementor-button, button, .imk-swipe-dots, .imk-calc, form, .imk-mega, [class*="tabs"], .imk-menu')) return;
+      var t = e.textContent.replace(/\s+/g, ' ').trim();
+      if (t.length < 3 || t.length > 70) return;
+      var c = getComputedStyle(e);
+      if (parseFloat(c.fontSize) > 16 && !e.children.length) return;
+      if (tan(c.backgroundColor) && (c.textTransform === 'uppercase' || t === t.toUpperCase() || /eyebrow/.test(e.className))) e.classList.add('imk-eb');
+    });
+  }
+
   /* ------------------------------------------------------------------ Areas We Serve: city search + show all */
   function initAreas() {
     Array.prototype.forEach.call(document.querySelectorAll('.imk-areas'), function (sec) {
@@ -1644,6 +1687,8 @@
     try { initCityMap(); } catch (e) { console.error(e); }
     try { initOfficesMap(); } catch (e) { console.error(e); }
     try { initRevMobile(); } catch (e) { console.error(e); }
+    try { initLayoutGuards(); } catch (e) { console.error(e); }
+    setTimeout(function () { try { initLayoutGuards(); } catch (e) { console.error(e); } }, 1800); // popups and late sections
     setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 1500); // rows filled late
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);
     try { initHomeMotion(); } catch (e) { console.error(e); }

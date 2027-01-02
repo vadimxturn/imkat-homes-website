@@ -63,7 +63,12 @@ export function readPhoneMenu(raw: string, where: string): PhoneMenu {
 const MODEL_LINKS = (cards as { models: { href: string; html: string }[] }).models
   .map((m) => ({ label: plain(m.html.match(/<h3 class="model-title">([\s\S]*?)<\/h3>/)?.[1] ?? ''), href: m.href }))
   .filter((l) => l.label);
-function withModelLinks(menu: PhoneMenu): PhoneMenu {
+/** The phone menu popup html with every model under "ADU Models" (applied in lib/content.js after the menu edits) */
+export function withModelLinks(html: string): string {
+  if (!html.includes('class="imk-menu"')) return html;
+  return phoneMenuHtml(addModels(readPhoneMenu(html, 'phone menu (models)')));
+}
+function addModels(menu: PhoneMenu): PhoneMenu {
   return {
     ...menu,
     nav: menu.nav.map((item) =>
@@ -79,7 +84,7 @@ export function drawnPopups<S extends { popups: Record<string, string> }>(shell:
   const popups = Object.fromEntries(
     Object.entries(shell.popups).map(([key, html]) =>
       html.includes('class="imk-menu"')
-        ? [key, phoneMenuHtml(withModelLinks(readPhoneMenu(html, `${where} popup ${key}`)))]
+        ? [key, phoneMenuHtml(readPhoneMenu(html, `${where} popup ${key}`))]
         : [key, popupHtml(readPopup(html, `${where} popup ${key}`))],
     ),
   );

@@ -91,3 +91,45 @@ body main .imk-reno-more a:hover { background: #D7B285; }
 
 /* Home page slideshow: the hidden slides wait until the first photo and the rest of the page are there (class set in WpPage.jsx) */
 html:not(.imk-loaded) #hero-slideshow .slide:not(.active) { background-image: none !important; }
+
+/* ===================== Owner, 2027-01-01: one type scale and one eyebrow across the site =====================
+   Every page headline (h1), section headline (h2) and heading-widget subheading (h3) in the page content uses the
+   same size, weight and spacing, whatever page design it came from. Card titles, menus and popups keep their own. */
+html body #content h1:not(.model-title):not(.project-title) {
+  font-family: Montserrat, sans-serif !important; font-size: clamp(34px, 4.2vw, 56px) !important; font-weight: 500 !important;
+  line-height: 1.12 !important; letter-spacing: -0.02em !important; text-wrap: balance;
+}
+html body #content h2:not(.model-title):not(.project-title):not(.imk-menu__link) {
+  font-family: Montserrat, sans-serif !important; font-size: clamp(28px, 3vw, 44px) !important; font-weight: 500 !important;
+  line-height: 1.15 !important; letter-spacing: -0.02em !important; text-wrap: balance;
+}
+html body #content .elementor-widget-heading h3.elementor-heading-title {
+  font-family: Montserrat, sans-serif !important; font-size: clamp(19px, 1.6vw, 24px) !important; font-weight: 600 !important;
+  line-height: 1.3 !important; letter-spacing: -0.01em !important;
+}
+html body #content h1 :is(span, b, strong, em):not(.imk-w), html body #content h2 :is(span, b, strong, em) { font-size: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+@media (max-width: 767px) {
+  html body #content h1:not(.model-title):not(.project-title) { font-size: 32px !important; }
+  html body #content h2:not(.model-title):not(.project-title):not(.imk-menu__link) { font-size: 26px !important; line-height: 1.2 !important; }
+  html body #content .elementor-widget-heading h3.elementor-heading-title { font-size: 19px !important; }
+}
+/* eyebrows: app.js (initEyebrows) gives every tan pill label the class imk-eb */
+html body .imk-eb {
+  display: inline-flex !important; align-items: center; justify-content: center; width: auto !important; max-width: 100%; box-sizing: border-box;
+  margin-bottom: 16px !important; padding: 5px 14px !important; border: 0 !important; border-radius: 60px !important;
+  background: #D7B285 !important; color: #5A4B38 !important; box-shadow: none !important;
+  font-family: Montserrat, sans-serif !important; font-size: 12px !important; font-weight: 600 !important; line-height: 1.5 !important;
+  letter-spacing: .06em !important; text-transform: uppercase !important; text-align: center !important; white-space: normal !important;
+}
+html body .imk-eb * { font: inherit !important; color: inherit !important; letter-spacing: inherit !important; text-transform: inherit !important; background: none !important; padding: 0 !important; margin: 0 !important; border: 0 !important; line-height: inherit !important; }
+html body .imk-eb::before, html body .imk-eb *::before { display: none !important; }
+@media (max-width: 767px) { html body .imk-eb { font-size: 11px !important; padding: 5px 12px !important; } }
+/* projects page hero on phones: simpler (owner, 2027-01-01) */
+@media (max-width: 767px) {
+  [data-id="4cc5ea5"] { flex-direction: row !important; flex-wrap: nowrap !important; gap: 8px !important; justify-content: center !important; }
+  [data-id="4cc5ea5"] > .elementor-widget-button { width: auto !important; flex: 1 1 0 !important; margin: 0 !important; }
+  [data-id="4cc5ea5"] .elementor-button { width: 100% !important; padding: 13px 10px !important; font-size: 14px !important; white-space: nowrap; }
+  [data-id="4cc5ea5"] .elementor-button-icon { display: none !important; }
+  [data-id="0839269"] p { font-size: 15px !important; line-height: 1.55 !important; }
+  [data-id="99c6495"] { padding-left: 20px !important; padding-right: 20px !important; }
+}
