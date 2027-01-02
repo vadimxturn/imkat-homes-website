@@ -419,6 +419,7 @@ Page design, main-site city pages, `public/wp/css/custom.css`, `public/wp/js/app
 | **One button system** (owner, 2027-01-01) | `initButtons()` in app.js tags CTA buttons `imk-b--dark/outline/light/outline-light/tan` from their colour and background; site-extra.css styles them (pill, 50px, 15/600, no shadows or odd borders) | `public/wp/js/app.js`, `public/wp/css/site-extra.css` | Live 2027-01-01 |
 | **Founded 2018** (owner, 2027-01-01) | Every "founded / since 2016" is now 2018 (About timeline, about pages, office JSON maps, landing pages). "30+ years of combined experience" left as is | about/landing html + json, `content/franchises/*.json` | Live 2027-01-01 |
 | **Phone menu smoother** (owner, 2027-01-01) | No circle on the menu button; X in the same spot; slide/fade in and out, links stagger, swipe right to close, scroll lock | `public/wp/js/app.js` (openPopup/closePopup), `public/wp/css/site-extra.css` | Live 2027-01-01 |
+| **Phone menu models** (owner, 2027-01-01) | Owner wanted one link, not all 15 models: "All ADU Models" (to that site's /adu-models/) on top of the ADU Models group; the 15 model links are gone | `lib/data/popups.ts`, `lib/content.js` (comment) | Live 2027-01-01 |
 Note: `tools/extract_cities.py` must read the ORIGINAL captured city pages (it refuses redesigned ones). `tools/build_cities.py` runs last in `tools/build_all.sh`.
 
 ## Pending work, all sessions

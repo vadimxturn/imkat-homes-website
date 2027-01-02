@@ -7,7 +7,6 @@ import { phoneMenuHtml } from '@/lib/render/phoneMenu';
 import { popupHtml } from '@/lib/render/elementor';
 import { readPopup } from '@/lib/data/elementor';
 import type { PhoneMenu } from '@/types/header';
-import cards from '@/public/wp/cards.json';
 
 const SVG = /<svg\b[\s\S]*?<\/svg>/;
 
@@ -59,11 +58,8 @@ export function readPhoneMenu(raw: string, where: string): PhoneMenu {
   return menu;
 }
 
-// Every ADU model under "ADU Models" in the phone menu (owner, 2027-01-01), in the order of public/wp/cards.json
-const MODEL_LINKS = (cards as { models: { href: string; html: string }[] }).models
-  .map((m) => ({ label: plain(m.html.match(/<h3 class="model-title">([\s\S]*?)<\/h3>/)?.[1] ?? ''), href: m.href }))
-  .filter((l) => l.label);
-/** The phone menu popup html with every model under "ADU Models" (applied in lib/content.js after the menu edits) */
+// Phone menu "ADU Models" group: one "All ADU Models" link on top, pointing at the models page of the same site (owner, 2027-01-01)
+/** The phone menu popup html with an "All ADU Models" link (applied in lib/content.js after the menu edits) */
 export function withModelLinks(html: string): string {
   if (!html.includes('class="imk-menu"')) return html;
   return phoneMenuHtml(addModels(readPhoneMenu(html, 'phone menu (models)')));
@@ -71,11 +67,15 @@ export function withModelLinks(html: string): string {
 function addModels(menu: PhoneMenu): PhoneMenu {
   return {
     ...menu,
-    nav: menu.nav.map((item) =>
-      'links' in item && /models/i.test(item.label) && item.links.some((l) => /bedroom/i.test(l.label))
-        ? { ...item, links: [...item.links, ...MODEL_LINKS.filter((m) => !item.links.some((l) => l.href === m.href))] }
-        : item,
-    ),
+    nav: menu.nav.map((item) => {
+      if (!('links' in item) || !/models/i.test(item.label)) return item;
+      const bed = item.links.find((l) => /bedroom/i.test(l.label));
+      if (!bed) return item;
+      const prefix = bed.href.replace(/[^/]*-bedroom[^/]*\/?$/, '');
+      const href = `${prefix}adu-models/`;
+      if (item.links.some((l) => l.href === href)) return item;
+      return { ...item, links: [{ label: 'All ADU Models', href }, ...item.links] };
+    }),
   };
 }
 
