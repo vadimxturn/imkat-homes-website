@@ -285,3 +285,17 @@ html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"] s
 html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b):active { background-color: rgba(255,255,255,.18) !important; }
 html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b) svg path:not(#imk-c) { stroke: #fff !important; }
 html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b) { background-color: rgba(15,15,15,.32) !important; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+
+/* owner, 2027-01-01: cards never go black on hover or tap (the old rule hid the main photo for a hover photo we removed) */
+html body .model-card:hover img:not(.hover-image), html body .project-item:hover img:not(.hover-image),
+html body .project-item-mg:hover img:not(.hover-image) { opacity: 1 !important; }
+
+/* menu button on photo headers: solid white rounded square, dark icon, easy to see */
+html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b) { background-color: #fff !important; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 2px 10px rgba(15,15,15,.18) !important; }
+html.imk-hdr-light body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b) svg path:not(#imk-c) { stroke: #0F0F0F !important; }
+html body .wp-header a.elementor-button[href*="eyJpZCI6IjEyOCI"]:not(#imk-a):not(#imk-b) svg path:not(#imk-c) { stroke-width: 2px !important; }
+
+/* home "Types of ADUs": heading lines up with the cards and the rest of the page on phones */
+@media (max-width: 767px) {
+  html body #content [data-id="e181cd1"] { margin-left: 0 !important; margin-right: 0 !important; padding-left: 0 !important; padding-right: 0 !important; width: 100% !important; max-width: 100% !important; }
+}
