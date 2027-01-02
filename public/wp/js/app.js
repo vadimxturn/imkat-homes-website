@@ -505,6 +505,32 @@
    * 2. On phones a heading or paragraph that runs to the screen edge gets 20px on each side.
    * 3. Every tan pill label (eyebrow) gets one style, .imk-eb in site-extra.css. */
 
+
+  // owner 2027-01-01: short, consistent button labels (no arrows, one wording per action); one line on phones.
+  var BTN_SHORT = [
+    [/^book (your |a )?free (design )?consultation$/i, 'Book a Free Consultation'],
+    [/^start your home addition project$/i, 'Start Your Project'],
+    [/^check financing eligibility$/i, 'Check Financing'],
+    [/^download the brochure$/i, 'Get the Brochure'],
+    [/^view completed projects$/i, 'View Our Projects']
+  ];
+  var BTN_PHONE = [[/^book a free consultation$/i, 'Book a Consultation'], [/^talk to an adu expert$/i, 'Talk to an Expert'], [/^view latest projects$/i, 'View Projects']];
+  function shortLabel(el) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n, node = null, arrows = [];
+    while ((n = w.nextNode())) if (/^\s*[→›»]\s*$/.test(n.nodeValue)) arrows.push(n);
+    arrows.forEach(function (a) { a.nodeValue = ''; });
+    w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    while ((n = w.nextNode())) if (n.nodeValue.trim()) { if (node) return; node = n; }
+    if (!node) return;
+    var t = node.nodeValue.replace(/\s*[→›»]\s*$/, '').replace(/\s+/g, ' ').trim();
+    BTN_SHORT.forEach(function (p) { if (p[0].test(t)) t = p[1]; });
+    node.nodeValue = t;
+    if (window.innerWidth <= 767 && el.scrollWidth > el.clientWidth + 1) {
+      BTN_PHONE.forEach(function (p) { if (p[0].test(t)) node.nodeValue = p[1]; });
+      if (el.scrollWidth > el.clientWidth + 1) el.style.setProperty('font-size', '14px', 'important');
+    }
+  }
+
   // owner 2027-01-01: one button system. Every CTA button gets one of four types from its own colour and what it sits on.
   function initButtons() {
     var SEL = '#content .elementor-button, #content .imk-btn, #content [class*="__btn"], #content .load-more-mg-btn, #content .imk-calc__cta, #content .imk-contact__submit, .elementor-popup-modal .elementor-button, .elementor-popup-modal [type=submit]';
@@ -530,6 +556,7 @@
       else if (lum(bg) < 90) t = on === 'dark' ? 'light' : 'dark';
       else t = on === 'dark' ? 'light' : 'outline';
       el.dataset.imkB = t;
+      shortLabel(el);
       el.classList.add('imk-b', 'imk-b--' + t);
     });
   }

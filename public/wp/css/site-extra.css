@@ -222,3 +222,4 @@ html body .imk-b--tan.imk-b:hover { background-color: #C9A171 !important; border
 /* button system: one height everywhere, whatever the section CSS says */
 html body #content .imk-b.imk-b, html body .elementor-popup-modal .imk-b.imk-b { height: 50px !important; min-height: 50px !important; max-height: none !important; padding-top: 0 !important; padding-bottom: 0 !important; white-space: nowrap; }
 @media (max-width: 767px) { html body #content .imk-b.imk-b, html body .elementor-popup-modal .imk-b.imk-b { height: 48px !important; min-height: 48px !important; max-width: 100%; } }
+html body .imk-b.imk-b .elementor-button-icon { display: none !important; }
