@@ -223,3 +223,10 @@ html body .imk-b--tan.imk-b:hover { background-color: #C9A171 !important; border
 html body #content .imk-b.imk-b, html body .elementor-popup-modal .imk-b.imk-b { height: 50px !important; min-height: 50px !important; max-height: none !important; padding-top: 0 !important; padding-bottom: 0 !important; white-space: nowrap; }
 @media (max-width: 767px) { html body #content .imk-b.imk-b, html body .elementor-popup-modal .imk-b.imk-b { height: 48px !important; min-height: 48px !important; max-width: 100%; } }
 html body .imk-b.imk-b .elementor-button-icon { display: none !important; }
+/* model pages on phones, round 2: floor plan card grows with its picture; style tabs all fit */
+@media (max-width: 767px) {
+  html body #content .elementor-element[data-id="9bf748b"] { height: auto !important; min-height: 0 !important; }
+  html body #content .elementor-element[data-id="9bf748b"] img { display: block !important; width: auto !important; max-width: 100% !important; height: auto !important; max-height: 300px !important; margin: 0 auto !important; object-fit: contain !important; }
+  html body #content .model-style-slider .style-tabs { width: calc(100% - 24px) !important; max-width: none !important; padding: 4px !important; }
+  html body #content .model-style-slider .style-tabs .style-tab { padding: 8px 4px !important; font-size: 12.5px !important; min-width: 0; }
+}
