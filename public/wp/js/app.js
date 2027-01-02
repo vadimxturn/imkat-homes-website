@@ -34,7 +34,9 @@
   function openPopup(id) {
     var el = popupEl(id);
     if (!el) return false;
-    if (openPopupEl && openPopupEl !== el) closePopup();
+    if (openPopupEl && openPopupEl !== el) closePopup(true);
+    if (el._imkClose) { clearTimeout(el._imkClose); el._imkClose = null; }
+    el.classList.remove('is-closing');
     el.style.display = '';
     el.classList.add('is-open');
     var content = el.querySelector('.dialog-widget-content');
@@ -43,12 +45,22 @@
     openPopupEl = el;
     return true;
   }
-  function closePopup() {
+  // owner 2027-01-01: popups (the phone menu most of all) slide or fade out instead of vanishing
+  function closePopup(now) {
     if (!openPopupEl) return;
-    openPopupEl.style.display = 'none';
-    openPopupEl.classList.remove('is-open');
-    document.documentElement.classList.remove('imkat-popup-open');
+    var el = openPopupEl;
     openPopupEl = null;
+    document.documentElement.classList.remove('imkat-popup-open');
+    var done = function () {
+      el._imkClose = null;
+      el.style.display = 'none';
+      el.classList.remove('is-open', 'is-closing');
+      Array.prototype.forEach.call(el.querySelectorAll('.imk-menu__group[open]'), function (d) { d.open = false; });
+      var nav = el.querySelector('.imk-menu__nav'); if (nav) nav.scrollTop = 0;
+    };
+    if (now === true || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return done();
+    el.classList.add('is-closing');
+    el._imkClose = setTimeout(done, 320);
   }
   function parseAction(href) {
     try {
@@ -81,6 +93,15 @@
       if (openPopupEl && e.target === openPopupEl) closePopup();
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePopup(); });
+    // phone menu: swipe right to close
+    var sx = 0, sy = 0;
+    document.addEventListener('touchstart', function (e) { if (!e.target.closest || !e.target.closest('.imk-menu')) return; sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+    document.addEventListener('touchend', function (e) {
+      if (!sx || !openPopupEl || !e.target.closest || !e.target.closest('.imk-menu')) { sx = 0; return; }
+      var dx = e.changedTouches[0].clientX - sx, dy = Math.abs(e.changedTouches[0].clientY - sy);
+      sx = 0;
+      if (dx > 80 && dy < 60) closePopup();
+    }, { passive: true });
     // Close the mobile menu popup when a link inside it navigates
     $all('.elementor-location-popup a[href^="/"], .elementor-location-popup a[href^="http"]').forEach(function (a) {
       a.addEventListener('click', function () { setTimeout(closePopup, 50); });

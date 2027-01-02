@@ -233,3 +233,48 @@ html body .imk-b.imk-b .elementor-button-icon { display: none !important; }
 @media (max-width: 767px) {
   html body #content .model-style-slider .style-tabs { left: 50% !important; right: auto !important; transform: translateX(-50%) !important; width: calc(100% - 72px) !important; }
 }
+
+/* owner, 2027-01-01: phone menu, smoother.
+   Header button: plain two-line icon, no circle. Menu close: the same spot and size, an X that turns in.
+   Opens: backdrop fades, panel slides in from the right, the links follow a beat later. Closes: the reverse (app.js closePopup). */
+html body .wp-header [data-id="95b08be"] .elementor-button,
+html body .imk-menu .imk-menu__close {
+  width: 46px !important; height: 46px !important; padding: 0 !important; border: 0 !important; border-radius: 12px !important;
+  background: transparent !important; box-shadow: none !important; display: grid !important; place-items: center !important;
+  -webkit-tap-highlight-color: transparent; transition: background-color .2s ease !important;
+}
+html body .wp-header [data-id="95b08be"] .elementor-button:active, html body .imk-menu .imk-menu__close:active { background: #F6F1EA !important; }
+html body .wp-header [data-id="95b08be"] .elementor-button svg { width: 26px !important; height: 26px !important; }
+html body .imk-menu .imk-menu__close svg { width: 24px !important; height: 24px !important; }
+html.imkat-popup-open, html.imkat-popup-open body { overflow: hidden !important; overscroll-behavior: none; }
+
+@keyframes imk-menu-in2 { from { transform: translate3d(100%,0,0); } to { transform: none; } }
+@keyframes imk-menu-out2 { from { transform: none; } to { transform: translate3d(100%,0,0); } }
+@keyframes imk-fade-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes imk-rise { from { opacity: 0; transform: translate3d(14px,0,0); } to { opacity: 1; transform: none; } }
+@keyframes imk-x-in { from { opacity: 0; transform: rotate(-90deg) scale(.6); } to { opacity: 1; transform: none; } }
+html body #elementor-popup-modal-128 { animation: imk-fade-in .3s ease both !important; background: rgba(15,15,15,.35) !important; }
+html body #elementor-popup-modal-128 .dialog-widget-content { animation: imk-menu-in2 .45s cubic-bezier(.32,.72,0,1) both !important; will-change: transform; }
+html body #elementor-popup-modal-128 .imk-menu__close svg { animation: imk-x-in .4s .12s cubic-bezier(.32,.72,0,1) both; }
+html body #elementor-popup-modal-128 .imk-menu__nav > *,
+html body #elementor-popup-modal-128 .imk-menu__foot { animation: imk-rise .45s cubic-bezier(.32,.72,0,1) both; }
+html body #elementor-popup-modal-128 .imk-menu__nav > :nth-child(1) { animation-delay: .08s; }
+html body #elementor-popup-modal-128 .imk-menu__nav > :nth-child(2) { animation-delay: .11s; }
+html body #elementor-popup-modal-128 .imk-menu__nav > :nth-child(3) { animation-delay: .14s; }
+html body #elementor-popup-modal-128 .imk-menu__nav > :nth-child(4) { animation-delay: .17s; }
+html body #elementor-popup-modal-128 .imk-menu__nav > :nth-child(5) { animation-delay: .2s; }
+html body #elementor-popup-modal-128 .imk-menu__nav > :nth-child(6) { animation-delay: .23s; }
+html body #elementor-popup-modal-128 .imk-menu__nav > :nth-child(n+7) { animation-delay: .26s; }
+html body #elementor-popup-modal-128 .imk-menu__foot { animation-delay: .22s; }
+html body #elementor-popup-modal-128.is-closing { animation: imk-fade-out .3s ease both !important; }
+html body #elementor-popup-modal-128.is-closing .dialog-widget-content { animation: imk-menu-out2 .3s cubic-bezier(.4,0,.9,.5) both !important; }
+html body #elementor-popup-modal-128.is-closing .imk-menu__nav > *, html body #elementor-popup-modal-128.is-closing .imk-menu__foot { animation: none; }
+html body .elementor-popup-modal.is-closing:not(#elementor-popup-modal-128) { animation: imk-fade-out .22s ease both !important; }
+/* sub-menus open with a short slide instead of jumping */
+html body .imk-menu__group[open] > .imk-menu__subs { animation: imk-drop .28s cubic-bezier(.32,.72,0,1) both; }
+@keyframes imk-drop { from { opacity: 0; transform: translate3d(0,-6px,0); } to { opacity: 1; transform: none; } }
+html body .imk-menu__chev { transition: transform .3s cubic-bezier(.32,.72,0,1) !important; }
+html body .imk-menu__link, html body .imk-menu__sub { -webkit-tap-highlight-color: transparent; }
+@media (prefers-reduced-motion: reduce) {
+  html body #elementor-popup-modal-128, html body #elementor-popup-modal-128 * { animation: none !important; }
+}
