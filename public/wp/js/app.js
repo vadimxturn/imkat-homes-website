@@ -504,6 +504,36 @@
    *    not such a photo, its content started under the header: it gets the room it needs.
    * 2. On phones a heading or paragraph that runs to the screen edge gets 20px on each side.
    * 3. Every tan pill label (eyebrow) gets one style, .imk-eb in site-extra.css. */
+
+  // owner 2027-01-01: one button system. Every CTA button gets one of four types from its own colour and what it sits on.
+  function initButtons() {
+    var SEL = '#content .elementor-button, #content .imk-btn, #content [class*="__btn"], #content .load-more-mg-btn, #content .imk-calc__cta, #content .imk-contact__submit, .elementor-popup-modal .elementor-button, .elementor-popup-modal [type=submit]';
+    function rgb(v) { var m = (v || '').match(/[\d.]+/g) || []; return { r: +m[0] || 0, g: +m[1] || 0, b: +m[2] || 0, a: m[3] == null ? 1 : +m[3] }; }
+    function lum(c) { return 0.299 * c.r + 0.587 * c.g + 0.114 * c.b; }
+    function behind(el) {
+      for (var p = el.parentElement; p && p !== document.documentElement; p = p.parentElement) {
+        var c = getComputedStyle(p);
+        if (c.backgroundImage && c.backgroundImage !== 'none' && !/gradient/.test(c.backgroundImage)) return 'dark';
+        if (p.querySelector(':scope > .elementor-background-video-container, :scope > .elementor-background-overlay')) return 'dark';
+        var b = rgb(c.backgroundColor);
+        if (b.a > 0.5) return lum(b) < 110 ? 'dark' : 'light';
+      }
+      return 'light';
+    }
+    Array.prototype.forEach.call(document.querySelectorAll(SEL), function (el) {
+      if (el.dataset.imkB) return;
+      var r = el.getBoundingClientRect();
+      if (!r.width || r.height < 36 || r.height > 90) return;
+      var c = getComputedStyle(el), bg = rgb(c.backgroundColor), fg = rgb(c.color), on = behind(el), t;
+      if (bg.a < 0.35) t = lum(fg) > 180 || on === 'dark' ? 'outline-light' : 'outline';
+      else if (Math.abs(bg.r - 215) < 14 && Math.abs(bg.g - 178) < 14 && Math.abs(bg.b - 133) < 14) t = 'tan';
+      else if (lum(bg) < 90) t = on === 'dark' ? 'light' : 'dark';
+      else t = on === 'dark' ? 'light' : 'outline';
+      el.dataset.imkB = t;
+      el.classList.add('imk-b', 'imk-b--' + t);
+    });
+  }
+
   function initLayoutGuards() {
     if (window.innerWidth <= 880) Array.prototype.forEach.call(document.querySelectorAll('.project-image-mg img[srcset]'), function (img) { img.setAttribute('sizes', '46vw'); });
     var main = document.getElementById('content');
@@ -1697,6 +1727,8 @@
     try { initOfficesMap(); } catch (e) { console.error(e); }
     try { initRevMobile(); } catch (e) { console.error(e); }
     try { initLayoutGuards(); } catch (e) { console.error(e); }
+    try { initButtons(); } catch (e) { console.error(e); }
+    setTimeout(function () { try { initButtons(); } catch (e) { console.error(e); } }, 1900);
     setTimeout(function () { try { initLayoutGuards(); } catch (e) { console.error(e); } }, 1800); // popups and late sections
     setTimeout(function () { try { initRevMobile(); } catch (e) { console.error(e); } }, 1500); // rows filled late
     setTimeout(function () { try { initLoadMore(); } catch (e) { console.error(e); } }, 400);

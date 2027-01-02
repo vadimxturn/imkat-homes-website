@@ -189,3 +189,33 @@ html body .model-card img.hover-image, html body .project-item img.hover-image {
   html body [data-id="eb9ea7f"],
   html body #content .e-con:has(> .elementor-widget > .elementor-shortcode > .featured-blog-slider) { display: none !important; }
 }
+
+/* owner, 2027-01-01: ONE button system (types set by initButtons in app.js).
+   dark = black pill (main action) | outline = thin black line on light sections
+   light = white pill on photos / dark sections | outline-light = thin white line on photos
+   tan = accent, calculator and offer buttons only. No shadows, no odd borders, same size and corners. */
+html body .imk-b.imk-b {
+  display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px;
+  min-height: 50px !important; padding: 0 28px !important; box-sizing: border-box !important;
+  border-radius: 999px !important; border: 1.5px solid transparent !important; box-shadow: none !important;
+  font-family: Montserrat, sans-serif !important; font-size: 15px !important; font-weight: 600 !important;
+  line-height: 1.2 !important; letter-spacing: 0 !important; text-transform: none !important; text-decoration: none !important;
+  background-image: none !important; transition: background-color .2s, color .2s, border-color .2s !important;
+}
+html body .imk-b.imk-b *, html body .imk-b.imk-b .elementor-button-text { color: inherit !important; font: inherit !important; }
+html body .imk-b.imk-b::before, html body .imk-b.imk-b::after { display: none !important; }
+html body .imk-b--dark.imk-b { background-color: #0F0F0F !important; color: #fff !important; border-color: #0F0F0F !important; }
+html body .imk-b--dark.imk-b:hover { background-color: #2B2B2B !important; border-color: #2B2B2B !important; }
+html body .imk-b--outline.imk-b { background-color: transparent !important; color: #0F0F0F !important; border-color: #0F0F0F !important; }
+html body .imk-b--outline.imk-b:hover { background-color: #0F0F0F !important; color: #fff !important; }
+html body .imk-b--light.imk-b { background-color: #fff !important; color: #0F0F0F !important; border-color: #fff !important; }
+html body .imk-b--light.imk-b:hover { background-color: #F3ECE1 !important; border-color: #F3ECE1 !important; }
+html body .imk-b--outline-light.imk-b { background-color: transparent !important; color: #fff !important; border-color: rgba(255,255,255,.85) !important; }
+html body .imk-b--outline-light.imk-b:hover { background-color: #fff !important; color: #0F0F0F !important; }
+html body .imk-b--tan.imk-b { background-color: #D7B285 !important; color: #0F0F0F !important; border-color: #D7B285 !important; }
+html body .imk-b--tan.imk-b:hover { background-color: #C9A171 !important; border-color: #C9A171 !important; }
+@media (max-width: 767px) {
+  html body .imk-b.imk-b { min-height: 48px !important; padding: 0 22px !important; font-size: 15px !important; }
+  /* blog: heading clear of the header now that the featured slider is hidden */
+  html body #content .e-con:has(> .elementor-widget > .elementor-shortcode > .featured-blog-slider) + .e-con { padding-top: 100px !important; }
+}
