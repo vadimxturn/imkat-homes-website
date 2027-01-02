@@ -505,6 +505,7 @@
    * 2. On phones a heading or paragraph that runs to the screen edge gets 20px on each side.
    * 3. Every tan pill label (eyebrow) gets one style, .imk-eb in site-extra.css. */
   function initLayoutGuards() {
+    if (window.innerWidth <= 880) Array.prototype.forEach.call(document.querySelectorAll('.project-image-mg img[srcset]'), function (img) { img.setAttribute('sizes', '46vw'); });
     var main = document.getElementById('content');
     if (!main) return;
     var header = null;
@@ -1262,6 +1263,14 @@
         }
         if ($one.is('.projects-wrapper')) {
           if ($one.hasClass('slick-initialized')) $one.slick('unslick');
+          // the same section has the 2-column project grid for phones: only that one shows (owner, 2027-01-01)
+          var sec = el.closest('.e-con.e-parent, section') || el.parentElement;
+          if (sec && sec.querySelector('.projects-mobile-grid-container')) {
+            $one.removeClass('imk-swipe').toggleClass('imk-phone-off', phone);
+            var d0 = el.nextElementSibling && el.nextElementSibling.classList.contains('imk-swipe-dots') ? el.nextElementSibling : null;
+            if (d0) d0.style.display = 'none';
+            return;
+          }
           $one.toggleClass('imk-swipe', phone);
           if (el.__imkSwipe || phone) {
             var dots = el.nextElementSibling && el.nextElementSibling.classList.contains('imk-swipe-dots') ? el.nextElementSibling : null;

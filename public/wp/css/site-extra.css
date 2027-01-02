@@ -138,3 +138,25 @@ html body .imk-eb::before, html body .imk-eb *::before { display: none !importan
    (Reno home and others) and the small boxes around them go; the home and city rows are removed in their components */
 html body #content .elementor-widget-counter,
 html body #content .e-con:has(> .elementor-widget-counter):not(:has(> :not(.elementor-widget-counter))) { display: none !important; }
+
+/* owner, 2027-01-01: home models grid has side space; the phone project grid looks like the model cards */
+@media (max-width: 880px) {
+  html body .models-grid.imk-grid2 { width: 100% !important; padding: 0 20px !important; box-sizing: border-box !important; gap: 12px !important; }
+  html body .projects-wrapper.imk-phone-off { display: none !important; }
+  html body .projects-wrapper-new.layout-mobile-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+  html body .project-item-mg { position: relative !important; margin: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 16px !important; overflow: hidden !important; background: #111 !important; box-shadow: none !important; }
+  html body .project-image-mg, html body .project-image-mg > a { display: block !important; width: 100% !important; height: auto !important; margin: 0 !important; border-radius: 0 !important; position: relative; }
+  html body .project-image-mg img { display: block; width: 100% !important; height: auto !important; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0 !important; }
+  html body .project-image-mg::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to top, rgba(10,10,10,.82) 0%, rgba(10,10,10,.35) 38%, rgba(10,10,10,0) 60%); }
+  html body .project-details-mg { position: absolute !important; left: 0 !important; right: 0 !important; bottom: 0 !important; z-index: 2; padding: 12px !important; margin: 0 !important; background: transparent !important; border: 0 !important; }
+  html body .project-title-row-mg { margin: 0 0 4px !important; padding: 0 !important; border: 0 !important; }
+  html body .project-title-mg, html body .project-title-mg a { margin: 0 !important; color: #fff !important; font-family: Montserrat, sans-serif !important; font-size: 16px !important; font-weight: 600 !important; line-height: 1.2 !important; text-decoration: none !important; }
+  html body .project-arrow-mg, html body .project-location-mg { display: none !important; }
+  html body .project-meta-mg { display: flex !important; flex-wrap: wrap; gap: 0 !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }
+  html body .project-meta-mg .meta-item-mg { display: inline !important; margin: 0 !important; padding: 0 !important; color: rgba(255,255,255,.85) !important; font-family: Montserrat, sans-serif !important; font-size: 11px !important; line-height: 1.4 !important; background: none !important; border: 0 !important; }
+  html body .project-meta-mg .meta-item-mg svg { display: none !important; }
+  html body .project-meta-mg .meta-item-mg:nth-child(1)::after { content: " sq ft"; }
+  html body .project-meta-mg .meta-item-mg:nth-child(2)::after { content: " bd"; }
+  html body .project-meta-mg .meta-item-mg:nth-child(3)::after { content: " ba"; }
+  html body .project-meta-mg .meta-item-mg + .meta-item-mg::before { content: "·"; margin: 0 5px; color: rgba(255,255,255,.6); }
+}
