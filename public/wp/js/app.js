@@ -537,7 +537,7 @@
       var t = e.textContent.replace(/\s+/g, ' ').trim();
       if (t.length < 3 || t.length > 70) return;
       var c = getComputedStyle(e);
-      if (parseFloat(c.fontSize) > 16 && !e.children.length) return;
+      if (parseFloat(c.fontSize) > 16 && !e.children.length && !(tan(c.backgroundColor) && t.length <= 40)) return;
       if (tan(c.backgroundColor) && (c.textTransform === 'uppercase' || t === t.toUpperCase() || /eyebrow/.test(e.className))) e.classList.add('imk-eb');
     });
   }
@@ -1367,7 +1367,7 @@
     if ($style.length) {
       var $tabs = $('.style-tab'), $label = $('.active-style-name');
       $style.slick({ slidesToShow: 1, slidesToScroll: 1, arrows: false, dots: false, speed: 500, adaptiveHeight: true, autoplay: true, autoplaySpeed: 5000, centerMode: true, centerPadding: '170px',
-        responsive: [{ breakpoint: 1200, settings: { centerPadding: '100px' } }, { breakpoint: 992, settings: { centerPadding: '60px' } }, { breakpoint: 768, settings: { centerMode: true, centerPadding: '25px' } }, { breakpoint: 376, settings: { centerMode: true, centerPadding: '10px' } }] });
+        responsive: [{ breakpoint: 1200, settings: { centerPadding: '100px' } }, { breakpoint: 992, settings: { centerPadding: '60px' } }, { breakpoint: 768, settings: { centerMode: false, centerPadding: '0px' } }] });
       $tabs.on('click', function () { $style.slick('slickGoTo', $(this).data('slide')); $label.text($(this).text().trim()); $tabs.removeClass('active'); $(this).addClass('active'); });
       $style.on('afterChange', function (e, s, cur) { var $t = $tabs.filter('[data-slide="' + cur + '"]'); $tabs.removeClass('active'); $t.addClass('active'); $label.text($t.text().trim()); });
     }

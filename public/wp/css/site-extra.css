@@ -95,23 +95,23 @@ html:not(.imk-loaded) #hero-slideshow .slide:not(.active) { background-image: no
 /* ===================== Owner, 2027-01-01: one type scale and one eyebrow across the site =====================
    Every page headline (h1), section headline (h2) and heading-widget subheading (h3) in the page content uses the
    same size, weight and spacing, whatever page design it came from. Card titles, menus and popups keep their own. */
-html body #content h1:not(.model-title):not(.project-title) {
+html body #content h1:not(.model-title):not(.project-title):not(.imk-eb):not(.imk-eb *) {
   font-family: Montserrat, sans-serif !important; font-size: clamp(34px, 4.2vw, 56px) !important; font-weight: 500 !important;
   line-height: 1.12 !important; letter-spacing: -0.02em !important; text-wrap: balance;
 }
-html body #content h2:not(.model-title):not(.project-title):not(.imk-menu__link) {
+html body #content h2:not(.model-title):not(.project-title):not(.imk-menu__link):not(.imk-eb):not(.imk-eb *) {
   font-family: Montserrat, sans-serif !important; font-size: clamp(28px, 3vw, 44px) !important; font-weight: 500 !important;
   line-height: 1.15 !important; letter-spacing: -0.02em !important; text-wrap: balance;
 }
-html body #content .elementor-widget-heading h3.elementor-heading-title {
+html body #content .elementor-widget-heading h3.elementor-heading-title:not(.imk-eb):not(.imk-eb *) {
   font-family: Montserrat, sans-serif !important; font-size: clamp(19px, 1.6vw, 24px) !important; font-weight: 600 !important;
   line-height: 1.3 !important; letter-spacing: -0.01em !important;
 }
 html body #content h1 :is(span, b, strong, em):not(.imk-w), html body #content h2 :is(span, b, strong, em) { font-size: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
 @media (max-width: 767px) {
-  html body #content h1:not(.model-title):not(.project-title) { font-size: 32px !important; }
-  html body #content h2:not(.model-title):not(.project-title):not(.imk-menu__link) { font-size: 26px !important; line-height: 1.2 !important; }
-  html body #content .elementor-widget-heading h3.elementor-heading-title { font-size: 19px !important; }
+  html body #content h1:not(.model-title):not(.project-title):not(.imk-eb):not(.imk-eb *) { font-size: 32px !important; }
+  html body #content h2:not(.model-title):not(.project-title):not(.imk-menu__link):not(.imk-eb):not(.imk-eb *) { font-size: 26px !important; line-height: 1.2 !important; }
+  html body #content .elementor-widget-heading h3.elementor-heading-title:not(.imk-eb):not(.imk-eb *) { font-size: 19px !important; }
 }
 /* eyebrows: app.js (initEyebrows) gives every tan pill label the class imk-eb */
 html body .imk-eb {
@@ -167,4 +167,19 @@ html body #content .e-con:has(> .elementor-widget-counter):not(:has(> :not(.elem
   html body .elementor-shortcode:has(> .projects-mobile-grid-container) > .projects-wrapper,
   html body .elementor-shortcode:has(> .projects-mobile-grid-container) > .imk-swipe-dots,
   html body .elementor-shortcode:has(> .projects-mobile-grid-container) > .imk-more { display: none !important; }
+}
+
+/* owner, 2027-01-01: model pages.
+   No second "hover" photo on model and project cards (it often had not loaded, so the card went black on hover). */
+html body .model-card img.hover-image, html body .project-item img.hover-image { display: none !important; }
+@media (max-width: 767px) {
+  /* floor plan stays inside its card */
+  html body [data-id="9bf748b"] { height: auto !important; }
+  html body [data-id="9bf748b"] img { width: 100% !important; height: auto !important; max-height: 340px; object-fit: contain !important; }
+  /* styles slider: one photo, the style name only in the tabs, all four tabs fit */
+  html body .model-style-slider .active-style-name { display: none !important; }
+  html body .model-style-slider .slick-slide { padding: 0 !important; }
+  html body .model-style-slider { padding: 0 20px; box-sizing: border-box; }
+  html body .style-tabs { max-width: calc(100% - 24px); gap: 0 !important; justify-content: space-between !important; }
+  html body .style-tabs .style-tab { flex: 1 1 auto; padding: 8px 10px !important; font-size: 13px !important; text-align: center; white-space: nowrap; }
 }

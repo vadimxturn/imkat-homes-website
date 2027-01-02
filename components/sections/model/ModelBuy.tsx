@@ -45,7 +45,7 @@ export default function ModelBuy({ section, ctx }: ModelSectionProps<ModelBuySec
                   <th scope="col">{col.plan}</th>
                   <th scope="col">{col.size}</th>
                   <th scope="col">{col.rooms}</th>
-                  <th scope="col">{`${col.cost}*`}</th>
+                  <th scope="col">{col.cost}</th>
                   <th scope="col">{col.fees}</th>
                 </tr>
               </thead>
@@ -76,7 +76,6 @@ export default function ModelBuy({ section, ctx }: ModelSectionProps<ModelBuySec
               </tbody>
             </table>
           </div>
-          <p className="imk-buy__note">{ctx.t(compare.note)}</p>
         </div>
       </section>
     </div>
